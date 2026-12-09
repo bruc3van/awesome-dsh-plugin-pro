@@ -164,3 +164,64 @@ test('V4 compact catalog attributes shared npm package downloads only to the ver
   assert.ok((bySlug.get('shanliuling/dsh-image-gen')?.dw ?? 0) > 0, 'owner keeps dsh-image-gen downloads')
   assert.equal(bySlug.get('leemancheung/dsh-image-gen')?.dw, undefined, 'non-owner repo must not inherit dsh-image-gen downloads')
 })
+
+test('ecosystem block is hydrated from snapshot metadata and preserved in schema 4', async () => {
+  const catalog = await readSafeMarketCatalog(root)
+  const compact = buildCompactMarketCatalog(catalog)
+  assert.ok(catalog.ecosystem, 'expected ecosystem block in catalog')
+  assert.deepEqual(compact.ecosystem, catalog.ecosystem)
+  assert.ok(compact.ecosystem.categories.length >= 4)
+  assert.ok(compact.ecosystem.entries.length >= 5)
+  const bySlug = new Map(compact.ecosystem.entries.map((entry) => [entry.full_name.toLowerCase(), entry]))
+  const dshGo = bySlug.get('ccch1mneyyy/dsh-go')
+  assert.ok(dshGo, 'expected ccch1mneyyy/dsh-Go')
+  assert.equal(dshGo.license, 'AGPL-3.0')
+  assert.ok(dshGo.stars > 0)
+  const dshTui = bySlug.get('ccch1mneyyy/dsh-tui')
+  assert.ok(dshTui, 'expected ccch1mneyyy/dsh-TUI')
+  assert.equal(dshTui.license, 'MIT')
+  assert.ok(bySlug.has('bruc3van/dsh-desktop-pro'))
+  assert.ok(bySlug.has('anywhere-labs/dsh-desktop'))
+  assert.ok(bySlug.has('skymecode/deepseek-harness-for-vscode'))
+})
+
+test('ecosystem builder rejects invalid categories, duplicate slugs, bad homepages, and invalid notices', async () => {
+  const [state, packages, indexRaw, report] = await Promise.all([
+    loadState(), readFile(new URL('data/packages.json', root), 'utf8').then(JSON.parse),
+    readFile(new URL('data/dsh-market-index.json', root), 'utf8'),
+    readFile(new URL('data/dsh-market-index.report.json', root), 'utf8').then(JSON.parse),
+  ])
+  const index = JSON.parse(indexRaw)
+  const baseEntry = {
+    full_name: 'example/app',
+    category: 'mobile',
+    role_zh: '移动端',
+    role_en: 'Mobile',
+    summary_zh: '简介',
+    summary_en: 'Summary',
+    stars: 10,
+  }
+  const baseEco = {
+    updated_at: '2026-12-09',
+    title_zh: '生态',
+    title_en: 'Ecosystem',
+    categories: [{ id: 'mobile', zh: '移动端', en: 'Mobile' }],
+    entries: [baseEntry],
+  }
+  assert.throws(() => buildSafeMarketCatalog(state, packages, index, report, indexRaw, null, null, {
+    ...baseEco,
+    entries: [{ ...baseEntry, category: 'unknown' }],
+  }), /unknown category/)
+  assert.throws(() => buildSafeMarketCatalog(state, packages, index, report, indexRaw, null, null, {
+    ...baseEco,
+    entries: [baseEntry, { ...baseEntry, full_name: 'EXAMPLE/APP' }],
+  }), /invalid or duplicated/)
+  assert.throws(() => buildSafeMarketCatalog(state, packages, index, report, indexRaw, null, null, {
+    ...baseEco,
+    entries: [{ ...baseEntry, homepage: 'http://insecure.example.com' }],
+  }), /invalid https homepage/)
+  assert.throws(() => buildSafeMarketCatalog(state, packages, index, report, indexRaw, null, null, {
+    ...baseEco,
+    entries: [{ ...baseEntry, notice: { level: 'danger', zh: 'x', en: 'y' } }],
+  }), /invalid notice/)
+})

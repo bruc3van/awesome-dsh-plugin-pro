@@ -75,6 +75,90 @@ if (catalog.featured !== undefined) {
   }
 }
 
+if (catalog.ecosystem !== undefined) {
+  const eco = catalog.ecosystem;
+  if (eco === null || typeof eco !== 'object' || Array.isArray(eco)) errors.push('ecosystem must be an object when present');
+  else {
+    if (eco.schema_version !== 1) errors.push(`ecosystem.schema_version must be 1, got ${JSON.stringify(eco.schema_version)}`);
+    for (const field of ['title_zh', 'title_en']) {
+      if (typeof eco[field] !== 'string' || eco[field].trim() === '' || eco[field] !== cleanText(eco[field], TEXT_LIMITS.title)) {
+        errors.push(`ecosystem.${field} must be a non-empty folded string within the title cap`);
+      }
+    }
+    const ecoCats = new Set();
+    if (!Array.isArray(eco.categories) || eco.categories.length === 0) errors.push('ecosystem.categories must be a non-empty array');
+    else {
+      for (const [index, cat] of eco.categories.entries()) {
+        const id = typeof cat?.id === 'string' ? cat.id : '';
+        if (!/^[a-z0-9][a-z0-9-]{0,31}$/.test(id)) errors.push(`ecosystem.categories[${index}]: invalid id ${JSON.stringify(id)}`);
+        else if (ecoCats.has(id)) errors.push(`ecosystem.categories[${index}]: duplicate id ${id}`);
+        ecoCats.add(id);
+        for (const field of ['zh', 'en']) {
+          if (typeof cat?.[field] !== 'string' || !cat[field].trim() || cat[field] !== cleanText(cat[field], TEXT_LIMITS.title)) {
+            errors.push(`ecosystem.categories[${index}].${field} must be a non-empty folded string`);
+          }
+        }
+      }
+    }
+    if (!Array.isArray(eco.entries) || eco.entries.length === 0) errors.push('ecosystem.entries must be a non-empty array');
+    else {
+      const seenEco = new Set();
+      for (const [index, entry] of eco.entries.entries()) {
+        const where = `ecosystem.entries[${index}]`;
+        const slug = typeof entry?.full_name === 'string' ? entry.full_name : '';
+        const lowerSlug = slug.toLowerCase();
+        if (!SLUG.test(slug)) errors.push(`${where}: full_name must match owner/name`);
+        else if (seenEco.has(lowerSlug)) errors.push(`${where}: duplicate entry ${slug}`);
+        seenEco.add(lowerSlug);
+        if (!ecoCats.has(entry?.category)) errors.push(`${where}: unknown category ${JSON.stringify(entry?.category)}`);
+        for (const [field, limit] of [
+          ['role_zh', TEXT_LIMITS.title],
+          ['role_en', TEXT_LIMITS.title],
+          ['summary_zh', TEXT_LIMITS.description],
+          ['summary_en', TEXT_LIMITS.description],
+        ]) {
+          if (typeof entry?.[field] !== 'string' || entry[field].trim() === '' || entry[field] !== cleanText(entry[field], limit)) {
+            errors.push(`${where}: ${field} must be a non-empty folded string within limit`);
+          }
+        }
+        if (!Number.isSafeInteger(entry?.stars) || entry.stars < 0) errors.push(`${where}: stars must be a non-negative integer`);
+        if (entry?.homepage !== undefined) {
+          let validHomepage = false;
+          try {
+            const parsedUrl = new URL(entry.homepage);
+            validHomepage = parsedUrl.protocol === 'https:' && parsedUrl.hostname !== '' && !parsedUrl.username && !parsedUrl.password;
+          } catch {}
+          if (!validHomepage) errors.push(`${where}: homepage must be a valid https URL`);
+        }
+        if (entry?.pushed_at !== undefined && !/^\d{4}-\d{2}-\d{2}$/.test(String(entry.pushed_at))) {
+          errors.push(`${where}: pushed_at must be YYYY-MM-DD`);
+        }
+        if (entry?.platforms !== undefined) {
+          if (!Array.isArray(entry.platforms) || entry.platforms.some((p) => typeof p !== 'string' || !p.trim())) {
+            errors.push(`${where}: platforms must be an array of non-empty strings`);
+          }
+        }
+        if (entry?.notice !== undefined) {
+          if (entry.notice?.level !== 'warning' && entry.notice?.level !== 'info') errors.push(`${where}: notice.level must be warning or info`);
+          for (const field of ['zh', 'en']) {
+            const val = entry.notice?.[field];
+            if (typeof val !== 'string' || !val.trim() || val !== cleanText(val, TEXT_LIMITS.description)) {
+              errors.push(`${where}: notice.${field} must be a non-empty folded string`);
+            }
+          }
+        }
+        if (excluded.has(lowerSlug) || excludedIds.has(snapshotIdsBySlug.get(lowerSlug))) {
+          warnings.push(`${where}: ${slug} is on excluded_repos / excluded_repo_ids`);
+        }
+        if (!snapshotIdsBySlug.has(lowerSlug)) {
+          warnings.push(`${where}: ${slug} is absent from data/repositories.json (using manual metadata fallback)`);
+        }
+      }
+    }
+    if (eco.updated_at !== undefined && !/^\d{4}-\d{2}-\d{2}$/.test(String(eco.updated_at))) errors.push('ecosystem.updated_at must be YYYY-MM-DD');
+  }
+}
+
 const seen = new Set();
 const counts = { command: 0, manual: 0, none: 0 };
 for (const [index, row] of catalog.entries.entries()) {

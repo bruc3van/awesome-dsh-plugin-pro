@@ -1,0 +1,107 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-12-09",
+  "title_zh": "DSH 生态项目",
+  "title_en": "DSH Ecosystem",
+  "categories": [
+    {
+      "id": "mobile",
+      "zh": "移动端",
+      "en": "Mobile"
+    },
+    {
+      "id": "desktop",
+      "zh": "桌面端",
+      "en": "Desktop"
+    },
+    {
+      "id": "terminal",
+      "zh": "终端 / TUI",
+      "en": "Terminal / TUI"
+    },
+    {
+      "id": "ide",
+      "zh": "编辑器扩展",
+      "en": "IDE Extensions"
+    },
+    {
+      "id": "multi-agent",
+      "zh": "多智能体 / Bot",
+      "en": "Multi-Agent / Bots"
+    }
+  ],
+  "entries": [
+    {
+      "full_name": "ccch1mneyyy/dsh-Go",
+      "category": "mobile",
+      "role_zh": "移动端",
+      "role_en": "Mobile Client",
+      "summary_zh": "DSH 移动端客户端，支持在手机端随时随地连接并使用 DeepSeek Harness。",
+      "summary_en": "Mobile client for connecting to and using DeepSeek Harness on the go.",
+      "platforms": ["iOS", "Android"],
+      "stars": 41157,
+      "license": "AGPL-3.0"
+    },
+    {
+      "full_name": "bruc3van/dsh-desktop-pro",
+      "category": "desktop",
+      "role_zh": "企业桌面端",
+      "role_en": "Enterprise Desktop",
+      "summary_zh": "面向团队与企业场景的 DSH 桌面端：模型、插件、Skill 与工具权限统一下发，内置管理控制台、模型网关与防篡改审计，个人也可直接使用。",
+      "summary_en": "Enterprise-ready DSH desktop client with unified model, plugin, skill, and permission governance, admin console, model gateway, and tamper-evident audit logs.",
+      "platforms": ["Windows", "macOS", "Linux"],
+      "homepage": "https://bruc3van.com/dsh-desktop/",
+      "stars": 111,
+      "license": "Apache-2.0"
+    },
+    {
+      "full_name": "anywhere-labs/dsh-desktop",
+      "category": "desktop",
+      "role_zh": "个人桌面端",
+      "role_en": "Personal Desktop",
+      "summary_zh": "面向个人用户的现代化 DSH 桌面端应用，深度融合 Cordis 插件体系，开箱即用。",
+      "summary_en": "Modern personal desktop application for DeepSeek Harness built around the Cordis plugin ecosystem.",
+      "platforms": ["Windows", "macOS", "Linux"],
+      "homepage": "https://dshdesktop.cn",
+      "stars": 37462,
+      "license": "MIT"
+    },
+    {
+      "full_name": "ccch1mneyyy/dsh-TUI",
+      "category": "terminal",
+      "role_zh": "终端",
+      "role_en": "Terminal UI",
+      "summary_zh": "高性能、低占用的 DSH 终端界面（TUI），支持流畅鼠标交互与终端内完整工作流。",
+      "summary_en": "High-performance, low-overhead terminal user interface (TUI) for DeepSeek Harness with smooth mouse interaction.",
+      "platforms": ["macOS", "Linux", "Windows"],
+      "homepage": "https://dshtui.com/",
+      "stars": 8845,
+      "license": "MIT"
+    },
+    {
+      "full_name": "skymecode/deepseek-harness-for-vscode",
+      "category": "ide",
+      "role_zh": "VS Code 扩展",
+      "role_en": "VS Code Extension",
+      "summary_zh": "原生 VS Code 扩展，内置会话管理、流式 Markdown、斜杠命令与插件中心，无需额外启动 WebUI。",
+      "summary_en": "Native VS Code extension for DeepSeek Harness with session management, streaming Markdown, slash commands, and a built-in plugin center.",
+      "platforms": ["VS Code"],
+      "homepage": "https://marketplace.visualstudio.com/items?itemName=skymecode.deepseek-harness-for-vscode",
+      "stars": 177,
+      "license": "MIT"
+    },
+    {
+      "full_name": "Fei-Craft/DS-Bot",
+      "category": "multi-agent",
+      "role_zh": "多 Bot 协作平台",
+      "role_en": "Multi-Bot Platform",
+      "summary_zh": "面向 DeepSeek Harness 的常驻多 Bot 协作团队，支持主 Bot、Bot 间消息通信与群聊协同。",
+      "summary_en": "A team of long-lived bots for DeepSeek Harness, with main bots, bot-to-bot messages, and group chats.",
+      "platforms": ["Web", "Desktop", "Mobile", "Docker"],
+      "homepage": "https://dsbot.app",
+      "stars": 10146,
+      "license": "Apache-2.0",
+      "pushed_at": "2026-12-09"
+    }
+  ]
+}

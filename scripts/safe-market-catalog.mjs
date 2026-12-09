@@ -19,6 +19,119 @@ import {
 
 const localized = (value) => (typeof value === 'string' ? value : '')
 const ADDED_DAY_PATTERN = /^\d{4}-\d{2}-\d{2}$/
+const REPO_SLUG_PATTERN = /^[A-Za-z0-9._-]+\/[A-Za-z0-9._-]+$/
+const ECOSYSTEM_CATEGORY_ID_PATTERN = /^[a-z0-9][a-z0-9-]{0,31}$/
+
+function safeHttpsUrl(value) {
+  if (typeof value !== 'string') return ''
+  const trimmed = value.trim()
+  if (!trimmed) return ''
+  try {
+    const parsed = new URL(trimmed)
+    return parsed.protocol === 'https:' && parsed.hostname !== '' && !parsed.username && !parsed.password
+      ? parsed.toString()
+      : ''
+  } catch {
+    return ''
+  }
+}
+
+function ecosystemBlockFor(ecosystem, snapshotRepos) {
+  if (ecosystem === null || typeof ecosystem !== 'object' || Array.isArray(ecosystem)) return undefined
+  if (!Array.isArray(ecosystem.categories) || ecosystem.categories.length === 0) return undefined
+  if (!Array.isArray(ecosystem.entries) || ecosystem.entries.length === 0) return undefined
+  const categoryIds = new Set()
+  const categories = []
+  for (const cat of ecosystem.categories) {
+    const id = typeof cat?.id === 'string' ? cat.id.trim() : ''
+    if (!ECOSYSTEM_CATEGORY_ID_PATTERN.test(id) || categoryIds.has(id)) {
+      throw new Error(`ecosystem category ${JSON.stringify(id)} is invalid or duplicated`)
+    }
+    const zh = cleanText(cat?.zh, TEXT_LIMITS.title)
+    const en = cleanText(cat?.en, TEXT_LIMITS.title)
+    if (!zh || !en) throw new Error(`ecosystem category ${id} must have zh and en labels`)
+    categoryIds.add(id)
+    categories.push({ id, zh, en })
+  }
+  const repoByLower = new Map(
+    (Array.isArray(snapshotRepos) ? snapshotRepos : [])
+      .filter((repo) => typeof repo?.full_name === 'string')
+      .map((repo) => [repo.full_name.toLowerCase(), repo]),
+  )
+  const seen = new Set()
+  const entries = []
+  for (const entry of ecosystem.entries) {
+    const fullName = typeof entry?.full_name === 'string' ? entry.full_name.trim() : ''
+    if (!REPO_SLUG_PATTERN.test(fullName) || seen.has(fullName.toLowerCase())) {
+      throw new Error(`ecosystem entry ${JSON.stringify(fullName)} is invalid or duplicated`)
+    }
+    seen.add(fullName.toLowerCase())
+    const category = typeof entry?.category === 'string' ? entry.category.trim() : ''
+    if (!categoryIds.has(category)) {
+      throw new Error(`ecosystem entry ${fullName} references unknown category ${JSON.stringify(category)}`)
+    }
+    const roleZh = cleanText(entry?.role_zh, TEXT_LIMITS.title)
+    const roleEn = cleanText(entry?.role_en, TEXT_LIMITS.title)
+    const summaryZh = cleanText(entry?.summary_zh, TEXT_LIMITS.description)
+    const summaryEn = cleanText(entry?.summary_en, TEXT_LIMITS.description)
+    if (!roleZh || !roleEn) throw new Error(`ecosystem entry ${fullName} must have role_zh and role_en`)
+    if (!summaryZh || !summaryEn) throw new Error(`ecosystem entry ${fullName} must have summary_zh and summary_en`)
+    const snapshot = repoByLower.get(fullName.toLowerCase())
+    const name = cleanText(entry?.name, TEXT_LIMITS.title) || fullName.split('/')[1]
+    const stars = Number.isSafeInteger(snapshot?.stargazers_count) && snapshot.stargazers_count >= 0
+      ? snapshot.stargazers_count
+      : (Number.isSafeInteger(entry?.stars) && entry.stars >= 0 ? entry.stars : 0)
+    const license = cleanText(snapshot?.license, 40) || cleanText(entry?.license, 40)
+    const language = cleanText(snapshot?.language, 40) || cleanText(entry?.language, 40)
+    const pushedAt = approvedDayOf(snapshot?.pushed_at) || approvedDayOf(entry?.pushed_at)
+    if (typeof entry?.homepage === 'string' && entry.homepage.trim() !== '' && !safeHttpsUrl(entry.homepage)) {
+      throw new Error(`ecosystem entry ${fullName} has invalid https homepage ${JSON.stringify(entry.homepage)}`)
+    }
+    // Live repo stats come from the daily snapshot, while an explicit curated homepage wins so entries can deep-link product docs.
+    const homepage = safeHttpsUrl(entry?.homepage) || safeHttpsUrl(snapshot?.homepage)
+    const platforms = Array.isArray(entry?.platforms)
+      ? [...new Set(entry.platforms.map((item) => cleanText(item, 24)).filter(Boolean))].slice(0, 8)
+      : []
+    const archived = Boolean(snapshot?.archived ?? entry?.archived)
+    const disabled = Boolean(snapshot?.disabled ?? entry?.disabled)
+    let notice
+    if (entry?.notice !== undefined && entry?.notice !== null) {
+      const level = entry.notice.level === 'warning' || entry.notice.level === 'info' ? entry.notice.level : ''
+      const noticeZh = cleanText(entry.notice.zh, TEXT_LIMITS.description)
+      const noticeEn = cleanText(entry.notice.en, TEXT_LIMITS.description)
+      if (!level || !noticeZh || !noticeEn) {
+        throw new Error(`ecosystem entry ${fullName} has invalid notice`)
+      }
+      notice = { level, zh: noticeZh, en: noticeEn }
+    }
+    entries.push({
+      full_name: fullName,
+      name,
+      category,
+      role_zh: roleZh,
+      role_en: roleEn,
+      summary_zh: summaryZh,
+      summary_en: summaryEn,
+      stars,
+      ...(license ? { license } : {}),
+      ...(language ? { language } : {}),
+      ...(pushedAt ? { pushed_at: pushedAt } : {}),
+      ...(homepage ? { homepage } : {}),
+      ...(platforms.length > 0 ? { platforms } : {}),
+      ...(archived ? { archived: true } : {}),
+      ...(disabled ? { disabled: true } : {}),
+      ...(notice ? { notice } : {}),
+    })
+  }
+  return {
+    schema_version: 1,
+    title_zh: cleanText(ecosystem.title_zh, TEXT_LIMITS.title),
+    title_en: cleanText(ecosystem.title_en, TEXT_LIMITS.title),
+    updated_at: cleanText(ecosystem.updated_at, 30),
+    categories,
+    entries,
+  }
+}
 
 function approvedDayOf(value) {
   if (typeof value !== 'string') return ''
@@ -63,7 +176,7 @@ function featuredBlockFor(featured) {
   }
 }
 
-export function buildSafeMarketCatalog(state, packages, index, report, indexRaw, featured = null, npmDownloads = null) {
+export function buildSafeMarketCatalog(state, packages, index, report, indexRaw, featured = null, npmDownloads = null, ecosystem = null) {
   const subscriptionSha256 = createHash('sha256').update(indexRaw).digest('hex')
   if (index.format !== 1 || !index.plugins?.length || report.indexSha256 !== subscriptionSha256
     || report.included !== index.plugins.length || report.fetchFailures !== 0)
@@ -162,6 +275,7 @@ export function buildSafeMarketCatalog(state, packages, index, report, indexRaw,
   }
   if (!entries.length) throw new Error('The reviewed repository catalog is empty')
   const featuredBlock = featuredBlockFor(featured)
+  const ecosystemBlock = ecosystemBlockFor(ecosystem, state.snapshot?.repositories)
   return {
     schema_version: 3,
     source_fetched_at: state.snapshot.fetched_at,
@@ -171,6 +285,7 @@ export function buildSafeMarketCatalog(state, packages, index, report, indexRaw,
     subscription_updated_at: report.generatedAt,
     entries,
     ...(featuredBlock === undefined ? {} : { featured: featuredBlock }),
+    ...(ecosystemBlock === undefined ? {} : { ecosystem: ecosystemBlock }),
     subscription: index,
   }
 }
@@ -236,6 +351,7 @@ export function buildCompactMarketCatalog(catalog) {
     category_table: categoryTable,
     entries,
     ...(catalog.featured === undefined ? {} : { featured: catalog.featured }),
+    ...(catalog.ecosystem === undefined ? {} : { ecosystem: catalog.ecosystem }),
     subscription: catalog.subscription,
   }
 }
@@ -249,13 +365,14 @@ export async function readSafeMarketCatalog(root) {
       throw error
     }
   }
-  const [state, packages, indexRaw, report, featured, npmDownloads] = await Promise.all([
+  const [state, packages, indexRaw, report, featured, npmDownloads, ecosystem] = await Promise.all([
     loadState(),
     readFile(new URL('data/packages.json', root), 'utf8').then(JSON.parse),
     readFile(new URL('data/dsh-market-index.json', root), 'utf8'),
     readFile(new URL('data/dsh-market-index.report.json', root), 'utf8').then(JSON.parse),
     readOptionalJson('data/featured.json'),
     readOptionalJson('data/npm-downloads.json'),
+    readOptionalJson('data/ecosystem.json'),
   ])
-  return buildSafeMarketCatalog(state, packages, JSON.parse(indexRaw), report, indexRaw, featured, npmDownloads)
+  return buildSafeMarketCatalog(state, packages, JSON.parse(indexRaw), report, indexRaw, featured, npmDownloads, ecosystem)
 }
