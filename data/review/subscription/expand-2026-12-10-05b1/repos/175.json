@@ -1,0 +1,98 @@
+{
+  "full_name": "huageshanqueyi/dsh-xiumi-skill",
+  "originalPosition": 175,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 175,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-10T05:57:27.246Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "1aabe9b7ed782d43596d8a152e40ba666f8f9ef5f62f8eb313787702fc93828f",
+      "url": "https://github.com/huageshanqueyi/dsh-xiumi-skill/blob/271aa7ac63b8f1fe46852fba62d1d87f16253ade/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "dsh-xiumi-skill",
+          "command": "dsh plugin add dsh-xiumi-skill",
+          "profile": "default"
+        }
+      ]
+    },
+    {
+      "path": "README.en.md",
+      "sha256": "28b269d26b866e9bbfc13c5d09c44132bc682d8e75b8cdf31e1a857888780c52",
+      "url": "https://github.com/huageshanqueyi/dsh-xiumi-skill/blob/271aa7ac63b8f1fe46852fba62d1d87f16253ade/README.en.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "dsh-xiumi-skill",
+          "command": "dsh plugin add dsh-xiumi-skill",
+          "profile": "default"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-xiumi-skill",
+      "version": "1.7.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/huageshanqueyi/dsh-xiumi-skill",
+        "commit": "271aa7ac63b8f1fe46852fba62d1d87f16253ade"
+      },
+      "manifestSha256": "9924d55b578f4931cb2d685f8d7a63ec925f95fe03710fdbed5b00fe76185c7d",
+      "manifestUrl": "https://github.com/huageshanqueyi/dsh-xiumi-skill/blob/271aa7ac63b8f1fe46852fba62d1d87f16253ade/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-xiumi-skill",
+        "versions": [
+          {
+            "version": "1.7.0",
+            "publishTimestamp": 1796559363,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/huageshanqueyi/dsh-xiumi-skill",
+              "commit": "271aa7ac63b8f1fe46852fba62d1d87f16253ade"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "target": "dsh-xiumi-skill",
+      "origin": "npm",
+      "status": "source_not_found",
+      "reason": "npm registry 404"
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "dsh-xiumi-skill",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/huageshanqueyi/dsh-xiumi-skill",
+    "commit": "271aa7ac63b8f1fe46852fba62d1d87f16253ade",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-10T05:57:29.259Z"
+}

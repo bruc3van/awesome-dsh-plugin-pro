@@ -1,0 +1,112 @@
+{
+  "full_name": "Hubert-hwk/dsh-loop-doctor",
+  "originalPosition": 64,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 64,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-10T05:56:52.249Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "2ba99f9c24e5b6a6205972a074302c746556f1ec6e368819c44d725cbbe52f4a",
+      "url": "https://github.com/Hubert-hwk/dsh-loop-doctor/blob/75ba87914f28e0be0a4777ae8d258c7035a13782/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.zh.md",
+      "sha256": "36dbc0d178db591d87e23de25040dae792e004ac7ed4d849209d73929404ad58",
+      "url": "https://github.com/Hubert-hwk/dsh-loop-doctor/blob/75ba87914f28e0be0a4777ae8d258c7035a13782/README.zh.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "packages/loop-doctor/detector/README.md",
+      "sha256": "b5e5cebae4f1b8d1ab5f33749f6b14b12bb7bac4b2e2ade6a80f3eae4eec87f6",
+      "url": "https://github.com/Hubert-hwk/dsh-loop-doctor/blob/75ba87914f28e0be0a4777ae8d258c7035a13782/packages/loop-doctor/detector/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "packages/loop-doctor/advisor/README.md",
+      "sha256": "1faeb6a17c831c6cc2b1a2c812ff52906f04241c277c5972d52a48c6d244a57a",
+      "url": "https://github.com/Hubert-hwk/dsh-loop-doctor/blob/75ba87914f28e0be0a4777ae8d258c7035a13782/packages/loop-doctor/advisor/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "packages/loop-doctor/apply/README.md",
+      "sha256": "c5c70e1393e4ddaee80d2b237136c1fc373f64abf750130337a3b860c7bdd921",
+      "url": "https://github.com/Hubert-hwk/dsh-loop-doctor/blob/75ba87914f28e0be0a4777ae8d258c7035a13782/packages/loop-doctor/apply/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "packages/loop-doctor/tool-diagnose/README.md",
+      "sha256": "291760ec5d6aa19041b07e6a4979a551c472c72c73072fb6b94e57d847007890",
+      "url": "https://github.com/Hubert-hwk/dsh-loop-doctor/blob/75ba87914f28e0be0a4777ae8d258c7035a13782/packages/loop-doctor/tool-diagnose/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "packages/loop-doctor/detector/README.zh.md",
+      "sha256": "9f3d1641104a9c459fb20cf4f9d8cf3872ef6361805d526340f1202664b4d50b",
+      "url": "https://github.com/Hubert-hwk/dsh-loop-doctor/blob/75ba87914f28e0be0a4777ae8d258c7035a13782/packages/loop-doctor/detector/README.zh.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "packages/loop-doctor/advisor/README.zh.md",
+      "sha256": "e99fd2cd344c8d1a04fb6a1cc7be6c27a9be1e3cb7b50d8b1103a9cf97a29318",
+      "url": "https://github.com/Hubert-hwk/dsh-loop-doctor/blob/75ba87914f28e0be0a4777ae8d258c7035a13782/packages/loop-doctor/advisor/README.zh.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "packages/loop-doctor/apply/README.zh.md",
+      "sha256": "ff7acf90f6b6fdb292d23d96b502d33a1c3723373ef6d05ed2615cfab2bc7b72",
+      "url": "https://github.com/Hubert-hwk/dsh-loop-doctor/blob/75ba87914f28e0be0a4777ae8d258c7035a13782/packages/loop-doctor/apply/README.zh.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "packages/loop-doctor/tool-diagnose/README.zh.md",
+      "sha256": "4569a0cde6a3571b705c8e0988b640fb0ecc56ddc10771bf1b1309e536a352f8",
+      "url": "https://github.com/Hubert-hwk/dsh-loop-doctor/blob/75ba87914f28e0be0a4777ae8d258c7035a13782/packages/loop-doctor/tool-diagnose/README.zh.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Hubert-hwk/dsh-loop-doctor",
+    "commit": "75ba87914f28e0be0a4777ae8d258c7035a13782",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "rootManifest": {
+    "name": "dsh-loop-doctor",
+    "version": "0.1.0-rc.6",
+    "dsh": null,
+    "engines": null
+  },
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-10T05:56:58.428Z"
+}

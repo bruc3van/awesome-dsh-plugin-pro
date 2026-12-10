@@ -1,0 +1,58 @@
+{
+  "full_name": "hqa-shu/dsh-review-mode",
+  "originalPosition": 174,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 174,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-10T05:57:26.591Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "79177b6eb7bdd313a8313c1ef93a887927433c9e19795c1c0c1fa9229940356d",
+      "url": "https://github.com/hqa-shu/dsh-review-mode/blob/36e0742e13a98c30a34483a1db08b021043f2133/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.zh-CN.md",
+      "sha256": "c71c4b66429c0b3055a04d19d0eeedc5e49b291561ffcbd7c178f0f629d1434f",
+      "url": "https://github.com/hqa-shu/dsh-review-mode/blob/36e0742e13a98c30a34483a1db08b021043f2133/README.zh-CN.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@local/dsh-review-mode",
+      "version": "2.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/hqa-shu/dsh-review-mode",
+        "commit": "36e0742e13a98c30a34483a1db08b021043f2133"
+      },
+      "manifestSha256": "aab66114e56138bbabde167d6efd479fa78cc8a30f64f6767ed91ba54b0fb24f",
+      "manifestUrl": "https://github.com/hqa-shu/dsh-review-mode/blob/36e0742e13a98c30a34483a1db08b021043f2133/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/hqa-shu/dsh-review-mode",
+    "commit": "36e0742e13a98c30a34483a1db08b021043f2133",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-10T05:57:28.496Z"
+}

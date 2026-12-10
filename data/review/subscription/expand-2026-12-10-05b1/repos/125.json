@@ -1,0 +1,51 @@
+{
+  "full_name": "Yves11923331/dsh-go-march7th",
+  "originalPosition": 125,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 125,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-10T05:57:11.876Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "077b2028414a54b91290cf36820ab574354d6bf9e16e43b5bddaf64b9d528c31",
+      "url": "https://github.com/Yves11923331/dsh-go-march7th/blob/6d0cd45a3f09735944b04cfcf7fcbbf35c26d6fa/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-go-march7th",
+      "version": "0.5.1",
+      "path": "插件/dsh-go-march7th",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Yves11923331/dsh-go-march7th",
+        "commit": "6d0cd45a3f09735944b04cfcf7fcbbf35c26d6fa",
+        "path": "插件/dsh-go-march7th"
+      },
+      "manifestSha256": "b8a8e8c0258cd2452290a22bc29828ba463762613dc411db9ab8cce4a7a9de32",
+      "manifestUrl": "https://github.com/Yves11923331/dsh-go-march7th/blob/6d0cd45a3f09735944b04cfcf7fcbbf35c26d6fa/插件/dsh-go-march7th/package.json",
+      "status": "invalid_manifest",
+      "reason": "$.plugins[0].versions[0].source.path must be a relative directory of letters, digits, and ._@+- segments without . or .."
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Yves11923331/dsh-go-march7th",
+    "commit": "6d0cd45a3f09735944b04cfcf7fcbbf35c26d6fa",
+    "releaseTags": 8,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-10T05:57:13.465Z"
+}

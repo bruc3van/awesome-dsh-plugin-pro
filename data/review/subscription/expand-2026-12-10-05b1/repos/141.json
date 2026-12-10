@@ -1,0 +1,187 @@
+{
+  "full_name": "chengyuchen1037/SuperMax",
+  "originalPosition": 141,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 141,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-10T05:57:16.178Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "fb147a132f3fc1e36f40e0e376a366b96bbffb00f48d85ea9cf36881c3c4bab7",
+      "url": "https://github.com/chengyuchen1037/SuperMax/blob/95f0885e95f26039291560adbf4b0249c27e80d0/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "dsh-supermax",
+          "command": "dsh plugin --profile web add dsh-supermax",
+          "profile": "web"
+        }
+      ]
+    },
+    {
+      "path": "README.en.md",
+      "sha256": "9a252a44ef9ffbb68b222927106a411811a920dd0caca8dcc9169cdb2af2ef0f",
+      "url": "https://github.com/chengyuchen1037/SuperMax/blob/95f0885e95f26039291560adbf4b0249c27e80d0/README.en.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "dsh-supermax",
+          "command": "dsh plugin --profile web add dsh-supermax",
+          "profile": "web"
+        }
+      ]
+    },
+    {
+      "path": "bench/README.md",
+      "sha256": "28b8c5f0e2d43185f6ca445f6d63a258605026fe415e46b5381eca2848694111",
+      "url": "https://github.com/chengyuchen1037/SuperMax/blob/95f0885e95f26039291560adbf4b0249c27e80d0/bench/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-supermax",
+      "version": "0.2.1",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/chengyuchen1037/SuperMax",
+        "commit": "95f0885e95f26039291560adbf4b0249c27e80d0"
+      },
+      "manifestSha256": "14956eb75ccb2e6a2a7d19c230a1479319c9492805b39f8f12d6294459df4df8",
+      "manifestUrl": "https://github.com/chengyuchen1037/SuperMax/blob/95f0885e95f26039291560adbf4b0249c27e80d0/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.2-rc.5 <0.3.0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-supermax",
+        "versions": [
+          {
+            "version": "0.2.1",
+            "publishTimestamp": 1796832785,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/chengyuchen1037/SuperMax",
+              "commit": "95f0885e95f26039291560adbf4b0249c27e80d0"
+            },
+            "engines": {
+              "dsh": ">=0.2.2-rc.5 <0.3.0"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "target": "dsh-supermax",
+      "origin": "npm",
+      "name": "dsh-supermax",
+      "status": "eligible_metadata",
+      "plugin": {
+        "name": "dsh-supermax",
+        "title": {
+          "en": "SuperMax",
+          "zh": "SuperMax"
+        },
+        "description": {
+          "en": "Dual-loop Harness RSI (Recursive Self-Improvement) and multi-round review workflow with 2 / 4 / 8 soft iteration tiers, maximum reasoning effort, monotonic verifier ratchets, snapshot rollback, and clean-context subagent grading.",
+          "zh": "基于双层 Harness RSI（递归自我改进）的多轮审阅交付插件：支持 2 / 4 / 8 软迭代档位、最高思考深度、单调校验棘轮、防回退快照与独立子智能体评审。"
+        },
+        "author": "chengyuchen1037",
+        "homepage": "https://github.com/chengyuchen1037/SuperMax#readme",
+        "repository": {
+          "url": "https://github.com/chengyuchen1037/SuperMax"
+        },
+        "metadata": {
+          "keywords": [
+            "deepseek",
+            "deepseek-harness",
+            "dsh",
+            "dsh-plugin",
+            "supermax",
+            "rsi",
+            "recursive-self-improvement",
+            "harness-rsi",
+            "agent-harness",
+            "self-evolving-agents",
+            "self-improvement",
+            "ai-agent",
+            "multi-agent",
+            "agent-orchestration",
+            "subagent-review",
+            "iterative-refinement",
+            "self-correction",
+            "test-time-compute",
+            "reasoning-effort",
+            "acceptance-testing",
+            "llm-evaluation",
+            "typescript"
+          ]
+        },
+        "icon": "data:image/webp;base64,UklGRvYDAABXRUJQVlA4WAoAAAAQAAAARwAARwAAQUxQSPcAAAARgBxJkmpn9n8D/nNC7BKbwczGsHRiOfHw9mFJPswe6MGs+BIREwBf24WL94J3tHg/n29uX6DpNPKtZta0IaiW67FLNCTxsV8jyQ3ZLAliqSFcspB7Q/o2YBVp4YpPGeIfzLVpyO+6JvS4Yx7p4Zx1aCJ4bj3F4M3KY1BZwxhMLB4D9eWQXw7x74X/jIgYCIv/exFfjnEMhlYVg8J6jcGjdRaDQ2se6eGUBZzeGJzb9NZdoKhJ8K4gLVz0wT2tawhkGaWShUCS08kGEM6ukAY+MKi9qinoZWh0V2C3kG9D43MX7xUXXtmgCOTV+9kMtMy8vWaZFyIOAFZQOCDYAgAAkBEAnQEqSABIAD6VRJ1LJaOioaZ2amiwEoloALZIZ8ol2+3N55zozOpE3kjyMyaEAZUDzcTWtGR2nU/YgbDVJMfnaXzbjMKv/kHDVwn8AB5cnJ7sHOK7xoE45gMy1gyJmU1P0LazHzndwEkDg53t8RTT3t+GSI8iA25pg0SU0GmJzQdIKNUn2LrBaxLX+A9sIAuCjMAA7UGRR/RtljM1wwW54ktW1SEJA2XoJgPyggQn/JH0ivFpdT/8lU8HiaZiuGkMma+pviDLyDoV9DaiG+iyLVbE5lDcqDoYz8iSURhFmo2Ig7y9lRdkqGuUsdVE4aDTxq8gq4VNrx65pl2DRVJZAWxBvTzXXxgGtHVoXUQpuuxfwoznikk0QOGZhIA2aP5WjByaudi97REbZyPmFyRlsS0FqtYFsxYGxoxXhPa07QzplFUsKjoke/SVo9QZzEc71TbOxIeF9kRnuquMZGVrmkElgR6SqNl+sRJVzD4rSwoxSqYYqIKj7420Bbj3WtLYyMjw1l3OQv+amaXji4hARkAIfn1TCdTpam0ES1PwPIRKj+O9ivYV4fr0/c5vLj4Kq6ySpbB736wxLVI65UFy1EB1c8ptCrLS9eUus8FS3wI5T+oWZkLkOP3Xx3GbFjah3uY1bkMmZaZ3S0FnG8+wS9QLFwTdvEw5YOG75PcahuEHawP1jNSK4JmbalyHSKkKvxBrVaU+dynKmr1pAMtqfg4S0dLwiGln+kgtnkT+4kJsZHDldkxULrsUXka5RLNmel0fHgamAu9JiXak/zRIyR/DiBTAQxABfnNzz+vEpY2wPKt63hcEbJK01ag/1zh74ZFe4+A8qbdp+jBlbiBntrXIVKOmLQiWAKxfHeftobVRx+vuEdfguHEj5k8cThR8Rr/DPqKawOe3M/gdpKtfhrv0DH+yP9AGfpbk9lvfbsKXeTW7FGhJgff8dOrabMX8ELI7AAA=",
+        "versions": [
+          {
+            "version": "0.2.1",
+            "publishTimestamp": 1796659834,
+            "source": {
+              "type": "npm"
+            },
+            "engines": {
+              "dsh": ">=0.2.2-rc.5 <0.3.0"
+            }
+          }
+        ]
+      },
+      "registrySha256": "47290452d70050a07b8b1d8f350475c2511d2d6c07db24b45435a28a2bffbee2",
+      "evidence": [
+        {
+          "name": "dsh-supermax",
+          "version": "0.2.1",
+          "tarball": "https://registry.npmjs.org/dsh-supermax/-/dsh-supermax-0.2.1.tgz",
+          "integrity": "sha512-UbD6g7aeClXAxlQ6C5MBF7iNYdqRjwf9NLjo6KLOXuNSpa9QXp/ZstZ+AUojldaBRJ15Uz/3rpzR89X4KXz5og=="
+        }
+      ],
+      "diagnostics": [
+        {
+          "name": "dsh-supermax",
+          "code": "icon_optimized",
+          "status": "info",
+          "reason": "内嵌 SVG 图标精简或转为不超过 72px 的 WebP",
+          "inputSha256": "001c524feee11316989c4af79df05291b6ba242c6ae32fa48cf0b00a2724eb07",
+          "outputSha256": "aaa2529b82b23e9cf97b6c0af1ef0087b48633887affb824890938262f77a158",
+          "inputBytes": 4107,
+          "outputBytes": 1022
+        }
+      ],
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "dsh-supermax",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/chengyuchen1037/SuperMax",
+    "commit": "95f0885e95f26039291560adbf4b0249c27e80d0",
+    "releaseTags": 4,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-10T05:57:18.393Z"
+}

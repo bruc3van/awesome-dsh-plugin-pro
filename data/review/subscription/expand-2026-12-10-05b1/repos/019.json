@@ -1,0 +1,40 @@
+{
+  "full_name": "dustinliang666-blip/lava-mcp",
+  "originalPosition": 19,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 19,
+  "batch": 1,
+  "stargazers_count": 100,
+  "startedAt": "2026-12-10T05:56:31.806Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "a9052d037d57465b1d48c278e77f22ec04d7df3d557118a0a003eedbc7ed306a",
+      "url": "https://github.com/dustinliang666-blip/lava-mcp/blob/efcd89cc11e20fc5b83a330dd899761450d4856f/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/dustinliang666-blip/lava-mcp",
+    "commit": "efcd89cc11e20fc5b83a330dd899761450d4856f",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "rootManifest": {
+    "name": null,
+    "version": null,
+    "dsh": null,
+    "engines": null
+  },
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-10T05:56:33.051Z"
+}

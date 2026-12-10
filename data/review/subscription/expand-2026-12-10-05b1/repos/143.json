@@ -1,0 +1,245 @@
+{
+  "full_name": "cnkang/qdrant-memory-mcp",
+  "originalPosition": 143,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 143,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-10T05:57:16.617Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "6890735ff245528f3c8f541641afd79f08549de208815677720689bf7267c238",
+      "url": "https://github.com/cnkang/qdrant-memory-mcp/blob/736aaf47682c93d50aa7d26a67f9beb4d83fdf3f/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.zh-CN.md",
+      "sha256": "dee640043638396db79a82c36d48649a1c00445e05ae3e068a1632aaeb2f6950",
+      "url": "https://github.com/cnkang/qdrant-memory-mcp/blob/736aaf47682c93d50aa7d26a67f9beb4d83fdf3f/README.zh-CN.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "integrations/shared/README.md",
+      "sha256": "df01abd230e272a62607f5d41d21263c64c2852edd0f66a24bafd5645bbc01a4",
+      "url": "https://github.com/cnkang/qdrant-memory-mcp/blob/736aaf47682c93d50aa7d26a67f9beb4d83fdf3f/integrations/shared/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "integrations/workbuddy/README.md",
+      "sha256": "cb890fa7624b829f84663004ab9290831585583dbb927a19d9c74652b825c25d",
+      "url": "https://github.com/cnkang/qdrant-memory-mcp/blob/736aaf47682c93d50aa7d26a67f9beb4d83fdf3f/integrations/workbuddy/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "integrations/dsh/bundle/README.md",
+      "sha256": "991061960e83ac9a23b62b3b3b82b4907c7e5d1d4206e065b2fb5cd8390bee9a",
+      "url": "https://github.com/cnkang/qdrant-memory-mcp/blob/736aaf47682c93d50aa7d26a67f9beb4d83fdf3f/integrations/dsh/bundle/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "@cnkang/qdrant-memory-dsh-bundle@0.1.6",
+          "command": "dsh plugin --profile <name> add @cnkang/qdrant-memory-dsh-bundle@0.1.6",
+          "profile": "default"
+        },
+        {
+          "install": "@cnkang/qdrant-memory-dsh-bundle@0.2.0-rc.6",
+          "command": "dsh plugin --profile <name> add @cnkang/qdrant-memory-dsh-bundle@0.2.0-rc.6",
+          "profile": "default"
+        }
+      ]
+    },
+    {
+      "path": "plugins/qdrant-memory/README.md",
+      "sha256": "5cb38757378d8d3a953cbf14431106b9e8a61de28f31ee3744582d20a9380573",
+      "url": "https://github.com/cnkang/qdrant-memory-mcp/blob/736aaf47682c93d50aa7d26a67f9beb4d83fdf3f/plugins/qdrant-memory/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "integrations/managed/README.md",
+      "sha256": "7fc9f470e37f3ebfc3a7aabfef5e59245cb8973647c83969f4e6f9efb446bd38",
+      "url": "https://github.com/cnkang/qdrant-memory-mcp/blob/736aaf47682c93d50aa7d26a67f9beb4d83fdf3f/integrations/managed/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "plugins/qdrant-memory/README.zh-CN.md",
+      "sha256": "5104251913784bfc6382ab20eea2cf71f31f16e1a6ed0ae6d03e1c0432784b67",
+      "url": "https://github.com/cnkang/qdrant-memory-mcp/blob/736aaf47682c93d50aa7d26a67f9beb4d83fdf3f/plugins/qdrant-memory/README.zh-CN.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@cnkang/qdrant-memory-dsh-bundle",
+      "version": "0.2.0-rc.6",
+      "path": "integrations/dsh/bundle",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/cnkang/qdrant-memory-mcp",
+        "commit": "736aaf47682c93d50aa7d26a67f9beb4d83fdf3f",
+        "path": "integrations/dsh/bundle"
+      },
+      "manifestSha256": "075ebb5c5eefd77dae2bb77471881c830e3bf5dce87818fc8f13020bcdb6e7ca",
+      "manifestUrl": "https://github.com/cnkang/qdrant-memory-mcp/blob/736aaf47682c93d50aa7d26a67f9beb4d83fdf3f/integrations/dsh/bundle/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": "0.2.2-rc.1",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "@cnkang/qdrant-memory-dsh-bundle",
+        "versions": [
+          {
+            "version": "0.2.0-rc.6",
+            "publishTimestamp": 1796833384,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/cnkang/qdrant-memory-mcp",
+              "commit": "736aaf47682c93d50aa7d26a67f9beb4d83fdf3f",
+              "path": "integrations/dsh/bundle"
+            },
+            "engines": {
+              "dsh": "0.2.2-rc.1"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "@cnkang/qdrant-memory-dsh-native",
+      "version": "0.1.0",
+      "path": "integrations/dsh/native",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/cnkang/qdrant-memory-mcp",
+        "commit": "736aaf47682c93d50aa7d26a67f9beb4d83fdf3f",
+        "path": "integrations/dsh/native"
+      },
+      "manifestSha256": "041002a9c69e01a60378e0aa1e4e8372ad2f69fdbcc925b8bedad895f2a12057",
+      "manifestUrl": "https://github.com/cnkang/qdrant-memory-mcp/blob/736aaf47682c93d50aa7d26a67f9beb4d83fdf3f/integrations/dsh/native/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    },
+    {
+      "target": "@cnkang/qdrant-memory-dsh-bundle@0.1.6",
+      "origin": "npm",
+      "name": "@cnkang/qdrant-memory-dsh-bundle",
+      "status": "eligible_metadata",
+      "plugin": {
+        "name": "@cnkang/qdrant-memory-dsh-bundle",
+        "title": "@cnkang/qdrant-memory-dsh-bundle",
+        "description": "DSH configuration bundle: connect a prepared Qdrant Memory profile through the official MCP client",
+        "homepage": "https://github.com/cnkang/qdrant-memory-mcp/tree/main/integrations/dsh",
+        "repository": {
+          "url": "https://github.com/cnkang/qdrant-memory-mcp",
+          "directory": "integrations/dsh/bundle"
+        },
+        "versions": [
+          {
+            "version": "0.1.6",
+            "publishTimestamp": 1793874547,
+            "source": {
+              "type": "npm"
+            },
+            "engines": {
+              "dsh": ">=0.2.0-rc.2 <0.3.0 || >=0.2.1-rc.2 <0.3.0"
+            }
+          }
+        ]
+      },
+      "registrySha256": "a1f62baaaea5a25d9183593fb823974a56b9aa27fd2c6b951656493ba7eea77d",
+      "evidence": [
+        {
+          "name": "@cnkang/qdrant-memory-dsh-bundle",
+          "version": "0.1.6",
+          "tarball": "https://registry.npmjs.org/@cnkang/qdrant-memory-dsh-bundle/-/qdrant-memory-dsh-bundle-0.1.6.tgz",
+          "integrity": "sha512-q9Z6UKur5zjLkpEf4jr4sg52Am6osrPocIMOFh2LQGZeZLpSXi4FpVuZBAp0ldFKeSX7nboo1cSAIQ5GE+O5sg=="
+        }
+      ],
+      "diagnostics": [],
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true
+    },
+    {
+      "target": "@cnkang/qdrant-memory-dsh-bundle@0.2.0-rc.6",
+      "origin": "npm",
+      "name": "@cnkang/qdrant-memory-dsh-bundle",
+      "status": "eligible_metadata",
+      "plugin": {
+        "name": "@cnkang/qdrant-memory-dsh-bundle",
+        "title": "@cnkang/qdrant-memory-dsh-bundle",
+        "description": "DSH Qdrant Memory: legacy MCP tools and opt-in unified Owner lifecycle",
+        "homepage": "https://github.com/cnkang/qdrant-memory-mcp/tree/main/integrations/dsh",
+        "repository": {
+          "url": "https://github.com/cnkang/qdrant-memory-mcp",
+          "directory": "integrations/dsh/bundle"
+        },
+        "versions": [
+          {
+            "version": "0.2.0-rc.6",
+            "publishTimestamp": 1795432953,
+            "source": {
+              "type": "npm"
+            },
+            "engines": {
+              "dsh": "0.2.2-rc.1"
+            }
+          }
+        ]
+      },
+      "registrySha256": "a1f62baaaea5a25d9183593fb823974a56b9aa27fd2c6b951656493ba7eea77d",
+      "evidence": [
+        {
+          "name": "@cnkang/qdrant-memory-dsh-bundle",
+          "version": "0.2.0-rc.6",
+          "tarball": "https://registry.npmjs.org/@cnkang/qdrant-memory-dsh-bundle/-/qdrant-memory-dsh-bundle-0.2.0-rc.6.tgz",
+          "integrity": "sha512-XZ3VprgQFCHGgXpFlrb0M6yEpdMP2ZHvUY79NZQhnwmIq7v7a4H9YY+xy8Bo2gNubA9KQ+TPLzFYgefWx/Mofg=="
+        }
+      ],
+      "diagnostics": [],
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "@cnkang/qdrant-memory-dsh-bundle@0.1.6",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    },
+    {
+      "code": "documented_target_not_mapped",
+      "target": "@cnkang/qdrant-memory-dsh-bundle@0.2.0-rc.6",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/cnkang/qdrant-memory-mcp",
+    "commit": "736aaf47682c93d50aa7d26a67f9beb4d83fdf3f",
+    "releaseTags": 32,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-10T05:57:22.439Z"
+}

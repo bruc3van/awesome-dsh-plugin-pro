@@ -1,0 +1,156 @@
+{
+  "full_name": "Lh1314-China/dsh-yebian",
+  "originalPosition": 75,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 75,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-10T05:56:55.891Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "16c638b679a05ce29a681747b1c5c4e63a77c42afd3f88ef06e3876b8a4899d9",
+      "url": "https://github.com/Lh1314-China/dsh-yebian/blob/02a7c1a612cf76c6f6a8e502e9e989fb901cea97/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "dsh-yebian",
+          "command": "dsh plugin add dsh-yebian",
+          "profile": "default"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-yebian",
+      "version": "0.2.9",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Lh1314-China/dsh-yebian",
+        "commit": "02a7c1a612cf76c6f6a8e502e9e989fb901cea97"
+      },
+      "manifestSha256": "6e05c5cc06e60774c317c87c2460e45b1882b34efcc523a8ca249f71f92b77be",
+      "manifestUrl": "https://github.com/Lh1314-China/dsh-yebian/blob/02a7c1a612cf76c6f6a8e502e9e989fb901cea97/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-yebian",
+        "versions": [
+          {
+            "version": "0.2.9",
+            "publishTimestamp": 1796808504,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Lh1314-China/dsh-yebian",
+              "commit": "02a7c1a612cf76c6f6a8e502e9e989fb901cea97"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "target": "dsh-yebian",
+      "origin": "npm",
+      "name": "dsh-yebian",
+      "status": "eligible_metadata",
+      "plugin": {
+        "name": "dsh-yebian",
+        "title": {
+          "en": "Night Letter",
+          "zh": "夜笺"
+        },
+        "description": {
+          "en": "A dialogue-fiction studio: room one is a one-on-one intimate chat, room two is a scene with 2 or more characters (no upper limit) that plays itself with narration. Characters, sessions, memory, sticker galleries, wallpapers, music, endpoint, and templates are owned by the plugin; its data stays inside the plugin directory and never touches DSH sessions or memory.",
+          "zh": "对话小说工作室：房间一是一对一暧昧对谈，房间二是 2 个以上角色（不设上限）带旁白的自行互动。人设、会话、记忆、表情图库、背景、音乐、接口与模板全部由插件自己管理，数据保存在插件目录内，不读写 DSH 会话与记忆。"
+        },
+        "homepage": "https://github.com/Lh1314-China/dsh-yebian#readme",
+        "repository": {
+          "url": "https://github.com/Lh1314-China/dsh-yebian"
+        },
+        "metadata": {
+          "keywords": [
+            "dsh",
+            "dsh-plugin",
+            "deepseek-harness",
+            "cordis-plugin",
+            "roleplay",
+            "dialogue",
+            "fiction",
+            "writing",
+            "chat-novel",
+            "sidebar",
+            "interactive-fiction",
+            "character-chat",
+            "ai-roleplay",
+            "story-generator",
+            "local-first",
+            "romance",
+            "visual-novel",
+            "dsh-yebian",
+            "暧昧",
+            "对话小说"
+          ]
+        },
+        "icon": "data:image/webp;base64,UklGRmwCAABXRUJQVlA4WAoAAAAQAAAAIwAAIwAAQUxQSGoAAAARcBvZttoc0VcvVCqZi6EmvlQIhU9jhvdCRxExAQDlqpuvP527tuBlul+uirJ1QHq5Kp8dHK7qG8pFT/LV1WDdW/CThfH6dz5aGHoLvrVQFaInGVu9FbiT1jEB3EY0ZJXwMq/99JvJVxkAVlA4INwBAADwCQCdASokACQAPpU+mUiloyKhKqwAsBKJaACdMvHEt/m8/HS23w0DDQxhv02wL4Rb2j47LdYc44duaWwmxgG6GnnVV3QN+FzRL8upEmeMXepoQcCNM5j4AP0dpaA5C2319lzJPm9pguO3O+FRfkEM3lQv+5zrpPdoBIdtOkQ3oVDQPoLiU0+sMxa3Td+n7GLKEG4T/Lvova2h47jvMkShRkE6X6HtjIdOqKoCct0iw45I+lE0sBA037Lk6fKX/CHkh0cI3a0U6OMc+KZVM6T1RaXDDJQvOPk/tndi9hgn/iydcppoF4kxSiP9jordvQwT5W9vt3Eu6E3XGOsnkdOcyRXDBc0rZmofTVvivFNzee83+HAi74ZcBw6x/ohlFgcdlSSX79bgtDr9yOboKEtUFAGWfhsgb/RO+lkeLV+JzV2OheQWf6JrFXqjNnvLnmC/oV2CCo0oBJ0oYSQ3HFenzp/cvRsX+Xqt225hQSdNKHACdjjXKy3MfwHygKtF/Nr4wO30tNFxwisrIvb97Tm9xeEWbytf6lB1olQ6myxLM7vUwq/WXfD8hoi+xsjimfS+73SxCxvGfy7WFUqK1X3v8uHWrJTlGzTlSA2aQ7hu1tVeAKEuBeWCUAAAAA==",
+        "versions": [
+          {
+            "version": "0.2.9",
+            "publishTimestamp": 1796808872,
+            "source": {
+              "type": "npm"
+            }
+          }
+        ]
+      },
+      "registrySha256": "ec4f563a1e57d54d71833f7bdc3f20d1ce71b5faf4bd0e9ad4a28dd4e87bb272",
+      "evidence": [
+        {
+          "name": "dsh-yebian",
+          "version": "0.2.9",
+          "tarball": "https://registry.npmjs.org/dsh-yebian/-/dsh-yebian-0.2.9.tgz",
+          "integrity": "sha512-VoL1rAIzoZl2ZCCd2WMY5jzJOmkwbHJNcii3evb2GixZkR2Tp0ab/PUbtjkq2GklumSBfAWc1NXDg3RZK7mBng=="
+        }
+      ],
+      "diagnostics": [
+        {
+          "name": "dsh-yebian",
+          "code": "icon_optimized",
+          "status": "info",
+          "reason": "内嵌 SVG 图标精简或转为不超过 72px 的 WebP",
+          "inputSha256": "1f31035d7c8e3c3685fc596e9cfe48e8afa5b88335fb4d27a61abbb9aea8210a",
+          "outputSha256": "8f02eae3293aaa7eabc934c9f043c45bd1d2a21eea58db05eb67e0b312be65be",
+          "inputBytes": 26684,
+          "outputBytes": 628
+        }
+      ],
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "dsh-yebian",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Lh1314-China/dsh-yebian",
+    "commit": "02a7c1a612cf76c6f6a8e502e9e989fb901cea97",
+    "releaseTags": 10,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-10T05:56:58.112Z"
+}

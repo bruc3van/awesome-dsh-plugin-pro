@@ -1,0 +1,69 @@
+{
+  "full_name": "FeiYangXianDi/dsh-memory-fold",
+  "originalPosition": 59,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 59,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-10T05:56:50.750Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "41e5d11a4c1d2a042fd94156f35da38fe6a6900fb741388ebd6801558cb2d535",
+      "url": "https://github.com/FeiYangXianDi/dsh-memory-fold/blob/78d576f5d5246c05ab827e7779ea016a0197db0d/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-memory-fold",
+      "version": "2.2.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/FeiYangXianDi/dsh-memory-fold",
+        "commit": "78d576f5d5246c05ab827e7779ea016a0197db0d"
+      },
+      "manifestSha256": "f07448f6ba5b5b47f505f3acf59f7dc11adc1ba3aa60ca1cbd1de39686c3077a",
+      "manifestUrl": "https://github.com/FeiYangXianDi/dsh-memory-fold/blob/78d576f5d5246c05ab827e7779ea016a0197db0d/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.1",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-memory-fold",
+        "versions": [
+          {
+            "version": "2.2.0",
+            "publishTimestamp": 1796051861,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/FeiYangXianDi/dsh-memory-fold",
+              "commit": "78d576f5d5246c05ab827e7779ea016a0197db0d"
+            },
+            "engines": {
+              "dsh": ">=0.2.1"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/FeiYangXianDi/dsh-memory-fold",
+    "commit": "78d576f5d5246c05ab827e7779ea016a0197db0d",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-10T05:56:52.271Z"
+}

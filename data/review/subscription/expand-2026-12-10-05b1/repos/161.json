@@ -1,0 +1,92 @@
+{
+  "full_name": "geluoruixilan444-jpg/dsh-skilldex",
+  "originalPosition": 161,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 161,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-10T05:57:22.817Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "8120fbedd3af0e6019dcdb34acab8a010d259529cf1355147031c051d6362158",
+      "url": "https://github.com/geluoruixilan444-jpg/dsh-skilldex/blob/6cbb0750cf422383f5b79f8f4a361d45d3facb98/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "https://github.com/geluoruixilan444-jpg/dsh-skilldex",
+          "command": "dsh plugin --profile desktop add github:geluoruixilan444-jpg/dsh-skilldex",
+          "profile": "desktop"
+        }
+      ]
+    },
+    {
+      "path": "README.en.md",
+      "sha256": "b85ce3e0435b25a98d23afa297a05a31a8c197360f67c5c9964fd091621cd08b",
+      "url": "https://github.com/geluoruixilan444-jpg/dsh-skilldex/blob/6cbb0750cf422383f5b79f8f4a361d45d3facb98/README.en.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "https://github.com/geluoruixilan444-jpg/dsh-skilldex",
+          "command": "dsh plugin --profile desktop add github:geluoruixilan444-jpg/dsh-skilldex",
+          "profile": "desktop"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-skilldex",
+      "version": "0.2.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/geluoruixilan444-jpg/dsh-skilldex",
+        "commit": "6cbb0750cf422383f5b79f8f4a361d45d3facb98"
+      },
+      "manifestSha256": "ad9ea13a31d24161047953b2f1a6644b50c4686d90b8ffc94abf759eb836331e",
+      "manifestUrl": "https://github.com/geluoruixilan444-jpg/dsh-skilldex/blob/6cbb0750cf422383f5b79f8f4a361d45d3facb98/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-skilldex",
+        "versions": [
+          {
+            "version": "0.2.0",
+            "publishTimestamp": 1796648736,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/geluoruixilan444-jpg/dsh-skilldex",
+              "commit": "6cbb0750cf422383f5b79f8f4a361d45d3facb98"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "https://github.com/geluoruixilan444-jpg/dsh-skilldex",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/geluoruixilan444-jpg/dsh-skilldex",
+    "commit": "6cbb0750cf422383f5b79f8f4a361d45d3facb98",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-10T05:57:24.777Z"
+}

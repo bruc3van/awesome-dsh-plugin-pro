@@ -1,0 +1,66 @@
+{
+  "full_name": "joeseesun/dsh-game-ai-fushengji",
+  "originalPosition": 185,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 185,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-10T05:57:31.120Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "b37cdb2c37dd696a67e4228d3c4ec26843de630d8469c03d45748f81a5f5ef37",
+      "url": "https://github.com/joeseesun/dsh-game-ai-fushengji/blob/56c367b5771e34d901ea2a703b204476f48a332e/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-game-ai-fushengji",
+      "version": "0.11.1",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/joeseesun/dsh-game-ai-fushengji",
+        "commit": "56c367b5771e34d901ea2a703b204476f48a332e"
+      },
+      "manifestSha256": "328ce2cbe58eb89d88d31948bb7feec7905805747d952f85ee7a20b31eb0718b",
+      "manifestUrl": "https://github.com/joeseesun/dsh-game-ai-fushengji/blob/56c367b5771e34d901ea2a703b204476f48a332e/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-game-ai-fushengji",
+        "versions": [
+          {
+            "version": "0.11.1",
+            "publishTimestamp": 1794584245,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/joeseesun/dsh-game-ai-fushengji",
+              "commit": "56c367b5771e34d901ea2a703b204476f48a332e"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/joeseesun/dsh-game-ai-fushengji",
+    "commit": "56c367b5771e34d901ea2a703b204476f48a332e",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-10T05:57:32.763Z"
+}

@@ -1,0 +1,66 @@
+{
+  "full_name": "N006Unnamed/dsh-xhs",
+  "originalPosition": 88,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 88,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-10T05:57:00.668Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "3d702c0aff5b5e08ea42f7515a83f0eadd188227b55a74fd244e2560112766db",
+      "url": "https://github.com/N006Unnamed/dsh-xhs/blob/3aeaf60bdcd92839d5732e2c7c88701d7b928a38/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-xhs",
+      "version": "0.1.1",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/N006Unnamed/dsh-xhs",
+        "commit": "3aeaf60bdcd92839d5732e2c7c88701d7b928a38"
+      },
+      "manifestSha256": "7c966c6027f5b87cc9524bc1a6beb573367c059707cdae66c486ffb20081580c",
+      "manifestUrl": "https://github.com/N006Unnamed/dsh-xhs/blob/3aeaf60bdcd92839d5732e2c7c88701d7b928a38/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-xhs",
+        "versions": [
+          {
+            "version": "0.1.1",
+            "publishTimestamp": 1795402714,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/N006Unnamed/dsh-xhs",
+              "commit": "3aeaf60bdcd92839d5732e2c7c88701d7b928a38"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/N006Unnamed/dsh-xhs",
+    "commit": "3aeaf60bdcd92839d5732e2c7c88701d7b928a38",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-10T05:57:02.290Z"
+}

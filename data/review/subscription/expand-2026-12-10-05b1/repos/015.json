@@ -1,0 +1,79 @@
+{
+  "full_name": "MiaoQichuan/new-litigation-visualization",
+  "originalPosition": 15,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 15,
+  "batch": 1,
+  "stargazers_count": 189,
+  "startedAt": "2026-12-10T05:56:29.803Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "928bfe917dbf0af90237d3fdad60dfa152e50b5d6b481ce5aef49fb11e62d52e",
+      "url": "https://github.com/MiaoQichuan/new-litigation-visualization/blob/23c06cff0d57eac685976d52cfeb8e418e1634fc/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "plugins/mqc-nlv-dsh/README.md",
+      "sha256": "88ff82ff47a8f3b5abe3571d55e4e7daad55f79314a15b50d011e373b0f17846",
+      "url": "https://github.com/MiaoQichuan/new-litigation-visualization/blob/23c06cff0d57eac685976d52cfeb8e418e1634fc/plugins/mqc-nlv-dsh/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "mqc-nlv-dsh",
+      "version": "3.1.0",
+      "path": "plugins/mqc-nlv-dsh",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/MiaoQichuan/new-litigation-visualization",
+        "commit": "23c06cff0d57eac685976d52cfeb8e418e1634fc",
+        "path": "plugins/mqc-nlv-dsh"
+      },
+      "manifestSha256": "712c670ec9b15dc8e2200045fd43eaf14efa2bf9b655b09100cab5a6dac6719c",
+      "manifestUrl": "https://github.com/MiaoQichuan/new-litigation-visualization/blob/23c06cff0d57eac685976d52cfeb8e418e1634fc/plugins/mqc-nlv-dsh/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.0-rc.2",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "mqc-nlv-dsh",
+        "versions": [
+          {
+            "version": "3.1.0",
+            "publishTimestamp": 1796640288,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/MiaoQichuan/new-litigation-visualization",
+              "commit": "23c06cff0d57eac685976d52cfeb8e418e1634fc",
+              "path": "plugins/mqc-nlv-dsh"
+            },
+            "engines": {
+              "dsh": ">=0.2.0-rc.2"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/MiaoQichuan/new-litigation-visualization",
+    "commit": "23c06cff0d57eac685976d52cfeb8e418e1634fc",
+    "releaseTags": 12,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-10T05:56:31.805Z"
+}

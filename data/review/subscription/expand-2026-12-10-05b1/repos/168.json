@@ -1,0 +1,84 @@
+{
+  "full_name": "hamster4477/western-frost-eastern-drift",
+  "originalPosition": 168,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 168,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-10T05:57:24.778Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "b513308986e89a3ab27b5c3e4c86f3e681c0f022ae5e5a1b7f99ce5a9616966d",
+      "url": "https://github.com/hamster4477/western-frost-eastern-drift/blob/25aa025471c115b77eb93ed24943ffc44af07e28/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "https://github.com/hamster4477/western-frost-eastern-drift/releases/download/v0.2.0/dsh-frost-snow-0.2.0.tgz",
+          "command": "dsh plugin --profile desktop add https://github.com/hamster4477/western-frost-eastern-drift/releases/download/v0.2.0/dsh-frost-snow-0.2.0.tgz",
+          "profile": "desktop"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-frost-snow",
+      "version": "0.2.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/hamster4477/western-frost-eastern-drift",
+        "commit": "25aa025471c115b77eb93ed24943ffc44af07e28"
+      },
+      "manifestSha256": "287b3467420681a6864afaa2a12724d4b811100ed28588c1e0c20929a4be04a9",
+      "manifestUrl": "https://github.com/hamster4477/western-frost-eastern-drift/blob/25aa025471c115b77eb93ed24943ffc44af07e28/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-frost-snow",
+        "versions": [
+          {
+            "version": "0.2.0",
+            "publishTimestamp": 1796639308,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/hamster4477/western-frost-eastern-drift",
+              "commit": "25aa025471c115b77eb93ed24943ffc44af07e28"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "target": "https://github.com/hamster4477/western-frost-eastern-drift/releases/download/v0.2.0/dsh-frost-snow-0.2.0.tgz",
+      "status": "unsupported_source",
+      "code": "unsupported_tarball",
+      "reason": "format-1 不支持直接 tarball 来源；需提供 npm 包或可核实的 Git 来源"
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "https://github.com/hamster4477/western-frost-eastern-drift/releases/download/v0.2.0/dsh-frost-snow-0.2.0.tgz",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/hamster4477/western-frost-eastern-drift",
+    "commit": "25aa025471c115b77eb93ed24943ffc44af07e28",
+    "releaseTags": 2,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-10T05:57:26.383Z"
+}

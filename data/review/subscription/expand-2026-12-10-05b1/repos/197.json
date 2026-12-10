@@ -1,0 +1,135 @@
+{
+  "full_name": "masterwsws/dsh-memory-constraint",
+  "originalPosition": 197,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 197,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-10T05:57:35.426Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "2d1b9bf8b0d87ff681f95d5953c20c2238d66bddbc6b3d91348f0887c6837d6b",
+      "url": "https://github.com/masterwsws/dsh-memory-constraint/blob/fca3329228bab4df2c2de2e50fe97d4584485985/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "dsh-memory-constraint",
+          "command": "dsh plugin --profile web add dsh-memory-constraint",
+          "profile": "web"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-memory-constraint",
+      "version": "0.4.1",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/masterwsws/dsh-memory-constraint",
+        "commit": "fca3329228bab4df2c2de2e50fe97d4584485985"
+      },
+      "manifestSha256": "9ba1a00e3949dff74594c3d54b05160526bb3211ec8600c9dc99dc0179a16de8",
+      "manifestUrl": "https://github.com/masterwsws/dsh-memory-constraint/blob/fca3329228bab4df2c2de2e50fe97d4584485985/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.2-rc.5",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-memory-constraint",
+        "versions": [
+          {
+            "version": "0.4.1",
+            "publishTimestamp": 1796776634,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/masterwsws/dsh-memory-constraint",
+              "commit": "fca3329228bab4df2c2de2e50fe97d4584485985"
+            },
+            "engines": {
+              "dsh": ">=0.2.2-rc.5"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "target": "dsh-memory-constraint",
+      "origin": "npm",
+      "name": "dsh-memory-constraint",
+      "status": "eligible_metadata",
+      "plugin": {
+        "name": "dsh-memory-constraint",
+        "title": {
+          "en": "Memory Constraint",
+          "zh": "记忆约束"
+        },
+        "description": {
+          "en": "Edits global and per-workspace AGENTS.md and binds long-term memories to conversations, injected per session from a DSH sidebar panel. ; its HTTP routes have no DSH access check and accept same-origin requests only; it opens the system file manager to reveal files.",
+          "zh": "在 DSH 侧边栏编辑全局与各工作区的 AGENTS.md，并把长期记忆绑定到会话、按会话注入。HTTP 路由无 DSH 鉴权（仅接受同源请求）；定位文件时调用系统文件管理器。"
+        },
+        "author": "masterwsws",
+        "homepage": "https://github.com/masterwsws/dsh-memory-constraint#readme",
+        "repository": {
+          "url": "https://github.com/masterwsws/dsh-memory-constraint"
+        },
+        "metadata": {
+          "keywords": [
+            "dsh",
+            "dsh-plugin",
+            "agents-md",
+            "memory"
+          ]
+        },
+        "versions": [
+          {
+            "version": "0.4.1",
+            "publishTimestamp": 1796720011,
+            "source": {
+              "type": "npm"
+            },
+            "engines": {
+              "dsh": ">=0.2.2-rc.5"
+            }
+          }
+        ]
+      },
+      "registrySha256": "af42e0bfe3d805be27cbc7d4030931804c6eb417a42258a25c87f733aafcd956",
+      "evidence": [
+        {
+          "name": "dsh-memory-constraint",
+          "version": "0.4.1",
+          "tarball": "https://registry.npmjs.org/dsh-memory-constraint/-/dsh-memory-constraint-0.4.1.tgz",
+          "integrity": "sha512-r94Je3mWNt22G3Ai8lehfysdYDE8sSg46yu1lY4Q1Cys9p3CRpCkNIImz51LMZaDkQ5fpOJ7F8MnL8bOtyxEUw=="
+        }
+      ],
+      "diagnostics": [],
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "dsh-memory-constraint",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/masterwsws/dsh-memory-constraint",
+    "commit": "fca3329228bab4df2c2de2e50fe97d4584485985",
+    "releaseTags": 2,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-10T05:57:37.010Z"
+}

@@ -1,0 +1,196 @@
+{
+  "full_name": "42ans/frontend-skill-atlas",
+  "originalPosition": 48,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 48,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-10T05:56:46.782Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "57c3170535482b5498b47dc491032b0d0207b70d1d2cc556abf790b3c29aac0b",
+      "url": "https://github.com/42ans/frontend-skill-atlas/blob/9aedc36b4cc651d5bf8d40a711213759c410da3b/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "dsh-skill-frontend-atlas",
+          "command": "dsh plugin --profile <profile> add dsh-skill-frontend-atlas",
+          "profile": "default"
+        }
+      ]
+    },
+    {
+      "path": "eval/README.md",
+      "sha256": "b07a1eb48f2e5fab1083e834bb82b5a7c3095ac990762251858624161ff04892",
+      "url": "https://github.com/42ans/frontend-skill-atlas/blob/9aedc36b4cc651d5bf8d40a711213759c410da3b/eval/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-skill-frontend-atlas",
+      "version": "0.8.0",
+      "path": "adapters/dsh",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/42ans/frontend-skill-atlas",
+        "commit": "9aedc36b4cc651d5bf8d40a711213759c410da3b",
+        "path": "adapters/dsh"
+      },
+      "manifestSha256": "9360a4316e0e30a13b0fabaeac657a8353ed406c0b1400bcf36c012477ff3562",
+      "manifestUrl": "https://github.com/42ans/frontend-skill-atlas/blob/9aedc36b4cc651d5bf8d40a711213759c410da3b/adapters/dsh/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.2-rc.1 <0.3.0-0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-skill-frontend-atlas",
+        "versions": [
+          {
+            "version": "0.8.0",
+            "publishTimestamp": 1796727451,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/42ans/frontend-skill-atlas",
+              "commit": "9aedc36b4cc651d5bf8d40a711213759c410da3b",
+              "path": "adapters/dsh"
+            },
+            "engines": {
+              "dsh": ">=0.2.2-rc.1 <0.3.0-0"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-skill-frontend-atlas",
+      "version": "0.8.0",
+      "path": "plugin",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/42ans/frontend-skill-atlas",
+        "commit": "9aedc36b4cc651d5bf8d40a711213759c410da3b",
+        "path": "plugin"
+      },
+      "manifestSha256": "9360a4316e0e30a13b0fabaeac657a8353ed406c0b1400bcf36c012477ff3562",
+      "manifestUrl": "https://github.com/42ans/frontend-skill-atlas/blob/9aedc36b4cc651d5bf8d40a711213759c410da3b/plugin/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.2-rc.1 <0.3.0-0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-skill-frontend-atlas",
+        "versions": [
+          {
+            "version": "0.8.0",
+            "publishTimestamp": 1796727451,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/42ans/frontend-skill-atlas",
+              "commit": "9aedc36b4cc651d5bf8d40a711213759c410da3b",
+              "path": "plugin"
+            },
+            "engines": {
+              "dsh": ">=0.2.2-rc.1 <0.3.0-0"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "target": "dsh-skill-frontend-atlas",
+      "origin": "npm",
+      "name": "dsh-skill-frontend-atlas",
+      "status": "eligible_metadata",
+      "plugin": {
+        "name": "dsh-skill-frontend-atlas",
+        "title": {
+          "en": "LLM frontend skill atlas",
+          "zh": "LLM 前端技能图鉴"
+        },
+        "description": {
+          "en": "Web UI design grounded in professional books, official guidelines, and published practitioner rule sets: 729 sourced entries in 9 loadable modules, each with one guided skill, plus brief / lookup / check tools.",
+          "zh": "按专业书、官方规范与业界公开的规则集做网页界面：729 条可溯源条目分成 9 个可加载模块，每个模块一个导览技能，外加 brief / lookup / check 三个工具。"
+        },
+        "author": "42ANS Workshop",
+        "homepage": "https://www.42ans.com/fsal",
+        "repository": {
+          "url": "https://github.com/42ans/frontend-skill-atlas",
+          "directory": "plugin"
+        },
+        "metadata": {
+          "keywords": [
+            "dsh-plugin",
+            "dsh-skill",
+            "design",
+            "frontend",
+            "accessibility",
+            "typography"
+          ]
+        },
+        "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCIgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IkZyb250ZW5kIFNraWxsIEF0bGFzIGZvciBMTE0iPjxyZWN0IHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgcng9IjEyIiBmaWxsPSIjMTExMzE4Ii8+PHJlY3QgeD0iMTQiIHk9IjE4IiB3aWR0aD0iMzYiIGhlaWdodD0iNCIgcng9IjIiIGZpbGw9IiNmNGY1ZjciLz48cmVjdCB4PSIxNCIgeT0iMzAiIHdpZHRoPSIyNiIgaGVpZ2h0PSI0IiByeD0iMiIgZmlsbD0iI2I5YmZjYyIvPjxyZWN0IHg9IjE0IiB5PSI0MiIgd2lkdGg9IjE4IiBoZWlnaHQ9IjQiIHJ4PSIyIiBmaWxsPSIjN2M4NDk2Ii8+PGNpcmNsZSBjeD0iNTAiIGN5PSI0NCIgcj0iNCIgZmlsbD0iIzNlYTU2YiIvPjwvc3ZnPg==",
+        "versions": [
+          {
+            "version": "0.8.0",
+            "publishTimestamp": 1796539176,
+            "source": {
+              "type": "npm"
+            },
+            "engines": {
+              "dsh": ">=0.2.2-rc.1 <0.3.0-0"
+            }
+          }
+        ]
+      },
+      "registrySha256": "4f75d98ee555f7433f833f43bd424cd1f3a1aabb0faefcef09a47e3723effa98",
+      "evidence": [
+        {
+          "name": "dsh-skill-frontend-atlas",
+          "version": "0.8.0",
+          "tarball": "https://registry.npmjs.org/dsh-skill-frontend-atlas/-/dsh-skill-frontend-atlas-0.8.0.tgz",
+          "integrity": "sha512-iLwz0caRKWDr5WjoyI/7+dnHCs37IWfcfUFZ1sM21setB5QKym+l1U6xqf3pTP+EruTYIiWZnsTCxiaKIiRldg=="
+        }
+      ],
+      "diagnostics": [
+        {
+          "name": "dsh-skill-frontend-atlas",
+          "code": "icon_optimized",
+          "status": "info",
+          "reason": "内嵌 SVG 图标精简或转为不超过 72px 的 WebP",
+          "inputSha256": "f047178bd11292601f8188b360122baa51a16073c2beec1e01352fa43a6f7764",
+          "outputSha256": "6a0d3d928e009369a8ea271301b87ae64f586b841a11d355dcd0455b06588721",
+          "inputBytes": 537,
+          "outputBytes": 436
+        }
+      ],
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "dsh-skill-frontend-atlas",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/42ans/frontend-skill-atlas",
+    "commit": "9aedc36b4cc651d5bf8d40a711213759c410da3b",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-10T05:56:49.192Z"
+}

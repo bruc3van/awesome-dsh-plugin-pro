@@ -1,0 +1,115 @@
+{
+  "full_name": "automagik-si/omni",
+  "originalPosition": 20,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 20,
+  "batch": 1,
+  "stargazers_count": 70,
+  "startedAt": "2026-12-10T05:56:32.093Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "fa61467fa3d1a651f7e891d628aefef2694d98e8404a7d71584239f94785f60a",
+      "url": "https://github.com/automagik-si/omni/blob/9fb5f594cec84243fb241b5cb270925f45ea9571/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "omni-lane/README.md",
+      "sha256": "75c34c29f940c5a04b00c80075169d35e839fa7afdccfb5c1d2e192b433caa91",
+      "url": "https://github.com/automagik-si/omni/blob/9fb5f594cec84243fb241b5cb270925f45ea9571/omni-lane/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@automagik/omni-canvas-dsh",
+      "version": "2.261121.6",
+      "path": "apps/omni-canvas-dsh",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/automagik-si/omni",
+        "commit": "9fb5f594cec84243fb241b5cb270925f45ea9571",
+        "path": "apps/omni-canvas-dsh"
+      },
+      "manifestSha256": "00e9a7efeb7027b594bb335c8af670d938748e2b73463ba0ad974d31f1909538",
+      "manifestUrl": "https://github.com/automagik-si/omni/blob/9fb5f594cec84243fb241b5cb270925f45ea9571/apps/omni-canvas-dsh/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.2-rc.1 <0.2.3-0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "@automagik/omni-canvas-dsh",
+        "versions": [
+          {
+            "version": "2.261121.6",
+            "publishTimestamp": 1796874254,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/automagik-si/omni",
+              "commit": "9fb5f594cec84243fb241b5cb270925f45ea9571",
+              "path": "apps/omni-canvas-dsh"
+            },
+            "engines": {
+              "dsh": ">=0.2.2-rc.1 <0.2.3-0"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "@automagik/omni-channels-dsh",
+      "version": "2.261209.3",
+      "path": "apps/omni-channels-dsh",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/automagik-si/omni",
+        "commit": "9fb5f594cec84243fb241b5cb270925f45ea9571",
+        "path": "apps/omni-channels-dsh"
+      },
+      "manifestSha256": "5fb130cf90ea64554f3d1ecdde13ac0d9e0be158cb03e0e9c2e1d15f88405e71",
+      "manifestUrl": "https://github.com/automagik-si/omni/blob/9fb5f594cec84243fb241b5cb270925f45ea9571/apps/omni-channels-dsh/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.2-rc.1 <0.2.3-0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "@automagik/omni-channels-dsh",
+        "versions": [
+          {
+            "version": "2.261209.3",
+            "publishTimestamp": 1796874254,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/automagik-si/omni",
+              "commit": "9fb5f594cec84243fb241b5cb270925f45ea9571",
+              "path": "apps/omni-channels-dsh"
+            },
+            "engines": {
+              "dsh": ">=0.2.2-rc.1 <0.2.3-0"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/automagik-si/omni",
+    "commit": "9fb5f594cec84243fb241b5cb270925f45ea9571",
+    "releaseTags": 1116,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-10T05:56:44.834Z"
+}

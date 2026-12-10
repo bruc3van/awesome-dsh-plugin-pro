@@ -1,0 +1,77 @@
+{
+  "full_name": "blanit/dsh-session-dashboard",
+  "originalPosition": 135,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 135,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-10T05:57:13.977Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "cbfdb3bf59b42f9c8f91d7fc42ba037adaaac74f32eb7e9c62e15a4012bcb383",
+      "url": "https://github.com/blanit/dsh-session-dashboard/blob/c19f9c64fcaacd840e4914000a29067c4a76a92a/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    },
+    {
+      "path": "README.zh.md",
+      "sha256": "2b24dfb26f6a651b04dec8bfb6d632cc9a5ccf4afde3efd23596ca51cb22d4f0",
+      "url": "https://github.com/blanit/dsh-session-dashboard/blob/c19f9c64fcaacd840e4914000a29067c4a76a92a/README.zh.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-session-dashboard",
+      "version": "0.4.5",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/blanit/dsh-session-dashboard",
+        "commit": "c19f9c64fcaacd840e4914000a29067c4a76a92a"
+      },
+      "manifestSha256": "ec8e0c5fa38219321c8b92b10919e185659613876b5629d43ddd631be843c16f",
+      "manifestUrl": "https://github.com/blanit/dsh-session-dashboard/blob/c19f9c64fcaacd840e4914000a29067c4a76a92a/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.0 <0.3.0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-session-dashboard",
+        "versions": [
+          {
+            "version": "0.4.5",
+            "publishTimestamp": 1793813717,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/blanit/dsh-session-dashboard",
+              "commit": "c19f9c64fcaacd840e4914000a29067c4a76a92a"
+            },
+            "engines": {
+              "dsh": ">=0.2.0 <0.3.0"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/blanit/dsh-session-dashboard",
+    "commit": "c19f9c64fcaacd840e4914000a29067c4a76a92a",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-10T05:57:15.856Z"
+}

@@ -1,0 +1,48 @@
+{
+  "full_name": "MagicalYuYu/vizreport",
+  "originalPosition": 78,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 78,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-10T05:56:56.383Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "b8e77b6e7beae2d57bcf73aaead413069458f14f3418d44c8f125e03d3889f62",
+      "url": "https://github.com/MagicalYuYu/vizreport/blob/2cc6d823032338c3959ff9050e94021354b2f3b0/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.zh-CN.md",
+      "sha256": "c4f43a1f4a9c6dac8e5851f784f56021209d529518b6e28b8767068b0a23714d",
+      "url": "https://github.com/MagicalYuYu/vizreport/blob/2cc6d823032338c3959ff9050e94021354b2f3b0/README.zh-CN.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/MagicalYuYu/vizreport",
+    "commit": "2cc6d823032338c3959ff9050e94021354b2f3b0",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "rootManifest": {
+    "name": null,
+    "version": null,
+    "dsh": null,
+    "engines": null
+  },
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-10T05:56:58.077Z"
+}

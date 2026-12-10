@@ -1,0 +1,87 @@
+{
+  "full_name": "MuonStar/dsh-link",
+  "originalPosition": 87,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 87,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-10T05:57:00.338Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "debfb2988d374f1941c341747953bb87ee2995375c3e765b6f60e5791ca05f25",
+      "url": "https://github.com/MuonStar/dsh-link/blob/b4e4011fcfda920ec8dbec80606d2a78e50c56f6/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    },
+    {
+      "path": "README.en.md",
+      "sha256": "27ca69202d4ee550192219606823b85aab4a12bbae61b34c7ae4543c722c818f",
+      "url": "https://github.com/MuonStar/dsh-link/blob/b4e4011fcfda920ec8dbec80606d2a78e50c56f6/README.en.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    },
+    {
+      "path": "ops/server/README.md",
+      "sha256": "6d8efcc2acc2f54493078ebd44aef835606f5fba741bfd980e523223ef6b161e",
+      "url": "https://github.com/MuonStar/dsh-link/blob/b4e4011fcfda920ec8dbec80606d2a78e50c56f6/ops/server/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-link",
+      "version": "0.3.10",
+      "path": "plugin",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/MuonStar/dsh-link",
+        "commit": "b4e4011fcfda920ec8dbec80606d2a78e50c56f6",
+        "path": "plugin"
+      },
+      "manifestSha256": "a9d38c6cba2743245562f6baa6bd2cb439231722652d342e030d8ddc0ac43b45",
+      "manifestUrl": "https://github.com/MuonStar/dsh-link/blob/b4e4011fcfda920ec8dbec80606d2a78e50c56f6/plugin/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.0 <0.3.0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-link",
+        "versions": [
+          {
+            "version": "0.3.10",
+            "publishTimestamp": 1796707574,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/MuonStar/dsh-link",
+              "commit": "b4e4011fcfda920ec8dbec80606d2a78e50c56f6",
+              "path": "plugin"
+            },
+            "engines": {
+              "dsh": ">=0.2.0 <0.3.0"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/MuonStar/dsh-link",
+    "commit": "b4e4011fcfda920ec8dbec80606d2a78e50c56f6",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-10T05:57:02.895Z"
+}

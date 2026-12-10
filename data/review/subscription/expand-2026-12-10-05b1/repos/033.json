@@ -1,0 +1,40 @@
+{
+  "full_name": "bojansandhaus/tool-repair-skill-for-hermes-and-opencode",
+  "originalPosition": 33,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 33,
+  "batch": 1,
+  "stargazers_count": 3,
+  "startedAt": "2026-12-10T05:56:39.135Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "2043f43d4adda4b205359bf197d4aee7dc69a0363428967bc98c9559d90ea275",
+      "url": "https://github.com/bojansandhaus/tool-repair-skill-for-hermes-and-opencode/blob/69743354d2ecc8e8f4bc81f3e37661b47bbf5cb1/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/bojansandhaus/tool-repair-skill-for-hermes-and-opencode",
+    "commit": "69743354d2ecc8e8f4bc81f3e37661b47bbf5cb1",
+    "releaseTags": 5,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "rootManifest": {
+    "name": null,
+    "version": null,
+    "dsh": null,
+    "engines": null
+  },
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-10T05:56:40.336Z"
+}

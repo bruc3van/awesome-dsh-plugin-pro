@@ -1,0 +1,87 @@
+{
+  "full_name": "jihe520/agent-graph",
+  "originalPosition": 18,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 18,
+  "batch": 1,
+  "stargazers_count": 103,
+  "startedAt": "2026-12-10T05:56:31.071Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "47ce4111a6702954fe5a0e3f15b494a89e3dfe4dcc0286a18284b2bb2243fb98",
+      "url": "https://github.com/jihe520/agent-graph/blob/9d22feba68affc474c22d2af6ae677c6defd6e53/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.zh-CN.md",
+      "sha256": "6e5fbe765f816f453baa23d753a54b095d0715fa5eff3042e4260178e401c196",
+      "url": "https://github.com/jihe520/agent-graph/blob/9d22feba68affc474c22d2af6ae677c6defd6e53/README.zh-CN.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "dsh/README.md",
+      "sha256": "99c9083edd8ab927e0d3e5022547d42aecee6b06317bce1eee1616a57c7df230",
+      "url": "https://github.com/jihe520/agent-graph/blob/9d22feba68affc474c22d2af6ae677c6defd6e53/dsh/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-agent-graph",
+      "version": "0.1.0",
+      "path": "dsh",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/jihe520/agent-graph",
+        "commit": "9d22feba68affc474c22d2af6ae677c6defd6e53",
+        "path": "dsh"
+      },
+      "manifestSha256": "6a0032ad2772dda6f50d883289af9ead8f33d5375ef643927e8c0c82f3cfcfd7",
+      "manifestUrl": "https://github.com/jihe520/agent-graph/blob/9d22feba68affc474c22d2af6ae677c6defd6e53/dsh/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": "^0.2.2-rc.5",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-agent-graph",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1796627088,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/jihe520/agent-graph",
+              "commit": "9d22feba68affc474c22d2af6ae677c6defd6e53",
+              "path": "dsh"
+            },
+            "engines": {
+              "dsh": "^0.2.2-rc.5"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/jihe520/agent-graph",
+    "commit": "9d22feba68affc474c22d2af6ae677c6defd6e53",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-10T05:56:33.346Z"
+}

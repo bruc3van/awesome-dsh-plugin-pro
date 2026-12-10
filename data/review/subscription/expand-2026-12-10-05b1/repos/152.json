@@ -1,0 +1,66 @@
+{
+  "full_name": "dcoupe/dsh-weknora-kb",
+  "originalPosition": 152,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 152,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-10T05:57:19.929Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "345a18fe4200137f87c06b085f9375e64aa78c8693e57cfbb23044ad7be22318",
+      "url": "https://github.com/dcoupe/dsh-weknora-kb/blob/1ee4f87eba4e648ee96ac4deee6249709e274215/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-weknora-kb",
+      "version": "1.0.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/dcoupe/dsh-weknora-kb",
+        "commit": "1ee4f87eba4e648ee96ac4deee6249709e274215"
+      },
+      "manifestSha256": "7cd600b347072fd6de7df174acabef49a87fd13fef93fb204af11d6ecca1b4d5",
+      "manifestUrl": "https://github.com/dcoupe/dsh-weknora-kb/blob/1ee4f87eba4e648ee96ac4deee6249709e274215/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-weknora-kb",
+        "versions": [
+          {
+            "version": "1.0.0",
+            "publishTimestamp": 1796004565,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/dcoupe/dsh-weknora-kb",
+              "commit": "1ee4f87eba4e648ee96ac4deee6249709e274215"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/dcoupe/dsh-weknora-kb",
+    "commit": "1ee4f87eba4e648ee96ac4deee6249709e274215",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-10T05:57:21.433Z"
+}

@@ -1,0 +1,50 @@
+{
+  "full_name": "Prime-Y01/coord-bus",
+  "originalPosition": 96,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 96,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-10T05:57:03.762Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "7517192abcbebf617695b585119219aaef3281e52909aa623546f03f9dfe1a43",
+      "url": "https://github.com/Prime-Y01/coord-bus/blob/7917bbf501917cd6ee6f5b1dee4f297a82f90de1/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@local/coord-bus",
+      "version": "0.9.3",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Prime-Y01/coord-bus",
+        "commit": "7917bbf501917cd6ee6f5b1dee4f297a82f90de1"
+      },
+      "manifestSha256": "445ed48eaa41c8b0411e58c323ace413f60b2f4d3e6f54dee65b913acbb0841d",
+      "manifestUrl": "https://github.com/Prime-Y01/coord-bus/blob/7917bbf501917cd6ee6f5b1dee4f297a82f90de1/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Prime-Y01/coord-bus",
+    "commit": "7917bbf501917cd6ee6f5b1dee4f297a82f90de1",
+    "releaseTags": 2,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "manual_install_review",
+  "finishedAt": "2026-12-10T05:57:05.251Z"
+}

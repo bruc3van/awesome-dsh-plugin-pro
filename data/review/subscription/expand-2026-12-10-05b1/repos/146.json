@@ -1,0 +1,152 @@
+{
+  "full_name": "creed04369/dsh-find-any",
+  "originalPosition": 146,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 146,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-10T05:57:17.929Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "d53272b6e65311ca033fe848952a2bad4182654bc8112677868d1988f67a9215",
+      "url": "https://github.com/creed04369/dsh-find-any/blob/965bb6406f54b26f3010952ff082b5ad7549cdf9/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "dsh-find-any",
+          "command": "dsh plugin --profile <你的 profile> add dsh-find-any",
+          "profile": "default"
+        }
+      ]
+    },
+    {
+      "path": "README.en.md",
+      "sha256": "e3883523034984b53568404e18548591b116f29690d7bc53c23d2a50dd7830a5",
+      "url": "https://github.com/creed04369/dsh-find-any/blob/965bb6406f54b26f3010952ff082b5ad7549cdf9/README.en.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "dsh-find-any",
+          "command": "dsh plugin --profile <your-profile> add dsh-find-any",
+          "profile": "default"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-find-any",
+      "version": "1.0.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/creed04369/dsh-find-any",
+        "commit": "965bb6406f54b26f3010952ff082b5ad7549cdf9"
+      },
+      "manifestSha256": "5304b9cf7a79bcb42b7a20496a038b86ef02fbf018b59d88d36043b21ac49825",
+      "manifestUrl": "https://github.com/creed04369/dsh-find-any/blob/965bb6406f54b26f3010952ff082b5ad7549cdf9/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.1.5-rc.2 <0.3.0-0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-find-any",
+        "versions": [
+          {
+            "version": "1.0.0",
+            "publishTimestamp": 1796585763,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/creed04369/dsh-find-any",
+              "commit": "965bb6406f54b26f3010952ff082b5ad7549cdf9"
+            },
+            "engines": {
+              "dsh": ">=0.1.5-rc.2 <0.3.0-0"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "target": "dsh-find-any",
+      "origin": "npm",
+      "name": "dsh-find-any",
+      "status": "eligible_metadata",
+      "plugin": {
+        "name": "dsh-find-any",
+        "title": "dsh-find-any",
+        "description": "Find DSH plugins, skills and MCP bundles across five community catalogs plus live GitHub and npm search, ranked by relevance × trust × freshness × popularity — not stars alone. category 参数：plugin（默认）/ skill / mcp / all。",
+        "author": "creed04369",
+        "homepage": "https://github.com/creed04369/dsh-find-any#readme",
+        "repository": {
+          "url": "https://github.com/creed04369/dsh-find-any"
+        },
+        "metadata": {
+          "keywords": [
+            "dsh",
+            "dsh-plugin",
+            "dsh-plugins",
+            "deepseek",
+            "deepseek-harness",
+            "plugin",
+            "plugins",
+            "find",
+            "finder",
+            "search",
+            "discovery",
+            "marketplace",
+            "agent-tool"
+          ]
+        },
+        "versions": [
+          {
+            "version": "1.0.0",
+            "publishTimestamp": 1796585868,
+            "source": {
+              "type": "npm"
+            },
+            "engines": {
+              "dsh": ">=0.1.5-rc.2 <0.3.0-0"
+            }
+          }
+        ]
+      },
+      "registrySha256": "19f6ed638c2ed9aa06905d81af74e6df99291fa2366f37ad84039b475b1598c2",
+      "evidence": [
+        {
+          "name": "dsh-find-any",
+          "version": "1.0.0",
+          "tarball": "https://registry.npmjs.org/dsh-find-any/-/dsh-find-any-1.0.0.tgz",
+          "integrity": "sha512-OZQJnilCfyXFR9Y5UkKYCijAl9yRybFpbN8MsbgRPkC0CMMFPAMDjg19FVg6dmexZ5OHiFT66TxjtKiXqvIlhw=="
+        }
+      ],
+      "diagnostics": [],
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "dsh-find-any",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/creed04369/dsh-find-any",
+    "commit": "965bb6406f54b26f3010952ff082b5ad7549cdf9",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-10T05:57:19.852Z"
+}

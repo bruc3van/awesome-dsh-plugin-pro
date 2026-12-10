@@ -1,0 +1,103 @@
+{
+  "full_name": "riffkit/skill",
+  "originalPosition": 28,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 28,
+  "batch": 1,
+  "stargazers_count": 8,
+  "startedAt": "2026-12-10T05:56:37.651Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "c3d18172467d58f1edcdf939881c9317c95bff02b474096e65b2109b510a2296",
+      "url": "https://github.com/riffkit/skill/blob/4e05a3434eddbeaaea66ce9e2d78446c4d38ee1c/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "@riffkit/dsh-plugin",
+          "command": "dsh plugin add @riffkit/dsh-plugin",
+          "profile": "default"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "target": "@riffkit/dsh-plugin",
+      "origin": "npm",
+      "name": "@riffkit/dsh-plugin",
+      "status": "eligible_metadata",
+      "plugin": {
+        "name": "@riffkit/dsh-plugin",
+        "title": "@riffkit/dsh-plugin",
+        "description": "Change the outfit, person, place or product in a short video and keep every shot, or turn a winning short video into your own.",
+        "homepage": "https://riffkit.ai",
+        "repository": {
+          "url": "https://github.com/riffkit/dsh-plugin"
+        },
+        "metadata": {
+          "keywords": [
+            "dsh",
+            "deepseek-harness",
+            "skill",
+            "tiktok",
+            "video",
+            "ai-video",
+            "swap",
+            "video-editing",
+            "outfit-change",
+            "riffkit"
+          ]
+        },
+        "versions": [
+          {
+            "version": "1.11.4",
+            "publishTimestamp": 1796485941,
+            "source": {
+              "type": "npm"
+            }
+          }
+        ]
+      },
+      "registrySha256": "ebb5508f532d7b3c330cfd49fb2f838f38abfdffc56f4ab15b59d0158655bd9f",
+      "evidence": [
+        {
+          "name": "@riffkit/dsh-plugin",
+          "version": "1.11.4",
+          "tarball": "https://registry.npmjs.org/@riffkit/dsh-plugin/-/dsh-plugin-1.11.4.tgz",
+          "integrity": "sha512-0eLhHuAuF3/BLZIHgdg00U41kVHlbXfwbBNRk6eFa7ucJvsIz3nENm7Aeol81uQFlU3l8oVUl+6TH0P46tcfaw=="
+        }
+      ],
+      "diagnostics": [],
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "@riffkit/dsh-plugin",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/riffkit/skill",
+    "commit": "4e05a3434eddbeaaea66ce9e2d78446c4d38ee1c",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "rootManifest": {
+    "name": null,
+    "version": null,
+    "dsh": null,
+    "engines": null
+  },
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-10T05:56:39.134Z"
+}

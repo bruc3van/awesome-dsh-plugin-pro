@@ -1,0 +1,69 @@
+{
+  "full_name": "cat-god/dsh-plugin-coyote",
+  "originalPosition": 136,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 136,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-10T05:57:14.741Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "12291fd27cb2d0095eda9aba14d7ab6a3eef4af83bab2cf021d166accbc13ef4",
+      "url": "https://github.com/cat-god/dsh-plugin-coyote/blob/cda7230e5fe952361937acd351c1974f1f222d2c/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-plugin-coyote",
+      "version": "0.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/cat-god/dsh-plugin-coyote",
+        "commit": "cda7230e5fe952361937acd351c1974f1f222d2c"
+      },
+      "manifestSha256": "e72d929b676c9afcc7339f0faa2394924e259af9092c5dcdd3b1dba5dc9ba032",
+      "manifestUrl": "https://github.com/cat-god/dsh-plugin-coyote/blob/cda7230e5fe952361937acd351c1974f1f222d2c/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.1.7-rc.1",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-plugin-coyote",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1795260319,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/cat-god/dsh-plugin-coyote",
+              "commit": "cda7230e5fe952361937acd351c1974f1f222d2c"
+            },
+            "engines": {
+              "dsh": ">=0.1.7-rc.1"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/cat-god/dsh-plugin-coyote",
+    "commit": "cda7230e5fe952361937acd351c1974f1f222d2c",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-10T05:57:16.178Z"
+}

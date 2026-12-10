@@ -1,0 +1,50 @@
+{
+  "full_name": "gknows/dsh-collab-review",
+  "originalPosition": 166,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 166,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-10T05:57:24.736Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "645ef9c952632bc7a893f32dd988384717572ba9017115b98607d242b6dc8bd4",
+      "url": "https://github.com/gknows/dsh-collab-review/blob/8f47bd30e9deb3baee50e403c697464b41c4c1d7/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-collab-review",
+      "version": "0.2.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/gknows/dsh-collab-review",
+        "commit": "8f47bd30e9deb3baee50e403c697464b41c4c1d7"
+      },
+      "manifestSha256": "4419507829f8164e2bd823247c28a1c41e48b8ce30dad4d12d52c35522b54d54",
+      "manifestUrl": "https://github.com/gknows/dsh-collab-review/blob/8f47bd30e9deb3baee50e403c697464b41c4c1d7/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/gknows/dsh-collab-review",
+    "commit": "8f47bd30e9deb3baee50e403c697464b41c4c1d7",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-10T05:57:26.222Z"
+}

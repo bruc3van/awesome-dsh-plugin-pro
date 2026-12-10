@@ -1,0 +1,143 @@
+{
+  "full_name": "SPLBridge/dsh-token-viz",
+  "originalPosition": 100,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 100,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-10T05:57:04.589Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "ce2d776e180f5eb561406e487a7a048ce1c8bfda03c60c674666ec27766d6548",
+      "url": "https://github.com/SPLBridge/dsh-token-viz/blob/8305c6b2c5d24570519dcd141e6d822bec59690c/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "dsh-token-viz",
+          "command": "dsh plugin --profile desktop add dsh-token-viz",
+          "profile": "desktop"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-token-viz",
+      "version": "1.1.2",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/SPLBridge/dsh-token-viz",
+        "commit": "8305c6b2c5d24570519dcd141e6d822bec59690c"
+      },
+      "manifestSha256": "51d10bddb1e56ee768c52ecb68b294bd19d01a7b19b764d7f1010aa7e53406d5",
+      "manifestUrl": "https://github.com/SPLBridge/dsh-token-viz/blob/8305c6b2c5d24570519dcd141e6d822bec59690c/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.2-rc.5 <0.3.0-0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-token-viz",
+        "versions": [
+          {
+            "version": "1.1.2",
+            "publishTimestamp": 1796463610,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/SPLBridge/dsh-token-viz",
+              "commit": "8305c6b2c5d24570519dcd141e6d822bec59690c"
+            },
+            "engines": {
+              "dsh": ">=0.2.2-rc.5 <0.3.0-0"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "target": "dsh-token-viz",
+      "origin": "npm",
+      "name": "dsh-token-viz",
+      "status": "eligible_metadata",
+      "plugin": {
+        "name": "dsh-token-viz",
+        "title": {
+          "en": "Token Usage",
+          "zh": "Token 消耗"
+        },
+        "description": {
+          "en": "Per-turn cumulative tokens, request usage and native usage breakdowns for Desktop sessions.",
+          "zh": "逐轮查看会话累计 Token、请求用量及原生 usage 字段分布。"
+        },
+        "metadata": {
+          "keywords": [
+            "dsh",
+            "deepseek-harness",
+            "dsh-plugin",
+            "token-usage",
+            "visualization"
+          ]
+        },
+        "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzNiIgaGVpZ2h0PSIzNiIgdmlld0JveD0iMCAwIDM2IDM2Ij48ZyBmaWxsPSJub25lIiBzdHJva2U9IiM1NTc4YzkiIHN0cm9rZS13aWR0aD0iMi4yIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPjxwYXRoIGQ9Ik01IDZ2MjRoMjYiLz48cGF0aCBkPSJtOCAyMiA3LTcgNiAzIDktMTEiLz48L2c+PGcgZmlsbD0iIzU1NzhjOSI+PGNpcmNsZSBjeD0iOCIgY3k9IjIyIiByPSIyIi8+PGNpcmNsZSBjeD0iMTUiIGN5PSIxNSIgcj0iMiIvPjxjaXJjbGUgY3g9IjIxIiBjeT0iMTgiIHI9IjIiLz48Y2lyY2xlIGN4PSIzMCIgY3k9IjciIHI9IjIiLz48L2c+PC9zdmc+",
+        "versions": [
+          {
+            "version": "1.1.2",
+            "publishTimestamp": 1796463206,
+            "source": {
+              "type": "npm"
+            },
+            "engines": {
+              "dsh": ">=0.2.2-rc.5 <0.3.0-0"
+            }
+          }
+        ]
+      },
+      "registrySha256": "0c6eeb7d5cc1583fd0ebc8ac909b3c35038bdb4e313228dbb6f91d8a2140f6de",
+      "evidence": [
+        {
+          "name": "dsh-token-viz",
+          "version": "1.1.2",
+          "tarball": "https://registry.npmjs.org/dsh-token-viz/-/dsh-token-viz-1.1.2.tgz",
+          "integrity": "sha512-GU+QfYM3XXA5wWrUoOMKyKg6ViISvcd/unqSkOQWyEFlzqSERzPS/qzWWypxIx3/HpJxlunZbRq2xkzYrWGNsw=="
+        }
+      ],
+      "diagnostics": [
+        {
+          "name": "dsh-token-viz",
+          "code": "icon_optimized",
+          "status": "info",
+          "reason": "内嵌 SVG 图标精简或转为不超过 72px 的 WebP",
+          "inputSha256": "c6965c1d0ecf8b284fb369b747ce8052d00c91c3d9aeafa1224e8e75a9c93759",
+          "outputSha256": "d4b527eef56de1d1b12bca3ece328e13869b74be4ad3e0c101c0741956ebd59c",
+          "inputBytes": 431,
+          "outputBytes": 387
+        }
+      ],
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "dsh-token-viz",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/SPLBridge/dsh-token-viz",
+    "commit": "8305c6b2c5d24570519dcd141e6d822bec59690c",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-10T05:57:06.328Z"
+}

@@ -1,0 +1,156 @@
+{
+  "full_name": "KeyboardPrince/dsh-chat-polish",
+  "originalPosition": 69,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 69,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-10T05:56:54.162Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "9a20dd75b699dee4b751216ce2487663810e7ec429ead1cc0628ea2bfede7706",
+      "url": "https://github.com/KeyboardPrince/dsh-chat-polish/blob/eb1aa99c01aacb45592e5e66ef9d0ad97e37392f/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "dsh-chat-polish",
+          "command": "dsh plugin --profile <你的 profile 名> add dsh-chat-polish",
+          "profile": "default"
+        },
+        {
+          "install": "https://github.com/KeyboardPrince/dsh-chat-polish",
+          "command": "dsh plugin --profile <你的 profile 名> add github:KeyboardPrince/dsh-chat-polish",
+          "profile": "default"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-chat-polish",
+      "version": "0.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/KeyboardPrince/dsh-chat-polish",
+        "commit": "eb1aa99c01aacb45592e5e66ef9d0ad97e37392f"
+      },
+      "manifestSha256": "bcc5c5e2dc905f48c487dbdd71d7092e650dd85e982ff45f58bbc74ce3cf284a",
+      "manifestUrl": "https://github.com/KeyboardPrince/dsh-chat-polish/blob/eb1aa99c01aacb45592e5e66ef9d0ad97e37392f/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.1-rc.2 <0.3.0-0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-chat-polish",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1796612943,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/KeyboardPrince/dsh-chat-polish",
+              "commit": "eb1aa99c01aacb45592e5e66ef9d0ad97e37392f"
+            },
+            "engines": {
+              "dsh": ">=0.2.1-rc.2 <0.3.0-0"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "target": "dsh-chat-polish",
+      "origin": "npm",
+      "name": "dsh-chat-polish",
+      "status": "eligible_metadata",
+      "plugin": {
+        "name": "dsh-chat-polish",
+        "title": {
+          "en": "Chat Polish",
+          "zh": "聊天润色"
+        },
+        "description": {
+          "en": "Adds a sparkle seat to the chat input that polishes the draft in place; the model picks the layer. No settings by default — one optional one on the detail page: the polish model.",
+          "zh": "在聊天输入框里加一个星形按钮，就地润色草稿；档位由模型按草稿自己选。默认零设置，可选项只有一个：润色模型，在插件详情页里。"
+        },
+        "author": "KeyboardPrince",
+        "repository": {
+          "url": "https://github.com/KeyboardPrince/dsh-chat-polish"
+        },
+        "metadata": {
+          "keywords": [
+            "dsh",
+            "dsh-plugin",
+            "chat",
+            "polish"
+          ]
+        },
+        "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCIgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IkNoYXQgcG9saXNoIj48cmVjdCB4PSI2IiB5PSI4IiB3aWR0aD0iNTIiIGhlaWdodD0iNDgiIHJ4PSI4IiBmaWxsPSIjMWY2ZmViIi8+PGcgZmlsbD0iI2ZmZmZmZiIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTMuMSAxMS4xKSBzY2FsZSgyLjUpIj48cGF0aCBkPSJNNyAyIFE4LjkgNi45IDEzLjggOC44IFE4LjkgMTAuNyA3IDE1LjYgUTUuMSAxMC43IDAuMiA4LjggUTUuMSA2LjkgNyAyIFoiLz48cGF0aCBkPSJNMTMgMS4xIFExMy41MyAyLjQ3IDE0LjkgMyBRMTMuNTMgMy41MyAxMyA0LjkgUTEyLjQ3IDMuNTMgMTEuMSAzIFExMi40NyAyLjQ3IDEzIDEuMSBaIi8+PC9nPjwvc3ZnPg==",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1796613002,
+            "source": {
+              "type": "npm"
+            },
+            "engines": {
+              "dsh": ">=0.2.1-rc.2 <0.3.0-0"
+            }
+          }
+        ]
+      },
+      "registrySha256": "16396bd5c6867d93912a716cdaf32c14a1848dc90cac3673ffa7252f8ffcd620",
+      "evidence": [
+        {
+          "name": "dsh-chat-polish",
+          "version": "0.1.0",
+          "tarball": "https://registry.npmjs.org/dsh-chat-polish/-/dsh-chat-polish-0.1.0.tgz",
+          "integrity": "sha512-B2MqV8m7aH4uhyWz722RrduA2sB3TwEG+i+PbGVWs1avSKfdIODEhCP92Bi9MhH28r+wEd0DoMoDCj4D+X7eZg=="
+        }
+      ],
+      "diagnostics": [
+        {
+          "name": "dsh-chat-polish",
+          "code": "icon_optimized",
+          "status": "info",
+          "reason": "内嵌 SVG 图标精简或转为不超过 72px 的 WebP",
+          "inputSha256": "c67fa56ab075146aa8a0ca421b3beb1b35bce2736316cac5029cddf2acc44f72",
+          "outputSha256": "f8fde918e1645567cbc63a1b6d4f31cb024014896ef5ebdf7fe1db6192bf6c5a",
+          "inputBytes": 537,
+          "outputBytes": 436
+        }
+      ],
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "dsh-chat-polish",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    },
+    {
+      "code": "documented_target_not_mapped",
+      "target": "https://github.com/KeyboardPrince/dsh-chat-polish",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/KeyboardPrince/dsh-chat-polish",
+    "commit": "eb1aa99c01aacb45592e5e66ef9d0ad97e37392f",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-10T05:56:55.792Z"
+}

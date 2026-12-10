@@ -1,0 +1,130 @@
+{
+  "full_name": "geluoruixilan444-jpg/dsh-skillgarden",
+  "originalPosition": 162,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 162,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-10T05:57:23.103Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "9ae78b4d12f17ef953c32db98fbf1f36f71b561e9d68fe79dbe001fbec9d54bb",
+      "url": "https://github.com/geluoruixilan444-jpg/dsh-skillgarden/blob/0ab465a3566fb1e488448719ced68aee4d9e7039/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "dsh-skillgarden",
+          "command": "dsh plugin --profile <你的 profile> add dsh-skillgarden",
+          "profile": "default"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-skillgarden",
+      "version": "2.0.8",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/geluoruixilan444-jpg/dsh-skillgarden",
+        "commit": "0ab465a3566fb1e488448719ced68aee4d9e7039"
+      },
+      "manifestSha256": "16481a77163018f080d4e07886332e543672831616de9cc61498149fde286194",
+      "manifestUrl": "https://github.com/geluoruixilan444-jpg/dsh-skillgarden/blob/0ab465a3566fb1e488448719ced68aee4d9e7039/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.0-rc.1 <0.3.0-0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-skillgarden",
+        "versions": [
+          {
+            "version": "2.0.8",
+            "publishTimestamp": 1796826505,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/geluoruixilan444-jpg/dsh-skillgarden",
+              "commit": "0ab465a3566fb1e488448719ced68aee4d9e7039"
+            },
+            "engines": {
+              "dsh": ">=0.2.0-rc.1 <0.3.0-0"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "target": "dsh-skillgarden",
+      "origin": "npm",
+      "name": "dsh-skillgarden",
+      "status": "eligible_metadata",
+      "plugin": {
+        "name": "dsh-skillgarden",
+        "title": "dsh-skillgarden",
+        "description": "DeepSeek Harness 的技能花园：一次任务换了路线才跑通时，把那条经验并进对应的主题 skill（而不是每次存一个新文件），写盘前先问你保不保留。A topic-skill garden for DeepSeek Harness: fold hard-won route changes into growing topic skills, with a merge guard and a credential scan.",
+        "homepage": "https://github.com/geluoruixilan444-jpg/dsh-skillgarden",
+        "repository": {
+          "url": "https://github.com/geluoruixilan444-jpg/dsh-skillgarden"
+        },
+        "metadata": {
+          "keywords": [
+            "dsh",
+            "dsh-plugin",
+            "dsh-go",
+            "skill",
+            "cordis",
+            "deepseek-harness"
+          ]
+        },
+        "versions": [
+          {
+            "version": "2.0.8",
+            "publishTimestamp": 1796826638,
+            "source": {
+              "type": "npm"
+            },
+            "engines": {
+              "dsh": ">=0.2.0-rc.1 <0.3.0-0"
+            }
+          }
+        ]
+      },
+      "registrySha256": "231736716ca05758490d349f01a0fcf56b05291fb0923be20b0e09a5af39dfdf",
+      "evidence": [
+        {
+          "name": "dsh-skillgarden",
+          "version": "2.0.8",
+          "tarball": "https://registry.npmjs.org/dsh-skillgarden/-/dsh-skillgarden-2.0.8.tgz",
+          "integrity": "sha512-9sy6VG/xGEPsLuHrYC8vCGuk8YEiX77hWlodqpekZVNTMQ2fszwLHQcmXZ2m6ut7jIPkk2uRAqwADZ6s7IwMhQ=="
+        }
+      ],
+      "diagnostics": [],
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "dsh-skillgarden",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/geluoruixilan444-jpg/dsh-skillgarden",
+    "commit": "0ab465a3566fb1e488448719ced68aee4d9e7039",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-10T05:57:24.769Z"
+}

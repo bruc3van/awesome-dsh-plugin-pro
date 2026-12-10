@@ -1,0 +1,85 @@
+{
+  "full_name": "YuLaiZ/dsh-quip",
+  "originalPosition": 122,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 122,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-10T05:57:11.477Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "571a4aeedc718d3bea417d15dec2d6fd71757fb87403e34753c057552a12fd8e",
+      "url": "https://github.com/YuLaiZ/dsh-quip/blob/a5aee2fc6925cd9fd08c2363232ac39c01f1c125/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.en.md",
+      "sha256": "d9fe1f5ab7277712bfcb986a4911c312777b733ccf999264abc7408f70219b7d",
+      "url": "https://github.com/YuLaiZ/dsh-quip/blob/a5aee2fc6925cd9fd08c2363232ac39c01f1c125/README.en.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "prompts/README.md",
+      "sha256": "98f53f6e5b8f67fd2f099821f9d27b9305b6d3c70edff58cf5e164c04338694c",
+      "url": "https://github.com/YuLaiZ/dsh-quip/blob/a5aee2fc6925cd9fd08c2363232ac39c01f1c125/prompts/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@yulaiz/dsh-quip",
+      "version": "0.1.1",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/YuLaiZ/dsh-quip",
+        "commit": "a5aee2fc6925cd9fd08c2363232ac39c01f1c125"
+      },
+      "manifestSha256": "21f9384a010ff3b32f3bc37bcee8846da0e8cef849e81ac6867185f2d17fde37",
+      "manifestUrl": "https://github.com/YuLaiZ/dsh-quip/blob/a5aee2fc6925cd9fd08c2363232ac39c01f1c125/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.0-rc.1",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "@yulaiz/dsh-quip",
+        "versions": [
+          {
+            "version": "0.1.1",
+            "publishTimestamp": 1796801457,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/YuLaiZ/dsh-quip",
+              "commit": "a5aee2fc6925cd9fd08c2363232ac39c01f1c125"
+            },
+            "engines": {
+              "dsh": ">=0.2.0-rc.1"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/YuLaiZ/dsh-quip",
+    "commit": "a5aee2fc6925cd9fd08c2363232ac39c01f1c125",
+    "releaseTags": 2,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-10T05:57:13.543Z"
+}

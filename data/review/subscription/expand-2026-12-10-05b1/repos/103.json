@@ -1,0 +1,219 @@
+{
+  "full_name": "Seramys/dshq",
+  "originalPosition": 103,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 103,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-10T05:57:05.588Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "bf8403e4c6f3717633685681a0a6d3472c6dbf576dd0503992b54bf033faa781",
+      "url": "https://github.com/Seramys/dshq/blob/cef544eefc451cf5ffc3ffd3b4ce5b1fce85f41b/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "@dshq/dsh-plugin",
+          "command": "dsh plugin --profile desktop add @dshq/dsh-plugin",
+          "profile": "desktop"
+        }
+      ]
+    },
+    {
+      "path": "docs/README.md",
+      "sha256": "5bdf93505088cd6701f1616c629e8ae121c020253cf293063c874a9b900ce197",
+      "url": "https://github.com/Seramys/dshq/blob/cef544eefc451cf5ffc3ffd3b4ce5b1fce85f41b/docs/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.en.md",
+      "sha256": "a62ca24ac1d405bcad49fc1e8e9c45841975ae5fd4898d6fc9df09222dc4f59c",
+      "url": "https://github.com/Seramys/dshq/blob/cef544eefc451cf5ffc3ffd3b4ce5b1fce85f41b/README.en.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "@dshq/dsh-plugin",
+          "command": "dsh plugin --profile desktop add @dshq/dsh-plugin",
+          "profile": "desktop"
+        }
+      ]
+    },
+    {
+      "path": "README.ja.md",
+      "sha256": "b8d43d5fa43bdf471b4b4dad24a07245fde9cc409d624e06344e17c7b5436419",
+      "url": "https://github.com/Seramys/dshq/blob/cef544eefc451cf5ffc3ffd3b4ce5b1fce85f41b/README.ja.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "@dshq/dsh-plugin",
+          "command": "dsh plugin --profile desktop add @dshq/dsh-plugin",
+          "profile": "desktop"
+        }
+      ]
+    },
+    {
+      "path": "README.ko.md",
+      "sha256": "0f7c22e51b1e158936d23547c4d216cae57e17b32182f00d3b0f7955f0592ebd",
+      "url": "https://github.com/Seramys/dshq/blob/cef544eefc451cf5ffc3ffd3b4ce5b1fce85f41b/README.ko.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "@dshq/dsh-plugin",
+          "command": "dsh plugin --profile desktop add @dshq/dsh-plugin",
+          "profile": "desktop"
+        }
+      ]
+    },
+    {
+      "path": "README.es.md",
+      "sha256": "0d9016e824690a0353343088693ac3e50365e6de5f1058942dbfe6a88389fc41",
+      "url": "https://github.com/Seramys/dshq/blob/cef544eefc451cf5ffc3ffd3b4ce5b1fce85f41b/README.es.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "@dshq/dsh-plugin",
+          "command": "dsh plugin --profile desktop add @dshq/dsh-plugin",
+          "profile": "desktop"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@dshq/dsh-plugin",
+      "version": "0.1.12",
+      "path": "packages/dsh-plugin",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Seramys/dshq",
+        "commit": "cef544eefc451cf5ffc3ffd3b4ce5b1fce85f41b",
+        "path": "packages/dsh-plugin"
+      },
+      "manifestSha256": "19a9192176e7a61dfae5785d208729cfd553ada5ce27c9934d18b913fc1ef5eb",
+      "manifestUrl": "https://github.com/Seramys/dshq/blob/cef544eefc451cf5ffc3ffd3b4ce5b1fce85f41b/packages/dsh-plugin/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.2-rc.5",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "@dshq/dsh-plugin",
+        "versions": [
+          {
+            "version": "0.1.12",
+            "publishTimestamp": 1796796359,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Seramys/dshq",
+              "commit": "cef544eefc451cf5ffc3ffd3b4ce5b1fce85f41b",
+              "path": "packages/dsh-plugin"
+            },
+            "engines": {
+              "dsh": ">=0.2.2-rc.5"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "target": "@dshq/dsh-plugin",
+      "origin": "npm",
+      "name": "@dshq/dsh-plugin",
+      "status": "eligible_metadata",
+      "plugin": {
+        "name": "@dshq/dsh-plugin",
+        "title": "@dshq/dsh-plugin",
+        "description": "DSH 插件质量门禁与认证：在独立进程里真实加载/卸载，检查 effect 泄漏、生命周期、HMR 残留和跨版本矩阵，产出质量分、徽章与 CI 退出码。能启动 ≠ 能卸载。",
+        "author": "dshq contributors",
+        "homepage": "https://github.com/Seramys/dshq#readme",
+        "repository": {
+          "url": "https://github.com/Seramys/dshq",
+          "directory": "packages/dsh-plugin"
+        },
+        "metadata": {
+          "keywords": [
+            "dsh",
+            "deepseek-harness",
+            "cordis",
+            "plugin",
+            "quality",
+            "quality-gate",
+            "plugin-certification",
+            "doctor",
+            "effect-leak",
+            "unload",
+            "lifecycle",
+            "hmr",
+            "compatibility-matrix",
+            "ci",
+            "dshq"
+          ]
+        },
+        "icon": "data:image/webp;base64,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",
+        "versions": [
+          {
+            "version": "0.1.12",
+            "publishTimestamp": 1796796153,
+            "source": {
+              "type": "npm"
+            },
+            "engines": {
+              "dsh": ">=0.2.2-rc.5"
+            }
+          }
+        ]
+      },
+      "registrySha256": "64281306c1cba5cd9b2a9fc42fe7be49ce031f9d3e5f303fa7da7ecb60267c46",
+      "evidence": [
+        {
+          "name": "@dshq/dsh-plugin",
+          "version": "0.1.12",
+          "tarball": "https://registry.npmjs.org/@dshq/dsh-plugin/-/dsh-plugin-0.1.12.tgz",
+          "integrity": "sha512-88AQSC/hH4IikY/vWgSzPiLLWUHRTukfxN6Dcjl8Ww5iQD1k+StS4dCO2kUzZm4sJ2vRsGPQz1F2EapfDd/Dew=="
+        }
+      ],
+      "diagnostics": [
+        {
+          "name": "@dshq/dsh-plugin",
+          "code": "icon_optimized",
+          "status": "info",
+          "reason": "包内原始图标压缩为不超过 72px 的 WebP 后内联",
+          "inputSha256": "573eefaab8bd6887172ebc6c5edfc09d2f0f86a453c4faf804406f810eb55cc7",
+          "outputSha256": "7b50a515e0c41c7340485bb2d517165a0c287343b472163a136bfa256fe75ab4",
+          "inputBytes": 131404,
+          "outputBytes": 2380
+        }
+      ],
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "@dshq/dsh-plugin",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Seramys/dshq",
+    "commit": "cef544eefc451cf5ffc3ffd3b4ce5b1fce85f41b",
+    "releaseTags": 13,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-10T05:57:11.168Z"
+}

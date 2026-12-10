@@ -1,0 +1,161 @@
+{
+  "full_name": "elderbrotherofLanQinyu/dsh-tool-steward",
+  "originalPosition": 156,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 156,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-10T05:57:21.434Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "af6c33e6aecb86eb39174dea7604e835993bcf212afdc354b01b0fff84d75c7b",
+      "url": "https://github.com/elderbrotherofLanQinyu/dsh-tool-steward/blob/cd15ecd6d82dc6943deac7f29004b8dbbcf78ab1/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "dsh-tool-steward",
+          "command": "dsh plugin --profile <你的 profile> add dsh-tool-steward",
+          "profile": "default"
+        },
+        {
+          "install": "https://github.com/elderbrotherofLanQinyu/dsh-tool-steward",
+          "command": "dsh plugin --profile <profile> add github:elderbrotherofLanQinyu/dsh-tool-steward",
+          "profile": "default"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-tool-steward",
+      "version": "0.16.1",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/elderbrotherofLanQinyu/dsh-tool-steward",
+        "commit": "cd15ecd6d82dc6943deac7f29004b8dbbcf78ab1"
+      },
+      "manifestSha256": "e5c8e0d9131afb20254e7cb3984993a7a70d6f086ccc87f1966342f751237662",
+      "manifestUrl": "https://github.com/elderbrotherofLanQinyu/dsh-tool-steward/blob/cd15ecd6d82dc6943deac7f29004b8dbbcf78ab1/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.2-rc.5",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-tool-steward",
+        "versions": [
+          {
+            "version": "0.16.1",
+            "publishTimestamp": 1796216756,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/elderbrotherofLanQinyu/dsh-tool-steward",
+              "commit": "cd15ecd6d82dc6943deac7f29004b8dbbcf78ab1"
+            },
+            "engines": {
+              "dsh": ">=0.2.2-rc.5"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "target": "dsh-tool-steward",
+      "origin": "npm",
+      "name": "dsh-tool-steward",
+      "status": "eligible_metadata",
+      "plugin": {
+        "name": "dsh-tool-steward",
+        "title": "dsh-tool-steward",
+        "description": "Plugin Steward for DeepSeek Harness. Decides which plugins a session can see, per workspace: a plugin left out of that workspace's allow-list has its tools removed from the session's tool table, so the model can neither see nor call them. Lets you dedicate specific plugins to chosen workspaces (long-term memory, a QQ bridge, and so on); in mixed office and coding setups it reduces the interference between plugins and the chance of the model picking the wrong tool; and it also works at the feature level — one plugin usually ships several tools, only some of which are good or needed, so the rest can be hidden. · 插件和功能管家。按工作区决定哪些插件对一个会话可见：不在这个工作区允许的清单里的插件，它的工具不会出现在那个会话里，模型看不见、也调不到。可实现大肥鱼的插件专用，如长期记忆、QQ 桥等；在多线并行的办公、编程场景里，减少插件之间的干扰，降低选错工具的概率；可以用在插件的功能选取上，一个插件经常带有多种功能，而可能只有部分功能是优质的、需要的，可将不需要的功能进行屏蔽。",
+        "author": "Lan Qinyu / 蓝沁瑜",
+        "homepage": "https://github.com/elderbrotherofLanQinyu/dsh-tool-steward#readme",
+        "repository": {
+          "url": "https://github.com/elderbrotherofLanQinyu/dsh-tool-steward"
+        },
+        "metadata": {
+          "keywords": [
+            "dsh",
+            "dsh-plugin",
+            "deepseek-harness",
+            "plugin",
+            "plugin-isolation",
+            "workspace",
+            "tool-restriction",
+            "tool-steward",
+            "workspace-isolation",
+            "multi-agent",
+            "safety",
+            "tool-visibility",
+            "工作区隔离",
+            "插件和功能管家"
+          ]
+        },
+        "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCIgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IuaPkuS7tuWSjOWKn+iDveeuoeWutiI+PGRlZnM+PGxpbmVhckdyYWRpZW50IGlkPSJnIiB4MT0iMCIgeTE9IjAiIHgyPSIxIiB5Mj0iMSI+PHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjNGY4Y2ZmIi8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjMmE0ZmQ2Ii8+PC9saW5lYXJHcmFkaWVudD48L2RlZnM+PHBhdGggZD0iTTMyIDQgNTQgMTJ2MThjMCAxNS05IDI1LTIyIDMwQzE5IDU1IDEwIDQ1IDEwIDMwVjEyWiIgZmlsbD0idXJsKCNnKSIvPjxnIGZpbGw9IiNmZmYiPjxyZWN0IHg9IjIyIiB5PSIyNiIgd2lkdGg9IjgiIGhlaWdodD0iOCIgcng9IjIiLz48cmVjdCB4PSIzNCIgeT0iMjYiIHdpZHRoPSI4IiBoZWlnaHQ9IjgiIHJ4PSIyIi8+PHJlY3QgeD0iMjIiIHk9IjM4IiB3aWR0aD0iMjAiIGhlaWdodD0iNCIgcng9IjIiLz48L2c+PC9zdmc+",
+        "versions": [
+          {
+            "version": "0.16.1",
+            "publishTimestamp": 1796216924,
+            "source": {
+              "type": "npm"
+            },
+            "engines": {
+              "dsh": ">=0.2.2-rc.5"
+            }
+          }
+        ]
+      },
+      "registrySha256": "74ca1bbb11d64683944e118e91004549b7d4f682ec446e2232b879852f7afd80",
+      "evidence": [
+        {
+          "name": "dsh-tool-steward",
+          "version": "0.16.1",
+          "tarball": "https://registry.npmjs.org/dsh-tool-steward/-/dsh-tool-steward-0.16.1.tgz",
+          "integrity": "sha512-TRtyTztb/55wZcJcw75eMI7ZES6dXwWc6R5JX76idosx1HNC9HSvqm5m+FmOBPBvpby9xN/K+q+HAM5x/FHDVw=="
+        }
+      ],
+      "diagnostics": [
+        {
+          "name": "dsh-tool-steward",
+          "code": "icon_optimized",
+          "status": "info",
+          "reason": "内嵌 SVG 图标精简或转为不超过 72px 的 WebP",
+          "inputSha256": "04d3b840294c8e347004678e2f8e9f679015794c284601a359a78c23cc6ba91a",
+          "outputSha256": "e16950734d50fec6527931ad23642db0eef6e00b284f194a837bc33adbbd390e",
+          "inputBytes": 595,
+          "outputBytes": 540
+        }
+      ],
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "dsh-tool-steward",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    },
+    {
+      "code": "documented_target_not_mapped",
+      "target": "https://github.com/elderbrotherofLanQinyu/dsh-tool-steward",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/elderbrotherofLanQinyu/dsh-tool-steward",
+    "commit": "cd15ecd6d82dc6943deac7f29004b8dbbcf78ab1",
+    "releaseTags": 17,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-10T05:57:23.102Z"
+}

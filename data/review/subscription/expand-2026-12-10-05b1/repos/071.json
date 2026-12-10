@@ -1,0 +1,130 @@
+{
+  "full_name": "KouzakiUmi/dsh-opendesign-corouter",
+  "originalPosition": 71,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 71,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-10T05:56:54.346Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "fadaabf411c2e24fd238ec914a58d972446555ebbb5748cb35cb3ae00f1413a8",
+      "url": "https://github.com/KouzakiUmi/dsh-opendesign-corouter/blob/02cce3315e5e374807a5185daeaad69565ee659c/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "dsh-opendesign-corouter",
+          "command": "dsh plugin --profile web add dsh-opendesign-corouter",
+          "profile": "web"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-opendesign-corouter",
+      "version": "0.3.5",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/KouzakiUmi/dsh-opendesign-corouter",
+        "commit": "02cce3315e5e374807a5185daeaad69565ee659c"
+      },
+      "manifestSha256": "c404bc4b4666f5ea1c48f07e3b6d3ad669b3aea6a3bf4df9632ecc8045ff2381",
+      "manifestUrl": "https://github.com/KouzakiUmi/dsh-opendesign-corouter/blob/02cce3315e5e374807a5185daeaad69565ee659c/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.1-rc.3 <0.2.2-0 || >=0.2.2-0 <0.3.0-0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-opendesign-corouter",
+        "versions": [
+          {
+            "version": "0.3.5",
+            "publishTimestamp": 1795352156,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/KouzakiUmi/dsh-opendesign-corouter",
+              "commit": "02cce3315e5e374807a5185daeaad69565ee659c"
+            },
+            "engines": {
+              "dsh": ">=0.2.1-rc.3 <0.2.2-0 || >=0.2.2-0 <0.3.0-0"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "target": "dsh-opendesign-corouter",
+      "origin": "npm",
+      "name": "dsh-opendesign-corouter",
+      "status": "eligible_metadata",
+      "plugin": {
+        "name": "dsh-opendesign-corouter",
+        "title": "dsh-opendesign-corouter",
+        "description": "OpenDesign CoRouter：套餐赠送与付费模型双 Provider、桌面登录态额度及独立登录",
+        "homepage": "https://github.com/KouzakiUmi/dsh-opendesign-corouter#readme",
+        "repository": {
+          "url": "https://github.com/KouzakiUmi/dsh-opendesign-corouter"
+        },
+        "metadata": {
+          "keywords": [
+            "dsh",
+            "dsh-plugin",
+            "opendesign",
+            "corouter",
+            "llm-provider",
+            "quota"
+          ]
+        },
+        "versions": [
+          {
+            "version": "0.3.5",
+            "publishTimestamp": 1795351317,
+            "source": {
+              "type": "npm"
+            },
+            "engines": {
+              "dsh": ">=0.2.1-rc.3 <0.2.2-0 || >=0.2.2-0 <0.3.0-0"
+            }
+          }
+        ]
+      },
+      "registrySha256": "8736ca24053fb739f1ca25a4fd6202bff5ea2970632f24fe81100b817e7fbdf7",
+      "evidence": [
+        {
+          "name": "dsh-opendesign-corouter",
+          "version": "0.3.5",
+          "tarball": "https://registry.npmjs.org/dsh-opendesign-corouter/-/dsh-opendesign-corouter-0.3.5.tgz",
+          "integrity": "sha512-gw+q1etqC1b9XYu2IL7supWAglMt66WjvTYT6ChWOImhrq7VpjZ07i6Q4n8rfvMkm5LSHtmFreggvM3e3lPx9A=="
+        }
+      ],
+      "diagnostics": [],
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "dsh-opendesign-corouter",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/KouzakiUmi/dsh-opendesign-corouter",
+    "commit": "02cce3315e5e374807a5185daeaad69565ee659c",
+    "releaseTags": 25,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-10T05:56:56.079Z"
+}

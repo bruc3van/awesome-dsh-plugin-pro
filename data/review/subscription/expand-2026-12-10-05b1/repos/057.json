@@ -1,0 +1,130 @@
+{
+  "full_name": "EquityQ/dsh-orchestrator",
+  "originalPosition": 57,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 57,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-10T05:56:50.528Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "1568faae075d60d8a61463812a6aacebac6b4a73cfb691b3cf3162b045d82c52",
+      "url": "https://github.com/EquityQ/dsh-orchestrator/blob/71941e0694cfb0997122e04ccc180d13317786bf/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "dsh-multi-orchestrator",
+          "command": "dsh plugin --profile web add dsh-multi-orchestrator",
+          "profile": "web"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-multi-orchestrator",
+      "version": "0.2.1",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/EquityQ/dsh-orchestrator",
+        "commit": "71941e0694cfb0997122e04ccc180d13317786bf"
+      },
+      "manifestSha256": "aedb504963b4d1c8b87e9bff2aaf92826ed09119ad7fb500850d31ba991781e1",
+      "manifestUrl": "https://github.com/EquityQ/dsh-orchestrator/blob/71941e0694cfb0997122e04ccc180d13317786bf/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.1.2-rc.1",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-multi-orchestrator",
+        "versions": [
+          {
+            "version": "0.2.1",
+            "publishTimestamp": 1796701704,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/EquityQ/dsh-orchestrator",
+              "commit": "71941e0694cfb0997122e04ccc180d13317786bf"
+            },
+            "engines": {
+              "dsh": ">=0.1.2-rc.1"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "target": "dsh-multi-orchestrator",
+      "origin": "npm",
+      "name": "dsh-multi-orchestrator",
+      "status": "eligible_metadata",
+      "plugin": {
+        "name": "dsh-multi-orchestrator",
+        "title": "dsh-multi-orchestrator",
+        "description": "Native multi-layer AI orchestration plugin for DeepSeek Harness (DSH): reuse DSH-configured models across Think/Execute (2-layer) and Think/Execute/Review (3-layer) pipelines with a native Workbench UI.",
+        "homepage": "https://github.com/EquityQ/dsh-orchestrator#readme",
+        "repository": {
+          "url": "https://github.com/EquityQ/dsh-orchestrator"
+        },
+        "metadata": {
+          "keywords": [
+            "deepseek-harness",
+            "dsh",
+            "dsh-plugin",
+            "cordis",
+            "orchestrator",
+            "multi-agent"
+          ]
+        },
+        "versions": [
+          {
+            "version": "0.2.1",
+            "publishTimestamp": 1796702015,
+            "source": {
+              "type": "npm"
+            },
+            "engines": {
+              "dsh": ">=0.1.2-rc.1"
+            }
+          }
+        ]
+      },
+      "registrySha256": "25d4edf6a8ba973fe27d193bf97a1a3cd94137a4f278fa740379a192a0c8d225",
+      "evidence": [
+        {
+          "name": "dsh-multi-orchestrator",
+          "version": "0.2.1",
+          "tarball": "https://registry.npmjs.org/dsh-multi-orchestrator/-/dsh-multi-orchestrator-0.2.1.tgz",
+          "integrity": "sha512-LxP5Jb69cwu/bvfzI45n9pQYqN3gW2vMQwi8+PrTLzqSOpC7JHFbcaPa+JqyqQdcO1YIezwHBu+F70LYTNKL8w=="
+        }
+      ],
+      "diagnostics": [],
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "dsh-multi-orchestrator",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/EquityQ/dsh-orchestrator",
+    "commit": "71941e0694cfb0997122e04ccc180d13317786bf",
+    "releaseTags": 3,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-10T05:56:52.186Z"
+}

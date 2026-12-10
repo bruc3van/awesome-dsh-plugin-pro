@@ -1,0 +1,372 @@
+{
+  "full_name": "xiaoxiao44443/dfy-dsh-plugins",
+  "originalPosition": 35,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 35,
+  "batch": 1,
+  "stargazers_count": 3,
+  "startedAt": "2026-12-10T05:56:40.337Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "1aac7c978fe136e78ad59bde62598ad9996037c83141b67045eef4d823529291",
+      "url": "https://github.com/xiaoxiao44443/dfy-dsh-plugins/blob/6d8350d89521e4a2a5bb0bfa9eb150ead98e5ee9/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@dfy-plugins/dsh-appearance",
+      "version": "0.1.8",
+      "path": "plugins/appearance",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/xiaoxiao44443/dfy-dsh-plugins",
+        "commit": "6d8350d89521e4a2a5bb0bfa9eb150ead98e5ee9",
+        "path": "plugins/appearance"
+      },
+      "manifestSha256": "d685352a6840947f30ea723ae669d2ffe0f7c1f4a63ee907358eefe724580501",
+      "manifestUrl": "https://github.com/xiaoxiao44443/dfy-dsh-plugins/blob/6d8350d89521e4a2a5bb0bfa9eb150ead98e5ee9/plugins/appearance/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.1.7-alpha.1",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "@dfy-plugins/dsh-appearance",
+        "versions": [
+          {
+            "version": "0.1.8",
+            "publishTimestamp": 1794916719,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/xiaoxiao44443/dfy-dsh-plugins",
+              "commit": "6d8350d89521e4a2a5bb0bfa9eb150ead98e5ee9",
+              "path": "plugins/appearance"
+            },
+            "engines": {
+              "dsh": ">=0.1.7-alpha.1"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "@dfy-plugins/dsh-archive-manager",
+      "version": "0.1.4",
+      "path": "plugins/archive-manager",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/xiaoxiao44443/dfy-dsh-plugins",
+        "commit": "6d8350d89521e4a2a5bb0bfa9eb150ead98e5ee9",
+        "path": "plugins/archive-manager"
+      },
+      "manifestSha256": "e33343e77c58e180d407187b98e942c187ef76cda13c41c31263d0d51c45f3c6",
+      "manifestUrl": "https://github.com/xiaoxiao44443/dfy-dsh-plugins/blob/6d8350d89521e4a2a5bb0bfa9eb150ead98e5ee9/plugins/archive-manager/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.1.7-alpha.1",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "@dfy-plugins/dsh-archive-manager",
+        "versions": [
+          {
+            "version": "0.1.4",
+            "publishTimestamp": 1794916719,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/xiaoxiao44443/dfy-dsh-plugins",
+              "commit": "6d8350d89521e4a2a5bb0bfa9eb150ead98e5ee9",
+              "path": "plugins/archive-manager"
+            },
+            "engines": {
+              "dsh": ">=0.1.7-alpha.1"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "@dfy-plugins/dsh-bundle",
+      "version": "0.1.4",
+      "path": "plugins/bundle",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/xiaoxiao44443/dfy-dsh-plugins",
+        "commit": "6d8350d89521e4a2a5bb0bfa9eb150ead98e5ee9",
+        "path": "plugins/bundle"
+      },
+      "manifestSha256": "4db2014eac2cd67cf17a9f945e34553dc66c57b5cd82a4a0ee81e0a2604468f6",
+      "manifestUrl": "https://github.com/xiaoxiao44443/dfy-dsh-plugins/blob/6d8350d89521e4a2a5bb0bfa9eb150ead98e5ee9/plugins/bundle/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "@dfy-plugins/dsh-bundle",
+        "versions": [
+          {
+            "version": "0.1.4",
+            "publishTimestamp": 1794916719,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/xiaoxiao44443/dfy-dsh-plugins",
+              "commit": "6d8350d89521e4a2a5bb0bfa9eb150ead98e5ee9",
+              "path": "plugins/bundle"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "@dfy-plugins/dsh-codex-bridge",
+      "version": "0.1.4",
+      "path": "plugins/codex-bridge",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/xiaoxiao44443/dfy-dsh-plugins",
+        "commit": "6d8350d89521e4a2a5bb0bfa9eb150ead98e5ee9",
+        "path": "plugins/codex-bridge"
+      },
+      "manifestSha256": "faec897dd413ac9a7974e55d337df1fe56e96feec7ba4ab084a96561859602d8",
+      "manifestUrl": "https://github.com/xiaoxiao44443/dfy-dsh-plugins/blob/6d8350d89521e4a2a5bb0bfa9eb150ead98e5ee9/plugins/codex-bridge/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.1.7-alpha.1",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "@dfy-plugins/dsh-codex-bridge",
+        "versions": [
+          {
+            "version": "0.1.4",
+            "publishTimestamp": 1794916719,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/xiaoxiao44443/dfy-dsh-plugins",
+              "commit": "6d8350d89521e4a2a5bb0bfa9eb150ead98e5ee9",
+              "path": "plugins/codex-bridge"
+            },
+            "engines": {
+              "dsh": ">=0.1.7-alpha.1"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "@dfy-plugins/dsh-image-generation",
+      "version": "0.1.4",
+      "path": "plugins/image-generation",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/xiaoxiao44443/dfy-dsh-plugins",
+        "commit": "6d8350d89521e4a2a5bb0bfa9eb150ead98e5ee9",
+        "path": "plugins/image-generation"
+      },
+      "manifestSha256": "7fb29953efc98b1dec0e4586cb275cff6fb4e7166cdcd3af555e24e12a99c6aa",
+      "manifestUrl": "https://github.com/xiaoxiao44443/dfy-dsh-plugins/blob/6d8350d89521e4a2a5bb0bfa9eb150ead98e5ee9/plugins/image-generation/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.1.7-alpha.1",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "@dfy-plugins/dsh-image-generation",
+        "versions": [
+          {
+            "version": "0.1.4",
+            "publishTimestamp": 1794916719,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/xiaoxiao44443/dfy-dsh-plugins",
+              "commit": "6d8350d89521e4a2a5bb0bfa9eb150ead98e5ee9",
+              "path": "plugins/image-generation"
+            },
+            "engines": {
+              "dsh": ">=0.1.7-alpha.1"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "@dfy-plugins/dsh-media-blocks",
+      "version": "0.1.6",
+      "path": "plugins/media-blocks",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/xiaoxiao44443/dfy-dsh-plugins",
+        "commit": "6d8350d89521e4a2a5bb0bfa9eb150ead98e5ee9",
+        "path": "plugins/media-blocks"
+      },
+      "manifestSha256": "4226a8b814aea151f43ff9fdde252b3da177bc070cf4d521b4e62c3dc3c59f5f",
+      "manifestUrl": "https://github.com/xiaoxiao44443/dfy-dsh-plugins/blob/6d8350d89521e4a2a5bb0bfa9eb150ead98e5ee9/plugins/media-blocks/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.1.7-alpha.1",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "@dfy-plugins/dsh-media-blocks",
+        "versions": [
+          {
+            "version": "0.1.6",
+            "publishTimestamp": 1794916719,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/xiaoxiao44443/dfy-dsh-plugins",
+              "commit": "6d8350d89521e4a2a5bb0bfa9eb150ead98e5ee9",
+              "path": "plugins/media-blocks"
+            },
+            "engines": {
+              "dsh": ">=0.1.7-alpha.1"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "@dfy-plugins/dsh-turn-guard",
+      "version": "0.1.3",
+      "path": "plugins/turn-guard",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/xiaoxiao44443/dfy-dsh-plugins",
+        "commit": "6d8350d89521e4a2a5bb0bfa9eb150ead98e5ee9",
+        "path": "plugins/turn-guard"
+      },
+      "manifestSha256": "c10ea5b9b1f40db25fa4dd53fe2c3437c2e8ae559ce9ddf8106ddb875ee812b2",
+      "manifestUrl": "https://github.com/xiaoxiao44443/dfy-dsh-plugins/blob/6d8350d89521e4a2a5bb0bfa9eb150ead98e5ee9/plugins/turn-guard/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.1.7-alpha.1",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "@dfy-plugins/dsh-turn-guard",
+        "versions": [
+          {
+            "version": "0.1.3",
+            "publishTimestamp": 1794916719,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/xiaoxiao44443/dfy-dsh-plugins",
+              "commit": "6d8350d89521e4a2a5bb0bfa9eb150ead98e5ee9",
+              "path": "plugins/turn-guard"
+            },
+            "engines": {
+              "dsh": ">=0.1.7-alpha.1"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "@dfy-plugins/dsh-vision",
+      "version": "0.1.2",
+      "path": "plugins/vision",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/xiaoxiao44443/dfy-dsh-plugins",
+        "commit": "6d8350d89521e4a2a5bb0bfa9eb150ead98e5ee9",
+        "path": "plugins/vision"
+      },
+      "manifestSha256": "adab0636a1d583b1980b47cb3e8d8e10b787a6edb4d562387a8d2930505258f4",
+      "manifestUrl": "https://github.com/xiaoxiao44443/dfy-dsh-plugins/blob/6d8350d89521e4a2a5bb0bfa9eb150ead98e5ee9/plugins/vision/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "@dfy-plugins/dsh-visualize",
+      "version": "0.1.5",
+      "path": "plugins/visualize",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/xiaoxiao44443/dfy-dsh-plugins",
+        "commit": "6d8350d89521e4a2a5bb0bfa9eb150ead98e5ee9",
+        "path": "plugins/visualize"
+      },
+      "manifestSha256": "19e336d2c7601b06c36a6d1f0c2f5aa19bc787765945aa4925af96af863c46fa",
+      "manifestUrl": "https://github.com/xiaoxiao44443/dfy-dsh-plugins/blob/6d8350d89521e4a2a5bb0bfa9eb150ead98e5ee9/plugins/visualize/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.1.7-alpha.1",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "@dfy-plugins/dsh-visualize",
+        "versions": [
+          {
+            "version": "0.1.5",
+            "publishTimestamp": 1794916719,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/xiaoxiao44443/dfy-dsh-plugins",
+              "commit": "6d8350d89521e4a2a5bb0bfa9eb150ead98e5ee9",
+              "path": "plugins/visualize"
+            },
+            "engines": {
+              "dsh": ">=0.1.7-alpha.1"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "@dfy-plugins/dsh-wallpaper",
+      "version": "0.1.3",
+      "path": "plugins/wallpaper",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/xiaoxiao44443/dfy-dsh-plugins",
+        "commit": "6d8350d89521e4a2a5bb0bfa9eb150ead98e5ee9",
+        "path": "plugins/wallpaper"
+      },
+      "manifestSha256": "dd43d5f8cf365f50697ccba94ad45c78ddb14a5de72e9a10a662ffb0e18329fe",
+      "manifestUrl": "https://github.com/xiaoxiao44443/dfy-dsh-plugins/blob/6d8350d89521e4a2a5bb0bfa9eb150ead98e5ee9/plugins/wallpaper/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.1.7-alpha.1",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "@dfy-plugins/dsh-wallpaper",
+        "versions": [
+          {
+            "version": "0.1.3",
+            "publishTimestamp": 1794916719,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/xiaoxiao44443/dfy-dsh-plugins",
+              "commit": "6d8350d89521e4a2a5bb0bfa9eb150ead98e5ee9",
+              "path": "plugins/wallpaper"
+            },
+            "engines": {
+              "dsh": ">=0.1.7-alpha.1"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/xiaoxiao44443/dfy-dsh-plugins",
+    "commit": "6d8350d89521e4a2a5bb0bfa9eb150ead98e5ee9",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-10T05:56:46.321Z"
+}

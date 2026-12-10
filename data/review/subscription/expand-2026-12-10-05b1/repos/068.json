@@ -1,0 +1,78 @@
+{
+  "full_name": "KarIMarx/dsh_injector",
+  "originalPosition": 68,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 68,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-10T05:56:53.351Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "33caa1b20a0ad5ff5beea01e0ff07e709e18c1f87331347f9cb423fa89dd0216",
+      "url": "https://github.com/KarIMarx/dsh_injector/blob/38e6ae90cb797ac63be4d7adbf9a6db26557fe79/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "git+https://github.com/KarIMarx/dsh_injector.git",
+          "command": "dsh plugin add git+https://github.com/KarIMarx/dsh_injector.git",
+          "profile": "default"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-prompt-injector",
+      "version": "1.0.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/KarIMarx/dsh_injector",
+        "commit": "38e6ae90cb797ac63be4d7adbf9a6db26557fe79"
+      },
+      "manifestSha256": "6128928d3f8e16216cc56dd3c03015f7b3dc6d63c3d51fe37b5aa102e352b1e9",
+      "manifestUrl": "https://github.com/KarIMarx/dsh_injector/blob/38e6ae90cb797ac63be4d7adbf9a6db26557fe79/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-prompt-injector",
+        "versions": [
+          {
+            "version": "1.0.0",
+            "publishTimestamp": 1796718457,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/KarIMarx/dsh_injector",
+              "commit": "38e6ae90cb797ac63be4d7adbf9a6db26557fe79"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "git+https://github.com/KarIMarx/dsh_injector.git",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/KarIMarx/dsh_injector",
+    "commit": "38e6ae90cb797ac63be4d7adbf9a6db26557fe79",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-10T05:56:54.930Z"
+}

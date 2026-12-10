@@ -1,0 +1,77 @@
+{
+  "full_name": "luokexiaoguo/dsh-redact-gateway",
+  "originalPosition": 196,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 196,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-10T05:57:35.069Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "89777256163bcfd1994fbe7dfd7bb7f6a488cd202189a55d8cce046e8b194d59",
+      "url": "https://github.com/luokexiaoguo/dsh-redact-gateway/blob/0a971d48b8f5915a01829164efe1b5d6b8ae8671/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.zh.md",
+      "sha256": "c7c12d0d3aa5f37a9f7908c65fd27b7463bc174d760badef9678c6f3d76a5869",
+      "url": "https://github.com/luokexiaoguo/dsh-redact-gateway/blob/0a971d48b8f5915a01829164efe1b5d6b8ae8671/README.zh.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-redact-gateway",
+      "version": "1.0.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/luokexiaoguo/dsh-redact-gateway",
+        "commit": "0a971d48b8f5915a01829164efe1b5d6b8ae8671"
+      },
+      "manifestSha256": "82916d04e42ffbe8b564d3b5a0aa1be2a15ca5e8940ac895159f70ac0b641c45",
+      "manifestUrl": "https://github.com/luokexiaoguo/dsh-redact-gateway/blob/0a971d48b8f5915a01829164efe1b5d6b8ae8671/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.2-rc.1 <0.4.0-0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-redact-gateway",
+        "versions": [
+          {
+            "version": "1.0.0",
+            "publishTimestamp": 1794235001,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/luokexiaoguo/dsh-redact-gateway",
+              "commit": "0a971d48b8f5915a01829164efe1b5d6b8ae8671"
+            },
+            "engines": {
+              "dsh": ">=0.2.2-rc.1 <0.4.0-0"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/luokexiaoguo/dsh-redact-gateway",
+    "commit": "0a971d48b8f5915a01829164efe1b5d6b8ae8671",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-10T05:57:36.880Z"
+}

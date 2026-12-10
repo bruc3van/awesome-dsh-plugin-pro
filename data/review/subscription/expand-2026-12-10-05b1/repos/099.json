@@ -1,0 +1,134 @@
+{
+  "full_name": "SPLBridge/dsh-prompt-translator",
+  "originalPosition": 99,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 99,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-10T05:57:04.252Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "f998d09de2fbd973440dd321a5a7d996f873ffc46099f8f99eee2daa2af54b24",
+      "url": "https://github.com/SPLBridge/dsh-prompt-translator/blob/90742c081b228469f44dc916d1681db9533ca481/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "dsh-prompt-translator",
+          "command": "dsh plugin --profile web add dsh-prompt-translator",
+          "profile": "web"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-prompt-translator",
+      "version": "0.1.6",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/SPLBridge/dsh-prompt-translator",
+        "commit": "90742c081b228469f44dc916d1681db9533ca481"
+      },
+      "manifestSha256": "12ccd412b1ae9687542e26bb53b47c5f507af2b2239763823376087d2429105e",
+      "manifestUrl": "https://github.com/SPLBridge/dsh-prompt-translator/blob/90742c081b228469f44dc916d1681db9533ca481/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.1.0-rc.6",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-prompt-translator",
+        "versions": [
+          {
+            "version": "0.1.6",
+            "publishTimestamp": 1796463267,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/SPLBridge/dsh-prompt-translator",
+              "commit": "90742c081b228469f44dc916d1681db9533ca481"
+            },
+            "engines": {
+              "dsh": ">=0.1.0-rc.6"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "target": "dsh-prompt-translator",
+      "origin": "npm",
+      "name": "dsh-prompt-translator",
+      "status": "eligible_metadata",
+      "plugin": {
+        "name": "dsh-prompt-translator",
+        "title": {
+          "en": "Prompt translator",
+          "zh": "提示词翻译"
+        },
+        "description": {
+          "en": "Rewrite each draft with a model of your choice before sending. Edit, regenerate or discard without turning translation off.",
+          "zh": "在发送前使用指定模型改写草稿。可编辑、重新生成或放弃；开关保持激活，直到手动关闭。"
+        },
+        "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzNiIgaGVpZ2h0PSIzNiIgdmlld0JveD0iMCAwIDM2IDM2Ij48ZyBmaWxsPSJub25lIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIHN0cm9rZS13aWR0aD0iMi4zIj48cGF0aCBzdHJva2U9IiM1NDc4YWIiIGQ9Ik0yMyAyMnYxYTIgMiAwIDAgMS0yIDJoLTdsLTUgNHYtNEg4YTIgMiAwIDAgMS0yLTJWMTJhMiAyIDAgMCAxIDItMmgxMW0tOSA2aDVtLTUgNGgzIi8+PHBhdGggc3Ryb2tlPSIjNjA5NjgzIiBkPSJtMTggMTkgMS00IDgtOCAzIDMtOCA4LTQgMXptNy0xMCAzIDMiLz48L2c+PC9zdmc+",
+        "versions": [
+          {
+            "version": "0.1.6",
+            "publishTimestamp": 1796463197,
+            "source": {
+              "type": "npm"
+            },
+            "engines": {
+              "dsh": ">=0.1.0-rc.6"
+            }
+          }
+        ]
+      },
+      "registrySha256": "656a5d2a11d53e15350838a37ceb0599d20fa90174a21ea613807e7350a61595",
+      "evidence": [
+        {
+          "name": "dsh-prompt-translator",
+          "version": "0.1.6",
+          "tarball": "https://registry.npmjs.org/dsh-prompt-translator/-/dsh-prompt-translator-0.1.6.tgz",
+          "integrity": "sha512-dsWyb7K/umbpXhJXkJERPY6raBkd4hccWawB8RhralKKgpIzLOSn3GEgmpg5DAF268tWpn7NlVNxt1Fi551VJg=="
+        }
+      ],
+      "diagnostics": [
+        {
+          "name": "dsh-prompt-translator",
+          "code": "icon_optimized",
+          "status": "info",
+          "reason": "内嵌 SVG 图标精简或转为不超过 72px 的 WebP",
+          "inputSha256": "0a0a39e7ed186fc22dad6ed2578e2d297f19b024d3ff7ee1bc4f34bead575047",
+          "outputSha256": "aa8667aee2908c00bdd94b35b3403910cea760d758e975f5dbfac87d59a47674",
+          "inputBytes": 352,
+          "outputBytes": 351
+        }
+      ],
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "dsh-prompt-translator",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/SPLBridge/dsh-prompt-translator",
+    "commit": "90742c081b228469f44dc916d1681db9533ca481",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-10T05:57:06.127Z"
+}

@@ -1,0 +1,58 @@
+{
+  "full_name": "MinTTT/dsh-freehand",
+  "originalPosition": 82,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 82,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-10T05:56:58.433Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "20344aee0206819be151895e432b760cd72192f58738a00e4e42d50415ef5568",
+      "url": "https://github.com/MinTTT/dsh-freehand/blob/c62f4852883d272ff411cd21da6c0ff94d20ef0e/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.zh-CN.md",
+      "sha256": "0285a9bad6447e51de06cd9929329d23fba61ced1a6c734b377ab7754ecd7cf8",
+      "url": "https://github.com/MinTTT/dsh-freehand/blob/c62f4852883d272ff411cd21da6c0ff94d20ef0e/README.zh-CN.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@local/dsh-freehand",
+      "version": "0.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/MinTTT/dsh-freehand",
+        "commit": "c62f4852883d272ff411cd21da6c0ff94d20ef0e"
+      },
+      "manifestSha256": "aba2a2fa6ff0d6cadce4ff8099bd533630681b6bb1e6100255fed9bf75f4eaf1",
+      "manifestUrl": "https://github.com/MinTTT/dsh-freehand/blob/c62f4852883d272ff411cd21da6c0ff94d20ef0e/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/MinTTT/dsh-freehand",
+    "commit": "c62f4852883d272ff411cd21da6c0ff94d20ef0e",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-10T05:57:00.248Z"
+}

@@ -1,0 +1,215 @@
+{
+  "full_name": "LingFengZZZ/dsh-shared-workspaces",
+  "originalPosition": 31,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 31,
+  "batch": 1,
+  "stargazers_count": 4,
+  "startedAt": "2026-12-10T05:56:38.550Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "readme.md",
+      "sha256": "f6c5f4749ce416dc098ab379cb9f1b973729abebfb8350f352b50f7d4fbee0c7",
+      "url": "https://github.com/LingFengZZZ/dsh-shared-workspaces/blob/74aa27a98466843d125c7ecdb710a5b383cf1f5d/readme.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-shared-workspaces",
+      "version": "0.12.0",
+      "path": "build/0.12.0/bundle",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/LingFengZZZ/dsh-shared-workspaces",
+        "commit": "74aa27a98466843d125c7ecdb710a5b383cf1f5d",
+        "path": "build/0.12.0/bundle"
+      },
+      "manifestSha256": "f9802cf6c39dc7e0a3c397d1c613d51faf25fc49e0123ad5384d1764253869b9",
+      "manifestUrl": "https://github.com/LingFengZZZ/dsh-shared-workspaces/blob/74aa27a98466843d125c7ecdb710a5b383cf1f5d/build/0.12.0/bundle/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.2-rc.5 <0.3.0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-shared-workspaces",
+        "versions": [
+          {
+            "version": "0.12.0",
+            "publishTimestamp": 1796881428,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/LingFengZZZ/dsh-shared-workspaces",
+              "commit": "74aa27a98466843d125c7ecdb710a5b383cf1f5d",
+              "path": "build/0.12.0/bundle"
+            },
+            "engines": {
+              "dsh": ">=0.2.2-rc.5 <0.3.0"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-shared-workspaces",
+      "version": "0.12.1",
+      "path": "build/0.12.1/bundle",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/LingFengZZZ/dsh-shared-workspaces",
+        "commit": "74aa27a98466843d125c7ecdb710a5b383cf1f5d",
+        "path": "build/0.12.1/bundle"
+      },
+      "manifestSha256": "94c77590de3599a15f4872f1f52cfe9f261f7560a27ef1fcc773904d034c816c",
+      "manifestUrl": "https://github.com/LingFengZZZ/dsh-shared-workspaces/blob/74aa27a98466843d125c7ecdb710a5b383cf1f5d/build/0.12.1/bundle/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.2-rc.5 <0.3.0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-shared-workspaces",
+        "versions": [
+          {
+            "version": "0.12.1",
+            "publishTimestamp": 1796881428,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/LingFengZZZ/dsh-shared-workspaces",
+              "commit": "74aa27a98466843d125c7ecdb710a5b383cf1f5d",
+              "path": "build/0.12.1/bundle"
+            },
+            "engines": {
+              "dsh": ">=0.2.2-rc.5 <0.3.0"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-shared-workspaces",
+      "version": "0.12.2",
+      "path": "build/0.12.2/bundle",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/LingFengZZZ/dsh-shared-workspaces",
+        "commit": "74aa27a98466843d125c7ecdb710a5b383cf1f5d",
+        "path": "build/0.12.2/bundle"
+      },
+      "manifestSha256": "638d1025817924ef10a9c94165431f5636d7f9e141fa38cd381aab8a773eb9a7",
+      "manifestUrl": "https://github.com/LingFengZZZ/dsh-shared-workspaces/blob/74aa27a98466843d125c7ecdb710a5b383cf1f5d/build/0.12.2/bundle/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.2-rc.5 <0.3.0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-shared-workspaces",
+        "versions": [
+          {
+            "version": "0.12.2",
+            "publishTimestamp": 1796881428,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/LingFengZZZ/dsh-shared-workspaces",
+              "commit": "74aa27a98466843d125c7ecdb710a5b383cf1f5d",
+              "path": "build/0.12.2/bundle"
+            },
+            "engines": {
+              "dsh": ">=0.2.2-rc.5 <0.3.0"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-shared-workspaces",
+      "version": "0.12.3",
+      "path": "build/0.12.3/bundle",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/LingFengZZZ/dsh-shared-workspaces",
+        "commit": "74aa27a98466843d125c7ecdb710a5b383cf1f5d",
+        "path": "build/0.12.3/bundle"
+      },
+      "manifestSha256": "caa6e0d2c9ec9a449f2b3e46c27593e0e8e6b458461a37679b6516d971cb863c",
+      "manifestUrl": "https://github.com/LingFengZZZ/dsh-shared-workspaces/blob/74aa27a98466843d125c7ecdb710a5b383cf1f5d/build/0.12.3/bundle/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.2-rc.5 <0.3.0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-shared-workspaces",
+        "versions": [
+          {
+            "version": "0.12.3",
+            "publishTimestamp": 1796881428,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/LingFengZZZ/dsh-shared-workspaces",
+              "commit": "74aa27a98466843d125c7ecdb710a5b383cf1f5d",
+              "path": "build/0.12.3/bundle"
+            },
+            "engines": {
+              "dsh": ">=0.2.2-rc.5 <0.3.0"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-shared-workspaces",
+      "version": "0.12.3",
+      "path": "development/src",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/LingFengZZZ/dsh-shared-workspaces",
+        "commit": "74aa27a98466843d125c7ecdb710a5b383cf1f5d",
+        "path": "development/src"
+      },
+      "manifestSha256": "caa6e0d2c9ec9a449f2b3e46c27593e0e8e6b458461a37679b6516d971cb863c",
+      "manifestUrl": "https://github.com/LingFengZZZ/dsh-shared-workspaces/blob/74aa27a98466843d125c7ecdb710a5b383cf1f5d/development/src/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.2-rc.5 <0.3.0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-shared-workspaces",
+        "versions": [
+          {
+            "version": "0.12.3",
+            "publishTimestamp": 1796881428,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/LingFengZZZ/dsh-shared-workspaces",
+              "commit": "74aa27a98466843d125c7ecdb710a5b383cf1f5d",
+              "path": "development/src"
+            },
+            "engines": {
+              "dsh": ">=0.2.2-rc.5 <0.3.0"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/LingFengZZZ/dsh-shared-workspaces",
+    "commit": "74aa27a98466843d125c7ecdb710a5b383cf1f5d",
+    "releaseTags": 79,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-10T05:56:41.119Z"
+}

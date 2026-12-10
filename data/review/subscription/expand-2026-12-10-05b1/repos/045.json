@@ -1,0 +1,48 @@
+{
+  "full_name": "wula1223/dsh-plugin-dev",
+  "originalPosition": 45,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 45,
+  "batch": 1,
+  "stargazers_count": 2,
+  "startedAt": "2026-12-10T05:56:45.909Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "04a8bed6248d8222b585fad81765cb2f907ebc4c577598fcc46da8fc80da9397",
+      "url": "https://github.com/wula1223/dsh-plugin-dev/blob/0392094efbd5a910e1b10c3377ddaa63d1ee4dca/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.en.md",
+      "sha256": "7793aa60a220fac5673cca5750328c6876d685d40cc2a92864a53967c4cb2eda",
+      "url": "https://github.com/wula1223/dsh-plugin-dev/blob/0392094efbd5a910e1b10c3377ddaa63d1ee4dca/README.en.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/wula1223/dsh-plugin-dev",
+    "commit": "0392094efbd5a910e1b10c3377ddaa63d1ee4dca",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "rootManifest": {
+    "name": null,
+    "version": null,
+    "dsh": null,
+    "engines": null
+  },
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-10T05:56:47.357Z"
+}

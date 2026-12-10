@@ -1,0 +1,50 @@
+{
+  "full_name": "ctxcompact/context-compact",
+  "originalPosition": 147,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 147,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-10T05:57:18.187Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "09c1a88fa5ce1e484bb9cc823038b661962b32bc662d63bba2d1dc014c742aa7",
+      "url": "https://github.com/ctxcompact/context-compact/blob/5fccba18500a8fa8f9a599ea51da6a611a198abe/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "context-compact",
+      "version": "1.9.8",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/ctxcompact/context-compact",
+        "commit": "5fccba18500a8fa8f9a599ea51da6a611a198abe"
+      },
+      "manifestSha256": "58442ed1ba93ec6e974b90a6c98f47fd0567aee3c996273a6fb534267ca4ae6e",
+      "manifestUrl": "https://github.com/ctxcompact/context-compact/blob/5fccba18500a8fa8f9a599ea51da6a611a198abe/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/ctxcompact/context-compact",
+    "commit": "5fccba18500a8fa8f9a599ea51da6a611a198abe",
+    "releaseTags": 23,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-10T05:57:19.596Z"
+}

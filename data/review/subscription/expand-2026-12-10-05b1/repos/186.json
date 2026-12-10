@@ -1,0 +1,43 @@
+{
+  "full_name": "juliandzzz/dsh-ptc-kit",
+  "originalPosition": 186,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 186,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-10T05:57:31.588Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "a795a58bc414927d796ebc41a94b28b195f07d09ac233fd6fd2119a3850662e8",
+      "url": "https://github.com/juliandzzz/dsh-ptc-kit/blob/ae8c85238b51687ed43131eca38d14ca62566e67/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/juliandzzz/dsh-ptc-kit",
+    "commit": "ae8c85238b51687ed43131eca38d14ca62566e67",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "rootManifest": {
+    "name": "dsh-ptc-kit",
+    "version": "0.1.0",
+    "dsh": null,
+    "engines": {
+      "node": ">=22",
+      "dsh": "^0.2.3-alpha.4"
+    }
+  },
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-10T05:57:33.285Z"
+}

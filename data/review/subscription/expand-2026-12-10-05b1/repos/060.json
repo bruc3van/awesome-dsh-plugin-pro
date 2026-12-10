@@ -1,0 +1,58 @@
+{
+  "full_name": "FomoGoMan/dsh-shared-terminal",
+  "originalPosition": 60,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 60,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-10T05:56:50.848Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "22c3b93ad5977059581c9f01b43903d3585b6795e08677dc7c6214c98d2f06f0",
+      "url": "https://github.com/FomoGoMan/dsh-shared-terminal/blob/3197af1802c2add1f321ebec88a347972d28cff5/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    },
+    {
+      "path": "README.zh.md",
+      "sha256": "8b622ebd757badf976cb5e3e1b6b9e35c45bd4687a6f758d44bdfc3f2f3b8067",
+      "url": "https://github.com/FomoGoMan/dsh-shared-terminal/blob/3197af1802c2add1f321ebec88a347972d28cff5/README.zh.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-shared-terminal",
+      "version": "0.2.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/FomoGoMan/dsh-shared-terminal",
+        "commit": "3197af1802c2add1f321ebec88a347972d28cff5"
+      },
+      "manifestSha256": "d60c83f57cba8af294b186fbf54247dd7004e91d36f7b9a84aefa998cec1b3fd",
+      "manifestUrl": "https://github.com/FomoGoMan/dsh-shared-terminal/blob/3197af1802c2add1f321ebec88a347972d28cff5/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/FomoGoMan/dsh-shared-terminal",
+    "commit": "3197af1802c2add1f321ebec88a347972d28cff5",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "manual_install_review",
+  "finishedAt": "2026-12-10T05:56:52.651Z"
+}

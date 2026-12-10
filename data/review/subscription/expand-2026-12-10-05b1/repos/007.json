@@ -1,0 +1,190 @@
+{
+  "full_name": "agentrq/agentrq",
+  "originalPosition": 7,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 7,
+  "batch": 1,
+  "stargazers_count": 1210,
+  "startedAt": "2026-12-10T05:56:24.102Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "5329ac99fcd3f34b81da900299f129d7d8304e3dc0dcd10132f3e59e7c94ede7",
+      "url": "https://github.com/agentrq/agentrq/blob/6a93998ae2afd1a43ba4d48c477004e7d6b46260/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "@agentrq/dsh-plugin-agentrq",
+          "command": "npx @deepseek-ai/dsh plugin --profile agentrq-<workspace> add @agentrq/dsh-plugin-agentrq",
+          "profile": "agentrq-"
+        }
+      ]
+    },
+    {
+      "path": "README.zh-CN.md",
+      "sha256": "fbe3aea6e37373a528e205b574983e64aca5b98829fb982ca298828d08d6c229",
+      "url": "https://github.com/agentrq/agentrq/blob/6a93998ae2afd1a43ba4d48c477004e7d6b46260/README.zh-CN.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "@agentrq/dsh-plugin-agentrq",
+          "command": "npx @deepseek-ai/dsh plugin --profile agentrq-<workspace> add @agentrq/dsh-plugin-agentrq",
+          "profile": "agentrq-"
+        }
+      ]
+    },
+    {
+      "path": "plugins/chrome/README.md",
+      "sha256": "c95e5ef96cf0c677d58f9aa932469b52273ea72d6805e6c36c61bc8d7b2fb3b3",
+      "url": "https://github.com/agentrq/agentrq/blob/6a93998ae2afd1a43ba4d48c477004e7d6b46260/plugins/chrome/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "cli/agentrq-ws/README.md",
+      "sha256": "eef4dcf064637f8d4ed2e61bdb88ff4e76ea79f75e70bf6c8d688f7a8d2a1960",
+      "url": "https://github.com/agentrq/agentrq/blob/6a93998ae2afd1a43ba4d48c477004e7d6b46260/cli/agentrq-ws/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "plugins/claude/agentrq/README.md",
+      "sha256": "81968536c20e033560fba4ee90c03c0d2745fa54504011814f24517df609dd91",
+      "url": "https://github.com/agentrq/agentrq/blob/6a93998ae2afd1a43ba4d48c477004e7d6b46260/plugins/claude/agentrq/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "plugins/claude/agentrq-custom-supervisor/README.md",
+      "sha256": "4183ffcb05c4612a3110978925fa52805e0829ea94e9d7c0c23d7ddb1a132a60",
+      "url": "https://github.com/agentrq/agentrq/blob/6a93998ae2afd1a43ba4d48c477004e7d6b46260/plugins/claude/agentrq-custom-supervisor/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "plugins/claude/agentrq-workspace/README.md",
+      "sha256": "99211d7309280241e564512ddd5b3373a9888fa49b494fdebd53645ec3067a5e",
+      "url": "https://github.com/agentrq/agentrq/blob/6a93998ae2afd1a43ba4d48c477004e7d6b46260/plugins/claude/agentrq-workspace/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "plugins/cursor/agentrq/README.md",
+      "sha256": "da280ea91895aacd30cbf1ea476a13c63236e258a27271ee6d1f59135ca2906d",
+      "url": "https://github.com/agentrq/agentrq/blob/6a93998ae2afd1a43ba4d48c477004e7d6b46260/plugins/cursor/agentrq/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "plugins/cursor/agentrq-workspace/README.md",
+      "sha256": "1b22dc6eae5591219435421d03a6240138c661a81c1372e67754fd149cc9ee9a",
+      "url": "https://github.com/agentrq/agentrq/blob/6a93998ae2afd1a43ba4d48c477004e7d6b46260/plugins/cursor/agentrq-workspace/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "plugins/gemini/README.md",
+      "sha256": "57e82774cce9fc4ff837da972cc37c15fdb762d24cdac3774d06fd2557276d0b",
+      "url": "https://github.com/agentrq/agentrq/blob/6a93998ae2afd1a43ba4d48c477004e7d6b46260/plugins/gemini/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "plugins/deepseek-harness/README.md",
+      "sha256": "f7ec573ab45e2e05cf40ff6e3e6e49025fa0367b120217b1623b22206a605c72",
+      "url": "https://github.com/agentrq/agentrq/blob/6a93998ae2afd1a43ba4d48c477004e7d6b46260/plugins/deepseek-harness/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "@agentrq/dsh-plugin-agentrq",
+          "command": "npx @deepseek-ai/dsh plugin --profile agentrq-<workspace> add @agentrq/dsh-plugin-agentrq",
+          "profile": "agentrq-"
+        },
+        {
+          "install": "@agentrq/dsh-plugin-agentrq",
+          "command": "npx @deepseek-ai/dsh plugin --profile web add @agentrq/dsh-plugin-agentrq",
+          "profile": "web"
+        },
+        {
+          "install": "@agentrq/dsh-plugin-agentrq",
+          "command": "npx @deepseek-ai/dsh plugin --profile agentrq-acme add @agentrq/dsh-plugin-agentrq",
+          "profile": "agentrq-acme"
+        },
+        {
+          "install": "@agentrq/dsh-plugin-agentrq",
+          "command": "npx @deepseek-ai/dsh plugin --profile agentrq-beta add @agentrq/dsh-plugin-agentrq",
+          "profile": "agentrq-beta"
+        }
+      ]
+    },
+    {
+      "path": "integrations/slack/README.md",
+      "sha256": "44b4a83eed2638c31e26f871b502a8c97017a16fd1407c6f2f70d10eb312dea5",
+      "url": "https://github.com/agentrq/agentrq/blob/6a93998ae2afd1a43ba4d48c477004e7d6b46260/integrations/slack/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@agentrq/dsh-plugin-agentrq",
+      "version": "0.2.8",
+      "path": "plugins/deepseek-harness",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/agentrq/agentrq",
+        "commit": "6a93998ae2afd1a43ba4d48c477004e7d6b46260",
+        "path": "plugins/deepseek-harness"
+      },
+      "manifestSha256": "6d64169543fec4766695037850c31560d73ae8a85db44a2e33e90d8039ed6e03",
+      "manifestUrl": "https://github.com/agentrq/agentrq/blob/6a93998ae2afd1a43ba4d48c477004e7d6b46260/plugins/deepseek-harness/package.json",
+      "status": "needs_upstream_declaration",
+      "reason": "no DSH version satisfies every DSH peer range: ^0.1.0-rc.1, ^0.0.1-rc.1",
+      "declaredRange": null
+    },
+    {
+      "target": "@agentrq/dsh-plugin-agentrq",
+      "origin": "npm",
+      "name": "@agentrq/dsh-plugin-agentrq",
+      "version": "0.2.8",
+      "code": "invalid_host_range",
+      "status": "needs_upstream_declaration",
+      "reason": "no DSH version satisfies every DSH peer range: ^0.0.1-rc.1, ^0.1.0-rc.1",
+      "statusCode": "invalid_host_range",
+      "registrySha256": "0e4bc3b84dc1a0de98ce7ee1acc9fb16668eb90de36904a595ef315328bbe299"
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "@agentrq/dsh-plugin-agentrq",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/agentrq/agentrq",
+    "commit": "6a93998ae2afd1a43ba4d48c477004e7d6b46260",
+    "releaseTags": 202,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "needs_upstream_declaration",
+  "finishedAt": "2026-12-10T05:56:32.548Z"
+}

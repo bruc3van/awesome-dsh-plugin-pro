@@ -1,0 +1,74 @@
+{
+  "full_name": "Parado-D/stata-copilot",
+  "originalPosition": 94,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 94,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-10T05:57:02.895Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "449694c30f3c7c8a01c5614d08ead0d29f9e3ef9d4b23750d69cb0d4e04c1675",
+      "url": "https://github.com/Parado-D/stata-copilot/blob/6b35df69f42bc2947e6b1af8b805e4ea8d87d5da/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    },
+    {
+      "path": "README.zh-CN.md",
+      "sha256": "da15a2674aa96624b2a8145ae17186810423519b7bcae9bd171b82e1399a87db",
+      "url": "https://github.com/Parado-D/stata-copilot/blob/6b35df69f42bc2947e6b1af8b805e4ea8d87d5da/README.zh-CN.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "stata-copilot",
+      "version": "0.6.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Parado-D/stata-copilot",
+        "commit": "6b35df69f42bc2947e6b1af8b805e4ea8d87d5da"
+      },
+      "manifestSha256": "6b4640a8d2d1cab535a94c1bcf4264ab7b4b84dbc61751c1f5aab0d6fa075391",
+      "manifestUrl": "https://github.com/Parado-D/stata-copilot/blob/6b35df69f42bc2947e6b1af8b805e4ea8d87d5da/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "stata-copilot",
+        "versions": [
+          {
+            "version": "0.6.0",
+            "publishTimestamp": 1796802690,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Parado-D/stata-copilot",
+              "commit": "6b35df69f42bc2947e6b1af8b805e4ea8d87d5da"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Parado-D/stata-copilot",
+    "commit": "6b35df69f42bc2947e6b1af8b805e4ea8d87d5da",
+    "releaseTags": 5,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-10T05:57:04.954Z"
+}

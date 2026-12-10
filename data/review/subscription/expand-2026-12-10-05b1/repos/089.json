@@ -1,0 +1,69 @@
+{
+  "full_name": "Noah-Liu-Xue/dsh-plugin-local-console",
+  "originalPosition": 89,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 89,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-10T05:57:00.693Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "0355bc28a1732b82e181f7ddb6d056fb162bea5b163d1a334e1217fe791c6794",
+      "url": "https://github.com/Noah-Liu-Xue/dsh-plugin-local-console/blob/b8b226cb271ca446852cb3431fd5a048810fdbff/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-plugin-local-console",
+      "version": "0.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Noah-Liu-Xue/dsh-plugin-local-console",
+        "commit": "b8b226cb271ca446852cb3431fd5a048810fdbff"
+      },
+      "manifestSha256": "836b4635f734daa4249b94855fa1d0259288fc81f1bcd964f7ca31df9b67391e",
+      "manifestUrl": "https://github.com/Noah-Liu-Xue/dsh-plugin-local-console/blob/b8b226cb271ca446852cb3431fd5a048810fdbff/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.0 <0.3.0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-plugin-local-console",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1796462677,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Noah-Liu-Xue/dsh-plugin-local-console",
+              "commit": "b8b226cb271ca446852cb3431fd5a048810fdbff"
+            },
+            "engines": {
+              "dsh": ">=0.2.0 <0.3.0"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Noah-Liu-Xue/dsh-plugin-local-console",
+    "commit": "b8b226cb271ca446852cb3431fd5a048810fdbff",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-10T05:57:02.291Z"
+}

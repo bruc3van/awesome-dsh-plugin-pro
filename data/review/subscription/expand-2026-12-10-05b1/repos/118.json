@@ -1,0 +1,62 @@
+{
+  "full_name": "YZz-S/dsh-exit-guard",
+  "originalPosition": 118,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 118,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-10T05:57:10.161Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "48e45d76618d36ed0e44861624bd6b2795a558de1db1f19fbc0bc4a8e4d8a4be",
+      "url": "https://github.com/YZz-S/dsh-exit-guard/blob/22953a4933c7d3ea9ccd336816fd33f2ee8063e4/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "https://github.com/YZz-S/dsh-exit-guard",
+          "command": "dsh plugin --profile web add github:YZz-S/dsh-exit-guard",
+          "profile": "web"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@local/dsh-exit-guard",
+      "version": "0.5.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/YZz-S/dsh-exit-guard",
+        "commit": "22953a4933c7d3ea9ccd336816fd33f2ee8063e4"
+      },
+      "manifestSha256": "099b2071fae5ef73d28fe9ac6fa5cf260b4cb0c1290f5fe9ca8473966a30c656",
+      "manifestUrl": "https://github.com/YZz-S/dsh-exit-guard/blob/22953a4933c7d3ea9ccd336816fd33f2ee8063e4/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "https://github.com/YZz-S/dsh-exit-guard",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/YZz-S/dsh-exit-guard",
+    "commit": "22953a4933c7d3ea9ccd336816fd33f2ee8063e4",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-10T05:57:11.633Z"
+}

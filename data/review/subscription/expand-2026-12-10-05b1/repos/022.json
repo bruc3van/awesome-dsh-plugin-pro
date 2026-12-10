@@ -1,0 +1,71 @@
+{
+  "full_name": "BrokkAi/bifrost",
+  "originalPosition": 22,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 22,
+  "batch": 1,
+  "stargazers_count": 23,
+  "startedAt": "2026-12-10T05:56:33.052Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "26083fd54574f68bc5c1c70873ab02ad649079726f165c0b5cf39a13f32ec3a4",
+      "url": "https://github.com/BrokkAi/bifrost/blob/cfe20b4efbea5039625983bf82baf1dd9dc76e89/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@brokkai/dsh-plugin-bifrost",
+      "version": "0.15.5",
+      "path": "plugins/bifrost-dsh",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/BrokkAi/bifrost",
+        "commit": "cfe20b4efbea5039625983bf82baf1dd9dc76e89",
+        "path": "plugins/bifrost-dsh"
+      },
+      "manifestSha256": "753688cd93dc287d615dbe065d5bc175ef0e954bb375b527f677114431e4ef3c",
+      "manifestUrl": "https://github.com/BrokkAi/bifrost/blob/cfe20b4efbea5039625983bf82baf1dd9dc76e89/plugins/bifrost-dsh/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.1.0-rc.6",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "@brokkai/dsh-plugin-bifrost",
+        "versions": [
+          {
+            "version": "0.15.5",
+            "publishTimestamp": 1795951392,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/BrokkAi/bifrost",
+              "commit": "cfe20b4efbea5039625983bf82baf1dd9dc76e89",
+              "path": "plugins/bifrost-dsh"
+            },
+            "engines": {
+              "dsh": ">=0.1.0-rc.6"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/BrokkAi/bifrost",
+    "commit": "cfe20b4efbea5039625983bf82baf1dd9dc76e89",
+    "releaseTags": 32,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-10T05:56:36.132Z"
+}

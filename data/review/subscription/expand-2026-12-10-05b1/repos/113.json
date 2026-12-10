@@ -1,0 +1,116 @@
+{
+  "full_name": "WmjXiaoJun/dsh-vox",
+  "originalPosition": 113,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 113,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-10T05:57:08.461Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "9211e66d537e8801c88fd6601e533a5b497021f9462772f9e9c17d56e23f8541",
+      "url": "https://github.com/WmjXiaoJun/dsh-vox/blob/d891b66e3b0970561a99bd494bd5c13a67732f4b/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "https://github.com/WmjXiaoJun/dsh-vox",
+          "command": "dsh plugin add github:WmjXiaoJun/dsh-vox",
+          "profile": "default"
+        },
+        {
+          "install": "https://github.com/WmjXiaoJun/dsh-vox/releases/download/v0.9.0/dsh-vox-0.9.0.tgz",
+          "command": "dsh plugin add https://github.com/WmjXiaoJun/dsh-vox/releases/download/v0.9.0/dsh-vox-0.9.0.tgz",
+          "profile": "default"
+        }
+      ]
+    },
+    {
+      "path": "README.zh.md",
+      "sha256": "ba5356010acc61449c370c1bba0248614265325fd2685a3ada983d9a85f328c7",
+      "url": "https://github.com/WmjXiaoJun/dsh-vox/blob/d891b66e3b0970561a99bd494bd5c13a67732f4b/README.zh.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "https://github.com/WmjXiaoJun/dsh-vox",
+          "command": "dsh plugin add github:WmjXiaoJun/dsh-vox",
+          "profile": "default"
+        },
+        {
+          "install": "https://github.com/WmjXiaoJun/dsh-vox/releases/download/v0.9.0/dsh-vox-0.9.0.tgz",
+          "command": "dsh plugin add https://github.com/WmjXiaoJun/dsh-vox/releases/download/v0.9.0/dsh-vox-0.9.0.tgz",
+          "profile": "default"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-vox",
+      "version": "0.9.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/WmjXiaoJun/dsh-vox",
+        "commit": "d891b66e3b0970561a99bd494bd5c13a67732f4b"
+      },
+      "manifestSha256": "a9d40b752b35b6338aa8ea821f650ce69b82281c2e4a91758cf5a5803c67d240",
+      "manifestUrl": "https://github.com/WmjXiaoJun/dsh-vox/blob/d891b66e3b0970561a99bd494bd5c13a67732f4b/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.3-0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": false,
+      "plugin": {
+        "name": "dsh-vox",
+        "versions": [
+          {
+            "version": "0.9.0",
+            "publishTimestamp": 1796704101,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/WmjXiaoJun/dsh-vox",
+              "commit": "d891b66e3b0970561a99bd494bd5c13a67732f4b"
+            },
+            "engines": {
+              "dsh": ">=0.2.3-0"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "target": "https://github.com/WmjXiaoJun/dsh-vox/releases/download/v0.9.0/dsh-vox-0.9.0.tgz",
+      "status": "unsupported_source",
+      "code": "unsupported_tarball",
+      "reason": "format-1 不支持直接 tarball 来源；需提供 npm 包或可核实的 Git 来源"
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "https://github.com/WmjXiaoJun/dsh-vox",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    },
+    {
+      "code": "documented_target_not_mapped",
+      "target": "https://github.com/WmjXiaoJun/dsh-vox/releases/download/v0.9.0/dsh-vox-0.9.0.tgz",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/WmjXiaoJun/dsh-vox",
+    "commit": "d891b66e3b0970561a99bd494bd5c13a67732f4b",
+    "releaseTags": 2,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-10T05:57:10.365Z"
+}

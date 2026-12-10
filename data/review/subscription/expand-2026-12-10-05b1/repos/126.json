@@ -1,0 +1,77 @@
+{
+  "full_name": "ZERO4OREZ/dsh-CtrlF-CmdF",
+  "originalPosition": 126,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 126,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-10T05:57:12.832Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "abd7746abb8c5a6a1521e3ad10c71ce938b5c1f60f1205a23138d05435106ad2",
+      "url": "https://github.com/ZERO4OREZ/dsh-CtrlF-CmdF/blob/784b6a2803d4cc08cb558dfb85305bc9486540a6/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.zh.md",
+      "sha256": "4f4340ee3ef07c7255f7767a22ece90d491e021493c959c0b5ed7b2eb1a57d79",
+      "url": "https://github.com/ZERO4OREZ/dsh-CtrlF-CmdF/blob/784b6a2803d4cc08cb558dfb85305bc9486540a6/README.zh.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@local/conversation-find",
+      "version": "1.3.4",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/ZERO4OREZ/dsh-CtrlF-CmdF",
+        "commit": "784b6a2803d4cc08cb558dfb85305bc9486540a6"
+      },
+      "manifestSha256": "76113363fc21d7c887e2d5abe9a5e7cb2b44564d22f1d3d05d1faf81c82c640c",
+      "manifestUrl": "https://github.com/ZERO4OREZ/dsh-CtrlF-CmdF/blob/784b6a2803d4cc08cb558dfb85305bc9486540a6/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.2-rc.5",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "@local/conversation-find",
+        "versions": [
+          {
+            "version": "1.3.4",
+            "publishTimestamp": 1796726641,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/ZERO4OREZ/dsh-CtrlF-CmdF",
+              "commit": "784b6a2803d4cc08cb558dfb85305bc9486540a6"
+            },
+            "engines": {
+              "dsh": ">=0.2.2-rc.5"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/ZERO4OREZ/dsh-CtrlF-CmdF",
+    "commit": "784b6a2803d4cc08cb558dfb85305bc9486540a6",
+    "releaseTags": 9,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-10T05:57:14.741Z"
+}

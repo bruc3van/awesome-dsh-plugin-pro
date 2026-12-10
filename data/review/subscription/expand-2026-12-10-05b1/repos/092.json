@@ -1,0 +1,160 @@
+{
+  "full_name": "Oak-liuhj/dsh-session-rollover",
+  "originalPosition": 92,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 92,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-10T05:57:02.291Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "fc5ef77af9c28cc6e8c3c790e07f40f12bbb637193cb731b88c649ac538c208e",
+      "url": "https://github.com/Oak-liuhj/dsh-session-rollover/blob/23ff1a84f7422e497e7c3b7b2ce190d758063f2e/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "dsh-session-rollover",
+          "command": "dsh plugin --profile desktop add dsh-session-rollover",
+          "profile": "desktop"
+        },
+        {
+          "install": "https://github.com/Oak-liuhj/dsh-session-rollover",
+          "command": "dsh plugin --profile desktop add github:Oak-liuhj/dsh-session-rollover",
+          "profile": "desktop"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-session-rollover",
+      "version": "1.2.1",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Oak-liuhj/dsh-session-rollover",
+        "commit": "23ff1a84f7422e497e7c3b7b2ce190d758063f2e"
+      },
+      "manifestSha256": "4cf116bb81c1f32b15814a9acfa661d3ba5518b2446b891632161756d0315e25",
+      "manifestUrl": "https://github.com/Oak-liuhj/dsh-session-rollover/blob/23ff1a84f7422e497e7c3b7b2ce190d758063f2e/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": "0.2.1-rc.5 || >=0.2.2-rc.1 <0.3.0-0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-session-rollover",
+        "versions": [
+          {
+            "version": "1.2.1",
+            "publishTimestamp": 1794668004,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Oak-liuhj/dsh-session-rollover",
+              "commit": "23ff1a84f7422e497e7c3b7b2ce190d758063f2e"
+            },
+            "engines": {
+              "dsh": "0.2.1-rc.5 || >=0.2.2-rc.1 <0.3.0-0"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "target": "dsh-session-rollover",
+      "origin": "npm",
+      "name": "dsh-session-rollover",
+      "status": "eligible_metadata",
+      "plugin": {
+        "name": "dsh-session-rollover",
+        "title": {
+          "en": "dsh-session-rollover",
+          "zh": "dsh-session-rollover"
+        },
+        "description": {
+          "en": "Split long conversations into volumes with todo handoff snapshots, source navigation and read-only archives in DSH Web and desktop.",
+          "zh": "长会话自动分卷，携带待办交接快照继续工作；支持来源回溯、归档只读和 Web / 桌面客户端。"
+        },
+        "author": "Oak-liuhj",
+        "homepage": "https://github.com/Oak-liuhj/dsh-session-rollover#readme",
+        "repository": {
+          "url": "https://github.com/Oak-liuhj/dsh-session-rollover"
+        },
+        "metadata": {
+          "keywords": [
+            "dsh-plugin",
+            "deepseek-harness",
+            "dsh",
+            "session",
+            "rollover",
+            "handoff",
+            "productivity"
+          ]
+        },
+        "icon": "data:image/webp;base64,UklGRqQDAABXRUJQVlA4WAoAAAAQAAAARwAARwAAQUxQSA4BAAARgBzJtpvqvIcHZYUnGhV7lADakw6lHPB7BaGnew/e/HfXvyKCkdtIiiZVQws3qn4Cnmg4dIZ5UQb+IaEs8mEHroE3uAaS9Ezln6M8pwka7p2nF6qE+o8nWgdRXqavch6ZMAijIIGSwT/JY/MyizbZwANoYMVKGRGtuEIDDSwoUU2qcIEGkh2FkRHuEmDJmtGpuUT38BjjD4fu6GELGq0ZLLTA9fZxxMKBbUm10JRlRSNU/Heeyozt5CM7ec1OfrSTZ+3kazt530z9wVA9xEx9xlK9CM4jk2gTCZQM3uFJDUwvVAn1H99a6yDKyxSNu1+VpOcYD7jynCYPv6Hh0BnmRfmnz2Yoi3zYgWvgAQBWUDggcAIAANAOAJ0BKkgASAA+lUCcSiWjoqGnsr0IsBKJYgDM//J8zfB3LrgmhS8wHnQ9GZ1J+8z4CJNNVnaCj28EBK3RBgfCRlwh76LYUDbIeKNTaggnuvxL4r3r8Qpvevv/S/9Q8f6W/ubd+iFG22itZJEb/Ve1XEnXhpaOrGVYC2+bdaAA/twJCde36/rHSNv/NV2M5/A83ske//4l1zOyXZ/XP65/Jx+b/oir/SdxCdOW9RwZaKWOuFM8K7/dIt1Rlw7JUw+e26/1Hvi/YNFX77vzznMsFCzIChXWFsYvZckn6hbGuY2Z0Na6PGkx8AfOZbDNM8Up52re+a56lrNZ3qqLlnpwHObuZOnFAvS69eUNr22Bm9v1cA4xk/WABQTfYm/V84XzWFO7ewD8BhQOjI4ZdnPub8+FtnC0ztqei+XpnN6bj50vchVNO5FpqfnLHFbMQ/zDu2CVV8oPTrHTzpREBGwIrs97LJHsoUAW5e8gKtvxyT5DOV/8n0Rf0uAxJ9h+4IBDFUiC1YtjigKphYGDq6JFPstmYsMtAxSA9hN1ugf8LBRj8f6bU0Cjjz/4gLqWeRs6vzCh8oIYtlTZzF1mkeJ38LrxTPcRyo5QLInoRThK/ujx5OaSrbqY8H5Pijs2xdlMfUQjJL+KhdZNgS32I9VAMHZ7LxFaNjYt2FpuxeOuKmvI7g8OODQaX4tsUA/Ga/iQM77KFIq+58mGu/I+XzTpAeNUrQLgUAxHc3C0it03V7HOfthmK/jgC43tY0A95AAB1Fr0oKA8BM2KjnpYOV74f658g6OcHzwv9lm5/NhGPYZqhqwroxCfoZwAxJYAAA==",
+        "versions": [
+          {
+            "version": "1.2.1",
+            "publishTimestamp": 1794667855,
+            "source": {
+              "type": "npm"
+            },
+            "engines": {
+              "dsh": "0.2.1-rc.5 || >=0.2.2-rc.1 <0.3.0-0"
+            }
+          }
+        ]
+      },
+      "registrySha256": "c7af2cc1fe264bdea5540ef43619fea5ae16252ec3fa8061bd614690a24062d7",
+      "evidence": [
+        {
+          "name": "dsh-session-rollover",
+          "version": "1.2.1",
+          "tarball": "https://registry.npmjs.org/dsh-session-rollover/-/dsh-session-rollover-1.2.1.tgz",
+          "integrity": "sha512-zcN4kHk9VxCr5YbDh2Wy7V/dOgeCdmTsOuyej7uCxv2UAuuG2MPxHRWRYMxa0iQ4wSG0YRxMnZD6FQT1bIpG9w=="
+        }
+      ],
+      "diagnostics": [
+        {
+          "name": "dsh-session-rollover",
+          "code": "icon_optimized",
+          "status": "info",
+          "reason": "内嵌位图图标重编码为不超过 72px 的 WebP",
+          "inputSha256": "908d15ca6f182bc7e1a27047f7d6fb3e8921a509a51b269a794f36dafdde1035",
+          "outputSha256": "c61c0bb01eed570cdab1841c6862fe8683ccd396e10b9acbe0a42ac528be02cd",
+          "inputBytes": 3159,
+          "outputBytes": 940
+        }
+      ],
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "dsh-session-rollover",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    },
+    {
+      "code": "documented_target_not_mapped",
+      "target": "https://github.com/Oak-liuhj/dsh-session-rollover",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Oak-liuhj/dsh-session-rollover",
+    "commit": "23ff1a84f7422e497e7c3b7b2ce190d758063f2e",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-10T05:57:04.000Z"
+}

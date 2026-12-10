@@ -1,0 +1,69 @@
+{
+  "full_name": "bauerelizabeth07139/dsh-pet-dafeiyu",
+  "originalPosition": 133,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 133,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-10T05:57:13.802Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "9512afcaf6200b6306289906851008461048e9c1941c4bfa86d26ceded9d50c8",
+      "url": "https://github.com/bauerelizabeth07139/dsh-pet-dafeiyu/blob/fc1ad4c0fa29ee29338a469c74ebe7776bf3d66a/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-pet-dafeiyu",
+      "version": "1.0.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/bauerelizabeth07139/dsh-pet-dafeiyu",
+        "commit": "fc1ad4c0fa29ee29338a469c74ebe7776bf3d66a"
+      },
+      "manifestSha256": "8ba3e922f493804eb4d401bace110f33e0b50ada44b035d5039eea9405961817",
+      "manifestUrl": "https://github.com/bauerelizabeth07139/dsh-pet-dafeiyu/blob/fc1ad4c0fa29ee29338a469c74ebe7776bf3d66a/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.1.5-rc.1 <0.2.0-0 || >=0.2.0-rc.0 <0.3.0-0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-pet-dafeiyu",
+        "versions": [
+          {
+            "version": "1.0.0",
+            "publishTimestamp": 1791557773,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/bauerelizabeth07139/dsh-pet-dafeiyu",
+              "commit": "fc1ad4c0fa29ee29338a469c74ebe7776bf3d66a"
+            },
+            "engines": {
+              "dsh": ">=0.1.5-rc.1 <0.2.0-0 || >=0.2.0-rc.0 <0.3.0-0"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/bauerelizabeth07139/dsh-pet-dafeiyu",
+    "commit": "fc1ad4c0fa29ee29338a469c74ebe7776bf3d66a",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-10T05:57:15.313Z"
+}

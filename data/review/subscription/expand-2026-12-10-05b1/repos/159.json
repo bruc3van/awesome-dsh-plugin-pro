@@ -1,0 +1,69 @@
+{
+  "full_name": "fubai-fenzhi/dsh-gate",
+  "originalPosition": 159,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 159,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-10T05:57:22.494Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "d85decd708e607d94f6ad99f40d71275ae6497a6873954ccbe640b7fbe6e392f",
+      "url": "https://github.com/fubai-fenzhi/dsh-gate/blob/f119aa079d6ee78fda805690641196eed729ab88/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@fubai-fenzhi/dsh-gate",
+      "version": "0.1.2",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/fubai-fenzhi/dsh-gate",
+        "commit": "f119aa079d6ee78fda805690641196eed729ab88"
+      },
+      "manifestSha256": "f0972b4d36bc594cd2bc7785d8152f021beaea59adea91f0fa001bd22c5654b7",
+      "manifestUrl": "https://github.com/fubai-fenzhi/dsh-gate/blob/f119aa079d6ee78fda805690641196eed729ab88/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.1-rc.3",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "@fubai-fenzhi/dsh-gate",
+        "versions": [
+          {
+            "version": "0.1.2",
+            "publishTimestamp": 1796752211,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/fubai-fenzhi/dsh-gate",
+              "commit": "f119aa079d6ee78fda805690641196eed729ab88"
+            },
+            "engines": {
+              "dsh": ">=0.2.1-rc.3"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/fubai-fenzhi/dsh-gate",
+    "commit": "f119aa079d6ee78fda805690641196eed729ab88",
+    "releaseTags": 3,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-10T05:57:24.080Z"
+}

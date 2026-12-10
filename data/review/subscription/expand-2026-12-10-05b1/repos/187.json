@@ -1,0 +1,78 @@
+{
+  "full_name": "jyz48prsbr-netizen/dsh-chatglm-link",
+  "originalPosition": 187,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 187,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-10T05:57:31.979Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "4e42037d8caa4c42ea4b4a659acd406f6cec15c531a578a6ea0aff4c77034c18",
+      "url": "https://github.com/jyz48prsbr-netizen/dsh-chatglm-link/blob/83cf11b6e771bed76471393283fa43d3260ef525/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "https://github.com/jyz48prsbr-netizen/dsh-chatglm-link",
+          "command": "dsh plugin --profile desktop add github:jyz48prsbr-netizen/dsh-chatglm-link",
+          "profile": "desktop"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-chatglm-link",
+      "version": "1.0.2",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/jyz48prsbr-netizen/dsh-chatglm-link",
+        "commit": "83cf11b6e771bed76471393283fa43d3260ef525"
+      },
+      "manifestSha256": "56bf792ac75d6e7720487afb3de72993b093f9362071aaeb5b0f494195f24d35",
+      "manifestUrl": "https://github.com/jyz48prsbr-netizen/dsh-chatglm-link/blob/83cf11b6e771bed76471393283fa43d3260ef525/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-chatglm-link",
+        "versions": [
+          {
+            "version": "1.0.2",
+            "publishTimestamp": 1796564293,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/jyz48prsbr-netizen/dsh-chatglm-link",
+              "commit": "83cf11b6e771bed76471393283fa43d3260ef525"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "https://github.com/jyz48prsbr-netizen/dsh-chatglm-link",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/jyz48prsbr-netizen/dsh-chatglm-link",
+    "commit": "83cf11b6e771bed76471393283fa43d3260ef525",
+    "releaseTags": 3,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-10T05:57:33.507Z"
+}

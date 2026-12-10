@@ -1,0 +1,91 @@
+{
+  "full_name": "Maopk/dsh-termux-kit",
+  "originalPosition": 79,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 79,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-10T05:56:57.646Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "d33f99b364c4e81aa7f396e20c2e581f05d7632fa59ba7dda42b8851832bd31c",
+      "url": "https://github.com/Maopk/dsh-termux-kit/blob/0c184e91afb77067e7362170d87cf87151d16c51/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.zh-CN.md",
+      "sha256": "dacac5e869bf48a14068f098a8b3e59fd60b672668ed81c008dd2077fac1b82a",
+      "url": "https://github.com/Maopk/dsh-termux-kit/blob/0c184e91afb77067e7362170d87cf87151d16c51/README.zh-CN.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-filepanel-local",
+      "version": "1.0.0",
+      "path": "plugins/dsh-filepanel-local",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Maopk/dsh-termux-kit",
+        "commit": "0c184e91afb77067e7362170d87cf87151d16c51",
+        "path": "plugins/dsh-filepanel-local"
+      },
+      "manifestSha256": "e30bfed160551fdb4c386d6b6b195f5f83452026eda470748d6e206ec6a6bde7",
+      "manifestUrl": "https://github.com/Maopk/dsh-termux-kit/blob/0c184e91afb77067e7362170d87cf87151d16c51/plugins/dsh-filepanel-local/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-mobile-local",
+      "version": "0.10.1",
+      "path": "plugins/dsh-mobile-local",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Maopk/dsh-termux-kit",
+        "commit": "0c184e91afb77067e7362170d87cf87151d16c51",
+        "path": "plugins/dsh-mobile-local"
+      },
+      "manifestSha256": "0e35c25295851ec7f12eaa06609932ec5949ee364dff48843acde021979b50de",
+      "manifestUrl": "https://github.com/Maopk/dsh-termux-kit/blob/0c184e91afb77067e7362170d87cf87151d16c51/plugins/dsh-mobile-local/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-selflook-local",
+      "version": "1.0.0",
+      "path": "plugins/dsh-selflook-local",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Maopk/dsh-termux-kit",
+        "commit": "0c184e91afb77067e7362170d87cf87151d16c51",
+        "path": "plugins/dsh-selflook-local"
+      },
+      "manifestSha256": "7cd5cc8e6b95d7adaadae90550694c6fc55f38df752e3b27a5248e50408c9e14",
+      "manifestUrl": "https://github.com/Maopk/dsh-termux-kit/blob/0c184e91afb77067e7362170d87cf87151d16c51/plugins/dsh-selflook-local/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Maopk/dsh-termux-kit",
+    "commit": "0c184e91afb77067e7362170d87cf87151d16c51",
+    "releaseTags": 13,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-10T05:57:00.668Z"
+}

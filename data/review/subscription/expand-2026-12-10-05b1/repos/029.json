@@ -1,0 +1,126 @@
+{
+  "full_name": "zdx8637-gitdog/dshmobile",
+  "originalPosition": 29,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 29,
+  "batch": 1,
+  "stargazers_count": 7,
+  "startedAt": "2026-12-10T05:56:37.824Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "6d5966ec2ded37257ee73a4d9f64fc126dfb25aaf9dfcdc38c54fd8bec830df2",
+      "url": "https://github.com/zdx8637-gitdog/dshmobile/blob/496f11616ffe5c7a3cd55dc5aed56f6c63ef9c9b/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "@zdx8637/dshmobile-bridge@latest",
+          "command": "npx -y @deepseek-ai/dsh plugin --profile web add @zdx8637/dshmobile-bridge@latest",
+          "profile": "web"
+        }
+      ]
+    },
+    {
+      "path": "README.zh.md",
+      "sha256": "3a413b559993428dc264c939f197517e7a9e25083253902af249a344fa2b61bf",
+      "url": "https://github.com/zdx8637-gitdog/dshmobile/blob/496f11616ffe5c7a3cd55dc5aed56f6c63ef9c9b/README.zh.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "@zdx8637/dshmobile-bridge@latest",
+          "command": "npx -y @deepseek-ai/dsh plugin --profile web add @zdx8637/dshmobile-bridge@latest",
+          "profile": "web"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@zdx8637/dshmobile-bridge",
+      "version": "1.1.7",
+      "path": "plugins",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/zdx8637-gitdog/dshmobile",
+        "commit": "496f11616ffe5c7a3cd55dc5aed56f6c63ef9c9b",
+        "path": "plugins"
+      },
+      "manifestSha256": "13a05b153208a7182cf8eee1a10cf08ceb0d86e81e1b00a24477b166837ebe95",
+      "manifestUrl": "https://github.com/zdx8637-gitdog/dshmobile/blob/496f11616ffe5c7a3cd55dc5aed56f6c63ef9c9b/plugins/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "@zdx8637/dshmobile-bridge",
+        "versions": [
+          {
+            "version": "1.1.7",
+            "publishTimestamp": 1796651108,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/zdx8637-gitdog/dshmobile",
+              "commit": "496f11616ffe5c7a3cd55dc5aed56f6c63ef9c9b",
+              "path": "plugins"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "target": "@zdx8637/dshmobile-bridge@latest",
+      "origin": "npm",
+      "name": "@zdx8637/dshmobile-bridge",
+      "status": "eligible_metadata",
+      "plugin": {
+        "name": "@zdx8637/dshmobile-bridge",
+        "title": "@zdx8637/dshmobile-bridge",
+        "description": "开箱即用的手机远程桥接插件：bridge 守护 + 常驻二维码扫码登录/授权（免网络配置，免补丁）",
+        "versions": [
+          {
+            "version": "1.1.7",
+            "publishTimestamp": 1796345482,
+            "source": {
+              "type": "npm"
+            }
+          }
+        ]
+      },
+      "registrySha256": "716c0cf0dbbbde1fbe68bbf34445ac3a34961f2ff0c8f9edd9648f3ff482b6e7",
+      "evidence": [
+        {
+          "name": "@zdx8637/dshmobile-bridge",
+          "version": "1.1.7",
+          "tarball": "https://registry.npmjs.org/@zdx8637/dshmobile-bridge/-/dshmobile-bridge-1.1.7.tgz",
+          "integrity": "sha512-oFOHK72GVZ3X2sVrF+njzozIQGmXt3RbEU/XSNhwEvswK/XhLKPkOoxhLM/UvUjNZbBHMMS9buJvFAP5c4FrTA=="
+        }
+      ],
+      "diagnostics": [],
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "@zdx8637/dshmobile-bridge@latest",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/zdx8637-gitdog/dshmobile",
+    "commit": "496f11616ffe5c7a3cd55dc5aed56f6c63ef9c9b",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-10T05:56:40.105Z"
+}

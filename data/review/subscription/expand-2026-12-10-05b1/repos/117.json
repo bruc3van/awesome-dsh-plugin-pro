@@ -1,0 +1,66 @@
+{
+  "full_name": "YE-ZINAN/dsh-skin-im2005",
+  "originalPosition": 117,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 117,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-10T05:57:09.993Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "328b6e3d95dabf1bc63759f52207310ddb2dcb5f6600c3d6ed8f87ac532fb151",
+      "url": "https://github.com/YE-ZINAN/dsh-skin-im2005/blob/616adb5d3e3c63e442cfc49b051d10bd3ffddfa5/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-skin-im2005",
+      "version": "1.16.3",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/YE-ZINAN/dsh-skin-im2005",
+        "commit": "616adb5d3e3c63e442cfc49b051d10bd3ffddfa5"
+      },
+      "manifestSha256": "2da9d9eca565ded799b566e9c908cef0bbacabee5e08e5659b14dd31c82e6ed2",
+      "manifestUrl": "https://github.com/YE-ZINAN/dsh-skin-im2005/blob/616adb5d3e3c63e442cfc49b051d10bd3ffddfa5/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-skin-im2005",
+        "versions": [
+          {
+            "version": "1.16.3",
+            "publishTimestamp": 1791423028,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/YE-ZINAN/dsh-skin-im2005",
+              "commit": "616adb5d3e3c63e442cfc49b051d10bd3ffddfa5"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/YE-ZINAN/dsh-skin-im2005",
+    "commit": "616adb5d3e3c63e442cfc49b051d10bd3ffddfa5",
+    "releaseTags": 9,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-10T05:57:11.524Z"
+}

@@ -1,0 +1,74 @@
+{
+  "full_name": "HeIIoAgain/dsh-csmar-api",
+  "originalPosition": 63,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 63,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-10T05:56:52.186Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "e6eda5f9b575a578be66b288aa3cd15f08262dacb8203303c758f48e586be68c",
+      "url": "https://github.com/HeIIoAgain/dsh-csmar-api/blob/32d01bea1391d5e1ed9c170c18dda645f713c72a/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.en.md",
+      "sha256": "cb315b0bf158840401425778ea75833f9fc934da77093fea1b7f1ff14be6a953",
+      "url": "https://github.com/HeIIoAgain/dsh-csmar-api/blob/32d01bea1391d5e1ed9c170c18dda645f713c72a/README.en.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-csmar",
+      "version": "1.0.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/HeIIoAgain/dsh-csmar-api",
+        "commit": "32d01bea1391d5e1ed9c170c18dda645f713c72a"
+      },
+      "manifestSha256": "3f9f96639c34d615fa0f54e8cf5012dfe23def0353b739350c6e1da1d9e33f5b",
+      "manifestUrl": "https://github.com/HeIIoAgain/dsh-csmar-api/blob/32d01bea1391d5e1ed9c170c18dda645f713c72a/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-csmar",
+        "versions": [
+          {
+            "version": "1.0.0",
+            "publishTimestamp": 1796645488,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/HeIIoAgain/dsh-csmar-api",
+              "commit": "32d01bea1391d5e1ed9c170c18dda645f713c72a"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/HeIIoAgain/dsh-csmar-api",
+    "commit": "32d01bea1391d5e1ed9c170c18dda645f713c72a",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-10T05:56:54.156Z"
+}

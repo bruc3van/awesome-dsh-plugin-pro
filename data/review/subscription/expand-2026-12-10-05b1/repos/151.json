@@ -1,0 +1,134 @@
+{
+  "full_name": "dawnStamp/dsh-live-orchestrator",
+  "originalPosition": 151,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 151,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-10T05:57:19.856Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "b5ec9bbcace75eed9e7ef9010d23edcce671113a9103792c00039ca7aab3e24c",
+      "url": "https://github.com/dawnStamp/dsh-live-orchestrator/blob/956114afdeea5710a7917481824b1486e470225c/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "https://github.com/dawnStamp/dsh-live-orchestrator/releases/download/v1.0.4/dsh-live-orchestrator-1.0.4.tgz",
+          "command": "dsh plugin --profile desktop add https://github.com/dawnStamp/dsh-live-orchestrator/releases/download/v1.0.4/dsh-live-orchestrator-1.0.4.tgz",
+          "profile": "desktop"
+        },
+        {
+          "install": "https://github.com/dawnStamp/dsh-live-orchestrator/releases/download/v1.0.4/dsh-live-orchestrator-1.0.4.tgz",
+          "command": "dsh plugin --profile web add https://github.com/dawnStamp/dsh-live-orchestrator/releases/download/v1.0.4/dsh-live-orchestrator-1.0.4.tgz",
+          "profile": "web"
+        },
+        {
+          "install": "https://github.com/dawnStamp/dsh-live-orchestrator",
+          "command": "dsh plugin --profile desktop add github:dawnStamp/dsh-live-orchestrator",
+          "profile": "desktop"
+        }
+      ]
+    },
+    {
+      "path": "README.zh.md",
+      "sha256": "1e6af0ae653df72e9272bb65c8b62260855dc151d41f1aa4bf4387e7b4987b6e",
+      "url": "https://github.com/dawnStamp/dsh-live-orchestrator/blob/956114afdeea5710a7917481824b1486e470225c/README.zh.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "https://github.com/dawnStamp/dsh-live-orchestrator/releases/download/v1.0.4/dsh-live-orchestrator-1.0.4.tgz",
+          "command": "dsh plugin --profile desktop add https://github.com/dawnStamp/dsh-live-orchestrator/releases/download/v1.0.4/dsh-live-orchestrator-1.0.4.tgz",
+          "profile": "desktop"
+        },
+        {
+          "install": "https://github.com/dawnStamp/dsh-live-orchestrator/releases/download/v1.0.4/dsh-live-orchestrator-1.0.4.tgz",
+          "command": "dsh plugin --profile web add https://github.com/dawnStamp/dsh-live-orchestrator/releases/download/v1.0.4/dsh-live-orchestrator-1.0.4.tgz",
+          "profile": "web"
+        },
+        {
+          "install": "https://github.com/dawnStamp/dsh-live-orchestrator",
+          "command": "dsh plugin --profile desktop add github:dawnStamp/dsh-live-orchestrator",
+          "profile": "desktop"
+        }
+      ]
+    },
+    {
+      "path": "mcp-server/README.md",
+      "sha256": "5a0ab0f8609494e33dd41c6876aae4addee0dad1fc82878ac0421fd319aea4ec",
+      "url": "https://github.com/dawnStamp/dsh-live-orchestrator/blob/956114afdeea5710a7917481824b1486e470225c/mcp-server/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-live-orchestrator",
+      "version": "1.0.4",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/dawnStamp/dsh-live-orchestrator",
+        "commit": "956114afdeea5710a7917481824b1486e470225c"
+      },
+      "manifestSha256": "8abf19dcb8c1745925265edb3224b63b6df0080cfa9d080bb02b99705986fcb2",
+      "manifestUrl": "https://github.com/dawnStamp/dsh-live-orchestrator/blob/956114afdeea5710a7917481824b1486e470225c/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.2-rc.2",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-live-orchestrator",
+        "versions": [
+          {
+            "version": "1.0.4",
+            "publishTimestamp": 1796871368,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/dawnStamp/dsh-live-orchestrator",
+              "commit": "956114afdeea5710a7917481824b1486e470225c"
+            },
+            "engines": {
+              "dsh": ">=0.2.2-rc.2"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "target": "https://github.com/dawnStamp/dsh-live-orchestrator/releases/download/v1.0.4/dsh-live-orchestrator-1.0.4.tgz",
+      "status": "unsupported_source",
+      "code": "unsupported_tarball",
+      "reason": "format-1 不支持直接 tarball 来源；需提供 npm 包或可核实的 Git 来源"
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "https://github.com/dawnStamp/dsh-live-orchestrator/releases/download/v1.0.4/dsh-live-orchestrator-1.0.4.tgz",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    },
+    {
+      "code": "documented_target_not_mapped",
+      "target": "https://github.com/dawnStamp/dsh-live-orchestrator",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/dawnStamp/dsh-live-orchestrator",
+    "commit": "956114afdeea5710a7917481824b1486e470225c",
+    "releaseTags": 5,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-10T05:57:21.983Z"
+}

@@ -1,0 +1,83 @@
+{
+  "full_name": "JingxuanC/causal-memory",
+  "originalPosition": 16,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 16,
+  "batch": 1,
+  "stargazers_count": 112,
+  "startedAt": "2026-12-10T05:56:30.088Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "eaadf742dfef6967340688a11ca77c4aa1b222ded50a925386d0d16e4748805e",
+      "url": "https://github.com/JingxuanC/causal-memory/blob/9d1319f1e6c2846ecf4caed92b5bd280fca1b3f1/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    },
+    {
+      "path": "README.zh-CN.md",
+      "sha256": "3885453394fd569a1100dd797c37730064e6df32d4ffeadc857500f3f1c03040",
+      "url": "https://github.com/JingxuanC/causal-memory/blob/9d1319f1e6c2846ecf4caed92b5bd280fca1b3f1/README.zh-CN.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    },
+    {
+      "path": "hermes-plugin/README.md",
+      "sha256": "3d694ae44ce7fa7d945a9e399c5120cd6b2c8164cfe5bf2e21421b392ea5e195",
+      "url": "https://github.com/JingxuanC/causal-memory/blob/9d1319f1e6c2846ecf4caed92b5bd280fca1b3f1/hermes-plugin/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "dsh-plugin/README.md",
+      "sha256": "5840dbc57ec2c4d0cbe218d6ddeacf03d1f89644a2fb3b5590eda063204f9355",
+      "url": "https://github.com/JingxuanC/causal-memory/blob/9d1319f1e6c2846ecf4caed92b5bd280fca1b3f1/dsh-plugin/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    },
+    {
+      "path": "docs/README.md",
+      "sha256": "214f87f5eb6563a33d9595af561eb4139391c1c4eeabe34c32de16ffd61d4b61",
+      "url": "https://github.com/JingxuanC/causal-memory/blob/9d1319f1e6c2846ecf4caed92b5bd280fca1b3f1/docs/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "causal-memory-dsh-plugin",
+      "version": "1.0.0",
+      "path": "dsh-plugin",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/JingxuanC/causal-memory",
+        "commit": "9d1319f1e6c2846ecf4caed92b5bd280fca1b3f1",
+        "path": "dsh-plugin"
+      },
+      "manifestSha256": "39b69d8f4e511b888186b4a97cb21f0e67b16585c3894b644a5f4ca74b609e9e",
+      "manifestUrl": "https://github.com/JingxuanC/causal-memory/blob/9d1319f1e6c2846ecf4caed92b5bd280fca1b3f1/dsh-plugin/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/JingxuanC/causal-memory",
+    "commit": "9d1319f1e6c2846ecf4caed92b5bd280fca1b3f1",
+    "releaseTags": 12,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "manual_install_review",
+  "finishedAt": "2026-12-10T05:56:33.341Z"
+}

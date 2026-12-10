@@ -1,0 +1,77 @@
+{
+  "full_name": "Nwflower/dsh-perf-lens",
+  "originalPosition": 91,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 91,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-10T05:57:01.815Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "c49dba08643cf806c40596f54926f83048a52dd56a04b60c2f41da1326b57521",
+      "url": "https://github.com/Nwflower/dsh-perf-lens/blob/29c8e2dbb820741dd5aa56ebbbbf413ec7c43063/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "probes/README.md",
+      "sha256": "aa38a347478fc2bb5ac0f40720b79d5bc224ffd733f5ed76b3507b7113ce17a4",
+      "url": "https://github.com/Nwflower/dsh-perf-lens/blob/29c8e2dbb820741dd5aa56ebbbbf413ec7c43063/probes/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-perf-lens",
+      "version": "0.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Nwflower/dsh-perf-lens",
+        "commit": "29c8e2dbb820741dd5aa56ebbbbf413ec7c43063"
+      },
+      "manifestSha256": "973ef5b92d4cf9cd885832827825762f855eae8817fd91cb46ae0557fcbb421e",
+      "manifestUrl": "https://github.com/Nwflower/dsh-perf-lens/blob/29c8e2dbb820741dd5aa56ebbbbf413ec7c43063/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.1.7-alpha.1",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-perf-lens",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1791211315,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Nwflower/dsh-perf-lens",
+              "commit": "29c8e2dbb820741dd5aa56ebbbbf413ec7c43063"
+            },
+            "engines": {
+              "dsh": ">=0.1.7-alpha.1"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Nwflower/dsh-perf-lens",
+    "commit": "29c8e2dbb820741dd5aa56ebbbbf413ec7c43063",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-10T05:57:03.762Z"
+}

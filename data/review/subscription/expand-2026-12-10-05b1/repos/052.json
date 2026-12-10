@@ -1,0 +1,66 @@
+{
+  "full_name": "DDDMUC/dsh-bare-preset",
+  "originalPosition": 52,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 52,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-10T05:56:49.031Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "161e7d33d7ffd4981ec0d78682d5f13a62120c7874a9642436bffdb1f700a78e",
+      "url": "https://github.com/DDDMUC/dsh-bare-preset/blob/dee810db30cf8ed3f6a2193723f28eacebe22cbb/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-bare-preset",
+      "version": "0.2.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/DDDMUC/dsh-bare-preset",
+        "commit": "dee810db30cf8ed3f6a2193723f28eacebe22cbb"
+      },
+      "manifestSha256": "845ebe363bb7a539019baa8310afa605d956d68416a268c8cd8f488616895011",
+      "manifestUrl": "https://github.com/DDDMUC/dsh-bare-preset/blob/dee810db30cf8ed3f6a2193723f28eacebe22cbb/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-bare-preset",
+        "versions": [
+          {
+            "version": "0.2.0",
+            "publishTimestamp": 1794534286,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/DDDMUC/dsh-bare-preset",
+              "commit": "dee810db30cf8ed3f6a2193723f28eacebe22cbb"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/DDDMUC/dsh-bare-preset",
+    "commit": "dee810db30cf8ed3f6a2193723f28eacebe22cbb",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-10T05:56:50.559Z"
+}

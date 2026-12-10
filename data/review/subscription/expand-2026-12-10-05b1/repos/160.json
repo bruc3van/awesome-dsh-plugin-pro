@@ -1,0 +1,69 @@
+{
+  "full_name": "geli55958/dsh-objective-router",
+  "originalPosition": 160,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 160,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-10T05:57:22.636Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "9b969eea44e7a017d82b0afcdc6436f27b7ebe407dc00abd79460753c7c305b4",
+      "url": "https://github.com/geli55958/dsh-objective-router/blob/81a02bb0b95eb4f5a241afb63904e622ad0dd69b/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-objective-router",
+      "version": "0.1.1",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/geli55958/dsh-objective-router",
+        "commit": "81a02bb0b95eb4f5a241afb63904e622ad0dd69b"
+      },
+      "manifestSha256": "40fb0be1997f85e86ceedefc8c74042f44d04e3d54b54660d7ee72e0237422bd",
+      "manifestUrl": "https://github.com/geli55958/dsh-objective-router/blob/81a02bb0b95eb4f5a241afb63904e622ad0dd69b/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.2-rc.1 <0.3.0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-objective-router",
+        "versions": [
+          {
+            "version": "0.1.1",
+            "publishTimestamp": 1796552680,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/geli55958/dsh-objective-router",
+              "commit": "81a02bb0b95eb4f5a241afb63904e622ad0dd69b"
+            },
+            "engines": {
+              "dsh": ">=0.2.2-rc.1 <0.3.0"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/geli55958/dsh-objective-router",
+    "commit": "81a02bb0b95eb4f5a241afb63904e622ad0dd69b",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-10T05:57:24.157Z"
+}

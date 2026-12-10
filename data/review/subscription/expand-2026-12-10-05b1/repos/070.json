@@ -1,0 +1,148 @@
+{
+  "full_name": "KeyboardPrince/dsh-memora",
+  "originalPosition": 70,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 70,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-10T05:56:54.336Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "6d8f5b0e0ff7519595dfc0f761593ac22d4e566b66bb08127c3beec70422666c",
+      "url": "https://github.com/KeyboardPrince/dsh-memora/blob/74eaf079cf8ab7829f18e5d854422c7092ba58bf/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "dsh-memora",
+          "command": "dsh plugin --profile <你的 profile 名> add dsh-memora",
+          "profile": "default"
+        },
+        {
+          "install": "https://github.com/KeyboardPrince/dsh-memora",
+          "command": "dsh plugin --profile <你的 profile 名> add github:KeyboardPrince/dsh-memora",
+          "profile": "default"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-memora",
+      "version": "3.0.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/KeyboardPrince/dsh-memora",
+        "commit": "74eaf079cf8ab7829f18e5d854422c7092ba58bf"
+      },
+      "manifestSha256": "9a7db951fe527cd1f2242155774b508ef9706b84e330ccc021ab351d6e699c58",
+      "manifestUrl": "https://github.com/KeyboardPrince/dsh-memora/blob/74eaf079cf8ab7829f18e5d854422c7092ba58bf/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.2-rc.1 <0.3.0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-memora",
+        "versions": [
+          {
+            "version": "3.0.0",
+            "publishTimestamp": 1796792691,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/KeyboardPrince/dsh-memora",
+              "commit": "74eaf079cf8ab7829f18e5d854422c7092ba58bf"
+            },
+            "engines": {
+              "dsh": ">=0.2.2-rc.1 <0.3.0"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "target": "dsh-memora",
+      "origin": "npm",
+      "name": "dsh-memora",
+      "status": "eligible_metadata",
+      "plugin": {
+        "name": "dsh-memora",
+        "title": {
+          "en": "Memory & Persona (dsh-memora)",
+          "zh": "记忆与人格 (dsh-memora)"
+        },
+        "description": {
+          "en": "Cross-session memory and persona plugin for DeepSeek Harness: transparent Markdown docs + L1 topic shards, bi-temporal fact timeline & local entity graph, FTS5 + vector hybrid search, secret guardrails, and native workbench + right-sidebar session inspector.",
+          "zh": "DeepSeek Harness 的跨会话记忆与人格插件：四份透明 Markdown 文档 + L1 专题分片、双时态事实时间线与本地实体图谱、FTS5 + 向量混合检索、密钥防泄漏护栏，以及原生工作台与右侧会话检视器。"
+        },
+        "author": "KeyboardPrince",
+        "homepage": "https://github.com/KeyboardPrince/dsh-memora#readme",
+        "repository": {
+          "url": "https://github.com/KeyboardPrince/dsh-memora"
+        },
+        "metadata": {
+          "keywords": [
+            "dsh",
+            "dsh-plugin",
+            "mind",
+            "memora",
+            "memory",
+            "persona",
+            "soul"
+          ]
+        },
+        "versions": [
+          {
+            "version": "3.0.0",
+            "publishTimestamp": 1796792672,
+            "source": {
+              "type": "npm"
+            },
+            "engines": {
+              "dsh": ">=0.2.2-rc.1 <0.3.0"
+            }
+          }
+        ]
+      },
+      "registrySha256": "db69e2614ed52de11d220b832b47cc95094d8a970823c5078adda0fda1642046",
+      "evidence": [
+        {
+          "name": "dsh-memora",
+          "version": "3.0.0",
+          "tarball": "https://registry.npmjs.org/dsh-memora/-/dsh-memora-3.0.0.tgz",
+          "integrity": "sha512-VX1A2eZxLDVHRTRI2mcamgPkPn4ZEicJxnKM3uuXI9vYo4mWIjbiSFUXSCx6xL/vclbc1w5VbvMC+b0b+JiH3w=="
+        }
+      ],
+      "diagnostics": [],
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "dsh-memora",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    },
+    {
+      "code": "documented_target_not_mapped",
+      "target": "https://github.com/KeyboardPrince/dsh-memora",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/KeyboardPrince/dsh-memora",
+    "commit": "74eaf079cf8ab7829f18e5d854422c7092ba58bf",
+    "releaseTags": 4,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-10T05:56:55.890Z"
+}

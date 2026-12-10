@@ -1,0 +1,162 @@
+{
+  "full_name": "metaimagine/dsh-web-inspect",
+  "originalPosition": 200,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 200,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-10T05:57:35.848Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "5dfe371d6cea4a70e371748856df77c38930831faf13ed04886942574b269713",
+      "url": "https://github.com/metaimagine/dsh-web-inspect/blob/ed829aa2e0b48a332de49be3be20c21fb5228a43/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "dsh-web-inspect",
+          "command": "dsh plugin --profile web add dsh-web-inspect",
+          "profile": "web"
+        },
+        {
+          "install": "https://github.com/metaimagine/dsh-web-inspect",
+          "command": "dsh plugin --profile web add https://github.com/metaimagine/dsh-web-inspect",
+          "profile": "web"
+        }
+      ]
+    },
+    {
+      "path": "README.zh-CN.md",
+      "sha256": "abe7f12dd23dd10ec564dac2346c9d6d9a8c9e3025386b9e06e6f3faa909132a",
+      "url": "https://github.com/metaimagine/dsh-web-inspect/blob/ed829aa2e0b48a332de49be3be20c21fb5228a43/README.zh-CN.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "dsh-web-inspect",
+          "command": "dsh plugin --profile web add dsh-web-inspect",
+          "profile": "web"
+        },
+        {
+          "install": "https://github.com/metaimagine/dsh-web-inspect",
+          "command": "dsh plugin --profile web add https://github.com/metaimagine/dsh-web-inspect",
+          "profile": "web"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-web-inspect",
+      "version": "0.3.1",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/metaimagine/dsh-web-inspect",
+        "commit": "ed829aa2e0b48a332de49be3be20c21fb5228a43"
+      },
+      "manifestSha256": "1c8b77ffcdf0e0357362a6a8be6d7c7ffa8dfb27b539c756ed4d2aa5afce4da5",
+      "manifestUrl": "https://github.com/metaimagine/dsh-web-inspect/blob/ed829aa2e0b48a332de49be3be20c21fb5228a43/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-web-inspect",
+        "versions": [
+          {
+            "version": "0.3.1",
+            "publishTimestamp": 1796831967,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/metaimagine/dsh-web-inspect",
+              "commit": "ed829aa2e0b48a332de49be3be20c21fb5228a43"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "target": "dsh-web-inspect",
+      "origin": "npm",
+      "name": "dsh-web-inspect",
+      "status": "eligible_metadata",
+      "plugin": {
+        "name": "dsh-web-inspect",
+        "title": "dsh-web-inspect",
+        "description": "Element inspector & inline comment pins for the DSH (DeepSeek Harness) web UI: hover-highlight elements in the right-sidebar HTML preview, leave comments right on elements, and auto-insert their selector, comment, HTML and computed styles into the current AI session as folded reference chips.",
+        "homepage": "https://github.com/metaimagine/dsh-web-inspect#readme",
+        "repository": {
+          "url": "https://github.com/metaimagine/dsh-web-inspect"
+        },
+        "metadata": {
+          "keywords": [
+            "dsh",
+            "dsh-plugin",
+            "deepseek-harness",
+            "element-inspector",
+            "inspect-element",
+            "element-picker",
+            "dom-inspector",
+            "css-selector",
+            "devtools",
+            "html-preview",
+            "sidebar",
+            "preview",
+            "inspector",
+            "ai-coding-agent",
+            "web-client-plugin"
+          ]
+        },
+        "versions": [
+          {
+            "version": "0.3.1",
+            "publishTimestamp": 1796832375,
+            "source": {
+              "type": "npm"
+            }
+          }
+        ]
+      },
+      "registrySha256": "a3050e18c7ebcc7415ce05793ae7159b86d517e9c9f1096fb6bf251e6c7b8593",
+      "evidence": [
+        {
+          "name": "dsh-web-inspect",
+          "version": "0.3.1",
+          "tarball": "https://registry.npmjs.org/dsh-web-inspect/-/dsh-web-inspect-0.3.1.tgz",
+          "integrity": "sha512-T/w+wvLuc9GZjg+PzUvn8q+ocpjID378lgXFmUns+cW6s+QBjG7xhqA+9WbpC8voxfmXw6ep70dcWk7OkGPn/A=="
+        }
+      ],
+      "diagnostics": [],
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "dsh-web-inspect",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    },
+    {
+      "code": "documented_target_not_mapped",
+      "target": "https://github.com/metaimagine/dsh-web-inspect",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/metaimagine/dsh-web-inspect",
+    "commit": "ed829aa2e0b48a332de49be3be20c21fb5228a43",
+    "releaseTags": 3,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-10T05:57:37.832Z"
+}

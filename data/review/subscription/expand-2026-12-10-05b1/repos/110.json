@@ -1,0 +1,69 @@
+{
+  "full_name": "Wanyi424/dsh-quick-translate",
+  "originalPosition": 110,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 110,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-10T05:57:07.781Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "eee3974475eb3e7bdcce19aed95a8fedbef504e2cfb9e02798ffb2c9d3998c51",
+      "url": "https://github.com/Wanyi424/dsh-quick-translate/blob/405daeab671e1bf4d21d16b2efd85cfc40d380eb/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-translate",
+      "version": "0.2.10",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Wanyi424/dsh-quick-translate",
+        "commit": "405daeab671e1bf4d21d16b2efd85cfc40d380eb"
+      },
+      "manifestSha256": "4c670f9939892302f123e32f526af8bc3f26d39110083ef36a234fceab0a809a",
+      "manifestUrl": "https://github.com/Wanyi424/dsh-quick-translate/blob/405daeab671e1bf4d21d16b2efd85cfc40d380eb/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": "^0.2.0-rc.2",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-translate",
+        "versions": [
+          {
+            "version": "0.2.10",
+            "publishTimestamp": 1793261577,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Wanyi424/dsh-quick-translate",
+              "commit": "405daeab671e1bf4d21d16b2efd85cfc40d380eb"
+            },
+            "engines": {
+              "dsh": "^0.2.0-rc.2"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Wanyi424/dsh-quick-translate",
+    "commit": "405daeab671e1bf4d21d16b2efd85cfc40d380eb",
+    "releaseTags": 6,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-10T05:57:09.368Z"
+}

@@ -1,0 +1,58 @@
+{
+  "full_name": "chenjie-cloud/dsh-freehand",
+  "originalPosition": 142,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 142,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-10T05:57:16.322Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "79c0ae53ea5b9c6b0b25145614efee201a996228141574e5839ace8d33efadc1",
+      "url": "https://github.com/chenjie-cloud/dsh-freehand/blob/36281b08349d428f3d89fee551d63992b5064d63/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.zh.md",
+      "sha256": "1ee37f6f8d49b19a107d17df36e1dd5cd5de290eabc3f098d7876c1c252f4594",
+      "url": "https://github.com/chenjie-cloud/dsh-freehand/blob/36281b08349d428f3d89fee551d63992b5064d63/README.zh.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@local/dsh-freehand",
+      "version": "0.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/chenjie-cloud/dsh-freehand",
+        "commit": "36281b08349d428f3d89fee551d63992b5064d63"
+      },
+      "manifestSha256": "c82b6e5ac60be1e45943686e7c2b0eb6b617196af8af03f1d6e6510562af5ea3",
+      "manifestUrl": "https://github.com/chenjie-cloud/dsh-freehand/blob/36281b08349d428f3d89fee551d63992b5064d63/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/chenjie-cloud/dsh-freehand",
+    "commit": "36281b08349d428f3d89fee551d63992b5064d63",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-10T05:57:18.187Z"
+}

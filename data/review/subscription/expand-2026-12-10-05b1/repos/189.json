@@ -1,0 +1,66 @@
+{
+  "full_name": "kechao-sgp/dsh-impeccable-skill",
+  "originalPosition": 189,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 189,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-10T05:57:32.753Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "0bda0d8dbc2746c6decf52537420cb44e752eccb3f339c2d1d83306d73912832",
+      "url": "https://github.com/kechao-sgp/dsh-impeccable-skill/blob/7f344a37c19b53146d49de048e9c51dde72cc7f0/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-impeccable-skill",
+      "version": "0.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/kechao-sgp/dsh-impeccable-skill",
+        "commit": "7f344a37c19b53146d49de048e9c51dde72cc7f0"
+      },
+      "manifestSha256": "f0bdfb8c5729abfd1561861f523d440d71dc5ccd54359b66a129988617ff34de",
+      "manifestUrl": "https://github.com/kechao-sgp/dsh-impeccable-skill/blob/7f344a37c19b53146d49de048e9c51dde72cc7f0/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-impeccable-skill",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1794061447,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/kechao-sgp/dsh-impeccable-skill",
+              "commit": "7f344a37c19b53146d49de048e9c51dde72cc7f0"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/kechao-sgp/dsh-impeccable-skill",
+    "commit": "7f344a37c19b53146d49de048e9c51dde72cc7f0",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-10T05:57:34.302Z"
+}

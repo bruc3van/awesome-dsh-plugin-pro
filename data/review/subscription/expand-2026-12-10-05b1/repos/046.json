@@ -1,0 +1,40 @@
+{
+  "full_name": "yangyanlu06/douyin-api-bypass",
+  "originalPosition": 46,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 46,
+  "batch": 1,
+  "stargazers_count": 2,
+  "startedAt": "2026-12-10T05:56:46.322Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "1a166f487514e7739876221266a3349313cde3187e24e102c78874c662ec066e",
+      "url": "https://github.com/yangyanlu06/douyin-api-bypass/blob/ef420b23802edb979a5717451bbbe24c9ee05675/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/yangyanlu06/douyin-api-bypass",
+    "commit": "ef420b23802edb979a5717451bbbe24c9ee05675",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "rootManifest": {
+    "name": null,
+    "version": null,
+    "dsh": null,
+    "engines": null
+  },
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-10T05:56:47.503Z"
+}

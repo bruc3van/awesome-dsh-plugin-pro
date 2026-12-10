@@ -1,0 +1,66 @@
+{
+  "full_name": "hutiy001/dsh-skill-novel-scraper",
+  "originalPosition": 176,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 176,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-10T05:57:27.567Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "a9c0011a429d66798f7d562851d74dd1698ae360176e00ec388f54480f764894",
+      "url": "https://github.com/hutiy001/dsh-skill-novel-scraper/blob/7c66590911c68fc3f22f257ff54db95cafa8732a/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-skill-novel-scraper",
+      "version": "1.0.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/hutiy001/dsh-skill-novel-scraper",
+        "commit": "7c66590911c68fc3f22f257ff54db95cafa8732a"
+      },
+      "manifestSha256": "2ab2ea402bb01cbeadd38ff39e10ed5a34ea225ff47b839b59004143b3984535",
+      "manifestUrl": "https://github.com/hutiy001/dsh-skill-novel-scraper/blob/7c66590911c68fc3f22f257ff54db95cafa8732a/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-skill-novel-scraper",
+        "versions": [
+          {
+            "version": "1.0.0",
+            "publishTimestamp": 1796716376,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/hutiy001/dsh-skill-novel-scraper",
+              "commit": "7c66590911c68fc3f22f257ff54db95cafa8732a"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/hutiy001/dsh-skill-novel-scraper",
+    "commit": "7c66590911c68fc3f22f257ff54db95cafa8732a",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-10T05:57:29.029Z"
+}

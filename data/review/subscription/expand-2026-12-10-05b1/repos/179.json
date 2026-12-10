@@ -1,0 +1,74 @@
+{
+  "full_name": "ignotuss/dsh-token-inspector",
+  "originalPosition": 179,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 179,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-10T05:57:28.637Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "0210a90471b28b8904c23c1b86703677da3e7f9b35d851d8ee91ce6757bceb4b",
+      "url": "https://github.com/ignotuss/dsh-token-inspector/blob/8b022b471776e6682e1427c7413e904c8d0397b9/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.zh-CN.md",
+      "sha256": "55b2fcb002decedd6414691377c3b293b23b2f15c1be696ab7937bc40fd27c17",
+      "url": "https://github.com/ignotuss/dsh-token-inspector/blob/8b022b471776e6682e1427c7413e904c8d0397b9/README.zh-CN.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-token-inspector",
+      "version": "0.1.2",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/ignotuss/dsh-token-inspector",
+        "commit": "8b022b471776e6682e1427c7413e904c8d0397b9"
+      },
+      "manifestSha256": "f7736ed85ec04faa348801e515c5ca96a84c935679b8cae768d158fa51fbaeaa",
+      "manifestUrl": "https://github.com/ignotuss/dsh-token-inspector/blob/8b022b471776e6682e1427c7413e904c8d0397b9/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-token-inspector",
+        "versions": [
+          {
+            "version": "0.1.2",
+            "publishTimestamp": 1796622444,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/ignotuss/dsh-token-inspector",
+              "commit": "8b022b471776e6682e1427c7413e904c8d0397b9"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/ignotuss/dsh-token-inspector",
+    "commit": "8b022b471776e6682e1427c7413e904c8d0397b9",
+    "releaseTags": 3,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-10T05:57:30.437Z"
+}

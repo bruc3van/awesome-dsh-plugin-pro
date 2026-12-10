@@ -1,0 +1,23 @@
+{
+  "full_name": "Zmang-Tech/dsh-ssh-server",
+  "originalPosition": 131,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 131,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-10T05:57:13.610Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [],
+  "candidates": [],
+  "mappingFindings": [],
+  "errors": [
+    {
+      "stage": "repository",
+      "reason": "https://github.com/Zmang-Tech/dsh-ssh-server: no HEAD commit"
+    }
+  ],
+  "outcome": "retry_required",
+  "finishedAt": "2026-12-10T05:57:13.861Z"
+}

@@ -1,0 +1,66 @@
+{
+  "full_name": "Red-eyed-fruit-flyProMax/dsh-osr6",
+  "originalPosition": 98,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 98,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-10T05:57:04.000Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "4ec382491c25dac9345766f8d0b9ddce79de4ef341271ccf3f7104241498defd",
+      "url": "https://github.com/Red-eyed-fruit-flyProMax/dsh-osr6/blob/685fa7bbc581a77fa1f29e9028b0faa2bd72c5d1/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-osr6",
+      "version": "4.0.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Red-eyed-fruit-flyProMax/dsh-osr6",
+        "commit": "685fa7bbc581a77fa1f29e9028b0faa2bd72c5d1"
+      },
+      "manifestSha256": "25ff695e88423d3492d20ddb414a58534da6993f84f7b9a6d37ffb31da63983a",
+      "manifestUrl": "https://github.com/Red-eyed-fruit-flyProMax/dsh-osr6/blob/685fa7bbc581a77fa1f29e9028b0faa2bd72c5d1/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-osr6",
+        "versions": [
+          {
+            "version": "4.0.0",
+            "publishTimestamp": 1796731646,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Red-eyed-fruit-flyProMax/dsh-osr6",
+              "commit": "685fa7bbc581a77fa1f29e9028b0faa2bd72c5d1"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Red-eyed-fruit-flyProMax/dsh-osr6",
+    "commit": "685fa7bbc581a77fa1f29e9028b0faa2bd72c5d1",
+    "releaseTags": 3,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-10T05:57:05.622Z"
+}

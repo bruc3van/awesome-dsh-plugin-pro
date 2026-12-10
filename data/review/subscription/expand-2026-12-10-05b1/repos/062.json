@@ -1,0 +1,77 @@
+{
+  "full_name": "GuoMonth/dsh-devwork",
+  "originalPosition": 62,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 62,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-10T05:56:51.476Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "d597b2ecbabc2dfcadb382d1e64b5df256e31bca6e80b89ed313113fd19a2856",
+      "url": "https://github.com/GuoMonth/dsh-devwork/blob/86bad46c423b629120a9e952b556943a1820095f/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    },
+    {
+      "path": "README.zh.md",
+      "sha256": "73f55a0c0f2179eb7f43e40e429d5c2a4b59a4e88efe89ed066e0367a92807f4",
+      "url": "https://github.com/GuoMonth/dsh-devwork/blob/86bad46c423b629120a9e952b556943a1820095f/README.zh.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@guosheng_047/dsh-devwork",
+      "version": "0.1.0-alpha.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/GuoMonth/dsh-devwork",
+        "commit": "86bad46c423b629120a9e952b556943a1820095f"
+      },
+      "manifestSha256": "68f1fee9eff421bea9ee6af45e7ab2a7ebfe7f96907d91f6eb55deffa74ba23d",
+      "manifestUrl": "https://github.com/GuoMonth/dsh-devwork/blob/86bad46c423b629120a9e952b556943a1820095f/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": "0.2.1-alpha.2",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": false,
+      "plugin": {
+        "name": "@guosheng_047/dsh-devwork",
+        "versions": [
+          {
+            "version": "0.1.0-alpha.0",
+            "publishTimestamp": 1792023840,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/GuoMonth/dsh-devwork",
+              "commit": "86bad46c423b629120a9e952b556943a1820095f"
+            },
+            "engines": {
+              "dsh": "0.2.1-alpha.2"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/GuoMonth/dsh-devwork",
+    "commit": "86bad46c423b629120a9e952b556943a1820095f",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-10T05:56:53.351Z"
+}

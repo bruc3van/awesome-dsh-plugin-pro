@@ -1,0 +1,149 @@
+{
+  "full_name": "MoonlitDropOfBlood/dsh-session-launcher",
+  "originalPosition": 84,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 84,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-10T05:56:58.705Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "9cb93efe3c1ce12eb1f7a621943c341ee70f3685381cf9262bb32dd89068e063",
+      "url": "https://github.com/MoonlitDropOfBlood/dsh-session-launcher/blob/0c1b8e7c4b7bdf6924f79f00fb14f2c6e3f9d309/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "@duke-dsh-plugins/dsh-session-launcher",
+          "command": "dsh plugin --profile <name> add @duke-dsh-plugins/dsh-session-launcher",
+          "profile": "default"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@duke-dsh-plugins/dsh-session-launcher",
+      "version": "1.0.6",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/MoonlitDropOfBlood/dsh-session-launcher",
+        "commit": "0c1b8e7c4b7bdf6924f79f00fb14f2c6e3f9d309"
+      },
+      "manifestSha256": "956726837f1aeef8231c2dbba44a50bd03d617f30e944199eddc0f71a6bbaa77",
+      "manifestUrl": "https://github.com/MoonlitDropOfBlood/dsh-session-launcher/blob/0c1b8e7c4b7bdf6924f79f00fb14f2c6e3f9d309/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.2-rc.5 <0.3.0-0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "@duke-dsh-plugins/dsh-session-launcher",
+        "versions": [
+          {
+            "version": "1.0.6",
+            "publishTimestamp": 1795936274,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/MoonlitDropOfBlood/dsh-session-launcher",
+              "commit": "0c1b8e7c4b7bdf6924f79f00fb14f2c6e3f9d309"
+            },
+            "engines": {
+              "dsh": ">=0.2.2-rc.5 <0.3.0-0"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "target": "@duke-dsh-plugins/dsh-session-launcher",
+      "origin": "npm",
+      "name": "@duke-dsh-plugins/dsh-session-launcher",
+      "status": "eligible_metadata",
+      "plugin": {
+        "name": "@duke-dsh-plugins/dsh-session-launcher",
+        "title": {
+          "en": "Session launcher",
+          "zh": "独立会话启动器"
+        },
+        "description": {
+          "en": "Launch genuinely independent sessions from a conversation and pass messages between them. session_launch creates a peer top-level session — verified never a subagent — and hands it its first task; session_message delivers one-way handoffs; directory, transcript, model and preset tools support discovery. Accepted handoffs show a receipt card that opens the target session in one click. The new session runs your current default permission preset: when it asks for approval, answer inside that session.",
+          "zh": "从当前对话启动真正独立的新会话，并在会话间传消息。session_launch 创建平级顶层会话（创建后校验，绝非 subagent）并投递首条任务；session_message 单向投递；另有目录、转录、模型、预设四个发现工具。投递成功后回答下方出现回执卡片，一键打开目标会话。新会话运行你当前的默认权限预设：若需审批，请在新会话里应答。"
+        },
+        "homepage": "https://github.com/MoonlitDropOfBlood/dsh-session-launcher",
+        "repository": {
+          "url": "https://github.com/MoonlitDropOfBlood/dsh-session-launcher"
+        },
+        "metadata": {
+          "keywords": [
+            "dsh",
+            "deepseek-harness",
+            "plugin",
+            "session",
+            "independent-session",
+            "handoff",
+            "cross-session"
+          ]
+        },
+        "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzNiIgaGVpZ2h0PSIzNiIgdmlld0JveD0iMCAwIDM2IDM2IiBmaWxsPSJub25lIj48cmVjdCB4PSI0IiB5PSIxNCIgd2lkdGg9IjE5IiBoZWlnaHQ9IjE0IiByeD0iNCIgc3Ryb2tlPSIjNkI4QUZEIiBzdHJva2Utd2lkdGg9IjIuMiIvPjxwYXRoIGQ9Ik04LjUgMjh2My42TDEzLjQgMjgiIGZpbGw9IiM2QjhBRkQiLz48cGF0aCBkPSJNOC42IDE5LjRoOS44TTguNiAyM2g2LjQiIHN0cm9rZT0iIzZCOEFGRCIgc3Ryb2tlLXdpZHRoPSIyLjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxwYXRoIGQ9Ik0yMC41IDE1LjUgMjkgN00yMy4yIDdIMjl2NS44IiBzdHJva2U9IiM2QjhBRkQiIHN0cm9rZS13aWR0aD0iMi40IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48L3N2Zz4=",
+        "versions": [
+          {
+            "version": "1.0.6",
+            "publishTimestamp": 1795953108,
+            "source": {
+              "type": "npm"
+            },
+            "engines": {
+              "dsh": ">=0.2.2-rc.5 <0.3.0-0"
+            }
+          }
+        ]
+      },
+      "registrySha256": "1e964f1f3df43159c506209980f0f5f540004669809ba29e0bec9816a545fb81",
+      "evidence": [
+        {
+          "name": "@duke-dsh-plugins/dsh-session-launcher",
+          "version": "1.0.6",
+          "tarball": "https://registry.npmjs.org/@duke-dsh-plugins/dsh-session-launcher/-/dsh-session-launcher-1.0.6.tgz",
+          "integrity": "sha512-qMknfWP0f+0KCxlahmSvBOrm+StmfYLIXSLNBdIEudBQFf3W9w1LI9h4RZvtSnfA5a/sCWoGt45T7WqnhfV8XA=="
+        }
+      ],
+      "diagnostics": [
+        {
+          "name": "@duke-dsh-plugins/dsh-session-launcher",
+          "code": "icon_optimized",
+          "status": "info",
+          "reason": "内嵌 SVG 图标精简或转为不超过 72px 的 WebP",
+          "inputSha256": "532079c603716ea5e3b5dadf27fe639fc480d23979cf60626aef3c41f0dc61bb",
+          "outputSha256": "e3921d3be4efa9c8e15c39b3db60f860217269b3ac52cd35a50dc19a82332d6b",
+          "inputBytes": 465,
+          "outputBytes": 452
+        }
+      ],
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "@duke-dsh-plugins/dsh-session-launcher",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/MoonlitDropOfBlood/dsh-session-launcher",
+    "commit": "0c1b8e7c4b7bdf6924f79f00fb14f2c6e3f9d309",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-10T05:57:00.693Z"
+}

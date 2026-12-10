@@ -1,0 +1,58 @@
+{
+  "full_name": "lewisyoung0914/dsh-ops-workbench",
+  "originalPosition": 193,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 193,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-10T05:57:33.908Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "fd2ae5c3a739744659ecf9a786a89232e6c6d2ec3a73749e7ff7209b43d09853",
+      "url": "https://github.com/lewisyoung0914/dsh-ops-workbench/blob/6fc76a4fb07de5f15198086750d1e6f18db97bd3/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.zh.md",
+      "sha256": "0a1fa8369913539f7315112679aa612d6c9309e2e3c2290a6efa13372eafc0a6",
+      "url": "https://github.com/lewisyoung0914/dsh-ops-workbench/blob/6fc76a4fb07de5f15198086750d1e6f18db97bd3/README.zh.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-ops-workbench",
+      "version": "1.6.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/lewisyoung0914/dsh-ops-workbench",
+        "commit": "6fc76a4fb07de5f15198086750d1e6f18db97bd3"
+      },
+      "manifestSha256": "f2aa3ee88f86312e834497e96206e56e892ed6bed9dca9395051ed2dad639df9",
+      "manifestUrl": "https://github.com/lewisyoung0914/dsh-ops-workbench/blob/6fc76a4fb07de5f15198086750d1e6f18db97bd3/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/lewisyoung0914/dsh-ops-workbench",
+    "commit": "6fc76a4fb07de5f15198086750d1e6f18db97bd3",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-10T05:57:35.848Z"
+}

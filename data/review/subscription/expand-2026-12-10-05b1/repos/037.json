@@ -1,0 +1,150 @@
+{
+  "full_name": "LINYT1416/dsh-memory-persona-affect",
+  "originalPosition": 37,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 37,
+  "batch": 1,
+  "stargazers_count": 2,
+  "startedAt": "2026-12-10T05:56:41.120Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "dd065369d46e45ad966b117060bd089340979794f3ca76726a13c020abb7ddfa",
+      "url": "https://github.com/LINYT1416/dsh-memory-persona-affect/blob/f8aad193900831909e7d04d3397713e5e506d9e7/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-affect",
+      "version": "1.0.0",
+      "path": "packages/affect",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/LINYT1416/dsh-memory-persona-affect",
+        "commit": "f8aad193900831909e7d04d3397713e5e506d9e7",
+        "path": "packages/affect"
+      },
+      "manifestSha256": "96b43371809d01fad61678e06466954f68cb4c321a84d0adb5f3dbfe5d28bdaa",
+      "manifestUrl": "https://github.com/LINYT1416/dsh-memory-persona-affect/blob/f8aad193900831909e7d04d3397713e5e506d9e7/packages/affect/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-affect",
+        "versions": [
+          {
+            "version": "1.0.0",
+            "publishTimestamp": 1795357992,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/LINYT1416/dsh-memory-persona-affect",
+              "commit": "f8aad193900831909e7d04d3397713e5e506d9e7",
+              "path": "packages/affect"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-affect-core",
+      "version": "0.1.0",
+      "path": "packages/affect-core",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/LINYT1416/dsh-memory-persona-affect",
+        "commit": "f8aad193900831909e7d04d3397713e5e506d9e7",
+        "path": "packages/affect-core"
+      },
+      "manifestSha256": "5ca103ca71148116f0b6f3ef206f1ffd3939f4e4bebe48d8526f623589642489",
+      "manifestUrl": "https://github.com/LINYT1416/dsh-memory-persona-affect/blob/f8aad193900831909e7d04d3397713e5e506d9e7/packages/affect-core/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-affect-core",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1795357992,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/LINYT1416/dsh-memory-persona-affect",
+              "commit": "f8aad193900831909e7d04d3397713e5e506d9e7",
+              "path": "packages/affect-core"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-all",
+      "version": "0.1.0",
+      "path": "packages/memory",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/LINYT1416/dsh-memory-persona-affect",
+        "commit": "f8aad193900831909e7d04d3397713e5e506d9e7",
+        "path": "packages/memory"
+      },
+      "manifestSha256": "f79539ad6fa4a32ee1d7a8220d40be9f2da50cdef5dc303c9ba7d733fb76a04c",
+      "manifestUrl": "https://github.com/LINYT1416/dsh-memory-persona-affect/blob/f8aad193900831909e7d04d3397713e5e506d9e7/packages/memory/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-persona",
+      "version": "2.1.0",
+      "path": "packages/persona",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/LINYT1416/dsh-memory-persona-affect",
+        "commit": "f8aad193900831909e7d04d3397713e5e506d9e7",
+        "path": "packages/persona"
+      },
+      "manifestSha256": "3e4959d6e68cf6e6f737ee5147528a1228a7de568310008321252cf930400af7",
+      "manifestUrl": "https://github.com/LINYT1416/dsh-memory-persona-affect/blob/f8aad193900831909e7d04d3397713e5e506d9e7/packages/persona/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-persona",
+        "versions": [
+          {
+            "version": "2.1.0",
+            "publishTimestamp": 1795357992,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/LINYT1416/dsh-memory-persona-affect",
+              "commit": "f8aad193900831909e7d04d3397713e5e506d9e7",
+              "path": "packages/persona"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/LINYT1416/dsh-memory-persona-affect",
+    "commit": "f8aad193900831909e7d04d3397713e5e506d9e7",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-10T05:56:43.620Z"
+}

@@ -1,0 +1,68 @@
+{
+  "full_name": "13-Low-Entropy/dsh-startup-machine",
+  "originalPosition": 47,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 47,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-10T05:56:46.742Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "36a6b9e0da3dd3cc746ef70ca7cbff7cd8eaef16f7dbad79d8cbb01ec93fbf5c",
+      "url": "https://github.com/13-Low-Entropy/dsh-startup-machine/blob/ffdaaa0e3e124f761e49b05b799743b5cf1cd11d/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-startup-machine",
+      "version": "1.2.5",
+      "path": "plugin",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/13-Low-Entropy/dsh-startup-machine",
+        "commit": "ffdaaa0e3e124f761e49b05b799743b5cf1cd11d",
+        "path": "plugin"
+      },
+      "manifestSha256": "44a2a0eae50b8b5ee78a49b7c8b3b29ed0c5a00117226b91e0b139220e7ad6a7",
+      "manifestUrl": "https://github.com/13-Low-Entropy/dsh-startup-machine/blob/ffdaaa0e3e124f761e49b05b799743b5cf1cd11d/plugin/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-startup-machine",
+        "versions": [
+          {
+            "version": "1.2.5",
+            "publishTimestamp": 1793177433,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/13-Low-Entropy/dsh-startup-machine",
+              "commit": "ffdaaa0e3e124f761e49b05b799743b5cf1cd11d",
+              "path": "plugin"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/13-Low-Entropy/dsh-startup-machine",
+    "commit": "ffdaaa0e3e124f761e49b05b799743b5cf1cd11d",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-10T05:56:48.763Z"
+}

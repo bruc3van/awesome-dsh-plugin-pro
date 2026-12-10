@@ -1,0 +1,50 @@
+{
+  "full_name": "KNGLOKIKO/dsh-plugin-approval-zh",
+  "originalPosition": 67,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 67,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-10T05:56:52.793Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "b5658f5a0cbbb75eb23c259b0af8a05c6c0dbbf82573ea992569e1bb140a3b42",
+      "url": "https://github.com/KNGLOKIKO/dsh-plugin-approval-zh/blob/bb5c3c2c84dbc905405f49e93b5c52f023d8d897/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@local/approval-zh",
+      "version": "1.0.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/KNGLOKIKO/dsh-plugin-approval-zh",
+        "commit": "bb5c3c2c84dbc905405f49e93b5c52f023d8d897"
+      },
+      "manifestSha256": "0f28f6f7e15b077d0ae37ac99c3139a5249fbed25198f74f0af7ff88cf64c0d4",
+      "manifestUrl": "https://github.com/KNGLOKIKO/dsh-plugin-approval-zh/blob/bb5c3c2c84dbc905405f49e93b5c52f023d8d897/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/KNGLOKIKO/dsh-plugin-approval-zh",
+    "commit": "bb5c3c2c84dbc905405f49e93b5c52f023d8d897",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-10T05:56:54.327Z"
+}

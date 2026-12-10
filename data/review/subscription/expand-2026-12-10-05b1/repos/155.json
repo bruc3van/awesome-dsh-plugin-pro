@@ -1,0 +1,69 @@
+{
+  "full_name": "duhuashan/dsh-annals",
+  "originalPosition": 155,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 155,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-10T05:57:21.169Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "6296f688bb9bf2319e801fa78eb487096f6a18ed3787377b545e2d6c0acab8b1",
+      "url": "https://github.com/duhuashan/dsh-annals/blob/0b5c62321ff55fdb8022ee11b3707709f8373808/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-annals",
+      "version": "0.8.1",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/duhuashan/dsh-annals",
+        "commit": "0b5c62321ff55fdb8022ee11b3707709f8373808"
+      },
+      "manifestSha256": "5e308ef6c1bced332420ddd1314fe6147534403cf9e5a35cfa871ee03c1b0bdb",
+      "manifestUrl": "https://github.com/duhuashan/dsh-annals/blob/0b5c62321ff55fdb8022ee11b3707709f8373808/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-annals",
+        "versions": [
+          {
+            "version": "0.8.1",
+            "publishTimestamp": 1796723676,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/duhuashan/dsh-annals",
+              "commit": "0b5c62321ff55fdb8022ee11b3707709f8373808"
+            },
+            "engines": {
+              "dsh": ">=0.2.0"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/duhuashan/dsh-annals",
+    "commit": "0b5c62321ff55fdb8022ee11b3707709f8373808",
+    "releaseTags": 16,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-10T05:57:22.636Z"
+}

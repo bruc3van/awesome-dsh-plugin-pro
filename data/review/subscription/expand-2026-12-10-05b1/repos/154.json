@@ -1,0 +1,66 @@
+{
+  "full_name": "dsAI-Q/browser-pilot",
+  "originalPosition": 154,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 154,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-10T05:57:21.007Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "9601b5e8aa85669971c3843d692612e28ffbe802641f7a15835433730c310dd2",
+      "url": "https://github.com/dsAI-Q/browser-pilot/blob/35247ee78083a66978c9e7cbb894b744d3d4209d/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@dsai-q/browser-pilot",
+      "version": "0.5.2",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/dsAI-Q/browser-pilot",
+        "commit": "35247ee78083a66978c9e7cbb894b744d3d4209d"
+      },
+      "manifestSha256": "68715590af2c61abb20a1721e8b4d59c8c3ed55e5eff2980d274cd56fe6a7fff",
+      "manifestUrl": "https://github.com/dsAI-Q/browser-pilot/blob/35247ee78083a66978c9e7cbb894b744d3d4209d/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "@dsai-q/browser-pilot",
+        "versions": [
+          {
+            "version": "0.5.2",
+            "publishTimestamp": 1795791455,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/dsAI-Q/browser-pilot",
+              "commit": "35247ee78083a66978c9e7cbb894b744d3d4209d"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/dsAI-Q/browser-pilot",
+    "commit": "35247ee78083a66978c9e7cbb894b744d3d4209d",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-10T05:57:22.494Z"
+}

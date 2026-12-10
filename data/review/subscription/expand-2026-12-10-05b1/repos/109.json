@@ -1,0 +1,69 @@
+{
+  "full_name": "Wanyi424/dsh-markdown-notes",
+  "originalPosition": 109,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 109,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-10T05:57:07.213Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "369f8ba1637ea27773ce9a33598564c832dfb4c81c74583e11732b727fde68b9",
+      "url": "https://github.com/Wanyi424/dsh-markdown-notes/blob/3f339bcc765c699ff6238ec9938b2926170f752f/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-markdown-notes",
+      "version": "0.6.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Wanyi424/dsh-markdown-notes",
+        "commit": "3f339bcc765c699ff6238ec9938b2926170f752f"
+      },
+      "manifestSha256": "30dd95dfdeb0018f75b6d91b39fdf7cc3b942d851aba85b5d22e44abb25741a0",
+      "manifestUrl": "https://github.com/Wanyi424/dsh-markdown-notes/blob/3f339bcc765c699ff6238ec9938b2926170f752f/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": "^0.2.0-rc.2",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-markdown-notes",
+        "versions": [
+          {
+            "version": "0.6.0",
+            "publishTimestamp": 1793261901,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Wanyi424/dsh-markdown-notes",
+              "commit": "3f339bcc765c699ff6238ec9938b2926170f752f"
+            },
+            "engines": {
+              "dsh": "^0.2.0-rc.2"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Wanyi424/dsh-markdown-notes",
+    "commit": "3f339bcc765c699ff6238ec9938b2926170f752f",
+    "releaseTags": 8,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-10T05:57:08.754Z"
+}

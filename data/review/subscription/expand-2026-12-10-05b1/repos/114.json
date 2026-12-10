@@ -1,0 +1,40 @@
+{
+  "full_name": "Woaichina123/guitar-tab-maker",
+  "originalPosition": 114,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 114,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-10T05:57:08.756Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "dca3bbcb9c19e628c218d1ce041e0ed2f96c2f6fd02da9e05fe6712371c88307",
+      "url": "https://github.com/Woaichina123/guitar-tab-maker/blob/b785550d360edfaab6b9a875d90dc6671e8f8b57/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Woaichina123/guitar-tab-maker",
+    "commit": "b785550d360edfaab6b9a875d90dc6671e8f8b57",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "rootManifest": {
+    "name": null,
+    "version": null,
+    "dsh": null,
+    "engines": null
+  },
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-10T05:57:09.993Z"
+}

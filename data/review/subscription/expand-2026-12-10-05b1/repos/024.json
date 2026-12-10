@@ -1,0 +1,76 @@
+{
+  "full_name": "fakechris/dsh-harness-ops",
+  "originalPosition": 24,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 24,
+  "batch": 1,
+  "stargazers_count": 16,
+  "startedAt": "2026-12-10T05:56:33.360Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "3d5ad0282bfed36ee1bcb189836878d97694e2c3711e37b64573daf3ec3b88d8",
+      "url": "https://github.com/fakechris/dsh-harness-ops/blob/791d8ad59999103c7e6cfa56bb01dd822e4f5687/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.en.md",
+      "sha256": "f212e91934794364828df062e19805dd72f6f4ec33aca608eaf5cbf0642b8a71",
+      "url": "https://github.com/fakechris/dsh-harness-ops/blob/791d8ad59999103c7e6cfa56bb01dd822e4f5687/README.en.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@fakechris/dsh-restart-recover",
+      "version": "0.2.1",
+      "path": "plugins/dsh-restart-recover",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/fakechris/dsh-harness-ops",
+        "commit": "791d8ad59999103c7e6cfa56bb01dd822e4f5687",
+        "path": "plugins/dsh-restart-recover"
+      },
+      "manifestSha256": "088f32f4f8f0f36e87bbbdb5f3b8c5a0a4b236cd58b1ece950a4243ecde20321",
+      "manifestUrl": "https://github.com/fakechris/dsh-harness-ops/blob/791d8ad59999103c7e6cfa56bb01dd822e4f5687/plugins/dsh-restart-recover/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "@fakechris/dsh-restart-recover",
+        "versions": [
+          {
+            "version": "0.2.1",
+            "publishTimestamp": 1789738858,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/fakechris/dsh-harness-ops",
+              "commit": "791d8ad59999103c7e6cfa56bb01dd822e4f5687",
+              "path": "plugins/dsh-restart-recover"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/fakechris/dsh-harness-ops",
+    "commit": "791d8ad59999103c7e6cfa56bb01dd822e4f5687",
+    "releaseTags": 5,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-10T05:56:35.441Z"
+}

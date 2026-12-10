@@ -1,0 +1,135 @@
+{
+  "full_name": "magian1127/GodotMCP",
+  "originalPosition": 43,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 43,
+  "batch": 1,
+  "stargazers_count": 2,
+  "startedAt": "2026-12-10T05:56:44.879Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "e118e70f0eaf76f22554bfd3e456e60ae9e2197dc9f567c3e3ac640b61baee40",
+      "url": "https://github.com/magian1127/GodotMCP/blob/2bb1e47659cbc08bc229c5777daaa8325154b42c/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.en.md",
+      "sha256": "8f59e55b76fb427a974750bbb8bc3b503c7b8a43656e322a541d45b5263f971f",
+      "url": "https://github.com/magian1127/GodotMCP/blob/2bb1e47659cbc08bc229c5777daaa8325154b42c/README.en.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "adapters/README.md",
+      "sha256": "9417d2bb731558e3956b4a2b35cb7405a1870851eab29b8548a39cec1854f886",
+      "url": "https://github.com/magian1127/GodotMCP/blob/2bb1e47659cbc08bc229c5777daaa8325154b42c/adapters/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "plugin/godot-mcp-unified/server-dotnet/README.md",
+      "sha256": "0eb2da0fcfb949e313119318883eefb720b41f793d931e8e00dbbf986563f85a",
+      "url": "https://github.com/magian1127/GodotMCP/blob/2bb1e47659cbc08bc229c5777daaa8325154b42c/plugin/godot-mcp-unified/server-dotnet/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "plugin/godot-mcp-unified/README.md",
+      "sha256": "c5d3fe63709a9cf730e10682462cd25f903f8d71f0d22beb5062f3703234b556",
+      "url": "https://github.com/magian1127/GodotMCP/blob/2bb1e47659cbc08bc229c5777daaa8325154b42c/plugin/godot-mcp-unified/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "docs/README.md",
+      "sha256": "60dde7a84a1d705e6ea387513d6121cab2215f458cb6094242059cfe122951fc",
+      "url": "https://github.com/magian1127/GodotMCP/blob/2bb1e47659cbc08bc229c5777daaa8325154b42c/docs/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "test-project/README.md",
+      "sha256": "95cf7af30651153e1cf0f209d669b410c381c0fd6ff062416902fb45b5beafce",
+      "url": "https://github.com/magian1127/GodotMCP/blob/2bb1e47659cbc08bc229c5777daaa8325154b42c/test-project/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "scripts/README.md",
+      "sha256": "086b5e87781e8797d1261108aa53c8fb5c7e8f35aced6bcfa48335b49a992523",
+      "url": "https://github.com/magian1127/GodotMCP/blob/2bb1e47659cbc08bc229c5777daaa8325154b42c/scripts/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "plugin/godot-mcp-unified/server-dotnet/README.en.md",
+      "sha256": "9671cb27c597ee40b928ed3c67eb03b7348d5296b0236f9bd6913fa7525ae26e",
+      "url": "https://github.com/magian1127/GodotMCP/blob/2bb1e47659cbc08bc229c5777daaa8325154b42c/plugin/godot-mcp-unified/server-dotnet/README.en.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "deepseek-harness-godot_unified",
+      "version": "0.6.1",
+      "path": "adapters/dsh/deepseek-harness-godot_unified",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/magian1127/GodotMCP",
+        "commit": "2bb1e47659cbc08bc229c5777daaa8325154b42c",
+        "path": "adapters/dsh/deepseek-harness-godot_unified"
+      },
+      "manifestSha256": "2f7ff8c67ab9f52823365f42b44dfb6c7a7e0595cf1d569fd0e93bae799fe162",
+      "manifestUrl": "https://github.com/magian1127/GodotMCP/blob/2bb1e47659cbc08bc229c5777daaa8325154b42c/adapters/dsh/deepseek-harness-godot_unified/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.0-rc.2 <0.3.0-0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "deepseek-harness-godot_unified",
+        "versions": [
+          {
+            "version": "0.6.1",
+            "publishTimestamp": 1796387013,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/magian1127/GodotMCP",
+              "commit": "2bb1e47659cbc08bc229c5777daaa8325154b42c",
+              "path": "adapters/dsh/deepseek-harness-godot_unified"
+            },
+            "engines": {
+              "dsh": ">=0.2.0-rc.2 <0.3.0-0"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/magian1127/GodotMCP",
+    "commit": "2bb1e47659cbc08bc229c5777daaa8325154b42c",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-10T05:56:49.030Z"
+}

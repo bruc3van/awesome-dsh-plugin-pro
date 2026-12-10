@@ -1,0 +1,79 @@
+{
+  "full_name": "zhaojiale001016/video-hub",
+  "originalPosition": 27,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 27,
+  "batch": 1,
+  "stargazers_count": 9,
+  "startedAt": "2026-12-10T05:56:36.133Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "87918988e72fd5ca31af5dd64a70b280c3049a941836b73995239801cd5c04ea",
+      "url": "https://github.com/zhaojiale001016/video-hub/blob/2913e2b6ad07de14a03687bc57a6afe02793820c/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    },
+    {
+      "path": "plugins/dsh-video-hub/README.md",
+      "sha256": "d630e9212d985774108c941c9769b202c21ac82f1638596b7bd1f2fc792f1076",
+      "url": "https://github.com/zhaojiale001016/video-hub/blob/2913e2b6ad07de14a03687bc57a6afe02793820c/plugins/dsh-video-hub/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-video-hub",
+      "version": "0.3.13",
+      "path": "plugins/dsh-video-hub",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/zhaojiale001016/video-hub",
+        "commit": "2913e2b6ad07de14a03687bc57a6afe02793820c",
+        "path": "plugins/dsh-video-hub"
+      },
+      "manifestSha256": "ebb46ac8867235ebcf0cb735304a082c276375423f59a9e54a7749357d4df774",
+      "manifestUrl": "https://github.com/zhaojiale001016/video-hub/blob/2913e2b6ad07de14a03687bc57a6afe02793820c/plugins/dsh-video-hub/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.0-rc.2 || >=0.2.1-rc.2",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-video-hub",
+        "versions": [
+          {
+            "version": "0.3.13",
+            "publishTimestamp": 1796716185,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/zhaojiale001016/video-hub",
+              "commit": "2913e2b6ad07de14a03687bc57a6afe02793820c",
+              "path": "plugins/dsh-video-hub"
+            },
+            "engines": {
+              "dsh": ">=0.2.0-rc.2 || >=0.2.1-rc.2"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/zhaojiale001016/video-hub",
+    "commit": "2913e2b6ad07de14a03687bc57a6afe02793820c",
+    "releaseTags": 85,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-10T05:56:38.550Z"
+}

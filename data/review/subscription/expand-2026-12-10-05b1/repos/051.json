@@ -1,0 +1,77 @@
+{
+  "full_name": "ChengjieLi28/dsh-memory-plugin",
+  "originalPosition": 51,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 51,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-10T05:56:48.764Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "406621a86a29b22bc3b46edf05b9f70a5ec3b86d55ec6ff3ad530a2af617756d",
+      "url": "https://github.com/ChengjieLi28/dsh-memory-plugin/blob/c07fc9aac2c8b9172991645dd3ab563ac8375146/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.en.md",
+      "sha256": "6379816edec88ace5761054745847ef30dea3b16fcfd97e7093e3599adf334f0",
+      "url": "https://github.com/ChengjieLi28/dsh-memory-plugin/blob/c07fc9aac2c8b9172991645dd3ab563ac8375146/README.en.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-memory-plugin",
+      "version": "0.2.3",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/ChengjieLi28/dsh-memory-plugin",
+        "commit": "c07fc9aac2c8b9172991645dd3ab563ac8375146"
+      },
+      "manifestSha256": "a680a658797246865eacb0a3d76139f240d6dc2188ccc313ae9f2e26e1581831",
+      "manifestUrl": "https://github.com/ChengjieLi28/dsh-memory-plugin/blob/c07fc9aac2c8b9172991645dd3ab563ac8375146/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.2-rc.1 <0.3.0-0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-memory-plugin",
+        "versions": [
+          {
+            "version": "0.2.3",
+            "publishTimestamp": 1796571270,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/ChengjieLi28/dsh-memory-plugin",
+              "commit": "c07fc9aac2c8b9172991645dd3ab563ac8375146"
+            },
+            "engines": {
+              "dsh": ">=0.2.2-rc.1 <0.3.0-0"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/ChengjieLi28/dsh-memory-plugin",
+    "commit": "c07fc9aac2c8b9172991645dd3ab563ac8375146",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-10T05:56:50.525Z"
+}

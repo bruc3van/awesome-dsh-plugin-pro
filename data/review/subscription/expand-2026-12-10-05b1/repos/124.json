@@ -1,0 +1,77 @@
+{
+  "full_name": "Yuze-Edward/MAM-plugin",
+  "originalPosition": 124,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 124,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-10T05:57:11.633Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "fb0c1e4aac7c741663ec55cea37eb8ba3f6e6f890aa3e32d1cad4afefe64813d",
+      "url": "https://github.com/Yuze-Edward/MAM-plugin/blob/f10e291507908b8771440e4fd90ec87746a211ce/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.zh.md",
+      "sha256": "8745fd1ee2fa8d2c314cdf4b1666c147ac236ec3b975bb490ce77dc8c7d86776",
+      "url": "https://github.com/Yuze-Edward/MAM-plugin/blob/f10e291507908b8771440e4fd90ec87746a211ce/README.zh.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-handoff",
+      "version": "1.2.6",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Yuze-Edward/MAM-plugin",
+        "commit": "f10e291507908b8771440e4fd90ec87746a211ce"
+      },
+      "manifestSha256": "9847a82be58c6863807be8c15dbd812c98cedd04bb9332510966ec15fed9fd93",
+      "manifestUrl": "https://github.com/Yuze-Edward/MAM-plugin/blob/f10e291507908b8771440e4fd90ec87746a211ce/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.3-alpha.2",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": false,
+      "plugin": {
+        "name": "dsh-handoff",
+        "versions": [
+          {
+            "version": "1.2.6",
+            "publishTimestamp": 1796639342,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Yuze-Edward/MAM-plugin",
+              "commit": "f10e291507908b8771440e4fd90ec87746a211ce"
+            },
+            "engines": {
+              "dsh": ">=0.2.3-alpha.2"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Yuze-Edward/MAM-plugin",
+    "commit": "f10e291507908b8771440e4fd90ec87746a211ce",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-10T05:57:13.484Z"
+}

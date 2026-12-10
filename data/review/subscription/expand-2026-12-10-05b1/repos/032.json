@@ -1,0 +1,100 @@
+{
+  "full_name": "dreamor/MemVault",
+  "originalPosition": 32,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 32,
+  "batch": 1,
+  "stargazers_count": 4,
+  "startedAt": "2026-12-10T05:56:38.618Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "ebdf1313eb06db48aef74db4342782e08b48cd74610cb664c0efc9e419efbc76",
+      "url": "https://github.com/dreamor/MemVault/blob/1c9221cc98c454bd6357c41e2d40ff1484a92f43/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.zh-CN.md",
+      "sha256": "3eeb86a78390f9713fab846965706a75f60dfb12146fbc72e65ed05fcb22980b",
+      "url": "https://github.com/dreamor/MemVault/blob/1c9221cc98c454bd6357c41e2d40ff1484a92f43/README.zh-CN.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "integrations/mcp-clients/README.md",
+      "sha256": "0e81d4351a10dd9a03a9da40716bd32eacd2e1e2005b89561f16b41a0cef47e7",
+      "url": "https://github.com/dreamor/MemVault/blob/1c9221cc98c454bd6357c41e2d40ff1484a92f43/integrations/mcp-clients/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "integrations/README.md",
+      "sha256": "6cd2eebad662650fc27d3bec7d31a1280bc5fc14238a20a7fb35338c15e2e65b",
+      "url": "https://github.com/dreamor/MemVault/blob/1c9221cc98c454bd6357c41e2d40ff1484a92f43/integrations/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "docs/experiments/README.md",
+      "sha256": "3fc2b35f31409e5d9ae919df15a3f06921d9506b2b89182dc0de3c2729c2f844",
+      "url": "https://github.com/dreamor/MemVault/blob/1c9221cc98c454bd6357c41e2d40ff1484a92f43/docs/experiments/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@dreamor/dsh-memvault",
+      "version": "0.8.0",
+      "path": "dsh-plugin",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/dreamor/MemVault",
+        "commit": "1c9221cc98c454bd6357c41e2d40ff1484a92f43",
+        "path": "dsh-plugin"
+      },
+      "manifestSha256": "403d08cdf2b9750001e5b85f68e8e2a8dcac19db4f71895a3c9bbdc6e78b2429",
+      "manifestUrl": "https://github.com/dreamor/MemVault/blob/1c9221cc98c454bd6357c41e2d40ff1484a92f43/dsh-plugin/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "@dreamor/dsh-memvault",
+        "versions": [
+          {
+            "version": "0.8.0",
+            "publishTimestamp": 1796816726,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/dreamor/MemVault",
+              "commit": "1c9221cc98c454bd6357c41e2d40ff1484a92f43",
+              "path": "dsh-plugin"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/dreamor/MemVault",
+    "commit": "1c9221cc98c454bd6357c41e2d40ff1484a92f43",
+    "releaseTags": 43,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-10T05:56:43.201Z"
+}

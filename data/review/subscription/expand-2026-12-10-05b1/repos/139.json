@@ -1,0 +1,69 @@
+{
+  "full_name": "changtianfeiyun/dsh-mcp-market-hub",
+  "originalPosition": 139,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 139,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-10T05:57:15.361Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "1eeb19575bdf60777d59f6b209c77d7db07a1a4e708b0f5ebe20f13f97cf8ffb",
+      "url": "https://github.com/changtianfeiyun/dsh-mcp-market-hub/blob/a02c115369ae7b6f048e189f9b30f4e21c893a6f/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-mcp-market-hub",
+      "version": "0.2.2",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/changtianfeiyun/dsh-mcp-market-hub",
+        "commit": "a02c115369ae7b6f048e189f9b30f4e21c893a6f"
+      },
+      "manifestSha256": "46da731d4436fccad173e144e384d2433b4b81b5233ad519dbd26aed073c36ae",
+      "manifestUrl": "https://github.com/changtianfeiyun/dsh-mcp-market-hub/blob/a02c115369ae7b6f048e189f9b30f4e21c893a6f/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.1.5-rc.2 <0.3.0-0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-mcp-market-hub",
+        "versions": [
+          {
+            "version": "0.2.2",
+            "publishTimestamp": 1796804782,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/changtianfeiyun/dsh-mcp-market-hub",
+              "commit": "a02c115369ae7b6f048e189f9b30f4e21c893a6f"
+            },
+            "engines": {
+              "dsh": ">=0.1.5-rc.2 <0.3.0-0"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/changtianfeiyun/dsh-mcp-market-hub",
+    "commit": "a02c115369ae7b6f048e189f9b30f4e21c893a6f",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-10T05:57:17.001Z"
+}

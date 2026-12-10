@@ -1,0 +1,78 @@
+{
+  "full_name": "jyz48prsbr-netizen/dsh-mimo-studio-link",
+  "originalPosition": 188,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 188,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-10T05:57:32.372Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "1655de97b1bbb18ee6254bf11c8544aa6067406a44adeb4f7df9e0dfe4df2eed",
+      "url": "https://github.com/jyz48prsbr-netizen/dsh-mimo-studio-link/blob/6b0d76fbef2c332a49a18adabc54a87cf2918913/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "https://github.com/jyz48prsbr-netizen/dsh-mimo-studio-link",
+          "command": "dsh plugin --profile desktop add github:jyz48prsbr-netizen/dsh-mimo-studio-link",
+          "profile": "desktop"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-mimo-studio-link",
+      "version": "1.0.2",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/jyz48prsbr-netizen/dsh-mimo-studio-link",
+        "commit": "6b0d76fbef2c332a49a18adabc54a87cf2918913"
+      },
+      "manifestSha256": "1ade488a617ff4181a534b7cfef0df58a07f3f01d735aa0f94a98de10fa61f3a",
+      "manifestUrl": "https://github.com/jyz48prsbr-netizen/dsh-mimo-studio-link/blob/6b0d76fbef2c332a49a18adabc54a87cf2918913/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-mimo-studio-link",
+        "versions": [
+          {
+            "version": "1.0.2",
+            "publishTimestamp": 1796564294,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/jyz48prsbr-netizen/dsh-mimo-studio-link",
+              "commit": "6b0d76fbef2c332a49a18adabc54a87cf2918913"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "https://github.com/jyz48prsbr-netizen/dsh-mimo-studio-link",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/jyz48prsbr-netizen/dsh-mimo-studio-link",
+    "commit": "6b0d76fbef2c332a49a18adabc54a87cf2918913",
+    "releaseTags": 3,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-10T05:57:33.908Z"
+}

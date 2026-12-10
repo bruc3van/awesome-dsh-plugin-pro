@@ -1,0 +1,74 @@
+{
+  "full_name": "Missher12/Missher-DSH-Output-Renderer",
+  "originalPosition": 83,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 83,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-10T05:56:58.454Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "04c0feb073e2af15bb87b180bf0edb05e85370a994f8bf2cf7d3933cbd7a3b6e",
+      "url": "https://github.com/Missher12/Missher-DSH-Output-Renderer/blob/25d883ba1b3caca2fdda6a786b30470aaf3fe454/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    },
+    {
+      "path": "README.en.md",
+      "sha256": "2947a172e02c436bcbed85140a24a02b478cf48368f9a4c0363fa3a94bbcba8d",
+      "url": "https://github.com/Missher12/Missher-DSH-Output-Renderer/blob/25d883ba1b3caca2fdda6a786b30470aaf3fe454/README.en.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@missher/dsh-output-renderer",
+      "version": "1.2.10",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Missher12/Missher-DSH-Output-Renderer",
+        "commit": "25d883ba1b3caca2fdda6a786b30470aaf3fe454"
+      },
+      "manifestSha256": "6cb6345f8e283be42cfae1aeea001a714b4a13ad019ad1aacc335d4dd7a54538",
+      "manifestUrl": "https://github.com/Missher12/Missher-DSH-Output-Renderer/blob/25d883ba1b3caca2fdda6a786b30470aaf3fe454/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "@missher/dsh-output-renderer",
+        "versions": [
+          {
+            "version": "1.2.10",
+            "publishTimestamp": 1796811451,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Missher12/Missher-DSH-Output-Renderer",
+              "commit": "25d883ba1b3caca2fdda6a786b30470aaf3fe454"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Missher12/Missher-DSH-Output-Renderer",
+    "commit": "25d883ba1b3caca2fdda6a786b30470aaf3fe454",
+    "releaseTags": 24,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-10T05:57:00.337Z"
+}

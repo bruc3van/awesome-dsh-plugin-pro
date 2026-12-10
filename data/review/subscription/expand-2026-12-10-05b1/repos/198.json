@@ -1,0 +1,51 @@
+{
+  "full_name": "mermergi/TTS-Server-for-DSH",
+  "originalPosition": 198,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 198,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-10T05:57:35.804Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "703629cfd68859162151649f2b7990dcfd0972b100f6caab2821e16ddcd7b95b",
+      "url": "https://github.com/mermergi/TTS-Server-for-DSH/blob/3b829fc285ec0ab436474580996288a9fef1612e/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@local/ttsrv-engine",
+      "version": "1.0.0",
+      "path": "ttsrv-engine",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/mermergi/TTS-Server-for-DSH",
+        "commit": "3b829fc285ec0ab436474580996288a9fef1612e",
+        "path": "ttsrv-engine"
+      },
+      "manifestSha256": "2b8953c6c55c5a4b9ec525b4d55810ce7e268900723eb3022e8c4caa01713d2b",
+      "manifestUrl": "https://github.com/mermergi/TTS-Server-for-DSH/blob/3b829fc285ec0ab436474580996288a9fef1612e/ttsrv-engine/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/mermergi/TTS-Server-for-DSH",
+    "commit": "3b829fc285ec0ab436474580996288a9fef1612e",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-10T05:57:37.372Z"
+}

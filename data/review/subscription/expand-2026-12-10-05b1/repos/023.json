@@ -1,0 +1,40 @@
+{
+  "full_name": "phoenixlucky/zerotoken-skill",
+  "originalPosition": 23,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 23,
+  "batch": 1,
+  "stargazers_count": 20,
+  "startedAt": "2026-12-10T05:56:33.352Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "6dbdcc3b270c649604712e1b48263969c527a8cc995d86344c9f5ac55e4443c1",
+      "url": "https://github.com/phoenixlucky/zerotoken-skill/blob/6303425bc1118d35a880d277c8b5f98da4accf71/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/phoenixlucky/zerotoken-skill",
+    "commit": "6303425bc1118d35a880d277c8b5f98da4accf71",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "rootManifest": {
+    "name": "zerotoken-skill",
+    "version": "1.18.0",
+    "dsh": null,
+    "engines": null
+  },
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-10T05:56:34.951Z"
+}

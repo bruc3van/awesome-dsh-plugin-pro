@@ -1,0 +1,159 @@
+{
+  "full_name": "automagik-si/genie",
+  "originalPosition": 12,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 12,
+  "batch": 1,
+  "stargazers_count": 352,
+  "startedAt": "2026-12-10T05:56:27.153Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "4242dc5d92bf542fc7bc29c94f155687392348d0f977cffa22c5c54887e1ef45",
+      "url": "https://github.com/automagik-si/genie/blob/1cf97317fdfe545eebc69ea7fafdf0f99ae74053/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "skills/README.md",
+      "sha256": "9903a26feb41a837c0799208bba636d90299474030b0704b49dff5458d4e6d50",
+      "url": "https://github.com/automagik-si/genie/blob/1cf97317fdfe545eebc69ea7fafdf0f99ae74053/skills/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "mikro/README.md",
+      "sha256": "6d03a697db600816084b84c07769a106a910458500b0620efcb9859c29dd4c1e",
+      "url": "https://github.com/automagik-si/genie/blob/1cf97317fdfe545eebc69ea7fafdf0f99ae74053/mikro/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@automagik/genie-dsh-board",
+      "version": "5.260901.3",
+      "path": "plugins/dsh-genie-board",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/automagik-si/genie",
+        "commit": "1cf97317fdfe545eebc69ea7fafdf0f99ae74053",
+        "path": "plugins/dsh-genie-board"
+      },
+      "manifestSha256": "bb2a0c9f6cf9380ff65099f2c70013541442c61f76e8496743529a1cdf9707ff",
+      "manifestUrl": "https://github.com/automagik-si/genie/blob/1cf97317fdfe545eebc69ea7fafdf0f99ae74053/plugins/dsh-genie-board/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.1.2-rc.1 <0.3.0-0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "@automagik/genie-dsh-board",
+        "versions": [
+          {
+            "version": "5.260901.3",
+            "publishTimestamp": 1795745776,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/automagik-si/genie",
+              "commit": "1cf97317fdfe545eebc69ea7fafdf0f99ae74053",
+              "path": "plugins/dsh-genie-board"
+            },
+            "engines": {
+              "dsh": ">=0.1.2-rc.1 <0.3.0-0"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "@automagik/genie-dsh-workflow-loader",
+      "version": "5.260919.8",
+      "path": "plugins/dsh-workflow-loader",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/automagik-si/genie",
+        "commit": "1cf97317fdfe545eebc69ea7fafdf0f99ae74053",
+        "path": "plugins/dsh-workflow-loader"
+      },
+      "manifestSha256": "b4bdec1ab53d22fd782e66d786aa57df0ebb423e79fa14314d2bdc4bfceb3f40",
+      "manifestUrl": "https://github.com/automagik-si/genie/blob/1cf97317fdfe545eebc69ea7fafdf0f99ae74053/plugins/dsh-workflow-loader/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.1.2-rc.1 <0.3.0-0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "@automagik/genie-dsh-workflow-loader",
+        "versions": [
+          {
+            "version": "5.260919.8",
+            "publishTimestamp": 1795745776,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/automagik-si/genie",
+              "commit": "1cf97317fdfe545eebc69ea7fafdf0f99ae74053",
+              "path": "plugins/dsh-workflow-loader"
+            },
+            "engines": {
+              "dsh": ">=0.1.2-rc.1 <0.3.0-0"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "@automagik/genie-dsh",
+      "version": "0.2.2",
+      "path": "plugins/genie-dsh",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/automagik-si/genie",
+        "commit": "1cf97317fdfe545eebc69ea7fafdf0f99ae74053",
+        "path": "plugins/genie-dsh"
+      },
+      "manifestSha256": "420ff57a15011659f563c5772f193dcfa31ac12263238a3def8c7c9342ae824a",
+      "manifestUrl": "https://github.com/automagik-si/genie/blob/1cf97317fdfe545eebc69ea7fafdf0f99ae74053/plugins/genie-dsh/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.1-rc.2 <0.3.0-0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "@automagik/genie-dsh",
+        "versions": [
+          {
+            "version": "0.2.2",
+            "publishTimestamp": 1795745776,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/automagik-si/genie",
+              "commit": "1cf97317fdfe545eebc69ea7fafdf0f99ae74053",
+              "path": "plugins/genie-dsh"
+            },
+            "engines": {
+              "dsh": ">=0.2.1-rc.2 <0.3.0-0"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/automagik-si/genie",
+    "commit": "1cf97317fdfe545eebc69ea7fafdf0f99ae74053",
+    "releaseTags": 1673,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-10T05:56:31.071Z"
+}

@@ -1,0 +1,167 @@
+{
+  "full_name": "Yaohua-Leo/dsh-latex",
+  "originalPosition": 120,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 120,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-10T05:57:11.022Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "e94a75b06e4e4c90516de936f8737b4f9a496499327e6e2ee4ce17efc62d9cb6",
+      "url": "https://github.com/Yaohua-Leo/dsh-latex/blob/cbf094b80aa941aa8ada21b1992c496075f02801/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "@yaohualiu/dsh-latex",
+          "command": "dsh plugin --profile desktop add @yaohualiu/dsh-latex",
+          "profile": "desktop"
+        },
+        {
+          "install": "https://github.com/Yaohua-Leo/dsh-latex/releases/latest/download/dsh-latex.tgz",
+          "command": "dsh plugin --profile desktop add https://github.com/Yaohua-Leo/dsh-latex/releases/latest/download/dsh-latex.tgz",
+          "profile": "desktop"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@yaohualiu/dsh-latex",
+      "version": "0.6.1",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Yaohua-Leo/dsh-latex",
+        "commit": "cbf094b80aa941aa8ada21b1992c496075f02801"
+      },
+      "manifestSha256": "b72ca79d3a4e3ae3d6554c0e1057113c79623e12b2ddfb6edbd81575591d87f2",
+      "manifestUrl": "https://github.com/Yaohua-Leo/dsh-latex/blob/cbf094b80aa941aa8ada21b1992c496075f02801/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.1-rc.5",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "@yaohualiu/dsh-latex",
+        "versions": [
+          {
+            "version": "0.6.1",
+            "publishTimestamp": 1795703128,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Yaohua-Leo/dsh-latex",
+              "commit": "cbf094b80aa941aa8ada21b1992c496075f02801"
+            },
+            "engines": {
+              "dsh": ">=0.2.1-rc.5"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "target": "@yaohualiu/dsh-latex",
+      "origin": "npm",
+      "name": "@yaohualiu/dsh-latex",
+      "status": "eligible_metadata",
+      "plugin": {
+        "name": "@yaohualiu/dsh-latex",
+        "title": {
+          "en": "LaTeX",
+          "zh": "LaTeX"
+        },
+        "description": {
+          "en": "Compile local TeX Live projects with latexmk, inspect structured diagnostics, and preview the PDF inside DeepSeek Harness.",
+          "zh": "在本机 TeX Live 上编译 LaTeX 项目，查看结构化编译诊断，并在 DeepSeek Harness 内实时预览 PDF。"
+        },
+        "author": "Yaohua-Leo",
+        "homepage": "https://github.com/Yaohua-Leo/dsh-latex#readme",
+        "repository": {
+          "url": "https://github.com/Yaohua-Leo/dsh-latex"
+        },
+        "metadata": {
+          "keywords": [
+            "dsh",
+            "dsh-plugin",
+            "deepseek-harness",
+            "latex",
+            "texlive",
+            "latexmk",
+            "pdf",
+            "editor"
+          ]
+        },
+        "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNTYgMjU2IiB3aWR0aD0iMjU2IiBoZWlnaHQ9IjI1NiIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJkc2gtbGF0ZXgiPjxkZWZzPjxsaW5lYXJHcmFkaWVudCBpZD0ibGF0ZXhCZyIgeDE9IjAiIHkxPSIwIiB4Mj0iMSIgeTI9IjEiPjxzdG9wIG9mZnNldD0iMCIgc3RvcC1jb2xvcj0iIzJmODZjOSIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iIzE1NTA3ZCIvPjwvbGluZWFyR3JhZGllbnQ+PGxpbmVhckdyYWRpZW50IGlkPSJsYXRleFBhZ2UiIHgxPSIwIiB5MT0iMCIgeDI9IjAiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAiIHN0b3AtY29sb3I9IiNmZmZmZmYiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiNlYWYzZmIiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB4PSI4IiB5PSI4IiB3aWR0aD0iMjQwIiBoZWlnaHQ9IjI0MCIgcng9IjU2IiBmaWxsPSJ1cmwoI2xhdGV4QmcpIi8+PHBhdGggZD0iTTc0IDUyaDc0bDM4IDM4djExNGExMCAxMCAwIDAgMS0xMCAxMEg3NGExMCAxMCAwIDAgMS0xMC0xMFY2MmExMCAxMCAwIDAgMSAxMC0xMHoiIGZpbGw9InVybCgjbGF0ZXhQYWdlKSIgc3Ryb2tlPSIjMGYzZjYzIiBzdHJva2Utd2lkdGg9IjUiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cGF0aCBkPSJNMTQ4IDUydjMyYTggOCAwIDAgMCA4IDhoMzAiIGZpbGw9IiNjZmU0ZjQiIHN0cm9rZT0iIzBmM2Y2MyIgc3Ryb2tlLXdpZHRoPSI1IiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHBhdGggZD0iTTk0IDEyMGg2NiIgc3Ryb2tlPSIjMTU1MDdkIiBzdHJva2Utd2lkdGg9IjgiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxwYXRoIGQ9Ik05NCAxMjBsMjYgMjQtMjYgMjQiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzE1NTA3ZCIgc3Ryb2tlLXdpZHRoPSI4IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cGF0aCBkPSJNMTIwIDE0NGg0MCIgc3Ryb2tlPSIjMTU1MDdkIiBzdHJva2Utd2lkdGg9IjgiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxjaXJjbGUgY3g9IjE5NiIgY3k9IjE5NiIgcj0iMzAiIGZpbGw9IiNmNWM1NDIiIHN0cm9rZT0iIzhhNmEwMCIgc3Ryb2tlLXdpZHRoPSI0Ii8+PHBhdGggZD0iTTE4NiAxOTZsOCA4IDE0LTE2IiBmaWxsPSJub25lIiBzdHJva2U9IiM1YzQ2MDAiIHN0cm9rZS13aWR0aD0iNiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PC9zdmc+",
+        "versions": [
+          {
+            "version": "0.6.1",
+            "publishTimestamp": 1796017673,
+            "source": {
+              "type": "npm"
+            },
+            "engines": {
+              "dsh": ">=0.2.1-rc.5"
+            }
+          }
+        ]
+      },
+      "registrySha256": "7baa44ae02c2e05ad9fc942c1129b280d30030607f0f31d894bd05c6cdec99bb",
+      "evidence": [
+        {
+          "name": "@yaohualiu/dsh-latex",
+          "version": "0.6.1",
+          "tarball": "https://registry.npmjs.org/@yaohualiu/dsh-latex/-/dsh-latex-0.6.1.tgz",
+          "integrity": "sha512-5lGBHETbOoq05GVs7S0sLnUHJfyYkRxFJY9zk/ILdIqw7HWg6QpjAEsbJqoblSxOsFrF7HS5JSHBzFQwYUZfWw=="
+        }
+      ],
+      "diagnostics": [
+        {
+          "name": "@yaohualiu/dsh-latex",
+          "code": "icon_optimized",
+          "status": "info",
+          "reason": "内嵌 SVG 图标精简或转为不超过 72px 的 WebP",
+          "inputSha256": "d6401e14cf611fd1c4b049dd6c7762862f1c67d23f57699f0c91cb03156cc720",
+          "outputSha256": "2a733026c90569d8346070574d2f1dce1a2530406c13c5b62213a840473c8dcd",
+          "inputBytes": 1373,
+          "outputBytes": 1293
+        }
+      ],
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true
+    },
+    {
+      "target": "https://github.com/Yaohua-Leo/dsh-latex/releases/latest/download/dsh-latex.tgz",
+      "status": "unsupported_source",
+      "code": "unsupported_tarball",
+      "reason": "format-1 不支持直接 tarball 来源；需提供 npm 包或可核实的 Git 来源"
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "@yaohualiu/dsh-latex",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    },
+    {
+      "code": "documented_target_not_mapped",
+      "target": "https://github.com/Yaohua-Leo/dsh-latex/releases/latest/download/dsh-latex.tgz",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Yaohua-Leo/dsh-latex",
+    "commit": "cbf094b80aa941aa8ada21b1992c496075f02801",
+    "releaseTags": 3,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-10T05:57:13.085Z"
+}

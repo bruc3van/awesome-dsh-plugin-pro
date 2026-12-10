@@ -1,0 +1,50 @@
+{
+  "full_name": "Zhucy123/dsh-delegation",
+  "originalPosition": 128,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 128,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-10T05:57:13.466Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "7df6dac395f36028c4149c0a6731acc1e841c86f2e3d1235d64d66e3312af787",
+      "url": "https://github.com/Zhucy123/dsh-delegation/blob/957ed2e31924f2bdd12126d2a61a73d8e0f823a4/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.en.md",
+      "sha256": "a8e59596e2327a855757cff37b593a64be85b3d297152c3becdda3a5383f946b",
+      "url": "https://github.com/Zhucy123/dsh-delegation/blob/957ed2e31924f2bdd12126d2a61a73d8e0f823a4/README.en.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Zhucy123/dsh-delegation",
+    "commit": "957ed2e31924f2bdd12126d2a61a73d8e0f823a4",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "rootManifest": {
+    "name": "dsh-delegation",
+    "version": "1.0.0",
+    "dsh": null,
+    "engines": {
+      "node": ">=18"
+    }
+  },
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-10T05:57:15.360Z"
+}

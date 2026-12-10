@@ -1,0 +1,179 @@
+{
+  "full_name": "jietouxiu5/dsh-linkage-guard",
+  "originalPosition": 183,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 183,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-10T05:57:30.842Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "23476a3ba706746dd151cab5054b0aaddf0b4d85ed9295b646e8643ff7a328ec",
+      "url": "https://github.com/jietouxiu5/dsh-linkage-guard/blob/feda284b1f72738a40948797ba3655fc9a123feb/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "dsh-linkage-guard",
+          "command": "dsh plugin --profile <profile> add dsh-linkage-guard",
+          "profile": "default"
+        },
+        {
+          "install": "https://github.com/jietouxiu5/dsh-linkage-guard",
+          "command": "dsh plugin --profile <profile> add github:jietouxiu5/dsh-linkage-guard",
+          "profile": "default"
+        }
+      ]
+    },
+    {
+      "path": "README.en.md",
+      "sha256": "33090de1ded273e94f9710e59ef31b754ed79ff802e2aafc3bd30d0dffd90b08",
+      "url": "https://github.com/jietouxiu5/dsh-linkage-guard/blob/feda284b1f72738a40948797ba3655fc9a123feb/README.en.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "dsh-linkage-guard",
+          "command": "dsh plugin --profile <profile> add dsh-linkage-guard",
+          "profile": "default"
+        },
+        {
+          "install": "https://github.com/jietouxiu5/dsh-linkage-guard",
+          "command": "dsh plugin --profile <profile> add github:jietouxiu5/dsh-linkage-guard",
+          "profile": "default"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-linkage-guard",
+      "version": "0.8.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/jietouxiu5/dsh-linkage-guard",
+        "commit": "feda284b1f72738a40948797ba3655fc9a123feb"
+      },
+      "manifestSha256": "d80a1b50dad9bccd1df52fa08604c25508a634c5f1e6c2d9ea19c9867513d599",
+      "manifestUrl": "https://github.com/jietouxiu5/dsh-linkage-guard/blob/feda284b1f72738a40948797ba3655fc9a123feb/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.2-rc.1 <0.3.0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-linkage-guard",
+        "versions": [
+          {
+            "version": "0.8.0",
+            "publishTimestamp": 1796711800,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/jietouxiu5/dsh-linkage-guard",
+              "commit": "feda284b1f72738a40948797ba3655fc9a123feb"
+            },
+            "engines": {
+              "dsh": ">=0.2.2-rc.1 <0.3.0"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "target": "dsh-linkage-guard",
+      "origin": "npm",
+      "name": "dsh-linkage-guard",
+      "status": "eligible_metadata",
+      "plugin": {
+        "name": "dsh-linkage-guard",
+        "title": {
+          "en": "Linkage check",
+          "zh": "联动检查"
+        },
+        "description": {
+          "en": "Conversation view that makes the change-impact checklist obligatory after edits, with pending files, evidence and history on one panel.",
+          "zh": "会话视图：改动之后强制走完检查项，展示待检查文件、证据与历史，未结算时由运行时提醒。"
+        },
+        "author": "jietouxiu5",
+        "homepage": "https://github.com/jietouxiu5/dsh-linkage-guard#readme",
+        "repository": {
+          "url": "https://github.com/jietouxiu5/dsh-linkage-guard"
+        },
+        "metadata": {
+          "keywords": [
+            "dsh",
+            "dsh-plugin",
+            "deepseek-harness",
+            "change-impact",
+            "checklist",
+            "guard",
+            "review"
+          ]
+        },
+        "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCIgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0Ij48cmVjdCB3aWR0aD0iNjQiIGhlaWdodD0iNjQiIHJ4PSIxNCIgZmlsbD0iIzBmMmYzZiIvPjxyZWN0IHg9IjE1IiB5PSIxMyIgd2lkdGg9IjM0IiBoZWlnaHQ9IjM4IiByeD0iNSIgZmlsbD0iI2U2ZjdmZiIvPjxyZWN0IHg9IjIxIiB5PSIyMiIgd2lkdGg9IjE0IiBoZWlnaHQ9IjMiIHJ4PSIxLjUiIGZpbGw9IiMwZjJmM2YiLz48cmVjdCB4PSIyMSIgeT0iMzAiIHdpZHRoPSIxNCIgaGVpZ2h0PSIzIiByeD0iMS41IiBmaWxsPSIjMGYyZjNmIi8+PHJlY3QgeD0iMjEiIHk9IjM4IiB3aWR0aD0iOSIgaGVpZ2h0PSIzIiByeD0iMS41IiBmaWxsPSIjMGYyZjNmIi8+PHBhdGggZD0iTTM5IDM5LjUgNDMgNDRsNy41LTkiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzIyYzU1ZSIgc3Ryb2tlLXdpZHRoPSI0LjUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjwvc3ZnPg==",
+        "versions": [
+          {
+            "version": "0.8.0",
+            "publishTimestamp": 1796712054,
+            "source": {
+              "type": "npm"
+            },
+            "engines": {
+              "dsh": ">=0.2.2-rc.1 <0.3.0"
+            }
+          }
+        ]
+      },
+      "registrySha256": "05c3b35e4ae4784a232ccf9c31200e20556fc3f3374c5bb347c9e4fc6aae2714",
+      "evidence": [
+        {
+          "name": "dsh-linkage-guard",
+          "version": "0.8.0",
+          "tarball": "https://registry.npmjs.org/dsh-linkage-guard/-/dsh-linkage-guard-0.8.0.tgz",
+          "integrity": "sha512-p6qt/215kryhPgMluaT9nRpvsZ1zEjJPXA7DyOseCT/qwhCQMLtszWx0RTvjMi2ANR78+PebzKa1LEpkDFRhFw=="
+        }
+      ],
+      "diagnostics": [
+        {
+          "name": "dsh-linkage-guard",
+          "code": "icon_optimized",
+          "status": "info",
+          "reason": "内嵌 SVG 图标精简或转为不超过 72px 的 WebP",
+          "inputSha256": "d5ee1e9183656517cf1319f5591b3d7ded6ddc732bff652628fde622c8ed92da",
+          "outputSha256": "fa274ae1e315f7e3beff6fcd6827042ccb2e7b4a461253827422927c51d881d8",
+          "inputBytes": 555,
+          "outputBytes": 535
+        }
+      ],
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "dsh-linkage-guard",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    },
+    {
+      "code": "documented_target_not_mapped",
+      "target": "https://github.com/jietouxiu5/dsh-linkage-guard",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/jietouxiu5/dsh-linkage-guard",
+    "commit": "feda284b1f72738a40948797ba3655fc9a123feb",
+    "releaseTags": 15,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-10T05:57:32.753Z"
+}

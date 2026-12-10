@@ -1,0 +1,59 @@
+{
+  "full_name": "lnice/agent-gui-team",
+  "originalPosition": 42,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 42,
+  "batch": 1,
+  "stargazers_count": 2,
+  "startedAt": "2026-12-10T05:56:44.835Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "9ee54a36bcada3c90e1f9535b6b693803c433426e42a4b9f1db8b61dc03f3616",
+      "url": "https://github.com/lnice/agent-gui-team/blob/814b9ae39fcdfbbb3f6be5f56670fa20e219c179/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "agent-gui-team/README.md",
+      "sha256": "f88db0aa52c36978593cd169f7edfb379a8d7cfa6012fcd3cf75df899a52d78e",
+      "url": "https://github.com/lnice/agent-gui-team/blob/814b9ae39fcdfbbb3f6be5f56670fa20e219c179/agent-gui-team/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "agent-gui-team",
+      "version": "0.2.0",
+      "path": "agent-gui-team",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/lnice/agent-gui-team",
+        "commit": "814b9ae39fcdfbbb3f6be5f56670fa20e219c179",
+        "path": "agent-gui-team"
+      },
+      "manifestSha256": "36cf3bfe803134e8a779bc2f0386ecf3f37cf7fdf94878818ee68737927d3b7e",
+      "manifestUrl": "https://github.com/lnice/agent-gui-team/blob/814b9ae39fcdfbbb3f6be5f56670fa20e219c179/agent-gui-team/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/lnice/agent-gui-team",
+    "commit": "814b9ae39fcdfbbb3f6be5f56670fa20e219c179",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "manual_install_review",
+  "finishedAt": "2026-12-10T05:56:46.781Z"
+}

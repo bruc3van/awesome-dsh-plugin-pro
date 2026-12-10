@@ -1,0 +1,69 @@
+{
+  "full_name": "jeweis/dsh-sync",
+  "originalPosition": 181,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 181,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-10T05:57:29.260Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "428d393599090e6a6ed9f6761b8778499de6b8c38f41dc338f6e2bbafe76a891",
+      "url": "https://github.com/jeweis/dsh-sync/blob/b46bc662396f9829c66fb930eafc83418250ce8e/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@jeweis/dsh-sync",
+      "version": "0.11.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/jeweis/dsh-sync",
+        "commit": "b46bc662396f9829c66fb930eafc83418250ce8e"
+      },
+      "manifestSha256": "44730e94cd513d7fb42a894e8737b283be9d3f99edeffb4e17b11f8a8d8310d5",
+      "manifestUrl": "https://github.com/jeweis/dsh-sync/blob/b46bc662396f9829c66fb930eafc83418250ce8e/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": "0.2.1-rc.2",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "@jeweis/dsh-sync",
+        "versions": [
+          {
+            "version": "0.11.0",
+            "publishTimestamp": 1792319819,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/jeweis/dsh-sync",
+              "commit": "b46bc662396f9829c66fb930eafc83418250ce8e"
+            },
+            "engines": {
+              "dsh": "0.2.1-rc.2"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/jeweis/dsh-sync",
+    "commit": "b46bc662396f9829c66fb930eafc83418250ce8e",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-10T05:57:30.842Z"
+}

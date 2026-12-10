@@ -1,0 +1,69 @@
+{
+  "full_name": "Wang666645/cnki-lit",
+  "originalPosition": 108,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 108,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-10T05:57:06.974Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "965f9f5322a95b7a572fd6dd4475c3beec5ffa7d0b2b4499765b892336901ad3",
+      "url": "https://github.com/Wang666645/cnki-lit/blob/2fe6381055b051d0070d70e0bf5ff691afa04915/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-plugin-cnki-lit",
+      "version": "0.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Wang666645/cnki-lit",
+        "commit": "2fe6381055b051d0070d70e0bf5ff691afa04915"
+      },
+      "manifestSha256": "5c1460e485949890dbc88cd64324b61fa1eb9bc997b6c6b586e66671bc61ee99",
+      "manifestUrl": "https://github.com/Wang666645/cnki-lit/blob/2fe6381055b051d0070d70e0bf5ff691afa04915/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.1-rc.1 <0.3.0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-plugin-cnki-lit",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1795329299,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Wang666645/cnki-lit",
+              "commit": "2fe6381055b051d0070d70e0bf5ff691afa04915"
+            },
+            "engines": {
+              "dsh": ">=0.2.1-rc.1 <0.3.0"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Wang666645/cnki-lit",
+    "commit": "2fe6381055b051d0070d70e0bf5ff691afa04915",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-10T05:57:08.461Z"
+}

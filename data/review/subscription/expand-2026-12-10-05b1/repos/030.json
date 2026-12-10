@@ -1,0 +1,95 @@
+{
+  "full_name": "JKL-agents/toollery-dsh",
+  "originalPosition": 30,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 30,
+  "batch": 1,
+  "stargazers_count": 4,
+  "startedAt": "2026-12-10T05:56:38.091Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "85f06e52596d5fcd8d33a5dc06cf842f0924e15565c322c70c0095e9c38e5735",
+      "url": "https://github.com/JKL-agents/toollery-dsh/blob/0c0e4870131756b088bd2ec8636c7c4931ec4f6d/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "examples/dsh/discovery-provider/README.md",
+      "sha256": "a7b1a40b89035024ac38c17c89bbb329b72eacbdc2487cb2205a7b68063a01d5",
+      "url": "https://github.com/JKL-agents/toollery-dsh/blob/0c0e4870131756b088bd2ec8636c7c4931ec4f6d/examples/dsh/discovery-provider/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    },
+    {
+      "path": "plugin/sample-skills/README.md",
+      "sha256": "ccf23171268a14bacad326c6b54b6225d2ba4b0400dbd224e87269c701768474",
+      "url": "https://github.com/JKL-agents/toollery-dsh/blob/0c0e4870131756b088bd2ec8636c7c4931ec4f6d/plugin/sample-skills/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "docs/experiments/README.md",
+      "sha256": "71af99656e23a3dbc3d3410b6be12902fd066db6cfbc9dd95b5cd4fd89602998",
+      "url": "https://github.com/JKL-agents/toollery-dsh/blob/0c0e4870131756b088bd2ec8636c7c4931ec4f6d/docs/experiments/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@jkl-agents/dsh-toollery",
+      "version": "0.3.1",
+      "path": "plugin",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/JKL-agents/toollery-dsh",
+        "commit": "0c0e4870131756b088bd2ec8636c7c4931ec4f6d",
+        "path": "plugin"
+      },
+      "manifestSha256": "1518561acb7b3fdb6640fffc9622d40bd4d1f88d18ddd7420c3b26a54c41dee8",
+      "manifestUrl": "https://github.com/JKL-agents/toollery-dsh/blob/0c0e4870131756b088bd2ec8636c7c4931ec4f6d/plugin/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": "0.2.1-rc.2",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "@jkl-agents/dsh-toollery",
+        "versions": [
+          {
+            "version": "0.3.1",
+            "publishTimestamp": 1792978402,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/JKL-agents/toollery-dsh",
+              "commit": "0c0e4870131756b088bd2ec8636c7c4931ec4f6d",
+              "path": "plugin"
+            },
+            "engines": {
+              "dsh": "0.2.1-rc.2"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/JKL-agents/toollery-dsh",
+    "commit": "0c0e4870131756b088bd2ec8636c7c4931ec4f6d",
+    "releaseTags": 9,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-10T05:56:40.744Z"
+}

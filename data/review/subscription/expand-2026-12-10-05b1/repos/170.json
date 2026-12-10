@@ -1,0 +1,144 @@
+{
+  "full_name": "hentai-joshu/dsh-session-finder",
+  "originalPosition": 170,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 170,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-10T05:57:25.673Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "0930fa376b7e8f5ff3a77c0740b8dbc8195aff81ac0f666a8165b8a71c50fe47",
+      "url": "https://github.com/hentai-joshu/dsh-session-finder/blob/38aa8d05281be5fd14579238b997f0c32851a5a2/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "git+https://github.com/hentai-joshu/dsh-session-finder.git",
+          "command": "dsh plugin --profile <你的 profile> add git+https://github.com/hentai-joshu/dsh-session-finder.git",
+          "profile": "default"
+        },
+        {
+          "install": "git+https://gitee.com/mly0213/dsh-session-finder.git",
+          "command": "dsh plugin --profile <你的 profile> add git+https://gitee.com/mly0213/dsh-session-finder.git",
+          "profile": "default"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-search-plus",
+      "version": "1.0.1+maliyang.1",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/hentai-joshu/dsh-session-finder",
+        "commit": "38aa8d05281be5fd14579238b997f0c32851a5a2"
+      },
+      "manifestSha256": "9eab39ef88c161c09be4788e3bae8d8c27a1a1230bf7e78b32276740df5dcf4d",
+      "manifestUrl": "https://github.com/hentai-joshu/dsh-session-finder/blob/38aa8d05281be5fd14579238b997f0c32851a5a2/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-search-plus",
+        "versions": [
+          {
+            "version": "1.0.1+maliyang.1",
+            "publishTimestamp": 1796320091,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/hentai-joshu/dsh-session-finder",
+              "commit": "38aa8d05281be5fd14579238b997f0c32851a5a2"
+            },
+            "engines": {
+              "dsh": ">=0.2.0"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "target": "git+https://gitee.com/mly0213/dsh-session-finder.git",
+      "origin": "git_target",
+      "name": "dsh-search-plus",
+      "status": "eligible_metadata",
+      "plugin": {
+        "name": "dsh-search-plus",
+        "title": "dsh-search-plus",
+        "description": "DSH 会话全文搜索浮窗：Ctrl+F 搜遍本机全部历史会话，中文任意子串命中，点结果定位并高亮到那句话。索引逐帧让出不卡宿主（fork: zyl33687/dsh-session-finder）。Full-text cross-session search overlay for DeepSeek Harness.",
+        "author": "Changye Pan",
+        "homepage": "https://github.com/hentai-joshu/dsh-session-finder#readme",
+        "repository": {
+          "url": "https://github.com/hentai-joshu/dsh-session-finder"
+        },
+        "metadata": {
+          "keywords": [
+            "dsh-plugin",
+            "deepseek-harness",
+            "deepseek-harness-plugin",
+            "session-search",
+            "full-text-search",
+            "search",
+            "chinese-search",
+            "cordis-plugin"
+          ]
+        },
+        "versions": [
+          {
+            "version": "1.0.1+maliyang.1",
+            "publishTimestamp": 1796320091,
+            "source": {
+              "type": "git",
+              "url": "https://gitee.com/mly0213/dsh-session-finder",
+              "commit": "38aa8d05281be5fd14579238b997f0c32851a5a2"
+            },
+            "engines": {
+              "dsh": ">=0.2.0"
+            }
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "path": "",
+          "commit": "38aa8d05281be5fd14579238b997f0c32851a5a2",
+          "name": "dsh-search-plus",
+          "version": "1.0.1+maliyang.1",
+          "url": "https://gitee.com/mly0213/dsh-session-finder",
+          "manifestSha256": "9eab39ef88c161c09be4788e3bae8d8c27a1a1230bf7e78b32276740df5dcf4d",
+          "publishTimestamp": 1796320091
+        }
+      ]
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "git+https://github.com/hentai-joshu/dsh-session-finder.git",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    },
+    {
+      "code": "documented_target_not_mapped",
+      "target": "git+https://gitee.com/mly0213/dsh-session-finder.git",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/hentai-joshu/dsh-session-finder",
+    "commit": "38aa8d05281be5fd14579238b997f0c32851a5a2",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-10T05:57:39.608Z"
+}

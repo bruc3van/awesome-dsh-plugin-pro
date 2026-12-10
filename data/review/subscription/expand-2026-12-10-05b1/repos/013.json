@@ -1,0 +1,64 @@
+{
+  "full_name": "SepineTam/mcp-for-stata",
+  "originalPosition": 13,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 13,
+  "batch": 1,
+  "stargazers_count": 285,
+  "startedAt": "2026-12-10T05:56:28.384Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "90e86465f899755c8b91a58aadb06ccb7759a98e9086c99e6350020e11b9ddac",
+      "url": "https://github.com/SepineTam/mcp-for-stata/blob/d92790b97f6cae60b560b77cb522f98002920773/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.zh-CN.md",
+      "sha256": "583864b726c16fccb78e1a2279c89f2a78c172098d678f4b584ecb65e94e88e0",
+      "url": "https://github.com/SepineTam/mcp-for-stata/blob/d92790b97f6cae60b560b77cb522f98002920773/README.zh-CN.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.fr.md",
+      "sha256": "2021a6b854c88fecc0024877dbab28c40de157eb3a71e5319d0de5fa835eef7e",
+      "url": "https://github.com/SepineTam/mcp-for-stata/blob/d92790b97f6cae60b560b77cb522f98002920773/README.fr.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.es.md",
+      "sha256": "23f04f0b9f8d0a47be3ac0bf29161770873e71000d79924e0b275a8c18a3fc10",
+      "url": "https://github.com/SepineTam/mcp-for-stata/blob/d92790b97f6cae60b560b77cb522f98002920773/README.es.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/SepineTam/mcp-for-stata",
+    "commit": "d92790b97f6cae60b560b77cb522f98002920773",
+    "releaseTags": 112,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "rootManifest": {
+    "name": null,
+    "version": null,
+    "dsh": null,
+    "engines": null
+  },
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-10T05:56:30.877Z"
+}

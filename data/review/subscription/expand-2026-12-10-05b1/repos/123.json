@@ -1,0 +1,156 @@
+{
+  "full_name": "Yuyuano/dsh-auto-review-ask-user-context",
+  "originalPosition": 123,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 123,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-10T05:57:11.525Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "f8efb9fe830f9a1e277f2ccb3e1c1b4581f8400249ff8b552afdb15151585f38",
+      "url": "https://github.com/Yuyuano/dsh-auto-review-ask-user-context/blob/ea57ee447ed4b8c3cbcbe4bcdca16767db1885b9/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "dsh-auto-review-ask-user-context",
+          "command": "dsh plugin --profile desktop add dsh-auto-review-ask-user-context",
+          "profile": "desktop"
+        }
+      ]
+    },
+    {
+      "path": "README.en.md",
+      "sha256": "47bc0904a4cf8d3d34485e4b95dd986108b15b279e4c327c703f30d2459c4fc0",
+      "url": "https://github.com/Yuyuano/dsh-auto-review-ask-user-context/blob/ea57ee447ed4b8c3cbcbe4bcdca16767db1885b9/README.en.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "dsh-auto-review-ask-user-context",
+          "command": "dsh plugin --profile desktop add dsh-auto-review-ask-user-context",
+          "profile": "desktop"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-auto-review-ask-user-context",
+      "version": "0.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Yuyuano/dsh-auto-review-ask-user-context",
+        "commit": "ea57ee447ed4b8c3cbcbe4bcdca16767db1885b9"
+      },
+      "manifestSha256": "08e0f236995cfc899c3c214aa33fe65f0b4e365fbb7b53929bb1073f76cf1772",
+      "manifestUrl": "https://github.com/Yuyuano/dsh-auto-review-ask-user-context/blob/ea57ee447ed4b8c3cbcbe4bcdca16767db1885b9/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-auto-review-ask-user-context",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1796706029,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Yuyuano/dsh-auto-review-ask-user-context",
+              "commit": "ea57ee447ed4b8c3cbcbe4bcdca16767db1885b9"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "target": "dsh-auto-review-ask-user-context",
+      "origin": "npm",
+      "name": "dsh-auto-review-ask-user-context",
+      "status": "eligible_metadata",
+      "plugin": {
+        "name": "dsh-auto-review-ask-user-context",
+        "title": {
+          "en": "Auto review user answers",
+          "zh": "自动审查用户答复"
+        },
+        "description": {
+          "en": "Adds the user's answers to ask_user_question calls to the Auto review reviewer's context, so an authorization the user already gave is not denied as missing. Reads the current session log and re-dispatches only that session's review requests; adds no model requests, and does nothing when the bundle is disabled or the session is not in Auto review.",
+          "zh": "把用户对 ask_user_question 的回答补进自动审查评审批次的上下文，避免用户已给出的授权被当成缺失而误拦截。只读取当前会话日志并改写该会话的评审请求，不新增模型请求；插件关闭或会话不在 Auto review 时不做任何事。"
+        },
+        "homepage": "https://github.com/Yuyuano/dsh-auto-review-ask-user-context#readme",
+        "repository": {
+          "url": "https://github.com/Yuyuano/dsh-auto-review-ask-user-context"
+        },
+        "metadata": {
+          "keywords": [
+            "dsh",
+            "deepseek-harness",
+            "plugin",
+            "bundle",
+            "auto-review",
+            "ask-user-question"
+          ]
+        },
+        "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJVc2VyIGFuc3dlciByZWZsZWN0ZWQgaW50byBhIHJldmlldyBjaGVjayI+PHBhdGggZD0iTTQgNS41QTIuNSAyLjUgMCAwIDEgNi41IDNoMTFBMi41IDIuNSAwIDAgMSAyMCA1LjV2OGEyLjUgMi41IDAgMCAxLTIuNSAyLjVIMTBsLTQuNiAzLjRBLjkuOSAwIDAgMSA0IDE4LjdWNS41WiIgc3Ryb2tlPSIjM0I4MkY2IiBzdHJva2Utd2lkdGg9IjEuNiIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxwYXRoIGQ9Ik04LjYgOS40bDIuMiAyLjIgNC40LTQuNCIgc3Ryb2tlPSIjMTBCOTgxIiBzdHJva2Utd2lkdGg9IjEuOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PC9zdmc+",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1796705813,
+            "source": {
+              "type": "npm"
+            }
+          }
+        ]
+      },
+      "registrySha256": "57b7031279d5b9ece21e07311a0ee88f859345b79bc8a4eda90ec069ed38ca03",
+      "evidence": [
+        {
+          "name": "dsh-auto-review-ask-user-context",
+          "version": "0.1.0",
+          "tarball": "https://registry.npmjs.org/dsh-auto-review-ask-user-context/-/dsh-auto-review-ask-user-context-0.1.0.tgz",
+          "integrity": "sha512-czBp/bw1J2GhPIPrn5tOfY090OGjl2zr5RYMbtG6UKx05gFPGjZy5/+zTEoHgK88G49vxnX9NNCgWvB2B8FBPA=="
+        }
+      ],
+      "diagnostics": [
+        {
+          "name": "dsh-auto-review-ask-user-context",
+          "code": "icon_optimized",
+          "status": "info",
+          "reason": "内嵌 SVG 图标精简或转为不超过 72px 的 WebP",
+          "inputSha256": "b316b7c648bd8b2c866afa72bdbe7a9733110ccb943179f61868bc3109455910",
+          "outputSha256": "8aca42014a9bc2b013b4991a38ba1dc1f04014ff8e7d42ed5a3e61df66d49acf",
+          "inputBytes": 452,
+          "outputBytes": 444
+        }
+      ],
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "dsh-auto-review-ask-user-context",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Yuyuano/dsh-auto-review-ask-user-context",
+    "commit": "ea57ee447ed4b8c3cbcbe4bcdca16767db1885b9",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-10T05:57:13.610Z"
+}

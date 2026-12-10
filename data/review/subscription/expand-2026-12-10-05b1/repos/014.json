@@ -1,0 +1,40 @@
+{
+  "full_name": "Inference1/clarify-intent-and-establish-shared-understanding",
+  "originalPosition": 14,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 14,
+  "batch": 1,
+  "stargazers_count": 205,
+  "startedAt": "2026-12-10T05:56:28.738Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "e44ec492c8790d912b5a19f9c88414f66c151fbc6392bd28eba49ac7cd09feed",
+      "url": "https://github.com/Inference1/clarify-intent-and-establish-shared-understanding/blob/2c369b0480e348f3d8b0c95fc9887d811f13a91f/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Inference1/clarify-intent-and-establish-shared-understanding",
+    "commit": "2c369b0480e348f3d8b0c95fc9887d811f13a91f",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "rootManifest": {
+    "name": null,
+    "version": null,
+    "dsh": null,
+    "engines": null
+  },
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-10T05:56:30.087Z"
+}

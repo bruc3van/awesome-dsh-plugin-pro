@@ -1,0 +1,66 @@
+{
+  "full_name": "Lantean270/dsh-mindmap",
+  "originalPosition": 73,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 73,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-10T05:56:54.931Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "2007a1a88167a4fb78ad8f901ccebbab804e658227ee1cef491a93a2793ac07f",
+      "url": "https://github.com/Lantean270/dsh-mindmap/blob/bf9570bf0ac4cf1dd899f05e1d65c69c2d66e5eb/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-mindmap",
+      "version": "0.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Lantean270/dsh-mindmap",
+        "commit": "bf9570bf0ac4cf1dd899f05e1d65c69c2d66e5eb"
+      },
+      "manifestSha256": "d50f6c3a10f60de3815caf32e300512762c07fcf3795d284ac094bb0b696065b",
+      "manifestUrl": "https://github.com/Lantean270/dsh-mindmap/blob/bf9570bf0ac4cf1dd899f05e1d65c69c2d66e5eb/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-mindmap",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1796484398,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Lantean270/dsh-mindmap",
+              "commit": "bf9570bf0ac4cf1dd899f05e1d65c69c2d66e5eb"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Lantean270/dsh-mindmap",
+    "commit": "bf9570bf0ac4cf1dd899f05e1d65c69c2d66e5eb",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-10T05:56:56.382Z"
+}

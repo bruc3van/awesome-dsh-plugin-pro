@@ -1,0 +1,56 @@
+{
+  "full_name": "metabolism-tools/workspace-metabolism",
+  "originalPosition": 199,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 199,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-10T05:57:35.833Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "be94f6a5be51a27f3a4482776da722ebd47a9d2d1e4722585936f602df771bcf",
+      "url": "https://github.com/metabolism-tools/workspace-metabolism/blob/bd2aae9a36083a44b4771abd5acd75ffd9c10d25/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "plugins/dsh-metabolic-maintenance/README.md",
+      "sha256": "596a303ec4e582d5411e3b5bbd57de516c7782309bb84c0e5f67944b047c7bcf",
+      "url": "https://github.com/metabolism-tools/workspace-metabolism/blob/bd2aae9a36083a44b4771abd5acd75ffd9c10d25/plugins/dsh-metabolic-maintenance/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "docs/case-studies/README.md",
+      "sha256": "7abb77d24aaa8b82fc8d8337a322bacb954b05433d3fb30e4cce9232daa7898c",
+      "url": "https://github.com/metabolism-tools/workspace-metabolism/blob/bd2aae9a36083a44b4771abd5acd75ffd9c10d25/docs/case-studies/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/metabolism-tools/workspace-metabolism",
+    "commit": "bd2aae9a36083a44b4771abd5acd75ffd9c10d25",
+    "releaseTags": 21,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "rootManifest": {
+    "name": null,
+    "version": null,
+    "dsh": null,
+    "engines": null
+  },
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-10T05:57:38.150Z"
+}

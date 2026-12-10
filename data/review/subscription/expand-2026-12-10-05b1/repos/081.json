@@ -1,0 +1,334 @@
+{
+  "full_name": "MaxFantastic/dsh-plugins",
+  "originalPosition": 81,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 81,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-10T05:56:58.147Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "43f4f80bc0a1f884428dd05c3ae38541b1a2b3a719fc60d1edb44595c5de59af",
+      "url": "https://github.com/MaxFantastic/dsh-plugins/blob/26122ef3b76ae8d0a0fc4f8085ac0a48507d2117/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    },
+    {
+      "path": "packages/dsh-codex-balance-ring/README.md",
+      "sha256": "4d06e8904ad08d0942e83842629dbb36c174e2b12df6b42f1a1582c8aa801335",
+      "url": "https://github.com/MaxFantastic/dsh-plugins/blob/26122ef3b76ae8d0a0fc4f8085ac0a48507d2117/packages/dsh-codex-balance-ring/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "https://github.com/MaxFantastic/dsh-plugins/releases/download/dsh-codex-balance-ring-v0.1.3/dsh-codex-balance-ring-0.1.3.tgz",
+          "command": "dsh plugin --profile <profile> add https://github.com/MaxFantastic/dsh-plugins/releases/download/dsh-codex-balance-ring-v0.1.3/dsh-codex-balance-ring-0.1.3.tgz",
+          "profile": "default"
+        }
+      ]
+    },
+    {
+      "path": "packages/dsh-dual-mode/README.md",
+      "sha256": "5984f495a5496c263fe6a96b9e2f244c4e457becd66c9a0cb8e7c7c1f592038a",
+      "url": "https://github.com/MaxFantastic/dsh-plugins/blob/26122ef3b76ae8d0a0fc4f8085ac0a48507d2117/packages/dsh-dual-mode/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "https://github.com/MaxFantastic/dsh-plugins/releases/download/dsh-dual-mode-v0.2.0/dsh-dual-mode-0.2.0.tgz",
+          "command": "dsh plugin --profile <profile> add https://github.com/MaxFantastic/dsh-plugins/releases/download/dsh-dual-mode-v0.2.0/dsh-dual-mode-0.2.0.tgz",
+          "profile": "default"
+        }
+      ]
+    },
+    {
+      "path": "packages/dsh-command-guard/README.md",
+      "sha256": "78e0f0cd5443ef57623d9ea7516a12de2add1566fa92843b658848b1fa298dc5",
+      "url": "https://github.com/MaxFantastic/dsh-plugins/blob/26122ef3b76ae8d0a0fc4f8085ac0a48507d2117/packages/dsh-command-guard/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "packages/dsh-project-memory/README.md",
+      "sha256": "a1ccf15c58f7ad2f8b578f232dc45bffa25c5012f7207f50e51cc8502961c5ac",
+      "url": "https://github.com/MaxFantastic/dsh-plugins/blob/26122ef3b76ae8d0a0fc4f8085ac0a48507d2117/packages/dsh-project-memory/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "packages/dsh-turn-notify/README.md",
+      "sha256": "813925aeb293fb1e7e8cc80eb01372b9f89b16e9fc5c7476f38fa253271942de",
+      "url": "https://github.com/MaxFantastic/dsh-plugins/blob/26122ef3b76ae8d0a0fc4f8085ac0a48507d2117/packages/dsh-turn-notify/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "packages/dsh-eye-care/README.md",
+      "sha256": "db9d1ea4c2e62c58b021997463675baeb66a3c459cd5f812116a71db4d718fcc",
+      "url": "https://github.com/MaxFantastic/dsh-plugins/blob/26122ef3b76ae8d0a0fc4f8085ac0a48507d2117/packages/dsh-eye-care/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-codex-balance-ring",
+      "version": "0.1.3",
+      "path": "packages/dsh-codex-balance-ring",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/MaxFantastic/dsh-plugins",
+        "commit": "26122ef3b76ae8d0a0fc4f8085ac0a48507d2117",
+        "path": "packages/dsh-codex-balance-ring"
+      },
+      "manifestSha256": "306ed84dc4aa29e2d71fe53c26dc2c3a5b1d3a6ed6aee9d2a0616b38c92f8c19",
+      "manifestUrl": "https://github.com/MaxFantastic/dsh-plugins/blob/26122ef3b76ae8d0a0fc4f8085ac0a48507d2117/packages/dsh-codex-balance-ring/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.2-rc.1 <0.3.0-0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-codex-balance-ring",
+        "versions": [
+          {
+            "version": "0.1.3",
+            "publishTimestamp": 1796698489,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/MaxFantastic/dsh-plugins",
+              "commit": "26122ef3b76ae8d0a0fc4f8085ac0a48507d2117",
+              "path": "packages/dsh-codex-balance-ring"
+            },
+            "engines": {
+              "dsh": ">=0.2.2-rc.1 <0.3.0-0"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-command-guard",
+      "version": "0.1.0",
+      "path": "packages/dsh-command-guard",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/MaxFantastic/dsh-plugins",
+        "commit": "26122ef3b76ae8d0a0fc4f8085ac0a48507d2117",
+        "path": "packages/dsh-command-guard"
+      },
+      "manifestSha256": "6e2bb9943968ab840fa85f0d566ec5f6a1b3065352a17828016087b20f70625c",
+      "manifestUrl": "https://github.com/MaxFantastic/dsh-plugins/blob/26122ef3b76ae8d0a0fc4f8085ac0a48507d2117/packages/dsh-command-guard/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.2-rc.1 <0.3.0-0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-command-guard",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1796698489,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/MaxFantastic/dsh-plugins",
+              "commit": "26122ef3b76ae8d0a0fc4f8085ac0a48507d2117",
+              "path": "packages/dsh-command-guard"
+            },
+            "engines": {
+              "dsh": ">=0.2.2-rc.1 <0.3.0-0"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-dual-mode",
+      "version": "0.2.0",
+      "path": "packages/dsh-dual-mode",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/MaxFantastic/dsh-plugins",
+        "commit": "26122ef3b76ae8d0a0fc4f8085ac0a48507d2117",
+        "path": "packages/dsh-dual-mode"
+      },
+      "manifestSha256": "405e0550fe0b4a6a91abd06759855adcd996a4000a6919d55e0e48649c927614",
+      "manifestUrl": "https://github.com/MaxFantastic/dsh-plugins/blob/26122ef3b76ae8d0a0fc4f8085ac0a48507d2117/packages/dsh-dual-mode/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.2-rc.1 <0.3.0-0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-dual-mode",
+        "versions": [
+          {
+            "version": "0.2.0",
+            "publishTimestamp": 1796698489,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/MaxFantastic/dsh-plugins",
+              "commit": "26122ef3b76ae8d0a0fc4f8085ac0a48507d2117",
+              "path": "packages/dsh-dual-mode"
+            },
+            "engines": {
+              "dsh": ">=0.2.2-rc.1 <0.3.0-0"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-eye-care",
+      "version": "0.1.0",
+      "path": "packages/dsh-eye-care",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/MaxFantastic/dsh-plugins",
+        "commit": "26122ef3b76ae8d0a0fc4f8085ac0a48507d2117",
+        "path": "packages/dsh-eye-care"
+      },
+      "manifestSha256": "425990cf8a63d44b5d101caf8804e14acea63815c853d1e77cf2daf3bc48f75a",
+      "manifestUrl": "https://github.com/MaxFantastic/dsh-plugins/blob/26122ef3b76ae8d0a0fc4f8085ac0a48507d2117/packages/dsh-eye-care/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.2-rc.1 <0.3.0-0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-eye-care",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1796698489,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/MaxFantastic/dsh-plugins",
+              "commit": "26122ef3b76ae8d0a0fc4f8085ac0a48507d2117",
+              "path": "packages/dsh-eye-care"
+            },
+            "engines": {
+              "dsh": ">=0.2.2-rc.1 <0.3.0-0"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-project-memory",
+      "version": "0.1.0",
+      "path": "packages/dsh-project-memory",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/MaxFantastic/dsh-plugins",
+        "commit": "26122ef3b76ae8d0a0fc4f8085ac0a48507d2117",
+        "path": "packages/dsh-project-memory"
+      },
+      "manifestSha256": "6aa49f4bcd0b8aaebbfb9f88ba54bce82ddfdd66b793e9245fd9f882cbe67ad3",
+      "manifestUrl": "https://github.com/MaxFantastic/dsh-plugins/blob/26122ef3b76ae8d0a0fc4f8085ac0a48507d2117/packages/dsh-project-memory/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.2-rc.1 <0.3.0-0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-project-memory",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1796698489,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/MaxFantastic/dsh-plugins",
+              "commit": "26122ef3b76ae8d0a0fc4f8085ac0a48507d2117",
+              "path": "packages/dsh-project-memory"
+            },
+            "engines": {
+              "dsh": ">=0.2.2-rc.1 <0.3.0-0"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-turn-notify",
+      "version": "0.1.0",
+      "path": "packages/dsh-turn-notify",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/MaxFantastic/dsh-plugins",
+        "commit": "26122ef3b76ae8d0a0fc4f8085ac0a48507d2117",
+        "path": "packages/dsh-turn-notify"
+      },
+      "manifestSha256": "ebfd235e8ed0c835d83b8fae6025fa26f47c999ed402052962b0db239d1776e7",
+      "manifestUrl": "https://github.com/MaxFantastic/dsh-plugins/blob/26122ef3b76ae8d0a0fc4f8085ac0a48507d2117/packages/dsh-turn-notify/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.2-rc.1 <0.3.0-0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-turn-notify",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1796698489,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/MaxFantastic/dsh-plugins",
+              "commit": "26122ef3b76ae8d0a0fc4f8085ac0a48507d2117",
+              "path": "packages/dsh-turn-notify"
+            },
+            "engines": {
+              "dsh": ">=0.2.2-rc.1 <0.3.0-0"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "target": "https://github.com/MaxFantastic/dsh-plugins/releases/download/dsh-codex-balance-ring-v0.1.3/dsh-codex-balance-ring-0.1.3.tgz",
+      "status": "unsupported_source",
+      "code": "unsupported_tarball",
+      "reason": "format-1 不支持直接 tarball 来源；需提供 npm 包或可核实的 Git 来源"
+    },
+    {
+      "target": "https://github.com/MaxFantastic/dsh-plugins/releases/download/dsh-dual-mode-v0.2.0/dsh-dual-mode-0.2.0.tgz",
+      "status": "unsupported_source",
+      "code": "unsupported_tarball",
+      "reason": "format-1 不支持直接 tarball 来源；需提供 npm 包或可核实的 Git 来源"
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "https://github.com/MaxFantastic/dsh-plugins/releases/download/dsh-codex-balance-ring-v0.1.3/dsh-codex-balance-ring-0.1.3.tgz",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    },
+    {
+      "code": "documented_target_not_mapped",
+      "target": "https://github.com/MaxFantastic/dsh-plugins/releases/download/dsh-dual-mode-v0.2.0/dsh-dual-mode-0.2.0.tgz",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/MaxFantastic/dsh-plugins",
+    "commit": "26122ef3b76ae8d0a0fc4f8085ac0a48507d2117",
+    "releaseTags": 12,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-10T05:57:03.957Z"
+}

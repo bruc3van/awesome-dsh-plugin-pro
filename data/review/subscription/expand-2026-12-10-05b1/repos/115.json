@@ -1,0 +1,50 @@
+{
+  "full_name": "XiaoZheBrother/dsh-singing-studio",
+  "originalPosition": 115,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 115,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-10T05:57:09.370Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "f47eb9d10146dd6feae4819332d8b8ffe592e786fa03020c8a2ad853574b025b",
+      "url": "https://github.com/XiaoZheBrother/dsh-singing-studio/blob/349c0f6b156edf10681eab20a896dd0fffd2a42f/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-singing-studio",
+      "version": "0.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/XiaoZheBrother/dsh-singing-studio",
+        "commit": "349c0f6b156edf10681eab20a896dd0fffd2a42f"
+      },
+      "manifestSha256": "73494ac298dc9d18b067f3cff03c20049c24546ad915702341ba5511b80e2756",
+      "manifestUrl": "https://github.com/XiaoZheBrother/dsh-singing-studio/blob/349c0f6b156edf10681eab20a896dd0fffd2a42f/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/XiaoZheBrother/dsh-singing-studio",
+    "commit": "349c0f6b156edf10681eab20a896dd0fffd2a42f",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "manual_install_review",
+  "finishedAt": "2026-12-10T05:57:11.022Z"
+}

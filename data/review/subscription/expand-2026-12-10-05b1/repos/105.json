@@ -1,0 +1,84 @@
+{
+  "full_name": "Suliveon/dsh-stock-watchlist",
+  "originalPosition": 105,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 105,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-10T05:57:06.127Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "5fca1a0e4adb2971f1ec0a4efd3bbaf71f38c81f22f6f5c5249924de264a0ee9",
+      "url": "https://github.com/Suliveon/dsh-stock-watchlist/blob/500f132b818eb793cf807b56639d90a4b1f2ed41/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "dsh-stock-watchlist",
+          "command": "dsh plugin add dsh-stock-watchlist",
+          "profile": "default"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-stock-watchlist",
+      "version": "0.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Suliveon/dsh-stock-watchlist",
+        "commit": "500f132b818eb793cf807b56639d90a4b1f2ed41"
+      },
+      "manifestSha256": "0a0a2eadffc92f956c58d3b6db72f92bead6524fbc201fea189d9b0b94e54cdf",
+      "manifestUrl": "https://github.com/Suliveon/dsh-stock-watchlist/blob/500f132b818eb793cf807b56639d90a4b1f2ed41/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-stock-watchlist",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1796717865,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Suliveon/dsh-stock-watchlist",
+              "commit": "500f132b818eb793cf807b56639d90a4b1f2ed41"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "target": "dsh-stock-watchlist",
+      "origin": "npm",
+      "status": "source_not_found",
+      "reason": "npm registry 404"
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "dsh-stock-watchlist",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Suliveon/dsh-stock-watchlist",
+    "commit": "500f132b818eb793cf807b56639d90a4b1f2ed41",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-10T05:57:07.779Z"
+}

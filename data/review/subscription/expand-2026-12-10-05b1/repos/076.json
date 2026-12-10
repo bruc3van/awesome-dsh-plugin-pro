@@ -1,0 +1,50 @@
+{
+  "full_name": "Lime634/dsh-scribe",
+  "originalPosition": 76,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 76,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-10T05:56:56.080Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "3c45e981048f2e4c8a6e0f66c2e42d2b76a572ab45d3ab4a9d0317ad977e6e4f",
+      "url": "https://github.com/Lime634/dsh-scribe/blob/838e82d19e82a153f1f982284de52bcc35a53b0d/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-scribe",
+      "version": "0.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Lime634/dsh-scribe",
+        "commit": "838e82d19e82a153f1f982284de52bcc35a53b0d"
+      },
+      "manifestSha256": "7cd802c10769162839d439cf45a46cf76b0caa42f7151897611b5508ca6f2c21",
+      "manifestUrl": "https://github.com/Lime634/dsh-scribe/blob/838e82d19e82a153f1f982284de52bcc35a53b0d/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Lime634/dsh-scribe",
+    "commit": "838e82d19e82a153f1f982284de52bcc35a53b0d",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-10T05:56:57.645Z"
+}

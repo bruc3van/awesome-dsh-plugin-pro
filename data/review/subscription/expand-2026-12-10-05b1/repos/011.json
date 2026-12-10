@@ -1,0 +1,96 @@
+{
+  "full_name": "delta-box/deltabox-lite",
+  "originalPosition": 11,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 11,
+  "batch": 1,
+  "stargazers_count": 358,
+  "startedAt": "2026-12-10T05:56:26.866Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "26a773bd8515a730fb9db1c00e747881e6def9eb75af11ccec0d3e8b0167ebe4",
+      "url": "https://github.com/delta-box/deltabox-lite/blob/2c8765964782b26385f8b19140e63240090fbad7/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "dsh-deltabox",
+          "command": "dsh plugin --profile web add dsh-deltabox",
+          "profile": "web"
+        },
+        {
+          "install": "dsh-deltabox",
+          "command": "dsh plugin --profile desktop add dsh-deltabox",
+          "profile": "desktop"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "target": "dsh-deltabox",
+      "origin": "npm",
+      "name": "dsh-deltabox",
+      "status": "eligible_metadata",
+      "plugin": {
+        "name": "dsh-deltabox",
+        "title": "dsh-deltabox",
+        "description": "Agent-owned Deltabox filesystem, Bash, and turn-review providers for DeepSeek Harness",
+        "repository": {
+          "url": "https://github.com/delta-box/dsh-deltabox"
+        },
+        "versions": [
+          {
+            "version": "0.2.0",
+            "publishTimestamp": 1796106645,
+            "source": {
+              "type": "npm"
+            },
+            "engines": {
+              "dsh": "^0.2.0-0"
+            }
+          }
+        ]
+      },
+      "registrySha256": "cdd9e9b1ba609b53f815e5b62f470ff000c11a41435931d89eb095fb33f409b5",
+      "evidence": [
+        {
+          "name": "dsh-deltabox",
+          "version": "0.2.0",
+          "tarball": "https://registry.npmjs.org/dsh-deltabox/-/dsh-deltabox-0.2.0.tgz",
+          "integrity": "sha512-Htc2xBXbiPLnLs4luufUrLXKDGSBa7VUfgFa2UBegpMgcQcSbmrl1xshz3qitdSprd+8Dgmj+d86YQaXh6pG2Q=="
+        }
+      ],
+      "diagnostics": [],
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "dsh-deltabox",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/delta-box/deltabox-lite",
+    "commit": "2c8765964782b26385f8b19140e63240090fbad7",
+    "releaseTags": 14,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "rootManifest": {
+    "name": null,
+    "version": null,
+    "dsh": null,
+    "engines": null
+  },
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-10T05:56:28.732Z"
+}

@@ -1,0 +1,140 @@
+{
+  "full_name": "MEALSEA/dsh-prompt-enhance",
+  "originalPosition": 77,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 77,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-10T05:56:56.262Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "7f38b876fcf2aaa45d18053b8aab4aa0300924fc888c1a54b2063e645b8127cc",
+      "url": "https://github.com/MEALSEA/dsh-prompt-enhance/blob/f94b69369590a02be78a61ce1a3efc4abc0c6cd8/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "@mealsea/dsh-prompt-enhance@1.1.0",
+          "command": "dsh plugin add @mealsea/dsh-prompt-enhance@1.1.0",
+          "profile": "default"
+        }
+      ]
+    },
+    {
+      "path": "README.en.md",
+      "sha256": "1de269a4e8e383bdc3fb0aea844ca12009222947e7cf67cca96d1ac7d365bf4e",
+      "url": "https://github.com/MEALSEA/dsh-prompt-enhance/blob/f94b69369590a02be78a61ce1a3efc4abc0c6cd8/README.en.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "@mealsea/dsh-prompt-enhance@1.1.0",
+          "command": "dsh plugin add @mealsea/dsh-prompt-enhance@1.1.0",
+          "profile": "default"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@local/prompt-enhance",
+      "version": "1.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/MEALSEA/dsh-prompt-enhance",
+        "commit": "f94b69369590a02be78a61ce1a3efc4abc0c6cd8"
+      },
+      "manifestSha256": "3df2ce09591a7384269cfc5018121065889ca6036f13337971067785581d6795",
+      "manifestUrl": "https://github.com/MEALSEA/dsh-prompt-enhance/blob/f94b69369590a02be78a61ce1a3efc4abc0c6cd8/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    },
+    {
+      "target": "@mealsea/dsh-prompt-enhance@1.1.0",
+      "origin": "npm",
+      "name": "@mealsea/dsh-prompt-enhance",
+      "status": "eligible_metadata",
+      "plugin": {
+        "name": "@mealsea/dsh-prompt-enhance",
+        "title": {
+          "en": "Improve prompt",
+          "zh": "提示词增强"
+        },
+        "description": {
+          "en": "Suggests a clearer, more complete rewrite of the composer draft and applies it only after you confirm.",
+          "zh": "点一下把输入框里的草稿改得更准确，预览确认后才写入。"
+        },
+        "author": "MEALSEA",
+        "homepage": "https://github.com/MEALSEA/dsh-prompt-enhance#readme",
+        "repository": {
+          "url": "https://github.com/MEALSEA/dsh-prompt-enhance"
+        },
+        "metadata": {
+          "keywords": [
+            "deepseek-harness",
+            "dsh-plugin",
+            "prompt",
+            "prompt-engineering",
+            "llm"
+          ]
+        },
+        "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0OCA0OCIgd2lkdGg9IjQ4IiBoZWlnaHQ9IjQ4IiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IkltcHJvdmUgcHJvbXB0Ij48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9InBlLWJnIiB4MT0iMCIgeTE9IjAiIHgyPSIxIiB5Mj0iMSI+PHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjNkU3QkYyIi8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjOUI4Q0ZGIi8+PC9saW5lYXJHcmFkaWVudD48L2RlZnM+PHJlY3QgeD0iMiIgeT0iMiIgd2lkdGg9IjQ0IiBoZWlnaHQ9IjQ0IiByeD0iMTIiIGZpbGw9InVybCgjcGUtYmcpIi8+PHBhdGggZD0iTTI0IDEwLjVsMi42IDcuMiA3LjIgMi42LTcuMiAyLjYtMi42IDcuMi0yLjYtNy4yLTcuMi0yLjYgNy4yLTIuNnoiIGZpbGw9IiNGRkZGRkYiLz48cGF0aCBkPSJNMzMuNiAyOC40bDEuMiAzLjMgMy4zIDEuMi0zLjMgMS4yLTEuMiAzLjMtMS4yLTMuMy0zLjMtMS4yIDMuMy0xLjJ6IiBmaWxsPSIjRkZGRkZGIiBmaWxsLW9wYWNpdHk9IjAuODUiLz48cGF0aCBkPSJNMTQuNCAyOS4ybDAuOSAyLjUgMi41IDAuOS0yLjUgMC45LTAuOSAyLjUtMC45LTIuNS0yLjUtMC45IDIuNS0wLjl6IiBmaWxsPSIjRkZGRkZGIiBmaWxsLW9wYWNpdHk9IjAuNyIvPjwvc3ZnPg==",
+        "versions": [
+          {
+            "version": "1.1.0",
+            "publishTimestamp": 1796544110,
+            "source": {
+              "type": "npm"
+            }
+          }
+        ]
+      },
+      "registrySha256": "e987a31a8bf0c583c53781304fe6785a3de2262beec479014f6736e7daeb8fbd",
+      "evidence": [
+        {
+          "name": "@mealsea/dsh-prompt-enhance",
+          "version": "1.1.0",
+          "tarball": "https://registry.npmjs.org/@mealsea/dsh-prompt-enhance/-/dsh-prompt-enhance-1.1.0.tgz",
+          "integrity": "sha512-syXsCVvJsZLFWVTkSJk4Tpfatd3xKBTE0KK7s32tqQpUaQd9yqD7WYus+FJhx/0P11dJAuBLS03McxCDpLcHKw=="
+        }
+      ],
+      "diagnostics": [
+        {
+          "name": "@mealsea/dsh-prompt-enhance",
+          "code": "icon_optimized",
+          "status": "info",
+          "reason": "内嵌 SVG 图标精简或转为不超过 72px 的 WebP",
+          "inputSha256": "e152351e9941568e29d3e064a6d710e87886f6e4163f615804be1535d1bbefc5",
+          "outputSha256": "3525582b62f5a16f4192aa7a53dd8885a5c34de073b24c84dd1de08658d4e816",
+          "inputBytes": 723,
+          "outputBytes": 679
+        }
+      ],
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "@mealsea/dsh-prompt-enhance@1.1.0",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/MEALSEA/dsh-prompt-enhance",
+    "commit": "f94b69369590a02be78a61ce1a3efc4abc0c6cd8",
+    "releaseTags": 3,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-10T05:56:58.697Z"
+}

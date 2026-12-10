@@ -1,0 +1,116 @@
+{
+  "full_name": "Wjc41164404/dsh-side-questions",
+  "originalPosition": 112,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 112,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-10T05:57:08.365Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "1c095e1e18ac2e5ac518c63a94b6f61310f02d197dec91d22782628e86f402ee",
+      "url": "https://github.com/Wjc41164404/dsh-side-questions/blob/082ac0bfb9b1ab81b9ca28a674f0b1ef21ec2769/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "https://github.com/Wjc41164404/dsh-side-questions",
+          "command": "dsh plugin --profile web add github:Wjc41164404/dsh-side-questions",
+          "profile": "web"
+        },
+        {
+          "install": "https://github.com/Wjc41164404/dsh-side-questions/releases/download/v1.2.1/dsh-side-questions-1.2.1.tgz",
+          "command": "dsh plugin --profile web add https://github.com/Wjc41164404/dsh-side-questions/releases/download/v1.2.1/dsh-side-questions-1.2.1.tgz",
+          "profile": "web"
+        }
+      ]
+    },
+    {
+      "path": "README.zh.md",
+      "sha256": "3a658ad0fd60cb6b8b1cce4e61c4ad04fc1aa975fe5a7e7f441a27adc6f70ece",
+      "url": "https://github.com/Wjc41164404/dsh-side-questions/blob/082ac0bfb9b1ab81b9ca28a674f0b1ef21ec2769/README.zh.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "https://github.com/Wjc41164404/dsh-side-questions",
+          "command": "dsh plugin --profile web add github:Wjc41164404/dsh-side-questions",
+          "profile": "web"
+        },
+        {
+          "install": "https://github.com/Wjc41164404/dsh-side-questions/releases/download/v1.2.1/dsh-side-questions-1.2.1.tgz",
+          "command": "dsh plugin --profile web add https://github.com/Wjc41164404/dsh-side-questions/releases/download/v1.2.1/dsh-side-questions-1.2.1.tgz",
+          "profile": "web"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-side-questions",
+      "version": "1.2.1",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Wjc41164404/dsh-side-questions",
+        "commit": "082ac0bfb9b1ab81b9ca28a674f0b1ef21ec2769"
+      },
+      "manifestSha256": "5a05968eb596d8577cdb701bf76d7fff5197f8c7b9f58278698be3af8d8c7727",
+      "manifestUrl": "https://github.com/Wjc41164404/dsh-side-questions/blob/082ac0bfb9b1ab81b9ca28a674f0b1ef21ec2769/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.1-0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-side-questions",
+        "versions": [
+          {
+            "version": "1.2.1",
+            "publishTimestamp": 1795675103,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Wjc41164404/dsh-side-questions",
+              "commit": "082ac0bfb9b1ab81b9ca28a674f0b1ef21ec2769"
+            },
+            "engines": {
+              "dsh": ">=0.2.1-0"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "target": "https://github.com/Wjc41164404/dsh-side-questions/releases/download/v1.2.1/dsh-side-questions-1.2.1.tgz",
+      "status": "unsupported_source",
+      "code": "unsupported_tarball",
+      "reason": "format-1 不支持直接 tarball 来源；需提供 npm 包或可核实的 Git 来源"
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "https://github.com/Wjc41164404/dsh-side-questions",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    },
+    {
+      "code": "documented_target_not_mapped",
+      "target": "https://github.com/Wjc41164404/dsh-side-questions/releases/download/v1.2.1/dsh-side-questions-1.2.1.tgz",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Wjc41164404/dsh-side-questions",
+    "commit": "082ac0bfb9b1ab81b9ca28a674f0b1ef21ec2769",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-10T05:57:10.161Z"
+}

@@ -1,0 +1,153 @@
+{
+  "full_name": "Hyna-hla/dsh-doc-atlas",
+  "originalPosition": 65,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 65,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-10T05:56:52.271Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "f97ab58ffb39a8ae6508234438e5ce6a5b44d25fb229e4a3bf1ce6fdc3c02666",
+      "url": "https://github.com/Hyna-hla/dsh-doc-atlas/blob/c45338cee451d646e351bc79dcd51f1a0bcf2cde/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "dsh-better-sidebar",
+          "command": "dsh plugin --profile web add dsh-better-sidebar",
+          "profile": "web"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-doc-atlas",
+      "version": "0.3.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Hyna-hla/dsh-doc-atlas",
+        "commit": "c45338cee451d646e351bc79dcd51f1a0bcf2cde"
+      },
+      "manifestSha256": "4042c62ae202df591a75d0f47cc84761aaf2ba0530b91a040764b62873112e69",
+      "manifestUrl": "https://github.com/Hyna-hla/dsh-doc-atlas/blob/c45338cee451d646e351bc79dcd51f1a0bcf2cde/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.2-rc.3 <0.3.0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-doc-atlas",
+        "versions": [
+          {
+            "version": "0.3.0",
+            "publishTimestamp": 1796504971,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Hyna-hla/dsh-doc-atlas",
+              "commit": "c45338cee451d646e351bc79dcd51f1a0bcf2cde"
+            },
+            "engines": {
+              "dsh": ">=0.2.2-rc.3 <0.3.0"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "target": "dsh-better-sidebar",
+      "origin": "npm",
+      "name": "dsh-better-sidebar",
+      "status": "eligible_metadata",
+      "plugin": {
+        "name": "dsh-better-sidebar",
+        "title": {
+          "en": "Better Sidebar",
+          "zh": "Better Sidebar"
+        },
+        "description": {
+          "en": "A better right sidebar — file tree, editor, changes, tasks and side chat in one column, separate for every conversation. Configure it in Settings → Side card (bottom-left).",
+          "zh": "更好用的右侧边栏——文件树、编辑器、文件变动、任务和侧边对话都收在这一栏里，每个会话互不干扰。侧边栏配置在左下角「设置 → 侧边卡片」中。"
+        },
+        "repository": {
+          "url": "https://github.com/omdsh-dev/DSH-better-sidebar"
+        },
+        "icon": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMzYiIGhlaWdodD0iMzYiIHZpZXdCb3g9IjAgMCAzNiAzNiIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cmVjdCB4PSI2LjUiIHk9IjkiIHdpZHRoPSIyMyIgaGVpZ2h0PSIxOCIgcng9IjIuNSIgZmlsbD0idXJsKCNhKSIgLz48cmVjdCB4PSIyMS41IiB5PSI5IiB3aWR0aD0iOCIgaGVpZ2h0PSIxOCIgcng9IjIuNSIgZmlsbD0idXJsKCNiKSIgLz48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImEiIHgxPSI2LjUiIHkxPSI5IiB4Mj0iMjkuNSIgeTI9IjI3IiBncmFkaWVudFVuaXRzPSJ1c2VyU3BhY2VPblVzZSI+PHN0b3Agc3RvcC1jb2xvcj0iIzY5QjlGRiIgLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiMzMjRERTIiIC8+PC9saW5lYXJHcmFkaWVudD48bGluZWFyR3JhZGllbnQgaWQ9ImIiIHgxPSIyNS41IiB5MT0iOSIgeDI9IjI1LjUiIHkyPSIyNyIgZ3JhZGllbnRVbml0cz0idXNlclNwYWNlT25Vc2UiPjxzdG9wIHN0b3AtY29sb3I9IiM0NUU3QTQiIC8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjMDU5MDlEIiAvPjwvbGluZWFyR3JhZGllbnQ+PC9kZWZzPjwvc3ZnPg==",
+        "versions": [
+          {
+            "version": "0.33.0",
+            "publishTimestamp": 1795508546,
+            "source": {
+              "type": "npm"
+            },
+            "engines": {
+              "dsh": ">=0.2.2-rc.3 <0.3.0"
+            }
+          },
+          {
+            "version": "0.28.2",
+            "publishTimestamp": 1793114071,
+            "source": {
+              "type": "npm"
+            },
+            "engines": {
+              "dsh": "^0.2.1-rc.1"
+            }
+          }
+        ]
+      },
+      "registrySha256": "837811365b60bae3aab836b9506e781a215389a4b4d969ca7233126aa2d8d6b6",
+      "evidence": [
+        {
+          "name": "dsh-better-sidebar",
+          "version": "0.33.0",
+          "tarball": "https://registry.npmjs.org/dsh-better-sidebar/-/dsh-better-sidebar-0.33.0.tgz",
+          "integrity": "sha512-ZWiFCkFe9dgl9YvzQSACs+N0stvdyx5SmDFeVrVSs7xQnbtEX78Z/55tmBDvcluBzNPiM5SS4hfa7Q8DgQDxsQ=="
+        },
+        {
+          "name": "dsh-better-sidebar",
+          "version": "0.28.2",
+          "tarball": "https://registry.npmjs.org/dsh-better-sidebar/-/dsh-better-sidebar-0.28.2.tgz",
+          "integrity": "sha512-JxtRoCoNA/02VexkInZ1K4+c/1Tvk+DVS01dRfjbGKxWfXGZ6NEyemsdERGOhQ3DsLxOWc4Mj0ol+5s+6V0Egg=="
+        }
+      ],
+      "diagnostics": [
+        {
+          "name": "dsh-better-sidebar",
+          "code": "icon_optimized",
+          "status": "info",
+          "reason": "内嵌 SVG 图标精简或转为不超过 72px 的 WebP",
+          "inputSha256": "06dc6d2d1ae8bafcea1897662f61e0af14c37d77317ae2fb77fbc1b864a6a8a1",
+          "outputSha256": "209b6beb38b140430694e8ad420e8ca0896ae84a6eb8e90e44055c6aa8e1cd1d",
+          "inputBytes": 663,
+          "outputBytes": 601
+        }
+      ],
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "dsh-better-sidebar",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Hyna-hla/dsh-doc-atlas",
+    "commit": "c45338cee451d646e351bc79dcd51f1a0bcf2cde",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-10T05:56:54.325Z"
+}

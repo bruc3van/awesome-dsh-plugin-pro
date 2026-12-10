@@ -1,0 +1,173 @@
+{
+  "full_name": "chengyuchen1037/DrawBoard",
+  "originalPosition": 140,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 140,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-10T05:57:15.856Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "e35f8d778b5f65c20605f95658d8175f3d2d7f5342496e0afb1f709829226fe5",
+      "url": "https://github.com/chengyuchen1037/DrawBoard/blob/8e21558933b74cb894a9f9fa888cddfcc70b6cbc/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "dsh-drawboard",
+          "command": "dsh plugin --profile web add dsh-drawboard",
+          "profile": "web"
+        }
+      ]
+    },
+    {
+      "path": "README.en.md",
+      "sha256": "dfc44eedc1bca007ae730403f5cff8a6e04d40043b24d856322ba2322c713826",
+      "url": "https://github.com/chengyuchen1037/DrawBoard/blob/8e21558933b74cb894a9f9fa888cddfcc70b6cbc/README.en.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "dsh-drawboard",
+          "command": "dsh plugin --profile web add dsh-drawboard",
+          "profile": "web"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-drawboard",
+      "version": "0.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/chengyuchen1037/DrawBoard",
+        "commit": "8e21558933b74cb894a9f9fa888cddfcc70b6cbc"
+      },
+      "manifestSha256": "8ab86093223a7c6d31cd9a45c4a13a7f39f4e7029ff71ed80057d3db6faee847",
+      "manifestUrl": "https://github.com/chengyuchen1037/DrawBoard/blob/8e21558933b74cb894a9f9fa888cddfcc70b6cbc/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.1-rc.1 <0.3.0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-drawboard",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1796547660,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/chengyuchen1037/DrawBoard",
+              "commit": "8e21558933b74cb894a9f9fa888cddfcc70b6cbc"
+            },
+            "engines": {
+              "dsh": ">=0.2.1-rc.1 <0.3.0"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "target": "dsh-drawboard",
+      "origin": "npm",
+      "name": "dsh-drawboard",
+      "status": "eligible_metadata",
+      "plugin": {
+        "name": "dsh-drawboard",
+        "title": {
+          "en": "DrawBoard",
+          "zh": "DrawBoard 交互看板"
+        },
+        "description": {
+          "en": "Draw interactive in-chat boards: tabbed architecture maps, auto-layout diagrams, live charts, formula calculators, step animations, and two-way agent actions.",
+          "zh": "在对话中原生绘制可交互看板：多标签架构图、自动布局流程图、数据图表、实时公式计算器、分步动画与双向回传操作。"
+        },
+        "author": "chengyuchen1037",
+        "homepage": "https://github.com/chengyuchen1037/DrawBoard#readme",
+        "repository": {
+          "url": "https://github.com/chengyuchen1037/DrawBoard"
+        },
+        "metadata": {
+          "keywords": [
+            "deepseek",
+            "deepseek-harness",
+            "dsh",
+            "dsh-plugin",
+            "drawboard",
+            "draw-board",
+            "generative-ui",
+            "interactive-board",
+            "architecture-diagram",
+            "flowchart",
+            "dashboard",
+            "data-visualization",
+            "ai-agent",
+            "in-chat-ui",
+            "canvas",
+            "markdown"
+          ]
+        },
+        "icon": "data:image/webp;base64,UklGRggFAABXRUJQVlA4WAoAAAAQAAAARwAARwAAQUxQSBUBAAARgFvbjiJJNeZ2CIuxcAzMZG0WzAze5sCMVjX3UjZVZajptNRgRsQEQLXtWjq/s51C2nfni535jfvaFFq5o/kM/hiCUX82saIMSX3aymDdGbK3VipxbQg/iDTbhvRmin5NS/UnBYb4j4gbNuTH4iQ9J6ZD01OdaMowuIAOOThHVxw8oy8OHGRzEPHicBBWjoAXlw2HAx+5tcXjIKgcPvKrRMBLwEbIQVhvoiYjqjffbPw0Hr8chGxEKODARh8cPKJLDk7RMgdzqEfRUx0IIno2xE7TG4mDf2ohJA4pWqo3CfZpbUBKcU/pSaQB64HOXRukFxuahj4QkHngh0LUD7mOu7pY2h2D3DsWLx4dr5DO48VCO1RbAFZQOCDMAwAAkBUAnQEqSABIAD6VQpxLJaOioaU0DDCwEolqJwASwSUDkEwTqIwdub/Ueqf/Pbt7ni/RB5//nR+y/6AHnc+r75ClULSBpv/BTJxlZrHDw09q9MuNjzCWEvhIXR9wrqJTdomOb8uPBiQguyxryBqo6y7fX8w+P3fj++t64KXC8yRIdT84pc1B2Xac/TI8sF2q5kChN7m/wWvKu2VUBlQJPDm3OEFhyDtrCBBaTKJuzYyzLu6jQAD+bxvuGWmxPf/AfxUfVUVI180v8y63nrgMKoNMOgQZhhmnqk696Z/kmMvvM+3pHjuJo2nocYAoiwb+V78fBRKFJn2/584wpl/UltaPdc/UBSzY5HLXmCwo4/Uc32SRsb/Lxu/c5mCxrvZT4hbtfYZxxFhRD0/76KxnqphYD/dUAw3sKqFn4e9BWy6SxE2du/ZV7vF9yJOa9qalpLo0EzBuwSVjMkJFaQUfp/npPjysEMiUE5ogMN8WWaeIu6CQgZ6QHnO8wB/xhBBr7VJznjczkFD1Fun8DH5SPTZYU1BnCvOgUyfo/vj+T45iIjj56BRErCgEPTpeFoo+1fNg4gmpU5sK/kEWENaAsKulkB6Z2UpTdxenszoofQq823BVwXO3QqxQHQ4q+NxclbP223qR2o9gHos9BfM+r/WDeYbx+EV36Nx1tE3PMsZuOiJT5eUJ1y3jiv2miGntG01P4CsB4v+ln4NMRt3legAZ/yBOainujKvtWqfxyX/IrkaFuQRt9JRlpPYXMej0qEHrd3E35VPCP1YvxqgRRfMjPEyWvvZvuiTNov73GsjWH/zoAoivslZQMfpSPD9yF0O8MBmDbPmwdE1TS5oOtl+f5XGYtuyzAM0mAR//uGgXlZvUE28L+c0pnlaMqCwoD2ySo9mcZ94WayXueGmDV0AwtitboU3FaNw0CdopkmYA0+GVd/x7KnKPnAMnF2fXkF5ZpXuog8pjoof8Jv81ochZUQNWC8F9gkUd2HlpcS0uFxmuaBDNxUxeXclOIQxtUtUFoEE5cePKH1M9j0nmT7lVoFoBgyXDRMQ2xJsIkztHYQFfSq9efmykbMfKJXQCnpLGMzlGKh/wrlLDZzAiry83B74445NrYwcxTVPYf9crcJoT7YEITb7XU2t3Im0FO/XuKtmhy42Tv6R1Su/8+m81AJxAhtt2zylHgAhJI7NTGyqCU0zngoJtUF8tv9McvdKs1W/Z6PEO94RrHIJY0t2ZTC2SVqNLY9giPFEQWwyERNy0tWF5USHhqycaz22D+/8fH887a9RDZdAA",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1796548023,
+            "source": {
+              "type": "npm"
+            },
+            "engines": {
+              "dsh": ">=0.2.1-rc.1 <0.3.0"
+            }
+          }
+        ]
+      },
+      "registrySha256": "4cfe584914712e5ea734b86022c4d22deda2ab9795af11c6bb0759c40d34b063",
+      "evidence": [
+        {
+          "name": "dsh-drawboard",
+          "version": "0.1.0",
+          "tarball": "https://registry.npmjs.org/dsh-drawboard/-/dsh-drawboard-0.1.0.tgz",
+          "integrity": "sha512-wCAKegIzfPY/Twz/2zigCi2KQ6eUU0A5fpv1jeBN+vpnQJBkm1+iDxogtlCSuIGwblqAdY4SbjJx5IGHYwUXhg=="
+        }
+      ],
+      "diagnostics": [
+        {
+          "name": "dsh-drawboard",
+          "code": "icon_optimized",
+          "status": "info",
+          "reason": "内嵌 SVG 图标精简或转为不超过 72px 的 WebP",
+          "inputSha256": "5c1fd709d4b6f2e00a21fffafbf51bb2181f4c08e61df09fcf67841d346a0dec",
+          "outputSha256": "99ef03d030e15aa6fba09428ab3b98543dc724c641db6409bd8bc7a64574b548",
+          "inputBytes": 3027,
+          "outputBytes": 1296
+        }
+      ],
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "dsh-drawboard",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/chengyuchen1037/DrawBoard",
+    "commit": "8e21558933b74cb894a9f9fa888cddfcc70b6cbc",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-10T05:57:17.901Z"
+}

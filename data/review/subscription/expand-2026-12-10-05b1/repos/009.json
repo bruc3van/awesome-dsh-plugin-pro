@@ -1,0 +1,50 @@
+{
+  "full_name": "vostride/agent-qa",
+  "originalPosition": 9,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 9,
+  "batch": 1,
+  "stargazers_count": 836,
+  "startedAt": "2026-12-10T05:56:26.293Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "bc6a3eee84cc539ce86b6132e0d48412732aadcc8033f4c0af8ee27bd2b6472c",
+      "url": "https://github.com/vostride/agent-qa/blob/8e17ea567c91d1f4cecc70e1ad83c06c75514b88/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.zh-CN.md",
+      "sha256": "82da01d89dc03bbc6c824e6b38b7d59a5b6ff44ea101348a84b7ec87dd4ef28b",
+      "url": "https://github.com/vostride/agent-qa/blob/8e17ea567c91d1f4cecc70e1ad83c06c75514b88/README.zh-CN.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/vostride/agent-qa",
+    "commit": "8e17ea567c91d1f4cecc70e1ad83c06c75514b88",
+    "releaseTags": 23,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "rootManifest": {
+    "name": "agent-qa-monorepo",
+    "version": null,
+    "dsh": null,
+    "engines": {
+      "node": ">=24"
+    }
+  },
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-10T05:56:38.618Z"
+}

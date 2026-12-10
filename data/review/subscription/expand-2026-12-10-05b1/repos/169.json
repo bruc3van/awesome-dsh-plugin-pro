@@ -1,0 +1,144 @@
+{
+  "full_name": "han0han0le0ni/dsh-comfyui-desk",
+  "originalPosition": 169,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 169,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-10T05:57:25.652Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "c41c84e697947658753e9f30f490ee0e8dc34c861cd7582e1554549be8cfde1a",
+      "url": "https://github.com/han0han0le0ni/dsh-comfyui-desk/blob/8d9bd527396afdee62a579c808304555d6e8c4be/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "dsh-comfyui-desk",
+          "command": "dsh plugin --profile web add dsh-comfyui-desk",
+          "profile": "web"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-comfyui-desk",
+      "version": "0.5.2",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/han0han0le0ni/dsh-comfyui-desk",
+        "commit": "8d9bd527396afdee62a579c808304555d6e8c4be"
+      },
+      "manifestSha256": "d51741cd7d9e90dadc1cac097ffde38ce9529025aae766d91da054c03cef3ab6",
+      "manifestUrl": "https://github.com/han0han0le0ni/dsh-comfyui-desk/blob/8d9bd527396afdee62a579c808304555d6e8c4be/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.1.0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-comfyui-desk",
+        "versions": [
+          {
+            "version": "0.5.2",
+            "publishTimestamp": 1795859124,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/han0han0le0ni/dsh-comfyui-desk",
+              "commit": "8d9bd527396afdee62a579c808304555d6e8c4be"
+            },
+            "engines": {
+              "dsh": ">=0.1.0"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "target": "dsh-comfyui-desk",
+      "origin": "npm",
+      "name": "dsh-comfyui-desk",
+      "status": "eligible_metadata",
+      "plugin": {
+        "name": "dsh-comfyui-desk",
+        "title": "dsh-comfyui-desk",
+        "description": "DSH 右侧栏里的本地 ComfyUI 工作台：系统监控、生成进度、图片库、参数/提示词编辑、AI 提示词和工作流节点映射。",
+        "author": "han0han0le0ni",
+        "homepage": "https://github.com/han0han0le0ni/dsh-comfyui-desk#readme",
+        "repository": {
+          "url": "https://github.com/han0han0le0ni/dsh-comfyui-desk"
+        },
+        "metadata": {
+          "keywords": [
+            "dsh",
+            "dsh-plugin",
+            "deepseek-harness",
+            "comfyui",
+            "cordis",
+            "图像生成",
+            "工作流"
+          ]
+        },
+        "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1MTIgNTEyIiB3aWR0aD0iNTEyIiBoZWlnaHQ9IjUxMiIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJDb21meVVJIFdvcmtiZW5jaCI+PGRlZnM+PGxpbmVhckdyYWRpZW50IGlkPSJiZyIgeDE9IjAiIHkxPSIwIiB4Mj0iMSIgeTI9IjEiPjxzdG9wIG9mZnNldD0iMCIgc3RvcC1jb2xvcj0iIzFmMjMyOSIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iIzI1MjUyNiIvPjwvbGluZWFyR3JhZGllbnQ+PGxpbmVhckdyYWRpZW50IGlkPSJlZGdlIiB4MT0iMCIgeTE9IjAiIHgyPSIxIiB5Mj0iMCI+PHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjNGM4ZGZmIi8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjOGI1Y2Y2Ii8+PC9saW5lYXJHcmFkaWVudD48L2RlZnM+PHJlY3Qgd2lkdGg9IjUxMiIgaGVpZ2h0PSI1MTIiIHJ4PSIxMTIiIGZpbGw9InVybCgjYmcpIi8+PGcgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ1cmwoI2VkZ2UpIiBzdHJva2Utd2lkdGg9IjE0IiBzdHJva2UtbGluZWNhcD0icm91bmQiPjxwYXRoIGQ9Ik0yMDggMTc2IEgyNTYgYTI4IDI4IDAgMCAxIDI4IDI4IFYyMjgiLz48cGF0aCBkPSJNMjA4IDMzNiBIMjU2IGEyOCAyOCAwIDAgMCAyOC0yOCBWMjg0Ii8+PHBhdGggZD0iTTI4NCAyNTYgSDMyNiIvPjwvZz48cmVjdCB4PSI5NiIgeT0iMTMyIiB3aWR0aD0iMTEyIiBoZWlnaHQ9Ijg4IiByeD0iMjYiIGZpbGw9IiMzMzcwZmYiLz48cmVjdCB4PSI5NiIgeT0iMjkyIiB3aWR0aD0iMTEyIiBoZWlnaHQ9Ijg4IiByeD0iMjYiIGZpbGw9IiMwZWE1YTUiLz48cmVjdCB4PSIzMjYiIHk9IjE5NiIgd2lkdGg9IjExMiIgaGVpZ2h0PSIxMjAiIHJ4PSIzMCIgZmlsbD0iI2Q4OTYxNCIvPjxjaXJjbGUgY3g9IjI4NCIgY3k9IjI1NiIgcj0iMTciIGZpbGw9IiNmN2Y4ZmEiLz48L3N2Zz4=",
+        "versions": [
+          {
+            "version": "0.5.2",
+            "publishTimestamp": 1795857824,
+            "source": {
+              "type": "npm"
+            },
+            "engines": {
+              "dsh": ">=0.1.0"
+            }
+          }
+        ]
+      },
+      "registrySha256": "45297069418865a9c418855dcf53ed2a56525d2f738ad9cc366a80b882c4b9dd",
+      "evidence": [
+        {
+          "name": "dsh-comfyui-desk",
+          "version": "0.5.2",
+          "tarball": "https://registry.npmjs.org/dsh-comfyui-desk/-/dsh-comfyui-desk-0.5.2.tgz",
+          "integrity": "sha512-wlaSdqthr6D+Ndrg5fSotJ5OPt69jWDrPebHlUniecInuHJkpr7bzYchAEYQKAl50RuIKmOIB0k/iKQhOwcpsg=="
+        }
+      ],
+      "diagnostics": [
+        {
+          "name": "dsh-comfyui-desk",
+          "code": "icon_optimized",
+          "status": "info",
+          "reason": "内嵌 SVG 图标精简或转为不超过 72px 的 WebP",
+          "inputSha256": "db566d7e6bc5791c5292f1ef0606245d36a69c0d9d45d2f56bf63aeb19f98c41",
+          "outputSha256": "a5f34565ead2aa341bf3bb89759edc378e653ffaa8875bbe9346e597cda8eeac",
+          "inputBytes": 1054,
+          "outputBytes": 962
+        }
+      ],
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "dsh-comfyui-desk",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/han0han0le0ni/dsh-comfyui-desk",
+    "commit": "8d9bd527396afdee62a579c808304555d6e8c4be",
+    "releaseTags": 15,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-10T05:57:27.245Z"
+}

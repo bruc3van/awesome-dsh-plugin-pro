@@ -1,0 +1,69 @@
+{
+  "full_name": "Xingcheng-wang/dsh-workflow",
+  "originalPosition": 116,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 116,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-10T05:57:09.630Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "ea598df425b3d00d0ce2612c22db72e35200c984f19aa16c2cd622cc1dc009a6",
+      "url": "https://github.com/Xingcheng-wang/dsh-workflow/blob/3e2df483de27110f579489a32298b022f4c232be/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-trade-flow",
+      "version": "0.2.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Xingcheng-wang/dsh-workflow",
+        "commit": "3e2df483de27110f579489a32298b022f4c232be"
+      },
+      "manifestSha256": "c6c7c19b1bddf48268e1351adc788085e36244821a6f4f8c80f6c8fffd4b6ed1",
+      "manifestUrl": "https://github.com/Xingcheng-wang/dsh-workflow/blob/3e2df483de27110f579489a32298b022f4c232be/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.3-alpha.4 <0.3.0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": false,
+      "plugin": {
+        "name": "dsh-trade-flow",
+        "versions": [
+          {
+            "version": "0.2.0",
+            "publishTimestamp": 1796744838,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Xingcheng-wang/dsh-workflow",
+              "commit": "3e2df483de27110f579489a32298b022f4c232be"
+            },
+            "engines": {
+              "dsh": ">=0.2.3-alpha.4 <0.3.0"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Xingcheng-wang/dsh-workflow",
+    "commit": "3e2df483de27110f579489a32298b022f4c232be",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-10T05:57:11.471Z"
+}

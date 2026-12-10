@@ -1,0 +1,50 @@
+{
+  "full_name": "Nu11P0interExcepti0n/dsh-screenshot",
+  "originalPosition": 90,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 90,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-10T05:57:01.339Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "33ccf89385000d3e1e396427742136c8c25f54d4063b23643f456e7cbc6259bf",
+      "url": "https://github.com/Nu11P0interExcepti0n/dsh-screenshot/blob/06d403f77328a175b0142c5e52d5bccc4593fd42/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@local/dsh-screenshot",
+      "version": "1.0.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Nu11P0interExcepti0n/dsh-screenshot",
+        "commit": "06d403f77328a175b0142c5e52d5bccc4593fd42"
+      },
+      "manifestSha256": "710ed533f5210ae89748315958de7eec1c82a29e0920533f33d48a82c740f0de",
+      "manifestUrl": "https://github.com/Nu11P0interExcepti0n/dsh-screenshot/blob/06d403f77328a175b0142c5e52d5bccc4593fd42/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Nu11P0interExcepti0n/dsh-screenshot",
+    "commit": "06d403f77328a175b0142c5e52d5bccc4593fd42",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-10T05:57:02.970Z"
+}

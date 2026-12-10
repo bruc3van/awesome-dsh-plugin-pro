@@ -1,0 +1,74 @@
+{
+  "full_name": "dawn2766/dsh-plugin-file-view",
+  "originalPosition": 149,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 149,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-10T05:57:19.190Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "4ec753475c262a28687293d4e1cbba70cd3f569df0fa03341b2429ee6fd004e5",
+      "url": "https://github.com/dawn2766/dsh-plugin-file-view/blob/1d4c9379ee16f6993cdf9df003eec49dc3e6aea3/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.en.md",
+      "sha256": "6499d3bab86d24a19b19d8fc4c467f07920b70f4b0d90312f68b7ab1b514a3ba",
+      "url": "https://github.com/dawn2766/dsh-plugin-file-view/blob/1d4c9379ee16f6993cdf9df003eec49dc3e6aea3/README.en.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-plugin-file-view",
+      "version": "0.2.2",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/dawn2766/dsh-plugin-file-view",
+        "commit": "1d4c9379ee16f6993cdf9df003eec49dc3e6aea3"
+      },
+      "manifestSha256": "08ffd6a6777931871a9990db3296ceb8ce0814b72e75f74c28720d0b6c2d5668",
+      "manifestUrl": "https://github.com/dawn2766/dsh-plugin-file-view/blob/1d4c9379ee16f6993cdf9df003eec49dc3e6aea3/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-plugin-file-view",
+        "versions": [
+          {
+            "version": "0.2.2",
+            "publishTimestamp": 1796564088,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/dawn2766/dsh-plugin-file-view",
+              "commit": "1d4c9379ee16f6993cdf9df003eec49dc3e6aea3"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/dawn2766/dsh-plugin-file-view",
+    "commit": "1d4c9379ee16f6993cdf9df003eec49dc3e6aea3",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-10T05:57:21.007Z"
+}

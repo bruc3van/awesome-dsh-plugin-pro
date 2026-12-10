@@ -1,0 +1,150 @@
+{
+  "full_name": "fanyingnie2163663/dsh-plugin-slim",
+  "originalPosition": 158,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 158,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-10T05:57:22.440Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "f4b981070e6a6cbbd69a928e911ba2513b80aa177fa2bbd554d88caf5af62f32",
+      "url": "https://github.com/fanyingnie2163663/dsh-plugin-slim/blob/912a1c3c6607b65b528a551eb813ff985cfff974/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "dsh-plugin-slim@0.1.9",
+          "command": "dsh plugin --profile desktop add dsh-plugin-slim@0.1.9",
+          "profile": "desktop"
+        },
+        {
+          "install": "dsh-plugin-slim@0.1.9",
+          "command": "dsh plugin --profile web add dsh-plugin-slim@0.1.9",
+          "profile": "web"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-plugin-slim",
+      "version": "0.1.9",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/fanyingnie2163663/dsh-plugin-slim",
+        "commit": "912a1c3c6607b65b528a551eb813ff985cfff974"
+      },
+      "manifestSha256": "a0657d3e7662e640ab178e1222e7994265e5a81bcf9198f9804f8e498c1ac186",
+      "manifestUrl": "https://github.com/fanyingnie2163663/dsh-plugin-slim/blob/912a1c3c6607b65b528a551eb813ff985cfff974/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.1.5-alpha.1 <0.2.0 || >=0.2.0-0 <0.3.0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-plugin-slim",
+        "versions": [
+          {
+            "version": "0.1.9",
+            "publishTimestamp": 1796850894,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/fanyingnie2163663/dsh-plugin-slim",
+              "commit": "912a1c3c6607b65b528a551eb813ff985cfff974"
+            },
+            "engines": {
+              "dsh": ">=0.1.5-alpha.1 <0.2.0 || >=0.2.0-0 <0.3.0"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "target": "dsh-plugin-slim@0.1.9",
+      "origin": "npm",
+      "name": "dsh-plugin-slim",
+      "status": "eligible_metadata",
+      "plugin": {
+        "name": "dsh-plugin-slim",
+        "title": "dsh-plugin-slim",
+        "description": "轻装（Plugin Slim）：一眼揪出吃灰又占上下文的 DSH 插件，一键休眠瘦身、随时恢复，0 Agent 工具零负担。",
+        "author": "fanyingnie",
+        "homepage": "https://github.com/fanyingnie2163663/dsh-plugin-slim#readme",
+        "repository": {
+          "url": "https://github.com/fanyingnie2163663/dsh-plugin-slim"
+        },
+        "metadata": {
+          "keywords": [
+            "deepseek-harness",
+            "dsh",
+            "dsh-plugin",
+            "plugin-slim",
+            "context-slim",
+            "token-saving",
+            "cordis",
+            "qingzhuang"
+          ]
+        },
+        "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjggMTI4IiByb2xlPSJpbWciIGFyaWEtbGFiZWw9Iui9u+ijhSBQbHVnaW4gU2xpbSI+PGRlZnM+PGxpbmVhckdyYWRpZW50IGlkPSJwcy1iZyIgeDE9IjAiIHkxPSIwIiB4Mj0iMSIgeTI9IjEiPjxzdG9wIG9mZnNldD0iMCUiIHN0b3AtY29sb3I9IiMxZDJmMjYiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiMxMTE3MTMiLz48L2xpbmVhckdyYWRpZW50PjxyYWRpYWxHcmFkaWVudCBpZD0icHMtZ2xvdyIgY3g9Ijc2JSIgY3k9IjM0JSIgcj0iNTglIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjNGZhNzdjIiBzdG9wLW9wYWNpdHk9IjAuMjIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiM0ZmE3N2MiIHN0b3Atb3BhY2l0eT0iMCIvPjwvcmFkaWFsR3JhZGllbnQ+PGxpbmVhckdyYWRpZW50IGlkPSJwcy1yaW0iIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjOWJkY2I5IiBzdG9wLW9wYWNpdHk9IjAuMjgiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiM3OWM5YTEiIHN0b3Atb3BhY2l0eT0iMC4wNiIvPjwvbGluZWFyR3JhZGllbnQ+PGxpbmVhckdyYWRpZW50IGlkPSJwcy1sZWFmIiB4MT0iMSIgeTE9IjAiIHgyPSIwIiB5Mj0iMSI+PHN0b3Agb2Zmc2V0PSIwJSIgc3RvcC1jb2xvcj0iI2E2ZTNjMiIvPjxzdG9wIG9mZnNldD0iNDglIiBzdG9wLWNvbG9yPSIjNzljOWExIi8+PHN0b3Agb2Zmc2V0PSIxMDAlIiBzdG9wLWNvbG9yPSIjMmY4NTVlIi8+PC9saW5lYXJHcmFkaWVudD48bGluZWFyR3JhZGllbnQgaWQ9InBzLXdpbmQiIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIwIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjNzljOWExIiBzdG9wLW9wYWNpdHk9IjAuMzIiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiM5YmRjYjkiIHN0b3Atb3BhY2l0eT0iMC44OCIvPjwvbGluZWFyR3JhZGllbnQ+PG1hc2sgaWQ9InBzLWxlYWYtY3V0Ij48cmVjdCB3aWR0aD0iMTI4IiBoZWlnaHQ9IjEyOCIgZmlsbD0iI2ZmZmZmZiIvPjxwYXRoIGQ9Ik00MCA5OFE2MSA3MSA4NiA0OCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMDAwMDAwIiBzdHJva2Utd2lkdGg9IjYuNSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PC9tYXNrPjwvZGVmcz48cmVjdCB3aWR0aD0iMTI4IiBoZWlnaHQ9IjEyOCIgcng9IjI4IiBmaWxsPSJ1cmwoI3BzLWJnKSIvPjxyZWN0IHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiByeD0iMjgiIGZpbGw9InVybCgjcHMtZ2xvdykiLz48cmVjdCB4PSIxLjI1IiB5PSIxLjI1IiB3aWR0aD0iMTI1LjUiIGhlaWdodD0iMTI1LjUiIHJ4PSIyNi43NSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ1cmwoI3BzLXJpbSkiIHN0cm9rZS13aWR0aD0iMS41Ii8+PHBhdGggZD0iTTQzIDk1QzQyIDY2IDU2IDM2IDk1IDI3YzYtMS41IDkgMiA4IDgtNiAzOS0zMSA1OC02MCA2MFoiIGZpbGw9InVybCgjcHMtbGVhZikiIG1hc2s9InVybCgjcHMtbGVhZi1jdXQpIi8+PHBhdGggZD0iTTI0IDcyaDExTTIwIDg2aDEyIiBmaWxsPSJub25lIiBzdHJva2U9InVybCgjcHMtd2luZCkiIHN0cm9rZS13aWR0aD0iNi41IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48L3N2Zz4=",
+        "versions": [
+          {
+            "version": "0.1.9",
+            "publishTimestamp": 1796851045,
+            "source": {
+              "type": "npm"
+            },
+            "engines": {
+              "dsh": ">=0.1.5-alpha.1 <0.2.0 || >=0.2.0-0 <0.3.0"
+            }
+          }
+        ]
+      },
+      "registrySha256": "87e88f699b8846c1ca5a5b09480b0bae82aad84a275bf7404420a90b2115b06f",
+      "evidence": [
+        {
+          "name": "dsh-plugin-slim",
+          "version": "0.1.9",
+          "tarball": "https://registry.npmjs.org/dsh-plugin-slim/-/dsh-plugin-slim-0.1.9.tgz",
+          "integrity": "sha512-n/hKSpeTYK1F9cv3tb0RVwf+cua3khk6Iz/wBBGjRT/SCuYoq6tJJFWfpcGcCPGa+oabcogfZOcFYS3G9A3Nsw=="
+        }
+      ],
+      "diagnostics": [
+        {
+          "name": "dsh-plugin-slim",
+          "code": "icon_optimized",
+          "status": "info",
+          "reason": "内嵌 SVG 图标精简或转为不超过 72px 的 WebP",
+          "inputSha256": "615bc4206a95965dbfff53bb9c3c3e07423ab6107d7772e5a2112c486e7a7082",
+          "outputSha256": "907fff6208d02f1852b89e7ffba2d597a19311f0d7e857a650f7a8f753b21c44",
+          "inputBytes": 1868,
+          "outputBytes": 1694
+        }
+      ],
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "dsh-plugin-slim@0.1.9",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/fanyingnie2163663/dsh-plugin-slim",
+    "commit": "912a1c3c6607b65b528a551eb813ff985cfff974",
+    "releaseTags": 10,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-10T05:57:24.063Z"
+}

@@ -1,0 +1,91 @@
+{
+  "full_name": "comeonzhj/dsh-recording-suite",
+  "originalPosition": 144,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 144,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-10T05:57:17.003Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "40bb48baefa7bd90062becaacb6e94505fe632a186de1559a8304b5025f4133c",
+      "url": "https://github.com/comeonzhj/dsh-recording-suite/blob/b7c92b39d11c5a8d24e2b9082f5a154eee174cf2/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "plugin/README.md",
+      "sha256": "05a330e839145703ab39dc377d128420527dd9ce037c51026e0f92cf709eb72f",
+      "url": "https://github.com/comeonzhj/dsh-recording-suite/blob/b7c92b39d11c5a8d24e2b9082f5a154eee174cf2/plugin/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "apple/README.md",
+      "sha256": "bfcf4bfef673fa24d0aaafab8a388888b668e7e9d584545703afae08d20870d8",
+      "url": "https://github.com/comeonzhj/dsh-recording-suite/blob/b7c92b39d11c5a8d24e2b9082f5a154eee174cf2/apple/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "presets/product-scout/README.md",
+      "sha256": "bca58976c374541997ab465fbc188e516fc3dcba84e6fe675a4f5596e098ca26",
+      "url": "https://github.com/comeonzhj/dsh-recording-suite/blob/b7c92b39d11c5a8d24e2b9082f5a154eee174cf2/presets/product-scout/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@local/dsh-recording-suite",
+      "version": "0.1.0",
+      "path": "plugin",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/comeonzhj/dsh-recording-suite",
+        "commit": "b7c92b39d11c5a8d24e2b9082f5a154eee174cf2",
+        "path": "plugin"
+      },
+      "manifestSha256": "47ad04bc31bce6eda79e679b8ff294e4401d0a22cf22cb4266d50f53224ac9be",
+      "manifestUrl": "https://github.com/comeonzhj/dsh-recording-suite/blob/b7c92b39d11c5a8d24e2b9082f5a154eee174cf2/plugin/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "@local/dsh-product-scout-preset",
+      "version": "0.1.0",
+      "path": "presets/product-scout",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/comeonzhj/dsh-recording-suite",
+        "commit": "b7c92b39d11c5a8d24e2b9082f5a154eee174cf2",
+        "path": "presets/product-scout"
+      },
+      "manifestSha256": "e167894c5dfc7b243bd59166e6eafe906be365e5b492fee09cf8fc379b46e3ae",
+      "manifestUrl": "https://github.com/comeonzhj/dsh-recording-suite/blob/b7c92b39d11c5a8d24e2b9082f5a154eee174cf2/presets/product-scout/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/comeonzhj/dsh-recording-suite",
+    "commit": "b7c92b39d11c5a8d24e2b9082f5a154eee174cf2",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-10T05:57:19.929Z"
+}

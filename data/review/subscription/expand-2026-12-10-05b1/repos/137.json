@@ -1,0 +1,69 @@
+{
+  "full_name": "catodm/dsh-sendcomfy",
+  "originalPosition": 137,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 137,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-10T05:57:14.781Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "65d0fb1fd03fb34f16670db75dbcb913b3d420fd48d9db2dc1c567b0784cc606",
+      "url": "https://github.com/catodm/dsh-sendcomfy/blob/5cc7d2be692dd1ffeb361dfd386aa1d938de6443/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-sendcomfy",
+      "version": "0.5.3",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/catodm/dsh-sendcomfy",
+        "commit": "5cc7d2be692dd1ffeb361dfd386aa1d938de6443"
+      },
+      "manifestSha256": "9087e9e7919de264772717b91fa525821206951fd8961730d137267e4eb14a26",
+      "manifestUrl": "https://github.com/catodm/dsh-sendcomfy/blob/5cc7d2be692dd1ffeb361dfd386aa1d938de6443/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.2-rc.5",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-sendcomfy",
+        "versions": [
+          {
+            "version": "0.5.3",
+            "publishTimestamp": 1795741181,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/catodm/dsh-sendcomfy",
+              "commit": "5cc7d2be692dd1ffeb361dfd386aa1d938de6443"
+            },
+            "engines": {
+              "dsh": ">=0.2.2-rc.5"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/catodm/dsh-sendcomfy",
+    "commit": "5cc7d2be692dd1ffeb361dfd386aa1d938de6443",
+    "releaseTags": 3,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-10T05:57:16.321Z"
+}

@@ -1,0 +1,74 @@
+{
+  "full_name": "ChengjieLi28/dsh-conversation-actions",
+  "originalPosition": 50,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 50,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-10T05:56:47.503Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "11146ab7d0becb651d8f645d189c793e942d71f00c90b4cbd0f6e9ff14ea4596",
+      "url": "https://github.com/ChengjieLi28/dsh-conversation-actions/blob/569ca8f41d6b3850207380c7b33074465788548c/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.zh.md",
+      "sha256": "b8b36926c8437df44870edef389601d42bcb6f2ef93d6e0164fdbfc783c5543c",
+      "url": "https://github.com/ChengjieLi28/dsh-conversation-actions/blob/569ca8f41d6b3850207380c7b33074465788548c/README.zh.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-conversation-actions",
+      "version": "0.2.1",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/ChengjieLi28/dsh-conversation-actions",
+        "commit": "569ca8f41d6b3850207380c7b33074465788548c"
+      },
+      "manifestSha256": "04848d46875cdaadc1e7e2028c00643ddec1a2d85e3468eb94dafdf76fba566c",
+      "manifestUrl": "https://github.com/ChengjieLi28/dsh-conversation-actions/blob/569ca8f41d6b3850207380c7b33074465788548c/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-conversation-actions",
+        "versions": [
+          {
+            "version": "0.2.1",
+            "publishTimestamp": 1796566103,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/ChengjieLi28/dsh-conversation-actions",
+              "commit": "569ca8f41d6b3850207380c7b33074465788548c"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/ChengjieLi28/dsh-conversation-actions",
+    "commit": "569ca8f41d6b3850207380c7b33074465788548c",
+    "releaseTags": 2,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-10T05:56:49.321Z"
+}

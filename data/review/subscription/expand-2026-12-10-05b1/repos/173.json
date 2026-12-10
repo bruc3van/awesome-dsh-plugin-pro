@@ -1,0 +1,111 @@
+{
+  "full_name": "hopetonp/voicemesh-dsh-voice",
+  "originalPosition": 173,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 173,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-10T05:57:26.383Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "9bae16b02ca93511c136046b212fe9b14f041df01578b5cc3d31b81ca697fe11",
+      "url": "https://github.com/hopetonp/voicemesh-dsh-voice/blob/268fb5df73b7065a8f453583ecacae9a6eff4af9/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "@voicemesh/dsh-voice@0.1.0-beta.16",
+          "command": "dsh plugin --profile web add @voicemesh/dsh-voice@0.1.0-beta.16",
+          "profile": "web"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@voicemesh/dsh-voice",
+      "version": "0.1.0-beta.16",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/hopetonp/voicemesh-dsh-voice",
+        "commit": "268fb5df73b7065a8f453583ecacae9a6eff4af9"
+      },
+      "manifestSha256": "4b8914f12e16c6d3fb2b18198d7cf00fcc144a8f95233c8e9d8f6ad9466f7510",
+      "manifestUrl": "https://github.com/hopetonp/voicemesh-dsh-voice/blob/268fb5df73b7065a8f453583ecacae9a6eff4af9/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    },
+    {
+      "target": "@voicemesh/dsh-voice@0.1.0-beta.16",
+      "origin": "npm",
+      "name": "@voicemesh/dsh-voice",
+      "status": "eligible_metadata",
+      "plugin": {
+        "name": "@voicemesh/dsh-voice",
+        "title": "Voice Conversation by Hopeton",
+        "description": "Talk with your coding agent using live speech; first use may require installing local speech models or configuring a supported cloud provider.",
+        "author": "Hopeton Palmer",
+        "homepage": "https://github.com/hopetonp/voicemesh-dsh-voice#readme",
+        "repository": {
+          "url": "https://github.com/hopetonp/voicemesh-dsh-voice"
+        },
+        "icon": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMzYiIGhlaWdodD0iMzYiIHZpZXdCb3g9IjAgMCAzNiAzNiIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cmVjdCB4PSI2LjIyNSIgeT0iMTQuMSIgd2lkdGg9IjIuNTUiIGhlaWdodD0iOC40IiByeD0iMS4yNzUiIGZpbGw9IiM1QThERTAiLz48cmVjdCB4PSIxMS40NzUiIHk9IjYiIHdpZHRoPSIyLjU1IiBoZWlnaHQ9IjI0IiByeD0iMS4yNzUiIGZpbGw9IiM1QThERTAiLz48cmVjdCB4PSIxNi43MjUiIHk9IjEwLjgiIHdpZHRoPSIyLjU1IiBoZWlnaHQ9IjE0LjQiIHJ4PSIxLjI3NSIgZmlsbD0iIzVBOERFMCIvPjxyZWN0IHg9IjIxLjk3NSIgeT0iOC4yNSIgd2lkdGg9IjIuNTUiIGhlaWdodD0iMTkuNSIgcng9IjEuMjc1IiBmaWxsPSIjNUE4REUwIi8+PHJlY3QgeD0iMjcuMjI1IiB5PSIxNC4xIiB3aWR0aD0iMi41NSIgaGVpZ2h0PSI4LjQiIHJ4PSIxLjI3NSIgZmlsbD0iIzVBOERFMCIvPjwvc3ZnPg==",
+        "versions": [
+          {
+            "version": "0.1.0-beta.16",
+            "publishTimestamp": 1796542863,
+            "source": {
+              "type": "npm"
+            }
+          }
+        ]
+      },
+      "registrySha256": "336dfe208f70224dc3df392ba9f1eacbdb120a77e5a994910b51883f00c95e71",
+      "evidence": [
+        {
+          "name": "@voicemesh/dsh-voice",
+          "version": "0.1.0-beta.16",
+          "tarball": "https://registry.npmjs.org/@voicemesh/dsh-voice/-/dsh-voice-0.1.0-beta.16.tgz",
+          "integrity": "sha512-fvTpr+JbMatWMxyUTcS4c9wCCewDDKF3qVn2wPvtMsFtgE89ZLA2NgX1i/VXK0WMyuSOEuIdIT1rwletrmvFSg=="
+        }
+      ],
+      "diagnostics": [
+        {
+          "name": "@voicemesh/dsh-voice",
+          "code": "icon_optimized",
+          "status": "info",
+          "reason": "内嵌 SVG 图标精简或转为不超过 72px 的 WebP",
+          "inputSha256": "0e55ce820af771a6f0650cd75908e9db3e389ef61b382e187cfa3dc46cece4a0",
+          "outputSha256": "581d9f86524685d40ba2f90b8e0215269fd4378c567221506d22a817e90f160f",
+          "inputBytes": 510,
+          "outputBytes": 493
+        }
+      ],
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "@voicemesh/dsh-voice@0.1.0-beta.16",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/hopetonp/voicemesh-dsh-voice",
+    "commit": "268fb5df73b7065a8f453583ecacae9a6eff4af9",
+    "releaseTags": 12,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-10T05:57:28.626Z"
+}

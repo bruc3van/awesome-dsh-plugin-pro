@@ -1,0 +1,145 @@
+{
+  "full_name": "guangfengs/dsh-agent-map",
+  "originalPosition": 167,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 167,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-10T05:57:24.770Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "38db4091ce6f98ad5e59a493a7df872a851b74924e446873934c5f56a84325aa",
+      "url": "https://github.com/guangfengs/dsh-agent-map/blob/5ab06a2e2d235429d2431e749e3d4c26d610580c/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "dsh-agent-map",
+          "command": "dsh plugin --profile <profile> add dsh-agent-map",
+          "profile": "default"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-agent-map",
+      "version": "1.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/guangfengs/dsh-agent-map",
+        "commit": "5ab06a2e2d235429d2431e749e3d4c26d610580c"
+      },
+      "manifestSha256": "78c790347a97b232f3609690c6aedd0a4ee601ad9052ee8801cfc34f3f729d17",
+      "manifestUrl": "https://github.com/guangfengs/dsh-agent-map/blob/5ab06a2e2d235429d2431e749e3d4c26d610580c/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-agent-map",
+        "versions": [
+          {
+            "version": "1.1.0",
+            "publishTimestamp": 1796480467,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/guangfengs/dsh-agent-map",
+              "commit": "5ab06a2e2d235429d2431e749e3d4c26d610580c"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "target": "dsh-agent-map",
+      "origin": "npm",
+      "name": "dsh-agent-map",
+      "status": "eligible_metadata",
+      "plugin": {
+        "name": "dsh-agent-map",
+        "title": {
+          "en": "Agent map",
+          "zh": "活动地图"
+        },
+        "description": {
+          "en": "A live map of the session beside the chat: stations, pulses in flight and a feed of what just happened.",
+          "zh": "在对话旁边实时画出 Agent 在做什么：站点、飞行中的脉冲和刚发生的事。"
+        },
+        "author": "guangfengs",
+        "homepage": "https://github.com/guangfengs/dsh-agent-map#readme",
+        "repository": {
+          "url": "https://github.com/guangfengs/dsh-agent-map"
+        },
+        "metadata": {
+          "keywords": [
+            "dsh",
+            "dsh-bundle",
+            "dsh-plugin",
+            "deepseek-harness",
+            "visualization",
+            "observability",
+            "sidebar",
+            "session"
+          ]
+        },
+        "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJjdXJyZW50Q29sb3IiIHN0cm9rZS13aWR0aD0iMS40IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPjxjaXJjbGUgY3g9IjEyIiBjeT0iMTIiIHI9IjIuMiIgZmlsbD0iY3VycmVudENvbG9yIiBzdHJva2U9Im5vbmUiLz48Y2lyY2xlIGN4PSIxMiIgY3k9IjMuNCIgcj0iMS41Ii8+PGNpcmNsZSBjeD0iMTkuNCIgY3k9IjcuNyIgcj0iMS41Ii8+PGNpcmNsZSBjeD0iMTkuNCIgY3k9IjE2LjMiIHI9IjEuNSIvPjxjaXJjbGUgY3g9IjEyIiBjeT0iMjAuNiIgcj0iMS41Ii8+PGNpcmNsZSBjeD0iNC42IiBjeT0iMTYuMyIgcj0iMS41Ii8+PGNpcmNsZSBjeD0iNC42IiBjeT0iNy43IiByPSIxLjUiLz48cGF0aCBkPSJNMTIgNXY0LjhNMTcuNyA4LjdsLTQgMi40TTE3LjcgMTUuM2wtNC0yLjRNMTIgMTl2LTQuOE02LjMgMTUuM2w0LTIuNE02LjMgOC43bDQgMi40IiBvcGFjaXR5PSIuNTUiLz48L3N2Zz4=",
+        "versions": [
+          {
+            "version": "1.1.0",
+            "publishTimestamp": 1796480386,
+            "source": {
+              "type": "npm"
+            }
+          }
+        ]
+      },
+      "registrySha256": "85eb4b90d0e3ad9d2af2209b049ae601ba0f69c2073e9d373bcd985dbca9fbf4",
+      "evidence": [
+        {
+          "name": "dsh-agent-map",
+          "version": "1.1.0",
+          "tarball": "https://registry.npmjs.org/dsh-agent-map/-/dsh-agent-map-1.1.0.tgz",
+          "integrity": "sha512-qbW62lKEJDLkTrb7fAFt32nMeSMCmPVAWVQc0qHFGtbfw3tXoe+gl7+7y8fFzmHRK5HTK6qRyy7foNdpSAPxBA=="
+        }
+      ],
+      "diagnostics": [
+        {
+          "name": "dsh-agent-map",
+          "code": "icon_optimized",
+          "status": "info",
+          "reason": "内嵌 SVG 图标精简或转为不超过 72px 的 WebP",
+          "inputSha256": "a43827c756985a234b24eaf26c0fd4c06e519d7fb04347b956c4541f280b56aa",
+          "outputSha256": "4ba1689749b7c04892cb0f91aca25d179f1d17ae04547386f7b403f20ef73a49",
+          "inputBytes": 580,
+          "outputBytes": 554
+        }
+      ],
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "dsh-agent-map",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/guangfengs/dsh-agent-map",
+    "commit": "5ab06a2e2d235429d2431e749e3d4c26d610580c",
+    "releaseTags": 2,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-10T05:57:26.590Z"
+}

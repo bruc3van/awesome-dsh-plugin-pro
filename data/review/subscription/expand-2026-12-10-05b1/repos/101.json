@@ -1,0 +1,128 @@
+{
+  "full_name": "SPYfighting/dsh-science-review",
+  "originalPosition": 101,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 101,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-10T05:57:04.955Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "b3ffae3c11c4845565ad3018cb5114a48b7d9cfe619b1b929ca1179682efd959",
+      "url": "https://github.com/SPYfighting/dsh-science-review/blob/155d338b83d948e80a5bee5615105df8bc18d92b/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "dsh-science-review@latest",
+          "command": "dsh plugin --profile web add dsh-science-review@latest",
+          "profile": "web"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-science-review",
+      "version": "0.4.1",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/SPYfighting/dsh-science-review",
+        "commit": "155d338b83d948e80a5bee5615105df8bc18d92b"
+      },
+      "manifestSha256": "dace113572d5cefa02f43292f39d727acdafae33326a1731608f1b35abb72f4c",
+      "manifestUrl": "https://github.com/SPYfighting/dsh-science-review/blob/155d338b83d948e80a5bee5615105df8bc18d92b/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.2-rc.5 <0.2.3-0 || >=0.2.3-alpha.2 <0.2.4-0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-science-review",
+        "versions": [
+          {
+            "version": "0.4.1",
+            "publishTimestamp": 1795928163,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/SPYfighting/dsh-science-review",
+              "commit": "155d338b83d948e80a5bee5615105df8bc18d92b"
+            },
+            "engines": {
+              "dsh": ">=0.2.2-rc.5 <0.2.3-0 || >=0.2.3-alpha.2 <0.2.4-0"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "target": "dsh-science-review@latest",
+      "origin": "npm",
+      "name": "dsh-science-review",
+      "status": "eligible_metadata",
+      "plugin": {
+        "name": "dsh-science-review",
+        "title": "dsh-science-review",
+        "description": "核对 DeepSeek Harness 会话回答与执行记录的独立审查插件",
+        "author": "SPYfighting",
+        "homepage": "https://github.com/SPYfighting/dsh-science-review#readme",
+        "repository": {
+          "url": "https://github.com/SPYfighting/dsh-science-review"
+        },
+        "metadata": {
+          "keywords": [
+            "dsh-plugin",
+            "deepseek-harness",
+            "scientific-review"
+          ]
+        },
+        "versions": [
+          {
+            "version": "0.4.1",
+            "publishTimestamp": 1795928327,
+            "source": {
+              "type": "npm"
+            },
+            "engines": {
+              "dsh": ">=0.2.2-rc.5 <0.2.3-0 || >=0.2.3-alpha.2 <0.2.4-0"
+            }
+          }
+        ]
+      },
+      "registrySha256": "9f516df2bff5c582cba5ed4ebb4bfe9d3f345eadd8cde5341db7248601727229",
+      "evidence": [
+        {
+          "name": "dsh-science-review",
+          "version": "0.4.1",
+          "tarball": "https://registry.npmjs.org/dsh-science-review/-/dsh-science-review-0.4.1.tgz",
+          "integrity": "sha512-+quG2QFK1OA0jac/UIJl3GgZBpkG3AhXb8dUfUzCmgcVgVKP4Mw1OuqTSV1Z+M67jlOlvDVe7pa4CxkhTS79bg=="
+        }
+      ],
+      "diagnostics": [],
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "dsh-science-review@latest",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/SPYfighting/dsh-science-review",
+    "commit": "155d338b83d948e80a5bee5615105df8bc18d92b",
+    "releaseTags": 4,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-10T05:57:06.732Z"
+}

@@ -1,0 +1,197 @@
+{
+  "full_name": "iceglint/azimuthd",
+  "originalPosition": 177,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 177,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-10T05:57:27.749Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "972468225c7a94cd3287cbeab4e995873e579ee0c68794a4e43ac12c020bb778",
+      "url": "https://github.com/iceglint/azimuthd/blob/00bfc856a34ca0cc7297ced0f899add814878291/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "dsh-plugin-azimuthd",
+          "command": "dsh plugin --profile tui add dsh-plugin-azimuthd",
+          "profile": "tui"
+        }
+      ]
+    },
+    {
+      "path": "README.zh.md",
+      "sha256": "4b12304afc4e80ad52c6ef61b181d952f0433e3ef6e2263656ff5abd3013757a",
+      "url": "https://github.com/iceglint/azimuthd/blob/00bfc856a34ca0cc7297ced0f899add814878291/README.zh.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "dsh-plugin-azimuthd",
+          "command": "dsh plugin --profile tui add dsh-plugin-azimuthd",
+          "profile": "tui"
+        }
+      ]
+    },
+    {
+      "path": "docs/README.md",
+      "sha256": "b3d0fd1ac67432356b90bb3b3cf2fe35bc498af9fe8d89fb21039ccc97ca8feb",
+      "url": "https://github.com/iceglint/azimuthd/blob/00bfc856a34ca0cc7297ced0f899add814878291/docs/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "deploy/standalone/README.md",
+      "sha256": "dd0d785632800eff17b5b963b101d50c68d5e38d1db9d54f817627844b3e991f",
+      "url": "https://github.com/iceglint/azimuthd/blob/00bfc856a34ca0cc7297ced0f899add814878291/deploy/standalone/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "docs/README.zh.md",
+      "sha256": "bc0468d92c39dd943bf5b66ba8d6f85f7a885fd3ff15dcd94d40889255e0914d",
+      "url": "https://github.com/iceglint/azimuthd/blob/00bfc856a34ca0cc7297ced0f899add814878291/docs/README.zh.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "deploy/standalone/README.zh.md",
+      "sha256": "735c31a5f628c5b6a7384a1345f8ca56e091b00d92ed7b5bcaefb92a05cec4f3",
+      "url": "https://github.com/iceglint/azimuthd/blob/00bfc856a34ca0cc7297ced0f899add814878291/deploy/standalone/README.zh.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-plugin-azimuthd",
+      "version": "0.6.0",
+      "path": "packages/dsh-plugin-azimuthd",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/iceglint/azimuthd",
+        "commit": "00bfc856a34ca0cc7297ced0f899add814878291",
+        "path": "packages/dsh-plugin-azimuthd"
+      },
+      "manifestSha256": "35dabe59876a866e6ce72d56419da49638e2db1078415b5046e4963624dd6ee7",
+      "manifestUrl": "https://github.com/iceglint/azimuthd/blob/00bfc856a34ca0cc7297ced0f899add814878291/packages/dsh-plugin-azimuthd/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.2-rc.5 <0.3.0-0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-plugin-azimuthd",
+        "versions": [
+          {
+            "version": "0.6.0",
+            "publishTimestamp": 1796873337,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/iceglint/azimuthd",
+              "commit": "00bfc856a34ca0cc7297ced0f899add814878291",
+              "path": "packages/dsh-plugin-azimuthd"
+            },
+            "engines": {
+              "dsh": ">=0.2.2-rc.5 <0.3.0-0"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "target": "dsh-plugin-azimuthd",
+      "origin": "npm",
+      "name": "dsh-plugin-azimuthd",
+      "status": "eligible_metadata",
+      "plugin": {
+        "name": "dsh-plugin-azimuthd",
+        "title": "dsh-plugin-azimuthd",
+        "description": "Connect a DeepSeek Harness profile to the Azimuthd agent control plane",
+        "homepage": "https://github.com/iceglint/azimuthd#readme",
+        "repository": {
+          "url": "https://github.com/iceglint/azimuthd",
+          "directory": "packages/dsh-plugin-azimuthd"
+        },
+        "metadata": {
+          "keywords": [
+            "dsh-plugin",
+            "deepseek-harness",
+            "cordis",
+            "azimuthd",
+            "agent-control-plane",
+            "coding-agent",
+            "slack",
+            "onebot",
+            "qq",
+            "codex",
+            "sqlite",
+            "self-hosted"
+          ]
+        },
+        "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PHJlY3Qgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiByeD0iMTIiIGZpbGw9IiMxNzMyNGQiLz48cGF0aCBkPSJNNDcgMTlIMjdMMTUgMzJsMTIgMTNoMjBNMzAgMzJoMTgiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzgwZGZkYSIgc3Ryb2tlLXdpZHRoPSI2IiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PC9zdmc+",
+        "versions": [
+          {
+            "version": "0.6.0",
+            "publishTimestamp": 1796875349,
+            "source": {
+              "type": "npm"
+            },
+            "engines": {
+              "dsh": ">=0.2.2-rc.5 <0.3.0-0"
+            }
+          }
+        ]
+      },
+      "registrySha256": "32ee20358d989415c908e8768db8f858672def41a3c43477c25251f28a8374de",
+      "evidence": [
+        {
+          "name": "dsh-plugin-azimuthd",
+          "version": "0.6.0",
+          "tarball": "https://registry.npmjs.org/dsh-plugin-azimuthd/-/dsh-plugin-azimuthd-0.6.0.tgz",
+          "integrity": "sha512-ZhMUOIe5r7zp6zAxu9TNoUvPlmMAAFWcyfoCIh9PVJAXVLdjgmQRYxHrkHvoiSIxJtyI9sG7WK7HzYUT7+YTIw=="
+        }
+      ],
+      "diagnostics": [
+        {
+          "name": "dsh-plugin-azimuthd",
+          "code": "icon_optimized",
+          "status": "info",
+          "reason": "内嵌 SVG 图标精简或转为不超过 72px 的 WebP",
+          "inputSha256": "a4f00ecbd0e3ef5179b8eb2515035d4d4bc6809052a786d5337967b9b93396f5",
+          "outputSha256": "46f67a795a5d6a856d680bda3225c1832c6efb039b123df12aa117255baac482",
+          "inputBytes": 235,
+          "outputBytes": 234
+        }
+      ],
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "dsh-plugin-azimuthd",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/iceglint/azimuthd",
+    "commit": "00bfc856a34ca0cc7297ced0f899add814878291",
+    "releaseTags": 10,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-10T05:57:31.116Z"
+}

@@ -1,0 +1,62 @@
+{
+  "full_name": "Fanqi89/dsh-xerj",
+  "originalPosition": 58,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 58,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-10T05:56:50.559Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "45e8e44599e7607723755da8b0e6b6dba8e64389061f648a4373f543b89a90ca",
+      "url": "https://github.com/Fanqi89/dsh-xerj/blob/ebb6055950d6b220a71497e7e199bc4b78b2589a/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "https://github.com/Fanqi89/dsh-xerj",
+          "command": "dsh plugin --profile desktop add github:Fanqi89/dsh-xerj",
+          "profile": "desktop"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-xerj",
+      "version": "0.5.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Fanqi89/dsh-xerj",
+        "commit": "ebb6055950d6b220a71497e7e199bc4b78b2589a"
+      },
+      "manifestSha256": "eb010a7b848e1e04dbb536a46f9d840dc628871b0909fd938e2012ddb14b9d96",
+      "manifestUrl": "https://github.com/Fanqi89/dsh-xerj/blob/ebb6055950d6b220a71497e7e199bc4b78b2589a/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "https://github.com/Fanqi89/dsh-xerj",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Fanqi89/dsh-xerj",
+    "commit": "ebb6055950d6b220a71497e7e199bc4b78b2589a",
+    "releaseTags": 8,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-10T05:56:52.249Z"
+}

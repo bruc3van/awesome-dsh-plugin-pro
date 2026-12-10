@@ -1,0 +1,98 @@
+{
+  "full_name": "titanwings/distilly",
+  "originalPosition": 1,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 1,
+  "batch": 1,
+  "stargazers_count": 27088,
+  "startedAt": "2026-12-10T05:56:21.939Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "58344e9c08301da1b25481aeb92e85b45d35d5c2c1774274537e917beb71b98d",
+      "url": "https://github.com/titanwings/distilly/blob/0afc45c29c360ba7bc8260f1bb0bf34e9155f4fa/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "docs/lang/README_ZH.md",
+      "sha256": "0ccdcfece814955f6c20b5076e78c85ab5dd1480e5e35080cc1ae4834f9f72e3",
+      "url": "https://github.com/titanwings/distilly/blob/0afc45c29c360ba7bc8260f1bb0bf34e9155f4fa/docs/lang/README_ZH.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "docs/lang/README_ES.md",
+      "sha256": "f5b8b73d566f272e2a66acac92bf3eddb6a51140a300bed07ef804110f0b59f8",
+      "url": "https://github.com/titanwings/distilly/blob/0afc45c29c360ba7bc8260f1bb0bf34e9155f4fa/docs/lang/README_ES.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "docs/lang/README_DE.md",
+      "sha256": "06aa7b3d88f1e84f3ecaaa5cac2341d273e3288f6b55ea5aae5b7c5a9048e6b4",
+      "url": "https://github.com/titanwings/distilly/blob/0afc45c29c360ba7bc8260f1bb0bf34e9155f4fa/docs/lang/README_DE.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "docs/lang/README_JA.md",
+      "sha256": "635623c85435cc7e065fadcdc77619ae7afc62207950bed7d564b94df15a6616",
+      "url": "https://github.com/titanwings/distilly/blob/0afc45c29c360ba7bc8260f1bb0bf34e9155f4fa/docs/lang/README_JA.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "docs/lang/README_RU.md",
+      "sha256": "cb418bf59364058f06d73bb3a0dc41a0eed32069ef5810cee8264741e4d1bea2",
+      "url": "https://github.com/titanwings/distilly/blob/0afc45c29c360ba7bc8260f1bb0bf34e9155f4fa/docs/lang/README_RU.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "docs/lang/README_PT.md",
+      "sha256": "7b98e2df149bff6248787d778ac9cef7464dc3ac7028112a55ef9df4d19e3c6a",
+      "url": "https://github.com/titanwings/distilly/blob/0afc45c29c360ba7bc8260f1bb0bf34e9155f4fa/docs/lang/README_PT.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "docs/lang/README_KO.md",
+      "sha256": "1c37220b6d1cb60a327ca0d6a454e1a0a51d227cee19a7a5294305e16ba9491f",
+      "url": "https://github.com/titanwings/distilly/blob/0afc45c29c360ba7bc8260f1bb0bf34e9155f4fa/docs/lang/README_KO.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/titanwings/distilly",
+    "commit": "0afc45c29c360ba7bc8260f1bb0bf34e9155f4fa",
+    "releaseTags": 34,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "rootManifest": {
+    "name": "@titanwings/distilly",
+    "version": "1.0.0",
+    "dsh": null,
+    "engines": {
+      "node": ">=18"
+    }
+  },
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-10T05:56:26.291Z"
+}

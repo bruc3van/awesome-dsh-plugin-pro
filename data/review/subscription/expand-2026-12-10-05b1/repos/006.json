@@ -1,0 +1,71 @@
+{
+  "full_name": "yjl9903/AnimeGarden",
+  "originalPosition": 6,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 6,
+  "batch": 1,
+  "stargazers_count": 1436,
+  "startedAt": "2026-12-10T05:56:21.956Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "d68706a736aee9b87cb84b2e1da209111c7d470979fcfb16aed734997dd20388",
+      "url": "https://github.com/yjl9903/AnimeGarden/blob/379bb4d9059e6384905ff28470aab90015776976/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-plugin-animegarden",
+      "version": "0.1.8",
+      "path": "plugins/dsh",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/yjl9903/AnimeGarden",
+        "commit": "379bb4d9059e6384905ff28470aab90015776976",
+        "path": "plugins/dsh"
+      },
+      "manifestSha256": "1af1d1f8d334157243c92014e6928dd1295bbabf35a7d90471e629968611974d",
+      "manifestUrl": "https://github.com/yjl9903/AnimeGarden/blob/379bb4d9059e6384905ff28470aab90015776976/plugins/dsh/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.1-rc.5",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-plugin-animegarden",
+        "versions": [
+          {
+            "version": "0.1.8",
+            "publishTimestamp": 1796849105,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/yjl9903/AnimeGarden",
+              "commit": "379bb4d9059e6384905ff28470aab90015776976",
+              "path": "plugins/dsh"
+            },
+            "engines": {
+              "dsh": ">=0.2.1-rc.5"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/yjl9903/AnimeGarden",
+    "commit": "379bb4d9059e6384905ff28470aab90015776976",
+    "releaseTags": 47,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-10T05:56:26.865Z"
+}

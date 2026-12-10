@@ -1,0 +1,69 @@
+{
+  "full_name": "krfenz/dsh-ainews",
+  "originalPosition": 192,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 192,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-10T05:57:33.507Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "0ed6dac555c9fef8314f0238ffb5c8a1aa48e92a014578b4f8716b98354958f9",
+      "url": "https://github.com/krfenz/dsh-ainews/blob/ccb434181ab77d8ffa81a2c06da0cbdc7a62c641/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-ainews",
+      "version": "2.1.4",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/krfenz/dsh-ainews",
+        "commit": "ccb434181ab77d8ffa81a2c06da0cbdc7a62c641"
+      },
+      "manifestSha256": "034359c953cb19a5484000488ba4f631330328e9a6aa2904d38815b17df32cc9",
+      "manifestUrl": "https://github.com/krfenz/dsh-ainews/blob/ccb434181ab77d8ffa81a2c06da0cbdc7a62c641/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.2-rc.5",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-ainews",
+        "versions": [
+          {
+            "version": "2.1.4",
+            "publishTimestamp": 1796702396,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/krfenz/dsh-ainews",
+              "commit": "ccb434181ab77d8ffa81a2c06da0cbdc7a62c641"
+            },
+            "engines": {
+              "dsh": ">=0.2.2-rc.5"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/krfenz/dsh-ainews",
+    "commit": "ccb434181ab77d8ffa81a2c06da0cbdc7a62c641",
+    "releaseTags": 8,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-10T05:57:35.068Z"
+}

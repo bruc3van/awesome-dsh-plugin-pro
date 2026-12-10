@@ -1,0 +1,69 @@
+{
+  "full_name": "Phoeky/dsh-cot-translation-custom",
+  "originalPosition": 95,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 95,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-10T05:57:02.971Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "6a6a156450d07a340f8ecf16cbf3f64b43e045b482da015b799b484846fc1c76",
+      "url": "https://github.com/Phoeky/dsh-cot-translation-custom/blob/3e4c9202ead1a88000b1f105ccfb058a65ccecd5/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-cot-translation-custom",
+      "version": "1.0.1",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Phoeky/dsh-cot-translation-custom",
+        "commit": "3e4c9202ead1a88000b1f105ccfb058a65ccecd5"
+      },
+      "manifestSha256": "691269c7cf652e16d2aac3e075d3f5b44ac07378730159127af6f33a5be40b90",
+      "manifestUrl": "https://github.com/Phoeky/dsh-cot-translation-custom/blob/3e4c9202ead1a88000b1f105ccfb058a65ccecd5/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.0-rc.1 <0.3.0-0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-cot-translation-custom",
+        "versions": [
+          {
+            "version": "1.0.1",
+            "publishTimestamp": 1796725555,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Phoeky/dsh-cot-translation-custom",
+              "commit": "3e4c9202ead1a88000b1f105ccfb058a65ccecd5"
+            },
+            "engines": {
+              "dsh": ">=0.2.0-rc.1 <0.3.0-0"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Phoeky/dsh-cot-translation-custom",
+    "commit": "3e4c9202ead1a88000b1f105ccfb058a65ccecd5",
+    "releaseTags": 2,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-10T05:57:04.588Z"
+}

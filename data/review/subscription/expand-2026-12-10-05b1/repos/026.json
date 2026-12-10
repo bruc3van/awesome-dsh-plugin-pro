@@ -1,0 +1,75 @@
+{
+  "full_name": "Ralirael/dsh-life-planner",
+  "originalPosition": 26,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 26,
+  "batch": 1,
+  "stargazers_count": 10,
+  "startedAt": "2026-12-10T05:56:35.442Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "7da54c57c98c7f158485d873bb433826a34d9356a2d01cf13e4580295846ebaf",
+      "url": "https://github.com/Ralirael/dsh-life-planner/blob/b10bc8ef8bd6e5319bdfc02201a0ef3f38745f63/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "docs/README.md",
+      "sha256": "90266e594e7a3c7b4b3a5ee18a5cd8d83b6d5775c5d30833e22df911ca964264",
+      "url": "https://github.com/Ralirael/dsh-life-planner/blob/b10bc8ef8bd6e5319bdfc02201a0ef3f38745f63/docs/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@local/dsh-life-planner",
+      "version": "0.9.48",
+      "path": "plugin",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Ralirael/dsh-life-planner",
+        "commit": "b10bc8ef8bd6e5319bdfc02201a0ef3f38745f63",
+        "path": "plugin"
+      },
+      "manifestSha256": "3ab75bdfd6fdfdf6f8c9ad8efdbbfe19f04a79b0373ba5522993805621bcdb46",
+      "manifestUrl": "https://github.com/Ralirael/dsh-life-planner/blob/b10bc8ef8bd6e5319bdfc02201a0ef3f38745f63/plugin/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "@local/dsh-study-preset",
+      "version": "1.2.2",
+      "path": "study-preset",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Ralirael/dsh-life-planner",
+        "commit": "b10bc8ef8bd6e5319bdfc02201a0ef3f38745f63",
+        "path": "study-preset"
+      },
+      "manifestSha256": "3fce23308a59325cd8452a07fbef689b25ec09be08820887a03c8d321fd7cc65",
+      "manifestUrl": "https://github.com/Ralirael/dsh-life-planner/blob/b10bc8ef8bd6e5319bdfc02201a0ef3f38745f63/study-preset/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Ralirael/dsh-life-planner",
+    "commit": "b10bc8ef8bd6e5319bdfc02201a0ef3f38745f63",
+    "releaseTags": 10,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-10T05:56:37.823Z"
+}

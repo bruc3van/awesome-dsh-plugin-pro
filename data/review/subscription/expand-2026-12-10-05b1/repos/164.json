@@ -1,0 +1,69 @@
+{
+  "full_name": "gengwg/dsh-session-nav",
+  "originalPosition": 164,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 164,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-10T05:57:24.081Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "b9fb5b4842d5fe2e1479f03bda45a627bc5dc71eec401140badb3e43607c4416",
+      "url": "https://github.com/gengwg/dsh-session-nav/blob/0d909296a2f1ca1652aca70d004c7585ea37bf98/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-session-nav",
+      "version": "0.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/gengwg/dsh-session-nav",
+        "commit": "0d909296a2f1ca1652aca70d004c7585ea37bf98"
+      },
+      "manifestSha256": "6472c4a203fc544f7110aef88eb4c0fe4b7601f20d0d694c4fb49fa49e0332b7",
+      "manifestUrl": "https://github.com/gengwg/dsh-session-nav/blob/0d909296a2f1ca1652aca70d004c7585ea37bf98/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.2-rc.5 <0.3.0-0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-session-nav",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1796601257,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/gengwg/dsh-session-nav",
+              "commit": "0d909296a2f1ca1652aca70d004c7585ea37bf98"
+            },
+            "engines": {
+              "dsh": ">=0.2.2-rc.5 <0.3.0-0"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/gengwg/dsh-session-nav",
+    "commit": "0d909296a2f1ca1652aca70d004c7585ea37bf98",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-10T05:57:25.673Z"
+}

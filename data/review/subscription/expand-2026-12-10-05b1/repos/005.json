@@ -1,0 +1,72 @@
+{
+  "full_name": "oceanbase/powercontext",
+  "originalPosition": 5,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 5,
+  "batch": 1,
+  "stargazers_count": 2088,
+  "startedAt": "2026-12-10T05:56:21.952Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "e4638f8c8cdab0e9d21853352555a1979927f5d4fcbb5fc323e2d33c27399919",
+      "url": "https://github.com/oceanbase/powercontext/blob/517713f8abf52481d0b3b1059d67d417c6a6e08f/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README_CN.md",
+      "sha256": "db769ccf3a4929006de1dae652fb725294dfaaf7ce577813162566631148b974",
+      "url": "https://github.com/oceanbase/powercontext/blob/517713f8abf52481d0b3b1059d67d417c6a6e08f/README_CN.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "docs/benchmarks/token-savings/README.md",
+      "sha256": "8762969c34ff91250c7d09df932435f071ca6e0ccd6ea0cdc79e1b294b143422",
+      "url": "https://github.com/oceanbase/powercontext/blob/517713f8abf52481d0b3b1059d67d417c6a6e08f/docs/benchmarks/token-savings/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "pc-mate/README.md",
+      "sha256": "85dffd901a35438d51fe0053ee715258a7e6cb9fa3b32844441d33eb50c5fbc9",
+      "url": "https://github.com/oceanbase/powercontext/blob/517713f8abf52481d0b3b1059d67d417c6a6e08f/pc-mate/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "docs/benchmarks/token-savings/README_CN.md",
+      "sha256": "b26afa8f19f71f0152c66da16c4a50268b94b50646d08ac10f5ac9361d8df82a",
+      "url": "https://github.com/oceanbase/powercontext/blob/517713f8abf52481d0b3b1059d67d417c6a6e08f/docs/benchmarks/token-savings/README_CN.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/oceanbase/powercontext",
+    "commit": "517713f8abf52481d0b3b1059d67d417c6a6e08f",
+    "releaseTags": 39,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "rootManifest": {
+    "name": null,
+    "version": null,
+    "dsh": null,
+    "engines": null
+  },
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-10T05:56:26.408Z"
+}

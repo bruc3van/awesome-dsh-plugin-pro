@@ -1,0 +1,137 @@
+{
+  "full_name": "DDDMUC/dsh-better-sidebar-left",
+  "originalPosition": 53,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 53,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-10T05:56:49.193Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "6c72db0916074466d26b31430184b5c12b4dbec48d78270acdcc3b612d786064",
+      "url": "https://github.com/DDDMUC/dsh-better-sidebar-left/blob/5edc6e5fbd4e3ccaa1bee20f0430c51b3943fb84/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "dsh-session-inline-rename",
+          "command": "dsh plugin --profile web add dsh-session-inline-rename",
+          "profile": "web"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-better-sidebar-left",
+      "version": "0.5.1",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/DDDMUC/dsh-better-sidebar-left",
+        "commit": "5edc6e5fbd4e3ccaa1bee20f0430c51b3943fb84"
+      },
+      "manifestSha256": "b8066e599b71e8f8fc1771845bf42c4bdd9f1ff2761f834ab0727cd2e59ce858",
+      "manifestUrl": "https://github.com/DDDMUC/dsh-better-sidebar-left/blob/5edc6e5fbd4e3ccaa1bee20f0430c51b3943fb84/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-better-sidebar-left",
+        "versions": [
+          {
+            "version": "0.5.1",
+            "publishTimestamp": 1796824556,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/DDDMUC/dsh-better-sidebar-left",
+              "commit": "5edc6e5fbd4e3ccaa1bee20f0430c51b3943fb84"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "target": "dsh-session-inline-rename",
+      "origin": "npm",
+      "name": "dsh-session-inline-rename",
+      "status": "eligible_metadata",
+      "plugin": {
+        "name": "dsh-session-inline-rename",
+        "title": "dsh-session-inline-rename",
+        "description": "就地重命名会话：单击顶栏标题，原地换成输入框，Enter 保存、Esc 取消。",
+        "author": "暮迟",
+        "homepage": "https://github.com/DDDMUC/dsh-session-inline-rename#readme",
+        "repository": {
+          "url": "https://github.com/DDDMUC/dsh-session-inline-rename"
+        },
+        "metadata": {
+          "keywords": [
+            "deepseek-harness",
+            "dsh",
+            "dsh-plugin",
+            "session",
+            "rename",
+            "header"
+          ]
+        },
+        "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMiAzMiIgd2lkdGg9IjMyIiBoZWlnaHQ9IjMyIiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IuWPjOWHu+mHjeWRveWQjeS8muivnSI+PHJlY3QgeD0iMi41IiB5PSI2LjUiIHdpZHRoPSIyNyIgaGVpZ2h0PSI4IiByeD0iMi41IiBmaWxsPSJub25lIiBzdHJva2U9IiM0ZDZiZmUiIHN0cm9rZS13aWR0aD0iMiIvPjxwYXRoIGQ9Ik03IDEwLjVoOSIgc3Ryb2tlPSIjNGQ2YmZlIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxyZWN0IHg9IjIuNSIgeT0iMTcuNSIgd2lkdGg9IjE5IiBoZWlnaHQ9IjgiIHJ4PSIyLjUiIGZpbGw9IiM0ZDZiZmUiIGZpbGwtb3BhY2l0eT0iMC4xNiIgc3Ryb2tlPSIjNGQ2YmZlIiBzdHJva2Utd2lkdGg9IjIiLz48cGF0aCBkPSJNNyAyMS41aDYiIHN0cm9rZT0iIzRkNmJmZSIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48cGF0aCBkPSJNMjQgMTcuNWwyLjYgMi42LTQuNCA0LjQtMyAuNC40LTMgNC40LTQuNHoiIGZpbGw9IiM0ZDZiZmUiLz48L3N2Zz4=",
+        "versions": [
+          {
+            "version": "0.4.0",
+            "publishTimestamp": 1796497719,
+            "source": {
+              "type": "npm"
+            }
+          }
+        ]
+      },
+      "registrySha256": "ad999f8c56b28c261e8ad85962ada4d5689e54aef28fcd762fbe3746d76cd9df",
+      "evidence": [
+        {
+          "name": "dsh-session-inline-rename",
+          "version": "0.4.0",
+          "tarball": "https://registry.npmjs.org/dsh-session-inline-rename/-/dsh-session-inline-rename-0.4.0.tgz",
+          "integrity": "sha512-L5QT0X2H3cwiDo1q76NvNGJG+Cbr5YVsQMZvCAI6+9gbi53PB2I5xMAsG4mAKPh8n/NCt1vfRTg3E7PA7k85Og=="
+        }
+      ],
+      "diagnostics": [
+        {
+          "name": "dsh-session-inline-rename",
+          "code": "icon_optimized",
+          "status": "info",
+          "reason": "内嵌 SVG 图标精简或转为不超过 72px 的 WebP",
+          "inputSha256": "70cbfd1c24a4a4dc0b834f39ff6f7b4bccb5f79c559aa7a19d6a6fe902462378",
+          "outputSha256": "dcfa7f898e8954a89f23879c1793c124e5209bd31191e95278a588596fb6b5ec",
+          "inputBytes": 601,
+          "outputBytes": 584
+        }
+      ],
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "dsh-session-inline-rename",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/DDDMUC/dsh-better-sidebar-left",
+    "commit": "5edc6e5fbd4e3ccaa1bee20f0430c51b3943fb84",
+    "releaseTags": 16,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-10T05:56:51.004Z"
+}

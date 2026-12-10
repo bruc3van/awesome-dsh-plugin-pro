@@ -1,0 +1,77 @@
+{
+  "full_name": "Brain-XYE/dsh-session-zones",
+  "originalPosition": 49,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 49,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-10T05:56:47.357Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "d9a56e26dac51ec59a2075a8300e061292bdcd2ede70871f9b35b616af5c1ed8",
+      "url": "https://github.com/Brain-XYE/dsh-session-zones/blob/389bd77c0dd6d5ed2d7c548afbb965448f91c09c/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.zh-CN.md",
+      "sha256": "3941b9fa7eb684e5a6ac6e5501d4604d52a0c698b443b253e3c6d41398043dd2",
+      "url": "https://github.com/Brain-XYE/dsh-session-zones/blob/389bd77c0dd6d5ed2d7c548afbb965448f91c09c/README.zh-CN.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-session-zones",
+      "version": "1.0.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Brain-XYE/dsh-session-zones",
+        "commit": "389bd77c0dd6d5ed2d7c548afbb965448f91c09c"
+      },
+      "manifestSha256": "fa5afbf6b6de85ef64e4721c5ad7db1f934c4c1b056c4a48dc5bfe807d01ea3a",
+      "manifestUrl": "https://github.com/Brain-XYE/dsh-session-zones/blob/389bd77c0dd6d5ed2d7c548afbb965448f91c09c/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.2-rc.5 <0.3.0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-session-zones",
+        "versions": [
+          {
+            "version": "1.0.0",
+            "publishTimestamp": 1795829175,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Brain-XYE/dsh-session-zones",
+              "commit": "389bd77c0dd6d5ed2d7c548afbb965448f91c09c"
+            },
+            "engines": {
+              "dsh": ">=0.2.2-rc.5 <0.3.0"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Brain-XYE/dsh-session-zones",
+    "commit": "389bd77c0dd6d5ed2d7c548afbb965448f91c09c",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-10T05:56:49.115Z"
+}

@@ -1,0 +1,51 @@
+{
+  "full_name": "dafeiyu1342/anima-engine",
+  "originalPosition": 40,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 40,
+  "batch": 1,
+  "stargazers_count": 2,
+  "startedAt": "2026-12-10T05:56:43.625Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "d7cbbce2f93680ffca537424db6b7c86c130421f3bbc1485989121f48319a721",
+      "url": "https://github.com/dafeiyu1342/anima-engine/blob/128cf410f12a3d3a9eb05ca49d0bdffefe0723d3/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@local/anima-panel",
+      "version": "0.2.3",
+      "path": "panel",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/dafeiyu1342/anima-engine",
+        "commit": "128cf410f12a3d3a9eb05ca49d0bdffefe0723d3",
+        "path": "panel"
+      },
+      "manifestSha256": "dd070b1fbff7d53acc18cf826f3c093967282478411ed82208ff06a505b04ebf",
+      "manifestUrl": "https://github.com/dafeiyu1342/anima-engine/blob/128cf410f12a3d3a9eb05ca49d0bdffefe0723d3/panel/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/dafeiyu1342/anima-engine",
+    "commit": "128cf410f12a3d3a9eb05ca49d0bdffefe0723d3",
+    "releaseTags": 4,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-10T05:56:45.873Z"
+}

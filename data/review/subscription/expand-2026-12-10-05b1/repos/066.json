@@ -1,0 +1,66 @@
+{
+  "full_name": "Ido1um/DeepSeek-memory-partner",
+  "originalPosition": 66,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 66,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-10T05:56:52.651Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "94de9d57e5733bada5107242ddfee86e3448c47a9ff0b5ca0f2b7bfd1205d95e",
+      "url": "https://github.com/Ido1um/DeepSeek-memory-partner/blob/a243dc7b499d3bfdcf1004705c4c4769b0db0a39/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    },
+    {
+      "path": "README.en.md",
+      "sha256": "c13305a6e78b547ff8678b2147ae02ebc9f664f1c877b822264f8f5628079765",
+      "url": "https://github.com/Ido1um/DeepSeek-memory-partner/blob/a243dc7b499d3bfdcf1004705c4c4769b0db0a39/README.en.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    },
+    {
+      "path": "components/DSH-QQ-bridge/README.md",
+      "sha256": "dc32a47b95b807816a933f681ac11f4aa872a1a2d874e331cf2439787981a9a2",
+      "url": "https://github.com/Ido1um/DeepSeek-memory-partner/blob/a243dc7b499d3bfdcf1004705c4c4769b0db0a39/components/DSH-QQ-bridge/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@local/dsmp",
+      "version": "2.3.10",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Ido1um/DeepSeek-memory-partner",
+        "commit": "a243dc7b499d3bfdcf1004705c4c4769b0db0a39"
+      },
+      "manifestSha256": "39c3b23b16984096a781788dc6b7436cff2ddc93b4288ecd93b8f72a0cb5b495",
+      "manifestUrl": "https://github.com/Ido1um/DeepSeek-memory-partner/blob/a243dc7b499d3bfdcf1004705c4c4769b0db0a39/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Ido1um/DeepSeek-memory-partner",
+    "commit": "a243dc7b499d3bfdcf1004705c4c4769b0db0a39",
+    "releaseTags": 5,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "manual_install_review",
+  "finishedAt": "2026-12-10T05:56:54.738Z"
+}

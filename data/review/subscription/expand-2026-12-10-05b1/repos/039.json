@@ -1,0 +1,40 @@
+{
+  "full_name": "Yourtsao/Offical-paper-Wrighting--Chinese--skill",
+  "originalPosition": 39,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 39,
+  "batch": 1,
+  "stargazers_count": 2,
+  "startedAt": "2026-12-10T05:56:43.620Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "ec56772681d373504b4348afea584f3d6f90e9f405212294d3aa4ee7e95abce8",
+      "url": "https://github.com/Yourtsao/Offical-paper-Wrighting--Chinese--skill/blob/cae219ff1b05f82fba5e0534f71f8275a6361fb2/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Yourtsao/Offical-paper-Wrighting--Chinese--skill",
+    "commit": "cae219ff1b05f82fba5e0534f71f8275a6361fb2",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "rootManifest": {
+    "name": null,
+    "version": null,
+    "dsh": null,
+    "engines": null
+  },
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-10T05:56:44.879Z"
+}

@@ -1,0 +1,76 @@
+{
+  "full_name": "NimuStudio/NimuQDock-dsh",
+  "originalPosition": 25,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 25,
+  "batch": 1,
+  "stargazers_count": 10,
+  "startedAt": "2026-12-10T05:56:34.952Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "39abfa587abf7bdd2f9d84fc86986c6646ccecc7c33fdc4d0552e831d2ccfd32",
+      "url": "https://github.com/NimuStudio/NimuQDock-dsh/blob/21e6bd06af45bd379f21053f044a0419c1a7ce0c/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.en.md",
+      "sha256": "57d8ed3bf23ad8c5af6bd0b0e4c38df24b90dfb0bdd46e20a5abb75e7fd25c1f",
+      "url": "https://github.com/NimuStudio/NimuQDock-dsh/blob/21e6bd06af45bd379f21053f044a0419c1a7ce0c/README.en.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "qq-mode-console",
+      "version": "0.1.0",
+      "path": "plugins/qq-mode-console",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/NimuStudio/NimuQDock-dsh",
+        "commit": "21e6bd06af45bd379f21053f044a0419c1a7ce0c",
+        "path": "plugins/qq-mode-console"
+      },
+      "manifestSha256": "8b880bbe5909d8f8c79b03dbb55bf45587a65b11f20b769ef42689ce9d6d4a33",
+      "manifestUrl": "https://github.com/NimuStudio/NimuQDock-dsh/blob/21e6bd06af45bd379f21053f044a0419c1a7ce0c/plugins/qq-mode-console/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "qq-mode-console",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1793527236,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/NimuStudio/NimuQDock-dsh",
+              "commit": "21e6bd06af45bd379f21053f044a0419c1a7ce0c",
+              "path": "plugins/qq-mode-console"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/NimuStudio/NimuQDock-dsh",
+    "commit": "21e6bd06af45bd379f21053f044a0419c1a7ce0c",
+    "releaseTags": 46,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-10T05:56:37.651Z"
+}

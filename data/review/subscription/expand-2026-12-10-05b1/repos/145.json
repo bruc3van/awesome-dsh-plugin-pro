@@ -1,0 +1,74 @@
+{
+  "full_name": "copypasteltd/dsh-oom-manager",
+  "originalPosition": 145,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 145,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-10T05:57:17.244Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "707c8e1b20f29dfe8dc1cb704dac070c80337a26205f7d751ec34f27166f9cc2",
+      "url": "https://github.com/copypasteltd/dsh-oom-manager/blob/906e53c703e2a6f884e5ce68099f5a4b7fcb3f77/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    },
+    {
+      "path": "README.zh-CN.md",
+      "sha256": "230d9addf54b47256aff558fcb97609af5238cc41781f67bacaad4f76ec750df",
+      "url": "https://github.com/copypasteltd/dsh-oom-manager/blob/906e53c703e2a6f884e5ce68099f5a4b7fcb3f77/README.zh-CN.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-oom-manager",
+      "version": "0.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/copypasteltd/dsh-oom-manager",
+        "commit": "906e53c703e2a6f884e5ce68099f5a4b7fcb3f77"
+      },
+      "manifestSha256": "1eab265cec72f88d0150745cf16c462f7ac93f62342bc88141e049c6dae06de7",
+      "manifestUrl": "https://github.com/copypasteltd/dsh-oom-manager/blob/906e53c703e2a6f884e5ce68099f5a4b7fcb3f77/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-oom-manager",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1796536277,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/copypasteltd/dsh-oom-manager",
+              "commit": "906e53c703e2a6f884e5ce68099f5a4b7fcb3f77"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/copypasteltd/dsh-oom-manager",
+    "commit": "906e53c703e2a6f884e5ce68099f5a4b7fcb3f77",
+    "releaseTags": 4,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-10T05:57:19.190Z"
+}

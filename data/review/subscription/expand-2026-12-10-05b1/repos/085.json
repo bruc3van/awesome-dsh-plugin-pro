@@ -1,0 +1,62 @@
+{
+  "full_name": "Morpho0610/dsh-session-clean",
+  "originalPosition": 85,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 85,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-10T05:56:59.856Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "6cd8884e0749ad8ad071fb02a8a55f64eb561316d4e95b14bcc0b0c088027e6f",
+      "url": "https://github.com/Morpho0610/dsh-session-clean/blob/7cdd78f55bebb01f9da53045d1fe866385acb898/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "https://github.com/Morpho0610/dsh-session-clean",
+          "command": "dsh plugin --profile web add github:Morpho0610/dsh-session-clean",
+          "profile": "web"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@local/dsh-session-clean",
+      "version": "1.2.6",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Morpho0610/dsh-session-clean",
+        "commit": "7cdd78f55bebb01f9da53045d1fe866385acb898"
+      },
+      "manifestSha256": "16e52e487a4adaa3d69a7c9f1d321ae9ff4bd2719b58751f1b79f69e7ad8b030",
+      "manifestUrl": "https://github.com/Morpho0610/dsh-session-clean/blob/7cdd78f55bebb01f9da53045d1fe866385acb898/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "https://github.com/Morpho0610/dsh-session-clean",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Morpho0610/dsh-session-clean",
+    "commit": "7cdd78f55bebb01f9da53045d1fe866385acb898",
+    "releaseTags": 5,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-10T05:57:01.338Z"
+}

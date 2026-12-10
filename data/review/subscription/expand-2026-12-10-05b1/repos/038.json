@@ -1,0 +1,86 @@
+{
+  "full_name": "SUJIElearning/zhaoyu-sensenova-duokey",
+  "originalPosition": 38,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 38,
+  "batch": 1,
+  "stargazers_count": 2,
+  "startedAt": "2026-12-10T05:56:43.201Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "2bff88fc23317b47a9bdc391851c8b5dd1e2d31cca3ec23e18739ad06db0cca7",
+      "url": "https://github.com/SUJIElearning/zhaoyu-sensenova-duokey/blob/9ed02e4d7480d01a29fd24b4cd00c282522a18dc/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "@sujielearning/dsh-sensenova-key-status",
+          "command": "dsh plugin add @sujielearning/dsh-sensenova-key-status",
+          "profile": "default"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@sujielearning/dsh-sensenova-key-status",
+      "version": "1.0.0",
+      "path": "dsh-plugin",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/SUJIElearning/zhaoyu-sensenova-duokey",
+        "commit": "9ed02e4d7480d01a29fd24b4cd00c282522a18dc",
+        "path": "dsh-plugin"
+      },
+      "manifestSha256": "cab73425c9bc02b8b007448af1735194db32212ce89740de799b12c3b765ef20",
+      "manifestUrl": "https://github.com/SUJIElearning/zhaoyu-sensenova-duokey/blob/9ed02e4d7480d01a29fd24b4cd00c282522a18dc/dsh-plugin/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "@sujielearning/dsh-sensenova-key-status",
+        "versions": [
+          {
+            "version": "1.0.0",
+            "publishTimestamp": 1792589036,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/SUJIElearning/zhaoyu-sensenova-duokey",
+              "commit": "9ed02e4d7480d01a29fd24b4cd00c282522a18dc",
+              "path": "dsh-plugin"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "target": "@sujielearning/dsh-sensenova-key-status",
+      "origin": "npm",
+      "status": "source_not_found",
+      "reason": "npm registry 404"
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "@sujielearning/dsh-sensenova-key-status",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/SUJIElearning/zhaoyu-sensenova-duokey",
+    "commit": "9ed02e4d7480d01a29fd24b4cd00c282522a18dc",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-10T05:56:44.647Z"
+}

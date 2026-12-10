@@ -1,0 +1,114 @@
+{
+  "full_name": "fanrj3/dsh-presence",
+  "originalPosition": 157,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 157,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-10T05:57:21.983Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "8d75a73732b69323daa1307fb34299ccdf0deef45b424f1b618c31aa331ac108",
+      "url": "https://github.com/fanrj3/dsh-presence/blob/38cd81c5252b3c40ca44d147179d3a635d3beca6/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "@rjfan/dsh-presence@0.21.2",
+          "command": "dsh plugin add @rjfan/dsh-presence@0.21.2",
+          "profile": "default"
+        }
+      ]
+    },
+    {
+      "path": "README.zh-CN.md",
+      "sha256": "bfd91b67fe5cc08af3492a4021a27fffbd868dd112ab9f8e3d1c4175ea9d812a",
+      "url": "https://github.com/fanrj3/dsh-presence/blob/38cd81c5252b3c40ca44d147179d3a635d3beca6/README.zh-CN.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "@rjfan/dsh-presence@0.21.2",
+          "command": "dsh plugin add @rjfan/dsh-presence@0.21.2",
+          "profile": "default"
+        }
+      ]
+    },
+    {
+      "path": "mcp/README.md",
+      "sha256": "8afb21f6fbab3acd585534e959a77cdc8722480cdc44d8374a986523cd67323c",
+      "url": "https://github.com/fanrj3/dsh-presence/blob/38cd81c5252b3c40ca44d147179d3a635d3beca6/mcp/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@rjfan/dsh-presence",
+      "version": "0.21.2",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/fanrj3/dsh-presence",
+        "commit": "38cd81c5252b3c40ca44d147179d3a635d3beca6"
+      },
+      "manifestSha256": "07359e30bdacaf416b6b044b87c4c947999ad79f928b6e5f942df7cefe7c7937",
+      "manifestUrl": "https://github.com/fanrj3/dsh-presence/blob/38cd81c5252b3c40ca44d147179d3a635d3beca6/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.0.1-rc.1 <0.1.0 || >=0.1.0-rc.1 <0.2.0-0 || >=0.2.1-rc.1 <0.3.0-0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "@rjfan/dsh-presence",
+        "versions": [
+          {
+            "version": "0.21.2",
+            "publishTimestamp": 1793859934,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/fanrj3/dsh-presence",
+              "commit": "38cd81c5252b3c40ca44d147179d3a635d3beca6"
+            },
+            "engines": {
+              "dsh": ">=0.0.1-rc.1 <0.1.0 || >=0.1.0-rc.1 <0.2.0-0 || >=0.2.1-rc.1 <0.3.0-0"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "target": "@rjfan/dsh-presence@0.21.2",
+      "origin": "npm",
+      "name": "@rjfan/dsh-presence",
+      "version": "0.21.2",
+      "code": "invalid_manifest",
+      "status": "invalid_manifest",
+      "reason": "missing or mismatched manifest",
+      "statusCode": "invalid_manifest",
+      "registrySha256": "7897c6f5154184030f6192bb8d25ead98f7c485b4181cd669787cc74975ee16d"
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "@rjfan/dsh-presence@0.21.2",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/fanrj3/dsh-presence",
+    "commit": "38cd81c5252b3c40ca44d147179d3a635d3beca6",
+    "releaseTags": 28,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-10T05:57:24.735Z"
+}

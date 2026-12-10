@@ -1,0 +1,78 @@
+{
+  "full_name": "Dawn-zZ/dsh-proactive-chat",
+  "originalPosition": 56,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 56,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-10T05:56:49.909Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "b7da9565c22ac7f6b4521463b89b1e33a15be11b4d957cd39584414827373a19",
+      "url": "https://github.com/Dawn-zZ/dsh-proactive-chat/blob/979c40e17d4cce353d46ee2b5659d60c4bb6d05b/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "https://github.com/Dawn-zZ/dsh-proactive-chat",
+          "command": "dsh plugin --profile <你的profile> add github:Dawn-zZ/dsh-proactive-chat",
+          "profile": "default"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-proactive-chat",
+      "version": "0.2.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Dawn-zZ/dsh-proactive-chat",
+        "commit": "979c40e17d4cce353d46ee2b5659d60c4bb6d05b"
+      },
+      "manifestSha256": "91a818f048e27a246775d5a5f1755d49a08d242304255d4324a7d6b4115bd47f",
+      "manifestUrl": "https://github.com/Dawn-zZ/dsh-proactive-chat/blob/979c40e17d4cce353d46ee2b5659d60c4bb6d05b/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-proactive-chat",
+        "versions": [
+          {
+            "version": "0.2.0",
+            "publishTimestamp": 1796572696,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Dawn-zZ/dsh-proactive-chat",
+              "commit": "979c40e17d4cce353d46ee2b5659d60c4bb6d05b"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "https://github.com/Dawn-zZ/dsh-proactive-chat",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Dawn-zZ/dsh-proactive-chat",
+    "commit": "979c40e17d4cce353d46ee2b5659d60c4bb6d05b",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-10T05:56:51.474Z"
+}

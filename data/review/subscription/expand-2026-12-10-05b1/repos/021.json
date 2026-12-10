@@ -1,0 +1,195 @@
+{
+  "full_name": "GoldenLoaf24h/browserpaw",
+  "originalPosition": 21,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 21,
+  "batch": 1,
+  "stargazers_count": 44,
+  "startedAt": "2026-12-10T05:56:32.548Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "2b83eefb8d29e123b0275b9336136bb835919489f62aa5e0d492429d9a4c066a",
+      "url": "https://github.com/GoldenLoaf24h/browserpaw/blob/1af3f6792dcb3bc4da149fd26d2801fa19e9fcb8/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.zh-CN.md",
+      "sha256": "62215271f4f88fdcfc245f6e534a61c2b4e0ec71bfbf0b14b1cc8c40350b9d8e",
+      "url": "https://github.com/GoldenLoaf24h/browserpaw/blob/1af3f6792dcb3bc4da149fd26d2801fa19e9fcb8/README.zh-CN.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "plugins/browserpaw-dsh/README.md",
+      "sha256": "11600c1fbe27a969fcfaa68715d2594a38c858003a499e506ececd3395799afa",
+      "url": "https://github.com/GoldenLoaf24h/browserpaw/blob/1af3f6792dcb3bc4da149fd26d2801fa19e9fcb8/plugins/browserpaw-dsh/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "dsh-browserpaw",
+          "command": "dsh plugin --profile web add dsh-browserpaw",
+          "profile": "web"
+        }
+      ]
+    },
+    {
+      "path": "plugins/browserpaw-hermes/README.md",
+      "sha256": "e7c39b3ed6bb90309f2e1273740cb3f7cbdf8e9c25675e732b61ad3ac55415fe",
+      "url": "https://github.com/GoldenLoaf24h/browserpaw/blob/1af3f6792dcb3bc4da149fd26d2801fa19e9fcb8/plugins/browserpaw-hermes/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "plugins/browserpaw-claude/README.md",
+      "sha256": "b2317511ba902056800265eb7f974227ad719a8753d0b4c111728411df979ff1",
+      "url": "https://github.com/GoldenLoaf24h/browserpaw/blob/1af3f6792dcb3bc4da149fd26d2801fa19e9fcb8/plugins/browserpaw-claude/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "plugins/browserpaw/README.md",
+      "sha256": "866ed01ae6748a3bb69c5926e87d07dc9009e7173ef7c15b5937802730a483b8",
+      "url": "https://github.com/GoldenLoaf24h/browserpaw/blob/1af3f6792dcb3bc4da149fd26d2801fa19e9fcb8/plugins/browserpaw/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "docs/releases/README.md",
+      "sha256": "96850c89d2b61458a5cabeda837d65d9d0a323e7945dbca126c495cf18dd3920",
+      "url": "https://github.com/GoldenLoaf24h/browserpaw/blob/1af3f6792dcb3bc4da149fd26d2801fa19e9fcb8/docs/releases/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-browserpaw",
+      "version": "5.2.0",
+      "path": "plugins/browserpaw-dsh",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/GoldenLoaf24h/browserpaw",
+        "commit": "1af3f6792dcb3bc4da149fd26d2801fa19e9fcb8",
+        "path": "plugins/browserpaw-dsh"
+      },
+      "manifestSha256": "c93db9e32a883e087f0b0188ab82a819cdcb76fe55ff0382acb6b8014aef8607",
+      "manifestUrl": "https://github.com/GoldenLoaf24h/browserpaw/blob/1af3f6792dcb3bc4da149fd26d2801fa19e9fcb8/plugins/browserpaw-dsh/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.0-rc.1 <0.3.0-0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-browserpaw",
+        "versions": [
+          {
+            "version": "5.2.0",
+            "publishTimestamp": 1796817572,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/GoldenLoaf24h/browserpaw",
+              "commit": "1af3f6792dcb3bc4da149fd26d2801fa19e9fcb8",
+              "path": "plugins/browserpaw-dsh"
+            },
+            "engines": {
+              "dsh": ">=0.2.0-rc.1 <0.3.0-0"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "target": "dsh-browserpaw",
+      "origin": "npm",
+      "name": "dsh-browserpaw",
+      "status": "eligible_metadata",
+      "plugin": {
+        "name": "dsh-browserpaw",
+        "title": "dsh-browserpaw",
+        "description": "DeepSeek Harness bundle for BrowserPaw: installs the browserpaw CLI and registers the canonical BrowserPaw Agent Skill.",
+        "author": "hangye",
+        "homepage": "https://github.com/GoldenLoaf24h/browserpaw/tree/main/plugins/browserpaw-dsh#readme",
+        "repository": {
+          "url": "https://github.com/GoldenLoaf24h/browserpaw",
+          "directory": "plugins/browserpaw-dsh"
+        },
+        "metadata": {
+          "keywords": [
+            "deepseek-harness",
+            "dsh-plugin",
+            "cordis-plugin",
+            "browserpaw",
+            "cli",
+            "agent-skill",
+            "browser-automation"
+          ]
+        },
+        "icon": "data:image/webp;base64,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",
+        "versions": [
+          {
+            "version": "5.2.0",
+            "publishTimestamp": 1796816829,
+            "source": {
+              "type": "npm"
+            },
+            "engines": {
+              "dsh": ">=0.2.0-rc.1 <0.3.0-0"
+            }
+          }
+        ]
+      },
+      "registrySha256": "10aa4ce241703ae5609e8001e69dabd6c95aa1cf11ecdd77b879bd9cbdde4941",
+      "evidence": [
+        {
+          "name": "dsh-browserpaw",
+          "version": "5.2.0",
+          "tarball": "https://registry.npmjs.org/dsh-browserpaw/-/dsh-browserpaw-5.2.0.tgz",
+          "integrity": "sha512-LzCOXfzc/Gkmx8yuwrvvfdtFxwFtSc71FZqEY5WSDYlzT0YutjT8u8kPl8wQy/+ICB7L8nyzmro/h7AglCadzg=="
+        }
+      ],
+      "diagnostics": [
+        {
+          "name": "dsh-browserpaw",
+          "code": "icon_optimized",
+          "status": "info",
+          "reason": "内嵌位图图标重编码为不超过 72px 的 WebP",
+          "inputSha256": "d6e56d5483b5aecd1b4f314c035d5db09150a63a5fc1612fed1f75214fcfa9df",
+          "outputSha256": "64eb97dd47faebedbfb11682b1f0172fd3fa296a6b2173c22dba41b6d2d85796",
+          "inputBytes": 18987,
+          "outputBytes": 1996
+        }
+      ],
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "dsh-browserpaw",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/GoldenLoaf24h/browserpaw",
+    "commit": "1af3f6792dcb3bc4da149fd26d2801fa19e9fcb8",
+    "releaseTags": 37,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-10T05:56:38.090Z"
+}

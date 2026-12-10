@@ -1,0 +1,50 @@
+{
+  "full_name": "MemTensor/memmy-agent",
+  "originalPosition": 4,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 4,
+  "batch": 1,
+  "stargazers_count": 2383,
+  "startedAt": "2026-12-10T05:56:21.949Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "d247407bc7f4793071a18fd8a1e4f73ee0609ba908c87ed9e6754653c6738f3e",
+      "url": "https://github.com/MemTensor/memmy-agent/blob/fefc56d97a821cecf1a27017c36829ce7b904286/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.zh-CN.md",
+      "sha256": "fa33d5c774d967b4db8f47c7a684a4f0107a9fc3813260c47a8735b2f7df4c08",
+      "url": "https://github.com/MemTensor/memmy-agent/blob/fefc56d97a821cecf1a27017c36829ce7b904286/README.zh-CN.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/MemTensor/memmy-agent",
+    "commit": "fefc56d97a821cecf1a27017c36829ce7b904286",
+    "releaseTags": 31,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "rootManifest": {
+    "name": "memmy-agent",
+    "version": "1.2.9",
+    "dsh": null,
+    "engines": {
+      "node": ">=20"
+    }
+  },
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-10T05:56:29.801Z"
+}

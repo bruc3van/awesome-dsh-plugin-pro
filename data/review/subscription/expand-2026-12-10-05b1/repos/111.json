@@ -1,0 +1,50 @@
+{
+  "full_name": "WitchKlee/dsh-theme-warm-paper",
+  "originalPosition": 111,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 111,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-10T05:57:08.101Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "3917c386871b067d551933930752bc5f8908f26ddf45eeae87b3926a462f21e9",
+      "url": "https://github.com/WitchKlee/dsh-theme-warm-paper/blob/3bccfe9a859ec5041c0ab5a61531073cb03958a0/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-theme-warm-paper",
+      "version": "1.0.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/WitchKlee/dsh-theme-warm-paper",
+        "commit": "3bccfe9a859ec5041c0ab5a61531073cb03958a0"
+      },
+      "manifestSha256": "0bfb069edcfd6b1ee87733263331bfb0914a23252ebb22865f2fe0496f34c2fe",
+      "manifestUrl": "https://github.com/WitchKlee/dsh-theme-warm-paper/blob/3bccfe9a859ec5041c0ab5a61531073cb03958a0/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/WitchKlee/dsh-theme-warm-paper",
+    "commit": "3bccfe9a859ec5041c0ab5a61531073cb03958a0",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-10T05:57:09.626Z"
+}

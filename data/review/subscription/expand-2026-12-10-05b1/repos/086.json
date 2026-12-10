@@ -1,0 +1,62 @@
+{
+  "full_name": "MrXiaoM/dsh-theme-darcula",
+  "originalPosition": 86,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 86,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-10T05:57:00.248Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "69c11013b2127a8e4658584fa52c0c24e2f4d86afa3807797037f39b9fe8f44a",
+      "url": "https://github.com/MrXiaoM/dsh-theme-darcula/blob/b7d6b247c86b293f0f1bc86955be8c2bfe158fe3/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "git+https://github.com/MrXiaoM/dsh-theme-darcula.git",
+          "command": "dsh plugin --profile desktop add 'git+https://github.com/MrXiaoM/dsh-theme-darcula.git'",
+          "profile": "desktop"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-theme-darcula",
+      "version": "0.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/MrXiaoM/dsh-theme-darcula",
+        "commit": "b7d6b247c86b293f0f1bc86955be8c2bfe158fe3"
+      },
+      "manifestSha256": "b816281f9324aa3288ab8a154058f1049d3ba374ae6404b60e4e880723855435",
+      "manifestUrl": "https://github.com/MrXiaoM/dsh-theme-darcula/blob/b7d6b247c86b293f0f1bc86955be8c2bfe158fe3/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "git+https://github.com/MrXiaoM/dsh-theme-darcula.git",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/MrXiaoM/dsh-theme-darcula",
+    "commit": "b7d6b247c86b293f0f1bc86955be8c2bfe158fe3",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-10T05:57:01.815Z"
+}

@@ -1,0 +1,40 @@
+{
+  "full_name": "MarOrZou/qwen-video-skill",
+  "originalPosition": 80,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 80,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-10T05:56:58.128Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "cf3de019287db159f6e9e57fce4fac9a88b88630ad5ca6dd00b1120611ada6b9",
+      "url": "https://github.com/MarOrZou/qwen-video-skill/blob/6577fa9b36901bd5dcd79d5f1266583aa0658d42/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/MarOrZou/qwen-video-skill",
+    "commit": "6577fa9b36901bd5dcd79d5f1266583aa0658d42",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "rootManifest": {
+    "name": "qwen-video-skill",
+    "version": "1.0.0",
+    "dsh": null,
+    "engines": null
+  },
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-10T05:56:59.855Z"
+}
