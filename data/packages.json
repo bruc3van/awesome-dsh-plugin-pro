@@ -34616,15 +34616,6 @@
       "install_mode": "manual",
       "manual_instructions": "npm 名 dsh-shell-command 在 registry 无 repository 声明（归属未证，2026-11-21 核验，latest 0.1.0）。"
     },
-    "clclyzybzjsq/deepseek-harness-yunoseek": {
-      "packages": [],
-      "status": "readme-verified",
-      "verified_date": "2026-11-21",
-      "verified_via": "review",
-      "verified_by": "review",
-      "install_mode": "manual",
-      "manual_instructions": "npm 名 dsh-yunoseek-skin 在 registry 404（2026-11-21 核验）；安装 = 本地构建或 github:<owner> 占位。"
-    },
     "dhicoc/dsh-codex-web-search-mcp": {
       "packages": [
         {
@@ -57833,19 +57824,6 @@
           "install": "https://github.com/uckkk/dsh-data-visualization",
           "source": "github:uckkk/dsh-data-visualization",
           "command": "dsh plugin add github:uckkk/dsh-data-visualization"
-        }
-      ],
-      "status": "readme-verified",
-      "verified_date": "2026-11-21",
-      "verified_via": "README@main"
-    },
-    "xipian1216/dsh-aa-bridge": {
-      "packages": [
-        {
-          "profile": "web",
-          "install": "https://github.com/xipian1216/dsh-aa-bridge",
-          "source": "github:xipian1216/dsh-aa-bridge",
-          "command": "dsh plugin --profile web add github:xipian1216/dsh-aa-bridge"
         }
       ],
       "status": "readme-verified",
@@ -89499,19 +89477,6 @@
       "verified_date": "2026-11-21",
       "verified_via": "README@main"
     },
-    "clclyzybzjsq/dsh-btw": {
-      "packages": [
-        {
-          "profile": "web",
-          "install": "https://github.com/clclyzybzjsq/dsh-btw",
-          "source": "github:clclyzybzjsq/dsh-btw",
-          "command": "dsh plugin --profile web add github:clclyzybzjsq/dsh-btw"
-        }
-      ],
-      "status": "readme-verified",
-      "verified_date": "2026-11-21",
-      "verified_via": "README@master"
-    },
     "ouyangxin12/dsh-status-bar": {
       "packages": [
         {
@@ -106648,19 +106613,6 @@
           "install": "https://github.com/wct-lab/dsh-docchain",
           "source": "github:wct-lab/dsh-docchain",
           "command": "dsh plugin --profile web add github:wct-lab/dsh-docchain"
-        }
-      ],
-      "status": "readme-verified",
-      "verified_date": "2026-11-21",
-      "verified_via": "README@main"
-    },
-    "taulee/dsh-ecnu-quota": {
-      "packages": [
-        {
-          "profile": "desktop",
-          "install": "https://github.com/Taulee/dsh-ecnu-quota",
-          "source": "github:Taulee/dsh-ecnu-quota",
-          "command": "dsh plugin --profile desktop add github:Taulee/dsh-ecnu-quota"
         }
       ],
       "status": "readme-verified",
@@ -126842,19 +126794,6 @@
           "install": "https://github.com/AvenYQ/dsh-clipforge",
           "source": "github:AvenYQ/dsh-clipforge",
           "command": "dsh plugin --profile desktop add github:AvenYQ/dsh-clipforge"
-        }
-      ],
-      "status": "readme-verified",
-      "verified_date": "2026-11-21",
-      "verified_via": "README@main"
-    },
-    "iamwuzhanglin/dsh-session-recycler": {
-      "packages": [
-        {
-          "profile": "web",
-          "install": "https://github.com/iamwuzhanglin/dsh-session-recycler",
-          "source": "github:iamwuzhanglin/dsh-session-recycler",
-          "command": "dsh plugin --profile web add github:iamwuzhanglin/dsh-session-recycler"
         }
       ],
       "status": "readme-verified",
@@ -180010,20 +179949,6 @@
       "verified_via": "review",
       "verified_by": "review"
     },
-    "luorenyu/dsh-deepsearch": {
-      "packages": [
-        {
-          "profile": "desktop",
-          "install": "@renyuluo/dsh-deepsearch",
-          "source": "npm:@renyuluo/dsh-deepsearch",
-          "command": "dsh plugin --profile desktop add @renyuluo/dsh-deepsearch"
-        }
-      ],
-      "status": "readme-verified",
-      "verified_date": "2026-11-21",
-      "verified_via": "review",
-      "verified_by": "review"
-    },
     "khglobal/dsh-nocco": {
       "packages": [
         {
@@ -197868,15 +197793,6 @@
       "verified_via": "review",
       "verified_by": "review"
     },
-    "lau4tin1/dsh-skill-router": {
-      "packages": [],
-      "status": "readme-verified",
-      "verified_date": "2026-11-21",
-      "verified_via": "review",
-      "verified_by": "review",
-      "install_mode": "manual",
-      "manual_instructions": "npm 名 dsh-skill-router 在 registry 无 repository 声明（作者身份未证，corpus sweep 2026-11-21 核验）——按策略不录。"
-    },
     "yixiuzhemu/assistant-manager": {
       "packages": [],
       "status": "readme-verified",
@@ -211509,20 +211425,6 @@
       "verified_by": "review",
       "install_mode": "manual",
       "manual_instructions": "README 安装命令含 shell 语法、非逐字可粘贴形式；转人工安装说明。"
-    },
-    "zhix-wang/dsh-tsinghua-course-sync": {
-      "packages": [
-        {
-          "profile": "desktop",
-          "install": "https://github.com/ZhiX-Wang/dsh-tsinghua-course-sync/releases/download/v0.1.0/dsh-tsinghua-course-sync-0.1.0.tgz",
-          "source": "url:https://github.com/ZhiX-Wang/dsh-tsinghua-course-sync/releases/download/v0.1.0/dsh-tsinghua-course-sync-0.1.0.tgz",
-          "command": "dsh plugin --profile desktop add https://github.com/ZhiX-Wang/dsh-tsinghua-course-sync/releases/download/v0.1.0/dsh-tsinghua-course-sync-0.1.0.tgz"
-        }
-      ],
-      "status": "readme-verified",
-      "verified_date": "2026-11-21",
-      "verified_via": "review",
-      "verified_by": "review"
     },
     "qq1003240666/dsh-qingshi-plugin": {
       "packages": [
@@ -258570,59 +258472,6 @@
       "verified_date": "2026-11-29",
       "verified_via": "README@HEAD"
     },
-    "monta-6969/dsh-compact-panel": {
-      "packages": [
-        {
-          "profile": "web",
-          "install": "https://github.com/monta-6969/dsh-compact-panel",
-          "source": "github:monta-6969/dsh-compact-panel",
-          "command": "dsh plugin add github:monta-6969/dsh-compact-panel"
-        }
-      ],
-      "status": "readme-verified",
-      "verified_date": "2026-11-29",
-      "verified_via": "README@HEAD"
-    },
-    "monta-6969/dsh-composite-preset": {
-      "packages": [
-        {
-          "profile": "desktop",
-          "source": "npm:dsh-composite-preset",
-          "install": "dsh-composite-preset",
-          "command": "dsh plugin --profile desktop add dsh-composite-preset"
-        }
-      ],
-      "status": "readme-verified",
-      "verified_date": "2026-12-02",
-      "verified_via": "README.md + npm package ownership",
-      "verified_by": "review"
-    },
-    "monta-6969/dsh-freecad-draft": {
-      "packages": [
-        {
-          "profile": "web",
-          "install": "dsh-freecad-draft",
-          "source": "npm:dsh-freecad-draft",
-          "command": "dsh plugin add dsh-freecad-draft"
-        }
-      ],
-      "status": "readme-verified",
-      "verified_date": "2026-11-29",
-      "verified_via": "README@HEAD"
-    },
-    "monta-6969/dsh-session-path-export": {
-      "packages": [
-        {
-          "profile": "web",
-          "install": "dsh-session-path-export",
-          "source": "npm:dsh-session-path-export",
-          "command": "dsh plugin add dsh-session-path-export"
-        }
-      ],
-      "status": "readme-verified",
-      "verified_date": "2026-11-29",
-      "verified_via": "README@HEAD"
-    },
     "morning-start/dsh-magpie-creator": {
       "packages": [],
       "status": "readme-verified",
@@ -275422,32 +275271,6 @@
       "verified_date": "2026-12-03",
       "verified_via": "README + npm registry"
     },
-    "xiaomanla2026/dsh-xiaoman-sing": {
-      "packages": [
-        {
-          "profile": "desktop",
-          "install": "https://github.com/xiaomanla2026/dsh-xiaoman-sing",
-          "source": "github:xiaomanla2026/dsh-xiaoman-sing",
-          "command": "dsh plugin --profile desktop add github:xiaomanla2026/dsh-xiaoman-sing"
-        }
-      ],
-      "status": "readme-verified",
-      "verified_date": "2026-12-03",
-      "verified_via": "README@main"
-    },
-    "xiaomanla2026/dsh-xiaoman-sing-qq": {
-      "packages": [
-        {
-          "profile": "desktop",
-          "install": "dsh-xiaoman-sing-qq",
-          "source": "npm:dsh-xiaoman-sing-qq",
-          "command": "dsh plugin --profile desktop add dsh-xiaoman-sing-qq"
-        }
-      ],
-      "status": "readme-verified",
-      "verified_date": "2026-12-03",
-      "verified_via": "README + npm registry"
-    },
     "xiaopalu-max/dsh-local-font-studio": {
       "packages": [
         {
@@ -290283,20 +290106,6 @@
       "verified_date": "2026-12-05",
       "verified_via": "README + Git commit"
     },
-    "monta-6969/dsh-sw-3d-preview": {
-      "packages": [
-        {
-          "profile": "web",
-          "source": "github:monta-6969/dsh-sw-3d-preview",
-          "install": "https://github.com/monta-6969/dsh-sw-3d-preview",
-          "command": "dsh plugin --profile web add github:monta-6969/dsh-sw-3d-preview"
-        }
-      ],
-      "status": "repo-fallback",
-      "verified_date": "2026-12-05",
-      "verified_via": "manifest@e3fcfa094b67",
-      "note": "README 未提供可用的安装命令；按已核验来源写入跟踪式目标，每日重新核验并把线上输出固定到精确版本或 commit。"
-    },
     "monster-30cl/dsh-git-workspace": {
       "packages": [
         {
@@ -295913,6 +295722,42 @@
         "移动会话",
         "移动到工作区"
       ]
+    },
+    "iamwuzhanglin/dsh-session-recycler-cross": {
+      "packages": [
+        {
+          "profile": "web",
+          "install": "https://github.com/iamwuzhanglin/dsh-session-recycler-cross",
+          "source": "github:iamwuzhanglin/dsh-session-recycler-cross",
+          "command": "dsh plugin --profile web add github:iamwuzhanglin/dsh-session-recycler-cross"
+        }
+      ],
+      "status": "readme-verified",
+      "verified_date": "2026-11-21",
+      "verified_via": "README@main"
+    },
+    "luorenyu/dsh-supertools": {
+      "packages": [
+        {
+          "profile": "desktop",
+          "install": "@renyuluo/dsh-deepsearch",
+          "source": "npm:@renyuluo/dsh-deepsearch",
+          "command": "dsh plugin --profile desktop add @renyuluo/dsh-deepsearch"
+        }
+      ],
+      "status": "readme-verified",
+      "verified_date": "2026-11-21",
+      "verified_via": "review",
+      "verified_by": "review"
+    },
+    "ttianyu2/dsh-skill-router": {
+      "packages": [],
+      "status": "readme-verified",
+      "verified_date": "2026-11-21",
+      "verified_via": "review",
+      "verified_by": "review",
+      "install_mode": "manual",
+      "manual_instructions": "npm 名 dsh-skill-router 在 registry 无 repository 声明（作者身份未证，corpus sweep 2026-11-21 核验）——按策略不录。"
     }
   }
 }

@@ -92,7 +92,11 @@ export function applyRenames(
     if (approvedKey !== undefined) moves.push([result.approved, approvedKey, rename.to])
     for (const section of Object.keys(result.curated)) {
       const key = storedKey(result.curated[section], fromLower)
-      if (key !== undefined) moves.push([result.curated[section], key, rename.to])
+      if (key === undefined) continue
+      // selection_metadata is validated as a lowercase-only dict (like packages
+      // entries and leaderboard descriptions); everything else keeps GitHub's case.
+      const dest = section === 'selection_metadata' ? rename.to.toLowerCase() : rename.to
+      moves.push([result.curated[section], key, dest])
     }
     const packagesKey = storedKey(result.packages.entries, fromLower)
     if (packagesKey !== undefined)

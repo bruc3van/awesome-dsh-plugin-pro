@@ -4,9 +4,9 @@ DSH 插件全量目录的「网页与浏览器（N–Z）」分册 / The "Web & 
 
 [← 目录总览 / Catalog index](../CATALOG.md) · [中文首页](../README.md) · [English home](../README_EN.md) · [Star Top 200](../TOP200.md) · [JSON data](../data/repositories.json)
 
-- 本册收录 / Entries in this volume: **505**
+- 本册收录 / Entries in this volume: **509**
 - 快照日期 / Snapshot date: **2026-12-09 UTC**
-- 最近人工复核 / Last review merge: **2026-12-09**
+- 最近人工复核 / Last review merge: **2026-12-10**
 
 | Project | Description | Language | Stars | License | Updated |
 | --- | --- | --- | ---: | --- | --- |
@@ -19,6 +19,7 @@ DSH 插件全量目录的「网页与浏览器（N–Z）」分册 / The "Web & 
 | [wqty123/dsh-browser](https://github.com/wqty123/dsh-browser) | Shared real browser plugin for DeepSeek Harness | TypeScript | 222 | MIT | 2026-12-08 |
 | [Tabbit-Browser/dsh-tabbit](https://github.com/Tabbit-Browser/dsh-tabbit) | Tabbit Browser plugins for Deepseek Harness | TypeScript | 137 | MIT | 2026-12-08 |
 | [youdotcom-oss/agent-skills](https://github.com/youdotcom-oss/agent-skills) | You.com skills and plugins for web search, content extraction, research, finance, and integration discovery, helping AI agents build with up-to-date web context. | TypeScript | 113 | MIT | 2026-12-08 |
+| [regrevia/Oxrail](https://github.com/regrevia/Oxrail) | Strong agent. Short leash | TypeScript | 87 | Apache-2.0 | 2026-12-08 |
 | [whiteguo233/dsh-openbiliclaw](https://github.com/whiteguo233/dsh-openbiliclaw) | OpenBiliClaw 是本地运行的跨平台个性化内容推荐 Agent，持续理解你的兴趣并主动找内容。本仓库是它的 DeepSeek Harness 插件：DSH 界面常驻第四栏（推荐/内容库/对话/画像/设置），注册 22 个 Agent Bridge 工具，让 Agent 也能读推荐、答探测、闭环学习。 | JavaScript | 77 | BSD-3-Clause | 2026-11-28 |
 | [SheepofSheep/dsh-doyourweb](https://github.com/SheepofSheep/dsh-doyourweb) | Reference and control existing Chrome and Edge tabs from DeepSeek Harness (DSH plugin + companion extension) | JavaScript | 67 | MIT | 2026-12-04 |
 | [Nekomeow114/dsh-tieba-dive](https://github.com/Nekomeow114/dsh-tieba-dive) | 百度贴吧的 DSH 插件：自动读帖、生成日报、签到（顺手关注）；回帖可选，带每轮/每日/间隔/去重四道限制。支持人设与日记，可按 DeepSeek 谷时在后台运行。 | JavaScript | 33 | MIT | 2026-12-07 |
@@ -55,6 +56,7 @@ DSH 插件全量目录的「网页与浏览器（N–Z）」分册 / The "Web & 
 | [stallenlu/dsh-freebie-radar](https://github.com/stallenlu/dsh-freebie-radar) | DeepSeek Harness plugin for ZiChuanLan/freebie-radar (资源雷达) — agent tool + sidebar workbench panel | JavaScript | 6 | — | 2026-12-08 |
 | [Vithrive/Deepseek-Harness-for-Chrome](https://github.com/Vithrive/Deepseek-Harness-for-Chrome) | Deepseek Harness for Chrome Extension | JavaScript | 6 | — | 2026-11-25 |
 | [Yurzi/dsh-web-search-enhanced](https://github.com/Yurzi/dsh-web-search-enhanced) | Archived: continued in Yurzi/dsh-tool-web-enhanced (dsh-web-search-enhanced 0.2.0+). Multi-protocol web_search provider for DeepSeek Harness (0.1.x) | TypeScript | 6 | MIT | 2026-10-21 |
+| [zaki-zeyi/dsh-follow](https://github.com/zaki-zeyi/dsh-follow) | 你关注的，才是重要的！一句话设定主题，每日追踪全网动态。微信飞书自动推送，结构化沉淀情报库。 | JavaScript | 6 | — | 2026-12-08 |
 | [zmh2000829/dsh-web-search-multi](https://github.com/zmh2000829/dsh-web-search-multi) | Multi-provider web search for DeepSeek Harness: SearXNG, Brave, Tavily, Gemini, and Wikipedia with per-conversation control. | TypeScript | 6 | MIT | 2026-09-24 |
 | [PyModel/dsh-research-plugins](https://github.com/PyModel/dsh-research-plugins) | Research plugins for DeepSeek Harness: web search and MCP bridges for Tavily, Firecrawl, and Context7. | JavaScript | 5 | MIT | 2026-12-02 |
 | [regrevia/dsh-inner-browser-use](https://github.com/regrevia/dsh-inner-browser-use) | Drive the DeepSeek Harness sidebar browser itself: a visible pointer, real clicks and typing, upload and download, site logins kept across sessions. | JavaScript | 5 | MIT | 2026-12-07 |
@@ -305,6 +307,7 @@ DSH 插件全量目录的「网页与浏览器（N–Z）」分册 / The "Web & 
 | [Ruak/dsh-native-shared-browser](https://github.com/Ruak/dsh-native-shared-browser) | Native right-sidebar shared browser tab for DeepSeek Harness (DSH): the user and the agent operate the same live page. | JavaScript | 0 | MIT | 2026-11-19 |
 | [runfali/dsh-web-custom](https://github.com/runfali/dsh-web-custom) | Pluggable web search + fetch for DSH: take over the native web_search / web_fetch seams with AnySearch or any JSON endpoint, and add standalone CDP / Tavily extract tools — one bundle, one settings card. | JavaScript | 0 | MIT | 2026-11-23 |
 | [runzhi214/gui-eyes](https://github.com/runzhi214/gui-eyes) | 通用 web GUI 采集与验证引擎：持久鉴权会话 + 观测 + 断言，CLI 与 MCP 双通道 | JavaScript | 0 | MIT | 2026-11-27 |
+| [ruyuhuang03-lang/dsh-hotspot-tracker](https://github.com/ruyuhuang03-lang/dsh-hotspot-tracker) | 热点追踪器 · DSH 插件：输入主题 → AI 生成关键词 → 抓取小红书/抖音/B站 → 去重写入飞书多维表格 → 内容级拆解 | JavaScript | 0 | NOASSERTION | 2026-12-08 |
 | [RyanShen3/dsh-toutiao-reader](https://github.com/RyanShen3/dsh-toutiao-reader) | 读网页/头条文章全文的 DSH 插件：webfetch 工具 + toutiao-reader 经验技能 | JavaScript | 0 | MIT | 2026-08-30 |
 | [safroigor/dh_picker](https://github.com/safroigor/dh_picker) | Codex-style visual element picker for the DeepSeek Harness Desktop Browser — comment on page elements and send them to the agent as one request. | JavaScript | 0 | MIT | 2026-10-27 |
 | [SakuraMat0u/dsh-douyin-toolkit](https://github.com/SakuraMat0u/dsh-douyin-toolkit) | Douyin tools for DeepSeek Harness: dy-cli reads with an Edge XHR fallback, QR/SMS login state machine, account fingerprint, guarded comment. | JavaScript | 0 | MIT | 2026-10-20 |
@@ -416,6 +419,7 @@ DSH 插件全量目录的「网页与浏览器（N–Z）」分册 / The "Web & 
 | [Where227-arch/dsh-booth-search](https://github.com/Where227-arch/dsh-booth-search) | DSH plugin: search BOOTH for VRChat avatar assets, with a dedicated BOOTH page beside the conversation | JavaScript | 0 | MIT | 2026-10-26 |
 | [Wildmess/dsh-novel-buddy](https://github.com/Wildmess/dsh-novel-buddy) | 番茄小说陪读吐槽插件：抓正文（自动破解字体反爬）+ 剧情整理 + 毒舌点评，让 DSH 里的鱼陪你追书 | JavaScript | 0 | MIT | 2026-10-27 |
 | [williamjinq/dsh-global-launcher](https://github.com/williamjinq/dsh-global-launcher) | A global hotkey that opens a small prompt bar from anywhere on your Mac and starts a DeepSeek Harness session with what you type. | Swift | 0 | MIT | 2026-11-10 |
+| [windf1y/little-window](https://github.com/windf1y/little-window) | 简单的 DeepSeek Harness 浏览器插件，通过 CDP 连接本地 Chrome，支持页面操作、截图、Cookie 管理和网络请求查看 | JavaScript | 0 | — | 2026-12-08 |
 | [wjh-ux/dsh-mcp-tavily](https://github.com/wjh-ux/dsh-mcp-tavily) | Tavily web search for DeepSeek Harness (dsh): wires the Tavily remote MCP server into the harness as a plugin bundle | JavaScript | 0 | MIT | 2026-10-12 |
 | [wjunhere/dsh-web-providers](https://github.com/wjunhere/dsh-web-providers) | Exa/Tavily/Jina search and Jina/Tavily fetch providers for DeepSeek Harness ctx.web, with fallback chains | JavaScript | 0 | MIT | 2026-10-19 |
 | [wqy-cell/dsh-url-trace](https://github.com/wqy-cell/dsh-url-trace) | DSH 插件：网址足迹 — 自动记录从 DSH 打开过的网址（常用排序/最近/收藏/搜索），数据全在本机 · A DeepSeek Harness plugin: local-only URL history. | JavaScript | 0 | MIT | 2026-09-18 |

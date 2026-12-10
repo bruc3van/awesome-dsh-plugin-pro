@@ -4,9 +4,9 @@ DSH 插件全量目录的「网页与浏览器（A–M）」分册 / The "Web & 
 
 [← 目录总览 / Catalog index](../CATALOG.md) · [中文首页](../README.md) · [English home](../README_EN.md) · [Star Top 200](../TOP200.md) · [JSON data](../data/repositories.json)
 
-- 本册收录 / Entries in this volume: **648**
+- 本册收录 / Entries in this volume: **649**
 - 快照日期 / Snapshot date: **2026-12-09 UTC**
-- 最近人工复核 / Last review merge: **2026-12-09**
+- 最近人工复核 / Last review merge: **2026-12-10**
 
 | Project | Description | Language | Stars | License | Updated |
 | --- | --- | --- | ---: | --- | --- |
@@ -291,6 +291,7 @@ DSH 插件全量目录的「网页与浏览器（A–M）」分册 / The "Web & 
 | [high0/dsh-brave-search](https://github.com/high0/dsh-brave-search) | DeepSeek Harness bundle providing Brave Search API access and a unified brave_search tool | TypeScript | 1 | Apache-2.0 | 2026-08-26 |
 | [howtimeschange/dsh-crawshrimp-browser](https://github.com/howtimeschange/dsh-crawshrimp-browser) | 抓虾浏览器插件｜DeepSeek Harness（DSH）API 优先网页自动化、实时预览、人工接管、上传下载、业务核验与可复用工作流，独立运行无需抓虾后端。 | JavaScript | 1 | MIT | 2026-11-17 |
 | [Hungry-M/dsh-deepseek-import](https://github.com/Hungry-M/dsh-deepseek-import) | DeepSeek web chat -&gt; DSH session migration (Edge extension + importer CLI) | JavaScript | 1 | MIT | 2026-11-15 |
+| [hutiy001/dsh-skill-novel-scraper](https://github.com/hutiy001/dsh-skill-novel-scraper) | DSH 插件：小说抓取器技能。只给书名或目录页 URL 就能联网找源、比选站点、逐章抓取并剥离广告，合并为单个 UTF-8 TXT。 | Python | 1 | MIT | 2026-12-08 |
 | [HXwHSJS/dsh-web-annotation](https://github.com/HXwHSJS/dsh-web-annotation) | Annotate web pages in the DSH right-Sidebar Browser tab: element/region comments with screenshots, merged into your next message. | JavaScript | 1 | MIT | 2026-11-04 |
 | [IKEASven69/AnyFind](https://github.com/IKEASven69/AnyFind) | Windows 全盘即时检索：文件名 / 文档内容 / 六家 AI harness 会话统一索引（击键→结果 &lt;50ms）；文件工作台 + MCP 检索底座。Rust + Tauri。 | JavaScript | 1 | MIT | 2026-12-07 |
 | [imroc/dsh-embedded-browser](https://github.com/imroc/dsh-embedded-browser) | A shared browser inside the DeepSeek Harness host: the AI drives it with browser_panel_* tools, and you watch or take over the same tab in the DSH Web UI — logins, 2FA, QR codes included. | JavaScript | 1 | MIT | 2026-11-09 |
