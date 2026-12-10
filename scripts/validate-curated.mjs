@@ -294,6 +294,27 @@ const headers = githubHeaders();
 // snapshot refresh is indistinguishable from a brand-new repository, so those
 // cases degrade to warnings instead of hard failures. CI keeps the live API
 // (it has a token and the freshest data); local runs can use the snapshot.
+// Canonical-casing invariant: approved.json keys and every curated.json
+// reference the validator tracks (category/description overrides,
+// retained_without_topic, showcase) use GitHub's exact-case owner/repo —
+// the same convention scripts/rename-sync.mjs writes. Keys are always
+// *looked up* case-insensitively, so a wrong-case key never breaks the
+// catalog; but exact-case re-keying and cleanup flows match on the literal
+// string, and a drifting key is what a rename/delete cleanup misses (the
+// 2026-12-10 push-validation failure: two lowercase duplicate keys survived
+// a re-key round and 404'd/redirected in the live check). When the stored
+// snapshot vouches the repository, any casing drift is therefore a hard
+// error carrying the canonical spelling. selection_metadata is exempt — it
+// is validated as a lowercase-only dict by design (like packages.json keys).
+// Exclusion lists are exempt too: they are name pins that must survive the
+// repository's deletion, so they are intentionally not checked at all.
+let snapshotNamesForCasing = null;
+const checkCasing = (fullName, repo, label) => {
+  if (repo.full_name !== fullName) {
+    errors.push(`${fullName}: key casing differs from the canonical "${repo.full_name}" (${label}) — normalize the reference`);
+  }
+};
+
 if (fromSnapshot) {
   let snapshot;
   try {
@@ -305,6 +326,7 @@ if (fromSnapshot) {
   const snapshotNames = new Map(
     snapshot.repositories.map((repo) => [repo.full_name.toLowerCase(), repo]),
   );
+  snapshotNamesForCasing = snapshotNames;
   const label = (fullName) => referenced.get(fullName) ?? 'reference';
   for (const fullName of referenced.keys()) {
     const repo = snapshotNames.get(fullName.toLowerCase());
@@ -314,6 +336,7 @@ if (fromSnapshot) {
       );
       continue;
     }
+    checkCasing(fullName, repo, label(fullName));
     if (!(repo.topics || []).includes('dsh-plugin') && retainedIds.get(fullName.toLowerCase()) !== repo.id) {
       errors.push(`${fullName}: missing the "dsh-plugin" topic in the stored snapshot (${label(fullName)})`);
     }
@@ -335,6 +358,7 @@ if (fromSnapshot) {
   try {
     const snapshot = JSON.parse(await readFile(resolve(root, 'data/repositories.json'), 'utf8'));
     snapshotNames = new Map(snapshot.repositories.map((repo) => [repo.full_name.toLowerCase(), repo]));
+    snapshotNamesForCasing = snapshotNames;
   } catch (error) {
     warnings.push(`data/repositories.json unreadable (${error.message}) — every reference checked against the live API instead`);
   }
@@ -346,6 +370,7 @@ if (fromSnapshot) {
   for (const fullName of snapshotVouched) {
     const repo = snapshotNames.get(fullName.toLowerCase());
     const label = referenced.get(fullName);
+    checkCasing(fullName, repo, label);
     if (!(repo.topics || []).includes('dsh-plugin') && retainedIds.get(fullName.toLowerCase()) !== repo.id) {
       errors.push(`${fullName}: missing the "dsh-plugin" topic in the stored snapshot (${label})`);
     }
@@ -385,8 +410,23 @@ if (fromSnapshot) {
     }
     if (repo.full_name.toLowerCase() !== fullName.toLowerCase()) {
       errors.push(`${fullName}: repository was renamed to "${repo.full_name}" — update the reference`);
+    } else if (repo.full_name !== fullName) {
+      errors.push(`${fullName}: key casing differs from the canonical "${repo.full_name}" (${label}) — normalize the reference`);
     }
   }));
+}
+
+// approved.json keys follow the same canonical-casing convention (the review
+// gate is re-keyed on every rename). Keys absent from the snapshot — retained
+// topic-dropouts, recent deletions — cannot be checked and keep their stored
+// spelling; keys the snapshot vouches must match its exact case.
+if (snapshotNamesForCasing) {
+  for (const fullName of approvedNames) {
+    const repo = snapshotNamesForCasing.get(fullName.toLowerCase());
+    if (repo && repo.full_name !== fullName) {
+      errors.push(`approved.json key "${fullName}" casing differs from the canonical "${repo.full_name}" — normalize the reference`);
+    }
+  }
 }
 
 if (errors.length) {
