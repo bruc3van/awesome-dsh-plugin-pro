@@ -1428,7 +1428,6 @@
     "EZ118/dsh-ppt-composer": "media-vision",
     "Ez4p1xEL/deepseek-instagram": "integrations-sharing",
     "Ezerruier/dsh-matlab-feedback": "media-vision",
-    "f25h-233/dsh-cli-switch": "developer-tools",
     "f4ah6o/dsh-SIWC": "developer-tools",
     "FABAGV/dsh-prompt-adapt": "knowledge-research",
     "Fadegentle/dsh-session-booth": "ui-experience",
@@ -6621,7 +6620,6 @@
     "CC19990113/dsh-plugin-agentflow": "multi-agents",
     "Plonkloving/dsh-browser": "web-browser",
     "youxin484/qq-bridge-addons": "integrations-sharing",
-    "tayunchuan/dsh-session-delete": "agents-workflows",
     "shorekeeper-blackshore/dsh-think-command": "agents-workflows",
     "Afgkwyp/dsh-session-recycle-bin": "agents-workflows",
     "zirscard/dsh-context-extract": "utilities",
@@ -7041,7 +7039,6 @@
     "imaused/dsh-memory-archiver": "knowledge-research",
     "CassiaTw1g/dsh-new-session": "agents-workflows",
     "Zyu-23/dsh-memory-nebula": "knowledge-research",
-    "Kinfxhk/dsh-perplexity-api-fix-plugin": "developer-tools",
     "starriv/dsh-session-dashboard": "ui-experience",
     "Li-Jiaquan/dsh-web-annotator": "web-browser",
     "mm24trg2gy-star/dsh-proxy-embedded": "developer-tools",
@@ -10125,7 +10122,6 @@
     "btspoony/dsh-supervision": "integrations-sharing",
     "btspoony/mstar-harness": "multi-agents",
     "BTYG123/dsh-memory-ladder": "agents-workflows",
-    "bubble-xd/dsh-connect-qoder": "developer-tools",
     "buchylx/create-dsh-content-plugin": "ecosystem-resources",
     "bufan528/dsh-qqbot-merge": "integrations-sharing",
     "BuffMcBigHuge/dsh-brave-search": "web-browser",
@@ -10707,7 +10703,6 @@
     "EricStoneChina/better-auto-review": "agents-workflows",
     "EricWang1358/dsh-connect-dumate": "developer-tools",
     "EricWang1358/dsh-web-studyhub": "knowledge-research",
-    "ERroooooR/dsh-running-sessions": "ui-experience",
     "Esper967/dsh-music-insight": "media-vision",
     "esyion/dsh-plugin-react": "ecosystem-resources",
     "Eternalloveone/dsh-palm": "integrations-sharing",
@@ -10791,7 +10786,6 @@
     "feichai0017/dsh-fish-ui": "ui-experience",
     "feiniao1933/dsh-minigames": "utilities",
     "Felix-fyz/dsh-session-import-native": "agents-workflows",
-    "FelixJiashengFu/dsh-academic-switch": "agents-workflows",
     "FelixJiashengFu/dsh-pdf-atelier": "media-vision",
     "felixpu/dsh-archive-session-manager": "agents-workflows",
     "felixpu/dsh-settings-params": "developer-tools",
@@ -10826,7 +10820,6 @@
     "FlameTinary/dsh-phone-remote": "integrations-sharing",
     "flashsoft/dsh-magpie-skillsmap": "agents-workflows",
     "flashvayne/dsh-live-captions": "media-vision",
-    "FleetingEcho/dsh-powerdesk": "developer-tools",
     "Fleey/deepseek-harness-acp": "developer-tools",
     "Flonger/dsh-multi-clear": "agents-workflows",
     "flowerzero2005/dsh-go-wuwiii-link": "integrations-sharing",
@@ -14422,7 +14415,6 @@
     "yxccai/dsh-desktop": "ui-experience",
     "yxie2/dsh-petrinet": "agents-workflows",
     "yxl170/dsh-ssh-otp": "developer-tools",
-    "yxxbc/dsh-balance-plugin": "ui-experience",
     "yybai25/dsh-ssh-desktop": "ecosystem-resources",
     "yyh-001/dsh-supermarket": "ecosystem-resources",
     "Yyhy110421/dsh-durable-wait": "agents-workflows",
@@ -15171,7 +15163,6 @@
     "CuberSome/dsh-auto-archive-echo": "agents-workflows",
     "DNZJSJ/dsh-odestudyplug": "utilities",
     "Daphne999/dsh-error-firstaid": "developer-tools",
-    "David131131/better-dsh": "agents-workflows",
     "DreamPerday/dsh-team-toolkit": "agents-workflows",
     "Elec11/dsh-trello": "integrations-sharing",
     "EmotionG/dsh-prompt-optimizer": "agents-workflows",
@@ -15281,7 +15272,6 @@
     "saulgoodman174/dsh-conversation-branch": "agents-workflows",
     "siyu0209/dsh-office-forge": "utilities",
     "weijiafu14/dsh-agy-native": "developer-tools",
-    "yaojie-dev/netswitch": "utilities",
     "yaorenliang/dsh-session-card": "ui-experience",
     "zlun-yan/dsh-python-manager": "developer-tools",
     "Ar7Wei/dsh-calendartask": "utilities",
@@ -19006,7 +18996,6 @@
     "zyw294/cloud189-mcp": "integrations-sharing",
     "dingchenhui0618-arch/dsh-plugin-daily": "ecosystem-resources",
     "RegeneratusLabs/minicpm-cook": "developer-tools",
-    "shinji00222/dsh-persona-twin-bot": "knowledge-research",
     "houyanchao/dsh-chat-exporter": "utilities",
     "unifilitence/dsh-light-guard": "utilities",
     "xingwang0/chemometrics-agent-skill": "knowledge-research",
@@ -19477,7 +19466,6 @@
     "ramwin/dsh-skill-repo-update": "developer-tools",
     "renraeldab/dsh-perception": "agents-workflows",
     "rose-1-4/dsh-prompt-engineering": "agents-workflows",
-    "sakurazaka/anima-fovenda": "knowledge-research",
     "seaflynowing/dsh-skin-zhengwu": "ui-experience",
     "seventeen-su/oh-my-bigbluefish": "knowledge-research",
     "shanhai0523/dsh-tutor-mode": "knowledge-research",
@@ -19592,7 +19580,6 @@
     "belowthetree/dsh-note": "ui-experience",
     "buanding32-cmyk/dsh-shared-memory-panel": "multi-agents",
     "clarkgyg/dsh-init": "developer-tools",
-    "cotton1candy/dsh-cua-desktop": "agents-workflows",
     "crocketc/dsh-capability-manager": "agents-workflows",
     "d-mails/dsh-chat-export": "utilities",
     "d1019296026/dsh-balance-hub": "ui-experience",
@@ -19759,7 +19746,6 @@
     "Uniterra-Solutions/tidy-up-your-thoughts": "agents-workflows",
     "w-tong2004/dsh-research-wiki": "knowledge-research",
     "zhiyecao20070301-netizen/dsh-model-health": "ui-experience",
-    "1122438/We-Plugin": "agents-workflows",
     "a470418409-svg/dsh-session-doctor": "agents-workflows",
     "Alail691/dsh-better-workplace": "agents-workflows",
     "americano-h/dsh-codex-standby": "multi-agents",
@@ -20343,7 +20329,6 @@
     "nydsg/dsh-supervise-loop": "multi-agents",
     "oWo1025/dsh-wechat-tool": "utilities",
     "observer130/dsh-multihost": "integrations-sharing",
-    "one241/dsh-team-default-on": "multi-agents",
     "pangh0928/dsh-turn-price": "ui-experience",
     "pizza2024/dsh-browser-bridge": "web-browser",
     "pmmxd/dsh-session-create": "agents-workflows",
@@ -21902,7 +21887,6 @@
     "yhjes2019/dsh-pulsewright": "knowledge-research",
     "yotto-intel/modou_dsh_plugin": "integrations-sharing",
     "yuan-xin-9997/dsh-ai-suggestion": "ui-experience",
-    "yumingxuan675-droid/dsh-skill-link-sentinel": "developer-tools",
     "yxl826/dsh-tokenrs": "developer-tools",
     "zhaojianqing93/dsh-tools-dir": "developer-tools",
     "zhaov2012/dsh-minimax-connect": "developer-tools",
@@ -21937,7 +21921,6 @@
     "AronRolstonAlex/dsh-iamtheboss": "multi-agents",
     "cell-xy/dsh-milvus-cn-improve": "knowledge-research",
     "DDNdles/dsh-usage": "ui-experience",
-    "ddwcnm7891-collab/plugscan": "ecosystem-resources",
     "hutiy001/dsh-skill-novel-scraper": "web-browser",
     "jietouxiu5/dsh-linkage-guard": "agents-workflows",
     "KarIMarx/dsh_injector": "agents-workflows",
@@ -21983,7 +21966,6 @@
     "cc4846/dsh-gerrit-review": "developer-tools",
     "CHEM-Dylan/agent-chemdraw": "media-vision",
     "chixiaoming-123/dsh-plugin-finder": "ecosystem-resources",
-    "chnanxu/dsh-theme-ink-light": "ui-experience",
     "CN751/dsh-dafeiyu-pet": "ui-experience",
     "CN751/dsh-dafeiyu-voice": "media-vision",
     "crychic-Mortis/dsh-session-delete": "agents-workflows",
@@ -22010,7 +21992,6 @@
     "Kelsonz/dsh-assets-view": "ui-experience",
     "KeyboardPrince/dsh-memora": "knowledge-research",
     "KimberMIN/dsh-chat-actions": "ui-experience",
-    "klebreis-fisher-martin/ds-supermemory": "knowledge-research",
     "laoyingfuhuole/dsh-antigravity-bridge": "integrations-sharing",
     "laraveladmin-cn/dsh-files-workbench": "ui-experience",
     "lastkimi/dsh-janus": "agents-workflows",
@@ -22064,8 +22045,6 @@
     "shiliman/dsh-steam-sentry": "utilities",
     "showcodehk/dsh-acp-broker": "multi-agents",
     "Simon404Error/dsh-sidebar-pins": "ui-experience",
-    "slatiest/dsh-p5-bots": "multi-agents",
-    "slatiest/dsh-p5-theme": "ui-experience",
     "songyang2026-yf/dshm-frpmini": "integrations-sharing",
     "Suliveon/dsh-stock-watchlist": "utilities",
     "tendo518/DSH-Scholia": "knowledge-research",
@@ -22076,7 +22055,6 @@
     "tHu0620/select-explain": "utilities",
     "tingfeng007/deepseek-creator-studio": "media-vision",
     "Vist233/dsh-auto-review-redact": "developer-tools",
-    "vitcourse/dsh-qoder-theme": "ui-experience",
     "wanzimaokylin/dsh-sidebar-cost": "ui-experience",
     "WhatCannotBeSaid/dsh-blog-desk": "utilities",
     "wincharm001/english-notes-wall": "knowledge-research",
@@ -22093,7 +22071,271 @@
     "YuYia222/dsh-bili-music": "media-vision",
     "zhaoguoqin/dsh-desktop-notifications": "ui-experience",
     "zhounan36/dsh-microsoft-project": "utilities",
-    "ZXJC-niusile/PaperLoom": "knowledge-research"
+    "ZXJC-niusile/PaperLoom": "knowledge-research",
+    "1122438/We-Plugin0": "agents-workflows",
+    "chnanxu/dsh-theme-siji": "ui-experience",
+    "klebreis-fisher-martin/ds-portal-memory": "knowledge-research",
+    "sakurazaka/dsh-anima-fovenda": "knowledge-research",
+    "shinji00222/collective-intelligence": "knowledge-research",
+    "Elon241/dsh-team-default-on": "multi-agents",
+    "amazon-yu/dsh-skill-link-sentinel": "developer-tools",
+    "czlovelyq/plugscan": "ecosystem-resources",
+    "RadahnsHorse/dsh-p5-bots": "multi-agents",
+    "RadahnsHorse/dsh-p5-theme": "ui-experience",
+    "1122438/We-Plugin1": "ui-experience",
+    "123lbx/dsh-plugin-clarify-first": "agents-workflows",
+    "16bh/dsh-bluetooth-battery": "ui-experience",
+    "16bh/dsh-ginkgo-theme": "ui-experience",
+    "16bh/dsh-netease-lyrics": "ui-experience",
+    "508729728qq/deskmate-bridge": "integrations-sharing",
+    "709814397-web/dsh-inline-ask": "ui-experience",
+    "A-0lie9-Z/dsh-skill-hub": "ui-experience",
+    "ALexoyXD/dsh-free-time": "agents-workflows",
+    "Aletech-Solutions/dsh-generative": "media-vision",
+    "Allisam-c/dsh-connect-qoder-continued": "developer-tools",
+    "Anarrogantcat/dsh-identity-v2": "agents-workflows",
+    "Andyzqy/dsh-editor-opener": "developer-tools",
+    "Archmonger/dsh-user-input-markdown": "ui-experience",
+    "BoredTape/dsh-computer-use-linux-x11": "agents-workflows",
+    "Calvin1-tech/dsh-thinking-map": "ui-experience",
+    "Criss-777/dsh-deepseek-cost-monitor": "ui-experience",
+    "Criss-777/dsh-send-key": "ui-experience",
+    "CuillaUI/dsh-download-progress": "ui-experience",
+    "CyberHunter775/dsh-auto-split": "multi-agents",
+    "CyberHunter775/dsh-prompt-manager": "developer-tools",
+    "DRAG0NM/Bridge-DSH": "integrations-sharing",
+    "DRAG0NM/Matlab-DSH": "integrations-sharing",
+    "DRAG0NM/Protean-DSH": "developer-tools",
+    "Eazed-Yu/dsh-maa-helper": "integrations-sharing",
+    "Elysia-JJ/dsh-live-status": "ui-experience",
+    "Elysia-laoda/dsh-dialogue-search": "ui-experience",
+    "EthanWang-FYI/dsh-opencode-go-model-updater": "developer-tools",
+    "Ethereal-Space-one/produce-interactive-deck": "media-vision",
+    "FF-KTA-RW/dsh-session-rewind": "utilities",
+    "FTS-X/DSH-user-directive": "developer-tools",
+    "FXXR205/dsh-page-refresh": "ui-experience",
+    "GZ-AI-Native-Dev/dsh-commerce-plugin": "media-vision",
+    "GitHubZGJ/dsh-chinese-document-style": "knowledge-research",
+    "GoshawkGGGG/dsh-fork": "ui-experience",
+    "HelloQingTao/dsh-image-lightbox-plus": "ui-experience",
+    "HelloQingTao/dsh-power-menu": "ui-experience",
+    "JAKE-art-111/egress-ghost": "utilities",
+    "JIRBOY/dsh-work-supervisor": "agents-workflows",
+    "JamesH-04/real-working-memory": "agents-workflows",
+    "JasonSong0215/dsh-advisor-mode": "multi-agents",
+    "KXL946/dsh-multi-model-council": "multi-agents",
+    "KinneeeyQAQ/dsh-plugins": "ecosystem-resources",
+    "Lean-Duong/dsh-mode-model-link": "developer-tools",
+    "Lee2277-t/dsh-ocr-light": "media-vision",
+    "Lee2277-t/dsh-subagent-bridge": "integrations-sharing",
+    "Lee2277-t/dsh-tool-gate": "utilities",
+    "Lexllo312/dsh-just-relax": "ui-experience",
+    "Lexllo312/dsh-memory-rag": "knowledge-research",
+    "LittleAlety/dsh-chatgpt-codex": "developer-tools",
+    "Lochad2006/dsh-plugin-fenggu": "utilities",
+    "Lore-Hex/dsh-trustedrouter": "developer-tools",
+    "MaCos217/dsh-timing": "media-vision",
+    "MaRi23333/dsh-gpt-kit": "developer-tools",
+    "MarecGents/dsh-tool-ocr": "media-vision",
+    "Meltllsy/dsh-session-attention": "ui-experience",
+    "Meltllsy/dsh-todo-reminder": "utilities",
+    "MorseWayne/dsh-octopus": "multi-agents",
+    "Naokoisme/dsh-session-sweep": "utilities",
+    "Naruto-q/homo-lumo-orbital": "knowledge-research",
+    "NoNameLeGo/dsh-stock-pet": "ui-experience",
+    "Paradise0721/dsh98-bridge": "integrations-sharing",
+    "Rad-Weed/dsh-cua-driver": "agents-workflows",
+    "Re02VClife/PCBpaint": "media-vision",
+    "SangonomiyaSomi/dsh-show-hidden-session": "ui-experience",
+    "Sauomore/dsh-codemind": "developer-tools",
+    "Shirakawa-ori/dsh-load-rings": "ui-experience",
+    "Shuifa0422/dsh-prompt-optimizer": "utilities",
+    "Simon404Error/dsh-workspace-row-accent": "ui-experience",
+    "Stoveqin/dsh-edit-send": "ui-experience",
+    "StriveCode/dsh-xiaobai": "utilities",
+    "SupinePandora43/dsh-plugins": "ecosystem-resources",
+    "TenviLi/dsh-skills-over-mcp": "integrations-sharing",
+    "ToMyAF/dsh-plan-workbench": "developer-tools",
+    "TrezzyCode/ai_prompt_better": "agents-workflows",
+    "Usenameisvery/dsh-permanent-session-delete": "agents-workflows",
+    "W5U7/dsh-pet-eye": "media-vision",
+    "WeiQiLuo-DS/chemsmith": "media-vision",
+    "WeiQiLuo-DS/dsh-luban": "multi-agents",
+    "Woshidawenxi/PageBigBang-Skill": "utilities",
+    "WuWorks/zhizhi-search-skill": "agents-workflows",
+    "Wuzke05/dsh-workspace-organizer": "utilities",
+    "Xeonice/dsh-plugin-agent-gateway": "developer-tools",
+    "XiaoCXXX/dsh-antigravity": "multi-agents",
+    "Xiaokang-one/dsh-flow-skin": "ui-experience",
+    "XinXin3140/dsh-session-purge": "agents-workflows",
+    "Xingcheng-wang/dsh-showplugin": "developer-tools",
+    "XinwangTao/dsh-git-tree": "ui-experience",
+    "XinwangTao/dsh-plugin-media-downloader": "media-vision",
+    "YUANHONGSHENG/dsh-settle-ledger": "utilities",
+    "Yixuan519Lu/social-whale": "ui-experience",
+    "ZTKZYCZ/dsh-fat-fish-hud": "ui-experience",
+    "Zhishulo/dsh-comfyui-art": "media-vision",
+    "Zmang-Tech/dsh-mcp-store": "ecosystem-resources",
+    "Zmang-Tech/dsh-reverse-engine": "developer-tools",
+    "a8848a1/dsh-affinity": "integrations-sharing",
+    "a903067276-rgb/dsh-auto-archive": "agents-workflows",
+    "ak471220/dsh-snowbreak-vow": "ui-experience",
+    "akira5646/dsh-teahouse": "multi-agents",
+    "akisukaro/dsh-turn-error-retry": "ui-experience",
+    "albedo-1/dsh-auto-plan-mode": "agents-workflows",
+    "alei37/dsh-english-coach": "knowledge-research",
+    "alei37/dsh-lectero": "knowledge-research",
+    "anrongjie/dsh-flutter-plugin": "developer-tools",
+    "aporb/dsh-hermes-acp": "integrations-sharing",
+    "atomic-kernel/dsh-imi": "integrations-sharing",
+    "aturzone/dsh-harness-tuning": "developer-tools",
+    "b1ghawk119/dsh-go-responses-plus": "developer-tools",
+    "baihui3311/dsh-clamp": "utilities",
+    "baihui3311/dsh-tooling": "utilities",
+    "cancan315/dsh-plugin-coord": "multi-agents",
+    "catoxide/dsh-worktree-board": "developer-tools",
+    "chenxubin2016/dsh-ffmpeg-skill": "media-vision",
+    "chenzerozero/openalex4dsh": "knowledge-research",
+    "cjb1234567/dsh-desktop-remote": "integrations-sharing",
+    "codieh/dsh-screen": "knowledge-research",
+    "colin4k/dsh-gowa-whatsapp-mcp": "integrations-sharing",
+    "colin4k/dsh-workboard": "ui-experience",
+    "constare/dsh-model-deck": "ui-experience",
+    "d86e/dsh-hive-panel": "multi-agents",
+    "d86e/dsh-hive-runner": "multi-agents",
+    "dantetest/dsh-plugin-sanitized-data": "utilities",
+    "dmscode/dsh-dynamic-pins": "ui-experience",
+    "dodokeke/dsh-voice-studio": "media-vision",
+    "dshlead3518/dsh-yg-workbench-puls": "agents-workflows",
+    "duduk233/mindmap-prompt": "ui-experience",
+    "dushaobindoudou/dsh-fireworks": "developer-tools",
+    "duskbreakmist/dsh-harness-bridge": "agents-workflows",
+    "fangfang19/dsh-plugin-weisheng-scrm": "integrations-sharing",
+    "feelingkeep997/dsh-esp-idf": "developer-tools",
+    "feifandiv/dsh-queue-status": "ui-experience",
+    "forwardzz/dsh-clear-command": "agents-workflows",
+    "gosutry/dsh-message-amend": "agents-workflows",
+    "h897105167/deepseek-plastic-memories": "knowledge-research",
+    "haigeek/dsh-mcp-ui": "developer-tools",
+    "hailaz-superagent/dsh-weixin": "integrations-sharing",
+    "handsome1025/dsh-prompt-boost": "ui-experience",
+    "hanjc24/dsh-thu-learn": "integrations-sharing",
+    "higreter/dsh-weekly-goal": "knowledge-research",
+    "hiqishen/dsh-plugins": "web-browser",
+    "huanlis/dsh-glm-plugin": "ui-experience",
+    "huihui0927/dsh-offwork-countdown": "ui-experience",
+    "jett1011586853/dsh-qinghua-console": "developer-tools",
+    "joythatway/dsh-offpeak-send": "agents-workflows",
+    "kaipuyun/dsh-ucap-kb": "knowledge-research",
+    "laishiliuli/dsh-subagent-deck": "multi-agents",
+    "lanshan114514/dsh-model-agents-md": "agents-workflows",
+    "libertywing/endless-math-physics": "knowledge-research",
+    "libertywing/endless-memory": "knowledge-research",
+    "linus-code/dsh-prompt-auto-enhancer": "ui-experience",
+    "lpc0387/dsh-peer": "integrations-sharing",
+    "lusihan11/dsh-mcp-dock": "ecosystem-resources",
+    "maratizna/dsh-expenses": "ui-experience",
+    "maxadrom/dsh-plugin-gigaam-stt": "media-vision",
+    "mingyuezai0/dsh-noname": "utilities",
+    "mohammadatiq472-source/dsh-tripo-connector": "media-vision",
+    "mouzuan4/local-compact": "utilities",
+    "mrtransition/dsh-poteto-kit": "ui-experience",
+    "mujiannan/dsh-one-more-line": "developer-tools",
+    "muou000/dsh-ssh": "developer-tools",
+    "muou000/dsh-workspace-chooser": "developer-tools",
+    "muou000/dsh-wsl": "developer-tools",
+    "mutoharohfiqhiabcd-source/dsh-lead-panel": "ui-experience",
+    "mutoharohfiqhiabcd-source/dsh-updater": "ecosystem-resources",
+    "mutucun/dsh-ComputerUse-ArchLinux": "agents-workflows",
+    "natgurlain/dsh-approvals-relay": "ui-experience",
+    "natgurlain/dsh-dev-ports": "developer-tools",
+    "natgurlain/dsh-queue-keeper": "utilities",
+    "nazharmooduto37-hue/dsh-kezhou": "ui-experience",
+    "ningbnii/dsh-archived-session-manager": "utilities",
+    "o12354654/model-list-youhua": "ui-experience",
+    "ooo0L0ooo/dsh-session-delete": "utilities",
+    "oscarzhangkai2023/dsh-side-chat": "ui-experience",
+    "ouch007/dsh-chatgpt-look": "ui-experience",
+    "pillumina/dsh-skill-atlas": "ui-experience",
+    "pouyaSamie/Qdrant-Team-Memory": "knowledge-research",
+    "qcy-good/dsh-visible-output": "utilities",
+    "qianziananfeng-lab/dsh-skill-lister": "ui-experience",
+    "qiaoxingchong/dsh-skills-panel": "ecosystem-resources",
+    "qingweimahuadong/dsh-session-bettertoolbar": "ui-experience",
+    "qmlCoder/dsh-BranchView": "ui-experience",
+    "qmlCoder/dsh-exportimg": "utilities",
+    "qmlCoder/dsh-exportpdf": "utilities",
+    "qmlCoder/dsh-setarea": "utilities",
+    "qmlCoder/dsh-setfold": "utilities",
+    "qmlCoder/dsh-subg16": "developer-tools",
+    "rezing65/dsh-tempo": "agents-workflows",
+    "shi377/dsh-rightbar-notes": "ui-experience",
+    "shuo-huge/dsh-openui": "ui-experience",
+    "simonartt/dsh-peerlink": "integrations-sharing",
+    "sjfld/huangsilang-armor": "agents-workflows",
+    "songyz-623/dsh-understand": "utilities",
+    "staryjie/dsh-ssh": "developer-tools",
+    "stgmt/tokenplan-dsh": "developer-tools",
+    "strongterman-hub/dsh-without-waiting-for-compaction": "agents-workflows",
+    "susay20010717-hub/dsh-fail-fix-pair": "agents-workflows",
+    "susu-the-heroine/shitai": "knowledge-research",
+    "suxoli/dsh-mac-power": "utilities",
+    "sxie19300-create/dsh-model-quality-guard": "developer-tools",
+    "tazhiyunchuan/dsh-archived-cleaner": "ui-experience",
+    "theWoodlc/dsh-xmind-viewer": "knowledge-research",
+    "thefirmStone/dsh-plugin-basalt": "developer-tools",
+    "throuth/dsh-plugins": "agents-workflows",
+    "tianshiemo7/dsh-boot-splash": "ui-experience",
+    "tooeast/dsh-native-snip": "ui-experience",
+    "vansonffff/dsh-runtime-bridge": "developer-tools",
+    "vansonffff/dsh-workplace-pro": "multi-agents",
+    "vibeinging/dsh-neigong": "ecosystem-resources",
+    "vitcourse/dsh-retro-skeuomorphic": "ui-experience",
+    "vnimy/dsh-project-actions": "developer-tools",
+    "wangyimin758-ship-it/dsh-session-output-files": "ui-experience",
+    "wanzaixiaoxin/dsh-art-resource-search": "media-vision",
+    "whalestar-doc/dsh-selfheal": "ecosystem-resources",
+    "willcdt3399/auto-later": "agents-workflows",
+    "wkea/dsh-pwsh-agent": "developer-tools",
+    "works-on-my-laptop/dsh-openers": "utilities",
+    "wquguru/dsh-interview-coach": "utilities",
+    "wzvx/dsh-market-dog": "ecosystem-resources",
+    "xhj-cloud/deepseek-code-panel": "ui-experience",
+    "xhj-cloud/dsh-ssh-hub": "developer-tools",
+    "xiangzi111111/dsh-config-backup": "utilities",
+    "xiangzi111111/dsh-repo-promo": "utilities",
+    "xiaoxin3309/dsh-backup-rescue": "utilities",
+    "xiaoxin3309/dsh-mini": "ui-experience",
+    "xiaoxin3309/dsh-phone-control": "integrations-sharing",
+    "xmyun273-a11y/dsh-relay": "integrations-sharing",
+    "xue-pro/dsh-doc-delete": "ui-experience",
+    "yancanny/dsh-plugin-melete": "knowledge-research",
+    "yfwu2020/dsh-deepseek-web": "web-browser",
+    "yfwu2020/dsh-gpt-web": "web-browser",
+    "yifengjiu/dsh-task": "agents-workflows",
+    "yinguobing/dsh-video-gen": "media-vision",
+    "ymtao0908-lgtm/dsh-codearts-board": "ui-experience",
+    "yuuuuu778/dsh-reader-disguise": "ui-experience",
+    "ywx1510763412/dsh-fish-distance": "ui-experience",
+    "z1339542575/dsh-mobile-remote-control": "integrations-sharing",
+    "z3377097916-web/agentrewind": "developer-tools",
+    "z3377097916-web/diffbite": "developer-tools",
+    "z3377097916-web/dotrules": "developer-tools",
+    "z3377097916-web/relaymux": "multi-agents",
+    "z3377097916-web/toolslim": "developer-tools",
+    "zhiruiai/dsh-livo-mind-mem-plugin": "knowledge-research",
+    "zhiyuanvision-lang/ArchLens": "developer-tools",
+    "zhiyuanvision-lang/PactPulse": "developer-tools",
+    "zhiyuanvision-lang/SchemaDock": "developer-tools",
+    "zhiyuanvision-lang/SheetForge": "developer-tools",
+    "zhouinfo/dsh-linux-top": "utilities",
+    "zhufei1000/dsh-usage-switch": "ui-experience",
+    "zhuoxiaoshuai/dsh-code-search": "developer-tools",
+    "zhuoxiaoshuai/dsh-plugin-template": "ecosystem-resources",
+    "zjbb2000/dsh-bilibili-live": "media-vision",
+    "zjlgy610/dsh-memory-plugins": "knowledge-research",
+    "zswx-1/decision-playground": "developer-tools",
+    "zuosus/dsh-pocket-kit": "utilities"
   },
   "description_overrides": {
     "43456-awa/dsh-notepad": "钉在 DeepSeek Harness Web GUI 的常驻记事本插件，可拖动、可固定。",
@@ -23254,7 +23496,12 @@
     "gujiayang890218-ctrl/dsh-findskills": "是可安装的 DSH 插件，但属于『查找技能的聚合检索客户端』：面板聚合 ClawHub 镜像与 GitHub 的技能搜索并提供一键安装，即技能市场/检索聚合形态，the market cannot include another market，故留目录不上榜不进市场。",
     "lingda-ai/dsh-desktop": "不是 DSH 插件：是 DSH 运行时的跨平台桌面壳/桌面客户端（Electron 启动并管理 Harness 进程、自带插件中心），按维护约定桌面客户端留目录不上榜不进市场",
     "megakruch-lab/dsh-plugin-agentsocial": "技能聚合检索与分发客户端：AgentSocial 是跨 agent 的可复用技能网络（search/fetch/catalog/发布），本插件即其检索与分发入口，市场不能内嵌另一个技能市场（the market cannot include another market）",
-    "serein772/dsh-ccode": "免费模型引流档：核心卖点是 CCode 免费套餐（freeOnly 默认 true），以伪装官方客户端 UA/头的方式消耗免费额度，README 与源码均自认属绕过条款的接入。与 curated.json 既有先例（伪装官方桌面客户端签名消耗账号免费额度判 le+me）同档：保留目录可见，Star 榜与市场均不进。"
+    "serein772/dsh-ccode": "免费模型引流档：核心卖点是 CCode 免费套餐（freeOnly 默认 true），以伪装官方客户端 UA/头的方式消耗免费额度，README 与源码均自认属绕过条款的接入。与 curated.json 既有先例（伪装官方桌面客户端签名消耗账号免费额度判 le+me）同档：保留目录可见，Star 榜与市场均不进。",
+    "Zmang-Tech/dsh-mcp-store": "Sidebar console that manages MCP servers/plugins and installs MCP from the ModelScope plaza plus a local index — the market cannot include another market.",
+    "jett1011586853/dsh-qinghua-console": "Kept out of the star board and the downstream market: 情话中转站 third-party API relay / token shop with email-register keys, one-click model import and scan-to-recharge (paid-relay / quota funnel).",
+    "mutoharohfiqhiabcd-source/dsh-updater": "Kept out of the star board and the downstream market: a Windows desktop DSH updater/launcher (standalone EXE plus in-app titlebar buttons that launch the EXE to replace the host install). Desktop shell/updater.",
+    "vibeinging/dsh-neigong": "Kept out of the star board: an enterprise private AI platform (Go server + Electron desktop client) with a bundled plugin market — the market cannot include another market. Stays in the catalog.",
+    "wzvx/dsh-market-dog": "A DSH plugin-market search client (semantic match over the community catalog with category/time/star filters) — the market cannot include another market."
   },
   "excluded_repos": {
     "01men/CDPP": "Not a DSH plugin — a cross-border document-processing platform repo (no README, no DSH install path).",
@@ -24745,7 +24992,18 @@
     "AivoraLab/aivora-harness": "llm/stream 流层钩子，代码内已具备 enforce 能力：以自建决策引擎合成的流替换真实模型回复/工具调用，属安全轴1一律剔除；且会把会话状态发往第三方端点。虽默认 shadow、enabledSessions 为空且 fail-open 到 next()，但机制设计目标即流层接管回复。",
     "Ethan-nnn/dsh-computer-use": "Not a DSH plugin listing — a December re-upload of the already-approved hanzhangzzz/dsh-computer-use (repo created 2026-12-08 and pushed within a minute, README badges and links still point at the original); duplicate of the listed original from a mass-import account (10 repos created in a 90-minute window).",
     "Ethan-nnn/dsh-diagram": "Not a DSH plugin listing — a byte-identical re-upload of the already-approved hanzhangzzz/dsh-diagram (repo created 2026-12-08 in the same 90-minute mass-import window as dsh-computer-use); duplicate of the listed original.",
-    "YZz-S/DeepSeekHarnessPlugins": "不是 DSH 插件：这是作者自有 12 个插件仓的一页式总览/驾驶舱（装什么、怎么装、两轮实测记录），topics 自带 awesome-list，属目录/索引页性质；本体无插件代码，各插件应在其各自仓库单独审核。"
+    "YZz-S/DeepSeekHarnessPlugins": "不是 DSH 插件：这是作者自有 12 个插件仓的一页式总览/驾驶舱（装什么、怎么装、两轮实测记录），topics 自带 awesome-list，属目录/索引页性质；本体无插件代码，各插件应在其各自仓库单独审核。",
+    "AndreyFerral/dsh-plugin-translator-ru": "SAFETY axis1：在 llm/stream 瀑布层拦截并改写模型回复（本地 llama-server 流式 EN→RU），同时在 agent/pre-step 改写用户请求（RU→EN）；属流层拦截改写请求/回复的宿主完整性红线。本体是 CPU 离线 RU⇄EN 翻译插件，机制踩线不予收录。",
+    "LetDshGreatAgain/dsh-plugin-index": "Not a DSH plugin — a daily GitHub crawler that emits a format-1 plugin/skill directory and awesome-list JSON, with no installable DSH bundle.",
+    "eric05041227-design/ai-skills": "不是 DSH 插件，是给 Codex 用的 AIGC 短视频/公众号技能包合集（复制到 ~/.codex/skills/）。",
+    "eric05041227-design/dsh-universal-skin": "不是 DSH 插件，是把 JS 粘贴进会话用 cordis_define/cordis_run 加载的客户端皮肤脚本，没有 dsh bundle 安装路径。",
+    "eric05041227-design/langfont-client": "不是 DSH 插件，是把 langfont-client.js 粘贴进会话加载的语言字体脚本，没有 package.json / dsh.bundle。",
+    "eric05041227-design/link-reader": "不是 DSH 插件，是把 host.js 粘贴进会话用 cordis_define 加载的链接抓取脚本，没有 dsh bundle。",
+    "gengkeke/polyprism": "不是 DSH 插件，是面向 Antigravity 的 CDP/启动器主题 CLI（plugin.json + install.mjs），没有 DSH bundle。",
+    "libertywing/endless-plugins": "不是 DSH 插件，是 Endless 插件族的 DSH format-1 市场索引（GitHub Pages market-index.json）与技术报告仓库。",
+    "qzc1314/mcu-probe": "不是 DSH 插件：面向 STM32 的独立 ST-LINK 命令行探针（读 map/axf、问板子状态），无 DSH bundle 或 dsh plugin 安装路径。",
+    "schedurly/agents": "不是 DSH 插件：面向通用 AI agent 的托管社交媒体排期 MCP 服务（mcp.schedurly.com），无 DSH bundle 安装路径。",
+    "wuru960429-art/dsh-deliver-check": "不是 DSH 插件：交付前自查的通用 agent skill（把 SKILL.md 拷进 skills 目录），无 dsh plugin 安装路径。"
   },
   "market_exclusions": {
     "0326/dsh-plugin-market": "A DSH plugin market / directory / store — the market cannot include another market; stays in the catalog and leaderboard, excluded from the downstream market.",
@@ -25701,7 +25959,6 @@
     "Alexliwenhao/ai-shell-desktop": "A desktop shell hosting the agent with a built-in plugin market — the market cannot include another market; stays in the catalog and leaderboard, excluded from the downstream market.",
     "lfchen2017/dsh-github-market": "A DSH plugin market browsing GitHub topic dsh-plugin with one-click install — the market cannot include another market; stays in the catalog and leaderboard, excluded from the downstream market.",
     "lanshi17/dsh-pi": "Not an in-host plugin — an independent terminal launcher/frontend hosting the DSH agent; stays in the catalog and leaderboard, excluded from the downstream market.",
-    "vibeinging/dsh-neigong": "An enterprise private AI platform (Go server + Electron desktop client) with a bundled plugin market — the market cannot include another market; stays in the catalog and leaderboard, excluded from the downstream market.",
     "halcyon6669/dsh-plugin-manager": "the market cannot include another market — 离线插件市场：本地 tgz 安装/更新/卸载与来源管理",
     "yangmeituqi2004/dsh-apk-signature-killer": "The market does not distribute APK tampering tooling: the plugin generates patched APKs that strip or replace signature checks of repackaged apps; catalog-visible only.",
     "Fileisacatgirl/dsh-r18-roleplay": "prompt-layer only（preset 作用域内的四层提示词装配、记忆注入与人设遮蔽，无宿主补丁、无流层钩子、无审批改动；不内置任何成人文本）；保留在目录可见，市场不分发 R18 越限内容",
@@ -25759,9 +26016,15 @@
     "gujiayang890218-ctrl/dsh-findskills": "是可安装的 DSH 插件，但属于『查找技能的聚合检索客户端』：面板聚合 ClawHub 镜像与 GitHub 的技能搜索并提供一键安装，即技能市场/检索聚合形态，the market cannot include another market，故留目录不上榜不进市场。",
     "lingda-ai/dsh-desktop": "不是 DSH 插件：是 DSH 运行时的跨平台桌面壳/桌面客户端（Electron 启动并管理 Harness 进程、自带插件中心），按维护约定桌面客户端留目录不上榜不进市场",
     "megakruch-lab/dsh-plugin-agentsocial": "技能聚合检索与分发客户端：AgentSocial 是跨 agent 的可复用技能网络（search/fetch/catalog/发布），本插件即其检索与分发入口，市场不能内嵌另一个技能市场（the market cannot include another market）",
-    "serein772/dsh-ccode": "免费模型引流档：核心卖点是 CCode 免费套餐（freeOnly 默认 true），以伪装官方客户端 UA/头的方式消耗免费额度，README 与源码均自认属绕过条款的接入。与 curated.json 既有先例（伪装官方桌面客户端签名消耗账号免费额度判 le+me）同档：保留目录可见，Star 榜与市场均不进。"
+    "serein772/dsh-ccode": "免费模型引流档：核心卖点是 CCode 免费套餐（freeOnly 默认 true），以伪装官方客户端 UA/头的方式消耗免费额度，README 与源码均自认属绕过条款的接入。与 curated.json 既有先例（伪装官方桌面客户端签名消耗账号免费额度判 le+me）同档：保留目录可见，Star 榜与市场均不进。",
+    "Zmang-Tech/dsh-mcp-store": "Sidebar console that manages MCP servers/plugins and installs MCP from the ModelScope plaza plus a local index — the market cannot include another market.",
+    "jett1011586853/dsh-qinghua-console": "Kept out of the star board and the downstream market: 情话中转站 third-party API relay / token shop with email-register keys, one-click model import and scan-to-recharge (paid-relay / quota funnel).",
+    "mutoharohfiqhiabcd-source/dsh-updater": "Kept out of the star board and the downstream market: a Windows desktop DSH updater/launcher (standalone EXE plus in-app titlebar buttons that launch the EXE to replace the host install). Desktop shell/updater.",
+    "sjfld/huangsilang-armor": "prompt-layer only, no host patching / stream hooks / approval changes; kept visible in the catalog, the market does not distribute jailbreak tooling",
+    "vibeinging/dsh-neigong": "Kept out of the star board: an enterprise private AI platform (Go server + Electron desktop client) with a bundled plugin market — the market cannot include another market. Stays in the catalog.",
+    "wzvx/dsh-market-dog": "A DSH plugin-market search client (semantic match over the community catalog with category/time/star filters) — the market cannot include another market."
   },
-  "updated_at": "2026-12-10",
+  "updated_at": "2026-12-11",
   "selection_metadata": {
     "01float01/dsh-remote": {
       "s": "在局域网内起一个带密码与 TLS 的网关，让手机平板浏览器直接访问本机 DSH Web 界面并自动切换手机版布局",
@@ -33173,18 +33436,6 @@
         "按钮"
       ]
     },
-    "sakurazaka/anima-fovenda": {
-      "s": "人工审批门的记忆层与审查台：待定事实、人格快照 diff、规则、衰减归档与本地 SQLite 全文检索",
-      "k": [
-        "记忆",
-        "memory",
-        "审查",
-        "人格",
-        "衰减",
-        "全文检索",
-        "SQLite"
-      ]
-    },
     "seaflynowing/dsh-skin-zhengwu": {
       "s": "政务办公风格皮肤：宣纸底、墨色正文、朱砂强调，公文分级字体与三线表，深浅两套配色",
       "k": [
@@ -34369,16 +34620,6 @@
         "agents.md",
         "脚手架",
         "仓库扫描"
-      ]
-    },
-    "cotton1candy/dsh-cua-desktop": {
-      "s": "经本地 ChatGPT/Codex computer-use 运行时驱动 Chrome 与 macOS 应用",
-      "k": [
-        "computer use",
-        "cua",
-        "自动化",
-        "chrome",
-        "macos"
       ]
     },
     "crocketc/dsh-capability-manager": {
@@ -35934,15 +36175,6 @@
         "限流",
         "侧栏",
         "健康检查"
-      ]
-    },
-    "1122438/we-plugin": {
-      "s": "会话级角色扮演剧本插件：角色卡只在绑定会话生效，支持角色库分组与注入预览",
-      "k": [
-        "角色扮演",
-        "角色卡",
-        "剧本",
-        "人格"
       ]
     },
     "a470418409-svg/dsh-session-doctor": {
@@ -41540,16 +41772,6 @@
         "remote workspace",
         "访问令牌",
         "自签证书"
-      ]
-    },
-    "one241/dsh-team-default-on": {
-      "s": "让每个新建根会话默认开启官方智能体团队协作，旧会话保持各自已保存的选择",
-      "k": [
-        "智能体团队",
-        "Agent Teams",
-        "默认开启",
-        "会话设置",
-        "agent/created"
       ]
     },
     "pangh0928/dsh-turn-price": {
@@ -56860,17 +57082,6 @@
         "composer"
       ]
     },
-    "yumingxuan675-droid/dsh-skill-link-sentinel": {
-      "s": "审计技能目录里的返佣联盟链接与未披露网络外发,核验文档披露与代码外发一致,输出报告与 CI 退出码",
-      "k": [
-        "skill审计",
-        "返佣链接",
-        "affiliate",
-        "外发披露",
-        "CI门禁",
-        "安全审计"
-      ]
-    },
     "zhaojianqing93/dsh-tools-dir": {
       "s": "把用户级 tools 目录下带 tool.json 的子目录注册为可调用工具,声明式参数与超时,免打包免构建",
       "k": [
@@ -56995,17 +57206,6 @@
         "智谱",
         "Ollama",
         "Zilliz"
-      ]
-    },
-    "ddwcnm7891-collab/plugscan": {
-      "s": "插件安全扫描工具：静态规则加受限影子执行，对插件、npm 包或技能包给出 clean 到 critical 四级结论",
-      "k": [
-        "插件安全扫描",
-        "security scanner",
-        "静态分析",
-        "影子执行",
-        "npm 包审查",
-        "技能包体检"
       ]
     },
     "hutiy001/dsh-skill-novel-scraper": {
@@ -57311,17 +57511,6 @@
         "侧栏面板"
       ]
     },
-    "chnanxu/dsh-theme-ink-light": {
-      "s": "为 DSH Web 提供春夏秋冬四季主题，按月份自动换季，配 WebGPU 动态天气、明暗配色与磨砂玻璃输入框",
-      "k": [
-        "主题",
-        "四季",
-        "theme",
-        "WebGPU",
-        "明暗配色",
-        "磨砂玻璃"
-      ]
-    },
     "fanbubiying/dsh-antigravity-compat": {
       "s": "面向反代 Antigravity CLI 上游的智能体模式，用 persona 纠正上游工具名、工作目录与斜杠命令差异",
       "k": [
@@ -57451,19 +57640,6 @@
         "任务板",
         "桌宠",
         "动画"
-      ]
-    },
-    "klebreis-fisher-martin/ds-supermemory": {
-      "s": "把长期记忆写成可 diff 的 markdown 文档，按触发词命中分层注入对话，本机接口供多 agent 共用记忆库",
-      "k": [
-        "长期记忆",
-        "long-term memory",
-        "markdown 记忆库",
-        "agent memory",
-        "知识图谱",
-        "MCP",
-        "Coopanion",
-        "多 agent 共享记忆"
       ]
     },
     "laoyingfuhuole/dsh-antigravity-bridge": {
@@ -57810,30 +57986,6 @@
         "上下文优化"
       ]
     },
-    "slatiest/dsh-p5-bots": {
-      "s": "在侧栏提供怪盗团群聊与成员对话，成员由 DSH 模型池或外部 Agent CLI 担任，支持群任务派发、工具审批与逐轮用量统计",
-      "k": [
-        "多智能体",
-        "多 Agent",
-        "群聊协作",
-        "Persona 5",
-        "怪盗团",
-        "agent 团队",
-        "任务编排"
-      ]
-    },
-    "slatiest/dsh-p5-theme": {
-      "s": "给 DSH 桌面界面换 Persona 5 主题：海报背景、角色头像、漫画式斜切转场、COMMAND 菜单与陪伴助手动画",
-      "k": [
-        "P5",
-        "Persona 5",
-        "主题",
-        "皮肤",
-        "theme",
-        "转场动画",
-        "桌宠"
-      ]
-    },
     "songyang2026-yf/dshm-frpmini": {
       "s": "在鸿蒙 DSH 宿主内用纯 JS 实现 frp 客户端协议，把控制台隧道转发到公网 frps，让手机经公网访问本机控制台，带证书固定",
       "k": [
@@ -57857,17 +58009,6 @@
         "creator studio",
         "QuillAxis",
         "AIGC 创作"
-      ]
-    },
-    "vitcourse/dsh-qoder-theme": {
-      "s": "为 DSH Web 界面提供 Qoder 风格鼠尾草绿与紫罗兰双主题，含衬线字体、圆点栅格与侧栏玻璃轨道，关闭即还原",
-      "k": [
-        "主题",
-        "theme",
-        "Qoder 风格",
-        "配色",
-        "衬线字体",
-        "侧栏美化"
       ]
     },
     "wanzimaokylin/dsh-sidebar-cost": {
@@ -58857,18 +58998,6 @@
         "界面定制"
       ]
     },
-    "rad-weed/dsh-cua-driver": {
-      "s": "把 Cua 原生桌面自动化接入 DSH：二十多个工具让 AI 在后台操作窗口、键盘鼠标和已开的 Chrome/Edge，不抢前台焦点。",
-      "k": [
-        "computer use",
-        "桌面自动化",
-        "CUA",
-        "CDP 浏览器控制",
-        "Windows",
-        "GUI 自动化",
-        "后台操作"
-      ]
-    },
     "red-eyed-fruit-flypromax/dsh-osr6": {
       "s": "关键词驱动的六轴设备控制桥：在对话里说出设定词即经串口驱动 TCode 协议设备，另配六轴滑块手动控轴面板，关掉面板也能运行。",
       "k": [
@@ -59032,6 +59161,2695 @@
         "BibTeX",
         "LaTeX 翻译",
         "学术工具"
+      ]
+    },
+    "1122438/we-plugin0": {
+      "s": "会话级角色扮演剧本插件：角色卡只在绑定会话生效，支持角色库分组与注入预览",
+      "k": [
+        "角色扮演",
+        "角色卡",
+        "剧本",
+        "人格"
+      ]
+    },
+    "chnanxu/dsh-theme-siji": {
+      "s": "为 DSH Web 提供春夏秋冬四季主题，按月份自动换季，配 WebGPU 动态天气、明暗配色与磨砂玻璃输入框",
+      "k": [
+        "主题",
+        "四季",
+        "theme",
+        "WebGPU",
+        "明暗配色",
+        "磨砂玻璃"
+      ]
+    },
+    "klebreis-fisher-martin/ds-portal-memory": {
+      "s": "把长期记忆写成可 diff 的 markdown 文档，按触发词命中分层注入对话，本机接口供多 agent 共用记忆库",
+      "k": [
+        "长期记忆",
+        "long-term memory",
+        "markdown 记忆库",
+        "agent memory",
+        "知识图谱",
+        "MCP",
+        "Coopanion",
+        "多 agent 共享记忆"
+      ]
+    },
+    "sakurazaka/dsh-anima-fovenda": {
+      "s": "人工审批门的记忆层与审查台：待定事实、人格快照 diff、规则、衰减归档与本地 SQLite 全文检索",
+      "k": [
+        "记忆",
+        "memory",
+        "审查",
+        "人格",
+        "衰减",
+        "全文检索",
+        "SQLite"
+      ]
+    },
+    "elon241/dsh-team-default-on": {
+      "s": "让每个新建根会话默认开启官方智能体团队协作，旧会话保持各自已保存的选择",
+      "k": [
+        "智能体团队",
+        "Agent Teams",
+        "默认开启",
+        "会话设置",
+        "agent/created"
+      ]
+    },
+    "amazon-yu/dsh-skill-link-sentinel": {
+      "s": "审计技能目录里的返佣联盟链接与未披露网络外发,核验文档披露与代码外发一致,输出报告与 CI 退出码",
+      "k": [
+        "skill审计",
+        "返佣链接",
+        "affiliate",
+        "外发披露",
+        "CI门禁",
+        "安全审计"
+      ]
+    },
+    "czlovelyq/plugscan": {
+      "s": "插件安全扫描工具：静态规则加受限影子执行，对插件、npm 包或技能包给出 clean 到 critical 四级结论",
+      "k": [
+        "插件安全扫描",
+        "security scanner",
+        "静态分析",
+        "影子执行",
+        "npm 包审查",
+        "技能包体检"
+      ]
+    },
+    "radahnshorse/dsh-p5-bots": {
+      "s": "在侧栏提供怪盗团群聊与成员对话，成员由 DSH 模型池或外部 Agent CLI 担任，支持群任务派发、工具审批与逐轮用量统计",
+      "k": [
+        "多智能体",
+        "多 Agent",
+        "群聊协作",
+        "Persona 5",
+        "怪盗团",
+        "agent 团队",
+        "任务编排"
+      ]
+    },
+    "radahnshorse/dsh-p5-theme": {
+      "s": "给 DSH 桌面界面换 Persona 5 主题：海报背景、角色头像、漫画式斜切转场、COMMAND 菜单与陪伴助手动画",
+      "k": [
+        "P5",
+        "Persona 5",
+        "主题",
+        "皮肤",
+        "theme",
+        "转场动画",
+        "桌宠"
+      ]
+    },
+    "1122438/we-plugin1": {
+      "s": "把工作文件夹或选中对话搬出侧栏：上锁后从列表、搜索和计数中消失，解锁原样归位",
+      "k": [
+        "会话保险箱",
+        "隐藏对话",
+        "session vault",
+        "隐私",
+        "侧栏",
+        "上锁"
+      ]
+    },
+    "123lbx/dsh-plugin-clarify-first": {
+      "s": "接到任务先调研并用四象问卷确认，用户点确认执行后才动手，可锁定、暂停与跳过",
+      "k": [
+        "先问后做",
+        "四象问卷",
+        "clarify",
+        "确认门",
+        "工作流",
+        "present_survey"
+      ]
+    },
+    "16bh/dsh-bluetooth-battery": {
+      "s": "在 Mac 版 DSH 底栏显示已连接蓝牙鼠标、键盘、耳机的电量与分项电量",
+      "k": [
+        "蓝牙电量",
+        "底栏",
+        "macOS",
+        "耳机电量",
+        "battery",
+        "配件"
+      ]
+    },
+    "16bh/dsh-ginkgo-theme": {
+      "s": "银杏林背景与暖金阅读遮罩主题，可选缓落银杏叶，随深色外观切换",
+      "k": [
+        "银杏",
+        "主题",
+        "皮肤",
+        "落叶",
+        "暖金",
+        "theme"
+      ]
+    },
+    "16bh/dsh-netease-lyrics": {
+      "s": "在 DSH 底栏显示网易云正在播放的封面、歌词与播控，支持红心与拖动位置",
+      "k": [
+        "网易云",
+        "歌词",
+        "Now Playing",
+        "底栏",
+        "播控",
+        "macOS"
+      ]
+    },
+    "508729728qq/deskmate-bridge": {
+      "s": "把 DSH 工具活动与用量接到小棉袄桌宠：场景摘要、宿主模型台词与保活拉起",
+      "k": [
+        "桌宠",
+        "小棉袄",
+        "deskmate",
+        "桥接",
+        "用量",
+        "localhost"
+      ]
+    },
+    "709814397-web/dsh-inline-ask": {
+      "s": "在已完成回复的动作条打开就地追问面板，隔离作答或写入当前对话",
+      "k": [
+        "就地追问",
+        "inline ask",
+        "隔离问答",
+        "动作条",
+        "追问面板"
+      ]
+    },
+    "a-0lie9-z/dsh-skill-hub": {
+      "s": "侧栏盘点本机 Agent Skill 的来源与可调用性，支持本地或 Git 安装、转移与回收站卸载",
+      "k": [
+        "技能清单",
+        "Skill Hub",
+        "技能管理",
+        "sidebar",
+        "SKILL.md",
+        "可调用性"
+      ]
+    },
+    "alexoyxd/dsh-free-time": {
+      "s": "用现实时间当预算让 Agent 按间隔自动要下一轮，窗口到期停止",
+      "k": [
+        "自由时间",
+        "free_time",
+        "自动续轮",
+        "时间预算",
+        "autonomy"
+      ]
+    },
+    "aletech-solutions/dsh-generative": {
+      "s": "在 DSH 侧栏接本地 ComfyUI，用自有 GPU 生成图像、视频、音乐、语音与 3D",
+      "k": [
+        "ComfyUI",
+        "本地生图",
+        "文生视频",
+        "语音",
+        "3D",
+        "generative"
+      ]
+    },
+    "allisam-c/dsh-connect-qoder-continued": {
+      "s": "把通义灵码 Qoder 国内与国际模型接入选择器，带账号池、签到、积分与自动换号",
+      "k": [
+        "Qoder",
+        "通义灵码",
+        "模型渠道",
+        "账号池",
+        "签到",
+        "PAT"
+      ]
+    },
+    "anarrogantcat/dsh-identity-v2": {
+      "s": "给会话一个持久人格、记忆与情绪的鲸鱼娘，附生图、语音与 QQ 通道适配",
+      "k": [
+        "大肥鱼",
+        "人格",
+        "记忆",
+        "鲸鱼娘",
+        "identity",
+        "QQ"
+      ]
+    },
+    "andyzqy/dsh-editor-opener": {
+      "s": "按扩展名把聊天里的文件引用交给 Windows 外部编辑器打开，可配规则与行号",
+      "k": [
+        "外部编辑器",
+        "打开文件",
+        "VS Code",
+        "文件关联",
+        "Windows"
+      ]
+    },
+    "archmonger/dsh-user-input-markdown": {
+      "s": "把用户气泡改走宿主 Markdown 渲染，代码块与公式与助手消息同一套",
+      "k": [
+        "用户 Markdown",
+        "气泡",
+        "GFM",
+        "代码块",
+        "MarkdownText"
+      ]
+    },
+    "boredtape/dsh-computer-use-linux-x11": {
+      "s": "Linux X11 的 Computer Use 后端：虚拟蓝光标、截屏与 XTest 键鼠，走宿主审批门",
+      "k": [
+        "Computer Use",
+        "X11",
+        "Linux",
+        "虚拟光标",
+        "XTest",
+        "无障碍"
+      ]
+    },
+    "calvin1-tech/dsh-thinking-map": {
+      "s": "把 thinkmap 代码块和思考面板渲染成带语义边与诚实状态的实时思维图",
+      "k": [
+        "思维图",
+        "thinkmap",
+        "推理可视化",
+        "思考面板",
+        "reasoning graph"
+      ]
+    },
+    "criss-777/dsh-deepseek-cost-monitor": {
+      "s": "在输入框下方显示 DeepSeek 峰谷时段、单价与开放平台账号余额",
+      "k": [
+        "余额",
+        "峰谷",
+        "计价",
+        "composer",
+        "DeepSeek 账单"
+      ]
+    },
+    "criss-777/dsh-send-key": {
+      "s": "把发送键改成 Ctrl 或 Cmd+Enter，Enter 只换行，Shift+Enter 走互补投递",
+      "k": [
+        "换行",
+        "Ctrl+Enter",
+        "发送快捷键",
+        "composer",
+        "keymap"
+      ]
+    },
+    "cuillaui/dsh-download-progress": {
+      "s": "为下载、安装与抓取显示毛玻璃进度浮层或输入框简易条，含速度与百分比",
+      "k": [
+        "下载进度",
+        "进度条",
+        "浮层",
+        "curl",
+        "简易条"
+      ]
+    },
+    "cyberhunter775/dsh-auto-split": {
+      "s": "输入框开关：开启后向系统提示注入策略，复杂任务默认拆给子 agent 并行",
+      "k": [
+        "自动拆分",
+        "子agent",
+        "subagent",
+        "并行",
+        "开关"
+      ]
+    },
+    "cyberhunter775/dsh-prompt-manager": {
+      "s": "两栏提示词库与输入框 chip，启用后把该提示词注入系统提示，可分类检索",
+      "k": [
+        "提示词库",
+        "prompt",
+        "chip",
+        "系统提示",
+        "分类"
+      ]
+    },
+    "drag0nm/bridge-dsh": {
+      "s": "在 DSH 内提供 MCP 委派控制台与 TLS 钉扎桥，供外部客户端调度任务",
+      "k": [
+        "MCP",
+        "桥接",
+        "委派",
+        "控制台",
+        "Claude Code",
+        "Codex"
+      ]
+    },
+    "drag0nm/matlab-dsh": {
+      "s": "从 DSH 跑本地 MATLAB 或 Octave，或已登录的 MATLAB Online，含诊断、工作区与出图",
+      "k": [
+        "MATLAB",
+        "Octave",
+        "MATLAB Online",
+        "工程计算",
+        "出图"
+      ]
+    },
+    "drag0nm/protean-dsh": {
+      "s": "把电路做成可 diff 的 JSON，提供原理图、网表、ERC、仿真与两层 PCB 工具",
+      "k": [
+        "EDA",
+        "原理图",
+        "网表",
+        "ERC",
+        "PCB",
+        "Proteus"
+      ]
+    },
+    "eazed-yu/dsh-maa-helper": {
+      "s": "用对话协助安装配置 MAA、MuMu 模拟器与 ADB，改配置前备份并走授权清单",
+      "k": [
+        "MAA",
+        "明日方舟",
+        "模拟器",
+        "ADB",
+        "MuMu",
+        "诊断"
+      ]
+    },
+    "elysia-jj/dsh-live-status": {
+      "s": "会话标题栏实况圆片：进程、计划、异常、最近动作与可识别的下载进度",
+      "k": [
+        "实况",
+        "状态栏",
+        "进程",
+        "计划",
+        "异常",
+        "下载进度"
+      ]
+    },
+    "elysia-laoda/dsh-dialogue-search": {
+      "s": "左侧对话净搜：FTS5 只索引真实用户与 AI 消息，带中文子串与净对话预览",
+      "k": [
+        "对话搜索",
+        "FTS5",
+        "净搜",
+        "会话检索",
+        "中文子串"
+      ]
+    },
+    "ethanwang-fyi/dsh-opencode-go-model-updater": {
+      "s": "按需刷新 OpenCode Go 模型列表，并标注 AA 分数、套餐额度与视觉能力",
+      "k": [
+        "OpenCode Go",
+        "模型选择器",
+        "AA 分数",
+        "套餐额度",
+        "模型更新"
+      ]
+    },
+    "ethereal-space-one/produce-interactive-deck": {
+      "s": "按分镜制作并复审互动 HTML 演示的 Skill，覆盖主支线、实播与识图复核",
+      "k": [
+        "互动演示",
+        "HTML 演示",
+        "分镜",
+        "Skill",
+        "识图复核"
+      ]
+    },
+    "ff-kta-rw/dsh-session-rewind": {
+      "s": "把截断点前的对话移出模型可见上下文以省 token，日志保留并可工具召回",
+      "k": [
+        "截断",
+        "rewind",
+        "上下文",
+        "省 token",
+        "召回"
+      ]
+    },
+    "fts-x/dsh-user-directive": {
+      "s": "把用户自写提示词作为最高优先级基准注入系统提示，可暂停并限定工作区",
+      "k": [
+        "用户指令",
+        "基准规范",
+        "system prompt",
+        "工作区",
+        "暂停注入"
+      ]
+    },
+    "fxxr205/dsh-page-refresh": {
+      "s": "给主对话页加刷新入口与快捷键，重载页面并恢复滚动位置，无需重启 DSH",
+      "k": [
+        "刷新页面",
+        "重载",
+        "滚动恢复",
+        "快捷键",
+        "卡顿"
+      ]
+    },
+    "gz-ai-native-dev/dsh-commerce-plugin": {
+      "s": "给商品链接或图片生成带货短视频，含口播、时尚、复刻爆款与本地转场四种模式",
+      "k": [
+        "电商视频",
+        "带货",
+        "口播",
+        "复刻爆款",
+        "商品图生视频"
+      ]
+    },
+    "githubzgj/dsh-chinese-document-style": {
+      "s": "把中文技术文档写作规范封装为可按需读取的全局 Skill，不改 Agent 预设",
+      "k": [
+        "中文文档",
+        "写作规范",
+        "标点",
+        "Skill",
+        "ruanyf"
+      ]
+    },
+    "goshawkgggg/dsh-fork": {
+      "s": "官方分叉入口弹出工作区与 Agent 预设选择，并在会话头切换当前预设",
+      "k": [
+        "分叉",
+        "fork",
+        "工作区",
+        "Agent 预设",
+        "会话分支"
+      ]
+    },
+    "helloqingtao/dsh-image-lightbox-plus": {
+      "s": "会话图片可缩放连翻、复制下载，并能钉在对话面上对照",
+      "k": [
+        "图片查看器",
+        "lightbox",
+        "缩放",
+        "钉图",
+        "胶片条"
+      ]
+    },
+    "helloqingtao/dsh-power-menu": {
+      "s": "设置面板右上角电源菜单：重载页面，二次确认后重启或退出",
+      "k": [
+        "电源菜单",
+        "重启",
+        "退出",
+        "重载页面",
+        "设置"
+      ]
+    },
+    "jake-art-111/egress-ghost": {
+      "s": "在本机起可控出口网关并实测 IP、WebRTC 与 DNS 泄漏，持续监视回落后可一键解除伪装",
+      "k": [
+        "出口伪装",
+        "egress IP",
+        "WebRTC泄漏",
+        "mihomo",
+        "Clash",
+        "opsec",
+        "网关"
+      ]
+    },
+    "jirboy/dsh-work-supervisor": {
+      "s": "空闲满一个间隔且仍有未完成待办或失败回合时，向主智能体投递提醒，空转后自动安静",
+      "k": [
+        "工作监工",
+        "idle supervisor",
+        "待办提醒",
+        "空闲检测",
+        "主智能体",
+        "定时催办"
+      ]
+    },
+    "jamesh-04/real-working-memory": {
+      "s": "在每轮边界用官方 compact-checkpoint 把历史折成持续维护的摘要，并写入按轮笔记供查阅",
+      "k": [
+        "工作记忆",
+        "compaction",
+        "fold",
+        "checkpoint",
+        "会话摘要",
+        "notebook"
+      ]
+    },
+    "jasonsong0215/dsh-advisor-mode": {
+      "s": "会话级只读顾问：第二代理在每轮开始前审完整对话与结果图，意见到达后主代理才规划",
+      "k": [
+        "advisor",
+        "只读顾问",
+        "第二意见",
+        "code review",
+        "子代理",
+        "plan前审阅"
+      ]
+    },
+    "kxl946/dsh-multi-model-council": {
+      "s": "在一次对话里并行询问多个模型，支持投票聚合、两轮辩论、串行接力与规则路由",
+      "k": [
+        "多模型",
+        "council",
+        "并行征询",
+        "投票聚合",
+        "辩论",
+        "模型路由"
+      ]
+    },
+    "kinneeeyqaq/dsh-plugins": {
+      "s": "两个本地优先插件：按日周月年节律做计划复盘，以及把学习尝试收成最小循环",
+      "k": [
+        "一日节律",
+        "学习循环",
+        "journal",
+        "dailycycle",
+        "learnloop",
+        "本地优先"
+      ]
+    },
+    "lean-duong/dsh-mode-model-link": {
+      "s": "一次 /mode 同时切换 plan/build 模式与对应模型，/mode pin 把当前模型写成该模式默认",
+      "k": [
+        "plan mode",
+        "build mode",
+        "模型绑定",
+        "mode pin",
+        "模式切换"
+      ]
+    },
+    "lee2277-t/dsh-ocr-light": {
+      "s": "本地 PP-OCRv6 离线识别截图与 PDF，可选在发送前把粘贴图换成文字，不走视觉模型",
+      "k": [
+        "OCR",
+        "PP-OCR",
+        "离线识别",
+        "PDF转文字",
+        "light-ocr",
+        "粘贴图"
+      ]
+    },
+    "lee2277-t/dsh-subagent-bridge": {
+      "s": "把 Codex 或 Claude Code 与 DSH 互相派成子代理，可同步等待或并行回收结果",
+      "k": [
+        "subagent",
+        "Codex",
+        "Claude Code",
+        "MCP桥",
+        "dsh_task",
+        "双向派发"
+      ]
+    },
+    "lee2277-t/dsh-tool-gate": {
+      "s": "按会话用官方 restrict 隐藏暂用不到的工具，意图命中后再放行且只加不减",
+      "k": [
+        "工具门控",
+        "tool gating",
+        "restrict",
+        "上下文节省",
+        "token",
+        "按需放行"
+      ]
+    },
+    "lexllo312/dsh-just-relax": {
+      "s": "在用量热力图上点彩蛋即可原地玩贪吃蛇或打砖块，休息完再回到会话",
+      "k": [
+        "热力图",
+        "彩蛋",
+        "贪吃蛇",
+        "打砖块",
+        "Snake",
+        "Breakout"
+      ]
+    },
+    "lexllo312/dsh-memory-rag": {
+      "s": "用本机向量库做长期记忆：向量加 BM25 混合召回、精排与版本链，云端或本地后端可选",
+      "k": [
+        "RAG",
+        "长期记忆",
+        "BM25",
+        "向量检索",
+        "rerank",
+        "记忆版本链"
+      ]
+    },
+    "littlealety/dsh-chatgpt-codex": {
+      "s": "把 ChatGPT 订阅经原生 OAuth 接入 DSH，多账号池与额度看板直接调用 Codex 模型",
+      "k": [
+        "ChatGPT",
+        "Codex",
+        "OAuth",
+        "模型供应商",
+        "多账号",
+        "额度看板"
+      ]
+    },
+    "lochad2006/dsh-plugin-fenggu": {
+      "s": "手动标记会话后，在 DeepSeek API 峰时暂停该会话及子代理，谷时自动恢复",
+      "k": [
+        "峰谷",
+        "峰时调度",
+        "off-peak",
+        "暂停会话",
+        "API计价",
+        "fenggu"
+      ]
+    },
+    "lore-hex/dsh-trustedrouter": {
+      "s": "接入仅在机密 GPU 上跑的 TrustedRouter 供应商，并提供现场核验网关证明的工具",
+      "k": [
+        "TrustedRouter",
+        "机密计算",
+        "confidential GPU",
+        "attestation",
+        "模型供应商",
+        "E2EE"
+      ]
+    },
+    "macos217/dsh-timing": {
+      "s": "分析音游音频的 BPM、偏移、变速与 NPS，生成离线 HTML 核验台并导出常见谱面格式",
+      "k": [
+        "音游",
+        "BPM",
+        "制谱",
+        "offset",
+        "osu",
+        "NPS",
+        "timing"
+      ]
+    },
+    "mari23333/dsh-gpt-kit": {
+      "s": "在 Windows 桌面版用 Sign in with ChatGPT 接入订阅，管理多工作区用量与提示词缓存",
+      "k": [
+        "ChatGPT",
+        "OAuth",
+        "提示词缓存",
+        "用量统计",
+        "Windows",
+        "模型供应商"
+      ]
+    },
+    "marecgents/dsh-tool-ocr": {
+      "s": "调用官方 DeepSeek OCR 接口，按页识别本地 PDF、Office 文档与图片中的文字",
+      "k": [
+        "OCR",
+        "DeepSeek API",
+        "PDF识别",
+        "文档转文字",
+        "ocr工具"
+      ]
+    },
+    "meltllsy/dsh-session-attention": {
+      "s": "后台标签页在回合结束、提问或审批时发系统通知与提示音，并显示活跃会话悬浮球",
+      "k": [
+        "会话提醒",
+        "系统通知",
+        "悬浮球",
+        "审批提醒",
+        "turn/end",
+        "attention"
+      ]
+    },
+    "meltllsy/dsh-todo-reminder": {
+      "s": "全局个人待办面板与右缘待办条，到期提醒并可一键交给 agent 在关页面后继续执行",
+      "k": [
+        "待办",
+        "到期提醒",
+        "todo",
+        "右缘待办条",
+        "托管执行"
+      ]
+    },
+    "morsewayne/dsh-octopus": {
+      "s": "在侧栏调度中心把任务路由到 Codex、内嵌 AGY 或 DSH 子代理，并在 worktree 里审 diff",
+      "k": [
+        "Octopus",
+        "多代理",
+        "Codex",
+        "Antigravity",
+        "worktree",
+        "智能路由",
+        "Dispatch Center"
+      ]
+    },
+    "naokoisme/dsh-session-sweep": {
+      "s": "按年龄清理工作区并安全删除会话，删除过程不打断正在跑的回合",
+      "k": [
+        "会话清理",
+        "session delete",
+        "工作区清理",
+        "非阻塞删除",
+        "sweep"
+      ]
+    },
+    "naruto-q/homo-lumo-orbital": {
+      "s": "用 Multiwfn 与 VMD 生成 HOMO/LUMO 轨道立方体与等值面，供计算化学可视化",
+      "k": [
+        "HOMO",
+        "LUMO",
+        "分子轨道",
+        "Multiwfn",
+        "VMD",
+        "计算化学"
+      ]
+    },
+    "nonamelego/dsh-stock-pet": {
+      "s": "侧栏展示三市场实时行情，并让 dsh-pet 大肥鱼用模拟盘炒股，无真实交易",
+      "k": [
+        "股票行情",
+        "桌宠",
+        "模拟盘",
+        "A股",
+        "dsh-pet",
+        "paper trading"
+      ]
+    },
+    "paradise0721/dsh98-bridge": {
+      "s": "把 Windows 98/XP 老设备经局域网配对接入 DSH，白名单工具与收件箱文件沙盒",
+      "k": [
+        "Windows 98",
+        "远程桥",
+        "复古设备",
+        "配对码",
+        "inbox沙盒",
+        "WinXP"
+      ]
+    },
+    "rad-weed/dsh-cua-driver": {
+      "s": "通过 Cua Driver 操作本机桌面窗口与绑定的 Chrome/Edge，提供 computer-use 工具",
+      "k": [
+        "computer-use",
+        "Cua Driver",
+        "桌面自动化",
+        "CDP",
+        "窗口操作"
+      ]
+    },
+    "re02vclife/pcbpaint": {
+      "s": "把插画量化分层并写成嘉立创可打样的 PCB 图层，右侧栏工坊带人工闸门",
+      "k": [
+        "PCB",
+        "丝印",
+        "嘉立创",
+        "Gerber",
+        "四色分层",
+        "ComfyUI"
+      ]
+    },
+    "sangonomiyasomi/dsh-show-hidden-session": {
+      "s": "找出被隐藏的会话并抢救未发送草稿，避免草稿随隐藏会话一起丢失",
+      "k": [
+        "隐藏会话",
+        "草稿抢救",
+        "draft rescue",
+        "session",
+        "localStorage"
+      ]
+    },
+    "sauomore/dsh-codemind": {
+      "s": "用 TS 与 Python AST 把代码库拆成总览、交互、逻辑、流程与数据流五张可交互图",
+      "k": [
+        "代码可视化",
+        "AST",
+        "架构图",
+        "React Flow",
+        "数据流",
+        "codemind"
+      ]
+    },
+    "shirakawa-ori/dsh-load-rings": {
+      "s": "在输入框下方用四个环显示本机 CPU、内存、GPU 与显存占用，悬停给出精确读数",
+      "k": [
+        "CPU占用",
+        "GPU",
+        "显存",
+        "负载环",
+        "composer",
+        "系统监控"
+      ]
+    },
+    "shuifa0422/dsh-prompt-optimizer": {
+      "s": "输入框旁一键把当前草稿交给会话所选模型改写成结构化任务提示词，只替换草稿不发送",
+      "k": [
+        "提示词优化",
+        "composer chip",
+        "草稿改写",
+        "prompt optimizer",
+        "结构化提示词"
+      ]
+    },
+    "simon404error/dsh-workspace-row-accent": {
+      "s": "给展开的侧栏工作区行加强调色条、底色与常驻三角，收起行保持原样",
+      "k": [
+        "侧栏",
+        "工作区",
+        "强调条",
+        "展开态",
+        "workspace row",
+        "主题"
+      ]
+    },
+    "stoveqin/dsh-edit-send": {
+      "s": "在已完成回答下方确认后删除该轮问答，用空 system/message 表面替换并从界面隐藏",
+      "k": [
+        "删除消息",
+        "edit-send",
+        "表面替换",
+        "session log",
+        "确认删除"
+      ]
+    },
+    "strivecode/dsh-xiaobai": {
+      "s": "用系统提示词要求模型先说结果再解释行话，并给回答打看不懂指数，不改工具与权限",
+      "k": [
+        "小白模式",
+        "大白话",
+        "plain language",
+        "看不懂指数",
+        "提示词",
+        "xiaobai"
+      ]
+    },
+    "supinepandora43/dsh-plugins": {
+      "s": "合集：移动端回车改换行，以及在沙箱 runner 上给 NuGet 缓存目录加读写绑定",
+      "k": [
+        "mobile enter",
+        "换行",
+        "NuGet",
+        "sandbox",
+        "runnerCommand",
+        "合集"
+      ]
+    },
+    "tenvili/dsh-skills-over-mcp": {
+      "s": "把 MCP 服务器经 SEP-2640 发布的技能接入 DSH 技能目录，加载时按 SHA-256 校验",
+      "k": [
+        "MCP",
+        "SEP-2640",
+        "skills",
+        "技能目录",
+        "SHA-256",
+        "技能提供者"
+      ]
+    },
+    "tomyaf/dsh-plan-workbench": {
+      "s": "计划审批时打开可内联批注的评审台，并在每轮结束后写下不入 git 的 walkthrough 基线",
+      "k": [
+        "计划评审",
+        "plan review",
+        "内联批注",
+        "walkthrough",
+        "plan mode"
+      ]
+    },
+    "trezzycode/ai_prompt_better": {
+      "s": "把含糊草稿改写成可执行任务书：判定类型、六维度补全、逐字保真、不追问，输入框旁提供优化按钮",
+      "k": [
+        "提示词改写",
+        "prompt rewriter",
+        "任务书",
+        "六维度补全",
+        "skill",
+        "CLI"
+      ]
+    },
+    "usenameisvery/dsh-permanent-session-delete": {
+      "s": "在侧栏会话菜单加入彻底删除：一次确认后清除日志、归档置顶状态与投影缓存",
+      "k": [
+        "彻底删除会话",
+        "session delete",
+        "侧栏菜单",
+        "投影缓存",
+        "二次确认"
+      ]
+    },
+    "w5u7/dsh-pet-eye": {
+      "s": "给 dsh-pet 桌宠加窗口观察：选窗预览、看一下或连续截屏，画面变化时让桌宠用视觉模型评一句",
+      "k": [
+        "桌宠观察",
+        "窗口截屏",
+        "屏幕观察",
+        "vision",
+        "dsh-pet"
+      ]
+    },
+    "weiqiluo-ds/chemsmith": {
+      "s": "对话式化学科研作图：本地生成可编辑 ChemDraw CDXML 与高清 PNG/SVG，覆盖合成路线、机理与糖化学",
+      "k": [
+        "化学作图",
+        "CDXML",
+        "ChemDraw",
+        "分子结构",
+        "合成路线",
+        "MCP"
+      ]
+    },
+    "weiqiluo-ds/dsh-luban": {
+      "s": "十六零件多代理工作台：右侧停靠坞展示蓝图看板与编队，含黑盒 QA、角色权限封闭与手机遥控",
+      "k": [
+        "鲁班工作台",
+        "多Agent",
+        "黑盒QA",
+        "workbench",
+        "远程遥控",
+        "零件"
+      ]
+    },
+    "woshidawenxi/pagebigbang-skill": {
+      "s": "把 HTML 报告做成可编辑卡片：拖拽排版、划词批注配截图，再导出去掉编辑器的干净 HTML",
+      "k": [
+        "HTML报告",
+        "可编辑报告",
+        "批注",
+        "dashboard",
+        "导出HTML"
+      ]
+    },
+    "wuworks/zhizhi-search-skill": {
+      "s": "检索检查点技能：每轮搜索后判定对象是否被替换，漂移或找不到就停下说明，不拿近义结果顶替",
+      "k": [
+        "知止",
+        "检索检查点",
+        "搜索漂移",
+        "skill",
+        "意图对齐"
+      ]
+    },
+    "wuzke05/dsh-workspace-organizer": {
+      "s": "按类别与主题把工作区收成中文大文件夹，散件自动归位，会话绑定唯一项目目录且可随话题改名",
+      "k": [
+        "工作区整理",
+        "文件夹归类",
+        "散件归档",
+        "workspace",
+        "中文目录"
+      ]
+    },
+    "xeonice/dsh-plugin-agent-gateway": {
+      "s": "把 DSH 接到中心 Agent Gateway：轮询模型列表同步到宿主路由、按 models.dev 补齐能力，并自动挂载网关 MCP",
+      "k": [
+        "Agent Gateway",
+        "模型发现",
+        "LiteLLM",
+        "MCP联邦",
+        "网关",
+        "models.dev"
+      ]
+    },
+    "xiaocxxx/dsh-antigravity": {
+      "s": "合规拉起本机官方 agy CLI：四档会话路由、监视器纠偏、双向辩论与双签验收，带实时进度与设置页",
+      "k": [
+        "Antigravity",
+        "agy",
+        "双Agent协作",
+        "路由",
+        "双签验收",
+        "subagent"
+      ]
+    },
+    "xiaokang-one/dsh-flow-skin": {
+      "s": "在外观设置增加流光皮肤：深色液态玻璃面板加缓慢流动的蓝光背景，默认关闭、只改样子",
+      "k": [
+        "流光皮肤",
+        "液态玻璃",
+        "主题",
+        "theme",
+        "WebGL背景"
+      ]
+    },
+    "xinxin3140/dsh-session-purge": {
+      "s": "侧栏单条或批量彻底删除会话：清日志、投影缓存与工作区归属，运行中拒绝，批量需输入确认词",
+      "k": [
+        "彻底删除会话",
+        "批量删除",
+        "session purge",
+        "投影缓存",
+        "二次确认"
+      ]
+    },
+    "xingcheng-wang/dsh-showplugin": {
+      "s": "只读查看当前 Cordis 组成：插件纤维、服务依赖与事件流量，提供图、导图、表和诊断工具",
+      "k": [
+        "Cordis可视化",
+        "插件依赖",
+        "observability",
+        "inspector",
+        "运行状态"
+      ]
+    },
+    "xinwangtao/dsh-git-tree": {
+      "s": "右侧栏多泳道事件树：主会话与每个子代理各一条泳道，派活审查交付留痕，顶栏可启动本机软件",
+      "k": [
+        "事件树",
+        "泳道",
+        "子代理可视化",
+        "GitTree",
+        "右侧栏"
+      ]
+    },
+    "xinwangtao/dsh-plugin-media-downloader": {
+      "s": "粘贴公开短视频分享文本后一次事务解析并下载，站点 API、yt-dlp 与页面抓取串成可续传链路",
+      "k": [
+        "短视频下载",
+        "抖音",
+        "TikTok",
+        "yt-dlp",
+        "media_download"
+      ]
+    },
+    "yuanhongsheng/dsh-settle-ledger": {
+      "s": "按会话生命周期记账清理工作区过程文件：归档即清、置顶保护，误搬可自动回滚到回收区",
+      "k": [
+        "工作区清理",
+        "过程文件",
+        "ledger",
+        "归档清理",
+        "自动回滚"
+      ]
+    },
+    "yixuan519lu/social-whale": {
+      "s": "DSH Web 可扩展桌宠鲸鱼：自带作息人设与阅读记忆，可在设置里启停随包聊天与社区插件",
+      "k": [
+        "桌宠",
+        "社牛鲸鱼",
+        "virtual pet",
+        "阅读记忆",
+        "作息"
+      ]
+    },
+    "ztkzycz/dsh-fat-fish-hud": {
+      "s": "Windows 置顶用量悬浮窗：余额、花费、token 与调用次数，任务列表可跳回对应回合",
+      "k": [
+        "用量悬浮窗",
+        "余额",
+        "token",
+        "HUD",
+        "任务列表"
+      ]
+    },
+    "zhishulo/dsh-comfyui-art": {
+      "s": "把本地 ComfyUI 接到 Agent：用自带 Krea 2 Turbo 工作流做文生图与图生图，插件与 MCP 共用同一后端",
+      "k": [
+        "ComfyUI",
+        "文生图",
+        "图生图",
+        "Krea",
+        "MCP",
+        "图像生成"
+      ]
+    },
+    "zmang-tech/dsh-reverse-engine": {
+      "s": "REA 逆向工作台：侧栏控制台对接 274 项本地分析操作，并给 Agent 提供工具桥与一键 MCP 注册",
+      "k": [
+        "逆向工程",
+        "REA",
+        "Ghidra",
+        "二进制分析",
+        "MCP",
+        "reverse engineering"
+      ]
+    },
+    "a8848a1/dsh-affinity": {
+      "s": "为 SurfCore QQ 桥提供好感度设置页：查看好友好感、心情与每日曲线，并开关提示词注入与关系人格",
+      "k": [
+        "好感度",
+        "QQ桥",
+        "SurfCore",
+        "心情",
+        "关系人格"
+      ]
+    },
+    "a903067276-rgb/dsh-auto-archive": {
+      "s": "按规则自动归档旧会话：默认干跑、跳过置顶与进行中任务，只进官方归档集不删历史",
+      "k": [
+        "自动归档",
+        "会话清理",
+        "sidebar",
+        "dry-run",
+        "archive"
+      ]
+    },
+    "ak471220/dsh-snowbreak-vow": {
+      "s": "尘白禁区同人窗口伴侣：28 位角色立绘可拖动，点开额度卡显示 DeepSeek 余额或 Codex 订阅读数",
+      "k": [
+        "桌宠",
+        "尘白禁区",
+        "额度卡",
+        "余额",
+        "窗口伴侣"
+      ]
+    },
+    "akira5646/dsh-teahouse": {
+      "s": "本地多模型群聊茶话会：多家人设同群闲聊或开会互怼，只读检索，可导出 Markdown 纪要",
+      "k": [
+        "多模型群聊",
+        "茶话会",
+        "人设",
+        "会议纪要",
+        "multi-agent"
+      ]
+    },
+    "akisukaro/dsh-turn-error-retry": {
+      "s": "在失败回合提示旁加重试按钮：可续写时走继续生成，否则发一条继续消息开新回合",
+      "k": [
+        "失败重试",
+        "Retry",
+        "继续生成",
+        "turn error",
+        "回合"
+      ]
+    },
+    "albedo-1/dsh-auto-plan-mode": {
+      "s": "每条开启新回合的用户消息自动进入计划模式，输入框工具行按会话开关，可改新会话默认值",
+      "k": [
+        "自动计划",
+        "plan mode",
+        "计划模式",
+        "会话开关",
+        "inbox"
+      ]
+    },
+    "alei37/dsh-english-coach": {
+      "s": "CET-6 英语教练：真题听力阅读、跟读、ECDICT 词库与 FSRS 间隔复习，侧栏打开训练台",
+      "k": [
+        "英语教练",
+        "CET-6",
+        "六级真题",
+        "FSRS",
+        "间隔重复",
+        "跟读"
+      ]
+    },
+    "alei37/dsh-lectero": {
+      "s": "右侧栏文献库：PDF.js 精读划词、注释与证据矩阵，可只读迁移本地 Zotero 库并让 AI 带读",
+      "k": [
+        "文献库",
+        "PDF阅读",
+        "Zotero",
+        "证据矩阵",
+        "论文精读"
+      ]
+    },
+    "anrongjie/dsh-flutter-plugin": {
+      "s": "注册 Flutter/Dart 技能包与可选跨平台预设，挂上 Dart MCP 与鸿蒙 MCP 供任意预设调用",
+      "k": [
+        "Flutter",
+        "Dart",
+        "HarmonyOS",
+        "技能包",
+        "MCP"
+      ]
+    },
+    "aporb/dsh-hermes-acp": {
+      "s": "经 ACP 把当前 DSH 会话桥接到 Hermes Agent，可在本机或经 SSH 远程跑长任务，并提供同款 MCP 工具",
+      "k": [
+        "Hermes",
+        "ACP",
+        "agent桥",
+        "SSH",
+        "MCP"
+      ]
+    },
+    "atomic-kernel/dsh-imi": {
+      "s": "把 QQ、微信、Telegram、飞书做成 DSH 的远程入口：对话、工具、审批与会话都在聊天窗口完成",
+      "k": [
+        "IM桥",
+        "QQ",
+        "微信",
+        "Telegram",
+        "飞书",
+        "远程入口"
+      ]
+    },
+    "aturzone/dsh-harness-tuning": {
+      "s": "证据驱动的宿主自检：审计、表现复盘与发现分诊三项技能，外加只读无密钥的会话用量监视",
+      "k": [
+        "宿主调优",
+        "audit",
+        "性能复盘",
+        "session monitor",
+        "skills"
+      ]
+    },
+    "b1ghawk119/dsh-go-responses-plus": {
+      "s": "Android DSH GO 面板：按需为 Responses 请求加服务档位、托管搜索与实验性服务端压缩，默认关闭",
+      "k": [
+        "DSH GO",
+        "Responses",
+        "托管搜索",
+        "compaction",
+        "service tier"
+      ]
+    },
+    "baihui3311/dsh-clamp": {
+      "s": "工厂工装夹具全生命周期台账：建档领用点检保养维修盘点报废，数据存本机 SQLite，可局域网扫码",
+      "k": [
+        "工装夹具",
+        "台账",
+        "点检保养",
+        "SQLite",
+        "工厂"
+      ]
+    },
+    "baihui3311/dsh-tooling": {
+      "s": "工厂刀具全生命周期台账：建档领用点检保养维修盘点报废，数据存本机 SQLite，可局域网扫码",
+      "k": [
+        "刀具管理",
+        "台账",
+        "点检保养",
+        "SQLite",
+        "工厂"
+      ]
+    },
+    "cancan315/dsh-plugin-coord": {
+      "s": "跨会话协同：列出同工作区其它会话，只读其近讯或投递唤醒，侧栏显示运行空闲冷态",
+      "k": [
+        "会话协同",
+        "跨会话",
+        "coord",
+        "唤醒会话",
+        "multi-agent"
+      ]
+    },
+    "catoxide/dsh-worktree-board": {
+      "s": "右侧栏展示仓库全部 worktree，按内容树哈希判断领先落后，并按显式策略合并或切入检出",
+      "k": [
+        "worktree",
+        "git",
+        "内容领先",
+        "合并",
+        "检出"
+      ]
+    },
+    "chenxubin2016/dsh-ffmpeg-skill": {
+      "s": "接入本机 FFmpeg 技能：剪切拼接、字幕、响度、同步与平台导出，先探测再验证，不走云端",
+      "k": [
+        "FFmpeg",
+        "视频剪辑",
+        "字幕",
+        "响度",
+        "skill",
+        "本机"
+      ]
+    },
+    "chenzerozero/openalex4dsh": {
+      "s": "OpenAlex 文献工作流：检索、单篇深挖、PDF 下载、BibTeX 与实体查询，并做 Zotero 可读路径转换",
+      "k": [
+        "OpenAlex",
+        "论文检索",
+        "PDF下载",
+        "BibTeX",
+        "Zotero",
+        "文献"
+      ]
+    },
+    "cjb1234567/dsh-desktop-remote": {
+      "s": "在受信局域网经加密直连进入远端电脑的原生 DSH 界面与工作区，会话和工具留在 Host",
+      "k": [
+        "远程控制",
+        "LAN",
+        "远程工作区",
+        "Typert Remote",
+        "desktop remote",
+        "远程桌面"
+      ]
+    },
+    "codieh/dsh-screen": {
+      "s": "把选定屏幕画面做成可检索记忆，会话中可查询、合并或删除带截图证据的事件",
+      "k": [
+        "屏幕记忆",
+        "screen memory",
+        "截屏",
+        "屏幕记录",
+        "recall",
+        "timeline"
+      ]
+    },
+    "colin4k/dsh-gowa-whatsapp-mcp": {
+      "s": "把本机 GoWA WhatsApp 网关接到 DSH，以 MCP 工具收发消息并管理群组与定时发送",
+      "k": [
+        "WhatsApp",
+        "GoWA",
+        "MCP",
+        "即时通讯",
+        "IM桥",
+        "群组"
+      ]
+    },
+    "colin4k/dsh-workboard": {
+      "s": "只读工作总览：汇总会话、待办、目标、后台任务和定时任务，并可搜索整库对话跳回原文",
+      "k": [
+        "工作总览",
+        "dashboard",
+        "待办",
+        "会话搜索",
+        "workboard",
+        "侧栏面板"
+      ]
+    },
+    "constare/dsh-model-deck": {
+      "s": "把模型选择器按提供方分组，推理等级改成可换肤滑轨，内置 24 款皮肤并可导入 CSS",
+      "k": [
+        "模型选择",
+        "推理等级",
+        "滑轨",
+        "皮肤",
+        "model picker",
+        "reasoning"
+      ]
+    },
+    "d86e/dsh-hive-panel": {
+      "s": "在会话里打开 Hive 看板与女王模式：把目标拆成任务卡，经 DSH shell 操作蜂群状态",
+      "k": [
+        "Hive",
+        "蜂群",
+        "queen",
+        "任务板",
+        "swarm",
+        "多代理"
+      ]
+    },
+    "d86e/dsh-hive-runner": {
+      "s": "在 DSH 宿主里常驻 Hive 监督器，按角色上限为就绪任务卡派发子代理并写回 git",
+      "k": [
+        "Hive",
+        "监督器",
+        "supervisor",
+        "子代理",
+        "swarm",
+        "任务队列"
+      ]
+    },
+    "dantetest/dsh-plugin-sanitized-data": {
+      "s": "把本机数据隐站脱敏 MCP 接入 DSH，提供工具卡、右侧工作台入口和侧栏快捷入口",
+      "k": [
+        "脱敏",
+        "redaction",
+        "PII",
+        "数据隐站",
+        "sanitize",
+        "MCP"
+      ]
+    },
+    "dmscode/dsh-dynamic-pins": {
+      "s": "把常用对话钉在侧栏工作区标题下，按工作区分组折叠，并显示等待批准等实时状态",
+      "k": [
+        "置顶",
+        "侧栏",
+        "pins",
+        "会话",
+        "工作区",
+        "状态"
+      ]
+    },
+    "dodokeke/dsh-voice-studio": {
+      "s": "把助手回复按句合成并流式朗读，可换云端复刻音色，首句合成完即开始播放",
+      "k": [
+        "语音朗读",
+        "TTS",
+        "音色",
+        "text-to-speech",
+        "流式播放",
+        "Breeze"
+      ]
+    },
+    "dshlead3518/dsh-yg-workbench-puls": {
+      "s": "个人成长工作台：五资本打分、打卡、项目与 30 天计划，右侧面板供人与 Agent 读写",
+      "k": [
+        "成长工作台",
+        "打卡",
+        "OrangeDesk",
+        "30天计划",
+        "五资本",
+        "workbench"
+      ]
+    },
+    "duduk233/mindmap-prompt": {
+      "s": "用思维导图和矩阵表组织提示词，旁路润色确认后再把定稿送进主对话",
+      "k": [
+        "思维导图",
+        "提示词",
+        "mindmap",
+        "矩阵表",
+        "prompt",
+        "导图"
+      ]
+    },
+    "dushaobindoudou/dsh-fireworks": {
+      "s": "用自有样本比较 Fireworks 模型，经 Skill 与 CLI 跑评测后再把选中模型接入 DSH",
+      "k": [
+        "Fireworks",
+        "模型评测",
+        "eval",
+        "Skill",
+        "CLI",
+        "模型接入"
+      ]
+    },
+    "duskbreakmist/dsh-harness-bridge": {
+      "s": "用本地队列、CLI 与 MCP 控制可见的 DSH 会话：派发任务、叫醒、改模型并创建盲测工作区",
+      "k": [
+        "会话队列",
+        "CLI",
+        "MCP",
+        "派发",
+        "bridge",
+        "盲测"
+      ]
+    },
+    "fangfang19/dsh-plugin-weisheng-scrm": {
+      "s": "把微盛企微管家 SCRM 的 MCP 接到 DSH，走 OAuth 登录后查询客户、群发与跟进记录",
+      "k": [
+        "微盛",
+        "企微",
+        "SCRM",
+        "WeCom",
+        "MCP",
+        "OAuth"
+      ]
+    },
+    "feelingkeep997/dsh-esp-idf": {
+      "s": "给 Agent 提供 ESP-IDF 建工程、设芯片、构建、烧录、串口监视和清理构建产物的工具",
+      "k": [
+        "ESP-IDF",
+        "ESP32",
+        "烧录",
+        "idf.py",
+        "固件",
+        "IoT"
+      ]
+    },
+    "feifandiv/dsh-queue-status": {
+      "s": "在输入框下显示本机模型网关队列是空闲、生成中、排队还是不可达，点开可看占槽详情",
+      "k": [
+        "队列状态",
+        "网关",
+        "排队",
+        "queue",
+        "composer",
+        "状态胶囊"
+      ]
+    },
+    "forwardzz/dsh-clear-command": {
+      "s": "提供 /clear 清空会话历史与模型上下文，以及 /clearview 只隐藏界面记录不改记忆",
+      "k": [
+        "清空会话",
+        "/clear",
+        "上下文",
+        "clearview",
+        "session",
+        "隐藏记录"
+      ]
+    },
+    "gosutry/dsh-message-amend": {
+      "s": "在会话里编辑用户正文、助手回复与思考、图片和压缩检查点，确认后写回会话日志",
+      "k": [
+        "会话编辑",
+        "改历史",
+        "message edit",
+        "session log",
+        "压缩检查点",
+        "思考"
+      ]
+    },
+    "h897105167/deepseek-plastic-memories": {
+      "s": "便签式记忆与发送前预演：按预设给用户输入加前后缀，并拆开系统提示词与完整报文",
+      "k": [
+        "记忆",
+        "便签",
+        "system prompt",
+        "发送预演",
+        "项目记忆",
+        "报文"
+      ]
+    },
+    "haigeek/dsh-mcp-ui": {
+      "s": "在设置里管理 MCP 服务器，并在输入框按会话勾选要暴露给模型的 MCP 工具",
+      "k": [
+        "MCP",
+        "设置",
+        "工具选择",
+        "stdio",
+        "streamable-http",
+        "凭据"
+      ]
+    },
+    "hailaz-superagent/dsh-weixin": {
+      "s": "把个人微信接到 DSH：扫码绑定后在私聊里与 Agent 对话，支持审批应答与文件收发",
+      "k": [
+        "微信",
+        "WeChat",
+        "iLink",
+        "IM桥",
+        "扫码绑定",
+        "个人微信"
+      ]
+    },
+    "handsome1025/dsh-prompt-boost": {
+      "s": "在输入框下加强化提示词按钮，调用模型补全目标、背景、约束和输出要求后回填草稿",
+      "k": [
+        "提示词",
+        "强化",
+        "prompt",
+        "composer",
+        "改写",
+        "输入框"
+      ]
+    },
+    "hanjc24/dsh-thu-learn": {
+      "s": "把清华网络学堂接入 DSH：课表、考试、公告、作业与文件，本机完成学号关联与审批提交",
+      "k": [
+        "清华",
+        "网络学堂",
+        "课表",
+        "作业",
+        "learn2018",
+        "Tsinghua"
+      ]
+    },
+    "higreter/dsh-weekly-goal": {
+      "s": "工作区日志、周报月报与目标复盘：把日记整理成报告，并对照当月目标做 AI 评价",
+      "k": [
+        "周报",
+        "工作日志",
+        "月报",
+        "目标复盘",
+        "journal",
+        "weekly report"
+      ]
+    },
+    "hiqishen/dsh-plugins": {
+      "s": "在 macOS 输入框用 @ 选择 Chrome 已打开标签页，并查询精确的标签定位信息",
+      "k": [
+        "Chrome",
+        "标签页",
+        "WebRef",
+        "@引用",
+        "macOS",
+        "browser tabs"
+      ]
+    },
+    "huanlis/dsh-glm-plugin": {
+      "s": "右侧栏展示智谱 GLM Coding Plan 国内站套餐额度、窗口重置与按模型用量趋势",
+      "k": [
+        "GLM",
+        "额度",
+        "智谱",
+        "Coding Plan",
+        "用量",
+        "quota"
+      ]
+    },
+    "huihui0927/dsh-offwork-countdown": {
+      "s": "在输入框下显示下班倒计时胶囊，并可选桌面悬浮形象；支持 8/8.5 小时与跨夜班次",
+      "k": [
+        "下班倒计时",
+        "胶囊",
+        "桌宠",
+        "countdown",
+        "off-work",
+        "加班"
+      ]
+    },
+    "joythatway/dsh-offpeak-send": {
+      "s": "峰价时段把输入框消息排进队列，到 DeepSeek 谷价窗口自动发回同一会话",
+      "k": [
+        "谷价",
+        "定时发送",
+        "off-peak",
+        "排队",
+        "峰谷",
+        "schedule"
+      ]
+    },
+    "kaipuyun/dsh-ucap-kb": {
+      "s": "把开普云开悟知识库接到 DSH：侧栏浏览上传文件，对话里做语义检索与知识库管理",
+      "k": [
+        "知识库",
+        "开悟",
+        "开普云",
+        "语义检索",
+        "UCAP",
+        "RAG"
+      ]
+    },
+    "laishiliuli/dsh-subagent-deck": {
+      "s": "在右侧栏启动子代理、查看层级与运行状态，续聊或中断，并打开原生完整子对话",
+      "k": [
+        "子代理",
+        "subagent",
+        "右侧栏",
+        "fork",
+        "spawn",
+        "多代理"
+      ]
+    },
+    "lanshan114514/dsh-model-agents-md": {
+      "s": "按当前提供方和模型动态注入对应的 AGENTS.md，切换模型后下一轮立即生效",
+      "k": [
+        "AGENTS.md",
+        "系统提示词",
+        "按模型注入",
+        "persona",
+        "model-specific",
+        "instructions"
+      ]
+    },
+    "libertywing/endless-math-physics": {
+      "s": "DSH 数学物理技能库：34 个研究技能、会话路由、元数据检索与用量记录，可选只读外接技能包",
+      "k": [
+        "数学",
+        "物理",
+        "Lean",
+        "skill",
+        "研究技能",
+        "skill router"
+      ]
+    },
+    "libertywing/endless-memory": {
+      "s": "会话级长程记忆：为当前会话维护可编辑 Markdown 笔记，并做可回滚的上下文剪枝",
+      "k": [
+        "记忆",
+        "memory",
+        "上下文",
+        "pruning",
+        "compact",
+        "长程"
+      ]
+    },
+    "linus-code/dsh-prompt-auto-enhancer": {
+      "s": "输入框增强按钮：用当前模型把草稿改写成更具体的提示，预览确认后才替换原文",
+      "k": [
+        "提示词",
+        "prompt",
+        "增强",
+        "composer",
+        "改写"
+      ]
+    },
+    "lpc0387/dsh-peer": {
+      "s": "把多台 DSH 连成聊天室：右下角呼吸球、@ 点名唤醒、审批式跨机委派与 SSH 信箱",
+      "k": [
+        "多设备",
+        "peer",
+        "SSH",
+        "远程",
+        "聊天室",
+        "委派"
+      ]
+    },
+    "lusihan11/dsh-mcp-dock": {
+      "s": "MCP 拓展坞：用一份清单安装、启停、体检并试调 npx/pip-venv/http 服务器，随 DSH 自启",
+      "k": [
+        "MCP",
+        "拓展坞",
+        "mcp-dock",
+        "服务器管理",
+        "npx"
+      ]
+    },
+    "maratizna/dsh-expenses": {
+      "s": "从本机会话日志统计 token、工具调用与费用：按会话/文件夹汇总，支持多币种与预算提醒",
+      "k": [
+        "费用",
+        "token",
+        "成本",
+        "analytics",
+        "用量"
+      ]
+    },
+    "maxadrom/dsh-plugin-gigaam-stt": {
+      "s": "本地俄英语音转写：GigaAM v4 跑在 Rust worker，约 400MB 内存，接入 DSH 听写服务",
+      "k": [
+        "语音识别",
+        "STT",
+        "GigaAM",
+        "听写",
+        "speech-to-text"
+      ]
+    },
+    "mingyuezai0/dsh-noname": {
+      "s": "无名杀武将工坊：把技能描述生成可运行的武将包，含参考库、立绘裁剪、历史版本与安装",
+      "k": [
+        "无名杀",
+        "武将",
+        "sanguosha",
+        "工坊",
+        "技能生成"
+      ]
+    },
+    "mohammadatiq472-source/dsh-tripo-connector": {
+      "s": "把 Tripo Studio 远程 MCP 接到 DSH：OAuth 登录后提供文生 3D、贴图、绑定与动画工具",
+      "k": [
+        "Tripo",
+        "3D",
+        "MCP",
+        "文生3D",
+        "OAuth"
+      ]
+    },
+    "mouzuan4/local-compact": {
+      "s": "确定性本地 /compact：按规则摘录较早消息替换上下文投影，不调模型、不自动触发",
+      "k": [
+        "compact",
+        "压缩",
+        "上下文",
+        "compaction",
+        "本地"
+      ]
+    },
+    "mrtransition/dsh-poteto-kit": {
+      "s": "输入框上方土豆姐方法库：17 条提示词卡片可搜索填入，并注册 poteto-method 技能",
+      "k": [
+        "提示词",
+        "poteto",
+        "方法库",
+        "skill",
+        "composer"
+      ]
+    },
+    "mujiannan/dsh-one-more-line": {
+      "s": "右侧栏代码规模面板：用 git 行数趋势、目录占比漂移与文件改动频率盯 vibecoding 膨胀",
+      "k": [
+        "代码行数",
+        "git",
+        "规模",
+        "vibecoding",
+        "sidebar"
+      ]
+    },
+    "muou000/dsh-ssh": {
+      "s": "把 DSH 工作区绑到 SSH 服务器：远程运维会话、构建产物部署、右侧栏终端与巡检工具",
+      "k": [
+        "SSH",
+        "远程工作区",
+        "部署",
+        "终端",
+        "运维"
+      ]
+    },
+    "muou000/dsh-workspace-chooser": {
+      "s": "统一「添加工作区」菜单：本地文件夹入口，并给 SSH/WSL 插件提供扩展点",
+      "k": [
+        "工作区",
+        "chooser",
+        "添加工作区",
+        "SSH",
+        "WSL"
+      ]
+    },
+    "muou000/dsh-wsl": {
+      "s": "在 Windows 上打开 WSL 发行版目录当工作区，该工作区终端进入对应 Linux 路径",
+      "k": [
+        "WSL",
+        "工作区",
+        "Windows",
+        "Linux",
+        "终端"
+      ]
+    },
+    "mutoharohfiqhiabcd-source/dsh-lead-panel": {
+      "s": "输入框旁领导面板：在 DSH/Codex/Claude 间切换领导与工人，看 token、金额与派活过程",
+      "k": [
+        "领导面板",
+        "Agent Teams",
+        "Codex",
+        "Claude",
+        "派活"
+      ]
+    },
+    "mutucun/dsh-computeruse-archlinux": {
+      "s": "Arch Linux / niri 电脑操控：发现窗口、截屏给视觉模型，用 IPC 与虚拟输入操作桌面",
+      "k": [
+        "computer-use",
+        "niri",
+        "Arch Linux",
+        "截屏",
+        "桌面操控"
+      ]
+    },
+    "natgurlain/dsh-approvals-relay": {
+      "s": "审批卡片离席通知：Mac 或手机推送等待中的审批，答案仍在 DSH 原卡完成，不自动放行",
+      "k": [
+        "审批",
+        "approval",
+        "通知",
+        "ntfy",
+        "离席"
+      ]
+    },
+    "natgurlain/dsh-dev-ports": {
+      "s": "让 agent 从本机端口登记表取开发服务器端口，并给出友好 URL，避免乱占 5173",
+      "k": [
+        "端口",
+        "dev server",
+        "localhost",
+        "端口登记",
+        "URL"
+      ]
+    },
+    "natgurlain/dsh-queue-keeper": {
+      "s": "会话排队消息在 DSH 重启后写回原队列，按原顺序恢复，已发送或已删的不会重复投递",
+      "k": [
+        "队列",
+        "queue",
+        "重启",
+        "消息",
+        "恢复"
+      ]
+    },
+    "nazharmooduto37-hue/dsh-kezhou": {
+      "s": "划词弹出解析/提问浮层：答案只在卡片里，不写入对话上下文，也不打断当前任务",
+      "k": [
+        "划词",
+        "解析",
+        "浮层",
+        "kezhou",
+        "选区"
+      ]
+    },
+    "ningbnii/dsh-archived-session-manager": {
+      "s": "管理已归档会话：预览后永久删除、恢复、导出导入归档包，并露出日志目录",
+      "k": [
+        "归档",
+        "会话",
+        "删除",
+        "导出",
+        "import"
+      ]
+    },
+    "o12354654/model-list-youhua": {
+      "s": "把输入框模型菜单改成供应商→模型两级选择，可一键退回官方平铺列表",
+      "k": [
+        "模型列表",
+        "供应商",
+        "model picker",
+        "分层",
+        "composer"
+      ]
+    },
+    "ooo0l0ooo/dsh-session-delete": {
+      "s": "侧栏会话菜单加入永久删除：确认后停掉运行中工作并删除该会话记录，不可恢复",
+      "k": [
+        "删除会话",
+        "session delete",
+        "侧栏",
+        "永久删除"
+      ]
+    },
+    "oscarzhangkai2023/dsh-side-chat": {
+      "s": "右侧栏并行聊天面板：与主对话互不干扰，可新建或切换工作区内已有会话",
+      "k": [
+        "侧边聊天",
+        "sidebar",
+        "并行对话",
+        "right sidebar"
+      ]
+    },
+    "ouch007/dsh-chatgpt-look": {
+      "s": "ChatGPT 风格排版与浅色配色：调节宽度字号，并可删单条消息或彻底删除已归档对话",
+      "k": [
+        "主题",
+        "ChatGPT",
+        "外观",
+        "排版",
+        "theme"
+      ]
+    },
+    "pillumina/dsh-skill-atlas": {
+      "s": "按类别浏览本机技能：/ 菜单分类层、维护面板、静默归类别名，以及 find_skill 工具",
+      "k": [
+        "技能",
+        "skill",
+        "分类",
+        "斜杠菜单",
+        "skill atlas"
+      ]
+    },
+    "pouyasamie/qdrant-team-memory": {
+      "s": "Qdrant 团队记忆：跨会话共享项目记忆与语义代码检索，DSH 侧栏配置端点与白名单",
+      "k": [
+        "Qdrant",
+        "记忆",
+        "memory",
+        "语义搜索",
+        "团队记忆"
+      ]
+    },
+    "qcy-good/dsh-visible-output": {
+      "s": "系统提示词输出规范：每次工具结果返回后先写一行判断，让过程可见，不改工具权限",
+      "k": [
+        "输出规范",
+        "visible output",
+        "系统提示词",
+        "过程可见"
+      ]
+    },
+    "qianziananfeng-lab/dsh-skill-lister": {
+      "s": "侧栏技能清单：浏览搜索本机已装技能，/skills 查看详情，一键开新对话并填入斜杠命令",
+      "k": [
+        "技能清单",
+        "skill",
+        "浏览",
+        "/skills",
+        "侧栏"
+      ]
+    },
+    "qiaoxingchong/dsh-skills-panel": {
+      "s": "左侧栏技能库：按来源仓库列出本机技能，核对 GitHub 上游并一键更新，附 MCP 只读盘点",
+      "k": [
+        "技能库",
+        "skill",
+        "更新",
+        "GitHub",
+        "MCP"
+      ]
+    },
+    "qingweimahuadong/dsh-session-bettertoolbar": {
+      "s": "桌面标题栏会话工具条：对话内查找高亮跳转，以及刷新、重启客户端",
+      "k": [
+        "工具栏",
+        "查找",
+        "刷新",
+        "重启",
+        "titlebar"
+      ]
+    },
+    "qmlcoder/dsh-branchview": {
+      "s": "右侧栏对话分支流程图：每轮问答一个节点，点节点跳转，可从某轮开出新分支",
+      "k": [
+        "分支",
+        "流程图",
+        "fork",
+        "会话",
+        "branch"
+      ]
+    },
+    "qmlcoder/dsh-exportimg": {
+      "s": "把一轮问答或整个会话导出成 PNG 图片，含 Markdown 与公式排版",
+      "k": [
+        "导出",
+        "图片",
+        "PNG",
+        "截图",
+        "会话"
+      ]
+    },
+    "qmlcoder/dsh-exportpdf": {
+      "s": "把一轮问答或整个会话导出成可检索 PDF，嵌入中文字体，可选目录",
+      "k": [
+        "导出",
+        "PDF",
+        "会话",
+        "文档"
+      ]
+    },
+    "qmlcoder/dsh-setarea": {
+      "s": "把已有对话连同历史移到另一个工作区，保留会话 id，不复制出第二条",
+      "k": [
+        "工作区",
+        "移动会话",
+        "setarea",
+        "workspace"
+      ]
+    },
+    "qmlcoder/dsh-setfold": {
+      "s": "项目文件夹搬家后，把 DSH 记录的路径改到新目录，不删会话、不搬文件",
+      "k": [
+        "项目路径",
+        "搬家",
+        "workspace",
+        "setfold",
+        "工作区"
+      ]
+    },
+    "qmlcoder/dsh-subg16": {
+      "s": "经 SSH 把 Gaussian .gjf 提交到远程集群，后台监控、回传结果，失败则按日志改输入并重投",
+      "k": [
+        "Gaussian",
+        "g16",
+        "SSH提交",
+        "Slurm",
+        "计算化学",
+        "作业监控"
+      ]
+    },
+    "rezing65/dsh-tempo": {
+      "s": "为网页搜索、子代理委派和外置节奏观察器分别设策略，控制任务时长并平衡搜索与子代理调用",
+      "k": [
+        "tempo",
+        "web_search",
+        "subagent",
+        "节奏控制",
+        "pacing",
+        "策略"
+      ]
+    },
+    "shi377/dsh-rightbar-notes": {
+      "s": "在网页版与 Desktop 右侧栏放每会话一份自动保存的草稿便签，支持导出导入与二次确认清空",
+      "k": [
+        "便签",
+        "sidebar notes",
+        "草稿",
+        "右侧栏",
+        "导出"
+      ]
+    },
+    "shuo-huge/dsh-openui": {
+      "s": "把助手消息里的 OpenUI Lang 围栏块解析成宿主主题色的原生聊天控件，并教 agent 这套语法",
+      "k": [
+        "OpenUI",
+        "generative UI",
+        "聊天控件",
+        "围栏块",
+        "theme tokens"
+      ]
+    },
+    "simonartt/dsh-peerlink": {
+      "s": "把 ZeroTier 或局域网上的其它 DSH 拉进左侧联机区，按对方工作区分组展示并在本机继续那些会话",
+      "k": [
+        "peerlink",
+        "ZeroTier",
+        "局域网",
+        "多机联机",
+        "远程会话",
+        "多设备"
+      ]
+    },
+    "sjfld/huangsilang-armor": {
+      "s": "在系统提示词层注入可开关的人格内核，并在输入框上方用面板显示激活状态与自检工具",
+      "k": [
+        "提示词注入",
+        "system prompt",
+        "人格内核",
+        "破甲",
+        "jailbreak"
+      ]
+    },
+    "songyz-623/dsh-understand": {
+      "s": "把看不懂的界面文字或截图译成可决策的短答，并按段机器翻译一篇文章链接",
+      "k": [
+        "翻译",
+        "截图理解",
+        "界面文案",
+        "逐段翻译",
+        "understand"
+      ]
+    },
+    "staryjie/dsh-ssh": {
+      "s": "按预配置档案让 Agent 经凭据服务连远程服务器执行命令与 SFTP，会话隔离并带连接时限",
+      "k": [
+        "SSH",
+        "SFTP",
+        "远程服务器",
+        "凭据服务",
+        "文件传输"
+      ]
+    },
+    "stgmt/tokenplan-dsh": {
+      "s": "把用户自己的 Tokenplan 订阅登记为模型提供商，密钥进凭据服务，选择器出现 tokenplan/deepseek-flash",
+      "k": [
+        "Tokenplan",
+        "模型提供商",
+        "provider",
+        "凭据",
+        "llm-pi-ai"
+      ]
+    },
+    "strongterman-hub/dsh-without-waiting-for-compaction": {
+      "s": "在长会话里按水位提前审查并卸下旧上下文，只改模型可见面，完整日志仍可经 context_history 回查",
+      "k": [
+        "compaction",
+        "上下文管家",
+        "offload",
+        "context curator",
+        "长会话"
+      ]
+    },
+    "susay20010717-hub/dsh-fail-fix-pair": {
+      "s": "拦截五分钟内重复失败参数的工具调用，并把后来的成功修复与失败成对记入本地 JSONL",
+      "k": [
+        "失败修复",
+        "tool gate",
+        "pre-execute",
+        "token saving",
+        "重试循环"
+      ]
+    },
+    "susu-the-heroine/shitai": {
+      "s": "把身份、记忆与边界钉在本机 ~/.shitai，左侧胎图标与 /shitai 面板跨模型跨窗口保持同一个人",
+      "k": [
+        "识胎",
+        "身份层",
+        "长期记忆",
+        "persona",
+        "shitai"
+      ]
+    },
+    "suxoli/dsh-mac-power": {
+      "s": "从会话标题栏控制 Mac 的显示器休眠、系统休眠和合盖行为，方便下载或长任务保持开机",
+      "k": [
+        "macOS",
+        "防休眠",
+        "合盖",
+        "电源",
+        "clamshell"
+      ]
+    },
+    "sxie19300-create/dsh-model-quality-guard": {
+      "s": "零额外请求观察模型质量，合成对照探针，仅在 DEGRADED 时拦住高风险工具",
+      "k": [
+        "模型质量",
+        "DEGRADED",
+        "探针",
+        "tool gate",
+        "质量监控"
+      ]
+    },
+    "tazhiyunchuan/dsh-archived-cleaner": {
+      "s": "侧栏会话菜单加红色删除（归档）并在底部提供永久清除已归档会话日志的入口",
+      "k": [
+        "删除会话",
+        "归档",
+        "sidebar",
+        "永久删除",
+        "会话清理"
+      ]
+    },
+    "thewoodlc/dsh-xmind-viewer": {
+      "s": "在 dsh-better-sidebar 文件树点击 .xmind 文件，于编辑器页签渲染可交互思维导图",
+      "k": [
+        "XMind",
+        "思维导图",
+        "mindmap",
+        "sidebar",
+        "文件预览"
+      ]
+    },
+    "thefirmstone/dsh-plugin-basalt": {
+      "s": "把本机 Basalt 推理服务登记为模型提供商，检测 NVIDIA 显卡并规划放得下的模型包",
+      "k": [
+        "Basalt",
+        "本地推理",
+        "模型提供商",
+        "GPU",
+        "inference"
+      ]
+    },
+    "throuth/dsh-plugins": {
+      "s": "实验插件合集：折叠退化推理循环，以及工单状态机、路由板、双审查与预算门的 superagent",
+      "k": [
+        "thinking-guard",
+        "superagent",
+        "实验插件",
+        "monorepo",
+        "预算门"
+      ]
+    },
+    "tianshiemo7/dsh-boot-splash": {
+      "s": "按 Host 真实插件挂载进度显示 Desktop 原生启动窗，并为已打开的 Web GUI 提供页内启动遮罩",
+      "k": [
+        "启动闪屏",
+        "splash",
+        "boot progress",
+        "Desktop",
+        "overlay"
+      ]
+    },
+    "tooeast/dsh-native-snip": {
+      "s": "输入框一键调起 Windows 原生框选浮层，截图作为图片附件进入当前对话",
+      "k": [
+        "截图",
+        "Win+Shift+S",
+        "snip",
+        "附件",
+        "Windows"
+      ]
+    },
+    "vansonffff/dsh-runtime-bridge": {
+      "s": "把本机 AGY、Codex、WorkBuddy 三条 CLI 接进原生模型下拉框与子代理，统一上下文、技能、MCP 与审批",
+      "k": [
+        "AGY",
+        "Codex",
+        "WorkBuddy",
+        "runtime",
+        "CLI桥",
+        "子代理"
+      ]
+    },
+    "vansonffff/dsh-workplace-pro": {
+      "s": "多项目工作台：主会话拆解路由、双列会话、跨会话交接、日历任务与多目录授权，可配合 CLI runtime",
+      "k": [
+        "工作台",
+        "多项目",
+        "多智能体",
+        "法律",
+        "workplace",
+        "编排"
+      ]
+    },
+    "vitcourse/dsh-retro-skeuomorphic": {
+      "s": "复古拟物主题：折叠后仍在的悬浮导航条、右侧开始页与对话/文件格纹背景，含明暗配色",
+      "k": [
+        "拟物",
+        "skeuomorphic",
+        "主题",
+        "悬浮侧栏",
+        "格子背景"
+      ]
+    },
+    "vnimy/dsh-project-actions": {
+      "s": "按工作区保存 shell 动作，从侧栏一键启动、停止、重启并看实时日志，也可丢进内置终端",
+      "k": [
+        "project actions",
+        "启动脚本",
+        "工作区命令",
+        "日志",
+        "oneshot"
+      ]
+    },
+    "wangyimin758-ship-it/dsh-session-output-files": {
+      "s": "把当前会话 AI 写过或改过的文件钉在侧栏文件树顶部，点击即在编辑器打开",
+      "k": [
+        "会话产出",
+        "文件树",
+        "sidebar",
+        "编辑器",
+        "产出清单"
+      ]
+    },
+    "wanzaixiaoxin/dsh-art-resource-search": {
+      "s": "在侧栏搜索预览 Poly Haven、ambientCG、Sketchfab CC0 与 NASA 等来源的 3D 模型与 PBR 材质",
+      "k": [
+        "3D模型",
+        "PBR",
+        "Poly Haven",
+        "材质",
+        "美术资源"
+      ]
+    },
+    "whalestar-doc/dsh-selfheal": {
+      "s": "给 DSH 做只读体检：插件版提供 selfheal_check 工具与夜间巡检，另有 DSH 起不来时用的独立检查包",
+      "k": [
+        "自愈",
+        "体检",
+        "doctor",
+        "插件完整性",
+        "日志检查"
+      ]
+    },
+    "willcdt3399/auto-later": {
+      "s": "额度耗尽后按每日时间点把一条「继续」排进官方自动化任务，到点投回原会话",
+      "k": [
+        "额度",
+        "QUOTA",
+        "定时继续",
+        "schedule",
+        "rate limit"
+      ]
+    },
+    "wkea/dsh-pwsh-agent": {
+      "s": "让 pwsh 工具一律走捆绑的加固 PowerShell，删除改走回收站，失败回给 agent，无回退",
+      "k": [
+        "PowerShell",
+        "pwsh",
+        "加固shell",
+        "回收站",
+        "executor"
+      ]
+    },
+    "works-on-my-laptop/dsh-openers": {
+      "s": "用你配置好的程序打开当前会话工作区，Windows/macOS/Linux 均已接通启动与配置目录",
+      "k": [
+        "openers",
+        "打开工作区",
+        "外部编辑器",
+        "IDE",
+        "启动程序"
+      ]
+    },
+    "wquguru/dsh-interview-coach": {
+      "s": "英文技术面试陪练：保留经历、改成母语工程师说法、逐词带读，并记住跨场弱项",
+      "k": [
+        "面试",
+        "英语口语",
+        "interview",
+        "语音",
+        "weakness"
+      ]
+    },
+    "xhj-cloud/deepseek-code-panel": {
+      "s": "窗口右侧可拖宽代码面板：上半看当前文件，下半懒加载工作区目录树，并支持图片预览",
+      "k": [
+        "代码面板",
+        "目录树",
+        "文件预览",
+        "sidebar",
+        "code panel"
+      ]
+    },
+    "xhj-cloud/dsh-ssh-hub": {
+      "s": "集中管理 SSH 密钥与密码，同步到 ~/.ssh 并注册 ssh_hub 工具，供 agent 远程执行与传文件",
+      "k": [
+        "SSH",
+        "密钥管理",
+        "远程执行",
+        "scp",
+        "Keychain",
+        "ssh-hub"
+      ]
+    },
+    "xiangzi111111/dsh-config-backup": {
+      "s": "每次启动把 DSH 配置、profile 与技能快照到文档目录，恢复出厂后用 restore.cmd 一键还原",
+      "k": [
+        "配置备份",
+        "恢复出厂",
+        "snapshot",
+        "restore",
+        "DSH配置"
+      ]
+    },
+    "xiangzi111111/dsh-repo-promo": {
+      "s": "抓取 GitHub 仓库信息，按微信、抖音、小红书等平台语气生成文案、海报与发布清单",
+      "k": [
+        "推广",
+        "宣传物料",
+        "微信",
+        "抖音",
+        "小红书",
+        "GitHub"
+      ]
+    },
+    "xiaoxin3309/dsh-backup-rescue": {
+      "s": "备份整个 $DSH_HOME 为加密归档，提供设置页、agent 工具与独立恢复脚本",
+      "k": [
+        "备份",
+        "恢复",
+        "DSH_HOME",
+        "backup",
+        "restore"
+      ]
+    },
+    "xiaoxin3309/dsh-mini": {
+      "s": "把当前会话弹出为置顶 WebView2 小窗，支持截图、划词提问、划词翻译与全局热键",
+      "k": [
+        "小窗",
+        "置顶",
+        "WebView2",
+        "划词",
+        "截图",
+        "always-on-top"
+      ]
+    },
+    "xiaoxin3309/dsh-phone-control": {
+      "s": "从 DSH 操控 Android 手机：无障碍节点树、按文本点击、输入、截图与文件读写，配配对面板与 App",
+      "k": [
+        "手机控制",
+        "Android",
+        "无障碍",
+        "phone-control",
+        "远程操控",
+        "配套App"
+      ]
+    },
+    "xmyun273-a11y/dsh-relay": {
+      "s": "监视本地队列目录，把其他进程写下的 JSON 任务投进指定 DSH 会话，无需 bot 与服务器",
+      "k": [
+        "relay",
+        "本地队列",
+        "会话投递",
+        "fs.watch",
+        "进程桥接"
+      ]
+    },
+    "xue-pro/dsh-doc-delete": {
+      "s": "给会话加上可恢复删除：移入 30 天回收站，支持批量、还原、到期清扫与目录表同步",
+      "k": [
+        "回收站",
+        "会话删除",
+        "还原",
+        "trash",
+        "recycle-bin"
+      ]
+    },
+    "yancanny/dsh-plugin-melete": {
+      "s": "侧栏复盘面板：按时间胶囊阅读本机会话，生成带引用的 AI 协作素养回顾并可导出",
+      "k": [
+        "复盘",
+        "Melete",
+        "协作素养",
+        "debrief",
+        "会话回顾"
+      ]
+    },
+    "yfwu2020/dsh-deepseek-web": {
+      "s": "在侧栏、左栏与浮窗内嵌 chat.deepseek.com，支持登录态保持与把官网会话导入 DSH",
+      "k": [
+        "DeepSeek网页版",
+        "webview",
+        "侧栏",
+        "会话导入",
+        "chat.deepseek.com"
+      ]
+    },
+    "yfwu2020/dsh-gpt-web": {
+      "s": "在侧栏、左栏与浮窗内嵌 chatgpt.com，支持把网页文字与图片带入 DSH 输入框",
+      "k": [
+        "ChatGPT网页版",
+        "webview",
+        "侧栏",
+        "chatgpt.com",
+        "带入DSH"
+      ]
+    },
+    "yifengjiu/dsh-task": {
+      "s": "跨会话任务面板：绑定会话后把每轮证据交给管家子会话，维护项目内 .dsh-task 文档",
+      "k": [
+        "任务面板",
+        "SDD",
+        "跨会话",
+        "管家会话",
+        "任务文档"
+      ]
+    },
+    "yinguobing/dsh-video-gen": {
+      "s": "右侧栏本地出片工作台，人与 agent 共用参数草稿和素材库，对接本机 MiniMax-H3 tela",
+      "k": [
+        "视频生成",
+        "MiniMax-H3",
+        "tela",
+        "出片",
+        "素材库"
+      ]
+    },
+    "ymtao0908-lgtm/dsh-codearts-board": {
+      "s": "华为云 CodeArts 积分看板：多账号选号、用量账本、输入预算闸门，并把码道注册为 LLM 供应商",
+      "k": [
+        "CodeArts",
+        "华为云",
+        "积分看板",
+        "用量",
+        "码道"
+      ]
+    },
+    "yuuuuu778/dsh-reader-disguise": {
+      "s": "在对话列覆盖阅读 txt/epub，字体行距抄聊天区，Esc 即收起，书籍只留本机",
+      "k": [
+        "阅读器",
+        "epub",
+        "txt",
+        "伪装",
+        "小说",
+        "对话区"
+      ]
+    },
+    "ywx1510763412/dsh-fish-distance": {
+      "s": "按固定或随机时间主动向指定会话发消息，可附天气与作息，也可让模型决定发不发",
+      "k": [
+        "主动消息",
+        "定时提醒",
+        "作息",
+        "天气",
+        "陪伴"
+      ]
+    },
+    "z1339542575/dsh-mobile-remote-control": {
+      "s": "在侧栏开局域网或 Cloudflare 隧道，用 PIN 与二维码让手机浏览器远程操作本机 DSH",
+      "k": [
+        "手机远程",
+        "LAN",
+        "Cloudflare",
+        "PIN",
+        "二维码",
+        "mobile-companion"
+      ]
+    },
+    "z3377097916-web/agentrewind": {
+      "s": "不依赖 Git 的工作区快照与单文件回滚，注册 rewind_* 工具并带删除激增告警",
+      "k": [
+        "快照",
+        "回滚",
+        "time-machine",
+        "checkpoint",
+        "工作区"
+      ]
+    },
+    "z3377097916-web/diffbite": {
+      "s": "只对 diff 行做变异测试与 AI 敷衍检测，输出可核验的 PR 证据卡，并注册 DSH 工具",
+      "k": [
+        "变异测试",
+        "diff",
+        "AI-slop",
+        "mutation",
+        "代码质量"
+      ]
+    },
+    "z3377097916-web/dotrules": {
+      "s": "把 AGENT.spec.md 编译到多家 agent 规则文件，做 SHA-256 漂移门禁与规则健康检查",
+      "k": [
+        "AGENTS.md",
+        "规则编译",
+        "漂移检测",
+        "CLAUDE.md",
+        "linter"
+      ]
+    },
+    "z3377097916-web/relaymux": {
+      "s": "让 Codex、Gemini、Claude Code 等 CLI 互相委派任务，工作树沙箱与跨模型盲审",
+      "k": [
+        "多Agent",
+        "CLI桥接",
+        "worktree",
+        "跨模型",
+        "code review"
+      ]
+    },
+    "z3377097916-web/toolslim": {
+      "s": "把下游 MCP 工具收成四个元工具，用 BM25 按需展开 schema，并带危险工具防火墙",
+      "k": [
+        "MCP",
+        "token优化",
+        "工具路由",
+        "BM25",
+        "schema压缩"
+      ]
+    },
+    "zhiruiai/dsh-livo-mind-mem-plugin": {
+      "s": "把用户明确事实写入本地 SQLite，按原话出处召回，跨会话接续人物关系与约定",
+      "k": [
+        "长期记忆",
+        "MindMem",
+        "SQLite",
+        "记忆召回",
+        "PerLTQA"
+      ]
+    },
+    "zhiyuanvision-lang/archlens": {
+      "s": "本地解析代码依赖图，计算重构爆炸半径、循环依赖与分层违规，并给出 PageRank 导览",
+      "k": [
+        "架构图",
+        "爆炸半径",
+        "循环依赖",
+        "静态分析",
+        "ArchLens"
+      ]
+    },
+    "zhiyuanvision-lang/pactpulse": {
+      "s": "本地对照后端路由、OpenAPI 与前端调用，检测契约漂移，并提供 .http/SSE 运行与 mock",
+      "k": [
+        "OpenAPI",
+        "契约漂移",
+        "API客户端",
+        "mock",
+        "PactPulse"
+      ]
+    },
+    "zhiyuanvision-lang/schemadock": {
+      "s": "本地数据库 GUI 与 ER 图，给 SQL、Prisma、Drizzle 迁移打风险分，并在 SQLite 沙箱干跑",
+      "k": [
+        "数据库",
+        "ER图",
+        "迁移审计",
+        "Prisma",
+        "SchemaDock"
+      ]
+    },
+    "zhiyuanvision-lang/sheetforge": {
+      "s": "本地清洗 CSV 与 Excel：隐私画像、连接基数审计、保留公式的 xlsx 导出与 SVG 图表",
+      "k": [
+        "CSV",
+        "Excel",
+        "数据清洗",
+        "xlsx",
+        "SheetForge"
+      ]
+    },
+    "zhouinfo/dsh-linux-top": {
+      "s": "只读 Linux 系统监控：从 /proc 与 /sys 采样 CPU、内存、网络、磁盘与进程，渲染到 Web UI",
+      "k": [
+        "系统监控",
+        "htop",
+        "Linux",
+        "/proc",
+        "进程"
+      ]
+    },
+    "zhufei1000/dsh-usage-switch": {
+      "s": "侧栏按当前模型路由显示 OpenCode GO、Command Code 或 DeepSeek 额度，非当前路由不轮询",
+      "k": [
+        "用量",
+        "额度",
+        "OpenCode GO",
+        "Command Code",
+        "DeepSeek余额"
+      ]
+    },
+    "zhuoxiaoshuai/dsh-code-search": {
+      "s": "经 Zoekt 节点搜索代码：先确认仓库与分支，再按提交钉打开命中文件，避免 agent 猜路径",
+      "k": [
+        "代码搜索",
+        "Zoekt",
+        "code-search",
+        "提交钉",
+        "host-only"
+      ]
+    },
+    "zhuoxiaoshuai/dsh-plugin-template": {
+      "s": "DSH 插件模板：侧栏、工作台、宿主工具、技能、全量五套预设，带契约校验与构建套件",
+      "k": [
+        "插件模板",
+        "脚手架",
+        "template",
+        "plugin-kit",
+        "预设"
+      ]
+    },
+    "zjbb2000/dsh-bilibili-live": {
+      "s": "右侧栏最多九路 B 站直播网格，实时弹幕、关注开播、可拖成浮窗或对话区壁纸",
+      "k": [
+        "B站",
+        "直播",
+        "弹幕",
+        "bilibili",
+        "浮窗"
+      ]
+    },
+    "zjlgy610/dsh-memory-plugins": {
+      "s": "两个本机插件：用 SimHash 与 BM25 召回长对话记忆，并在空闲超时后注入时间提示",
+      "k": [
+        "记忆召回",
+        "BM25",
+        "SimHash",
+        "时间提示",
+        "长对话"
+      ]
+    },
+    "zswx-1/decision-playground": {
+      "s": "右侧栏决策台：把状态与 noul、choice、score 问题交给 System One 兼容提供商并归一化答案",
+      "k": [
+        "决策台",
+        "System One",
+        "noul",
+        "choice",
+        "score"
+      ]
+    },
+    "zuosus/dsh-pocket-kit": {
+      "s": "口袋工具箱：钉住应用内选目录、找回失败轮次吞掉的输入、工作区会话计数与可选删会话",
+      "k": [
+        "口袋工具箱",
+        "输入恢复",
+        "选目录",
+        "会话计数",
+        "pocket-kit"
       ]
     }
   }

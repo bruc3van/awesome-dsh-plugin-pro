@@ -46,48 +46,48 @@ No extra plugin required — add the curated index directly to DSH's built-in Di
 ## 🗺️ Ecosystem at a glance
 
 <!-- dsh:panorama:start -->
-As of 2026-12-10 the catalog lists **34,136** verified repositories. Here is the shape of it:
+As of 2026-12-10 the catalog lists **34,403** verified repositories. Here is the shape of it:
 
 ```mermaid
 mindmap
-  root((DSH ecosystem 34136))
-    UI and experience · 8434
+  root((DSH ecosystem 34403))
+    UI and experience · 8503
       Usage and billing panels
       Sidebar workbenches
       Skins and desktop pets
       Notifications and input
-    Agents automation workflows · 5682
+    Agents automation workflows · 5710
       Session and context management
       Scheduled loops and event wakeups
       Approval budget and checkpoints
-    Developer tools · 5433
+    Developer tools · 5481
       Git and diff
       Model gateways and keys
       Debugging and diagnostics
-    Utilities and more · 3811
+    Utilities and more · 3845
       Files and encodings
       Format conversion
-    Knowledge and research · 2362
+    Knowledge and research · 2383
       Knowledge bases and cross-session memory
       Deep research
       Academia and math
-    Design media and vision · 2330
+    Design media and vision · 2348
       Image understanding and OCR
       Design canvas and UI restoration
       Speech synthesis and recognition
-    Integrations and sharing · 1999
+    Integrations and sharing · 2019
       Chat import and sharing
       Remote access
       IM and external integrations
-    Ecosystem and resources · 1847
+    Ecosystem and resources · 1858
       Plugin markets and registries
       Skill libraries and plugin managers
       Templates and scaffolds
-    Web and browser · 1147
+    Web and browser · 1150
       Browser bridge and page control
       Web search with citations
       Archiving and web forensics
-    Multi-agent orchestration · 1091
+    Multi-agent orchestration · 1106
       Subagents and orchestration boards
       Fleets and agent teams
       Role division and acceptance checks
@@ -355,14 +355,14 @@ Community popularity by stars, from the 2026-12-10 snapshot. Repositories riding
 Screened recent projects, updated from time to time:
 
 | Project | Description | Created |
-| [regrevia/Oxrail](https://github.com/regrevia/Oxrail) | Drives the Chrome you are already signed in to: opens one dedicated tab, reads the page under a budget, hands controls back with numbers and clicks by number — your other windows are never touched. | 2026-09-04 |
-| [ilharp/dsh-im-more](https://github.com/ilharp/dsh-im-more) | Adds 13 two-way IM adapters to the official dsh-im: Telegram, Discord, Slack, DingTalk, OneBot, Matrix, Mail, WeCom and more. | 2026-11-28 |
-| [iTraceur/dsh-voice-to-text](https://github.com/iTraceur/dsh-voice-to-text) | Audio/video transcription workbench: local Whisper/Paraformer offline ASR, speaker diarization, per-sentence timestamps, md/srt export plus agent tools. | 2026-12-07 |
-| [YuYia222/dsh-bili-music](https://github.com/YuYia222/dsh-bili-music) | A Bilibili music player in the sidebar: QR login syncs follows and favorites, with search, lyric highlighting, three play modes and local playlists. | 2026-12-08 |
-| [kasanir/dsh-agent-office](https://github.com/kasanir/dsh-agent-office) | An animated pixel-art office for your agent team: members typing at desks, a courier delivering messages, a live task board — read-only session projection, nothing written. | 2026-12-08 |
-| [wzvx/dsh-aliyun-ops](https://github.com/wzvx/dsh-aliyun-ops) | Natural-language Alibaba Cloud ops: seven CLI tools to look up products, search APIs and run guarded ops commands, with confirmation on high-risk actions. | 2026-12-08 |
-| [Morpho0610/dsh-doubao-assistant](https://github.com/Morpho0610/dsh-doubao-assistant) | QR-login Doubao assistant: chat, Seedream image generation and Seedance video generation inside DSH, with credentials kept local. | 2026-12-06 |
-| [Vist233/dsh-auto-review-redact](https://github.com/Vist233/dsh-auto-review-redact) | A fail-closed safety review before tool execution, plus transparent egress secret masking with pass-through restore — on by default. | 2026-12-08 |
+| [Aletech-Solutions/dsh-generative](https://github.com/Aletech-Solutions/dsh-generative) | Sidebar ComfyUI studio on your own GPU: images, video, music, voice and 3D. | 2026-12-10 |
+| [atomic-kernel/dsh-imi](https://github.com/atomic-kernel/dsh-imi) | Turns QQ, WeChat, Telegram and Feishu into remote DSH entries: chat, tools, approvals and sessions stay in the IM window. | 2026-11-22 |
+| [kaipuyun/dsh-ucap-kb](https://github.com/kaipuyun/dsh-ucap-kb) | Connects Kapu Cloud's Kaiwu knowledge base: browse and upload in the sidebar, semantic search and KB management in chat. | 2026-12-09 |
+| [Meltllsy/dsh-session-attention](https://github.com/Meltllsy/dsh-session-attention) | System notifications and a chime when a background tab finishes a turn, asks a question or needs approval, plus a live-session bubble. | 2026-10-11 |
+| [KXL946/dsh-multi-model-council](https://github.com/KXL946/dsh-multi-model-council) | Ask several models in one conversation: vote, two-round debate, serial relay and rule routing. | 2026-12-09 |
+| [cjb1234567/dsh-desktop-remote](https://github.com/cjb1234567/dsh-desktop-remote) | Encrypted LAN hop into another computer's native DSH UI and workspace; sessions and tools stay on the host. | 2026-11-09 |
+| [nazharmooduto37-hue/dsh-kezhou](https://github.com/nazharmooduto37-hue/dsh-kezhou) | Select-to-ask overlay: answers stay on the card, never enter the conversation or interrupt the current task. | 2026-12-09 |
+| [hanjc24/dsh-thu-learn](https://github.com/hanjc24/dsh-thu-learn) | Tsinghua Web Learning in DSH: timetable, exams, notices, homework and files, with local student-id binding and approval. | 2026-12-08 |
 
 ## 📣 Author showcase
 
@@ -389,11 +389,11 @@ Self-submitted recommendations from plugin authors, following the [contributing 
 - **Layered: curated picks + full index:** the front page carries curated featured picks and the showcase preview; [CATALOG.md](./CATALOG.md) and its per-category volumes list every reviewed repository; new repositories first enter the [review queue](./data/review/pending.md) and appear after review and merge (convention: [data/review/README.md](./data/review/README.md)).
 - **Automated data, curated recommendations:** the raw snapshot and the review queue refresh daily by script; the catalog and Top 200 leaderboard are regenerated after successful daily snapshots and review merges (generators: [scripts/merge.mjs](./scripts/merge.mjs), [scripts/top.mjs](./scripts/top.mjs), switchable back to Top 100); the home-page featured picks, showcase, and recently-joined sections are maintained separately, so polluted API data (star inflation, topic riders) never rewrites recommendations automatically.
 - **Riders removed:** repositories carrying the `dsh-plugin` topic without being DSH plugins (the platform itself, other agent tools, competing catalogs) and blacklisted repositories are excluded from the catalog and leaderboard, with per-repo reasons recorded in [data/curated.json](./data/curated.json) (the leaderboard additionally honors `leaderboard_exclusions` for repos that stay in the catalog but do not rank) — auditable and contestable at any time.
-- **Auditable review trail:** every inclusion decision can be checked — approval dates live in [data/approved.json](./data/approved.json), and each removal or leaderboard exclusion carries its reason in [data/curated.json](./data/curated.json); bulk reviews additionally keep a narrative record (e.g. the [2026-12-10 review log](./data/review/2026-12-10.md)), and the whole workflow is documented in [data/review/README.md](./data/review/README.md).
+- **Auditable review trail:** every inclusion decision can be checked — approval dates live in [data/approved.json](./data/approved.json), and each removal or leaderboard exclusion carries its reason in [data/curated.json](./data/curated.json); bulk reviews additionally keep a narrative record (e.g. the [2026-12-11 review log](./data/review/2026-12-11.md)), and the whole workflow is documented in [data/review/README.md](./data/review/README.md).
 - **Market data (npm feed):** [awesome-dsh-plugin-feed](https://www.npmjs.com/package/awesome-dsh-plugin-feed) publishes `market-catalog-v4.json` (schema 4 compact catalog with install status and mappings, the subscription, and editorial picks) and `packages.json` (the install-mapping source). It is projected by `scripts/safe-market-catalog.mjs`, packaged by `publish-npm-feed.mjs`, and mirrored through npmmirror. Schema 3 has been retired. See the [consumer specification](https://github.com/bruc3van/dsh-market-pro/blob/master/docs/market-json-spec.md).
 - **Chinese by default, bilingual:** native readability for the main audience, with a dedicated English entry point.
 
-As of 2026-12-10, the catalog lists **34,136** repositories across **42** primary languages; **31,434** declare a license and **33,745** are neither archived nor disabled (the catalog updates after each review merge — see [CATALOG.md](./CATALOG.md) for current numbers).
+As of 2026-12-10, the catalog lists **34,403** repositories across **42** primary languages; **31,671** declare a license and **34,011** are neither archived nor disabled (the catalog updates after each review merge — see [CATALOG.md](./CATALOG.md) for current numbers).
 
 ## ⚠️ Usage & safety
 

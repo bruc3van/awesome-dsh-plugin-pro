@@ -46,48 +46,48 @@
 ## 🗺️ 生态全景
 
 <!-- dsh:panorama:start -->
-截至 2026-12-10 共收录 **34136** 个经核实的仓库。它们长这样：
+截至 2026-12-10 共收录 **34403** 个经核实的仓库。它们长这样：
 
 ```mermaid
 mindmap
-  root((DSH 插件生态 34136))
-    界面与体验 · 8434
+  root((DSH 插件生态 34403))
+    界面与体验 · 8503
       用量与计费面板
       侧边栏工作台
       皮肤与桌面宠物
       通知与输入增强
-    Agent 自动化与工作流 · 5682
+    Agent 自动化与工作流 · 5710
       会话与上下文管理
       定时循环与事件唤醒
       审批、预算与检查点
-    开发者工具 · 5433
+    开发者工具 · 5481
       Git 与 diff
       模型网关与密钥
       调试与诊断
-    实用工具与其他 · 3811
+    实用工具与其他 · 3845
       文件与编码
       格式转换
-    知识与研究 · 2362
+    知识与研究 · 2383
       知识库与跨会话记忆
       深度研究
       学术与数学
-    设计媒体与视觉 · 2330
+    设计媒体与视觉 · 2348
       图片理解与 OCR
       设计画布与 UI 还原
       语音合成与识别
-    集成与分享 · 1999
+    集成与分享 · 2019
       会话导入与分享
       远程访问
       IM 与外部集成
-    生态与资源 · 1847
+    生态与资源 · 1858
       插件市场与注册表
       技能库与插件管家
       开发模板与脚手架
-    网页与浏览器 · 1147
+    网页与浏览器 · 1150
       浏览器桥接与页面操作
       网页搜索与引用
       归档与网页取证
-    多 Agent 编排协作 · 1091
+    多 Agent 编排协作 · 1106
       子代理与编排看板
       舰队与团队协作
       角色分工与任务验收
@@ -355,14 +355,14 @@ mindmap
 近期筛选收录的新项目，不定期更新：
 
 | 项目 | 简介 | 创建日期 |
-| [regrevia/Oxrail](https://github.com/regrevia/Oxrail) | 驱动你已登录的 Chrome：开一个专属标签页读页面、控件带编号交还、按编号点击，别处的窗口不碰。 | 2026-09-04 |
-| [ilharp/dsh-im-more](https://github.com/ilharp/dsh-im-more) | 给官方 dsh-im 加 13 个 IM 双向适配器：Telegram、Discord、Slack、钉钉、OneBot、Matrix、邮件、企业微信等。 | 2026-11-28 |
-| [iTraceur/dsh-voice-to-text](https://github.com/iTraceur/dsh-voice-to-text) | 音视频转逐字稿工作台：本地 Whisper/Paraformer 离线识别、说话人分离、逐句时间戳，md/srt 导出加 Agent 工具。 | 2026-12-07 |
-| [YuYia222/dsh-bili-music](https://github.com/YuYia222/dsh-bili-music) | 侧栏里听 B 站音乐：扫码登录同步关注收藏，搜索、歌词高亮、三种播放模式与本地歌单。 | 2026-12-08 |
-| [kasanir/dsh-agent-office](https://github.com/kasanir/dsh-agent-office) | 像素画风办公室实时呈现 Agent 团队：成员在工位打字、信使送信、任务板同步，只读会话投影不写盘。 | 2026-12-08 |
-| [wzvx/dsh-aliyun-ops](https://github.com/wzvx/dsh-aliyun-ops) | 自然语言管阿里云：七个 CLI 工具查产品、搜 API、带护栏执行运维命令，高危操作需确认。 | 2026-12-08 |
-| [Morpho0610/dsh-doubao-assistant](https://github.com/Morpho0610/dsh-doubao-assistant) | 扫码登录豆包：在 DSH 里直接对话、Seedream 生图与 Seedance 生视频，登录态只存本机。 | 2026-12-06 |
-| [Vist233/dsh-auto-review-redact](https://github.com/Vist233/dsh-auto-review-redact) | 工具执行前加一道 fail-closed 安全审查，出站请求掩码密钥、回流透明还原，默认开启。 | 2026-12-08 |
+| [Aletech-Solutions/dsh-generative](https://github.com/Aletech-Solutions/dsh-generative) | 侧栏接本地 ComfyUI：用自有 GPU 生成图像、视频、音乐、语音与 3D。 | 2026-12-10 |
+| [atomic-kernel/dsh-imi](https://github.com/atomic-kernel/dsh-imi) | 把 QQ、微信、Telegram、飞书做成 DSH 的远程入口：对话、工具、审批与会话都在聊天窗口完成。 | 2026-11-22 |
+| [kaipuyun/dsh-ucap-kb](https://github.com/kaipuyun/dsh-ucap-kb) | 把开普云开悟知识库接到 DSH：侧栏浏览上传文件，对话里做语义检索与知识库管理。 | 2026-12-09 |
+| [Meltllsy/dsh-session-attention](https://github.com/Meltllsy/dsh-session-attention) | 后台标签页在回合结束、提问或审批时发系统通知与提示音，并显示活跃会话悬浮球。 | 2026-10-11 |
+| [KXL946/dsh-multi-model-council](https://github.com/KXL946/dsh-multi-model-council) | 一次对话里并行问多个模型：投票聚合、两轮辩论、串行接力与规则路由。 | 2026-12-09 |
+| [cjb1234567/dsh-desktop-remote](https://github.com/cjb1234567/dsh-desktop-remote) | 受信局域网加密直连进入远端电脑的原生 DSH 界面与工作区，会话和工具留在 Host。 | 2026-11-09 |
+| [nazharmooduto37-hue/dsh-kezhou](https://github.com/nazharmooduto37-hue/dsh-kezhou) | 划词弹出解析/提问浮层：答案只在卡片里，不写入对话上下文，也不打断当前任务。 | 2026-12-09 |
+| [hanjc24/dsh-thu-learn](https://github.com/hanjc24/dsh-thu-learn) | 把清华网络学堂接入 DSH：课表、考试、公告、作业与文件，本机完成学号关联与审批提交。 | 2026-12-08 |
 
 ## 📣 作者自荐
 
@@ -389,11 +389,11 @@ mindmap
 - **精选推荐 + 全量索引分层：** 首页只放经过筛选的精选推荐与自荐预览；[CATALOG.md](./CATALOG.md) 及其分类分册收录全部经审核的仓库；新增仓库先进入[待审核队列](./data/review/pending.md)，审核后合并（约定见 [data/review/README.md](./data/review/README.md)）。
 - **数据自动、推荐受控：** 原始快照与待审核队列每天由脚本自动刷新；全量目录与 Top 200 热度榜在每日快照成功及审核合并后重新生成（生成逻辑见 [scripts/merge.mjs](./scripts/merge.mjs) 与 [scripts/top.mjs](./scripts/top.mjs)，可随时切回 Top 100）；首页精选推荐、自荐与最近加入独立维护，避免刷星、蹭 Topic 等被污染的接口数据直接改写推荐内容。
 - **剔除蹭热度条目：** 带 `dsh-plugin` Topic 但并非 DSH 插件的仓库（平台本体、其他 Agent 工具、同名目录站等）以及拉黑仓库不计入目录与榜单，理由逐条记录在 [data/curated.json](./data/curated.json)（榜单另有 `leaderboard_exclusions`：保留在目录中、但不参与榜单排序的仓库），可随时复查与质疑。
-- **审核留痕：** 每个收录决定都可回查——核准日期在 [data/approved.json](./data/approved.json)，剔除与榜单排除理由逐条记录在 [data/curated.json](./data/curated.json)；大批量审核另附存档记录（如 [2026-12-10 审核记录](./data/review/2026-12-10.md)），全流程约定见 [data/review/README.md](./data/review/README.md)。
+- **审核留痕：** 每个收录决定都可回查——核准日期在 [data/approved.json](./data/approved.json)，剔除与榜单排除理由逐条记录在 [data/curated.json](./data/curated.json)；大批量审核另附存档记录（如 [2026-12-11 审核记录](./data/review/2026-12-11.md)），全流程约定见 [data/review/README.md](./data/review/README.md)。
 - **市场数据（npm feed）：** [awesome-dsh-plugin-feed](https://www.npmjs.com/package/awesome-dsh-plugin-feed) 发布 `market-catalog-v4.json`（schema 4 紧凑目录：含安装状态与映射、官方订阅及编辑精选）和 `packages.json`（安装映射源）；由 `scripts/safe-market-catalog.mjs` 投影、`publish-npm-feed.mjs` 打包，国内经 npmmirror 镜像分发。schema 3 已下线。字段见下游的[消费协议](https://github.com/bruc3van/dsh-market-pro/blob/master/docs/market-json-spec.md)。
 - **中文默认，中英双语：** 普通用户可以直接理解，英文读者也有独立入口。
 
-截至 2026-12-10，全量目录收录 **34136** 个仓库、**42** 种主要语言；其中 **31434** 个声明了许可证，**33745** 个未归档且未禁用（目录随审核合并更新，最新统计以 [CATALOG.md](./CATALOG.md) 为准）。
+截至 2026-12-10，全量目录收录 **34403** 个仓库、**42** 种主要语言；其中 **31671** 个声明了许可证，**34011** 个未归档且未禁用（目录随审核合并更新，最新统计以 [CATALOG.md](./CATALOG.md) 为准）。
 
 ## ⚠️ 使用与安全
 

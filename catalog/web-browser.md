@@ -4,9 +4,9 @@ DSH 插件全量目录的「网页与浏览器（A–M）」分册 / The "Web & 
 
 [← 目录总览 / Catalog index](../CATALOG.md) · [中文首页](../README.md) · [English home](../README_EN.md) · [Star Top 200](../TOP200.md) · [JSON data](../data/repositories.json)
 
-- 本册收录 / Entries in this volume: **642**
+- 本册收录 / Entries in this volume: **643**
 - 快照日期 / Snapshot date: **2026-12-10 UTC**
-- 最近人工复核 / Last review merge: **2026-12-10**
+- 最近人工复核 / Last review merge: **2026-12-11**
 
 | Project | Description | Language | Stars | License | Updated |
 | --- | --- | --- | ---: | --- | --- |
@@ -500,6 +500,7 @@ DSH 插件全量目录的「网页与浏览器（A–M）」分册 / The "Web & 
 | [herminger/dsh-web-search-responses](https://github.com/herminger/dsh-web-search-responses) | DSH ctx.web search provider that reuses the conversation model's OpenAI Responses built-in web_search | JavaScript | 0 | MIT | 2026-11-23 |
 | [hexiaowu/dsh-web-search-zai](https://github.com/hexiaowu/dsh-web-search-zai) | Z.ai / Zhipu GLM web-search provider for DeepSeek Harness (ctx.web) | JavaScript | 0 | MIT | 2026-11-15 |
 | [hezheyihuan/dsh-open-deepseek-web](https://github.com/hezheyihuan/dsh-open-deepseek-web) | Open chat.deepseek.com in a standalone Chrome app window from a DSH sidebar button. | JavaScript | 0 | MIT | 2026-11-09 |
+| [hiqishen/dsh-plugins](https://github.com/hiqishen/dsh-plugins) | DeepSeek Harness 插件 monorepo 与独立 npm 包 | TypeScript | 0 | — | 2026-12-09 |
 | [hisence999/dsh-browser](https://github.com/hisence999/dsh-browser) | Chrome 浏览器扩展 + DeepSeek Harness 插件：让 AI Agent 通过 CDP 直接操控你的真实浏览器（继承登录态，无需重登）。 | JavaScript | 0 | AGPL-3.0 | 2026-11-06 |
 | [hiyisen/dsh-plugin](https://github.com/hiyisen/dsh-plugin) | DSH 插件合集：dsh-downloader 资源下载（小红书/抖音/HLS/yt-dlp，DSH 左栏面板） | JavaScript | 0 | — | 2026-12-04 |
 | [hjnvv00v/dsh-web-search-tavily-relay](https://github.com/hjnvv00v/dsh-web-search-tavily-relay) | Tavily-compatible web search provider for the DeepSeek Harness web seam (ctx.web): the official Tavily API, a Tavily-shaped relay, or an OpenAI-compatible gateway, all from configuration | JavaScript | 0 | MIT | 2026-10-09 |
