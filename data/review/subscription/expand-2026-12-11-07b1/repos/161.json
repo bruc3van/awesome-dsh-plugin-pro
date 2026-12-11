@@ -1,0 +1,74 @@
+{
+  "full_name": "wh131462/dsh-git-commit",
+  "originalPosition": 161,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 161,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-11T07:48:07.954Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "8c73505ab54ebe1b0e069fbfc694c045190fd388f2aa0fabb99758255c6dcea6",
+      "url": "https://github.com/wh131462/dsh-git-commit/blob/655e70af190be7dcb51df2ab60b4b493046dbf7f/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README_CN.md",
+      "sha256": "74f9f94246f6ac48dcba8ac028d886df164fefdc646db3919ee4358cc24cef3f",
+      "url": "https://github.com/wh131462/dsh-git-commit/blob/655e70af190be7dcb51df2ab60b4b493046dbf7f/README_CN.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@eternalheart/dsh-git-commit",
+      "version": "2.4.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/wh131462/dsh-git-commit",
+        "commit": "655e70af190be7dcb51df2ab60b4b493046dbf7f"
+      },
+      "manifestSha256": "fb525af302769a0dde9cb1df34f1d327a975712310ca1b41611d2c80cdcf799b",
+      "manifestUrl": "https://github.com/wh131462/dsh-git-commit/blob/655e70af190be7dcb51df2ab60b4b493046dbf7f/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "@eternalheart/dsh-git-commit",
+        "versions": [
+          {
+            "version": "2.4.0",
+            "publishTimestamp": 1795743490,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/wh131462/dsh-git-commit",
+              "commit": "655e70af190be7dcb51df2ab60b4b493046dbf7f"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/wh131462/dsh-git-commit",
+    "commit": "655e70af190be7dcb51df2ab60b4b493046dbf7f",
+    "releaseTags": 3,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-11T07:48:09.734Z"
+}

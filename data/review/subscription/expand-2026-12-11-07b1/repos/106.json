@@ -1,0 +1,50 @@
+{
+  "full_name": "vansonffff/dsh-workplace-pro",
+  "originalPosition": 106,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 106,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-11T07:47:52.263Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "59a39fde9cadc959a54fca2f35281e0aa6af52b46534503bc32c9de38ed3cf86",
+      "url": "https://github.com/vansonffff/dsh-workplace-pro/blob/f0b11003314c872d700adfeee6de805e35dad53a/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-workplace-pro",
+      "version": "0.2.0-rc.3",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/vansonffff/dsh-workplace-pro",
+        "commit": "f0b11003314c872d700adfeee6de805e35dad53a"
+      },
+      "manifestSha256": "8c466267b2e705e198f712b4585995f9111d5e5e59b5a067eb41ff08325ed447",
+      "manifestUrl": "https://github.com/vansonffff/dsh-workplace-pro/blob/f0b11003314c872d700adfeee6de805e35dad53a/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/vansonffff/dsh-workplace-pro",
+    "commit": "f0b11003314c872d700adfeee6de805e35dad53a",
+    "releaseTags": 2,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "manual_install_review",
+  "finishedAt": "2026-12-11T07:47:53.863Z"
+}

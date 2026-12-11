@@ -1,0 +1,75 @@
+{
+  "full_name": "suanlv/dsh-local-compute-pool",
+  "originalPosition": 23,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 23,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-11T07:47:28.513Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "97312fc730b72610dcf31253f5c1d6415712dd776bd5a8079169a39d6222dba9",
+      "url": "https://github.com/suanlv/dsh-local-compute-pool/blob/3d2d693be2062455e4f50a67292c7729e399d460/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.zh.md",
+      "sha256": "8b9a3dcfad5a971e9df96bcfc988fa738fc272fda4ffed9c6285c18a90727a1c",
+      "url": "https://github.com/suanlv/dsh-local-compute-pool/blob/3d2d693be2062455e4f50a67292c7729e399d460/README.zh.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "plugin/README.md",
+      "sha256": "5cb239923046d5498ce4113e0dd3e34f2c5dd38db8ba425c177cc08c908285f2",
+      "url": "https://github.com/suanlv/dsh-local-compute-pool/blob/3d2d693be2062455e4f50a67292c7729e399d460/plugin/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "plugin/README.en.md",
+      "sha256": "4ce53d0a8e92f308427c7d60d330b2ecc017cc8434da5741e6b90e87ee5f50e6",
+      "url": "https://github.com/suanlv/dsh-local-compute-pool/blob/3d2d693be2062455e4f50a67292c7729e399d460/plugin/README.en.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-local-compute-pool",
+      "version": "0.7.0",
+      "path": "plugin",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/suanlv/dsh-local-compute-pool",
+        "commit": "3d2d693be2062455e4f50a67292c7729e399d460",
+        "path": "plugin"
+      },
+      "manifestSha256": "26090f606ce149c76c506696eae6d220868e68568619472954de31dd792491b2",
+      "manifestUrl": "https://github.com/suanlv/dsh-local-compute-pool/blob/3d2d693be2062455e4f50a67292c7729e399d460/plugin/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/suanlv/dsh-local-compute-pool",
+    "commit": "3d2d693be2062455e4f50a67292c7729e399d460",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-11T07:47:30.869Z"
+}

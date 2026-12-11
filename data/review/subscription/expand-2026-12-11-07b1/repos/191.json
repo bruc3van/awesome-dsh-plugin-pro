@@ -1,0 +1,66 @@
+{
+  "full_name": "wqx11235/dsh-github-profile",
+  "originalPosition": 191,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 191,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-11T07:48:16.510Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "edee316398a65c4349dc8b7536bab85ded84df9ed1516370d8ec32543519ea38",
+      "url": "https://github.com/wqx11235/dsh-github-profile/blob/978663494c62c59f70f1d0a66044ce0e3f68b4b0/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-github-profile",
+      "version": "0.1.4",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/wqx11235/dsh-github-profile",
+        "commit": "978663494c62c59f70f1d0a66044ce0e3f68b4b0"
+      },
+      "manifestSha256": "6e81c288ffcac09fac481457c8db4eedca5ebb01b2341cb933bb001c2fa4d92c",
+      "manifestUrl": "https://github.com/wqx11235/dsh-github-profile/blob/978663494c62c59f70f1d0a66044ce0e3f68b4b0/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-github-profile",
+        "versions": [
+          {
+            "version": "0.1.4",
+            "publishTimestamp": 1794240517,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/wqx11235/dsh-github-profile",
+              "commit": "978663494c62c59f70f1d0a66044ce0e3f68b4b0"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/wqx11235/dsh-github-profile",
+    "commit": "978663494c62c59f70f1d0a66044ce0e3f68b4b0",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-11T07:48:17.793Z"
+}

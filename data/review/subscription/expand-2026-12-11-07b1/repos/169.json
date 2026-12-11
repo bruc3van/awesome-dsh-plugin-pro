@@ -1,0 +1,58 @@
+{
+  "full_name": "windf1y/dsh-img-pin",
+  "originalPosition": 169,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 169,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-11T07:48:10.687Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "df2c47f88c90a3ec8af8c85099264820d9a6ee0e1daa9892028bd71f950bf9fd",
+      "url": "https://github.com/windf1y/dsh-img-pin/blob/099f395cfc7c226d1575ed697f16974d26b10aae/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.en.md",
+      "sha256": "1fbef8f2d632c19a8c40d8594d6d2721b551aa81bd9cc35d1c437fb20e17baaf",
+      "url": "https://github.com/windf1y/dsh-img-pin/blob/099f395cfc7c226d1575ed697f16974d26b10aae/README.en.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-img-pin",
+      "version": "0.3.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/windf1y/dsh-img-pin",
+        "commit": "099f395cfc7c226d1575ed697f16974d26b10aae"
+      },
+      "manifestSha256": "1a9fd40cc7c442066c2962bb7a7ea6a6ee227559ea9373694527661b930515e5",
+      "manifestUrl": "https://github.com/windf1y/dsh-img-pin/blob/099f395cfc7c226d1575ed697f16974d26b10aae/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/windf1y/dsh-img-pin",
+    "commit": "099f395cfc7c226d1575ed697f16974d26b10aae",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-11T07:48:12.254Z"
+}

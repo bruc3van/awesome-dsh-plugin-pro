@@ -1,0 +1,55 @@
+{
+  "full_name": "wangcd1313/dsh-plugin-speak",
+  "originalPosition": 134,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 134,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-11T07:48:00.875Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "fbc98a58a8745d1193933c542875c1f23b18fc52b772e2f83203169031ee5d86",
+      "url": "https://github.com/wangcd1313/dsh-plugin-speak/blob/a886097a18ea06207e3a64ddd0fb5a821fca2061/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/wangcd1313/dsh-plugin-speak",
+    "commit": "a886097a18ea06207e3a64ddd0fb5a821fca2061",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "rootManifest": {
+    "name": "dsh-plugin-speak",
+    "version": "0.2.0",
+    "dsh": {
+      "client": {
+        "platform": "web",
+        "inject": [
+          "@deepseek-ai/dsh-client-locale",
+          "@deepseek-ai/dsh-client-ui-settings",
+          "@deepseek-ai/dsh-client-ui-settings-general"
+        ]
+      },
+      "compatibility": {
+        "profiles": [
+          "web",
+          "desktop"
+        ]
+      }
+    },
+    "engines": null
+  },
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-11T07:48:02.554Z"
+}

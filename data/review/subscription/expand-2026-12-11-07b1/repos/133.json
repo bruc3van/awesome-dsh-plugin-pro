@@ -1,0 +1,74 @@
+{
+  "full_name": "wangbobo-coder/dsh-mcp-manager",
+  "originalPosition": 133,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 133,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-11T07:48:00.559Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "652239aeb089535fbd8e3e7aa939765a4d1d977463fbede4e19cd2992aa17f53",
+      "url": "https://github.com/wangbobo-coder/dsh-mcp-manager/blob/eab5a61ccad3071937f45f7307dd00dc93da2eb2/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.en.md",
+      "sha256": "6b7d30e859e223ee47d88f7be7de0ee4c6c5371f58c3ab94d5127111682041cf",
+      "url": "https://github.com/wangbobo-coder/dsh-mcp-manager/blob/eab5a61ccad3071937f45f7307dd00dc93da2eb2/README.en.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@oh-agent/dsh-mcp-manager",
+      "version": "0.1.6",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/wangbobo-coder/dsh-mcp-manager",
+        "commit": "eab5a61ccad3071937f45f7307dd00dc93da2eb2"
+      },
+      "manifestSha256": "cf3b9f7662dd13b4bd98c3f3a467bf92395a050032a9a9b6a6b2c558eed93d5e",
+      "manifestUrl": "https://github.com/wangbobo-coder/dsh-mcp-manager/blob/eab5a61ccad3071937f45f7307dd00dc93da2eb2/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "@oh-agent/dsh-mcp-manager",
+        "versions": [
+          {
+            "version": "0.1.6",
+            "publishTimestamp": 1793780462,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/wangbobo-coder/dsh-mcp-manager",
+              "commit": "eab5a61ccad3071937f45f7307dd00dc93da2eb2"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/wangbobo-coder/dsh-mcp-manager",
+    "commit": "eab5a61ccad3071937f45f7307dd00dc93da2eb2",
+    "releaseTags": 6,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-11T07:48:02.092Z"
+}

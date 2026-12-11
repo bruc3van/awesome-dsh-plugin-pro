@@ -1,0 +1,77 @@
+{
+  "full_name": "svestar/dsh-readpilot",
+  "originalPosition": 44,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 44,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-11T07:47:35.458Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "22282d6cf72ef39f37640455b0ae4aba0d9df486d7ea8a08f4491366390925f2",
+      "url": "https://github.com/svestar/dsh-readpilot/blob/a7f9eafc671d9819f9856ee553259fcef653de00/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.en.md",
+      "sha256": "a6d4174945bd570d0b11e3f3192152c8d8ca1206996a496feca3fa023e3c43d3",
+      "url": "https://github.com/svestar/dsh-readpilot/blob/a7f9eafc671d9819f9856ee553259fcef653de00/README.en.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-readpilot",
+      "version": "0.7.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/svestar/dsh-readpilot",
+        "commit": "a7f9eafc671d9819f9856ee553259fcef653de00"
+      },
+      "manifestSha256": "5156abfe384223d532fe8ae3012417b8cb3a49ab0a58a80c367cfb83cae7e0de",
+      "manifestUrl": "https://github.com/svestar/dsh-readpilot/blob/a7f9eafc671d9819f9856ee553259fcef653de00/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.2-rc.2 <0.3.0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-readpilot",
+        "versions": [
+          {
+            "version": "0.7.0",
+            "publishTimestamp": 1796144336,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/svestar/dsh-readpilot",
+              "commit": "a7f9eafc671d9819f9856ee553259fcef653de00"
+            },
+            "engines": {
+              "dsh": ">=0.2.2-rc.2 <0.3.0"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/svestar/dsh-readpilot",
+    "commit": "a7f9eafc671d9819f9856ee553259fcef653de00",
+    "releaseTags": 11,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-11T07:47:37.321Z"
+}

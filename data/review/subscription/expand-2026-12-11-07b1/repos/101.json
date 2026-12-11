@@ -1,0 +1,50 @@
+{
+  "full_name": "usi112/dsh-go-prompt-polish",
+  "originalPosition": 101,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 101,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-11T07:47:50.800Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "996af95622dfca763ae5417a40563bda97232e53bee8d0a212e268892bb48b10",
+      "url": "https://github.com/usi112/dsh-go-prompt-polish/blob/48847595eeae4be234ceec5fc29ad0398dc0ec13/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "local-prompt-polish",
+      "version": "1.7.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/usi112/dsh-go-prompt-polish",
+        "commit": "48847595eeae4be234ceec5fc29ad0398dc0ec13"
+      },
+      "manifestSha256": "bf52278b64b9baa9ae9f1210dcb10d11188912224b17127b85c14209cf2ca08c",
+      "manifestUrl": "https://github.com/usi112/dsh-go-prompt-polish/blob/48847595eeae4be234ceec5fc29ad0398dc0ec13/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/usi112/dsh-go-prompt-polish",
+    "commit": "48847595eeae4be234ceec5fc29ad0398dc0ec13",
+    "releaseTags": 8,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "manual_install_review",
+  "finishedAt": "2026-12-11T07:47:52.262Z"
+}

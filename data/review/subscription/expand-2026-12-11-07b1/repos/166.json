@@ -1,0 +1,66 @@
+{
+  "full_name": "williamchen520/dsh-coding-tool",
+  "originalPosition": 166,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 166,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-11T07:48:10.070Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "840643b428375280d8676446d0979d63d98e016f29bfff8f95e6800ebcf8023f",
+      "url": "https://github.com/williamchen520/dsh-coding-tool/blob/a88bf6678703f819af0a4ee916f9defebb684589/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-coding-tool",
+      "version": "0.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/williamchen520/dsh-coding-tool",
+        "commit": "a88bf6678703f819af0a4ee916f9defebb684589"
+      },
+      "manifestSha256": "ea6b97840b65de0b5b28598e09410b5063df2d53071a713a1125552c7703afa4",
+      "manifestUrl": "https://github.com/williamchen520/dsh-coding-tool/blob/a88bf6678703f819af0a4ee916f9defebb684589/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-coding-tool",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1795176188,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/williamchen520/dsh-coding-tool",
+              "commit": "a88bf6678703f819af0a4ee916f9defebb684589"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/williamchen520/dsh-coding-tool",
+    "commit": "a88bf6678703f819af0a4ee916f9defebb684589",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-11T07:48:11.719Z"
+}

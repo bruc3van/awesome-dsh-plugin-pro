@@ -1,0 +1,77 @@
+{
+  "full_name": "wbushihenshuai-design/dsh-error-improvement",
+  "originalPosition": 145,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 145,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-11T07:48:03.506Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "04cdb4eabb5ad925b69140d473024c02226cb481658c1cf40a6b52e5d349edd3",
+      "url": "https://github.com/wbushihenshuai-design/dsh-error-improvement/blob/853b1145d8c401446a873eac17cc50efc5a61f75/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.zh.md",
+      "sha256": "e5aecf3514b118e862a04e635ce53709244e831158a2a754a20e90d595105bdd",
+      "url": "https://github.com/wbushihenshuai-design/dsh-error-improvement/blob/853b1145d8c401446a873eac17cc50efc5a61f75/README.zh.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-error-improvement",
+      "version": "0.3.1",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/wbushihenshuai-design/dsh-error-improvement",
+        "commit": "853b1145d8c401446a873eac17cc50efc5a61f75"
+      },
+      "manifestSha256": "efc5f68c818ba0f98041368e26531f135c67c24098611cf72fd9e0679425ece1",
+      "manifestUrl": "https://github.com/wbushihenshuai-design/dsh-error-improvement/blob/853b1145d8c401446a873eac17cc50efc5a61f75/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.1.2-rc.1 <0.2.0-0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": false,
+      "plugin": {
+        "name": "dsh-error-improvement",
+        "versions": [
+          {
+            "version": "0.3.1",
+            "publishTimestamp": 1790690035,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/wbushihenshuai-design/dsh-error-improvement",
+              "commit": "853b1145d8c401446a873eac17cc50efc5a61f75"
+            },
+            "engines": {
+              "dsh": ">=0.1.2-rc.1 <0.2.0-0"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/wbushihenshuai-design/dsh-error-improvement",
+    "commit": "853b1145d8c401446a873eac17cc50efc5a61f75",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-11T07:48:05.287Z"
+}

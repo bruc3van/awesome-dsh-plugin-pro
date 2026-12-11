@@ -1,0 +1,85 @@
+{
+  "full_name": "wavachao/dsh-citeweave",
+  "originalPosition": 143,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 143,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-11T07:48:03.105Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "be4cb5d72fe457598e229d0a7cf392d1041d91214b3620363bf3764460261fac",
+      "url": "https://github.com/wavachao/dsh-citeweave/blob/4248e02a9fdd30ab3e64f4cb5951e5b85d131cf4/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.zh-CN.md",
+      "sha256": "6c1a283ff129f53c2a5267f4640c53573240080958eb83a4b03d7afa032bad34",
+      "url": "https://github.com/wavachao/dsh-citeweave/blob/4248e02a9fdd30ab3e64f4cb5951e5b85d131cf4/README.zh-CN.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "docs/images/README.md",
+      "sha256": "ab3af93766cef403134d573af2e0432ee15ab23fa19c220d9db05084a53f0bc0",
+      "url": "https://github.com/wavachao/dsh-citeweave/blob/4248e02a9fdd30ab3e64f4cb5951e5b85d131cf4/docs/images/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-citeweave",
+      "version": "0.5.1",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/wavachao/dsh-citeweave",
+        "commit": "4248e02a9fdd30ab3e64f4cb5951e5b85d131cf4"
+      },
+      "manifestSha256": "adeb952a18e7b4c0752bd5a3c21dde28300d7de54763eed3a5147997d73388c2",
+      "manifestUrl": "https://github.com/wavachao/dsh-citeweave/blob/4248e02a9fdd30ab3e64f4cb5951e5b85d131cf4/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": "0.2.1-rc.2",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-citeweave",
+        "versions": [
+          {
+            "version": "0.5.1",
+            "publishTimestamp": 1792547944,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/wavachao/dsh-citeweave",
+              "commit": "4248e02a9fdd30ab3e64f4cb5951e5b85d131cf4"
+            },
+            "engines": {
+              "dsh": "0.2.1-rc.2"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/wavachao/dsh-citeweave",
+    "commit": "4248e02a9fdd30ab3e64f4cb5951e5b85d131cf4",
+    "releaseTags": 8,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-11T07:48:04.973Z"
+}

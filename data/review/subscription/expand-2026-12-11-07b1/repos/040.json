@@ -1,0 +1,66 @@
+{
+  "full_name": "superqin7/dsh-tr-bridge",
+  "originalPosition": 40,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 40,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-11T07:47:34.031Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "d3a9be42b40e6f149fa4651b30622fe56f5a6467568464dc636d68c2aa93512b",
+      "url": "https://github.com/superqin7/dsh-tr-bridge/blob/a45f7d4c92b7116c87bea07b475d27aa26dabd7e/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-tr-bridge",
+      "version": "0.4.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/superqin7/dsh-tr-bridge",
+        "commit": "a45f7d4c92b7116c87bea07b475d27aa26dabd7e"
+      },
+      "manifestSha256": "bb1ba7e0ee2337c51d741ab7b35e69278483250fe21c53ee366f7ffc52466d3d",
+      "manifestUrl": "https://github.com/superqin7/dsh-tr-bridge/blob/a45f7d4c92b7116c87bea07b475d27aa26dabd7e/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-tr-bridge",
+        "versions": [
+          {
+            "version": "0.4.0",
+            "publishTimestamp": 1795054929,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/superqin7/dsh-tr-bridge",
+              "commit": "a45f7d4c92b7116c87bea07b475d27aa26dabd7e"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/superqin7/dsh-tr-bridge",
+    "commit": "a45f7d4c92b7116c87bea07b475d27aa26dabd7e",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-11T07:47:35.585Z"
+}

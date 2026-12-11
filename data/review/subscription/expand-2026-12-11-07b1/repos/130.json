@@ -1,0 +1,132 @@
+{
+  "full_name": "wailinsama/wailinsama-AI-",
+  "originalPosition": 130,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 130,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-11T07:47:59.159Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "c71cd6d03660cd8f445271b8a1a564084ebec40ae7b854e83a4f4c44898a269d",
+      "url": "https://github.com/wailinsama/wailinsama-AI-/blob/d3b7ed5b919079e92b498e1fe0ce079e2968a55b/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "dsh-study-archive",
+          "command": "dsh plugin --profile web add dsh-study-archive",
+          "profile": "web"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-study-archive",
+      "version": "0.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/wailinsama/wailinsama-AI-",
+        "commit": "d3b7ed5b919079e92b498e1fe0ce079e2968a55b"
+      },
+      "manifestSha256": "2b4efe64b555650a9e4a5cdf6f68fecb706d8eb5ceed7a18527d348e677132b1",
+      "manifestUrl": "https://github.com/wailinsama/wailinsama-AI-/blob/d3b7ed5b919079e92b498e1fe0ce079e2968a55b/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.1.0-rc.6",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-study-archive",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1796297876,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/wailinsama/wailinsama-AI-",
+              "commit": "d3b7ed5b919079e92b498e1fe0ce079e2968a55b"
+            },
+            "engines": {
+              "dsh": ">=0.1.0-rc.6"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "target": "dsh-study-archive",
+      "origin": "npm",
+      "name": "dsh-study-archive",
+      "status": "eligible_metadata",
+      "plugin": {
+        "name": "dsh-study-archive",
+        "title": "dsh-study-archive",
+        "description": "AI 对话学习档案：选段就地解释，沉淀为可复盘的学习档案",
+        "author": "wailinsama",
+        "homepage": "https://github.com/wailinsama/wailinsama-AI-#readme",
+        "repository": {
+          "url": "https://github.com/wailinsama/wailinsama-AI-"
+        },
+        "metadata": {
+          "keywords": [
+            "dsh-plugin",
+            "deepseek-harness",
+            "dsh",
+            "study-archive",
+            "learning",
+            "notes",
+            "spaced-repetition"
+          ]
+        },
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1796297955,
+            "source": {
+              "type": "npm"
+            },
+            "engines": {
+              "dsh": ">=0.1.0-rc.6"
+            }
+          }
+        ]
+      },
+      "registrySha256": "0c2d5d699e3e68c948068bd0f546c81da0a4ced17f232cc8c6e2415a9dfa4251",
+      "evidence": [
+        {
+          "name": "dsh-study-archive",
+          "version": "0.1.0",
+          "tarball": "https://registry.npmjs.org/dsh-study-archive/-/dsh-study-archive-0.1.0.tgz",
+          "integrity": "sha512-hvj7L2wd1LFHyVGoFqNMzvI8o+DOMhaMuyeALBixugYCv4uZQazKayJ0ahfj7zSTLzpGyzC0a2c6BGja4hgcRQ=="
+        }
+      ],
+      "diagnostics": [],
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "dsh-study-archive",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/wailinsama/wailinsama-AI-",
+    "commit": "d3b7ed5b919079e92b498e1fe0ce079e2968a55b",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-11T07:48:00.558Z"
+}

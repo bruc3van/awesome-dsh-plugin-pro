@@ -1,0 +1,69 @@
+{
+  "full_name": "TrezzyCode/ai_prompt_better",
+  "originalPosition": 7,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 7,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-11T07:47:24.723Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "0726ee9aa733ab8db7b29ec63cc2741962f1c1c7e81e47a9a8a1ac5d4c239675",
+      "url": "https://github.com/TrezzyCode/ai_prompt_better/blob/6ba82192440df620d4b389c151bcb6330a6316fb/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "ai-prompt-better",
+      "version": "1.0.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/TrezzyCode/ai_prompt_better",
+        "commit": "6ba82192440df620d4b389c151bcb6330a6316fb"
+      },
+      "manifestSha256": "fb9013be54092c4183f71ae7d9fcdfae1e0dd6d18b60fae81a8374c561abe0ee",
+      "manifestUrl": "https://github.com/TrezzyCode/ai_prompt_better/blob/6ba82192440df620d4b389c151bcb6330a6316fb/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.1.0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "ai-prompt-better",
+        "versions": [
+          {
+            "version": "1.0.0",
+            "publishTimestamp": 1796848190,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/TrezzyCode/ai_prompt_better",
+              "commit": "6ba82192440df620d4b389c151bcb6330a6316fb"
+            },
+            "engines": {
+              "dsh": ">=0.1.0"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/TrezzyCode/ai_prompt_better",
+    "commit": "6ba82192440df620d4b389c151bcb6330a6316fb",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-11T07:47:26.083Z"
+}

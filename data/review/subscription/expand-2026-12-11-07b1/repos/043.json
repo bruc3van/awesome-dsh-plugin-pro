@@ -1,0 +1,50 @@
+{
+  "full_name": "suzizhuo/dsh---superpower",
+  "originalPosition": 43,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 43,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-11T07:47:35.139Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "c54fadc42d6ac32c11f433b9189c1cb505c19bc5093ac26e5e2412227810262b",
+      "url": "https://github.com/suzizhuo/dsh---superpower/blob/0786b60723cae639c11bd2b69a3a643afcfaf557/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-superpower-vision",
+      "version": "0.2.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/suzizhuo/dsh---superpower",
+        "commit": "0786b60723cae639c11bd2b69a3a643afcfaf557"
+      },
+      "manifestSha256": "11a1ec7f93284b964456dd0ad5711c2375e80d93452050c783abaea97e2aae53",
+      "manifestUrl": "https://github.com/suzizhuo/dsh---superpower/blob/0786b60723cae639c11bd2b69a3a643afcfaf557/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/suzizhuo/dsh---superpower",
+    "commit": "0786b60723cae639c11bd2b69a3a643afcfaf557",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-11T07:47:36.732Z"
+}

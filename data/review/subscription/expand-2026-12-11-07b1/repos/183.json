@@ -1,0 +1,69 @@
+{
+  "full_name": "wjn1121/dsh-go-peak-cost",
+  "originalPosition": 183,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 183,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-11T07:48:14.381Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "42cb6f69be3a34be7bd77da82ce1aa514e5f644e90604bf40441d22b2b3c2446",
+      "url": "https://github.com/wjn1121/dsh-go-peak-cost/blob/2511de3baac3d780aa5455001dde10d3ac385cd3/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "local-peak-cost",
+      "version": "0.2.3",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/wjn1121/dsh-go-peak-cost",
+        "commit": "2511de3baac3d780aa5455001dde10d3ac385cd3"
+      },
+      "manifestSha256": "3be1675b7f188f0d9b6d91794331b8ea0aa6cf22127d41b127e9647f9a32ad87",
+      "manifestUrl": "https://github.com/wjn1121/dsh-go-peak-cost/blob/2511de3baac3d780aa5455001dde10d3ac385cd3/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.2-rc.1 <0.3.0-0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "local-peak-cost",
+        "versions": [
+          {
+            "version": "0.2.3",
+            "publishTimestamp": 1795141217,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/wjn1121/dsh-go-peak-cost",
+              "commit": "2511de3baac3d780aa5455001dde10d3ac385cd3"
+            },
+            "engines": {
+              "dsh": ">=0.2.2-rc.1 <0.3.0-0"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/wjn1121/dsh-go-peak-cost",
+    "commit": "2511de3baac3d780aa5455001dde10d3ac385cd3",
+    "releaseTags": 4,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-11T07:48:15.730Z"
+}

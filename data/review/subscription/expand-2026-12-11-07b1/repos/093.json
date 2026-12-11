@@ -1,0 +1,51 @@
+{
+  "full_name": "uchiha086/dshremote",
+  "originalPosition": 93,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 93,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-11T07:47:49.097Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "6660456ac0b07c0979d0645164254df08f747defc4f0aa807e88d0f73ee139f7",
+      "url": "https://github.com/uchiha086/dshremote/blob/36574fb8bcd93ac483ee834c7cad83547ac26181/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dshremote-bridge",
+      "version": "0.2.2",
+      "path": "bridge",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/uchiha086/dshremote",
+        "commit": "36574fb8bcd93ac483ee834c7cad83547ac26181",
+        "path": "bridge"
+      },
+      "manifestSha256": "a0c4f6405b3edfc5afbb234aa259402e215dc09c14477795ff4d42f22167138c",
+      "manifestUrl": "https://github.com/uchiha086/dshremote/blob/36574fb8bcd93ac483ee834c7cad83547ac26181/bridge/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/uchiha086/dshremote",
+    "commit": "36574fb8bcd93ac483ee834c7cad83547ac26181",
+    "releaseTags": 3,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-11T07:47:50.395Z"
+}

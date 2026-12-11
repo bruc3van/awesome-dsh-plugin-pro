@@ -1,0 +1,40 @@
+{
+  "full_name": "vicfei/dsh-freqtrade",
+  "originalPosition": 116,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 116,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-11T07:47:55.211Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "95b1f05690f45e48b843264caee5fcffd6a45524e096176048511bfda5e690d7",
+      "url": "https://github.com/vicfei/dsh-freqtrade/blob/995c9b5f7d93278292b7f6d435740ed3cee3fdd2/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/vicfei/dsh-freqtrade",
+    "commit": "995c9b5f7d93278292b7f6d435740ed3cee3fdd2",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "rootManifest": {
+    "name": null,
+    "version": null,
+    "dsh": null,
+    "engines": null
+  },
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-11T07:47:56.388Z"
+}

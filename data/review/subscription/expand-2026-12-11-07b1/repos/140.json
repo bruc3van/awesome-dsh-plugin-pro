@@ -1,0 +1,58 @@
+{
+  "full_name": "wangzhen110/omni-memory",
+  "originalPosition": 140,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 140,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-11T07:48:02.419Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "01222830029efc8d99800daeb08291138cb2610a322f5655c2fe76eb191dc9cb",
+      "url": "https://github.com/wangzhen110/omni-memory/blob/532d5156f3489bab67a505a47b3fc816468fada8/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "hosts/mcp/README.md",
+      "sha256": "6666a0e3148ac29d1c1191cb1d9a3b6ceaf9b805aa1858d592f78e263a45f9af",
+      "url": "https://github.com/wangzhen110/omni-memory/blob/532d5156f3489bab67a505a47b3fc816468fada8/hosts/mcp/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@local/omni-memory",
+      "version": "4.9.36",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/wangzhen110/omni-memory",
+        "commit": "532d5156f3489bab67a505a47b3fc816468fada8"
+      },
+      "manifestSha256": "08276dedce481b9b4d8528241a97114fe172d972cf1cf7915d0237b7e1fca352",
+      "manifestUrl": "https://github.com/wangzhen110/omni-memory/blob/532d5156f3489bab67a505a47b3fc816468fada8/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/wangzhen110/omni-memory",
+    "commit": "532d5156f3489bab67a505a47b3fc816468fada8",
+    "releaseTags": 90,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-11T07:48:04.340Z"
+}

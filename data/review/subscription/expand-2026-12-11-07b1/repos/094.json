@@ -1,0 +1,66 @@
+{
+  "full_name": "ukkyo1/dsh-novel-reader",
+  "originalPosition": 94,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 94,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-11T07:47:49.403Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "1087935a476e53848e839d0156e3e892f16ef8a28ebc2614bd7ac25e74407a89",
+      "url": "https://github.com/ukkyo1/dsh-novel-reader/blob/1cdf1abad276e4082cadf5f49b64ca3cf2b42cf9/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-novel-reader",
+      "version": "0.9.4",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/ukkyo1/dsh-novel-reader",
+        "commit": "1cdf1abad276e4082cadf5f49b64ca3cf2b42cf9"
+      },
+      "manifestSha256": "8fd9afa1778075ce26b738b8ff0bbe5e6c6ca49a8ee644e78c8fc99129d62455",
+      "manifestUrl": "https://github.com/ukkyo1/dsh-novel-reader/blob/1cdf1abad276e4082cadf5f49b64ca3cf2b42cf9/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-novel-reader",
+        "versions": [
+          {
+            "version": "0.9.4",
+            "publishTimestamp": 1794296422,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/ukkyo1/dsh-novel-reader",
+              "commit": "1cdf1abad276e4082cadf5f49b64ca3cf2b42cf9"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/ukkyo1/dsh-novel-reader",
+    "commit": "1cdf1abad276e4082cadf5f49b64ca3cf2b42cf9",
+    "releaseTags": 6,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-11T07:47:50.796Z"
+}

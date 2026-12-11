@@ -1,0 +1,69 @@
+{
+  "full_name": "wangzhanchao883/dsh-resume-screening",
+  "originalPosition": 139,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 139,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-11T07:48:02.092Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "ca993c5edaeaca8857e7082901418821ccd48695e1f8d09bd3206cc717114553",
+      "url": "https://github.com/wangzhanchao883/dsh-resume-screening/blob/75c71966ba71d5429724cbaabd1713689de169ac/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-resume-screening",
+      "version": "0.1.5",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/wangzhanchao883/dsh-resume-screening",
+        "commit": "75c71966ba71d5429724cbaabd1713689de169ac"
+      },
+      "manifestSha256": "bd115b9e25ae11eee9cd2af20aa28ba1c8712fa731e49fe349fc52a23c84aa0f",
+      "manifestUrl": "https://github.com/wangzhanchao883/dsh-resume-screening/blob/75c71966ba71d5429724cbaabd1713689de169ac/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.0.1-rc.1 <0.1.0 || >=0.1.0-rc.1 <0.2.0-0 || >=0.2.0-rc.1 <0.3.0-0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-resume-screening",
+        "versions": [
+          {
+            "version": "0.1.5",
+            "publishTimestamp": 1790907764,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/wangzhanchao883/dsh-resume-screening",
+              "commit": "75c71966ba71d5429724cbaabd1713689de169ac"
+            },
+            "engines": {
+              "dsh": ">=0.0.1-rc.1 <0.1.0 || >=0.1.0-rc.1 <0.2.0-0 || >=0.2.0-rc.1 <0.3.0-0"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/wangzhanchao883/dsh-resume-screening",
+    "commit": "75c71966ba71d5429724cbaabd1713689de169ac",
+    "releaseTags": 2,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-11T07:48:03.454Z"
+}

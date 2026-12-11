@@ -1,0 +1,66 @@
+{
+  "full_name": "superShen0916/dsh-work-skin",
+  "originalPosition": 38,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 38,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-11T07:47:33.767Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "170d8697fde656ec80cb4cb570ba1b365aa0fb5eb749d0842d4740e25f7a326e",
+      "url": "https://github.com/superShen0916/dsh-work-skin/blob/75e66e387cb5f98118258a6546056c619501535d/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-work-skin",
+      "version": "1.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/superShen0916/dsh-work-skin",
+        "commit": "75e66e387cb5f98118258a6546056c619501535d"
+      },
+      "manifestSha256": "702ec9c832094723d1951b864e92fbfb71abcaa5370d85f5100ff745cd6e88c5",
+      "manifestUrl": "https://github.com/superShen0916/dsh-work-skin/blob/75e66e387cb5f98118258a6546056c619501535d/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-work-skin",
+        "versions": [
+          {
+            "version": "1.1.0",
+            "publishTimestamp": 1794928980,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/superShen0916/dsh-work-skin",
+              "commit": "75e66e387cb5f98118258a6546056c619501535d"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/superShen0916/dsh-work-skin",
+    "commit": "75e66e387cb5f98118258a6546056c619501535d",
+    "releaseTags": 3,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-11T07:47:35.138Z"
+}

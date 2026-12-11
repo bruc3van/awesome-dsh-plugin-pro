@@ -1,0 +1,40 @@
+{
+  "full_name": "sudoun/memo_harness",
+  "originalPosition": 24,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 24,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-11T07:47:29.403Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "94cf1c3c565fcc844a1c4e9dcf9d04ec6389eb98f9d5fc9f6a7d900ed75fec38",
+      "url": "https://github.com/sudoun/memo_harness/blob/d9426ab416e040e49f49fc676a94c6df95413c07/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/sudoun/memo_harness",
+    "commit": "d9426ab416e040e49f49fc676a94c6df95413c07",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "rootManifest": {
+    "name": null,
+    "version": null,
+    "dsh": null,
+    "engines": null
+  },
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-11T07:47:30.479Z"
+}

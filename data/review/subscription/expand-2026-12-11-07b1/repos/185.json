@@ -1,0 +1,66 @@
+{
+  "full_name": "wmingzhou7-cell/DSH-English-learning",
+  "originalPosition": 185,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 185,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-11T07:48:15.036Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "4fbaeebcbb98d296eea5717ebe1147e97cde9e1fbb1baf84ea605e516029cf05",
+      "url": "https://github.com/wmingzhou7-cell/DSH-English-learning/blob/8011ab98f1ae50fd00e7083c9c8c712677402b56/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-english-lounge",
+      "version": "1.7.1",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/wmingzhou7-cell/DSH-English-learning",
+        "commit": "8011ab98f1ae50fd00e7083c9c8c712677402b56"
+      },
+      "manifestSha256": "ea30f03a4748eecf6862430805b3f37db07301fd87f7444f491c74d2e62c094a",
+      "manifestUrl": "https://github.com/wmingzhou7-cell/DSH-English-learning/blob/8011ab98f1ae50fd00e7083c9c8c712677402b56/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-english-lounge",
+        "versions": [
+          {
+            "version": "1.7.1",
+            "publishTimestamp": 1796290123,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/wmingzhou7-cell/DSH-English-learning",
+              "commit": "8011ab98f1ae50fd00e7083c9c8c712677402b56"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/wmingzhou7-cell/DSH-English-learning",
+    "commit": "8011ab98f1ae50fd00e7083c9c8c712677402b56",
+    "releaseTags": 10,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-11T07:48:16.509Z"
+}

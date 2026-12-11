@@ -1,0 +1,42 @@
+{
+  "full_name": "weft-audit/dsh-judgement",
+  "originalPosition": 154,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 154,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-11T07:48:05.817Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "c9f76d11e2c2992d62b7e6cfba3a500205cbb7583b7e2162392c44b622ed2a98",
+      "url": "https://github.com/weft-audit/dsh-judgement/blob/1518d68139133bcb022177930010e186a75bfba8/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/weft-audit/dsh-judgement",
+    "commit": "1518d68139133bcb022177930010e186a75bfba8",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "rootManifest": {
+    "name": "dsh-judgement",
+    "version": "0.1.0",
+    "dsh": null,
+    "engines": {
+      "dsh": ">=0.2.0-rc.2"
+    }
+  },
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-11T07:48:07.230Z"
+}

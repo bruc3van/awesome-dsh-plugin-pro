@@ -1,0 +1,50 @@
+{
+  "full_name": "wanxi123w/dsh-theme-theresa",
+  "originalPosition": 142,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 142,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-11T07:48:03.019Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "300deae104154721661082f27b9f6a95fc13edfdbca2aa283e2167fc133c6bbd",
+      "url": "https://github.com/wanxi123w/dsh-theme-theresa/blob/3497be9698f3d5703b4ce18c77564c337628d5b7/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@local/dsh-theme-theresa",
+      "version": "0.3.9",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/wanxi123w/dsh-theme-theresa",
+        "commit": "3497be9698f3d5703b4ce18c77564c337628d5b7"
+      },
+      "manifestSha256": "9233b28d0d16e6b0db4546234146b523ffd3a8ed6d25bc1d274dd0062653a2f2",
+      "manifestUrl": "https://github.com/wanxi123w/dsh-theme-theresa/blob/3497be9698f3d5703b4ce18c77564c337628d5b7/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/wanxi123w/dsh-theme-theresa",
+    "commit": "3497be9698f3d5703b4ce18c77564c337628d5b7",
+    "releaseTags": 2,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-11T07:48:04.436Z"
+}

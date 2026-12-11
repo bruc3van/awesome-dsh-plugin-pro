@@ -1,0 +1,95 @@
+{
+  "full_name": "thibautrey/multivibe",
+  "originalPosition": 1,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 1,
+  "batch": 1,
+  "stargazers_count": 61,
+  "startedAt": "2026-12-11T07:47:23.307Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "a1c1599f5a9446f41288d7d5207834fef338c54c408418b3553d6393b835c299",
+      "url": "https://github.com/thibautrey/multivibe/blob/6af794f6980aabd2bfd8f6a7c1e55c5527430807/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "docs/providers/README.md",
+      "sha256": "872acc0e95c0067f1fd8d435d41686b59fc88f4d3e00aa4c4aa11dd3d69311cc",
+      "url": "https://github.com/thibautrey/multivibe/blob/6af794f6980aabd2bfd8f6a7c1e55c5527430807/docs/providers/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "packaging/distribution/README.md",
+      "sha256": "3745675c7d992e61fefc3c77490d9712148646bd92621c3fee583baa247a2df9",
+      "url": "https://github.com/thibautrey/multivibe/blob/6af794f6980aabd2bfd8f6a7c1e55c5527430807/packaging/distribution/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "packaging/unraid/README.md",
+      "sha256": "dbb11c02428d818f1d598e0579b4d8759c97d059fabf8c951bb2ed5b69439bf3",
+      "url": "https://github.com/thibautrey/multivibe/blob/6af794f6980aabd2bfd8f6a7c1e55c5527430807/packaging/unraid/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-multivibe",
+      "version": "0.1.1",
+      "path": "plugins/dsh-multivibe",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/thibautrey/multivibe",
+        "commit": "6af794f6980aabd2bfd8f6a7c1e55c5527430807",
+        "path": "plugins/dsh-multivibe"
+      },
+      "manifestSha256": "8de571742de0b93f4a811e993a09da0a607a8dfcfbb98db55160ab52e2eebcca",
+      "manifestUrl": "https://github.com/thibautrey/multivibe/blob/6af794f6980aabd2bfd8f6a7c1e55c5527430807/plugins/dsh-multivibe/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": "^0.2.0-rc.2",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-multivibe",
+        "versions": [
+          {
+            "version": "0.1.1",
+            "publishTimestamp": 1796918437,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/thibautrey/multivibe",
+              "commit": "6af794f6980aabd2bfd8f6a7c1e55c5527430807",
+              "path": "plugins/dsh-multivibe"
+            },
+            "engines": {
+              "dsh": "^0.2.0-rc.2"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/thibautrey/multivibe",
+    "commit": "6af794f6980aabd2bfd8f6a7c1e55c5527430807",
+    "releaseTags": 164,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-11T07:47:27.667Z"
+}

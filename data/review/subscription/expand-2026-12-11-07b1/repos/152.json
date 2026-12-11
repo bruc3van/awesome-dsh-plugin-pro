@@ -1,0 +1,42 @@
+{
+  "full_name": "weft-audit/dsh-checkpoint",
+  "originalPosition": 152,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 152,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-11T07:48:05.641Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "f2bce108754d8a5d7d565ae1d619e869c2594b60176ecd27a8b1f90942cf0d07",
+      "url": "https://github.com/weft-audit/dsh-checkpoint/blob/d7c8ae71e95368fe3019f316a0928d02d1547c0c/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/weft-audit/dsh-checkpoint",
+    "commit": "d7c8ae71e95368fe3019f316a0928d02d1547c0c",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "rootManifest": {
+    "name": "dsh-checkpoint",
+    "version": "0.1.0",
+    "dsh": null,
+    "engines": {
+      "dsh": ">=0.2.0-rc.2"
+    }
+  },
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-11T07:48:07.100Z"
+}

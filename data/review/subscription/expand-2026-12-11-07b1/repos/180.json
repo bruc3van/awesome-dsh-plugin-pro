@@ -1,0 +1,66 @@
+{
+  "full_name": "wjc300000000-beep/dsh-plugin-open-source-first",
+  "originalPosition": 180,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 180,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-11T07:48:13.701Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "3eb05c50583243703206400c944f5d428b87a798c1253da51439786012d29fd3",
+      "url": "https://github.com/wjc300000000-beep/dsh-plugin-open-source-first/blob/6cd8a7870c8ab7ef0b4b367dafb2327700fb2e83/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-plugin-open-source-first",
+      "version": "0.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/wjc300000000-beep/dsh-plugin-open-source-first",
+        "commit": "6cd8a7870c8ab7ef0b4b367dafb2327700fb2e83"
+      },
+      "manifestSha256": "de26055430622087ec97f5468e56c7c329bb737225aeea13d465039623b867cb",
+      "manifestUrl": "https://github.com/wjc300000000-beep/dsh-plugin-open-source-first/blob/6cd8a7870c8ab7ef0b4b367dafb2327700fb2e83/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-plugin-open-source-first",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1792315983,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/wjc300000000-beep/dsh-plugin-open-source-first",
+              "commit": "6cd8a7870c8ab7ef0b4b367dafb2327700fb2e83"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/wjc300000000-beep/dsh-plugin-open-source-first",
+    "commit": "6cd8a7870c8ab7ef0b4b367dafb2327700fb2e83",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-11T07:48:15.035Z"
+}

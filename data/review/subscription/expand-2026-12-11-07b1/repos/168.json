@@ -1,0 +1,189 @@
+{
+  "full_name": "wind-h/dsh-reload-restart",
+  "originalPosition": 168,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 168,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-11T07:48:10.429Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "42688f6e471c90f40998a4050302823651bbb37922425d17542ce975e82bc6da",
+      "url": "https://github.com/wind-h/dsh-reload-restart/blob/fbe071ee144790f288a1b7cb033611bfc2f2424e/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "dsh-reload-restart",
+          "command": "dsh plugin add dsh-reload-restart",
+          "profile": "default"
+        },
+        {
+          "install": "https://github.com/wind-h/dsh-reload-restart",
+          "command": "dsh plugin add github:wind-h/dsh-reload-restart",
+          "profile": "default"
+        }
+      ]
+    },
+    {
+      "path": "README.zh-CN.md",
+      "sha256": "019899f6726928a0a53911966905e808234b615ca3fdbe5ef287e2ff1690ea16",
+      "url": "https://github.com/wind-h/dsh-reload-restart/blob/fbe071ee144790f288a1b7cb033611bfc2f2424e/README.zh-CN.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "dsh-reload-restart",
+          "command": "dsh plugin add dsh-reload-restart",
+          "profile": "default"
+        },
+        {
+          "install": "https://github.com/wind-h/dsh-reload-restart",
+          "command": "dsh plugin add github:wind-h/dsh-reload-restart",
+          "profile": "default"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-reload-restart",
+      "version": "1.16.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/wind-h/dsh-reload-restart",
+        "commit": "fbe071ee144790f288a1b7cb033611bfc2f2424e"
+      },
+      "manifestSha256": "f6d3f52aa43957ab6780adeac4c50ef6b19c5dddb4d2304af568c71259ba4d4b",
+      "manifestUrl": "https://github.com/wind-h/dsh-reload-restart/blob/fbe071ee144790f288a1b7cb033611bfc2f2424e/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.0-rc.1 <0.3.0-0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-reload-restart",
+        "versions": [
+          {
+            "version": "1.16.0",
+            "publishTimestamp": 1796276434,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/wind-h/dsh-reload-restart",
+              "commit": "fbe071ee144790f288a1b7cb033611bfc2f2424e"
+            },
+            "engines": {
+              "dsh": ">=0.2.0-rc.1 <0.3.0-0"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "target": "dsh-reload-restart",
+      "origin": "npm",
+      "name": "dsh-reload-restart",
+      "status": "eligible_metadata",
+      "plugin": {
+        "name": "dsh-reload-restart",
+        "title": {
+          "en": "Reload / Restart",
+          "de": "Neu laden / Neu starten",
+          "es": "Recargar / Reiniciar",
+          "fr": "Actualiser / Redémarrer",
+          "ja": "更新 / 再起動",
+          "pt": "Recarregar / Reiniciar",
+          "ru": "Обновить / Перезапустить",
+          "zh-cn": "刷新 / 重启"
+        },
+        "description": {
+          "en": "Adds page refresh and app restart buttons to the top menu bar.",
+          "de": "Fügt der oberen Menüleiste Schaltflächen zum Neuladen der Seite und zum Neustarten der App hinzu.",
+          "es": "Añade botones para recargar la página y reiniciar la aplicación en la barra de menú superior.",
+          "fr": "Ajoute des boutons pour actualiser la page et redémarrer l'application dans la barre de menu supérieure.",
+          "ja": "トップメニューバーにページ更新とアプリ再起動のボタンを追加します。",
+          "pt": "Adiciona botões para recarregar a página e reiniciar a aplicação na barra de menu superior.",
+          "ru": "Добавляет на верхнюю панель меню кнопки обновления страницы и перезапуска приложения.",
+          "zh-cn": "在顶部菜单栏添加刷新页面和重启应用按钮。"
+        },
+        "author": "wind-h",
+        "homepage": "https://github.com/wind-h/dsh-reload-restart#readme",
+        "repository": {
+          "url": "https://github.com/wind-h/dsh-reload-restart"
+        },
+        "metadata": {
+          "keywords": [
+            "deepseek-harness",
+            "dsh",
+            "dsh-plugin",
+            "reload",
+            "restart"
+          ]
+        },
+        "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCIgZmlsbD0ibm9uZSI+PGNpcmNsZSBjeD0iMzIiIGN5PSIzMiIgcj0iMzAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iY3VycmVudENvbG9yIiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1kYXNoYXJyYXk9IjE0MCA1MCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiB0cmFuc2Zvcm09InJvdGF0ZSgxMjAgMzIgMzIpIi8+PHBhdGggZD0iTTMyIDE4djE0IiBzdHJva2U9ImN1cnJlbnRDb2xvciIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48L3N2Zz4=",
+        "versions": [
+          {
+            "version": "1.16.0",
+            "publishTimestamp": 1796700189,
+            "source": {
+              "type": "npm"
+            },
+            "engines": {
+              "dsh": ">=0.2.0-rc.1 <0.3.0-0"
+            }
+          }
+        ]
+      },
+      "registrySha256": "9ec6abafbdb153169dbbcfefba68b9ee4452e6929f28c58e66f639ed45ffd861",
+      "evidence": [
+        {
+          "name": "dsh-reload-restart",
+          "version": "1.16.0",
+          "tarball": "https://registry.npmjs.org/dsh-reload-restart/-/dsh-reload-restart-1.16.0.tgz",
+          "integrity": "sha512-7MulwyUQwMrDUu6MYU9S88ovfFP8Mm2kehuEQAvcGyluyrXY9XGMLUBF0HyvkZI0KyjEfmq3TirZL1YY9GlTzQ=="
+        }
+      ],
+      "diagnostics": [
+        {
+          "name": "dsh-reload-restart",
+          "code": "icon_optimized",
+          "status": "info",
+          "reason": "内嵌 SVG 图标精简或转为不超过 72px 的 WebP",
+          "inputSha256": "87dcc399f130df1642bacbe42881caa0650a04ff8fa960c18d950d79bb31c5b1",
+          "outputSha256": "b6024f2b16a4ca7294cd9fb52bd0eb8fdff9f823880bafe1a8e0df8a080b1225",
+          "inputBytes": 335,
+          "outputBytes": 323
+        }
+      ],
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "dsh-reload-restart",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    },
+    {
+      "code": "documented_target_not_mapped",
+      "target": "https://github.com/wind-h/dsh-reload-restart",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/wind-h/dsh-reload-restart",
+    "commit": "fbe071ee144790f288a1b7cb033611bfc2f2424e",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-11T07:48:12.302Z"
+}

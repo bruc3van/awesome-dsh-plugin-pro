@@ -1,0 +1,50 @@
+{
+  "full_name": "Xingcheng-wang/dsh-showplugin",
+  "originalPosition": 11,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 11,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-11T07:47:26.349Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "0586615bd0fa91bc0b37cb94ad728c693653933bf471f50f7012b8c5f35aef48",
+      "url": "https://github.com/Xingcheng-wang/dsh-showplugin/blob/5bc3b76aa448d1a91a5be17d4d18e2835638053d/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@local/dsh-cordis-composition",
+      "version": "0.3.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Xingcheng-wang/dsh-showplugin",
+        "commit": "5bc3b76aa448d1a91a5be17d4d18e2835638053d"
+      },
+      "manifestSha256": "ba169a6985d32982e4a84a7acc707e644b67dd852224612e95f1a79faa440ebe",
+      "manifestUrl": "https://github.com/Xingcheng-wang/dsh-showplugin/blob/5bc3b76aa448d1a91a5be17d4d18e2835638053d/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Xingcheng-wang/dsh-showplugin",
+    "commit": "5bc3b76aa448d1a91a5be17d4d18e2835638053d",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-11T07:47:27.731Z"
+}

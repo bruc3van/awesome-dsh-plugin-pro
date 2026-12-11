@@ -1,0 +1,97 @@
+{
+  "full_name": "sysusicily/dsh-matrix-studio",
+  "originalPosition": 51,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 51,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-11T07:47:37.077Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "2cdeba8ea06a7efe5644bfa7bf24ad4ca6781a46a492df3081081dd240be5f3b",
+      "url": "https://github.com/sysusicily/dsh-matrix-studio/blob/5d2f5a167a9b92282234434699fe222bad9b020e/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "dsh-matrix-studio",
+          "command": "dsh plugin --profile <profile> add dsh-matrix-studio",
+          "profile": "default"
+        },
+        {
+          "install": "https://github.com/sysusicily/dsh-matrix-studio",
+          "command": "dsh plugin --profile web add github:sysusicily/dsh-matrix-studio",
+          "profile": "web"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-matrix-studio",
+      "version": "0.0.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/sysusicily/dsh-matrix-studio",
+        "commit": "5d2f5a167a9b92282234434699fe222bad9b020e"
+      },
+      "manifestSha256": "61ca4fd93efe731ff82189001dc74d2b8a278f28d5a506752f713eee0ac4e7af",
+      "manifestUrl": "https://github.com/sysusicily/dsh-matrix-studio/blob/5d2f5a167a9b92282234434699fe222bad9b020e/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.3-alpha.2 <0.3.0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": false,
+      "plugin": {
+        "name": "dsh-matrix-studio",
+        "versions": [
+          {
+            "version": "0.0.0",
+            "publishTimestamp": 1796578088,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/sysusicily/dsh-matrix-studio",
+              "commit": "5d2f5a167a9b92282234434699fe222bad9b020e"
+            },
+            "engines": {
+              "dsh": ">=0.2.3-alpha.2 <0.3.0"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "target": "dsh-matrix-studio",
+      "origin": "npm",
+      "status": "source_not_found",
+      "reason": "npm registry 404"
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "dsh-matrix-studio",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    },
+    {
+      "code": "documented_target_not_mapped",
+      "target": "https://github.com/sysusicily/dsh-matrix-studio",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/sysusicily/dsh-matrix-studio",
+    "commit": "5d2f5a167a9b92282234434699fe222bad9b020e",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-11T07:47:38.738Z"
+}

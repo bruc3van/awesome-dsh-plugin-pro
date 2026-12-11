@@ -1,0 +1,66 @@
+{
+  "full_name": "tianyiming1/dsh-plugin-local-prompt-bridge",
+  "originalPosition": 73,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 73,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-11T07:47:43.546Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "0ba00df6c229c8bb3858515652beaa0bb1a886a5b68cc2a70eb2feff464a3e41",
+      "url": "https://github.com/tianyiming1/dsh-plugin-local-prompt-bridge/blob/b4d824475327f44e5f12b014fa559d83247d5032/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@local/dsh-plugin-local-prompt-bridge",
+      "version": "0.1.4",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/tianyiming1/dsh-plugin-local-prompt-bridge",
+        "commit": "b4d824475327f44e5f12b014fa559d83247d5032"
+      },
+      "manifestSha256": "027d4e1dd0dab87c50f9793c7839efdbd04ee2b4f1ee307c60aa01c9e4fd64f1",
+      "manifestUrl": "https://github.com/tianyiming1/dsh-plugin-local-prompt-bridge/blob/b4d824475327f44e5f12b014fa559d83247d5032/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "@local/dsh-plugin-local-prompt-bridge",
+        "versions": [
+          {
+            "version": "0.1.4",
+            "publishTimestamp": 1790767792,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/tianyiming1/dsh-plugin-local-prompt-bridge",
+              "commit": "b4d824475327f44e5f12b014fa559d83247d5032"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/tianyiming1/dsh-plugin-local-prompt-bridge",
+    "commit": "b4d824475327f44e5f12b014fa559d83247d5032",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-11T07:47:44.887Z"
+}

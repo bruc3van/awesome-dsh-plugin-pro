@@ -1,0 +1,69 @@
+{
+  "full_name": "windxxf/dsh-nvidia-models-panel",
+  "originalPosition": 178,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 178,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-11T07:48:13.331Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "da62392134528ba546ac00c1d9fda0db04e0f851a8942ed816482a4189533f55",
+      "url": "https://github.com/windxxf/dsh-nvidia-models-panel/blob/65142fb4e7cdddc58744cfd381be8fa5429e7fba/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-nvidia-models-panel",
+      "version": "1.3.40",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/windxxf/dsh-nvidia-models-panel",
+        "commit": "65142fb4e7cdddc58744cfd381be8fa5429e7fba"
+      },
+      "manifestSha256": "993eee8fb47dab69bb79c795e6390fbfca2e104f27b1879902f137acd2fdd99f",
+      "manifestUrl": "https://github.com/windxxf/dsh-nvidia-models-panel/blob/65142fb4e7cdddc58744cfd381be8fa5429e7fba/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.1-rc.2",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-nvidia-models-panel",
+        "versions": [
+          {
+            "version": "1.3.40",
+            "publishTimestamp": 1796784677,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/windxxf/dsh-nvidia-models-panel",
+              "commit": "65142fb4e7cdddc58744cfd381be8fa5429e7fba"
+            },
+            "engines": {
+              "dsh": ">=0.2.1-rc.2"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/windxxf/dsh-nvidia-models-panel",
+    "commit": "65142fb4e7cdddc58744cfd381be8fa5429e7fba",
+    "releaseTags": 36,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-11T07:48:14.676Z"
+}

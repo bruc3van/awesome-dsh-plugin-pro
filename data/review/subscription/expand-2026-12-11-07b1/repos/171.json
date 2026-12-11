@@ -1,0 +1,69 @@
+{
+  "full_name": "windrover/dsh-prompt-optimizer",
+  "originalPosition": 171,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 171,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-11T07:48:11.728Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "becb628200ddbc84fe7379b417bce59a9058e953b83f0b7bcbc2ac9ee25847f1",
+      "url": "https://github.com/windrover/dsh-prompt-optimizer/blob/79de6d34ce9c7705da71cf07ab1cf39e80b1f596/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@local/dsh-prompt-optimizer",
+      "version": "0.8.0-rc2.1",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/windrover/dsh-prompt-optimizer",
+        "commit": "79de6d34ce9c7705da71cf07ab1cf39e80b1f596"
+      },
+      "manifestSha256": "f4a03e886b83097200967f89f7201784e07e317351bad8c5952fa5f681143315",
+      "manifestUrl": "https://github.com/windrover/dsh-prompt-optimizer/blob/79de6d34ce9c7705da71cf07ab1cf39e80b1f596/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.0-0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "@local/dsh-prompt-optimizer",
+        "versions": [
+          {
+            "version": "0.8.0-rc2.1",
+            "publishTimestamp": 1792379078,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/windrover/dsh-prompt-optimizer",
+              "commit": "79de6d34ce9c7705da71cf07ab1cf39e80b1f596"
+            },
+            "engines": {
+              "dsh": ">=0.2.0-0"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/windrover/dsh-prompt-optimizer",
+    "commit": "79de6d34ce9c7705da71cf07ab1cf39e80b1f596",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-11T07:48:13.029Z"
+}

@@ -1,0 +1,98 @@
+{
+  "full_name": "troodon/dsh-big-fat-fish-girl",
+  "originalPosition": 85,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 85,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-11T07:47:46.472Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "623223f9abf4f2669295946e19132799d96eb54465a602951f2cd2ae32c491d6",
+      "url": "https://github.com/troodon/dsh-big-fat-fish-girl/blob/40fd7fe14cc03074fce4d30f32bde709791e7f36/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "desktop/README.md",
+      "sha256": "b4af7dd06ca8c9fb927754e4dccaf1dc70f3f05fd2a1e41d86f537377b261449",
+      "url": "https://github.com/troodon/dsh-big-fat-fish-girl/blob/40fd7fe14cc03074fce4d30f32bde709791e7f36/desktop/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "desktop/tauri/README.md",
+      "sha256": "41011d7fa5788cb187e8e862b5215548de6ad79ce244167a76e6e900917e13be",
+      "url": "https://github.com/troodon/dsh-big-fat-fish-girl/blob/40fd7fe14cc03074fce4d30f32bde709791e7f36/desktop/tauri/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "preview/README.md",
+      "sha256": "9bf6b3408450f1a77c0427960e2098acfe5bd7a3006989db1b2d04bbd98d7f56",
+      "url": "https://github.com/troodon/dsh-big-fat-fish-girl/blob/40fd7fe14cc03074fce4d30f32bde709791e7f36/preview/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "assets/source/deepseek-chan/README.md",
+      "sha256": "d685161fd24232f2ca7d4b796d312a86d92be9f3dd85f181849e5f6631a81612",
+      "url": "https://github.com/troodon/dsh-big-fat-fish-girl/blob/40fd7fe14cc03074fce4d30f32bde709791e7f36/assets/source/deepseek-chan/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "big-fat-fish-girl",
+      "version": "0.8.1",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/troodon/dsh-big-fat-fish-girl",
+        "commit": "40fd7fe14cc03074fce4d30f32bde709791e7f36"
+      },
+      "manifestSha256": "f761b250a5eec754ec9554eb1884c0e8091cf52efbc91b32be25a3acf07645da",
+      "manifestUrl": "https://github.com/troodon/dsh-big-fat-fish-girl/blob/40fd7fe14cc03074fce4d30f32bde709791e7f36/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "big-fat-fish-girl",
+        "versions": [
+          {
+            "version": "0.8.1",
+            "publishTimestamp": 1796273175,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/troodon/dsh-big-fat-fish-girl",
+              "commit": "40fd7fe14cc03074fce4d30f32bde709791e7f36"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/troodon/dsh-big-fat-fish-girl",
+    "commit": "40fd7fe14cc03074fce4d30f32bde709791e7f36",
+    "releaseTags": 2,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-11T07:47:48.954Z"
+}

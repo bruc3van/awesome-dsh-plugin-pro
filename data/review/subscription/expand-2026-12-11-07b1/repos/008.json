@@ -1,0 +1,74 @@
+{
+  "full_name": "VCPr0j3k7/dsh-desktop-settings",
+  "originalPosition": 8,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 8,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-11T07:47:24.836Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "84fd19ee27299156c3a938ced17a0139a917cc88d481f5536445b5429c7c4ebd",
+      "url": "https://github.com/VCPr0j3k7/dsh-desktop-settings/blob/955b6e74c6fefc1f4571fb08c34a3582d0f3f265/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    },
+    {
+      "path": "README.en.md",
+      "sha256": "db3ee0ca6402af2a40b2a5d0ce09bf910d4bd7eb982d084c7fad158d944539ca",
+      "url": "https://github.com/VCPr0j3k7/dsh-desktop-settings/blob/955b6e74c6fefc1f4571fb08c34a3582d0f3f265/README.en.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-desktop-settings",
+      "version": "0.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/VCPr0j3k7/dsh-desktop-settings",
+        "commit": "955b6e74c6fefc1f4571fb08c34a3582d0f3f265"
+      },
+      "manifestSha256": "ed1149bb5e60853cca1b94bc4d4872d924d09bacbbf8460937ec8703a4b2e039",
+      "manifestUrl": "https://github.com/VCPr0j3k7/dsh-desktop-settings/blob/955b6e74c6fefc1f4571fb08c34a3582d0f3f265/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-desktop-settings",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1790340631,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/VCPr0j3k7/dsh-desktop-settings",
+              "commit": "955b6e74c6fefc1f4571fb08c34a3582d0f3f265"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/VCPr0j3k7/dsh-desktop-settings",
+    "commit": "955b6e74c6fefc1f4571fb08c34a3582d0f3f265",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-11T07:47:26.547Z"
+}

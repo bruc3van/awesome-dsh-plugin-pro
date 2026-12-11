@@ -1,0 +1,50 @@
+{
+  "full_name": "tianshiemo7/dsh-boot-splash",
+  "originalPosition": 72,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 72,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-11T07:47:43.294Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "cbd7dac6f39f1acdc1c6ee78b517a8a62fccecd0c15fe35876bf8724a4f641df",
+      "url": "https://github.com/tianshiemo7/dsh-boot-splash/blob/fecf5efb257a5bcf5986711f8c0968fa4d597606/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-boot-splash",
+      "version": "0.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/tianshiemo7/dsh-boot-splash",
+        "commit": "fecf5efb257a5bcf5986711f8c0968fa4d597606"
+      },
+      "manifestSha256": "322cd2eb3f06c001bab1c6219b3c9583405a977b5080d1d17ce7ab220d311d62",
+      "manifestUrl": "https://github.com/tianshiemo7/dsh-boot-splash/blob/fecf5efb257a5bcf5986711f8c0968fa4d597606/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/tianshiemo7/dsh-boot-splash",
+    "commit": "fecf5efb257a5bcf5986711f8c0968fa4d597606",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-11T07:47:44.674Z"
+}

@@ -1,0 +1,76 @@
+{
+  "full_name": "vicfei/dsh-EvoOntology",
+  "originalPosition": 112,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 112,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-11T07:47:54.055Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "12b5e179456781bfc0524aec62277cc7fc01686015bd34a7ffffdd7d2793020a",
+      "url": "https://github.com/vicfei/dsh-EvoOntology/blob/277c21833eb720846197d6d427342ececa5b4acc/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.zh-CN.md",
+      "sha256": "7f62fddf2c4729f30d79a5b4c677e64eeb5b4602531cf5b8ef4fba8fb814caf4",
+      "url": "https://github.com/vicfei/dsh-EvoOntology/blob/277c21833eb720846197d6d427342ececa5b4acc/README.zh-CN.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-evoontology",
+      "version": "0.1.0",
+      "path": "npm",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/vicfei/dsh-EvoOntology",
+        "commit": "277c21833eb720846197d6d427342ececa5b4acc",
+        "path": "npm"
+      },
+      "manifestSha256": "e0be988a76d1c728a2702f13176613be5e9d14d9cd02469fc534cdd1dcb279b9",
+      "manifestUrl": "https://github.com/vicfei/dsh-EvoOntology/blob/277c21833eb720846197d6d427342ececa5b4acc/npm/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-evoontology",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1795618334,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/vicfei/dsh-EvoOntology",
+              "commit": "277c21833eb720846197d6d427342ececa5b4acc",
+              "path": "npm"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/vicfei/dsh-EvoOntology",
+    "commit": "277c21833eb720846197d6d427342ececa5b4acc",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-11T07:47:56.091Z"
+}

@@ -1,0 +1,42 @@
+{
+  "full_name": "phoenixlucky/business-data-analyst-skill",
+  "originalPosition": 21,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 21,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-11T07:47:28.121Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "5ea5b0742a1c0aeaab560e442dea624dc54d78d18d914134a13e4ca73aa6582d",
+      "url": "https://github.com/phoenixlucky/business-data-analyst-skill/blob/ccd853a834160561662361f094f183701efa0e6c/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/phoenixlucky/business-data-analyst-skill",
+    "commit": "ccd853a834160561662361f094f183701efa0e6c",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "rootManifest": {
+    "name": "business-data-analyst-skill",
+    "version": "1.7.0",
+    "dsh": null,
+    "engines": {
+      "node": ">=18"
+    }
+  },
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-11T07:47:29.494Z"
+}

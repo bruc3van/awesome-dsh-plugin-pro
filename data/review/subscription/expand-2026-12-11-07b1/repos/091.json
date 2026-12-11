@@ -1,0 +1,66 @@
+{
+  "full_name": "turboYuu/dsh-us-stocks",
+  "originalPosition": 91,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 91,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-11T07:47:48.073Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "705a0acd83ed2f4f8376da0de01c9ca0c47b13660f88fe5a436a479358f4c508",
+      "url": "https://github.com/turboYuu/dsh-us-stocks/blob/e61ee250d8a356f8bae3fb88147999155585618c/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-us-stocks",
+      "version": "0.6.2",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/turboYuu/dsh-us-stocks",
+        "commit": "e61ee250d8a356f8bae3fb88147999155585618c"
+      },
+      "manifestSha256": "7ca212258a2024d4dfc0c683cf23fd04d1e6aeec58bc4a5c77a81d67ad54e811",
+      "manifestUrl": "https://github.com/turboYuu/dsh-us-stocks/blob/e61ee250d8a356f8bae3fb88147999155585618c/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-us-stocks",
+        "versions": [
+          {
+            "version": "0.6.2",
+            "publishTimestamp": 1794273476,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/turboYuu/dsh-us-stocks",
+              "commit": "e61ee250d8a356f8bae3fb88147999155585618c"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/turboYuu/dsh-us-stocks",
+    "commit": "e61ee250d8a356f8bae3fb88147999155585618c",
+    "releaseTags": 2,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-11T07:47:49.402Z"
+}

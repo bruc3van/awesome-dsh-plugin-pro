@@ -1,0 +1,66 @@
+{
+  "full_name": "wangtie-010101/wangtie-os",
+  "originalPosition": 138,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 138,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-11T07:48:01.811Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "b453038faae295cb46b74b2475ab55cae686bea24dc268cd61d6f34e4fdfe0ee",
+      "url": "https://github.com/wangtie-010101/wangtie-os/blob/cc859864095d2c0895f52853044766a7efc70b59/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "wangtie-os",
+      "version": "0.1.0-rc.1",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/wangtie-010101/wangtie-os",
+        "commit": "cc859864095d2c0895f52853044766a7efc70b59"
+      },
+      "manifestSha256": "a0bcf447cb07a82fc6c0158148f9188e8d273f79e7c9d43680d0da1e5b6d4b87",
+      "manifestUrl": "https://github.com/wangtie-010101/wangtie-os/blob/cc859864095d2c0895f52853044766a7efc70b59/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "wangtie-os",
+        "versions": [
+          {
+            "version": "0.1.0-rc.1",
+            "publishTimestamp": 1789723192,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/wangtie-010101/wangtie-os",
+              "commit": "cc859864095d2c0895f52853044766a7efc70b59"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/wangtie-010101/wangtie-os",
+    "commit": "cc859864095d2c0895f52853044766a7efc70b59",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-11T07:48:03.104Z"
+}

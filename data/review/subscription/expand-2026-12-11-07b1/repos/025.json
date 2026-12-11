@@ -1,0 +1,66 @@
+{
+  "full_name": "suis077/dsh-companion",
+  "originalPosition": 25,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 25,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-11T07:47:29.496Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "e7afeaf0c209d1bb2731294787df84c436d098d46dceb9182d49a1ec23226d7b",
+      "url": "https://github.com/suis077/dsh-companion/blob/f00962bec025bbc82b4330ae9d3f17e6474746d1/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-companion",
+      "version": "0.2.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/suis077/dsh-companion",
+        "commit": "f00962bec025bbc82b4330ae9d3f17e6474746d1"
+      },
+      "manifestSha256": "4434c127ed35ed9e9de84107eedac7e896ed0c01540fe4c88c24c94ecc7b10bf",
+      "manifestUrl": "https://github.com/suis077/dsh-companion/blob/f00962bec025bbc82b4330ae9d3f17e6474746d1/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-companion",
+        "versions": [
+          {
+            "version": "0.2.0",
+            "publishTimestamp": 1792302644,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/suis077/dsh-companion",
+              "commit": "f00962bec025bbc82b4330ae9d3f17e6474746d1"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/suis077/dsh-companion",
+    "commit": "f00962bec025bbc82b4330ae9d3f17e6474746d1",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-11T07:47:30.947Z"
+}

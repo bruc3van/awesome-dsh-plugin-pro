@@ -1,0 +1,50 @@
+{
+  "full_name": "windwhiterain/dsh-subagent-templates",
+  "originalPosition": 177,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 177,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-11T07:48:13.030Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "165324e3b765e3ceb40804f20578e1c0c561e5f2528b402de2bcbbebffa04cc1",
+      "url": "https://github.com/windwhiterain/dsh-subagent-templates/blob/62f807b2c58e263f45bf7df2780764e8f95fb722/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-subagent-templates",
+      "version": "0.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/windwhiterain/dsh-subagent-templates",
+        "commit": "62f807b2c58e263f45bf7df2780764e8f95fb722"
+      },
+      "manifestSha256": "3504a08e5df8ab1c50648dc0f61dd02fc9acc2a0c6e1c82e8dc5a5532e0d935e",
+      "manifestUrl": "https://github.com/windwhiterain/dsh-subagent-templates/blob/62f807b2c58e263f45bf7df2780764e8f95fb722/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/windwhiterain/dsh-subagent-templates",
+    "commit": "62f807b2c58e263f45bf7df2780764e8f95fb722",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "manual_install_review",
+  "finishedAt": "2026-12-11T07:48:14.380Z"
+}

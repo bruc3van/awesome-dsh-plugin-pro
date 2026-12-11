@@ -1,0 +1,50 @@
+{
+  "full_name": "valuelesser/pipeline-mode",
+  "originalPosition": 104,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 104,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-11T07:47:51.882Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "369a2120c401f722a5f54d49b35f4edad60c41c12c8eab9f1e5028c9efa64725",
+      "url": "https://github.com/valuelesser/pipeline-mode/blob/b540a8b8790cf7b33c6168d10e903c5ee4ae1aa4/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.en.md",
+      "sha256": "6ce07b4e1a0186767582e78e4f919bb354780312fcee95376a1f635724f5c092",
+      "url": "https://github.com/valuelesser/pipeline-mode/blob/b540a8b8790cf7b33c6168d10e903c5ee4ae1aa4/README.en.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/valuelesser/pipeline-mode",
+    "commit": "b540a8b8790cf7b33c6168d10e903c5ee4ae1aa4",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "rootManifest": {
+    "name": "dsh-pipeline-mode",
+    "version": "0.1.0",
+    "dsh": null,
+    "engines": {
+      "node": ">=18"
+    }
+  },
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-11T07:47:53.441Z"
+}

@@ -1,0 +1,67 @@
+{
+  "full_name": "utiwaaaaaien/DeepSeekDesign",
+  "originalPosition": 102,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 102,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-11T07:47:51.611Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "61bc3c8d7023d6b1618eafe1eec8db3130d45ff58375dde9da4a5e79e222900c",
+      "url": "https://github.com/utiwaaaaaien/DeepSeekDesign/blob/5869fcf818135af585ae03c4a462f191ff3578e1/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    },
+    {
+      "path": "README.en.md",
+      "sha256": "9f185e15acef1edbdbfe74ebd304f25bd496d2b2c5f2eab5b37678cc822260de",
+      "url": "https://github.com/utiwaaaaaien/DeepSeekDesign/blob/5869fcf818135af585ae03c4a462f191ff3578e1/README.en.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    },
+    {
+      "path": "deepseek-design-plugin/README.md",
+      "sha256": "9a6f16ca259e7d1b2a1e14972f6a4c0c505075464076680baffb7ce9f8a279d8",
+      "url": "https://github.com/utiwaaaaaien/DeepSeekDesign/blob/5869fcf818135af585ae03c4a462f191ff3578e1/deepseek-design-plugin/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@local/deepseek-design-workbench",
+      "version": "1.1.0",
+      "path": "deepseek-design-plugin",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/utiwaaaaaien/DeepSeekDesign",
+        "commit": "5869fcf818135af585ae03c4a462f191ff3578e1",
+        "path": "deepseek-design-plugin"
+      },
+      "manifestSha256": "f3a0d012a218c41b4c70175bb6c0d405b12f860fa69d0ac249c065a42ad58d7d",
+      "manifestUrl": "https://github.com/utiwaaaaaien/DeepSeekDesign/blob/5869fcf818135af585ae03c4a462f191ff3578e1/deepseek-design-plugin/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/utiwaaaaaien/DeepSeekDesign",
+    "commit": "5869fcf818135af585ae03c4a462f191ff3578e1",
+    "releaseTags": 2,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "manual_install_review",
+  "finishedAt": "2026-12-11T07:47:53.619Z"
+}

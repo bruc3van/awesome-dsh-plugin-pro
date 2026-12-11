@@ -1,0 +1,74 @@
+{
+  "full_name": "vicfei/dsh-jesse",
+  "originalPosition": 118,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 118,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-11T07:47:56.091Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "63e1d1015907ef519b845b90ab7f756941fcd405ad5539e80c5a304e96bef960",
+      "url": "https://github.com/vicfei/dsh-jesse/blob/f7a8147f61dc39a395b12eff3fed86f735a30460/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.zh-CN.md",
+      "sha256": "87ef2e4f53b77e333a2b4e341ac18703f4a1c8b858e4f9b360d894897760f9f7",
+      "url": "https://github.com/vicfei/dsh-jesse/blob/f7a8147f61dc39a395b12eff3fed86f735a30460/README.zh-CN.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-jesse",
+      "version": "0.2.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/vicfei/dsh-jesse",
+        "commit": "f7a8147f61dc39a395b12eff3fed86f735a30460"
+      },
+      "manifestSha256": "2816a9bc4f41b59c1745e255293f62fdd258fc7f4b654f02f0de6e80453130cd",
+      "manifestUrl": "https://github.com/vicfei/dsh-jesse/blob/f7a8147f61dc39a395b12eff3fed86f735a30460/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-jesse",
+        "versions": [
+          {
+            "version": "0.2.0",
+            "publishTimestamp": 1795143806,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/vicfei/dsh-jesse",
+              "commit": "f7a8147f61dc39a395b12eff3fed86f735a30460"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/vicfei/dsh-jesse",
+    "commit": "f7a8147f61dc39a395b12eff3fed86f735a30460",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-11T07:47:57.895Z"
+}

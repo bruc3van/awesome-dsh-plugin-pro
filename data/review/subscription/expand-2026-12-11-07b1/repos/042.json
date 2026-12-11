@@ -1,0 +1,77 @@
+{
+  "full_name": "susirsusir/dsh-follow-up-prompts",
+  "originalPosition": 42,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 42,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-11T07:47:34.217Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "759f2f952df8f300ad9e0d53e0dacf2f3b374ed23989923538981833ca084df0",
+      "url": "https://github.com/susirsusir/dsh-follow-up-prompts/blob/2f36c6adbb94bce4a6f978137a7073f24f8bc62d/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.zh-CN.md",
+      "sha256": "ea97f5d2e2deeb6bb66eea555e0c2b6c0d9c80e99a5aa95bff2f02f4c6a7b439",
+      "url": "https://github.com/susirsusir/dsh-follow-up-prompts/blob/2f36c6adbb94bce4a6f978137a7073f24f8bc62d/README.zh-CN.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-follow-up-prompts",
+      "version": "1.5.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/susirsusir/dsh-follow-up-prompts",
+        "commit": "2f36c6adbb94bce4a6f978137a7073f24f8bc62d"
+      },
+      "manifestSha256": "2b4b8945473bd6b42d1f824c022cfff82900a7890a35422967c2a44944e6d825",
+      "manifestUrl": "https://github.com/susirsusir/dsh-follow-up-prompts/blob/2f36c6adbb94bce4a6f978137a7073f24f8bc62d/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.2-rc.5 <0.3.0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-follow-up-prompts",
+        "versions": [
+          {
+            "version": "1.5.0",
+            "publishTimestamp": 1796970246,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/susirsusir/dsh-follow-up-prompts",
+              "commit": "2f36c6adbb94bce4a6f978137a7073f24f8bc62d"
+            },
+            "engines": {
+              "dsh": ">=0.2.2-rc.5 <0.3.0"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/susirsusir/dsh-follow-up-prompts",
+    "commit": "2f36c6adbb94bce4a6f978137a7073f24f8bc62d",
+    "releaseTags": 13,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-11T07:47:35.978Z"
+}

@@ -1,0 +1,66 @@
+{
+  "full_name": "wjl906/dsh-slowmist-security-guard",
+  "originalPosition": 182,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 182,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-11T07:48:14.320Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "e6ae420ad861d2db14561fabb1174076dedd219a6a28dd98e3b2148fbea1d13c",
+      "url": "https://github.com/wjl906/dsh-slowmist-security-guard/blob/da0f3af2a9ffdce6b3ff9e47293bb415cb74bf70/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-slowmist-security-guard",
+      "version": "0.1.3",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/wjl906/dsh-slowmist-security-guard",
+        "commit": "da0f3af2a9ffdce6b3ff9e47293bb415cb74bf70"
+      },
+      "manifestSha256": "4fd553722e2d3f4afee5775e025630769999c6ecbb2e05906cb0daad303f8250",
+      "manifestUrl": "https://github.com/wjl906/dsh-slowmist-security-guard/blob/da0f3af2a9ffdce6b3ff9e47293bb415cb74bf70/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-slowmist-security-guard",
+        "versions": [
+          {
+            "version": "0.1.3",
+            "publishTimestamp": 1794304818,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/wjl906/dsh-slowmist-security-guard",
+              "commit": "da0f3af2a9ffdce6b3ff9e47293bb415cb74bf70"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/wjl906/dsh-slowmist-security-guard",
+    "commit": "da0f3af2a9ffdce6b3ff9e47293bb415cb74bf70",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-11T07:48:15.721Z"
+}

@@ -1,0 +1,50 @@
+{
+  "full_name": "voidenso/dsh-english-prompt",
+  "originalPosition": 125,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 125,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-11T07:47:57.895Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "5c1a0ecd5952cf24f1fb1b2ed40a202850569697542297bbd5c2190f16870bd0",
+      "url": "https://github.com/voidenso/dsh-english-prompt/blob/9f43d1837cad1cc3ca4433a891078d33b9e92d40/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@local/english-prompt",
+      "version": "1.0.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/voidenso/dsh-english-prompt",
+        "commit": "9f43d1837cad1cc3ca4433a891078d33b9e92d40"
+      },
+      "manifestSha256": "edcab2f899532e358750929c32f5b2dbe64d4094302c5bd6dc0d17e90eba59ae",
+      "manifestUrl": "https://github.com/voidenso/dsh-english-prompt/blob/9f43d1837cad1cc3ca4433a891078d33b9e92d40/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/voidenso/dsh-english-prompt",
+    "commit": "9f43d1837cad1cc3ca4433a891078d33b9e92d40",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-11T07:47:59.159Z"
+}

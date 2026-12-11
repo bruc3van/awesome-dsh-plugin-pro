@@ -1,0 +1,69 @@
+{
+  "full_name": "surunlang-creator/dsh-client-ui-skin-runlang",
+  "originalPosition": 41,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 41,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-11T07:47:34.099Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "4dcdec04c9dc47e6231656f68b54878489f524c89068d7a2c8442e6dc2cd5631",
+      "url": "https://github.com/surunlang-creator/dsh-client-ui-skin-runlang/blob/0f1d992eb64673617058e647207045584624c363/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-client-ui-skin-runlang",
+      "version": "1.4.13",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/surunlang-creator/dsh-client-ui-skin-runlang",
+        "commit": "0f1d992eb64673617058e647207045584624c363"
+      },
+      "manifestSha256": "a0617d6f0de09b75ad9df84e02bbd3473ff6ed494d29f3ff804145d13068e84a",
+      "manifestUrl": "https://github.com/surunlang-creator/dsh-client-ui-skin-runlang/blob/0f1d992eb64673617058e647207045584624c363/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.0-rc.1 <0.2.1-0 || >=0.2.1-0 <0.2.2-0 || >=0.2.2-0 <0.3.0-0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-client-ui-skin-runlang",
+        "versions": [
+          {
+            "version": "1.4.13",
+            "publishTimestamp": 1796803540,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/surunlang-creator/dsh-client-ui-skin-runlang",
+              "commit": "0f1d992eb64673617058e647207045584624c363"
+            },
+            "engines": {
+              "dsh": ">=0.2.0-rc.1 <0.2.1-0 || >=0.2.1-0 <0.2.2-0 || >=0.2.2-0 <0.3.0-0"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/surunlang-creator/dsh-client-ui-skin-runlang",
+    "commit": "0f1d992eb64673617058e647207045584624c363",
+    "releaseTags": 37,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-11T07:47:35.538Z"
+}

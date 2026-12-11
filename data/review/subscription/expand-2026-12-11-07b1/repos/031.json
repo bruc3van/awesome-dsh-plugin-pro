@@ -1,0 +1,292 @@
+{
+  "full_name": "sunChargedd/dsh-plugins",
+  "originalPosition": 31,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 31,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-11T07:47:31.301Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "835283d9bbb84770682698536a2b32e08b6f819f707b71dea8862e8994a0d341",
+      "url": "https://github.com/sunChargedd/dsh-plugins/blob/8f324754e2bcc74478b89d77b9ced238a2be544a/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "dsh-mcp-skill-manage/README.md",
+      "sha256": "5934f25cac058c9d3f08750f060e12e6ba806c0cd83c0647049b72e9348fc194",
+      "url": "https://github.com/sunChargedd/dsh-plugins/blob/8f324754e2bcc74478b89d77b9ced238a2be544a/dsh-mcp-skill-manage/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "dsh-mcp-skill-manage@0.5.5",
+          "command": "dsh plugin add dsh-mcp-skill-manage@0.5.5",
+          "profile": "default"
+        }
+      ]
+    },
+    {
+      "path": "dsh-ssh-manage/README.md",
+      "sha256": "fc221fca22aad2d9a5a4d0b7ad540377ede53dc6e9f3d84282c6290cbc9e0ff6",
+      "url": "https://github.com/sunChargedd/dsh-plugins/blob/8f324754e2bcc74478b89d77b9ced238a2be544a/dsh-ssh-manage/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "dsh-ssh-manage@0.3.25",
+          "command": "dsh plugin add dsh-ssh-manage@0.3.25",
+          "profile": "default"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-mcp-skill-manage",
+      "version": "0.5.5",
+      "path": "dsh-mcp-skill-manage",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/sunChargedd/dsh-plugins",
+        "commit": "8f324754e2bcc74478b89d77b9ced238a2be544a",
+        "path": "dsh-mcp-skill-manage"
+      },
+      "manifestSha256": "21e8ed1459ed101ff23ea9d136b8f88c4f3d5abcf4d057ba868504280349d39f",
+      "manifestUrl": "https://github.com/sunChargedd/dsh-plugins/blob/8f324754e2bcc74478b89d77b9ced238a2be544a/dsh-mcp-skill-manage/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.1-rc.3 <0.3.0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-mcp-skill-manage",
+        "versions": [
+          {
+            "version": "0.5.5",
+            "publishTimestamp": 1793299156,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/sunChargedd/dsh-plugins",
+              "commit": "8f324754e2bcc74478b89d77b9ced238a2be544a",
+              "path": "dsh-mcp-skill-manage"
+            },
+            "engines": {
+              "dsh": ">=0.2.1-rc.3 <0.3.0"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-ssh-manage",
+      "version": "0.3.25",
+      "path": "dsh-ssh-manage",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/sunChargedd/dsh-plugins",
+        "commit": "8f324754e2bcc74478b89d77b9ced238a2be544a",
+        "path": "dsh-ssh-manage"
+      },
+      "manifestSha256": "6bd22e554957079d2fa49fce3b08ef1816bd1e5f9ee2265fddd16ec9d982dccc",
+      "manifestUrl": "https://github.com/sunChargedd/dsh-plugins/blob/8f324754e2bcc74478b89d77b9ced238a2be544a/dsh-ssh-manage/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.1-rc.3 <0.3.0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-ssh-manage",
+        "versions": [
+          {
+            "version": "0.3.25",
+            "publishTimestamp": 1793299156,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/sunChargedd/dsh-plugins",
+              "commit": "8f324754e2bcc74478b89d77b9ced238a2be544a",
+              "path": "dsh-ssh-manage"
+            },
+            "engines": {
+              "dsh": ">=0.2.1-rc.3 <0.3.0"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "target": "dsh-mcp-skill-manage@0.5.5",
+      "origin": "npm",
+      "name": "dsh-mcp-skill-manage",
+      "status": "eligible_metadata",
+      "plugin": {
+        "name": "dsh-mcp-skill-manage",
+        "title": {
+          "en": "MCP & Skill Manager",
+          "zh": "MCP 与技能管理"
+        },
+        "description": {
+          "en": "One sidebar page for the skills and MCP servers of DSH, Claude Code, Codex, Cursor and other agent tools: browse, create, edit, delete, and share skills; add, edit, copy, and remove MCP servers across tool configs.",
+          "zh": "一个侧边栏页面统一管理 DSH、Claude Code、Codex、Cursor 等 agent 工具的 skill 与 MCP：浏览、新建、编辑、删除、跨工具共享 skill；新增、编辑、复制、删除各工具配置里的 MCP 服务器。"
+        },
+        "author": "Sun",
+        "homepage": "https://github.com/sunChargedd/dsh-mcp-skill-manage#readme",
+        "repository": {
+          "url": "https://github.com/sunChargedd/dsh-mcp-skill-manage"
+        },
+        "metadata": {
+          "keywords": [
+            "dsh",
+            "deepseek-harness",
+            "plugin",
+            "mcp",
+            "model-context-protocol",
+            "skills",
+            "agent-skills",
+            "claude-code",
+            "codex",
+            "cursor",
+            "windsurf",
+            "qoder",
+            "trae",
+            "lingma",
+            "codebuddy"
+          ]
+        },
+        "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCIgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiByb2xlPSJpbWciIGFyaWEtbGFiZWw9Ik1DUCBhbmQgU2tpbGwgTWFuYWdlciI+PGRlZnM+PGxpbmVhckdyYWRpZW50IGlkPSJtc20iIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAiIHN0b3AtY29sb3I9IiM1QjhDRkYiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiM3QTVDRkYiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB4PSIyIiB5PSIyIiB3aWR0aD0iNjAiIGhlaWdodD0iNjAiIHJ4PSIxNiIgZmlsbD0idXJsKCNtc20pIi8+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoNS42IDQpIHNjYWxlKDIuMikiPjxnIHN0cm9rZT0iI0ZGRkZGRiIgc3Ryb2tlLXdpZHRoPSIxLjkiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgZmlsbD0ibm9uZSI+PHBhdGggZD0iTTkgM3YzLjRNMTUgM3YzLjQiLz48cGF0aCBkPSJNMTIgMTN2NS40Ii8+PC9nPjxyZWN0IHg9IjciIHk9IjYuNCIgd2lkdGg9IjEwIiBoZWlnaHQ9IjYuNiIgcng9IjIuNiIgZmlsbD0iI0ZGRkZGRiIvPjxjaXJjbGUgY3g9IjEyIiBjeT0iMjAuNCIgcj0iMS4yIiBmaWxsPSIjRkZGRkZGIi8+PC9nPjwvc3ZnPg==",
+        "versions": [
+          {
+            "version": "0.5.5",
+            "publishTimestamp": 1793074423,
+            "source": {
+              "type": "npm"
+            },
+            "engines": {
+              "dsh": ">=0.2.1-rc.3 <0.3.0"
+            }
+          }
+        ]
+      },
+      "registrySha256": "f27ce198f2dd7ffdd2204987a3bbd07bd60a76ef4339ccd9732bf3d444963174",
+      "evidence": [
+        {
+          "name": "dsh-mcp-skill-manage",
+          "version": "0.5.5",
+          "tarball": "https://registry.npmjs.org/dsh-mcp-skill-manage/-/dsh-mcp-skill-manage-0.5.5.tgz",
+          "integrity": "sha512-jauyNF6h8qmZFffmKt/XL66VSPtVIzpMOFOCCIjVxupQK+9JbKAMykeybUAJURiO4Ugvo8P7EJ6+zQN+SvztdA=="
+        }
+      ],
+      "diagnostics": [
+        {
+          "name": "dsh-mcp-skill-manage",
+          "code": "icon_optimized",
+          "status": "info",
+          "reason": "内嵌 SVG 图标精简或转为不超过 72px 的 WebP",
+          "inputSha256": "43ee6e0b18313b3be7174ff9db30fe419645554b839676f5e97971017661066a",
+          "outputSha256": "7cefb22b42ce2d54c07b3442cb638e2a5f2c349b64cf5fad1e5c1481e2e597ff",
+          "inputBytes": 733,
+          "outputBytes": 658
+        }
+      ],
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true
+    },
+    {
+      "target": "dsh-ssh-manage@0.3.25",
+      "origin": "npm",
+      "name": "dsh-ssh-manage",
+      "status": "eligible_metadata",
+      "plugin": {
+        "name": "dsh-ssh-manage",
+        "title": {
+          "en": "SSH Host Manager",
+          "zh": "SSH 主机管理"
+        },
+        "description": {
+          "en": "Manage ~/.ssh/config hosts, groups, credentials, remote commands and SFTP files inside DSH.",
+          "zh": "在 DSH 中管理 ~/.ssh/config 主机、分组、凭据、远程命令与 SFTP 文件。"
+        },
+        "homepage": "https://github.com/sunChargedd/dsh-plugins/tree/main/dsh-ssh-manage#readme",
+        "repository": {
+          "url": "https://github.com/sunChargedd/dsh-plugins",
+          "directory": "dsh-ssh-manage"
+        },
+        "metadata": {
+          "keywords": [
+            "dsh",
+            "deepseek-harness",
+            "ssh",
+            "terminal",
+            "xterm",
+            "sftp",
+            "hosts"
+          ]
+        },
+        "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA5NiA5NiIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJTU0ggaG9zdCBtYW5hZ2VyIj48cmVjdCB3aWR0aD0iOTYiIGhlaWdodD0iOTYiIHJ4PSIyMiIgZmlsbD0iIzEwMTQxOSIvPjxyZWN0IHg9IjE3IiB5PSIyMCIgd2lkdGg9IjYyIiBoZWlnaHQ9IjQyIiByeD0iMTAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzNmYmY3ZiIgc3Ryb2tlLXdpZHRoPSI1Ii8+PHBhdGggZD0iTTMxIDM0bDEwIDcuNS0xMCA3LjUiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2U4ZWVmNCIgc3Ryb2tlLXdpZHRoPSI1IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cGF0aCBkPSJNNDcgNDloMTkiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2U4ZWVmNCIgc3Ryb2tlLXdpZHRoPSI1IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48cmVjdCB4PSIyOCIgeT0iNjkiIHdpZHRoPSIxOCIgaGVpZ2h0PSI3IiByeD0iMy41IiBmaWxsPSIjM2ZiZjdmIiBvcGFjaXR5PSIuOSIvPjxyZWN0IHg9IjUwIiB5PSI2OSIgd2lkdGg9IjE4IiBoZWlnaHQ9IjciIHJ4PSIzLjUiIGZpbGw9IiMzZmJmN2YiIG9wYWNpdHk9Ii40NSIvPjwvc3ZnPg==",
+        "versions": [
+          {
+            "version": "0.3.25",
+            "publishTimestamp": 1793299218,
+            "source": {
+              "type": "npm"
+            },
+            "engines": {
+              "dsh": ">=0.2.1-rc.3 <0.3.0"
+            }
+          }
+        ]
+      },
+      "registrySha256": "5bcbaf1c2c5c379570a1065c5e084e5d1de59f847296de06f40678bb2ed5a16b",
+      "evidence": [
+        {
+          "name": "dsh-ssh-manage",
+          "version": "0.3.25",
+          "tarball": "https://registry.npmjs.org/dsh-ssh-manage/-/dsh-ssh-manage-0.3.25.tgz",
+          "integrity": "sha512-mcLf3Poy5CBvZuya/XOTtTRXemTVAt0wOtPjEno5HdG6Wnk7ylBknlgdqUuggZpaW1ANhGju2XOBGQfDxXKK/w=="
+        }
+      ],
+      "diagnostics": [
+        {
+          "name": "dsh-ssh-manage",
+          "code": "icon_optimized",
+          "status": "info",
+          "reason": "内嵌 SVG 图标精简或转为不超过 72px 的 WebP",
+          "inputSha256": "7e423c5d2fac50f1cc864993c572844c70fd3d9ba05473fa3f329a3bf40c08b1",
+          "outputSha256": "547977131a0439a598d2ab4ae260faa32258f81dce49154b5d49601f8171333f",
+          "inputBytes": 654,
+          "outputBytes": 634
+        }
+      ],
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "dsh-mcp-skill-manage@0.5.5",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    },
+    {
+      "code": "documented_target_not_mapped",
+      "target": "dsh-ssh-manage@0.3.25",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/sunChargedd/dsh-plugins",
+    "commit": "8f324754e2bcc74478b89d77b9ced238a2be544a",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-11T07:47:33.762Z"
+}

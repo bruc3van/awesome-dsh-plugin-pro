@@ -1,0 +1,75 @@
+{
+  "full_name": "usamoilov/dsh-model-settings",
+  "originalPosition": 100,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 100,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-11T07:47:50.796Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "047eb208621c032549238547486c71db7ab3ade68398b03effaae00d4d16b43a",
+      "url": "https://github.com/usamoilov/dsh-model-settings/blob/c49669b162c228e69422300e85073557cee95aa2/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    },
+    {
+      "path": "README.ru.md",
+      "sha256": "6d17b204ee79aeed0e7019a4b36055278814e6235279eddb2861c19ed0df78ed",
+      "url": "https://github.com/usamoilov/dsh-model-settings/blob/c49669b162c228e69422300e85073557cee95aa2/README.ru.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-model-defaults",
+      "version": "1.0.0",
+      "path": "packages/dsh-model-defaults",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/usamoilov/dsh-model-settings",
+        "commit": "c49669b162c228e69422300e85073557cee95aa2",
+        "path": "packages/dsh-model-defaults"
+      },
+      "manifestSha256": "6116a9c3bcd7f7595ccb643b348279928a34affcb632bbe1655f107c5b5fec56",
+      "manifestUrl": "https://github.com/usamoilov/dsh-model-settings/blob/c49669b162c228e69422300e85073557cee95aa2/packages/dsh-model-defaults/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-web-search-extra",
+      "version": "1.0.0",
+      "path": "packages/dsh-web-search-extra",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/usamoilov/dsh-model-settings",
+        "commit": "c49669b162c228e69422300e85073557cee95aa2",
+        "path": "packages/dsh-web-search-extra"
+      },
+      "manifestSha256": "f1a0bbc0b43ee64cd4abae76ccc61d4c32c7a699fd5bcbe16506f1db2aee238c",
+      "manifestUrl": "https://github.com/usamoilov/dsh-model-settings/blob/c49669b162c228e69422300e85073557cee95aa2/packages/dsh-web-search-extra/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/usamoilov/dsh-model-settings",
+    "commit": "c49669b162c228e69422300e85073557cee95aa2",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "manual_install_review",
+  "finishedAt": "2026-12-11T07:47:52.594Z"
+}

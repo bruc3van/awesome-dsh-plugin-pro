@@ -1,0 +1,42 @@
+{
+  "full_name": "weft-audit/dsh-audit",
+  "originalPosition": 151,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 151,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-11T07:48:05.288Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "d04d2545a9022b6685fcdf952f036ab1892644183bc12ea25ba3579ac5c4534b",
+      "url": "https://github.com/weft-audit/dsh-audit/blob/7bbaaeb329eb8aadbbd07e750a5841ce56763259/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/weft-audit/dsh-audit",
+    "commit": "7bbaaeb329eb8aadbbd07e750a5841ce56763259",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "rootManifest": {
+    "name": "dsh-audit",
+    "version": "0.1.0",
+    "dsh": null,
+    "engines": {
+      "dsh": ">=0.2.0-rc.2"
+    }
+  },
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-11T07:48:06.569Z"
+}

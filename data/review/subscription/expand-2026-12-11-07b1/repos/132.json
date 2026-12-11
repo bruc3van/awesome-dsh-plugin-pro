@@ -1,0 +1,66 @@
+{
+  "full_name": "wang1048920402/dsh-qzone-post",
+  "originalPosition": 132,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 132,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-11T07:47:59.607Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "64074946f13c2d69dc30e5fa0e6a04365e60267d0bc680df1513e2ecbdfd4305",
+      "url": "https://github.com/wang1048920402/dsh-qzone-post/blob/78782c6d76f3a1d4bcd505227801c4290bd79fb2/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-qzone-post",
+      "version": "1.0.2",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/wang1048920402/dsh-qzone-post",
+        "commit": "78782c6d76f3a1d4bcd505227801c4290bd79fb2"
+      },
+      "manifestSha256": "372c1aead8ddd48a6dc77f6dcfbbfb12aa036fe5f9331e810e3a09695e2197f2",
+      "manifestUrl": "https://github.com/wang1048920402/dsh-qzone-post/blob/78782c6d76f3a1d4bcd505227801c4290bd79fb2/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-qzone-post",
+        "versions": [
+          {
+            "version": "1.0.2",
+            "publishTimestamp": 1792939017,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/wang1048920402/dsh-qzone-post",
+              "commit": "78782c6d76f3a1d4bcd505227801c4290bd79fb2"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/wang1048920402/dsh-qzone-post",
+    "commit": "78782c6d76f3a1d4bcd505227801c4290bd79fb2",
+    "releaseTags": 2,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-11T07:48:00.870Z"
+}

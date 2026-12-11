@@ -1,0 +1,50 @@
+{
+  "full_name": "windwhiterain/dsh-llm-quota-retry",
+  "originalPosition": 173,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 173,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-11T07:48:12.254Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "cb76f25dc7ac66a75dc6f4716a4bdc5accab48ee5431c18354c996a3be1b9db2",
+      "url": "https://github.com/windwhiterain/dsh-llm-quota-retry/blob/fd130cc40e2f1ec36a0ff6a7f0822781568a0819/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-llm-quota-retry",
+      "version": "0.2.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/windwhiterain/dsh-llm-quota-retry",
+        "commit": "fd130cc40e2f1ec36a0ff6a7f0822781568a0819"
+      },
+      "manifestSha256": "e98fb12c45d867959c700fd43900a8cbacda367c0739214cd7a218ef0320058c",
+      "manifestUrl": "https://github.com/windwhiterain/dsh-llm-quota-retry/blob/fd130cc40e2f1ec36a0ff6a7f0822781568a0819/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/windwhiterain/dsh-llm-quota-retry",
+    "commit": "fd130cc40e2f1ec36a0ff6a7f0822781568a0819",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "manual_install_review",
+  "finishedAt": "2026-12-11T07:48:13.549Z"
+}

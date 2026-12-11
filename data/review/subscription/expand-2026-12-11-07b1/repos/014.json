@@ -1,0 +1,101 @@
+{
+  "full_name": "YING1112-zm/dsh-write-tool-switch",
+  "originalPosition": 14,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 14,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-11T07:47:27.668Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "89857960e853af681145f81bd537af5e5793df5019c5608c40de21e478b7db77",
+      "url": "https://github.com/YING1112-zm/dsh-write-tool-switch/blob/b60b1386d5e886c78b9f5949d80eace0739c8ae0/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "dsh-write-tool-switch",
+          "command": "dsh plugin --profile <profile> add dsh-write-tool-switch",
+          "profile": "default"
+        }
+      ]
+    },
+    {
+      "path": "README.zh.md",
+      "sha256": "08d513f58e769a813a06ee3ffaee099b03d7ff6c443010b8ad4f5fb94cf4dfb4",
+      "url": "https://github.com/YING1112-zm/dsh-write-tool-switch/blob/b60b1386d5e886c78b9f5949d80eace0739c8ae0/README.zh.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "dsh-write-tool-switch",
+          "command": "dsh plugin --profile <配置名> add dsh-write-tool-switch",
+          "profile": "default"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-write-tool-switch",
+      "version": "3.0.1",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/YING1112-zm/dsh-write-tool-switch",
+        "commit": "b60b1386d5e886c78b9f5949d80eace0739c8ae0"
+      },
+      "manifestSha256": "bfbc9121ebf173de976084eb2f25148a395b234382c6212f9ed4b68baaceaaa7",
+      "manifestUrl": "https://github.com/YING1112-zm/dsh-write-tool-switch/blob/b60b1386d5e886c78b9f5949d80eace0739c8ae0/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.2-rc.1 <0.4.0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-write-tool-switch",
+        "versions": [
+          {
+            "version": "3.0.1",
+            "publishTimestamp": 1795750381,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/YING1112-zm/dsh-write-tool-switch",
+              "commit": "b60b1386d5e886c78b9f5949d80eace0739c8ae0"
+            },
+            "engines": {
+              "dsh": ">=0.2.2-rc.1 <0.4.0"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "target": "dsh-write-tool-switch",
+      "origin": "npm",
+      "status": "source_not_found",
+      "reason": "npm registry 404"
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "dsh-write-tool-switch",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/YING1112-zm/dsh-write-tool-switch",
+    "commit": "b60b1386d5e886c78b9f5949d80eace0739c8ae0",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-11T07:47:29.402Z"
+}

@@ -1,0 +1,77 @@
+{
+  "full_name": "windrover/dsh-minimal-UI-panels",
+  "originalPosition": 170,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 170,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-11T07:48:11.300Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "651a7e590617a631915af700e20f8853ecd3d370beb51f59d4d66f3c9f36b6c1",
+      "url": "https://github.com/windrover/dsh-minimal-UI-panels/blob/d21695d8c59d0ce725a1b42a13b6b89f13456fe1/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.zh-CN.md",
+      "sha256": "57bd577fe762e153960f38df9a590f29e6f961ad8d68b629b8aa1a439e4d9af7",
+      "url": "https://github.com/windrover/dsh-minimal-UI-panels/blob/d21695d8c59d0ce725a1b42a13b6b89f13456fe1/README.zh-CN.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-minimal-ui-panels",
+      "version": "0.6.3",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/windrover/dsh-minimal-UI-panels",
+        "commit": "d21695d8c59d0ce725a1b42a13b6b89f13456fe1"
+      },
+      "manifestSha256": "71a00e183a357740a428729f280225988af96258a9b965dc13f8b61c1cb807e4",
+      "manifestUrl": "https://github.com/windrover/dsh-minimal-UI-panels/blob/d21695d8c59d0ce725a1b42a13b6b89f13456fe1/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": "^0.1.0-rc.8 || ^0.2.0-rc.1",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-minimal-ui-panels",
+        "versions": [
+          {
+            "version": "0.6.3",
+            "publishTimestamp": 1794219426,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/windrover/dsh-minimal-UI-panels",
+              "commit": "d21695d8c59d0ce725a1b42a13b6b89f13456fe1"
+            },
+            "engines": {
+              "dsh": "^0.1.0-rc.8 || ^0.2.0-rc.1"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/windrover/dsh-minimal-UI-panels",
+    "commit": "d21695d8c59d0ce725a1b42a13b6b89f13456fe1",
+    "releaseTags": 2,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-11T07:48:12.919Z"
+}

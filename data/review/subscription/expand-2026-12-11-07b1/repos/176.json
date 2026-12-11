@@ -1,0 +1,40 @@
+{
+  "full_name": "windwhiterain/dsh-skill-gate",
+  "originalPosition": 176,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 176,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-11T07:48:12.920Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "1fac73449b6552b4c7969340a0532adbba649618aa8fd6d406481db936e5bd75",
+      "url": "https://github.com/windwhiterain/dsh-skill-gate/blob/843958766bf491f1148f21aa231c0e29cbecbd4c/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/windwhiterain/dsh-skill-gate",
+    "commit": "843958766bf491f1148f21aa231c0e29cbecbd4c",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "rootManifest": {
+    "name": "dsh-skill-gate",
+    "version": "0.1.0",
+    "dsh": null,
+    "engines": null
+  },
+  "outcome": "manual_install_review",
+  "finishedAt": "2026-12-11T07:48:14.319Z"
+}

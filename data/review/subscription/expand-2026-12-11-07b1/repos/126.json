@@ -1,0 +1,50 @@
+{
+  "full_name": "vuldin/yapa",
+  "originalPosition": 126,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 126,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-11T07:47:58.005Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "1441ac6203a994f6ecde4152e405eb4b7efab19ed811949c09cbf35fb2e13abe",
+      "url": "https://github.com/vuldin/yapa/blob/dd17e4afb1672cbfdd29fcfe5e72b0d124273418/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "packages/service/README.md",
+      "sha256": "f4937911f1432307219ed5fed909ad18f3007e6c52eb8d6d2d098c468c7b8772",
+      "url": "https://github.com/vuldin/yapa/blob/dd17e4afb1672cbfdd29fcfe5e72b0d124273418/packages/service/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/vuldin/yapa",
+    "commit": "dd17e4afb1672cbfdd29fcfe5e72b0d124273418",
+    "releaseTags": 29,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "rootManifest": {
+    "name": "yapa",
+    "version": "1.21.0",
+    "dsh": null,
+    "engines": {
+      "node": ">=18"
+    }
+  },
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-11T07:48:01.735Z"
+}

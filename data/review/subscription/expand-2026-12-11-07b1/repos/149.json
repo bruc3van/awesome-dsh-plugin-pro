@@ -1,0 +1,71 @@
+{
+  "full_name": "webcatevan/aiwork-editor-harness",
+  "originalPosition": 149,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 149,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-11T07:48:04.974Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "2ebda50bcbff7cac41e421fcfa2e2c55a557e439ba5fefda5837e727f229eee9",
+      "url": "https://github.com/webcatevan/aiwork-editor-harness/blob/39a270558bc3e4cd66af1dd8cbaf22b3f2326b1b/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@aiwork/dsh-smart-edit",
+      "version": "1.0.0",
+      "path": "packages/bundle",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/webcatevan/aiwork-editor-harness",
+        "commit": "39a270558bc3e4cd66af1dd8cbaf22b3f2326b1b",
+        "path": "packages/bundle"
+      },
+      "manifestSha256": "00f359bc00273227382837a47a548dc5c05eafd6db793fdf483b0a7955c08704",
+      "manifestUrl": "https://github.com/webcatevan/aiwork-editor-harness/blob/39a270558bc3e4cd66af1dd8cbaf22b3f2326b1b/packages/bundle/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.0-0 <0.3.0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "@aiwork/dsh-smart-edit",
+        "versions": [
+          {
+            "version": "1.0.0",
+            "publishTimestamp": 1795147157,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/webcatevan/aiwork-editor-harness",
+              "commit": "39a270558bc3e4cd66af1dd8cbaf22b3f2326b1b",
+              "path": "packages/bundle"
+            },
+            "engines": {
+              "dsh": ">=0.2.0-0 <0.3.0"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/webcatevan/aiwork-editor-harness",
+    "commit": "39a270558bc3e4cd66af1dd8cbaf22b3f2326b1b",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-11T07:48:07.882Z"
+}

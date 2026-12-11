@@ -1,0 +1,66 @@
+{
+  "full_name": "wangdapeng325/dsh-oi-senior",
+  "originalPosition": 135,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 135,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-11T07:48:00.996Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "13cb685bee8732c9a20cf3d0af96905d791f2981ed695e0a44e44ecab7b119de",
+      "url": "https://github.com/wangdapeng325/dsh-oi-senior/blob/313122fec08b11dd034139d6284b5593c2652ec9/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-oi-senior",
+      "version": "1.0.8",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/wangdapeng325/dsh-oi-senior",
+        "commit": "313122fec08b11dd034139d6284b5593c2652ec9"
+      },
+      "manifestSha256": "e4a4557ccb52ae787179f7e3a5a46cc0ea15d740b0f78532d126f6416f10474a",
+      "manifestUrl": "https://github.com/wangdapeng325/dsh-oi-senior/blob/313122fec08b11dd034139d6284b5593c2652ec9/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-oi-senior",
+        "versions": [
+          {
+            "version": "1.0.8",
+            "publishTimestamp": 1792561265,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/wangdapeng325/dsh-oi-senior",
+              "commit": "313122fec08b11dd034139d6284b5593c2652ec9"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/wangdapeng325/dsh-oi-senior",
+    "commit": "313122fec08b11dd034139d6284b5593c2652ec9",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-11T07:48:02.418Z"
+}

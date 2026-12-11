@@ -1,0 +1,140 @@
+{
+  "full_name": "ttmouse/dsh-muse",
+  "originalPosition": 88,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 88,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-11T07:47:47.325Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "6512210c78ef50dfe0b77feb747df4ae67bf1c42d90f605021eebc1de27f4cc4",
+      "url": "https://github.com/ttmouse/dsh-muse/blob/7edb961e01728789565a74b40d4e2029d6ed6e5c/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    },
+    {
+      "path": "README.zh-CN.md",
+      "sha256": "74d6d6c08e3ba7821fbc830209b747fe051857b17a6d925c3162911665f3ce28",
+      "url": "https://github.com/ttmouse/dsh-muse/blob/7edb961e01728789565a74b40d4e2029d6ed6e5c/README.zh-CN.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    },
+    {
+      "path": "docs/evolution/README.md",
+      "sha256": "13737e1633fb02a77221f4197bcef6a13832c1e2462852d26b83955829f8ff26",
+      "url": "https://github.com/ttmouse/dsh-muse/blob/7edb961e01728789565a74b40d4e2029d6ed6e5c/docs/evolution/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@deepseek-ai/dsh-muse",
+      "version": "0.1.0-rc.7",
+      "path": "muse",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/ttmouse/dsh-muse",
+        "commit": "7edb961e01728789565a74b40d4e2029d6ed6e5c",
+        "path": "muse"
+      },
+      "manifestSha256": "a451267a94409eb48102acfc59e4191e9977c7faf789e2dc942368d2769b2785",
+      "manifestUrl": "https://github.com/ttmouse/dsh-muse/blob/7edb961e01728789565a74b40d4e2029d6ed6e5c/muse/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": "^0.2.0-rc.2",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "@deepseek-ai/dsh-muse",
+        "versions": [
+          {
+            "version": "0.1.0-rc.7",
+            "publishTimestamp": 1792200845,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/ttmouse/dsh-muse",
+              "commit": "7edb961e01728789565a74b40d4e2029d6ed6e5c",
+              "path": "muse"
+            },
+            "engines": {
+              "dsh": "^0.2.0-rc.2"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "@deepseek-ai/dsh-tool-memory",
+      "version": "0.1.0-rc.7",
+      "path": "tool-memory",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/ttmouse/dsh-muse",
+        "commit": "7edb961e01728789565a74b40d4e2029d6ed6e5c",
+        "path": "tool-memory"
+      },
+      "manifestSha256": "98627a5828c9b719dcec1702e298dd6107905602520b07977bb66f92e871e7cd",
+      "manifestUrl": "https://github.com/ttmouse/dsh-muse/blob/7edb961e01728789565a74b40d4e2029d6ed6e5c/tool-memory/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": "^0.2.0-rc.2",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "@deepseek-ai/dsh-tool-memory",
+        "versions": [
+          {
+            "version": "0.1.0-rc.7",
+            "publishTimestamp": 1792200845,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/ttmouse/dsh-muse",
+              "commit": "7edb961e01728789565a74b40d4e2029d6ed6e5c",
+              "path": "tool-memory"
+            },
+            "engines": {
+              "dsh": "^0.2.0-rc.2"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "@deepseek-ai/dsh-tool-muse",
+      "version": "0.1.0-rc.7",
+      "path": "tool-muse",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/ttmouse/dsh-muse",
+        "commit": "7edb961e01728789565a74b40d4e2029d6ed6e5c",
+        "path": "tool-muse"
+      },
+      "manifestSha256": "77f491dd7888cbb36201592f945caf4a60e526bdf22939ec7fb033ce297be1c7",
+      "manifestUrl": "https://github.com/ttmouse/dsh-muse/blob/7edb961e01728789565a74b40d4e2029d6ed6e5c/tool-muse/package.json",
+      "status": "needs_upstream_declaration",
+      "reason": "no DSH version satisfies every DSH peer range: ^0.2.0-rc.2, ^0.1.0-rc.7",
+      "declaredRange": null
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/ttmouse/dsh-muse",
+    "commit": "7edb961e01728789565a74b40d4e2029d6ed6e5c",
+    "releaseTags": 2,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-11T07:47:50.383Z"
+}

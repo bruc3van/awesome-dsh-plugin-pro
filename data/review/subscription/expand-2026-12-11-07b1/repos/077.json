@@ -1,0 +1,69 @@
+{
+  "full_name": "tizuld486-netizen/dsh-screenshot",
+  "originalPosition": 77,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 77,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-11T07:47:44.508Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "57c66a1f1d0c2883891812342921f626e3567919e61d9a65528d7a933c55ab5c",
+      "url": "https://github.com/tizuld486-netizen/dsh-screenshot/blob/5fddebf1fe924d51c99bcddb7317ad7d0baa910c/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-composer-screenshot",
+      "version": "0.1.1",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/tizuld486-netizen/dsh-screenshot",
+        "commit": "5fddebf1fe924d51c99bcddb7317ad7d0baa910c"
+      },
+      "manifestSha256": "99990804a104b801e90babc4285b92a00f077cffce6de961c57e2847bf7f1b88",
+      "manifestUrl": "https://github.com/tizuld486-netizen/dsh-screenshot/blob/5fddebf1fe924d51c99bcddb7317ad7d0baa910c/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.2-rc.5",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-composer-screenshot",
+        "versions": [
+          {
+            "version": "0.1.1",
+            "publishTimestamp": 1796544021,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/tizuld486-netizen/dsh-screenshot",
+              "commit": "5fddebf1fe924d51c99bcddb7317ad7d0baa910c"
+            },
+            "engines": {
+              "dsh": ">=0.2.2-rc.5"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/tizuld486-netizen/dsh-screenshot",
+    "commit": "5fddebf1fe924d51c99bcddb7317ad7d0baa910c",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-11T07:47:45.902Z"
+}

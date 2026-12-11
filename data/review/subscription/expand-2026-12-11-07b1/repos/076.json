@@ -1,0 +1,74 @@
+{
+  "full_name": "titor-jz/dsh-dumate-gateway",
+  "originalPosition": 76,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 76,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-11T07:47:44.373Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "eeee6dacf42250a4b9cc8d087364247800b7e42531ab3559be2625f62f36840f",
+      "url": "https://github.com/titor-jz/dsh-dumate-gateway/blob/0fbc0755d4975cdbeacacdd95b8cc2990a6e67ba/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.zh.md",
+      "sha256": "f082090b7e2f056750e2b46c5be724d12ea554f497aa78aeaaf99a87529ae925",
+      "url": "https://github.com/titor-jz/dsh-dumate-gateway/blob/0fbc0755d4975cdbeacacdd95b8cc2990a6e67ba/README.zh.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-dumate-gateway",
+      "version": "0.0.11",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/titor-jz/dsh-dumate-gateway",
+        "commit": "0fbc0755d4975cdbeacacdd95b8cc2990a6e67ba"
+      },
+      "manifestSha256": "98349123b03cb9043582d4f6dfefe5e7405f1a8177bc14c13283e337a60be8fe",
+      "manifestUrl": "https://github.com/titor-jz/dsh-dumate-gateway/blob/0fbc0755d4975cdbeacacdd95b8cc2990a6e67ba/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-dumate-gateway",
+        "versions": [
+          {
+            "version": "0.0.11",
+            "publishTimestamp": 1796703087,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/titor-jz/dsh-dumate-gateway",
+              "commit": "0fbc0755d4975cdbeacacdd95b8cc2990a6e67ba"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/titor-jz/dsh-dumate-gateway",
+    "commit": "0fbc0755d4975cdbeacacdd95b8cc2990a6e67ba",
+    "releaseTags": 9,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-11T07:47:46.153Z"
+}

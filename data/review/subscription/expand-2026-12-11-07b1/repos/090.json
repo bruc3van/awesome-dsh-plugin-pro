@@ -1,0 +1,176 @@
+{
+  "full_name": "tungloong/dsh-t3-inbox",
+  "originalPosition": 90,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 90,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-11T07:47:47.606Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "a71b44b17f926b938417b296b4ef980e2d6ddda0af06d255b3cc001fc6b73543",
+      "url": "https://github.com/tungloong/dsh-t3-inbox/blob/5c216ea7f3661101cb71ca16967d1a976a91eefa/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "dsh-t3-inbox",
+          "command": "dsh plugin add dsh-t3-inbox",
+          "profile": "default"
+        }
+      ]
+    },
+    {
+      "path": "README.zh.md",
+      "sha256": "cc5cbb51baced4dccf72232585a980e1aa8a968f4a44b6f7c18005d1ffefbd9c",
+      "url": "https://github.com/tungloong/dsh-t3-inbox/blob/5c216ea7f3661101cb71ca16967d1a976a91eefa/README.zh.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "dsh-t3-inbox",
+          "command": "dsh plugin add dsh-t3-inbox",
+          "profile": "default"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-t3-inbox",
+      "version": "0.2.5",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/tungloong/dsh-t3-inbox",
+        "commit": "5c216ea7f3661101cb71ca16967d1a976a91eefa"
+      },
+      "manifestSha256": "e6ae6c41e053815f60a79acad5c8fa7ece59b9739d437f373dfe379d5e01ee82",
+      "manifestUrl": "https://github.com/tungloong/dsh-t3-inbox/blob/5c216ea7f3661101cb71ca16967d1a976a91eefa/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.2-rc.1 <0.3.0 || >=0.2.3-rc.0 <0.3.0 || >=0.2.4-rc.0 <0.3.0 || >=0.2.5-rc.0 <0.3.0 || >=0.2.6-rc.0 <0.3.0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-t3-inbox",
+        "versions": [
+          {
+            "version": "0.2.5",
+            "publishTimestamp": 1796012539,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/tungloong/dsh-t3-inbox",
+              "commit": "5c216ea7f3661101cb71ca16967d1a976a91eefa"
+            },
+            "engines": {
+              "dsh": ">=0.2.2-rc.1 <0.3.0 || >=0.2.3-rc.0 <0.3.0 || >=0.2.4-rc.0 <0.3.0 || >=0.2.5-rc.0 <0.3.0 || >=0.2.6-rc.0 <0.3.0"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "target": "dsh-t3-inbox",
+      "origin": "npm",
+      "name": "dsh-t3-inbox",
+      "status": "eligible_metadata",
+      "plugin": {
+        "name": "dsh-t3-inbox",
+        "title": {
+          "en": "Inbox",
+          "de": "Posteingang",
+          "es": "Bandeja de entrada",
+          "fr": "Boîte de réception",
+          "ja": "受信トレイ",
+          "pt": "Caixa de entrada",
+          "ru": "Входящие",
+          "zh": "收件箱"
+        },
+        "description": {
+          "en": "An attention-first T3-style inbox for Harness sessions.",
+          "de": "Ein auf Aufmerksamkeit ausgerichteter Posteingang im T3-Stil für Harness-Threads.",
+          "es": "Una bandeja de entrada estilo T3 centrada en la atención para hilos de Harness.",
+          "fr": "Une boîte de réception de style T3 centrée sur l’attention pour les fils Harness.",
+          "ja": "Harness スレッド向けの集中重視な T3 スタイル受信トレイ。",
+          "pt": "Uma caixa de entrada no estilo T3 focada em atenção para threads do Harness.",
+          "ru": "Входящие в стиле T3 для управления вниманием в тредах Harness.",
+          "zh": "面向注意力流转的 T3 风格会话收件箱。"
+        },
+        "author": "tungloong",
+        "homepage": "https://github.com/tungloong/dsh-t3-inbox#readme",
+        "repository": {
+          "url": "https://github.com/tungloong/dsh-t3-inbox"
+        },
+        "metadata": {
+          "keywords": [
+            "deepseek",
+            "harness",
+            "dsh",
+            "dsh-plugin",
+            "sidebar",
+            "inbox",
+            "t3"
+          ]
+        },
+        "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjggMTI4IiByb2xlPSJpbWciIGFyaWEtbGFiZWw9ImRzaC10My1pbmJveCI+PGRlZnM+PGxpbmVhckdyYWRpZW50IGlkPSJkc2gtdDNpLWJnIiB4MT0iMTYiIHkxPSI2IiB4Mj0iMTEyIiB5Mj0iMTI0IiBncmFkaWVudFVuaXRzPSJ1c2VyU3BhY2VPblVzZSI+PHN0b3Agb2Zmc2V0PSIwJSIgc3RvcC1jb2xvcj0iIzU2N2ZmZiIvPjxzdG9wIG9mZnNldD0iMTAwJSIgc3RvcC1jb2xvcj0iIzFmNDJjYyIvPjwvbGluZWFyR3JhZGllbnQ+PGxpbmVhckdyYWRpZW50IGlkPSJkc2gtdDNpLWNhdml0eSIgeDE9IjY0IiB5MT0iMjQiIHgyPSI2NCIgeTI9Ijc4IiBncmFkaWVudFVuaXRzPSJ1c2VyU3BhY2VPblVzZSI+PHN0b3Agb2Zmc2V0PSIwJSIgc3RvcC1jb2xvcj0iIzE2MzFhOCIgc3RvcC1vcGFjaXR5PSIwLjU1Ii8+PHN0b3Agb2Zmc2V0PSIxMDAlIiBzdG9wLWNvbG9yPSIjMTAyNTg1IiBzdG9wLW9wYWNpdHk9IjAuNzIiLz48L2xpbmVhckdyYWRpZW50PjxsaW5lYXJHcmFkaWVudCBpZD0iZHNoLXQzaS10cmF5IiB4MT0iNjQiIHkxPSI2MCIgeDI9IjY0IiB5Mj0iMTA0IiBncmFkaWVudFVuaXRzPSJ1c2VyU3BhY2VPblVzZSI+PHN0b3Agb2Zmc2V0PSIwJSIgc3RvcC1jb2xvcj0iI2ZmZmZmZiIvPjxzdG9wIG9mZnNldD0iMTAwJSIgc3RvcC1jb2xvcj0iI2U4ZWVmYyIvPjwvbGluZWFyR3JhZGllbnQ+PC9kZWZzPjxyZWN0IHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4IiByeD0iMjgiIGZpbGw9InVybCgjZHNoLXQzaS1iZykiLz48cmVjdCB4PSIwLjc1IiB5PSIwLjc1IiB3aWR0aD0iMTI2LjUiIGhlaWdodD0iMTI2LjUiIHJ4PSIyNy4yNSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmZmZmIiBzdHJva2Utb3BhY2l0eT0iMC4yIiBzdHJva2Utd2lkdGg9IjEuNSIvPjxyZWN0IHg9IjIzIiB5PSIyNCIgd2lkdGg9IjgyIiBoZWlnaHQ9IjgwIiByeD0iMTgiIGZpbGw9InVybCgjZHNoLXQzaS1jYXZpdHkpIi8+PHJlY3QgeD0iMzMiIHk9IjM0IiB3aWR0aD0iNjIiIGhlaWdodD0iOS41IiByeD0iNC43NSIgZmlsbD0iI2ZmZmZmZiIgZmlsbC1vcGFjaXR5PSIwLjM0Ii8+PHJlY3QgeD0iMzMiIHk9IjQ4LjUiIHdpZHRoPSI0NCIgaGVpZ2h0PSIxMCIgcng9IjUiIGZpbGw9IiNmZmZmZmYiIGZpbGwtb3BhY2l0eT0iMC45NiIvPjxjaXJjbGUgY3g9Ijg4LjUiIGN5PSI1My41IiByPSI1LjUiIGZpbGw9IiMzNGQzOTkiLz48cGF0aCBkPSJNMjMgNjZoMjAuMmE1IDUgMCAwIDEgNC40NyAyLjc2bDIuNjYgNS4zMkE5IDkgMCAwIDAgNTguMzggNzloMTEuMjRhOSA5IDAgMCAwIDguMDUtNC45MmwyLjY2LTUuMzJBNSA1IDAgMCAxIDg0LjggNjZIMTA1djIwYzAgOS45NC04LjA2IDE4LTE4IDE4SDQxYy05Ljk0IDAtMTgtOC4wNi0xOC0xOFY2NloiIGZpbGw9InVybCgjZHNoLXQzaS10cmF5KSIvPjwvc3ZnPg==",
+        "versions": [
+          {
+            "version": "0.2.4",
+            "publishTimestamp": 1795426586,
+            "source": {
+              "type": "npm"
+            },
+            "engines": {
+              "dsh": ">=0.2.2-rc.1 <0.3.0 || >=0.2.3-rc.0 <0.3.0 || >=0.2.4-rc.0 <0.3.0 || >=0.2.5-rc.0 <0.3.0 || >=0.2.6-rc.0 <0.3.0"
+            }
+          }
+        ]
+      },
+      "registrySha256": "72adbe26ae77576a50eae3bdf7e0e79587be4e98a92001a7b5f6b6698e518992",
+      "evidence": [
+        {
+          "name": "dsh-t3-inbox",
+          "version": "0.2.4",
+          "tarball": "https://registry.npmjs.org/dsh-t3-inbox/-/dsh-t3-inbox-0.2.4.tgz",
+          "integrity": "sha512-BrUxBD2sllW2Z+LhscKmDpjxuotDkq5fp1s0vk9OrOCpGs6KD5IxUTMjwvTKMuG9dVMXj4mhYqqOaDCTzZ86Iw=="
+        }
+      ],
+      "diagnostics": [
+        {
+          "name": "dsh-t3-inbox",
+          "code": "icon_optimized",
+          "status": "info",
+          "reason": "内嵌 SVG 图标精简或转为不超过 72px 的 WebP",
+          "inputSha256": "1ef6ce324220364a95c1dbc79aaaae777d98112988d69d19f5a573d11ba6178c",
+          "outputSha256": "905eb689131360863db9690af534603cad2258d2044b8055007ddcec1aa461f3",
+          "inputBytes": 1566,
+          "outputBytes": 1465
+        }
+      ],
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "dsh-t3-inbox",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/tungloong/dsh-t3-inbox",
+    "commit": "5c216ea7f3661101cb71ca16967d1a976a91eefa",
+    "releaseTags": 6,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-11T07:47:49.433Z"
+}

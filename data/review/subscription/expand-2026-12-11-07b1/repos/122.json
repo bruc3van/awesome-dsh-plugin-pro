@@ -1,0 +1,77 @@
+{
+  "full_name": "virtin37/dsh-prompt-library",
+  "originalPosition": 122,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 122,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-11T07:47:57.164Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "a90aa28722c789d3913222d1bcf35da0542ecd5f6dc28ef3a92a7f7ffe6ee137",
+      "url": "https://github.com/virtin37/dsh-prompt-library/blob/b9caf6124989cc00cd458741bd6ce4ac296eccd1/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.en.md",
+      "sha256": "9e88b261d508dd78515ffcfc1abb1c50f37e38909311d4ff46d656f7388b6c48",
+      "url": "https://github.com/virtin37/dsh-prompt-library/blob/b9caf6124989cc00cd458741bd6ce4ac296eccd1/README.en.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@virtin37/dsh-prompt-library",
+      "version": "0.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/virtin37/dsh-prompt-library",
+        "commit": "b9caf6124989cc00cd458741bd6ce4ac296eccd1"
+      },
+      "manifestSha256": "d484aa343454ac96c58e8f6c68999e2b0f13b0bdf1c322cbc394dcbf456f59d1",
+      "manifestUrl": "https://github.com/virtin37/dsh-prompt-library/blob/b9caf6124989cc00cd458741bd6ce4ac296eccd1/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": "^0.2.3-alpha.2",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": false,
+      "plugin": {
+        "name": "@virtin37/dsh-prompt-library",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1795577837,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/virtin37/dsh-prompt-library",
+              "commit": "b9caf6124989cc00cd458741bd6ce4ac296eccd1"
+            },
+            "engines": {
+              "dsh": "^0.2.3-alpha.2"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/virtin37/dsh-prompt-library",
+    "commit": "b9caf6124989cc00cd458741bd6ce4ac296eccd1",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-11T07:47:58.847Z"
+}

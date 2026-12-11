@@ -1,0 +1,66 @@
+{
+  "full_name": "taoggt/dsh-sidebar-manager",
+  "originalPosition": 61,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 61,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-11T07:47:39.957Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "75099acab1c20b704e64fb6b9fafdfbbbd51d84fbbd169ad10d349b3e80adce6",
+      "url": "https://github.com/taoggt/dsh-sidebar-manager/blob/ef5e4445e5004821ac8c5734ab71a91c3443ca8e/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-sidebar-manager",
+      "version": "0.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/taoggt/dsh-sidebar-manager",
+        "commit": "ef5e4445e5004821ac8c5734ab71a91c3443ca8e"
+      },
+      "manifestSha256": "49c6946536bbd30d532693ec43ffc87fa94158bdd476f14daf3691dccaed6e78",
+      "manifestUrl": "https://github.com/taoggt/dsh-sidebar-manager/blob/ef5e4445e5004821ac8c5734ab71a91c3443ca8e/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-sidebar-manager",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1792685659,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/taoggt/dsh-sidebar-manager",
+              "commit": "ef5e4445e5004821ac8c5734ab71a91c3443ca8e"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/taoggt/dsh-sidebar-manager",
+    "commit": "ef5e4445e5004821ac8c5734ab71a91c3443ca8e",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-11T07:47:41.442Z"
+}

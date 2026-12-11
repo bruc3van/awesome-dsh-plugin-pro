@@ -1,0 +1,77 @@
+{
+  "full_name": "taojun566/dsh-bus",
+  "originalPosition": 62,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 62,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-11T07:47:40.064Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "b5c9c51f9414ce89e3e7617c7372d676835d8b537da8ca8fa3c3d93ca0d163a7",
+      "url": "https://github.com/taojun566/dsh-bus/blob/1c292524b8287907a3e5cb23fc10d6ddc119f5d0/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.zh-CN.md",
+      "sha256": "0ebe96100eff3b7e24d5cb96c2058bf4656c63a82a5ac24f4848b33c42c33be0",
+      "url": "https://github.com/taojun566/dsh-bus/blob/1c292524b8287907a3e5cb23fc10d6ddc119f5d0/README.zh-CN.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-bus",
+      "version": "1.5.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/taojun566/dsh-bus",
+        "commit": "1c292524b8287907a3e5cb23fc10d6ddc119f5d0"
+      },
+      "manifestSha256": "a3b262b138b8fc73f5d8ae106bacc0347e3307e8fdc44a5e30474091a707badc",
+      "manifestUrl": "https://github.com/taojun566/dsh-bus/blob/1c292524b8287907a3e5cb23fc10d6ddc119f5d0/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.0-alpha.0 <0.3.0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-bus",
+        "versions": [
+          {
+            "version": "1.5.0",
+            "publishTimestamp": 1794940165,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/taojun566/dsh-bus",
+              "commit": "1c292524b8287907a3e5cb23fc10d6ddc119f5d0"
+            },
+            "engines": {
+              "dsh": ">=0.2.0-alpha.0 <0.3.0"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/taojun566/dsh-bus",
+    "commit": "1c292524b8287907a3e5cb23fc10d6ddc119f5d0",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-11T07:47:42.001Z"
+}

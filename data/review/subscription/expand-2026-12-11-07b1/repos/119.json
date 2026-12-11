@@ -1,0 +1,40 @@
+{
+  "full_name": "vicfei/dsh-nautilus_trader",
+  "originalPosition": 119,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 119,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-11T07:47:56.152Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "504b1be2318ec923b7381931889c251c06fcc4383dbe60f94e2907150d8573e6",
+      "url": "https://github.com/vicfei/dsh-nautilus_trader/blob/730d22e2ea037dbc5df4beabbdab5dac8357def1/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/vicfei/dsh-nautilus_trader",
+    "commit": "730d22e2ea037dbc5df4beabbdab5dac8357def1",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "rootManifest": {
+    "name": null,
+    "version": null,
+    "dsh": null,
+    "engines": null
+  },
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-11T07:47:57.708Z"
+}

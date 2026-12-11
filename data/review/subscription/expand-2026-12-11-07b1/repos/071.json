@@ -1,0 +1,103 @@
+{
+  "full_name": "tiandashu/dsh-computer-optimizer",
+  "originalPosition": 71,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 71,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-11T07:47:43.082Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "ccaa6866f17c44c72bc01eb711a1f455a1dd1aaf982b30bdd73d416390f3c3e0",
+      "url": "https://github.com/tiandashu/dsh-computer-optimizer/blob/1c868a1a8048441e4d81af988cf778ca9cc0d4e1/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "dsh-computer-optimizer",
+          "command": "dsh plugin --profile desktop add dsh-computer-optimizer",
+          "profile": "desktop"
+        },
+        {
+          "install": "https://github.com/tiandashu/dsh-computer-optimizer/releases/latest/download/dsh-computer-optimizer-1.0.0.tgz",
+          "command": "dsh plugin --profile desktop add https://github.com/tiandashu/dsh-computer-optimizer/releases/latest/download/dsh-computer-optimizer-1.0.0.tgz",
+          "profile": "desktop"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-computer-optimizer",
+      "version": "1.0.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/tiandashu/dsh-computer-optimizer",
+        "commit": "1c868a1a8048441e4d81af988cf778ca9cc0d4e1"
+      },
+      "manifestSha256": "fa16260cdac6bab1756ef554537e12ca5a237d8fea31de884af0e322ee95bbe4",
+      "manifestUrl": "https://github.com/tiandashu/dsh-computer-optimizer/blob/1c868a1a8048441e4d81af988cf778ca9cc0d4e1/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.2-rc.1 <0.3.0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-computer-optimizer",
+        "versions": [
+          {
+            "version": "1.0.0",
+            "publishTimestamp": 1796195874,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/tiandashu/dsh-computer-optimizer",
+              "commit": "1c868a1a8048441e4d81af988cf778ca9cc0d4e1"
+            },
+            "engines": {
+              "dsh": ">=0.2.2-rc.1 <0.3.0"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "target": "dsh-computer-optimizer",
+      "origin": "npm",
+      "status": "source_not_found",
+      "reason": "npm registry 404"
+    },
+    {
+      "target": "https://github.com/tiandashu/dsh-computer-optimizer/releases/latest/download/dsh-computer-optimizer-1.0.0.tgz",
+      "status": "unsupported_source",
+      "code": "unsupported_tarball",
+      "reason": "format-1 不支持直接 tarball 来源；需提供 npm 包或可核实的 Git 来源"
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "dsh-computer-optimizer",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    },
+    {
+      "code": "documented_target_not_mapped",
+      "target": "https://github.com/tiandashu/dsh-computer-optimizer/releases/latest/download/dsh-computer-optimizer-1.0.0.tgz",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/tiandashu/dsh-computer-optimizer",
+    "commit": "1c868a1a8048441e4d81af988cf778ca9cc0d4e1",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-11T07:47:44.507Z"
+}

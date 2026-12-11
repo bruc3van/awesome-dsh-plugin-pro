@@ -1,0 +1,145 @@
+{
+  "full_name": "ZXJC-niusile/PaperLoom",
+  "originalPosition": 4,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 4,
+  "batch": 1,
+  "stargazers_count": 2,
+  "startedAt": "2026-12-11T07:47:23.320Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "1341315e4b789f1f7291c6e2eb4213ea30136a86d0b7b126762402818649b144",
+      "url": "https://github.com/ZXJC-niusile/PaperLoom/blob/cf2236460b54f7c2d88a83daf8ae060298d35429/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "paperloom-dsh/README.md",
+      "sha256": "1ffe37f87699755042db6939afcc9c12ed8e3ab37e9ca12f51eb9accd5494ec1",
+      "url": "https://github.com/ZXJC-niusile/PaperLoom/blob/cf2236460b54f7c2d88a83daf8ae060298d35429/paperloom-dsh/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "https://github.com/ZXJC-niusile/PaperLoom#path:/paperloom-dsh",
+          "command": "dsh plugin --profile web add \"github:ZXJC-niusile/PaperLoom#path:/paperloom-dsh\"",
+          "profile": "web"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-plugin-paperloom",
+      "version": "1.0.3",
+      "path": "paperloom-dsh",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/ZXJC-niusile/PaperLoom",
+        "commit": "cf2236460b54f7c2d88a83daf8ae060298d35429",
+        "path": "paperloom-dsh"
+      },
+      "manifestSha256": "4328a82a08b9e92b22a5e21a41dc3be733f76d57a487bd0066cd00d3023d1a6c",
+      "manifestUrl": "https://github.com/ZXJC-niusile/PaperLoom/blob/cf2236460b54f7c2d88a83daf8ae060298d35429/paperloom-dsh/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": "0.2.2-rc.1 || 0.2.2-rc.5",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-plugin-paperloom",
+        "versions": [
+          {
+            "version": "1.0.3",
+            "publishTimestamp": 1796711509,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/ZXJC-niusile/PaperLoom",
+              "commit": "cf2236460b54f7c2d88a83daf8ae060298d35429",
+              "path": "paperloom-dsh"
+            },
+            "engines": {
+              "dsh": "0.2.2-rc.1 || 0.2.2-rc.5"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "target": "https://github.com/ZXJC-niusile/PaperLoom#path:/paperloom-dsh",
+      "origin": "git_target",
+      "name": "dsh-plugin-paperloom",
+      "status": "eligible_metadata",
+      "plugin": {
+        "name": "dsh-plugin-paperloom",
+        "title": "dsh-plugin-paperloom",
+        "description": "DeepSeek Harness (DSH) 社区学术论文精读与双语翻译插件：支持 arXiv/顶会论文解析、公式保留、Overleaf LaTeX 写作与 Zotero 笔记联动。",
+        "author": "PaperLoom Team",
+        "repository": {
+          "url": "https://github.com/ZXJC-niusile/PaperLoom",
+          "directory": "paperloom-dsh"
+        },
+        "metadata": {
+          "keywords": [
+            "dsh-plugin",
+            "deepseek-harness",
+            "cordis",
+            "academic-translation",
+            "arxiv",
+            "overleaf",
+            "zotero",
+            "paperloom"
+          ]
+        },
+        "versions": [
+          {
+            "version": "1.0.3",
+            "publishTimestamp": 1796711509,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/ZXJC-niusile/PaperLoom",
+              "commit": "cf2236460b54f7c2d88a83daf8ae060298d35429",
+              "path": "paperloom-dsh"
+            },
+            "engines": {
+              "dsh": "0.2.2-rc.1 || 0.2.2-rc.5"
+            }
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "path": "paperloom-dsh",
+          "commit": "cf2236460b54f7c2d88a83daf8ae060298d35429",
+          "name": "dsh-plugin-paperloom",
+          "version": "1.0.3",
+          "url": "https://github.com/ZXJC-niusile/PaperLoom",
+          "manifestSha256": "4328a82a08b9e92b22a5e21a41dc3be733f76d57a487bd0066cd00d3023d1a6c",
+          "publishTimestamp": 1796711509
+        }
+      ]
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "https://github.com/ZXJC-niusile/PaperLoom#path:/paperloom-dsh",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/ZXJC-niusile/PaperLoom",
+    "commit": "cf2236460b54f7c2d88a83daf8ae060298d35429",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-11T07:47:26.348Z"
+}

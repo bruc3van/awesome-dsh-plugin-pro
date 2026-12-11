@@ -1,0 +1,209 @@
+{
+  "full_name": "wunankun/dsh-task-traffic-light",
+  "originalPosition": 200,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 200,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-11T07:48:18.588Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "9857ad4db1c174fd3a44b827b279be87424eb2e12533dabeab525d5b3cf2b376",
+      "url": "https://github.com/wunankun/dsh-task-traffic-light/blob/b9b28123b1f160381bb1e8d52c05d3aff92e4da9/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "dsh-task-traffic-light",
+          "command": "dsh plugin add dsh-task-traffic-light",
+          "profile": "default"
+        }
+      ]
+    },
+    {
+      "path": "README.en.md",
+      "sha256": "37d90b78b0f3b8bfaa6b6a75d6a040aa3a5feb5c903c886efc89186424caed80",
+      "url": "https://github.com/wunankun/dsh-task-traffic-light/blob/b9b28123b1f160381bb1e8d52c05d3aff92e4da9/README.en.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "dsh-task-traffic-light",
+          "command": "dsh plugin add dsh-task-traffic-light",
+          "profile": "default"
+        }
+      ]
+    },
+    {
+      "path": "README.es.md",
+      "sha256": "53ff2f3f0a80d8d7c896d0e99ed6ecb6cc3c88f1f5570192c9191975b475f111",
+      "url": "https://github.com/wunankun/dsh-task-traffic-light/blob/b9b28123b1f160381bb1e8d52c05d3aff92e4da9/README.es.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "dsh-task-traffic-light",
+          "command": "dsh plugin add dsh-task-traffic-light",
+          "profile": "default"
+        }
+      ]
+    },
+    {
+      "path": "README.ja.md",
+      "sha256": "5978eb643f62a5ac963607a14924f584a5effa0006c04b43df8999426f1ed533",
+      "url": "https://github.com/wunankun/dsh-task-traffic-light/blob/b9b28123b1f160381bb1e8d52c05d3aff92e4da9/README.ja.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "dsh-task-traffic-light",
+          "command": "dsh plugin add dsh-task-traffic-light",
+          "profile": "default"
+        }
+      ]
+    },
+    {
+      "path": "README.ko.md",
+      "sha256": "786dfdd4b0dea0f25562fd89e7a7eb4c533e190e6748cbe227baf02b25778420",
+      "url": "https://github.com/wunankun/dsh-task-traffic-light/blob/b9b28123b1f160381bb1e8d52c05d3aff92e4da9/README.ko.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "dsh-task-traffic-light",
+          "command": "dsh plugin add dsh-task-traffic-light",
+          "profile": "default"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-task-traffic-light",
+      "version": "1.0.8",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/wunankun/dsh-task-traffic-light",
+        "commit": "b9b28123b1f160381bb1e8d52c05d3aff92e4da9"
+      },
+      "manifestSha256": "84779fe58afef92446da53caf7cd0022b1e6fae84db62fd1f34fba0d4801a99b",
+      "manifestUrl": "https://github.com/wunankun/dsh-task-traffic-light/blob/b9b28123b1f160381bb1e8d52c05d3aff92e4da9/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.1",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-task-traffic-light",
+        "versions": [
+          {
+            "version": "1.0.8",
+            "publishTimestamp": 1795769425,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/wunankun/dsh-task-traffic-light",
+              "commit": "b9b28123b1f160381bb1e8d52c05d3aff92e4da9"
+            },
+            "engines": {
+              "dsh": ">=0.2.1"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "target": "dsh-task-traffic-light",
+      "origin": "npm",
+      "name": "dsh-task-traffic-light",
+      "status": "eligible_metadata",
+      "plugin": {
+        "name": "dsh-task-traffic-light",
+        "title": {
+          "en": "Task traffic light",
+          "es": "Semáforo de tareas DSH",
+          "ja": "DSH タスク信号機",
+          "zh": "任务红绿灯"
+        },
+        "description": {
+          "en": "Publishes DeepSeek Harness task state to ~/.dsh/task-traffic-light/state.json so the standalone TaskTrafficLight macOS app can show a red (working), yellow (waiting for you), green (a Session finished unread) or dim green (idle) lamp. While the yellow lamp is lit, clicking it brings DSH to the front and switches to the first waiting session (only the first when several wait at once). The green lamp mirrors the unread completion dots in DSH: clicking it switches to the oldest Session whose dot is still lit, and the lamp goes out only once every dot has been cleared. It adds no DSH UI and sends nothing over the network; disable it when the Mac app is not used.",
+          "es": "Un semáforo flotante para macOS que muestra el estado de las sesiones de DeepSeek Harness: rojo mientras una sesión trabaja, amarillo mientras espera tu aprobación o respuesta, verde mientras una sesión terminada sigue sin leerse. Al pulsar una luz encendida, DSH pasa al frente y abre la sesión correspondiente. No añade interfaz dentro de DSH ni envía nada por la red.",
+          "ja": "macOS 用の浮かぶ信号機で DeepSeek Harness のセッション状態を表示します。セッションが動いている間は赤、承認や回答を待っている間は黄、終わったセッションをまだ開いていない間は緑。点いている灯をクリックすると DSH が前面に出て、対応するセッションが開きます。DSH 内に UI を追加せず、ネットワークにも送信しません。",
+          "zh": "把 DSH 的任务状态写到 ~/.dsh/task-traffic-light/state.json，供独立的 TaskTrafficLight 菜单栏小应用显示红灯（干活中）、黄灯（等你处理）、绿灯（有会话跑完还没看）。黄灯亮时点击黄灯，会聚焦 DSH 并切到第一个等待处理的会话（多个同时等待时只切第一个）。绿灯跟着 DSH 会话行前的绿点走：点击绿灯切到最早完成、还没打开的那个会话，绿点全消了绿灯才灭。它不添加任何 DSH 界面，也不联网；不用这个小应用时可以关掉它。"
+        },
+        "homepage": "https://github.com/wunankun/dsh-task-traffic-light#readme",
+        "repository": {
+          "url": "https://github.com/wunankun/dsh-task-traffic-light"
+        },
+        "metadata": {
+          "keywords": [
+            "dsh",
+            "deepseek-harness",
+            "plugin",
+            "traffic-light",
+            "macos",
+            "menu-bar",
+            "notifications"
+          ]
+        },
+        "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzNiIgaGVpZ2h0PSIzNiIgdmlld0JveD0iMCAwIDM2IDM2Ij48cmVjdCB4PSIxMCIgeT0iMyIgd2lkdGg9IjE2IiBoZWlnaHQ9IjMwIiByeD0iNC41IiBmaWxsPSIjMjYyNjJiIi8+PHJlY3QgeD0iMTAuNSIgeT0iMy41IiB3aWR0aD0iMTUiIGhlaWdodD0iMjkiIHJ4PSI0IiBmaWxsPSJub25lIiBzdHJva2U9IiM0YTRhNTIiLz48Y2lyY2xlIGN4PSIxOCIgY3k9IjEwLjUiIHI9IjMuNCIgZmlsbD0iI2ZmNDUzYSIvPjxjaXJjbGUgY3g9IjE4IiBjeT0iMTgiIHI9IjMuNCIgZmlsbD0iI2ZmZDYwYSIvPjxjaXJjbGUgY3g9IjE4IiBjeT0iMjUuNSIgcj0iMy40IiBmaWxsPSIjMzBkMTU4Ii8+PC9zdmc+",
+        "versions": [
+          {
+            "version": "1.0.8",
+            "publishTimestamp": 1795769626,
+            "source": {
+              "type": "npm"
+            },
+            "engines": {
+              "dsh": ">=0.2.1"
+            }
+          }
+        ]
+      },
+      "registrySha256": "2c3fe7035842e7769b0e32a3ed98dc3d9a172bd0593b15da6ef1883454993315",
+      "evidence": [
+        {
+          "name": "dsh-task-traffic-light",
+          "version": "1.0.8",
+          "tarball": "https://registry.npmjs.org/dsh-task-traffic-light/-/dsh-task-traffic-light-1.0.8.tgz",
+          "integrity": "sha512-uQV6KJc/UAoHzZMpR4LkL2gGZ2Y10h+JoGNwoE25S+xBYbxTk1HviiBv5OaRdGDFiObcOh3Is1QB6PQNf86Rjg=="
+        }
+      ],
+      "diagnostics": [
+        {
+          "name": "dsh-task-traffic-light",
+          "code": "icon_optimized",
+          "status": "info",
+          "reason": "内嵌 SVG 图标精简或转为不超过 72px 的 WebP",
+          "inputSha256": "ca25b44d69dc30415d7b741521ee1fb3b96f296101b03dc5d9fa6a3f3d54e93b",
+          "outputSha256": "61127e4523d28e840b02090cc6e0323a1062dff560299d4772c9d267ec83a50d",
+          "inputBytes": 404,
+          "outputBytes": 387
+        }
+      ],
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "dsh-task-traffic-light",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/wunankun/dsh-task-traffic-light",
+    "commit": "b9b28123b1f160381bb1e8d52c05d3aff92e4da9",
+    "releaseTags": 12,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-11T07:48:20.890Z"
+}

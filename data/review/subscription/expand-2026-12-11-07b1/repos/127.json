@@ -1,0 +1,69 @@
+{
+  "full_name": "w3353239621-tech/dsh-compaction-owner",
+  "originalPosition": 127,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 127,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-11T07:47:58.170Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "a89373ab75dc9bbc6792238d2edbab31de791fd45d82a8ea644290d49756a661",
+      "url": "https://github.com/w3353239621-tech/dsh-compaction-owner/blob/56de43e5b26637670c20eb58b67261d02590d664/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-compaction-owner",
+      "version": "0.2.23",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/w3353239621-tech/dsh-compaction-owner",
+        "commit": "56de43e5b26637670c20eb58b67261d02590d664"
+      },
+      "manifestSha256": "ac2a5f9b105da191300246b695bbd96f3f4fc4670459b6899030809352b72382",
+      "manifestUrl": "https://github.com/w3353239621-tech/dsh-compaction-owner/blob/56de43e5b26637670c20eb58b67261d02590d664/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.0-rc.2 <0.3.0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-compaction-owner",
+        "versions": [
+          {
+            "version": "0.2.23",
+            "publishTimestamp": 1795110948,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/w3353239621-tech/dsh-compaction-owner",
+              "commit": "56de43e5b26637670c20eb58b67261d02590d664"
+            },
+            "engines": {
+              "dsh": ">=0.2.0-rc.2 <0.3.0"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/w3353239621-tech/dsh-compaction-owner",
+    "commit": "56de43e5b26637670c20eb58b67261d02590d664",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-11T07:47:59.606Z"
+}

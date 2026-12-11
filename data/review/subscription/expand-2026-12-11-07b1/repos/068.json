@@ -1,0 +1,50 @@
+{
+  "full_name": "theliquidationlab/blackvault-commander-mcp",
+  "originalPosition": 68,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 68,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-11T07:47:42.166Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "67716ab21bdbd41d06ff38a9b756fd963d1503d47e5923b512471f506e0ada7a",
+      "url": "https://github.com/theliquidationlab/blackvault-commander-mcp/blob/05e3c47fbdfd7fb5929691e909c8b51dce0ee0c5/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-blackvault-commander",
+      "version": "0.3.2-preview.1",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/theliquidationlab/blackvault-commander-mcp",
+        "commit": "05e3c47fbdfd7fb5929691e909c8b51dce0ee0c5"
+      },
+      "manifestSha256": "c1e7833cfeff28d8c33c40de478892763f0a14dcfea4d6df52e3cd61b3b08380",
+      "manifestUrl": "https://github.com/theliquidationlab/blackvault-commander-mcp/blob/05e3c47fbdfd7fb5929691e909c8b51dce0ee0c5/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/theliquidationlab/blackvault-commander-mcp",
+    "commit": "05e3c47fbdfd7fb5929691e909c8b51dce0ee0c5",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-11T07:47:43.545Z"
+}

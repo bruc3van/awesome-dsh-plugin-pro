@@ -1,0 +1,77 @@
+{
+  "full_name": "whateverboy2333/dsh-round-table",
+  "originalPosition": 162,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 162,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-11T07:48:08.725Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "376fcd644b940bb18bab5d6d81156e91f1e7961e8285a17c5e4cd3be05bb4934",
+      "url": "https://github.com/whateverboy2333/dsh-round-table/blob/f4346201248c34f964a62c7b87e57e80c832031e/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.en.md",
+      "sha256": "e1350c0083ddbe3605abae2a0ceb1705564a1af692caff6fef76a6adbad67d5f",
+      "url": "https://github.com/whateverboy2333/dsh-round-table/blob/f4346201248c34f964a62c7b87e57e80c832031e/README.en.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-round-table",
+      "version": "1.0.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/whateverboy2333/dsh-round-table",
+        "commit": "f4346201248c34f964a62c7b87e57e80c832031e"
+      },
+      "manifestSha256": "2beebf5a7a790b13d10ea5d636e9a7bc6937fb65c52e89812256f443eb946a13",
+      "manifestUrl": "https://github.com/whateverboy2333/dsh-round-table/blob/f4346201248c34f964a62c7b87e57e80c832031e/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": "0.2.0-rc.2",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": false,
+      "plugin": {
+        "name": "dsh-round-table",
+        "versions": [
+          {
+            "version": "1.0.0",
+            "publishTimestamp": 1791279291,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/whateverboy2333/dsh-round-table",
+              "commit": "f4346201248c34f964a62c7b87e57e80c832031e"
+            },
+            "engines": {
+              "dsh": "0.2.0-rc.2"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/whateverboy2333/dsh-round-table",
+    "commit": "f4346201248c34f964a62c7b87e57e80c832031e",
+    "releaseTags": 2,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-11T07:48:10.405Z"
+}

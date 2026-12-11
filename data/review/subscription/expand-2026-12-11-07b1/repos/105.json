@@ -1,0 +1,112 @@
+{
+  "full_name": "vansonffff/dsh-kdocs-sidebar",
+  "originalPosition": 105,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 105,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-11T07:47:51.978Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "5907dd39a24618ef95eca7160f06b634ff932f40cae79742d58fe00a0449ecb0",
+      "url": "https://github.com/vansonffff/dsh-kdocs-sidebar/blob/c252c766b97106bf13a49b716435171fc8706455/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    },
+    {
+      "path": "dsh-kdocs-inside/README.md",
+      "sha256": "8a64dca7e53415e45a1a3ae69be8080247bb8256abab3e17979d8f157e054625",
+      "url": "https://github.com/vansonffff/dsh-kdocs-sidebar/blob/c252c766b97106bf13a49b716435171fc8706455/dsh-kdocs-inside/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-kdocs-inside",
+      "version": "0.4.6-rc.4",
+      "path": "dsh-kdocs-inside",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/vansonffff/dsh-kdocs-sidebar",
+        "commit": "c252c766b97106bf13a49b716435171fc8706455",
+        "path": "dsh-kdocs-inside"
+      },
+      "manifestSha256": "ff294726d14915933b1f443b05b7d5716429b0224445868277fad9d54a62ae25",
+      "manifestUrl": "https://github.com/vansonffff/dsh-kdocs-sidebar/blob/c252c766b97106bf13a49b716435171fc8706455/dsh-kdocs-inside/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.0-rc.2 || 0.2.1-rc.2",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-kdocs-inside",
+        "versions": [
+          {
+            "version": "0.4.6-rc.4",
+            "publishTimestamp": 1794574863,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/vansonffff/dsh-kdocs-sidebar",
+              "commit": "c252c766b97106bf13a49b716435171fc8706455",
+              "path": "dsh-kdocs-inside"
+            },
+            "engines": {
+              "dsh": ">=0.2.0-rc.2 || 0.2.1-rc.2"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "kdocs-settings",
+      "version": "0.2.1",
+      "path": "kdocs-settings",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/vansonffff/dsh-kdocs-sidebar",
+        "commit": "c252c766b97106bf13a49b716435171fc8706455",
+        "path": "kdocs-settings"
+      },
+      "manifestSha256": "a84e2484da6d36d1f080b801c072c5ce4b7997523e8b8ee7e8cb8cdd1185f84e",
+      "manifestUrl": "https://github.com/vansonffff/dsh-kdocs-sidebar/blob/c252c766b97106bf13a49b716435171fc8706455/kdocs-settings/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "kdocs-settings",
+        "versions": [
+          {
+            "version": "0.2.1",
+            "publishTimestamp": 1794574863,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/vansonffff/dsh-kdocs-sidebar",
+              "commit": "c252c766b97106bf13a49b716435171fc8706455",
+              "path": "kdocs-settings"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/vansonffff/dsh-kdocs-sidebar",
+    "commit": "c252c766b97106bf13a49b716435171fc8706455",
+    "releaseTags": 7,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-11T07:47:54.053Z"
+}

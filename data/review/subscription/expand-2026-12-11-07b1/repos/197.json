@@ -1,0 +1,58 @@
+{
+  "full_name": "wswfm638/dsh-delete",
+  "originalPosition": 197,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 197,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-11T07:48:17.875Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "e58979d17977fce87903642ae8f783a8613e01f5eb0321c0820ca8ac47e8f80e",
+      "url": "https://github.com/wswfm638/dsh-delete/blob/83f908dc571392b9f1048308a8f54c8dec0dce71/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.zh-CN.md",
+      "sha256": "687d2bc8a6ec6209b75e7cab7fb975e51fe8b4709b4144d6b32c2afca7265907",
+      "url": "https://github.com/wswfm638/dsh-delete/blob/83f908dc571392b9f1048308a8f54c8dec0dce71/README.zh-CN.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@local/session-deleter",
+      "version": "1.0.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/wswfm638/dsh-delete",
+        "commit": "83f908dc571392b9f1048308a8f54c8dec0dce71"
+      },
+      "manifestSha256": "394039d44b647addda08f482c4e18105319a10467f1a4897ca610d8c7465b6ca",
+      "manifestUrl": "https://github.com/wswfm638/dsh-delete/blob/83f908dc571392b9f1048308a8f54c8dec0dce71/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/wswfm638/dsh-delete",
+    "commit": "83f908dc571392b9f1048308a8f54c8dec0dce71",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-11T07:48:19.409Z"
+}

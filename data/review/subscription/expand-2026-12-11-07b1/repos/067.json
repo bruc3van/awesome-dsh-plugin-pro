@@ -1,0 +1,77 @@
+{
+  "full_name": "thefreedoomdoor/evolution-computer-use-win",
+  "originalPosition": 67,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 67,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-11T07:47:42.010Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "76ac65d084d0070a6173731dc3582c696cefcbb65b535f7c43ffafb009520692",
+      "url": "https://github.com/thefreedoomdoor/evolution-computer-use-win/blob/06dd2d0ce034882bc92a336593937f4275d7931a/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.en.md",
+      "sha256": "2efb01fb5b710f50cb6a5bcfd1e49714bbf99e23abc708d4b9afa6c67cacae0b",
+      "url": "https://github.com/thefreedoomdoor/evolution-computer-use-win/blob/06dd2d0ce034882bc92a336593937f4275d7931a/README.en.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "evolution-computer-use-win",
+      "version": "0.4.3",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/thefreedoomdoor/evolution-computer-use-win",
+        "commit": "06dd2d0ce034882bc92a336593937f4275d7931a"
+      },
+      "manifestSha256": "4032fd79671724892f165e75c3bbe0d24f89f34fd76f78597bf2765141252dfe",
+      "manifestUrl": "https://github.com/thefreedoomdoor/evolution-computer-use-win/blob/06dd2d0ce034882bc92a336593937f4275d7931a/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.1.0-rc.2 || >=0.2.0-rc.2",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "evolution-computer-use-win",
+        "versions": [
+          {
+            "version": "0.4.3",
+            "publishTimestamp": 1796885439,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/thefreedoomdoor/evolution-computer-use-win",
+              "commit": "06dd2d0ce034882bc92a336593937f4275d7931a"
+            },
+            "engines": {
+              "dsh": ">=0.1.0-rc.2 || >=0.2.0-rc.2"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/thefreedoomdoor/evolution-computer-use-win",
+    "commit": "06dd2d0ce034882bc92a336593937f4275d7931a",
+    "releaseTags": 4,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-11T07:47:43.744Z"
+}

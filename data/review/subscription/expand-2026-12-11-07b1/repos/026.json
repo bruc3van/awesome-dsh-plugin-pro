@@ -1,0 +1,69 @@
+{
+  "full_name": "suishou0325/ability-router",
+  "originalPosition": 26,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 26,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-11T07:47:29.797Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "c9b0b73db410d4a357c45d7fddc1695218ede2c8460feac31013bf03e1b14a55",
+      "url": "https://github.com/suishou0325/ability-router/blob/d9a32b492a75db48bf59190a66eb103da8798190/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-ability-router",
+      "version": "1.0.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/suishou0325/ability-router",
+        "commit": "d9a32b492a75db48bf59190a66eb103da8798190"
+      },
+      "manifestSha256": "d47805c62bb002ed8042a5956afeffe89efc35f65138ab71ac644830431cda5b",
+      "manifestUrl": "https://github.com/suishou0325/ability-router/blob/d9a32b492a75db48bf59190a66eb103da8798190/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": "^0.1.5-rc.2 || ^0.2.0-rc",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-ability-router",
+        "versions": [
+          {
+            "version": "1.0.0",
+            "publishTimestamp": 1795607127,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/suishou0325/ability-router",
+              "commit": "d9a32b492a75db48bf59190a66eb103da8798190"
+            },
+            "engines": {
+              "dsh": "^0.1.5-rc.2 || ^0.2.0-rc"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/suishou0325/ability-router",
+    "commit": "d9a32b492a75db48bf59190a66eb103da8798190",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-11T07:47:31.298Z"
+}

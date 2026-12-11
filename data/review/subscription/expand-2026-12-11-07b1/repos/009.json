@@ -1,0 +1,79 @@
+{
+  "full_name": "VeynAI/dsh-plugin-dshm",
+  "originalPosition": 9,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 9,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-11T07:47:25.311Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "20e61ea225cf5a7a1fc951932e49af80284364ed782beec1bb048256610d01c0",
+      "url": "https://github.com/VeynAI/dsh-plugin-dshm/blob/c6bc22c2bad38383882a418b7a174b67c212a04c/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.zh-CN.md",
+      "sha256": "bd361915bf6e285c10ea5c56e3a32712f4e6258b5fd12ebebe9d66faeee1334c",
+      "url": "https://github.com/VeynAI/dsh-plugin-dshm/blob/c6bc22c2bad38383882a418b7a174b67c212a04c/README.zh-CN.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-plugin-dshm",
+      "version": "0.1.5",
+      "path": "bridge",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/VeynAI/dsh-plugin-dshm",
+        "commit": "c6bc22c2bad38383882a418b7a174b67c212a04c",
+        "path": "bridge"
+      },
+      "manifestSha256": "4128725fc04656cec8b8c0470866cb1f85d02ed1d35bb7ed902d8c6951449ed7",
+      "manifestUrl": "https://github.com/VeynAI/dsh-plugin-dshm/blob/c6bc22c2bad38383882a418b7a174b67c212a04c/bridge/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": "0.2.1-rc.3 || 0.2.1-rc.5 || 0.2.2-rc.1",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-plugin-dshm",
+        "versions": [
+          {
+            "version": "0.1.5",
+            "publishTimestamp": 1793986098,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/VeynAI/dsh-plugin-dshm",
+              "commit": "c6bc22c2bad38383882a418b7a174b67c212a04c",
+              "path": "bridge"
+            },
+            "engines": {
+              "dsh": "0.2.1-rc.3 || 0.2.1-rc.5 || 0.2.2-rc.1"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/VeynAI/dsh-plugin-dshm",
+    "commit": "c6bc22c2bad38383882a418b7a174b67c212a04c",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-11T07:47:27.129Z"
+}

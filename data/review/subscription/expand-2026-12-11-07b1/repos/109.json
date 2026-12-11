@@ -1,0 +1,77 @@
+{
+  "full_name": "verneuil/dsh-ocg-session-head",
+  "originalPosition": 109,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 109,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-11T07:47:53.441Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "516cb02f63eec5eb1d01e7381a6d269d4d58b699f70f089620170af1ae728649",
+      "url": "https://github.com/verneuil/dsh-ocg-session-head/blob/990aa45dc5988ac1bfc6f0a32eb4ff9b0f9d6d66/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.zh.md",
+      "sha256": "7095ed0951300d0aabc7c6ebb82aa952ad7f8579a8059ac9d08a0ed9aca17ea5",
+      "url": "https://github.com/verneuil/dsh-ocg-session-head/blob/990aa45dc5988ac1bfc6f0a32eb4ff9b0f9d6d66/README.zh.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@verneuil/dsh-ocg-session-head",
+      "version": "0.1.4",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/verneuil/dsh-ocg-session-head",
+        "commit": "990aa45dc5988ac1bfc6f0a32eb4ff9b0f9d6d66"
+      },
+      "manifestSha256": "28dc4edccb7d564ea97fd18d2174fa74f02641b5d7dace25f2cedad2633d048f",
+      "manifestUrl": "https://github.com/verneuil/dsh-ocg-session-head/blob/990aa45dc5988ac1bfc6f0a32eb4ff9b0f9d6d66/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.2-alpha.3",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "@verneuil/dsh-ocg-session-head",
+        "versions": [
+          {
+            "version": "0.1.4",
+            "publishTimestamp": 1795427204,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/verneuil/dsh-ocg-session-head",
+              "commit": "990aa45dc5988ac1bfc6f0a32eb4ff9b0f9d6d66"
+            },
+            "engines": {
+              "dsh": ">=0.2.2-alpha.3"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/verneuil/dsh-ocg-session-head",
+    "commit": "990aa45dc5988ac1bfc6f0a32eb4ff9b0f9d6d66",
+    "releaseTags": 5,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-11T07:47:55.075Z"
+}

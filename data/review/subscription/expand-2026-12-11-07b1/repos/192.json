@@ -1,0 +1,48 @@
+{
+  "full_name": "writeCasually/deepseek-harness-plugins",
+  "originalPosition": 192,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 192,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-11T07:48:16.603Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "27f8a9132eb0026c68f069aebaf0e4714f3bbc9175b6586389594dc9385506ed",
+      "url": "https://github.com/writeCasually/deepseek-harness-plugins/blob/5811a2614058e93f343ccc7288d575fc615ec737/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.en.md",
+      "sha256": "93457f28f2c8f2d735cb7989d06a2d90f50596da4fde320f74350f727b8a9a08",
+      "url": "https://github.com/writeCasually/deepseek-harness-plugins/blob/5811a2614058e93f343ccc7288d575fc615ec737/README.en.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/writeCasually/deepseek-harness-plugins",
+    "commit": "5811a2614058e93f343ccc7288d575fc615ec737",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "rootManifest": {
+    "name": null,
+    "version": null,
+    "dsh": null,
+    "engines": null
+  },
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-11T07:48:18.185Z"
+}

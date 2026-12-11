@@ -1,0 +1,66 @@
+{
+  "full_name": "wo-yu-qiu-de-dao-ni/dsh-preflight",
+  "originalPosition": 186,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 186,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-11T07:48:15.302Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "df601891852bc4244a0038bf2263fd05e3ccf702c9c5423367ee33ac7067f52f",
+      "url": "https://github.com/wo-yu-qiu-de-dao-ni/dsh-preflight/blob/960f03ca635838ab57b6db7cd7be8adecbdc5a9a/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-preflight",
+      "version": "1.5.1",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/wo-yu-qiu-de-dao-ni/dsh-preflight",
+        "commit": "960f03ca635838ab57b6db7cd7be8adecbdc5a9a"
+      },
+      "manifestSha256": "13b5d2a8b2a98360e01c8bf103b712356fc735118b9ffd6229e15cb9c080db90",
+      "manifestUrl": "https://github.com/wo-yu-qiu-de-dao-ni/dsh-preflight/blob/960f03ca635838ab57b6db7cd7be8adecbdc5a9a/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-preflight",
+        "versions": [
+          {
+            "version": "1.5.1",
+            "publishTimestamp": 1793928576,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/wo-yu-qiu-de-dao-ni/dsh-preflight",
+              "commit": "960f03ca635838ab57b6db7cd7be8adecbdc5a9a"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/wo-yu-qiu-de-dao-ni/dsh-preflight",
+    "commit": "960f03ca635838ab57b6db7cd7be8adecbdc5a9a",
+    "releaseTags": 6,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-11T07:48:16.603Z"
+}

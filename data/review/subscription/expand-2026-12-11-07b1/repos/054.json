@@ -1,0 +1,144 @@
+{
+  "full_name": "tHu0620/select-explain",
+  "originalPosition": 54,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 54,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-11T07:47:38.030Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "aa3f2d610c2f6cb26a69e97d03ad30caa981a225eb70d0d820cd1fd02a932011",
+      "url": "https://github.com/tHu0620/select-explain/blob/b16ece29291413f7d91b0f4da14bf093827a3bcc/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "https://github.com/tHu0620/select-explain#path:/packages/dsh-select-explain",
+          "command": "dsh plugin --profile web add github:tHu0620/select-explain#path:/packages/dsh-select-explain",
+          "profile": "web"
+        }
+      ]
+    },
+    {
+      "path": "packages/dsh-select-explain/README.md",
+      "sha256": "359d44a020ce4a69f90385ede02460f01f621ab72bf0699c5e1c2b04b2f34bfe",
+      "url": "https://github.com/tHu0620/select-explain/blob/b16ece29291413f7d91b0f4da14bf093827a3bcc/packages/dsh-select-explain/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-select-explain",
+      "version": "0.2.2",
+      "path": "packages/dsh-select-explain",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/tHu0620/select-explain",
+        "commit": "b16ece29291413f7d91b0f4da14bf093827a3bcc",
+        "path": "packages/dsh-select-explain"
+      },
+      "manifestSha256": "55f137beba3c441f40d254ce3b018bbe70bf592b4bf2d79f7316cc9e26473f83",
+      "manifestUrl": "https://github.com/tHu0620/select-explain/blob/b16ece29291413f7d91b0f4da14bf093827a3bcc/packages/dsh-select-explain/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-select-explain",
+        "versions": [
+          {
+            "version": "0.2.2",
+            "publishTimestamp": 1796815962,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/tHu0620/select-explain",
+              "commit": "b16ece29291413f7d91b0f4da14bf093827a3bcc",
+              "path": "packages/dsh-select-explain"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "target": "https://github.com/tHu0620/select-explain#path:/packages/dsh-select-explain",
+      "origin": "git_target",
+      "name": "dsh-select-explain",
+      "status": "eligible_metadata",
+      "plugin": {
+        "name": "dsh-select-explain",
+        "title": {
+          "en": "Select explain",
+          "zh": "划词讲解"
+        },
+        "description": {
+          "en": "Runs the local select-explain desktop assistant from DSH: select text or a screen region, get an explanation, and keep a term notebook. The plugin starts the app's Electron process with the DSH Electron runtime, keeps its data in the DSH profile directory, and stops the process when the plugin is disabled. The app is bundled; the plugin does not bundle the Electron runtime or API keys.",
+          "zh": "由 DSH 拉起本地 select-explain 桌面助手：划词或截屏取词后讲解，并维护术语本。插件复用 DSH 自带的 Electron 运行时启动应用，把配置、术语和历史上移到 DSH profile 目录，停用插件时结束应用进程。应用代码随包分发，不内置 Electron 运行时，也不保存 API key。"
+        },
+        "icon": "data:image/webp;base64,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",
+        "versions": [
+          {
+            "version": "0.2.2",
+            "publishTimestamp": 1796815962,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/tHu0620/select-explain",
+              "commit": "b16ece29291413f7d91b0f4da14bf093827a3bcc",
+              "path": "packages/dsh-select-explain"
+            }
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "path": "packages/dsh-select-explain",
+          "commit": "b16ece29291413f7d91b0f4da14bf093827a3bcc",
+          "name": "dsh-select-explain",
+          "version": "0.2.2",
+          "url": "https://github.com/tHu0620/select-explain",
+          "manifestSha256": "55f137beba3c441f40d254ce3b018bbe70bf592b4bf2d79f7316cc9e26473f83",
+          "publishTimestamp": 1796815962
+        }
+      ]
+    },
+    {
+      "target": "https://github.com/tHu0620/select-explain#path:/packages/dsh-select-explain",
+      "origin": "git_target",
+      "path": "packages/dsh-select-explain",
+      "commit": "b16ece29291413f7d91b0f4da14bf093827a3bcc",
+      "name": "dsh-select-explain",
+      "version": "0.2.2",
+      "code": "icon_optimized",
+      "status": "invalid_manifest",
+      "reason": "内嵌位图图标重编码为不超过 72px 的 WebP",
+      "inputSha256": "b82d8a50e17fdfd16239d93e5e818f380369ac379271d79fae8995a9979fc666",
+      "outputSha256": "28fc2104570222774ae4c9b06159a172f416ce0ce7f7b27e2a5ebe8c3af17273",
+      "inputBytes": 28294,
+      "outputBytes": 1616
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "https://github.com/tHu0620/select-explain#path:/packages/dsh-select-explain",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/tHu0620/select-explain",
+    "commit": "b16ece29291413f7d91b0f4da14bf093827a3bcc",
+    "releaseTags": 5,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-11T07:47:41.715Z"
+}

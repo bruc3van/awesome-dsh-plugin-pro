@@ -1,0 +1,75 @@
+{
+  "full_name": "weiiiiis/dsh-cost-plugins",
+  "originalPosition": 157,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 157,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-11T07:48:07.209Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "472a1bd02a079f9af058363e2aa7f4c0404e2b093a8bf78e88fc2207feefaef6",
+      "url": "https://github.com/weiiiiis/dsh-cost-plugins/blob/0faabf872cc3eb186f283455093227cf186ede21/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    },
+    {
+      "path": "README.zh-CN.md",
+      "sha256": "7d241795895e1190ed0c5bcd0ad303c3063189a008f6259cc0212313e70799e1",
+      "url": "https://github.com/weiiiiis/dsh-cost-plugins/blob/0faabf872cc3eb186f283455093227cf186ede21/README.zh-CN.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-balance-badge",
+      "version": "1.0.0",
+      "path": "packages/dsh-balance-badge",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/weiiiiis/dsh-cost-plugins",
+        "commit": "0faabf872cc3eb186f283455093227cf186ede21",
+        "path": "packages/dsh-balance-badge"
+      },
+      "manifestSha256": "8032fa0c354aab8657d55dc555699879e493b756fcd8b3a00609e048636348e6",
+      "manifestUrl": "https://github.com/weiiiiis/dsh-cost-plugins/blob/0faabf872cc3eb186f283455093227cf186ede21/packages/dsh-balance-badge/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-turn-cost",
+      "version": "1.0.0",
+      "path": "packages/dsh-turn-cost",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/weiiiiis/dsh-cost-plugins",
+        "commit": "0faabf872cc3eb186f283455093227cf186ede21",
+        "path": "packages/dsh-turn-cost"
+      },
+      "manifestSha256": "508faa22d026ff5b5221bc7e61b2efc00afa9421356d3385024a6d61b8425334",
+      "manifestUrl": "https://github.com/weiiiiis/dsh-cost-plugins/blob/0faabf872cc3eb186f283455093227cf186ede21/packages/dsh-turn-cost/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/weiiiiis/dsh-cost-plugins",
+    "commit": "0faabf872cc3eb186f283455093227cf186ede21",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "manual_install_review",
+  "finishedAt": "2026-12-11T07:48:10.069Z"
+}

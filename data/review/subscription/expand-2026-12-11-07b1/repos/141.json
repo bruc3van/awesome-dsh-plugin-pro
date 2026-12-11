@@ -1,0 +1,66 @@
+{
+  "full_name": "wanwen371/dsh-token-summary",
+  "originalPosition": 141,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 141,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-11T07:48:02.554Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "ab135294371baf68c0d0d918c766a10591940e82d7bdfbcd30a60c20026a5778",
+      "url": "https://github.com/wanwen371/dsh-token-summary/blob/1aaa217e85cd96189daeee618a319e7cee63e9d2/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-token-summary",
+      "version": "2.0.1",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/wanwen371/dsh-token-summary",
+        "commit": "1aaa217e85cd96189daeee618a319e7cee63e9d2"
+      },
+      "manifestSha256": "6458f9a00526c0abaccbb150f4dbeac1cbdf82406908c17bdf14f519116ad5da",
+      "manifestUrl": "https://github.com/wanwen371/dsh-token-summary/blob/1aaa217e85cd96189daeee618a319e7cee63e9d2/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-token-summary",
+        "versions": [
+          {
+            "version": "2.0.1",
+            "publishTimestamp": 1793813846,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/wanwen371/dsh-token-summary",
+              "commit": "1aaa217e85cd96189daeee618a319e7cee63e9d2"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/wanwen371/dsh-token-summary",
+    "commit": "1aaa217e85cd96189daeee618a319e7cee63e9d2",
+    "releaseTags": 7,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-11T07:48:04.032Z"
+}

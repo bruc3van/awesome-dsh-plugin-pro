@@ -1,0 +1,66 @@
+{
+  "full_name": "thirteenkai/dsh-resend-editor",
+  "originalPosition": 69,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 69,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-11T07:47:42.415Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "2ee6c5f9a673fe95d2ee9af9a90c19592bf39d7505c4237ada3625f9382b78e8",
+      "url": "https://github.com/thirteenkai/dsh-resend-editor/blob/dc1f3292b975a69e04907443ad54313bc0902312/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-resend-editor",
+      "version": "0.3.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/thirteenkai/dsh-resend-editor",
+        "commit": "dc1f3292b975a69e04907443ad54313bc0902312"
+      },
+      "manifestSha256": "3a3c070b159775f668c862f782a03ed35ccc4f5eea19b0dfc57a5c597a20c1c0",
+      "manifestUrl": "https://github.com/thirteenkai/dsh-resend-editor/blob/dc1f3292b975a69e04907443ad54313bc0902312/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-resend-editor",
+        "versions": [
+          {
+            "version": "0.3.0",
+            "publishTimestamp": 1793253796,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/thirteenkai/dsh-resend-editor",
+              "commit": "dc1f3292b975a69e04907443ad54313bc0902312"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/thirteenkai/dsh-resend-editor",
+    "commit": "dc1f3292b975a69e04907443ad54313bc0902312",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-11T07:47:43.701Z"
+}

@@ -1,0 +1,183 @@
+{
+  "full_name": "panjingyang7-cmd/jd-agent",
+  "originalPosition": 20,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 20,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-11T07:47:28.071Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "7b04ce09f77dd0d3adba3337251bae3cbf0a136662be3404e8c5f44a6fb8dac3",
+      "url": "https://github.com/panjingyang7-cmd/jd-agent/blob/ebaf674a47599893f7fbea44837bf868279f7c8c/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.en.md",
+      "sha256": "4ae8ab8ac69c110fcdcc0b23cdd403d467e7524ad0e6fe1787ff288760e34ece",
+      "url": "https://github.com/panjingyang7-cmd/jd-agent/blob/ebaf674a47599893f7fbea44837bf868279f7c8c/README.en.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "extension/README.md",
+      "sha256": "19abee40675bea7bcdae886813beb7364ee41034dbad1061c6c075db5d9d5db1",
+      "url": "https://github.com/panjingyang7-cmd/jd-agent/blob/ebaf674a47599893f7fbea44837bf868279f7c8c/extension/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "jd-agent/README.md",
+      "sha256": "94492d4d630b464b700ad15e18556c79e57a8f51c5768836bb61370033eec837",
+      "url": "https://github.com/panjingyang7-cmd/jd-agent/blob/ebaf674a47599893f7fbea44837bf868279f7c8c/jd-agent/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "git+https://github.com/panjingyang7-cmd/jd-agent.git#v1.5.1&path:/jd-agent",
+          "command": "dsh plugin --profile web add 'git+https://github.com/panjingyang7-cmd/jd-agent.git#v1.5.1&path:/jd-agent'",
+          "profile": "web"
+        }
+      ]
+    },
+    {
+      "path": "docs/dsh/README.md",
+      "sha256": "4eddfba73c102cdd6350650c26ed7494b0c7a59261e859f0f57a862286eba137",
+      "url": "https://github.com/panjingyang7-cmd/jd-agent/blob/ebaf674a47599893f7fbea44837bf868279f7c8c/docs/dsh/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-plugin-jd-agent",
+      "version": "1.5.1",
+      "path": "jd-agent",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/panjingyang7-cmd/jd-agent",
+        "commit": "ebaf674a47599893f7fbea44837bf868279f7c8c",
+        "path": "jd-agent"
+      },
+      "manifestSha256": "2e9f0ef87164fbf03c815f40fcbf5632e7be23d78356ef056e9ff1d16993ee27",
+      "manifestUrl": "https://github.com/panjingyang7-cmd/jd-agent/blob/ebaf674a47599893f7fbea44837bf868279f7c8c/jd-agent/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-plugin-jd-agent",
+        "versions": [
+          {
+            "version": "1.5.1",
+            "publishTimestamp": 1796907105,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/panjingyang7-cmd/jd-agent",
+              "commit": "ebaf674a47599893f7fbea44837bf868279f7c8c",
+              "path": "jd-agent"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "target": "git+https://github.com/panjingyang7-cmd/jd-agent.git#v1.5.1&path:/jd-agent",
+      "origin": "git_target",
+      "name": "dsh-plugin-jd-agent",
+      "status": "eligible_metadata",
+      "plugin": {
+        "name": "dsh-plugin-jd-agent",
+        "title": {
+          "en": "JD Agent",
+          "zh": "JD Agent"
+        },
+        "description": {
+          "en": "Draft 1–3 recruiter greetings from a local resume and a job description, with project and achievement evidence. Includes a standalone page, a chat tool and JD screenshot transcription. Uses your DSH model configuration. Rule checks have limits: review facts before sending. Never sends messages automatically.",
+          "zh": "结合本地简历与岗位 JD，生成 1–3 版可核对的求职开场白。支持独立页面与对话工具、JD 截图转录，保留具体经历、论文等匹配依据。使用 DSH 配置的模型；规则检查有边界，发送前需本人核对，不自动发送。"
+        },
+        "author": "panjingyang7-cmd",
+        "homepage": "https://github.com/panjingyang7-cmd/jd-agent/tree/main/jd-agent",
+        "repository": {
+          "url": "https://github.com/panjingyang7-cmd/jd-agent",
+          "directory": "jd-agent"
+        },
+        "metadata": {
+          "keywords": [
+            "dsh-plugin",
+            "deepseek-harness",
+            "resume",
+            "job-description",
+            "boss-zhipin"
+          ]
+        },
+        "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzNiIgaGVpZ2h0PSIzNiIgdmlld0JveD0iMCAwIDM2IDM2Ij48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImpkUGFnZSIgeDE9IjAiIHkxPSIwIiB4Mj0iMCIgeTI9IjEiPjxzdG9wIG9mZnNldD0iMCIgc3RvcC1jb2xvcj0iI0YyRjVGRiIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iI0U0RUFGRiIvPjwvbGluZWFyR3JhZGllbnQ+PGxpbmVhckdyYWRpZW50IGlkPSJqZEJ1YmJsZSIgeDE9IjAiIHkxPSIwIiB4Mj0iMSIgeTI9IjEiPjxzdG9wIG9mZnNldD0iMCIgc3RvcC1jb2xvcj0iIzVCNzhGRiIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iIzQwNThFMCIvPjwvbGluZWFyR3JhZGllbnQ+PC9kZWZzPjxwYXRoIGQ9Ik0xMSA1LjVoMTAuMkwyNiAxMC4zdjE3LjJhMi41IDIuNSAwIDAgMS0yLjUgMi41aC0xMi41QTIuNSAyLjUgMCAwIDEgOC41IDI3LjVWOGEyLjUgMi41IDAgMCAxIDIuNS0yLjV6IiBmaWxsPSJ1cmwoI2pkUGFnZSkiIHN0cm9rZT0iIzhGQTJGMCIgc3Ryb2tlLXdpZHRoPSIxLjUiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cGF0aCBkPSJNMjEuMiA1LjZsNC43IDQuNmgtMy4yYTEuNSAxLjUgMCAwIDEtMS41LTEuNXoiIGZpbGw9IiNDOUQ0RkYiLz48cGF0aCBkPSJNMTIuNSAxMi42aDhNMTIuNSAxNS45aDhNMTIuNSAxOS4yaDUiIHN0cm9rZT0iIzlBQUFGMCIgc3Ryb2tlLXdpZHRoPSIxLjYiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxwYXRoIGQ9Ik0xOC42IDE5LjJoOC45YTIuNiAyLjYgMCAwIDEgMi42IDIuNnY0LjRhMi42IDIuNiAwIDAgMS0yLjYgMi42aC04LjlhMi42IDIuNiAwIDAgMS0yLjYtMi42di00LjRhMi42IDIuNiAwIDAgMSAyLjYtMi42eiIgZmlsbD0idXJsKCNqZEJ1YmJsZSkiLz48cGF0aCBkPSJNMjEuNCAyOS4ybC0xLjIgMy4yIDQtMy4yeiIgZmlsbD0iIzQwNThFMCIvPjxjaXJjbGUgY3g9IjIxIiBjeT0iMjMuOSIgcj0iMS4xNSIgZmlsbD0iI0ZGRkZGRiIvPjxjaXJjbGUgY3g9IjIzLjIiIGN5PSIyMy45IiByPSIxLjE1IiBmaWxsPSIjRkZGRkZGIi8+PGNpcmNsZSBjeD0iMjUuNCIgY3k9IjIzLjkiIHI9IjEuMTUiIGZpbGw9IiNGRkZGRkYiLz48L3N2Zz4=",
+        "versions": [
+          {
+            "version": "1.5.1",
+            "publishTimestamp": 1796906177,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/panjingyang7-cmd/jd-agent",
+              "commit": "595bca366ed1cf51dd29ed712c9af4b38148c28e",
+              "path": "jd-agent"
+            }
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "path": "jd-agent",
+          "commit": "595bca366ed1cf51dd29ed712c9af4b38148c28e",
+          "name": "dsh-plugin-jd-agent",
+          "version": "1.5.1",
+          "url": "https://github.com/panjingyang7-cmd/jd-agent",
+          "manifestSha256": "2e9f0ef87164fbf03c815f40fcbf5632e7be23d78356ef056e9ff1d16993ee27",
+          "publishTimestamp": 1796906177
+        }
+      ]
+    },
+    {
+      "target": "git+https://github.com/panjingyang7-cmd/jd-agent.git#v1.5.1&path:/jd-agent",
+      "origin": "git_target",
+      "path": "jd-agent",
+      "commit": "595bca366ed1cf51dd29ed712c9af4b38148c28e",
+      "name": "dsh-plugin-jd-agent",
+      "version": "1.5.1",
+      "code": "icon_optimized",
+      "status": "invalid_manifest",
+      "reason": "内嵌 SVG 图标精简或转为不超过 72px 的 WebP",
+      "inputSha256": "65f46bf5b66da69f5f3a692072bd1b39cee4b9139091a35b0674d32a0307be38",
+      "outputSha256": "8df2c391b7a5d55097c1a78ab52ae1199081ae274bb173d3b20b52eafb6c03d3",
+      "inputBytes": 1219,
+      "outputBytes": 1139
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "git+https://github.com/panjingyang7-cmd/jd-agent.git#v1.5.1&path:/jd-agent",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/panjingyang7-cmd/jd-agent",
+    "commit": "ebaf674a47599893f7fbea44837bf868279f7c8c",
+    "releaseTags": 10,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-11T07:47:32.626Z"
+}

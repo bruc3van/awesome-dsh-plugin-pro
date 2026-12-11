@@ -1,0 +1,79 @@
+{
+  "full_name": "wsj895490208/dsh-conversation-bridge",
+  "originalPosition": 193,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 193,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-11T07:48:17.049Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "3bd871f6b57ee96274752c6c4d3be799627a1bfa767181d4ae81790b2b33f589",
+      "url": "https://github.com/wsj895490208/dsh-conversation-bridge/blob/1fe5d42b6c3eb5bed3b5b2080ac444bc1102ce21/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    },
+    {
+      "path": "README.en.md",
+      "sha256": "3ca3e3e95bc8a3ac62d6108fb3fb180c6d3f426e8affef4838d151650cdfdf7b",
+      "url": "https://github.com/wsj895490208/dsh-conversation-bridge/blob/1fe5d42b6c3eb5bed3b5b2080ac444bc1102ce21/README.en.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-conversation-bridge",
+      "version": "0.2.0",
+      "path": "plugin",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/wsj895490208/dsh-conversation-bridge",
+        "commit": "1fe5d42b6c3eb5bed3b5b2080ac444bc1102ce21",
+        "path": "plugin"
+      },
+      "manifestSha256": "7eaebf18c499ccf4179efcea5ac2ffb87ba0c191e48c51bccdf7efb12e0a4558",
+      "manifestUrl": "https://github.com/wsj895490208/dsh-conversation-bridge/blob/1fe5d42b6c3eb5bed3b5b2080ac444bc1102ce21/plugin/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": "0.2.1-rc.3",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": false,
+      "plugin": {
+        "name": "dsh-conversation-bridge",
+        "versions": [
+          {
+            "version": "0.2.0",
+            "publishTimestamp": 1793160362,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/wsj895490208/dsh-conversation-bridge",
+              "commit": "1fe5d42b6c3eb5bed3b5b2080ac444bc1102ce21",
+              "path": "plugin"
+            },
+            "engines": {
+              "dsh": "0.2.1-rc.3"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/wsj895490208/dsh-conversation-bridge",
+    "commit": "1fe5d42b6c3eb5bed3b5b2080ac444bc1102ce21",
+    "releaseTags": 2,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-11T07:48:18.712Z"
+}

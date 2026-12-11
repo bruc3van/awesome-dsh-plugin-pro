@@ -1,0 +1,103 @@
+{
+  "full_name": "wackyju2-beep/eventmem",
+  "originalPosition": 128,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 128,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-11T07:47:58.848Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "f09cd561f7104e7dac8250c75675435f255f47672ad686e57a45826d7a7662e9",
+      "url": "https://github.com/wackyju2-beep/eventmem/blob/f605bf12ef57bc07e0d4e473e6332165117343e4/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.zh-CN.md",
+      "sha256": "79873d16bc973d43ba3091c3f114d8cf1a05087f4fa651155ee4fb27b01e00ea",
+      "url": "https://github.com/wackyju2-beep/eventmem/blob/f605bf12ef57bc07e0d4e473e6332165117343e4/README.zh-CN.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "adapters/dsh/README.md",
+      "sha256": "810ab6648fd5d9190449d100fdbe7571e0b316f23e81aaf99b7b46a98218bb46",
+      "url": "https://github.com/wackyju2-beep/eventmem/blob/f605bf12ef57bc07e0d4e473e6332165117343e4/adapters/dsh/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "adapters/hermes-catalog/eventmem/README.md",
+      "sha256": "30d9f7e511824877af4f4cbe8287d464c80370150185664efdd8c241896bbdd0",
+      "url": "https://github.com/wackyju2-beep/eventmem/blob/f605bf12ef57bc07e0d4e473e6332165117343e4/adapters/hermes-catalog/eventmem/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "benchmarks/README.md",
+      "sha256": "c165c86852710553f6a24260b0a49ff29762e2047abcb1fa0a357f58b4c7b964",
+      "url": "https://github.com/wackyju2-beep/eventmem/blob/f605bf12ef57bc07e0d4e473e6332165117343e4/benchmarks/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-eventmem",
+      "version": "0.6.3",
+      "path": "adapters/dsh",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/wackyju2-beep/eventmem",
+        "commit": "f605bf12ef57bc07e0d4e473e6332165117343e4",
+        "path": "adapters/dsh"
+      },
+      "manifestSha256": "4d9d7016a5629f49d70966e95f2e3d73bae5ac77cee4b8244d8e375075fd9018",
+      "manifestUrl": "https://github.com/wackyju2-beep/eventmem/blob/f605bf12ef57bc07e0d4e473e6332165117343e4/adapters/dsh/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.2-rc.3 <0.3.0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-eventmem",
+        "versions": [
+          {
+            "version": "0.6.3",
+            "publishTimestamp": 1796891804,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/wackyju2-beep/eventmem",
+              "commit": "f605bf12ef57bc07e0d4e473e6332165117343e4",
+              "path": "adapters/dsh"
+            },
+            "engines": {
+              "dsh": ">=0.2.2-rc.3 <0.3.0"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/wackyju2-beep/eventmem",
+    "commit": "f605bf12ef57bc07e0d4e473e6332165117343e4",
+    "releaseTags": 9,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-11T07:48:01.631Z"
+}

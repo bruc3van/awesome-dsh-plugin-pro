@@ -1,0 +1,58 @@
+{
+  "full_name": "sunxiuguo/dsh-a2ui",
+  "originalPosition": 34,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 34,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-11T07:47:32.371Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "68b3b4b6d35715aaa56e07c00edba616dd919062968b5eae8fc48d1700afccd1",
+      "url": "https://github.com/sunxiuguo/dsh-a2ui/blob/73555501000d6224e61c387dbad48c5eef28aec0/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    },
+    {
+      "path": "validation/rc3/README.md",
+      "sha256": "e2260ac31557a803cfd10275b1ed6e296c2a96d8e537a1476dc8e95db100ce20",
+      "url": "https://github.com/sunxiuguo/dsh-a2ui/blob/73555501000d6224e61c387dbad48c5eef28aec0/validation/rc3/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-a2ui",
+      "version": "0.1.0-alpha.13",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/sunxiuguo/dsh-a2ui",
+        "commit": "73555501000d6224e61c387dbad48c5eef28aec0"
+      },
+      "manifestSha256": "08d4f485e2e204d7baa7bc37223b0bcc6d2dd76204054cb812cb2ffb24d3c292",
+      "manifestUrl": "https://github.com/sunxiuguo/dsh-a2ui/blob/73555501000d6224e61c387dbad48c5eef28aec0/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/sunxiuguo/dsh-a2ui",
+    "commit": "73555501000d6224e61c387dbad48c5eef28aec0",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "manual_install_review",
+  "finishedAt": "2026-12-11T07:47:34.216Z"
+}

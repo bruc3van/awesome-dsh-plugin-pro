@@ -1,0 +1,104 @@
+{
+  "full_name": "vector-c-li/dsh-plugins",
+  "originalPosition": 108,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 108,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-11T07:47:53.192Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "4724f1c9fb5518af82fa399e4ac6143937aeaec38ffedbdffd542b5365b08779",
+      "url": "https://github.com/vector-c-li/dsh-plugins/blob/46843de272ff43e115c80c081d3db3696bb68744/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.zh-CN.md",
+      "sha256": "760e2f9e2404ccf87399f594931a7de3d972ee512ad323f2360ed79da7cf9c0f",
+      "url": "https://github.com/vector-c-li/dsh-plugins/blob/46843de272ff43e115c80c081d3db3696bb68744/README.zh-CN.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "plugins/deepseek-web-chat/README.md",
+      "sha256": "90dcd6c905bc8ddba8d26d901393cac3b611ee4337f9a253cafd6b38c6b0b2ba",
+      "url": "https://github.com/vector-c-li/dsh-plugins/blob/46843de272ff43e115c80c081d3db3696bb68744/plugins/deepseek-web-chat/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "https://github.com/vector-c-li/dsh-plugins#path:/plugins/deepseek-web-chat",
+          "command": "dsh plugin --profile desktop add \"github:vector-c-li/dsh-plugins#path:/plugins/deepseek-web-chat\"",
+          "profile": "desktop"
+        }
+      ]
+    },
+    {
+      "path": "plugins/deepseek-web-chat/README.zh-CN.md",
+      "sha256": "9356b1b757523b4a7ed3144f2d1117042ddeb6f0c523943abcff28f2b8ac21db",
+      "url": "https://github.com/vector-c-li/dsh-plugins/blob/46843de272ff43e115c80c081d3db3696bb68744/plugins/deepseek-web-chat/README.zh-CN.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "https://github.com/vector-c-li/dsh-plugins#path:/plugins/deepseek-web-chat",
+          "command": "dsh plugin --profile desktop add \"github:vector-c-li/dsh-plugins#path:/plugins/deepseek-web-chat\"",
+          "profile": "desktop"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-deepseek-web-chat",
+      "version": "0.7.3",
+      "path": "plugins/deepseek-web-chat",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/vector-c-li/dsh-plugins",
+        "commit": "46843de272ff43e115c80c081d3db3696bb68744",
+        "path": "plugins/deepseek-web-chat"
+      },
+      "manifestSha256": "b15e1a9b696131b24479570d211f58f032e540ab77fb211d44e38e796b3d5ad1",
+      "manifestUrl": "https://github.com/vector-c-li/dsh-plugins/blob/46843de272ff43e115c80c081d3db3696bb68744/plugins/deepseek-web-chat/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    },
+    {
+      "target": "https://github.com/vector-c-li/dsh-plugins#path:/plugins/deepseek-web-chat",
+      "origin": "git_target",
+      "path": "plugins/deepseek-web-chat",
+      "commit": "46843de272ff43e115c80c081d3db3696bb68744",
+      "name": "dsh-deepseek-web-chat",
+      "version": "0.7.3",
+      "code": "private_package",
+      "status": "invalid_manifest",
+      "reason": "包声明 private: true，不作为可订阅插件收录"
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "https://github.com/vector-c-li/dsh-plugins#path:/plugins/deepseek-web-chat",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/vector-c-li/dsh-plugins",
+    "commit": "46843de272ff43e115c80c081d3db3696bb68744",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-11T07:47:56.439Z"
+}

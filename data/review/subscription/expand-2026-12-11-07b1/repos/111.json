@@ -1,0 +1,40 @@
+{
+  "full_name": "vicfei/dsh-CCXT",
+  "originalPosition": 111,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 111,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-11T07:47:53.864Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "2dfaa1fce2ab2e6da987408289673f3eaa77f33ff57337eb24fb97115533409e",
+      "url": "https://github.com/vicfei/dsh-CCXT/blob/67cd7d9f5ec7b263137154bc4b67903c7c073db8/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/vicfei/dsh-CCXT",
+    "commit": "67cd7d9f5ec7b263137154bc4b67903c7c073db8",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "rootManifest": {
+    "name": null,
+    "version": null,
+    "dsh": null,
+    "engines": null
+  },
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-11T07:47:55.185Z"
+}

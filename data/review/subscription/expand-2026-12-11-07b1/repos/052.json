@@ -1,0 +1,81 @@
+{
+  "full_name": "sysusicily/dsh-skill-mcp-hub",
+  "originalPosition": 52,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 52,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-11T07:47:37.322Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "c0ef75bb35130993accd9a287dbb31d56625294b4a9510c207e1e0eccb584d13",
+      "url": "https://github.com/sysusicily/dsh-skill-mcp-hub/blob/833d332d7f40f636ebfaa149e104ebb7944c6b50/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "https://github.com/sysusicily/dsh-skill-mcp-hub",
+          "command": "dsh plugin --profile <profile> add github:sysusicily/dsh-skill-mcp-hub",
+          "profile": "default"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@sysusicily/dsh-skill-mcp-hub",
+      "version": "0.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/sysusicily/dsh-skill-mcp-hub",
+        "commit": "833d332d7f40f636ebfaa149e104ebb7944c6b50"
+      },
+      "manifestSha256": "6845a9e59de8081ce669c7a8bc51405e99c5b486de6681b2fa874223072c24a7",
+      "manifestUrl": "https://github.com/sysusicily/dsh-skill-mcp-hub/blob/833d332d7f40f636ebfaa149e104ebb7944c6b50/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.2-rc.5 <0.3.0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "@sysusicily/dsh-skill-mcp-hub",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1796751755,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/sysusicily/dsh-skill-mcp-hub",
+              "commit": "833d332d7f40f636ebfaa149e104ebb7944c6b50"
+            },
+            "engines": {
+              "dsh": ">=0.2.2-rc.5 <0.3.0"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "https://github.com/sysusicily/dsh-skill-mcp-hub",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/sysusicily/dsh-skill-mcp-hub",
+    "commit": "833d332d7f40f636ebfaa149e104ebb7944c6b50",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-11T07:47:38.688Z"
+}

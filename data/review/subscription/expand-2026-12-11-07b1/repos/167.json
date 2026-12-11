@@ -1,0 +1,74 @@
+{
+  "full_name": "wilsonchengassistant/dsh-mobile-sidebar",
+  "originalPosition": 167,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 167,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-11T07:48:10.418Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "1845b279b3a627ba39af1dfad2939bc29045aead9f204e6a32a84864a563b358",
+      "url": "https://github.com/wilsonchengassistant/dsh-mobile-sidebar/blob/2bc5050a257d2cbdd7e3be647f238da40f8f88fd/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    },
+    {
+      "path": "README.zh.md",
+      "sha256": "3f6c53dac8d07fff050882f7b263a7f5205840df9aea175df767d8ef6e69ec62",
+      "url": "https://github.com/wilsonchengassistant/dsh-mobile-sidebar/blob/2bc5050a257d2cbdd7e3be647f238da40f8f88fd/README.zh.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-mobile-sidebar",
+      "version": "0.1.3",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/wilsonchengassistant/dsh-mobile-sidebar",
+        "commit": "2bc5050a257d2cbdd7e3be647f238da40f8f88fd"
+      },
+      "manifestSha256": "b0ea92e9ad61341918ae52d47b228f91901b9adf0b34fad5fb6c43d9351240c1",
+      "manifestUrl": "https://github.com/wilsonchengassistant/dsh-mobile-sidebar/blob/2bc5050a257d2cbdd7e3be647f238da40f8f88fd/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-mobile-sidebar",
+        "versions": [
+          {
+            "version": "0.1.3",
+            "publishTimestamp": 1792643454,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/wilsonchengassistant/dsh-mobile-sidebar",
+              "commit": "2bc5050a257d2cbdd7e3be647f238da40f8f88fd"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/wilsonchengassistant/dsh-mobile-sidebar",
+    "commit": "2bc5050a257d2cbdd7e3be647f238da40f8f88fd",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-11T07:48:12.067Z"
+}

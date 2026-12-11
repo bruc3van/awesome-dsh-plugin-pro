@@ -1,0 +1,77 @@
+{
+  "full_name": "tonebean/dsh-inline-visualizer",
+  "originalPosition": 79,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 79,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-11T07:47:44.887Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "22b219075992b7d0d3919d6c5ef479e65fde75daad6fc17b7a920645f6b5fa34",
+      "url": "https://github.com/tonebean/dsh-inline-visualizer/blob/19d2ae7642783e6d7f0da8b534adf0a871ed5d36/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README_zh.md",
+      "sha256": "d08337a4922e008e3a17db11459c9a930a2e6e8a1980ca084a184121af57a57e",
+      "url": "https://github.com/tonebean/dsh-inline-visualizer/blob/19d2ae7642783e6d7f0da8b534adf0a871ed5d36/README_zh.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-inline-visualizer",
+      "version": "2.0.2",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/tonebean/dsh-inline-visualizer",
+        "commit": "19d2ae7642783e6d7f0da8b534adf0a871ed5d36"
+      },
+      "manifestSha256": "0052427053cea50b1d2c3c59d747ee75fbe53c6c0910e7635191e7d211966c3c",
+      "manifestUrl": "https://github.com/tonebean/dsh-inline-visualizer/blob/19d2ae7642783e6d7f0da8b534adf0a871ed5d36/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.1-rc.5 <0.3.0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-inline-visualizer",
+        "versions": [
+          {
+            "version": "2.0.2",
+            "publishTimestamp": 1795332815,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/tonebean/dsh-inline-visualizer",
+              "commit": "19d2ae7642783e6d7f0da8b534adf0a871ed5d36"
+            },
+            "engines": {
+              "dsh": ">=0.2.1-rc.5 <0.3.0"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/tonebean/dsh-inline-visualizer",
+    "commit": "19d2ae7642783e6d7f0da8b534adf0a871ed5d36",
+    "releaseTags": 2,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-11T07:47:46.709Z"
+}

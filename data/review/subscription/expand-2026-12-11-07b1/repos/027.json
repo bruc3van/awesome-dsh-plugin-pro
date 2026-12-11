@@ -1,0 +1,50 @@
+{
+  "full_name": "sujingkpo/dsh-smart-compact",
+  "originalPosition": 27,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 27,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-11T07:47:30.066Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "9e8299461f9c9554d552ca6902aa9ee781daa74ca9f27dc5e33a514bc0878da8",
+      "url": "https://github.com/sujingkpo/dsh-smart-compact/blob/75a8b8f04b79e646b2a08d4a48cd7135c587ffe8/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-smart-compact",
+      "version": "0.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/sujingkpo/dsh-smart-compact",
+        "commit": "75a8b8f04b79e646b2a08d4a48cd7135c587ffe8"
+      },
+      "manifestSha256": "945606c5ee49a315419cf104f5fcce6aeb0d429925ded5e120cbbec57e9cf9dc",
+      "manifestUrl": "https://github.com/sujingkpo/dsh-smart-compact/blob/75a8b8f04b79e646b2a08d4a48cd7135c587ffe8/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/sujingkpo/dsh-smart-compact",
+    "commit": "75a8b8f04b79e646b2a08d4a48cd7135c587ffe8",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-11T07:47:31.484Z"
+}

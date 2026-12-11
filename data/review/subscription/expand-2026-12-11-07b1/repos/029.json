@@ -1,0 +1,74 @@
+{
+  "full_name": "summersummer-liu/dsh-socratic-mode",
+  "originalPosition": 29,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 29,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-11T07:47:30.870Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "c4becb15618a6b1f649014f4e6fdcce6d2fdfa8c8be9a40ab8a177a4b756d807",
+      "url": "https://github.com/summersummer-liu/dsh-socratic-mode/blob/562fb22fa41b2b3f748d50ca3b7d3c571adb6960/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.zh-CN.md",
+      "sha256": "e5c877b347c8b5811b182cd8e9542a0255235c48cdcab61ef001cb59c2f52141",
+      "url": "https://github.com/summersummer-liu/dsh-socratic-mode/blob/562fb22fa41b2b3f748d50ca3b7d3c571adb6960/README.zh-CN.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-socratic-mode",
+      "version": "1.0.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/summersummer-liu/dsh-socratic-mode",
+        "commit": "562fb22fa41b2b3f748d50ca3b7d3c571adb6960"
+      },
+      "manifestSha256": "dfdd7e222a6fb00870434dbf0b2cd248463d4547a90ad1a8a15bdb7e35622ea2",
+      "manifestUrl": "https://github.com/summersummer-liu/dsh-socratic-mode/blob/562fb22fa41b2b3f748d50ca3b7d3c571adb6960/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-socratic-mode",
+        "versions": [
+          {
+            "version": "1.0.0",
+            "publishTimestamp": 1793348494,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/summersummer-liu/dsh-socratic-mode",
+              "commit": "562fb22fa41b2b3f748d50ca3b7d3c571adb6960"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/summersummer-liu/dsh-socratic-mode",
+    "commit": "562fb22fa41b2b3f748d50ca3b7d3c571adb6960",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-11T07:47:32.606Z"
+}

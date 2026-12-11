@@ -1,0 +1,50 @@
+{
+  "full_name": "tingfeng007/deepseek-creator-studio",
+  "originalPosition": 74,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 74,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-11T07:47:43.701Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "b2e5036fb28d0930ea1e8ea3fe554b8a85ac7443f9c1ee861625eaae8e511789",
+      "url": "https://github.com/tingfeng007/deepseek-creator-studio/blob/e04f84cf61f8a635c3ee7fead473deb84b92c559/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@dsh-local/view-ddb4f4db-af94-4322-a17f-a5fa90ae9aa6",
+      "version": "3.7.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/tingfeng007/deepseek-creator-studio",
+        "commit": "e04f84cf61f8a635c3ee7fead473deb84b92c559"
+      },
+      "manifestSha256": "791cbc5087d67162e43eacbcc36708eb84bccb98800c710cd6d3ad050a1ffaef",
+      "manifestUrl": "https://github.com/tingfeng007/deepseek-creator-studio/blob/e04f84cf61f8a635c3ee7fead473deb84b92c559/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/tingfeng007/deepseek-creator-studio",
+    "commit": "e04f84cf61f8a635c3ee7fead473deb84b92c559",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-11T07:47:44.943Z"
+}

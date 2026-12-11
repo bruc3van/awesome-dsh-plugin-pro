@@ -1,0 +1,76 @@
+{
+  "full_name": "uos1231234/dsh-plugin-virtuoso-layout",
+  "originalPosition": 99,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 99,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-11T07:47:50.395Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "4130315143f4ac43b1946e68ceaa21308d65908e18728b9d4b174de71fa577cd",
+      "url": "https://github.com/uos1231234/dsh-plugin-virtuoso-layout/blob/6bbfb37abf5141bf664ce0de07fa335bcc034514/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "tools/README.md",
+      "sha256": "ea0e9d8e3c3245090d325164cb61d348e47baa08494d6cf194be1a0e5719b107",
+      "url": "https://github.com/uos1231234/dsh-plugin-virtuoso-layout/blob/6bbfb37abf5141bf664ce0de07fa335bcc034514/tools/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-plugin-virtuoso-layout",
+      "version": "0.1.0",
+      "path": "dsh-plugin-virtuoso-layout",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/uos1231234/dsh-plugin-virtuoso-layout",
+        "commit": "6bbfb37abf5141bf664ce0de07fa335bcc034514",
+        "path": "dsh-plugin-virtuoso-layout"
+      },
+      "manifestSha256": "984cb60a9a60054d79680b118ebc67a656ec90745a5b1279d022a2d0b2a3e9d3",
+      "manifestUrl": "https://github.com/uos1231234/dsh-plugin-virtuoso-layout/blob/6bbfb37abf5141bf664ce0de07fa335bcc034514/dsh-plugin-virtuoso-layout/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-plugin-virtuoso-layout",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1795504330,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/uos1231234/dsh-plugin-virtuoso-layout",
+              "commit": "6bbfb37abf5141bf664ce0de07fa335bcc034514",
+              "path": "dsh-plugin-virtuoso-layout"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/uos1231234/dsh-plugin-virtuoso-layout",
+    "commit": "6bbfb37abf5141bf664ce0de07fa335bcc034514",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-11T07:47:51.976Z"
+}

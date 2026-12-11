@@ -1,0 +1,59 @@
+{
+  "full_name": "wcnz-coder/dsh-kb-notebook",
+  "originalPosition": 146,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 146,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-11T07:48:04.032Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "8a72fd1cbab2c4258aa93f6221ee9f9fb09c3279e7ab46eaf83555ae1285eea2",
+      "url": "https://github.com/wcnz-coder/dsh-kb-notebook/blob/2e937fa71c017e30eb1f3a8e28982cfd5de2ac29/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "packages/kb-notebook/README.md",
+      "sha256": "25f2ed04c4858180dd923098377b031a0e4f781873e0aad67fa3b90365e40513",
+      "url": "https://github.com/wcnz-coder/dsh-kb-notebook/blob/2e937fa71c017e30eb1f3a8e28982cfd5de2ac29/packages/kb-notebook/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-kb-notebook",
+      "version": "0.1.0",
+      "path": "packages/kb-notebook",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/wcnz-coder/dsh-kb-notebook",
+        "commit": "2e937fa71c017e30eb1f3a8e28982cfd5de2ac29",
+        "path": "packages/kb-notebook"
+      },
+      "manifestSha256": "55647fb1520632c9c810fe5869230eebd965a67a2b75d6171133c3efd94c9df5",
+      "manifestUrl": "https://github.com/wcnz-coder/dsh-kb-notebook/blob/2e937fa71c017e30eb1f3a8e28982cfd5de2ac29/packages/kb-notebook/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/wcnz-coder/dsh-kb-notebook",
+    "commit": "2e937fa71c017e30eb1f3a8e28982cfd5de2ac29",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-11T07:48:05.716Z"
+}

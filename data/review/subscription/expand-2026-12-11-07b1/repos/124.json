@@ -1,0 +1,137 @@
+{
+  "full_name": "vlln/dsh-compute-env",
+  "originalPosition": 124,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 124,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-11T07:47:57.709Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "7287a2b47a6b26c0c8a932c8aa022bd9f75b86b4affdac80b179631f9743be2f",
+      "url": "https://github.com/vlln/dsh-compute-env/blob/f4fd6a2423be765beb189de3dec30c040a5e006e/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "dsh-compute-env",
+          "command": "dsh plugin add dsh-compute-env",
+          "profile": "default"
+        },
+        {
+          "install": "dsh-compute-env",
+          "command": "dsh plugin --profile web add dsh-compute-env",
+          "profile": "web"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-compute-env",
+      "version": "0.4.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/vlln/dsh-compute-env",
+        "commit": "f4fd6a2423be765beb189de3dec30c040a5e006e"
+      },
+      "manifestSha256": "981471dcb4a469749669675cd62dc2d48b98834cf2bfd5adfa588850b3f8087f",
+      "manifestUrl": "https://github.com/vlln/dsh-compute-env/blob/f4fd6a2423be765beb189de3dec30c040a5e006e/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.2-rc.2",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-compute-env",
+        "versions": [
+          {
+            "version": "0.4.0",
+            "publishTimestamp": 1795360376,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/vlln/dsh-compute-env",
+              "commit": "f4fd6a2423be765beb189de3dec30c040a5e006e"
+            },
+            "engines": {
+              "dsh": ">=0.2.2-rc.2"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "target": "dsh-compute-env",
+      "origin": "npm",
+      "name": "dsh-compute-env",
+      "status": "eligible_metadata",
+      "plugin": {
+        "name": "dsh-compute-env",
+        "title": "dsh-compute-env",
+        "description": "DSH 计算环境管理插件——启动前选择 Local / OCI 容器 / SSH 远端运行环境，命令、文件读写与 Skill 都落到所选环境，会话内锁定并实时监测 CPU、Memory 与 Disk 负载",
+        "homepage": "https://github.com/vlln/dsh-compute-env#readme",
+        "repository": {
+          "url": "https://github.com/vlln/dsh-compute-env"
+        },
+        "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzNiIgaGVpZ2h0PSIzNiIgdmlld0JveD0iMCAwIDM2IDM2IiBmaWxsPSJub25lIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImNlLWZyYW1lIiB4MT0iNyIgeTE9IjgiIHgyPSIyOSIgeTI9IjI4IiBncmFkaWVudFVuaXRzPSJ1c2VyU3BhY2VPblVzZSI+PHN0b3Agc3RvcC1jb2xvcj0iIzVCOERFRiIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iIzNGNUJEOSIvPjwvbGluZWFyR3JhZGllbnQ+PGxpbmVhckdyYWRpZW50IGlkPSJjZS1maWxsIiB4MT0iOCIgeTE9IjkiIHgyPSIyOCIgeTI9IjI3IiBncmFkaWVudFVuaXRzPSJ1c2VyU3BhY2VPblVzZSI+PHN0b3Agc3RvcC1jb2xvcj0iIzVCOERFRiIgc3RvcC1vcGFjaXR5PSIwLjE0Ii8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjM0Y1QkQ5IiBzdG9wLW9wYWNpdHk9IjAuMDgiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB4PSI2LjUiIHk9IjcuNSIgd2lkdGg9IjIzIiBoZWlnaHQ9IjE3IiByeD0iMy40IiBmaWxsPSJ1cmwoI2NlLWZpbGwpIiBzdHJva2U9InVybCgjY2UtZnJhbWUpIiBzdHJva2Utd2lkdGg9IjIiLz48cGF0aCBkPSJNMTMgMjguNUgyM00xOCAyNC41VjI4LjUiIHN0cm9rZT0idXJsKCNjZS1mcmFtZSkiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PHJlY3QgeD0iMTEiIHk9IjEyLjIiIHdpZHRoPSIxNCIgaGVpZ2h0PSIyIiByeD0iMSIgZmlsbD0iIzRENkJGRSIgb3BhY2l0eT0iMC44NSIvPjxyZWN0IHg9IjExIiB5PSIxNi4yIiB3aWR0aD0iOS41IiBoZWlnaHQ9IjIiIHJ4PSIxIiBmaWxsPSIjNEQ2QkZFIiBvcGFjaXR5PSIwLjU1Ii8+PHJlY3QgeD0iMTEiIHk9IjIwLjIiIHdpZHRoPSI2LjUiIGhlaWdodD0iMiIgcng9IjEiIGZpbGw9IiMxMEI5ODEiIG9wYWNpdHk9IjAuOSIvPjxjaXJjbGUgY3g9IjI1LjUiIGN5PSIyMSIgcj0iMi4yIiBmaWxsPSIjMTBCOTgxIi8+PC9zdmc+",
+        "versions": [
+          {
+            "version": "0.4.0",
+            "publishTimestamp": 1795360497,
+            "source": {
+              "type": "npm"
+            },
+            "engines": {
+              "dsh": ">=0.2.2-rc.2"
+            }
+          }
+        ]
+      },
+      "registrySha256": "6e081d0168b47f897c9dbbb10d16f4c99743aa32ab26af8d3cdb823e0137f297",
+      "evidence": [
+        {
+          "name": "dsh-compute-env",
+          "version": "0.4.0",
+          "tarball": "https://registry.npmjs.org/dsh-compute-env/-/dsh-compute-env-0.4.0.tgz",
+          "integrity": "sha512-NvQvc3HZVi7guhJc+XkfcoaNpx0Ue0NvNNgnxQbGHrjaoeWe5s5lC5XiO78vplyS7EsOrf8xb3noBDUPTKXC1Q=="
+        }
+      ],
+      "diagnostics": [
+        {
+          "name": "dsh-compute-env",
+          "code": "icon_optimized",
+          "status": "info",
+          "reason": "内嵌 SVG 图标精简或转为不超过 72px 的 WebP",
+          "inputSha256": "7ce6f8156f07735785d692bba5b1fe77bd4c5038eeadc4721b56fd3a7e6c922a",
+          "outputSha256": "79b9c53f3a9e062cf27913a56bf9d35b390b5cf0ca76f4acb66cea6a73725c1d",
+          "inputBytes": 1091,
+          "outputBytes": 1017
+        }
+      ],
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "dsh-compute-env",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/vlln/dsh-compute-env",
+    "commit": "f4fd6a2423be765beb189de3dec30c040a5e006e",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-11T07:47:59.238Z"
+}

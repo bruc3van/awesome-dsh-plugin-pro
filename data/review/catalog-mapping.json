@@ -1,178 +1,189 @@
 {
-  "generated_at": "2026-12-10T05:57:41.163Z",
+  "generated_at": "2026-12-11T07:48:22.711Z",
   "min_stars": 0,
   "scanned": 0,
   "scan_review": 0,
-  "carried_forward": 24,
+  "carried_forward": 26,
   "applied": [],
   "review": [
     {
-      "slug": "titanwings/distilly",
-      "stars": 27088,
-      "reason": "no install command extracted; package.json declares no dsh bundle",
-      "hint": "",
-      "candidates": []
-    },
-    {
-      "slug": "foryourhealth111-pixel/Vibe-Skills",
-      "stars": 3867,
-      "reason": "no install command extracted; no package.json",
-      "hint": "",
-      "candidates": []
-    },
-    {
-      "slug": "Alisa0808/vox-director",
-      "stars": 3514,
-      "reason": "no install command extracted; package.json declares no dsh bundle",
-      "hint": "",
-      "candidates": []
-    },
-    {
-      "slug": "MemTensor/memmy-agent",
-      "stars": 2383,
-      "reason": "no install command extracted; package.json declares no dsh bundle",
-      "hint": "",
-      "candidates": []
-    },
-    {
-      "slug": "oceanbase/powercontext",
-      "stars": 2088,
-      "reason": "no install command extracted; no package.json",
-      "hint": "",
-      "candidates": []
-    },
-    {
-      "slug": "agentrq/agentrq",
-      "stars": 1210,
-      "reason": "command is not a concrete paste-safe `dsh plugin` invocation; no package.json",
-      "hint": "npx @deepseek-ai/dsh plugin --profile agentrq-<workspace> add @agentrq/dsh-plugin-agentrq",
-      "candidates": [
-        "npm:@agentrq/dsh-plugin-agentrq"
-      ]
-    },
-    {
-      "slug": "vostride/agent-qa",
-      "stars": 836,
-      "reason": "no install command extracted; package.json declares no dsh bundle",
-      "hint": "",
-      "candidates": []
-    },
-    {
-      "slug": "xiaods/k8e",
-      "stars": 520,
-      "reason": "no install command extracted; no package.json",
-      "hint": "",
-      "candidates": []
-    },
-    {
-      "slug": "SepineTam/mcp-for-stata",
-      "stars": 285,
-      "reason": "no install command extracted; no package.json",
-      "hint": "",
-      "candidates": []
-    },
-    {
-      "slug": "Inference1/clarify-intent-and-establish-shared-understanding",
-      "stars": 205,
-      "reason": "no install command extracted; no package.json",
-      "hint": "",
-      "candidates": []
-    },
-    {
-      "slug": "JingxuanC/causal-memory",
-      "stars": 112,
-      "reason": "no install command extracted; no package.json",
-      "hint": "dsh plugin --profile web add \"$PWD/dsh-plugin\" (needs the",
-      "candidates": []
-    },
-    {
-      "slug": "lemonhall/asd-ste100-skill-zh",
-      "stars": 108,
-      "reason": "no install command extracted; no package.json",
-      "hint": "",
-      "candidates": []
-    },
-    {
-      "slug": "dustinliang666-blip/lava-mcp",
-      "stars": 100,
-      "reason": "no install command extracted; no package.json",
-      "hint": "",
-      "candidates": []
-    },
-    {
-      "slug": "phoenixlucky/zerotoken-skill",
-      "stars": 20,
-      "reason": "no install command extracted; package.json declares no dsh bundle",
-      "hint": "",
-      "candidates": []
-    },
-    {
-      "slug": "Ralirael/dsh-life-planner",
-      "stars": 10,
-      "reason": "no install command extracted; no package.json",
-      "hint": "",
-      "candidates": []
-    },
-    {
-      "slug": "bojansandhaus/tool-repair-skill-for-hermes-and-opencode",
+      "slug": "Piccolo123/url-manager",
       "stars": 3,
       "reason": "no install command extracted; no package.json",
       "hint": "",
       "candidates": []
     },
     {
-      "slug": "Bowen-tagsys/dsh-research-kit",
+      "slug": "KXL946/dsh-multi-model-council",
       "stars": 2,
       "reason": "no install command extracted; no package.json",
-      "hint": "dsh plugin --profile desktop add . The installer therefore uses the built-in pnpm inside ~/.dsh/profiles/desktop and registers local plugins via symlink",
+      "hint": "",
       "candidates": []
     },
     {
-      "slug": "dafeiyu1342/anima-engine",
-      "stars": 2,
+      "slug": "comeonzhj/dsh-recording-suite",
+      "stars": 1,
+      "reason": "no install command extracted; no package.json",
+      "hint": "",
+      "candidates": []
+    },
+    {
+      "slug": "czlovelyq/plugscan",
+      "stars": 1,
+      "reason": "no install command extracted; no package.json",
+      "hint": "dsh plugin --profile desktop add \"<clone>/dsh-plugin\"",
+      "candidates": []
+    },
+    {
+      "slug": "Hubert-hwk/dsh-loop-doctor",
+      "stars": 1,
       "reason": "no install command extracted; package.json declares no dsh bundle",
       "hint": "",
       "candidates": []
     },
     {
-      "slug": "felix-lius/design-patent-views",
-      "stars": 2,
-      "reason": "no install command extracted; no package.json",
-      "hint": "",
-      "candidates": []
-    },
-    {
-      "slug": "lnice/agent-gui-team",
-      "stars": 2,
-      "reason": "no install command extracted; no package.json",
-      "hint": "",
-      "candidates": []
-    },
-    {
-      "slug": "wula1223/dsh-plugin-dev",
-      "stars": 2,
-      "reason": "no install command extracted; no package.json",
-      "hint": "",
-      "candidates": []
-    },
-    {
-      "slug": "yangyanlu06/douyin-api-bypass",
-      "stars": 2,
-      "reason": "no install command extracted; no package.json",
-      "hint": "",
-      "candidates": []
-    },
-    {
-      "slug": "Yourtsao/Offical-paper-Wrighting--Chinese--skill",
-      "stars": 2,
-      "reason": "no install command extracted; no package.json",
-      "hint": "",
-      "candidates": []
-    },
-    {
-      "slug": "zuomeizuoyang/legado-reader",
-      "stars": 2,
+      "slug": "juliandzzz/dsh-ptc-kit",
+      "stars": 1,
       "reason": "no install command extracted; package.json declares no dsh bundle",
+      "hint": "",
+      "candidates": []
+    },
+    {
+      "slug": "MagicalYuYu/vizreport",
+      "stars": 1,
+      "reason": "no install command extracted; no package.json",
+      "hint": "",
+      "candidates": []
+    },
+    {
+      "slug": "Maopk/dsh-termux-kit",
+      "stars": 1,
+      "reason": "no install command extracted; no package.json",
+      "hint": "",
+      "candidates": []
+    },
+    {
+      "slug": "MarOrZou/qwen-video-skill",
+      "stars": 1,
+      "reason": "no install command extracted; package.json declares no dsh bundle",
+      "hint": "",
+      "candidates": []
+    },
+    {
+      "slug": "mermergi/TTS-Server-for-DSH",
+      "stars": 1,
+      "reason": "no install command extracted; no package.json",
+      "hint": "",
+      "candidates": []
+    },
+    {
+      "slug": "metabolism-tools/workspace-metabolism",
+      "stars": 1,
+      "reason": "no install command extracted; no package.json",
+      "hint": "",
+      "candidates": []
+    },
+    {
+      "slug": "phoenixlucky/business-data-analyst-skill",
+      "stars": 1,
+      "reason": "no install command extracted; package.json declares no dsh bundle",
+      "hint": "",
+      "candidates": []
+    },
+    {
+      "slug": "phoenixlucky/weiliaozi-skill",
+      "stars": 1,
+      "reason": "no install command extracted; package.json declares no dsh bundle",
+      "hint": "",
+      "candidates": []
+    },
+    {
+      "slug": "psychiiii/dsh-three-window",
+      "stars": 1,
+      "reason": "no install command extracted; no package.json",
+      "hint": "",
+      "candidates": []
+    },
+    {
+      "slug": "ReGMeIoN/cancer-meta-pipeline",
+      "stars": 1,
+      "reason": "no install command extracted; no package.json",
+      "hint": "",
+      "candidates": []
+    },
+    {
+      "slug": "renpengfei1027/dsh-web-notify",
+      "stars": 1,
+      "reason": "no install command extracted; no package.json",
+      "hint": "dsh plugin --profile web add link:\"$PWD/harness-notifier\"",
+      "candidates": []
+    },
+    {
+      "slug": "retampweb/dsh-have-voice",
+      "stars": 1,
+      "reason": "no install command extracted; no package.json",
+      "hint": "",
+      "candidates": []
+    },
+    {
+      "slug": "sch246/dsh-warm-minimal",
+      "stars": 1,
+      "reason": "no install command extracted; package.json declares no dsh bundle",
+      "hint": "",
+      "candidates": []
+    },
+    {
+      "slug": "Sculptor815/scrna-seq-workbench",
+      "stars": 1,
+      "reason": "no install command extracted; no package.json",
+      "hint": "",
+      "candidates": []
+    },
+    {
+      "slug": "SDQ2006/dsh-teamo-effect",
+      "stars": 1,
+      "reason": "no install command extracted; no package.json",
+      "hint": "dsh plugin --profile desktop add .",
+      "candidates": []
+    },
+    {
+      "slug": "Shelaghfahrenheit482/dsh-mini",
+      "stars": 1,
+      "reason": "no install command extracted; package.json declares no dsh bundle",
+      "hint": "",
+      "candidates": []
+    },
+    {
+      "slug": "shiyangjian6-code/dsh-new-chat",
+      "stars": 1,
+      "reason": "no install command extracted; package.json declares no dsh bundle",
+      "hint": "",
+      "candidates": []
+    },
+    {
+      "slug": "simonwen-oss/windows-context-menu-cleanup",
+      "stars": 1,
+      "reason": "no install command extracted; no package.json",
+      "hint": "",
+      "candidates": []
+    },
+    {
+      "slug": "sskkde/dsh-oh-my-agent",
+      "stars": 1,
+      "reason": "README unreachable on main",
+      "hint": ""
+    },
+    {
+      "slug": "SssoGin/MALTS",
+      "stars": 1,
+      "reason": "no install command extracted; no package.json",
+      "hint": "",
+      "candidates": []
+    },
+    {
+      "slug": "StellarDX/DetailedInfoGen-AI-Ready",
+      "stars": 1,
+      "reason": "no install command extracted; no package.json",
       "hint": "",
       "candidates": []
     }

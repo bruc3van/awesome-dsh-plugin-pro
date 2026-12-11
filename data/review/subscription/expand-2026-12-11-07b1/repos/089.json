@@ -1,0 +1,58 @@
+{
+  "full_name": "tuanzi0v0/dsh-search-picture",
+  "originalPosition": 89,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 89,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-11T07:47:47.409Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "43c4fc234f2e850b023ca529c9b35ed97530a97aada02a1cdf0ac8a4e8c01884",
+      "url": "https://github.com/tuanzi0v0/dsh-search-picture/blob/37973317432c760e460f6d8b0e3ba9109ca2f0cb/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    },
+    {
+      "path": "test/README.md",
+      "sha256": "9c2dfd3ebe5bc90407f44ea90c6b9a3b1988ae8deb1beecdaeefbb5f699a4e97",
+      "url": "https://github.com/tuanzi0v0/dsh-search-picture/blob/37973317432c760e460f6d8b0e3ba9109ca2f0cb/test/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-search-picture",
+      "version": "0.4.8",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/tuanzi0v0/dsh-search-picture",
+        "commit": "37973317432c760e460f6d8b0e3ba9109ca2f0cb"
+      },
+      "manifestSha256": "5e25bf8f563a7ed7ec189bcce762da4f3e2cfc2d8cd680e8b397bb8f392b5aed",
+      "manifestUrl": "https://github.com/tuanzi0v0/dsh-search-picture/blob/37973317432c760e460f6d8b0e3ba9109ca2f0cb/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/tuanzi0v0/dsh-search-picture",
+    "commit": "37973317432c760e460f6d8b0e3ba9109ca2f0cb",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "manual_install_review",
+  "finishedAt": "2026-12-11T07:47:49.096Z"
+}

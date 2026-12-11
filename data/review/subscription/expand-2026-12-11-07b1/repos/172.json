@@ -1,0 +1,40 @@
+{
+  "full_name": "windwhiterain/dsh-history-access",
+  "originalPosition": 172,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 172,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-11T07:48:12.067Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "6d262bd1c1fe9c056d5b7d01750fef0e95831dbef118400f44eae05e499a0acb",
+      "url": "https://github.com/windwhiterain/dsh-history-access/blob/556fa82136a636cdd81d5bd50d61daa87f552901/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/windwhiterain/dsh-history-access",
+    "commit": "556fa82136a636cdd81d5bd50d61daa87f552901",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "rootManifest": {
+    "name": "dsh-history-access",
+    "version": "0.1.0",
+    "dsh": null,
+    "engines": null
+  },
+  "outcome": "manual_install_review",
+  "finishedAt": "2026-12-11T07:48:13.331Z"
+}

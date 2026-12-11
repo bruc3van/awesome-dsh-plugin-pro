@@ -1,0 +1,50 @@
+{
+  "full_name": "web-Josson/dsh-heihua-awakening",
+  "originalPosition": 147,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 147,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-11T07:48:04.341Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "ee6621e74d5477dd17c152ac563e205545accc576df3de13dcc3dd0d33daf70d",
+      "url": "https://github.com/web-Josson/dsh-heihua-awakening/blob/ae4e766e53f90787ee839260cd66c1b2020607a9/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-heihua-awakening",
+      "version": "1.0.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/web-Josson/dsh-heihua-awakening",
+        "commit": "ae4e766e53f90787ee839260cd66c1b2020607a9"
+      },
+      "manifestSha256": "a4a41a204adcfbfcac5df996cf1e2e19740248a7dcbc2b5db8fc63fc1a146ef0",
+      "manifestUrl": "https://github.com/web-Josson/dsh-heihua-awakening/blob/ae4e766e53f90787ee839260cd66c1b2020607a9/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/web-Josson/dsh-heihua-awakening",
+    "commit": "ae4e766e53f90787ee839260cd66c1b2020607a9",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "manual_install_review",
+  "finishedAt": "2026-12-11T07:48:05.640Z"
+}

@@ -1,0 +1,66 @@
+{
+  "full_name": "su2517108202-blip/xinyu-token-rate",
+  "originalPosition": 22,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 22,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-11T07:47:28.310Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "7d58b6c849127d276ca2e670fe8454cf88103ed09a78b1cd008e9cc2eff2667a",
+      "url": "https://github.com/su2517108202-blip/xinyu-token-rate/blob/c6b7cff520cec3abe206bf9a2fa08a0c3f6ab326/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-xinyu-token-rate",
+      "version": "1.2.1",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/su2517108202-blip/xinyu-token-rate",
+        "commit": "c6b7cff520cec3abe206bf9a2fa08a0c3f6ab326"
+      },
+      "manifestSha256": "6cea368eef6277a4ad37816c7473d517a47133163427a8a6e1bda8e79d170423",
+      "manifestUrl": "https://github.com/su2517108202-blip/xinyu-token-rate/blob/c6b7cff520cec3abe206bf9a2fa08a0c3f6ab326/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-xinyu-token-rate",
+        "versions": [
+          {
+            "version": "1.2.1",
+            "publishTimestamp": 1795376242,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/su2517108202-blip/xinyu-token-rate",
+              "commit": "c6b7cff520cec3abe206bf9a2fa08a0c3f6ab326"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/su2517108202-blip/xinyu-token-rate",
+    "commit": "c6b7cff520cec3abe206bf9a2fa08a0c3f6ab326",
+    "releaseTags": 2,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-11T07:47:29.797Z"
+}

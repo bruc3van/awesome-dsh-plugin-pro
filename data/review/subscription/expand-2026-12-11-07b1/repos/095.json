@@ -1,0 +1,50 @@
+{
+  "full_name": "ungurenko/dsh-opencode-go-usage",
+  "originalPosition": 95,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 95,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-11T07:47:49.438Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "2ef70ac505da1bc28b77ae797579333886d45fa9198aee0d8f34cb5486c03295",
+      "url": "https://github.com/ungurenko/dsh-opencode-go-usage/blob/faaf94c367c767e746cb7ee2eae4575a26109b43/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@local/dsh-opencode-go-usage",
+      "version": "1.0.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/ungurenko/dsh-opencode-go-usage",
+        "commit": "faaf94c367c767e746cb7ee2eae4575a26109b43"
+      },
+      "manifestSha256": "2100cac471d51ec3e7e4be998a3b810164c9e01cfc284e66dff12d28276528cf",
+      "manifestUrl": "https://github.com/ungurenko/dsh-opencode-go-usage/blob/faaf94c367c767e746cb7ee2eae4575a26109b43/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/ungurenko/dsh-opencode-go-usage",
+    "commit": "faaf94c367c767e746cb7ee2eae4575a26109b43",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-11T07:47:50.794Z"
+}

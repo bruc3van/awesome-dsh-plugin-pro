@@ -1,0 +1,77 @@
+{
+  "full_name": "wjf1/dsh-commandcode",
+  "originalPosition": 181,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 181,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-11T07:48:13.990Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "409cf5bce20d6a496d86124b2a72ddf8b29c6ab2579b010e1886333e0c8d3279",
+      "url": "https://github.com/wjf1/dsh-commandcode/blob/47c4690a82f11ad7d83da95462c1082140902f35/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.zh-CN.md",
+      "sha256": "116b52626776024f441dc1b33baf94c8a15da1396221205547bd3abda2233092",
+      "url": "https://github.com/wjf1/dsh-commandcode/blob/47c4690a82f11ad7d83da95462c1082140902f35/README.zh-CN.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@jianfengwang/dsh-commandcode",
+      "version": "1.1.3",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/wjf1/dsh-commandcode",
+        "commit": "47c4690a82f11ad7d83da95462c1082140902f35"
+      },
+      "manifestSha256": "8c670753d94c5ec67266fba24b8b824a8176baac04c3fce9de1ffd14f1def9b8",
+      "manifestUrl": "https://github.com/wjf1/dsh-commandcode/blob/47c4690a82f11ad7d83da95462c1082140902f35/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.1.0-rc.6 <0.2.0-0 >=0.1.2-alpha.1 || >=0.1.1-rc.1 <0.2.0-0 >=0.1.2-alpha.1 || >=0.1.2-alpha.1 <0.2.0-0 || >=0.2.1-rc.1 <0.3.0-0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "@jianfengwang/dsh-commandcode",
+        "versions": [
+          {
+            "version": "1.1.3",
+            "publishTimestamp": 1794747570,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/wjf1/dsh-commandcode",
+              "commit": "47c4690a82f11ad7d83da95462c1082140902f35"
+            },
+            "engines": {
+              "dsh": ">=0.1.0-rc.6 <0.2.0-0 >=0.1.2-alpha.1 || >=0.1.1-rc.1 <0.2.0-0 >=0.1.2-alpha.1 || >=0.1.2-alpha.1 <0.2.0-0 || >=0.2.1-rc.1 <0.3.0-0"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/wjf1/dsh-commandcode",
+    "commit": "47c4690a82f11ad7d83da95462c1082140902f35",
+    "releaseTags": 2,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-11T07:48:15.630Z"
+}

@@ -1,0 +1,40 @@
+{
+  "full_name": "vicfei/dsh-hummingbot",
+  "originalPosition": 117,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 117,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-11T07:47:55.800Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "fde8a37d3cb72d263d53a3464377e811d0017991a1b09f8ea15fd79cb09a8e42",
+      "url": "https://github.com/vicfei/dsh-hummingbot/blob/2c6d5e583358a3b874a2abbb60d203610c9ec162/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/vicfei/dsh-hummingbot",
+    "commit": "2c6d5e583358a3b874a2abbb60d203610c9ec162",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "rootManifest": {
+    "name": null,
+    "version": null,
+    "dsh": null,
+    "engines": null
+  },
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-11T07:47:57.163Z"
+}

@@ -1,0 +1,66 @@
+{
+  "full_name": "wobuxcm/dsh-win-tools",
+  "originalPosition": 187,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 187,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-11T07:48:15.630Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "5f3d12a2b026a5f55914f250e808815d62a10f1be4e7503364e8f39ddcb7ead4",
+      "url": "https://github.com/wobuxcm/dsh-win-tools/blob/0dd585009c937388d7f3a98332da4f333774ae48/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@wobuxcm/dsh-win-tools",
+      "version": "0.3.3",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/wobuxcm/dsh-win-tools",
+        "commit": "0dd585009c937388d7f3a98332da4f333774ae48"
+      },
+      "manifestSha256": "56c0ba70c7702b00085b2f55773699633c542dccab4ef6b697fd8af9064cb6a4",
+      "manifestUrl": "https://github.com/wobuxcm/dsh-win-tools/blob/0dd585009c937388d7f3a98332da4f333774ae48/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "@wobuxcm/dsh-win-tools",
+        "versions": [
+          {
+            "version": "0.3.3",
+            "publishTimestamp": 1796552479,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/wobuxcm/dsh-win-tools",
+              "commit": "0dd585009c937388d7f3a98332da4f333774ae48"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/wobuxcm/dsh-win-tools",
+    "commit": "0dd585009c937388d7f3a98332da4f333774ae48",
+    "releaseTags": 6,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-11T07:48:17.111Z"
+}

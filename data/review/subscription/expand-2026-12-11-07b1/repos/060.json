@@ -1,0 +1,101 @@
+{
+  "full_name": "tanweiping1012-source/PhotoFilterAgent",
+  "originalPosition": 60,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 60,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-11T07:47:39.534Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "191424d2d9b3395e60966b3bd993170b3a98f3862278fdfe39ee779c8656a346",
+      "url": "https://github.com/tanweiping1012-source/PhotoFilterAgent/blob/d823e35b34c32ecb8ec3eb84c71b457284d98d88/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "dsh-v4/README.md",
+      "sha256": "4f5691a63adf39ad247fb7c3ce4b3919ef96835a53912093ba37b6a8619cdfa9",
+      "url": "https://github.com/tanweiping1012-source/PhotoFilterAgent/blob/d823e35b34c32ecb8ec3eb84c71b457284d98d88/dsh-v4/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "release/README.md",
+      "sha256": "fb55d624318035458d5846785cbf41dbb7329e955d137b6d3efb38503db5aba7",
+      "url": "https://github.com/tanweiping1012-source/PhotoFilterAgent/blob/d823e35b34c32ecb8ec3eb84c71b457284d98d88/release/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    },
+    {
+      "path": "docs/versions/README.md",
+      "sha256": "3656bcdcc873a944f7f478ce8381726557084b1bd12d3dcff55b2949a0e8b592",
+      "url": "https://github.com/tanweiping1012-source/PhotoFilterAgent/blob/d823e35b34c32ecb8ec3eb84c71b457284d98d88/docs/versions/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "ranker/README.md",
+      "sha256": "a20fdf037c67a9a2c1eb8be380540174ed944aa11beee051383fcea019dd8c85",
+      "url": "https://github.com/tanweiping1012-source/PhotoFilterAgent/blob/d823e35b34c32ecb8ec3eb84c71b457284d98d88/ranker/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@photo-filter-agent/dsh-photo-filter-v4",
+      "version": "0.4.0-rc.1",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/tanweiping1012-source/PhotoFilterAgent",
+        "commit": "d823e35b34c32ecb8ec3eb84c71b457284d98d88"
+      },
+      "manifestSha256": "816a5528077853826ac39a867d614c18a6a9bda2e433d7d73f7e856b96e1ecc7",
+      "manifestUrl": "https://github.com/tanweiping1012-source/PhotoFilterAgent/blob/d823e35b34c32ecb8ec3eb84c71b457284d98d88/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": "0.2.0-rc.2",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": false,
+      "plugin": {
+        "name": "@photo-filter-agent/dsh-photo-filter-v4",
+        "versions": [
+          {
+            "version": "0.4.0-rc.1",
+            "publishTimestamp": 1791531594,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/tanweiping1012-source/PhotoFilterAgent",
+              "commit": "d823e35b34c32ecb8ec3eb84c71b457284d98d88"
+            },
+            "engines": {
+              "dsh": "0.2.0-rc.2"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/tanweiping1012-source/PhotoFilterAgent",
+    "commit": "d823e35b34c32ecb8ec3eb84c71b457284d98d88",
+    "releaseTags": 11,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-11T07:47:42.414Z"
+}

@@ -1,0 +1,84 @@
+{
+  "full_name": "whyissodifficult/dsh-agent-swarm-console",
+  "originalPosition": 165,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 165,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-11T07:48:09.735Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "10ea4bcf2df5029e9e43af006140313c2afbf60151459a9382b5350e93a55ac2",
+      "url": "https://github.com/whyissodifficult/dsh-agent-swarm-console/blob/ae88e72dd6dc81e5598e3bcced9fc85076092e14/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "plugin/README.md",
+      "sha256": "15a7a1482e2924f980f53681af8436cca70017e7312cb1d214b966189a7d07da",
+      "url": "https://github.com/whyissodifficult/dsh-agent-swarm-console/blob/ae88e72dd6dc81e5598e3bcced9fc85076092e14/plugin/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "wiring/README.md",
+      "sha256": "4862a73fe820662ddd9f7e5c8e9807af68f75e310926dbe829452aabb6529ebb",
+      "url": "https://github.com/whyissodifficult/dsh-agent-swarm-console/blob/ae88e72dd6dc81e5598e3bcced9fc85076092e14/wiring/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-swarm-console",
+      "version": "0.9.0",
+      "path": "plugin",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/whyissodifficult/dsh-agent-swarm-console",
+        "commit": "ae88e72dd6dc81e5598e3bcced9fc85076092e14",
+        "path": "plugin"
+      },
+      "manifestSha256": "304df8b8cc3e10ba1b8e996999be8638c8c6cee51a7b9d913b88acd47c7e9461",
+      "manifestUrl": "https://github.com/whyissodifficult/dsh-agent-swarm-console/blob/ae88e72dd6dc81e5598e3bcced9fc85076092e14/plugin/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-swarm-console",
+        "versions": [
+          {
+            "version": "0.9.0",
+            "publishTimestamp": 1795873254,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/whyissodifficult/dsh-agent-swarm-console",
+              "commit": "ae88e72dd6dc81e5598e3bcced9fc85076092e14",
+              "path": "plugin"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/whyissodifficult/dsh-agent-swarm-console",
+    "commit": "ae88e72dd6dc81e5598e3bcced9fc85076092e14",
+    "releaseTags": 4,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-11T07:48:12.312Z"
+}

@@ -1,0 +1,77 @@
+{
+  "full_name": "viztor/dsh-tinyfish",
+  "originalPosition": 123,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 123,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-11T07:47:57.234Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "82a631641aebf3cc564268a70a977216355436d12b7eef878ee3775a1d498d29",
+      "url": "https://github.com/viztor/dsh-tinyfish/blob/386d18f488c27a738afd9227ed51751170fc436f/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.zh.md",
+      "sha256": "5b828c8e0555da89cde019f2417f9d7f8934f74fb96861dbc654b967dd4a10cb",
+      "url": "https://github.com/viztor/dsh-tinyfish/blob/386d18f488c27a738afd9227ed51751170fc436f/README.zh.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-tinyfish",
+      "version": "0.13.1",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/viztor/dsh-tinyfish",
+        "commit": "386d18f488c27a738afd9227ed51751170fc436f"
+      },
+      "manifestSha256": "16e513ee7d25969c91c9dc397f3f71be46aaf7e24b86feba710004381bb470e8",
+      "manifestUrl": "https://github.com/viztor/dsh-tinyfish/blob/386d18f488c27a738afd9227ed51751170fc436f/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": "^0.2.0-rc.1 || >=0.2.1-0 <0.3.0 || >=0.2.2-0 <0.3.0 || >=0.2.3-0 <0.2.4-0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-tinyfish",
+        "versions": [
+          {
+            "version": "0.13.1",
+            "publishTimestamp": 1796632710,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/viztor/dsh-tinyfish",
+              "commit": "386d18f488c27a738afd9227ed51751170fc436f"
+            },
+            "engines": {
+              "dsh": "^0.2.0-rc.1 || >=0.2.1-0 <0.3.0 || >=0.2.2-0 <0.3.0 || >=0.2.3-0 <0.2.4-0"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/viztor/dsh-tinyfish",
+    "commit": "386d18f488c27a738afd9227ed51751170fc436f",
+    "releaseTags": 20,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-11T07:47:58.997Z"
+}

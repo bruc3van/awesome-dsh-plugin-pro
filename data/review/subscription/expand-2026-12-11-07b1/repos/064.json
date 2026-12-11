@@ -1,0 +1,154 @@
+{
+  "full_name": "tazhiyunchuan/dsh-archived-cleaner",
+  "originalPosition": 64,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 64,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-11T07:47:41.385Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "299b9cf8c35d88fb10df381c4986a89ee9e684a3275c379bf843b211025ea9c0",
+      "url": "https://github.com/tazhiyunchuan/dsh-archived-cleaner/blob/98b455208d0bf710d958ce560d480c1ac790da3e/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "dsh-archived-cleaner",
+          "command": "dsh plugin --profile <profile> add dsh-archived-cleaner",
+          "profile": "default"
+        },
+        {
+          "install": "https://github.com/tazhiyunchuan/dsh-archived-cleaner",
+          "command": "dsh plugin --profile <profile> add github:tazhiyunchuan/dsh-archived-cleaner",
+          "profile": "default"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-archived-cleaner",
+      "version": "1.0.1",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/tazhiyunchuan/dsh-archived-cleaner",
+        "commit": "98b455208d0bf710d958ce560d480c1ac790da3e"
+      },
+      "manifestSha256": "629aaf43e1eee1b99bb5742adeef8f3311f981fedf043d8045aa89fdf262aacc",
+      "manifestUrl": "https://github.com/tazhiyunchuan/dsh-archived-cleaner/blob/98b455208d0bf710d958ce560d480c1ac790da3e/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-archived-cleaner",
+        "versions": [
+          {
+            "version": "1.0.1",
+            "publishTimestamp": 1796836531,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/tazhiyunchuan/dsh-archived-cleaner",
+              "commit": "98b455208d0bf710d958ce560d480c1ac790da3e"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "target": "dsh-archived-cleaner",
+      "origin": "npm",
+      "name": "dsh-archived-cleaner",
+      "status": "eligible_metadata",
+      "plugin": {
+        "name": "dsh-archived-cleaner",
+        "title": {
+          "en": "Session Cleaner",
+          "zh": "会话清理"
+        },
+        "description": {
+          "en": "Adds a red Delete row to every sidebar session menu and a red Delete archived button at the sidebar foot that permanently removes archived session logs.",
+          "zh": "在侧边栏会话菜单添加红色“删除”项，并在侧边栏左下角添加红色“删除归档”按钮，用于永久删除已归档会话的日志。"
+        },
+        "homepage": "https://github.com/tazhiyunchuan/dsh-archived-cleaner",
+        "repository": {
+          "url": "https://github.com/tazhiyunchuan/dsh-archived-cleaner"
+        },
+        "metadata": {
+          "keywords": [
+            "deepseek-harness",
+            "dsh",
+            "dsh-plugin",
+            "sidebar",
+            "session",
+            "archive",
+            "delete",
+            "purge"
+          ]
+        },
+        "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJTZXNzaW9uIGNsZWFuZXIiPjxyZWN0IHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgcng9IjE2IiBmaWxsPSIjRTU0ODREIi8+PGcgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjRkZGRkZGIiBzdHJva2Utd2lkdGg9IjMiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI+PHBhdGggZD0iTTE3IDIzaDMwIi8+PHBhdGggZD0iTTI2LjUgMjN2LTMuNGMwLS45LjctMS42IDEuNi0xLjZoNy44Yy45IDAgMS42LjcgMS42IDEuNlYyMyIvPjxwYXRoIGQ9Ik0yMiAyM2wyLjYgMjUuMWMuMSAxLjYgMS40IDIuOSAzIDIuOWg4LjhjMS42IDAgMi45LTEuMyAzLTIuOUw0MiAyMyIvPjxwYXRoIGQ9Ik0yOC44IDMxLjV2MTEiLz48cGF0aCBkPSJNMzIgMzEuNXYxMSIvPjxwYXRoIGQ9Ik0zNS4yIDMxLjV2MTEiLz48L2c+PC9zdmc+",
+        "versions": [
+          {
+            "version": "1.0.1",
+            "publishTimestamp": 1796836677,
+            "source": {
+              "type": "npm"
+            }
+          }
+        ]
+      },
+      "registrySha256": "b2461e63dbb7b0e8e0fa39ecacd133db18a8d222d7d90508d25958f355670203",
+      "evidence": [
+        {
+          "name": "dsh-archived-cleaner",
+          "version": "1.0.1",
+          "tarball": "https://registry.npmjs.org/dsh-archived-cleaner/-/dsh-archived-cleaner-1.0.1.tgz",
+          "integrity": "sha512-CJceAVQEqdl0yvAMEOczxWk2GNFUjH3LXErYZI6Ag7aEE9aenPY0Sh72l2gRmACjSVoO/+yyDHvwDSBEqdi6QQ=="
+        }
+      ],
+      "diagnostics": [
+        {
+          "name": "dsh-archived-cleaner",
+          "code": "icon_optimized",
+          "status": "info",
+          "reason": "内嵌 SVG 图标精简或转为不超过 72px 的 WebP",
+          "inputSha256": "b142c420a4330f1b1c903132f4e4152ec0fd6bfe79ed0ad18563be42315bc22f",
+          "outputSha256": "45a597f6cedffa3d410d5ddd864f3e3461defaf237de9d175cd1fd01350b792b",
+          "inputBytes": 542,
+          "outputBytes": 501
+        }
+      ],
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "dsh-archived-cleaner",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    },
+    {
+      "code": "documented_target_not_mapped",
+      "target": "https://github.com/tazhiyunchuan/dsh-archived-cleaner",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/tazhiyunchuan/dsh-archived-cleaner",
+    "commit": "98b455208d0bf710d958ce560d480c1ac790da3e",
+    "releaseTags": 2,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-11T07:47:42.886Z"
+}

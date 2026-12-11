@@ -1,0 +1,50 @@
+{
+  "full_name": "swiftdo/dsh-hotspot",
+  "originalPosition": 46,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 46,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-11T07:47:35.585Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "a2a4a2d7cb0961e176f3e9d6d4d7196368869a92698e4a074b549a3b582670b9",
+      "url": "https://github.com/swiftdo/dsh-hotspot/blob/219f11c6ed97a167ffb69bbe6da4e84c9229c4f5/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-hotspot",
+      "version": "0.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/swiftdo/dsh-hotspot",
+        "commit": "219f11c6ed97a167ffb69bbe6da4e84c9229c4f5"
+      },
+      "manifestSha256": "61cb146acd89727a1640fb5b1626b7d3e9ab71febbd5ab1e8d083316fa675387",
+      "manifestUrl": "https://github.com/swiftdo/dsh-hotspot/blob/219f11c6ed97a167ffb69bbe6da4e84c9229c4f5/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/swiftdo/dsh-hotspot",
+    "commit": "219f11c6ed97a167ffb69bbe6da4e84c9229c4f5",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "manual_install_review",
+  "finishedAt": "2026-12-11T07:47:37.076Z"
+}

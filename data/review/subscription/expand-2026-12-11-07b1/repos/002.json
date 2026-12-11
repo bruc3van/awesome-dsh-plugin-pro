@@ -1,0 +1,40 @@
+{
+  "full_name": "Piccolo123/url-manager",
+  "originalPosition": 2,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 2,
+  "batch": 1,
+  "stargazers_count": 3,
+  "startedAt": "2026-12-11T07:47:23.313Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "fa479f9d140d1f10d6457ae739e61132003cc9f6f47d6384aa286dc49ab09049",
+      "url": "https://github.com/Piccolo123/url-manager/blob/f06bade11d28b5e3261961e587fd7d76092091c1/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Piccolo123/url-manager",
+    "commit": "f06bade11d28b5e3261961e587fd7d76092091c1",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "rootManifest": {
+    "name": null,
+    "version": null,
+    "dsh": null,
+    "engines": null
+  },
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-11T07:47:24.832Z"
+}

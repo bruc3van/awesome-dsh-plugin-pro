@@ -1,0 +1,147 @@
+{
+  "full_name": "unifilitence/dsh-light-guard",
+  "originalPosition": 96,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 96,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-11T07:47:49.874Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "cb0d0aaf75d03e35d63a76590162ba3f6698d625172f7e935a7b1ad46172a4a4",
+      "url": "https://github.com/unifilitence/dsh-light-guard/blob/793121656c1b9c913441909369df39e6d101f0f2/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "dsh-light-guard",
+          "command": "dsh plugin --profile desktop add dsh-light-guard",
+          "profile": "desktop"
+        },
+        {
+          "install": "https://github.com/unifilitence/dsh-light-guard",
+          "command": "dsh plugin --profile desktop add github:unifilitence/dsh-light-guard",
+          "profile": "desktop"
+        },
+        {
+          "install": "dsh-light-guard",
+          "command": "dsh plugin --profile web add dsh-light-guard",
+          "profile": "web"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-light-guard",
+      "version": "0.7.9",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/unifilitence/dsh-light-guard",
+        "commit": "793121656c1b9c913441909369df39e6d101f0f2"
+      },
+      "manifestSha256": "636b3bad61dd9660a609e4c2e0bacaaeaa1284eda7aa94c1f661c8d5f0dc2d36",
+      "manifestUrl": "https://github.com/unifilitence/dsh-light-guard/blob/793121656c1b9c913441909369df39e6d101f0f2/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.0-rc.1 <0.3.0-0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-light-guard",
+        "versions": [
+          {
+            "version": "0.7.9",
+            "publishTimestamp": 1796750266,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/unifilitence/dsh-light-guard",
+              "commit": "793121656c1b9c913441909369df39e6d101f0f2"
+            },
+            "engines": {
+              "dsh": ">=0.2.0-rc.1 <0.3.0-0"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "target": "dsh-light-guard",
+      "origin": "npm",
+      "name": "dsh-light-guard",
+      "status": "eligible_metadata",
+      "plugin": {
+        "name": "dsh-light-guard",
+        "title": "dsh-light-guard",
+        "description": "Zero-polling performance guard, on-demand storage doctor, reversible session cold-archiver, and configurable transcript slimming for DeepSeek Harness (DSH).",
+        "author": "unifilitence",
+        "homepage": "https://github.com/unifilitence/dsh-light-guard#readme",
+        "repository": {
+          "url": "https://github.com/unifilitence/dsh-light-guard"
+        },
+        "metadata": {
+          "keywords": [
+            "dsh",
+            "dsh-plugin",
+            "deepseek-harness",
+            "performance",
+            "archive",
+            "lag",
+            "doctor"
+          ]
+        },
+        "versions": [
+          {
+            "version": "0.7.9",
+            "publishTimestamp": 1796750352,
+            "source": {
+              "type": "npm"
+            },
+            "engines": {
+              "dsh": ">=0.2.0-rc.1 <0.3.0-0"
+            }
+          }
+        ]
+      },
+      "registrySha256": "458f39b93ad08394be5404b761f0135b3be1d779fad214c34da41269eeafdac2",
+      "evidence": [
+        {
+          "name": "dsh-light-guard",
+          "version": "0.7.9",
+          "tarball": "https://registry.npmjs.org/dsh-light-guard/-/dsh-light-guard-0.7.9.tgz",
+          "integrity": "sha512-v2r3brTQlZMdHBVnHKQgIvFOkaJA3f792Dc5oI3+vdvIsMxH/919vKn8aC9m9ZlrwwatO172r70mSLg2K2T2kg=="
+        }
+      ],
+      "diagnostics": [],
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "dsh-light-guard",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    },
+    {
+      "code": "documented_target_not_mapped",
+      "target": "https://github.com/unifilitence/dsh-light-guard",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/unifilitence/dsh-light-guard",
+    "commit": "793121656c1b9c913441909369df39e6d101f0f2",
+    "releaseTags": 23,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-11T07:47:51.608Z"
+}

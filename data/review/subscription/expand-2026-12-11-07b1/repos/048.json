@@ -1,0 +1,58 @@
+{
+  "full_name": "sxie19300-create/dsh-model-quality-guard",
+  "originalPosition": 48,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 48,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-11T07:47:36.346Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "3559664bfa7762a9dde2945fe64c3ca94e36027a688018ba498907d6c9094eba",
+      "url": "https://github.com/sxie19300-create/dsh-model-quality-guard/blob/af31e63d4e6e7d74d49f6295e7da30a3cfb115df/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.zh.md",
+      "sha256": "9c9735b1c8c9268ff3eecf594a69d999dc21a5a3317c5e7d664b7c299d71c178",
+      "url": "https://github.com/sxie19300-create/dsh-model-quality-guard/blob/af31e63d4e6e7d74d49f6295e7da30a3cfb115df/README.zh.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-model-quality-guard",
+      "version": "0.3.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/sxie19300-create/dsh-model-quality-guard",
+        "commit": "af31e63d4e6e7d74d49f6295e7da30a3cfb115df"
+      },
+      "manifestSha256": "f7257471b4fe9859d0896183adbfbffa0c1819f16da7773207c261a7a228aa74",
+      "manifestUrl": "https://github.com/sxie19300-create/dsh-model-quality-guard/blob/af31e63d4e6e7d74d49f6295e7da30a3cfb115df/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/sxie19300-create/dsh-model-quality-guard",
+    "commit": "af31e63d4e6e7d74d49f6295e7da30a3cfb115df",
+    "releaseTags": 2,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-11T07:47:38.029Z"
+}

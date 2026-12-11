@@ -1,0 +1,71 @@
+{
+  "full_name": "vicyangworld/dsh-music",
+  "originalPosition": 121,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 121,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-11T07:47:56.458Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "435c39847bc130382d588ecdff4f8855c9c8f10e1684a2dff42729cc78528411",
+      "url": "https://github.com/vicyangworld/dsh-music/blob/58158b85a85677c851eeb941b14194068435b220/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@vicyangorg/dsh-music",
+      "version": "0.8.28",
+      "path": "bundle",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/vicyangworld/dsh-music",
+        "commit": "58158b85a85677c851eeb941b14194068435b220",
+        "path": "bundle"
+      },
+      "manifestSha256": "d7a3213c4c98af0585eeec235ed3d187b0573161b662a41f1e88aa097b9bdfc3",
+      "manifestUrl": "https://github.com/vicyangworld/dsh-music/blob/58158b85a85677c851eeb941b14194068435b220/bundle/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.2-rc.2",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "@vicyangorg/dsh-music",
+        "versions": [
+          {
+            "version": "0.8.28",
+            "publishTimestamp": 1796799374,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/vicyangworld/dsh-music",
+              "commit": "58158b85a85677c851eeb941b14194068435b220",
+              "path": "bundle"
+            },
+            "engines": {
+              "dsh": ">=0.2.2-rc.2"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/vicyangworld/dsh-music",
+    "commit": "58158b85a85677c851eeb941b14194068435b220",
+    "releaseTags": 30,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-11T07:47:58.004Z"
+}

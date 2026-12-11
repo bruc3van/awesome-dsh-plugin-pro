@@ -1,0 +1,314 @@
+{
+  "full_name": "Lornatang/dsh-plugin",
+  "originalPosition": 6,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 6,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-11T07:47:23.331Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "01a7eed5ec0ded17a76417f26bd181c9710189e71c9cbcd30fa0d85c3505a839",
+      "url": "https://github.com/Lornatang/dsh-plugin/blob/ccdad17d18addf8684d237cceb5214b56b97eeec/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@lornatang/dsh-frontgate",
+      "version": "0.1.19",
+      "path": "packages/access/dsh-frontgate",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Lornatang/dsh-plugin",
+        "commit": "ccdad17d18addf8684d237cceb5214b56b97eeec",
+        "path": "packages/access/dsh-frontgate"
+      },
+      "manifestSha256": "82d82d20badd13b606742dc11179a651023e4009df56b9adc34248ea7b2c49b2",
+      "manifestUrl": "https://github.com/Lornatang/dsh-plugin/blob/ccdad17d18addf8684d237cceb5214b56b97eeec/packages/access/dsh-frontgate/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.3-alpha.2",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": false,
+      "plugin": {
+        "name": "@lornatang/dsh-frontgate",
+        "versions": [
+          {
+            "version": "0.1.19",
+            "publishTimestamp": 1796718445,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Lornatang/dsh-plugin",
+              "commit": "ccdad17d18addf8684d237cceb5214b56b97eeec",
+              "path": "packages/access/dsh-frontgate"
+            },
+            "engines": {
+              "dsh": ">=0.2.3-alpha.2"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "@lornatang/dsh-atlassian",
+      "version": "0.1.21",
+      "path": "packages/integrations/dsh-atlassian",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Lornatang/dsh-plugin",
+        "commit": "ccdad17d18addf8684d237cceb5214b56b97eeec",
+        "path": "packages/integrations/dsh-atlassian"
+      },
+      "manifestSha256": "e580854c14265f9b27342c51f6ec8e2fa7be6a194ebfa8392e0e1a984201c6f3",
+      "manifestUrl": "https://github.com/Lornatang/dsh-plugin/blob/ccdad17d18addf8684d237cceb5214b56b97eeec/packages/integrations/dsh-atlassian/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.3-alpha.2",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": false,
+      "plugin": {
+        "name": "@lornatang/dsh-atlassian",
+        "versions": [
+          {
+            "version": "0.1.21",
+            "publishTimestamp": 1796718445,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Lornatang/dsh-plugin",
+              "commit": "ccdad17d18addf8684d237cceb5214b56b97eeec",
+              "path": "packages/integrations/dsh-atlassian"
+            },
+            "engines": {
+              "dsh": ">=0.2.3-alpha.2"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "@lornatang/dsh-github",
+      "version": "0.1.15",
+      "path": "packages/integrations/dsh-github",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Lornatang/dsh-plugin",
+        "commit": "ccdad17d18addf8684d237cceb5214b56b97eeec",
+        "path": "packages/integrations/dsh-github"
+      },
+      "manifestSha256": "b891e29698b7d441b3be66f1dc0a08cd8aadd45b62c6159c223826b4e38eb63f",
+      "manifestUrl": "https://github.com/Lornatang/dsh-plugin/blob/ccdad17d18addf8684d237cceb5214b56b97eeec/packages/integrations/dsh-github/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.3-alpha.2",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": false,
+      "plugin": {
+        "name": "@lornatang/dsh-github",
+        "versions": [
+          {
+            "version": "0.1.15",
+            "publishTimestamp": 1796718445,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Lornatang/dsh-plugin",
+              "commit": "ccdad17d18addf8684d237cceb5214b56b97eeec",
+              "path": "packages/integrations/dsh-github"
+            },
+            "engines": {
+              "dsh": ">=0.2.3-alpha.2"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "@lornatang/dsh-notion",
+      "version": "0.1.16",
+      "path": "packages/integrations/dsh-notion",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Lornatang/dsh-plugin",
+        "commit": "ccdad17d18addf8684d237cceb5214b56b97eeec",
+        "path": "packages/integrations/dsh-notion"
+      },
+      "manifestSha256": "3b1f94adfb431c634ff6ebb5100432fe862f314f710559a18055ae839bcc9d1a",
+      "manifestUrl": "https://github.com/Lornatang/dsh-plugin/blob/ccdad17d18addf8684d237cceb5214b56b97eeec/packages/integrations/dsh-notion/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.3-alpha.2",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": false,
+      "plugin": {
+        "name": "@lornatang/dsh-notion",
+        "versions": [
+          {
+            "version": "0.1.16",
+            "publishTimestamp": 1796718445,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Lornatang/dsh-plugin",
+              "commit": "ccdad17d18addf8684d237cceb5214b56b97eeec",
+              "path": "packages/integrations/dsh-notion"
+            },
+            "engines": {
+              "dsh": ">=0.2.3-alpha.2"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "@lornatang/dsh-codex-security",
+      "version": "0.1.19",
+      "path": "packages/security/dsh-codex-security",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Lornatang/dsh-plugin",
+        "commit": "ccdad17d18addf8684d237cceb5214b56b97eeec",
+        "path": "packages/security/dsh-codex-security"
+      },
+      "manifestSha256": "5e18d69b220f0b62d189e70744bff832eae160cb634bd748c9bb4287317cc359",
+      "manifestUrl": "https://github.com/Lornatang/dsh-plugin/blob/ccdad17d18addf8684d237cceb5214b56b97eeec/packages/security/dsh-codex-security/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "@lornatang/dsh-codex-security",
+        "versions": [
+          {
+            "version": "0.1.19",
+            "publishTimestamp": 1796718445,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Lornatang/dsh-plugin",
+              "commit": "ccdad17d18addf8684d237cceb5214b56b97eeec",
+              "path": "packages/security/dsh-codex-security"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "@lornatang/dsh-security-audit",
+      "version": "0.1.12",
+      "path": "packages/security/dsh-security-audit",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Lornatang/dsh-plugin",
+        "commit": "ccdad17d18addf8684d237cceb5214b56b97eeec",
+        "path": "packages/security/dsh-security-audit"
+      },
+      "manifestSha256": "183f48f1b2c8246561f8bf4badd911f6dbde08968277042e72cc7f4a21b16187",
+      "manifestUrl": "https://github.com/Lornatang/dsh-plugin/blob/ccdad17d18addf8684d237cceb5214b56b97eeec/packages/security/dsh-security-audit/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "@lornatang/dsh-security-audit",
+        "versions": [
+          {
+            "version": "0.1.12",
+            "publishTimestamp": 1796718445,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Lornatang/dsh-plugin",
+              "commit": "ccdad17d18addf8684d237cceb5214b56b97eeec",
+              "path": "packages/security/dsh-security-audit"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "@lornatang/dsh-caveman",
+      "version": "0.1.16",
+      "path": "packages/workflow/dsh-caveman",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Lornatang/dsh-plugin",
+        "commit": "ccdad17d18addf8684d237cceb5214b56b97eeec",
+        "path": "packages/workflow/dsh-caveman"
+      },
+      "manifestSha256": "36cfcb83a65727513b00684c933d693c4ab54b508f65cfbf714929b610a6a96f",
+      "manifestUrl": "https://github.com/Lornatang/dsh-plugin/blob/ccdad17d18addf8684d237cceb5214b56b97eeec/packages/workflow/dsh-caveman/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "@lornatang/dsh-caveman",
+        "versions": [
+          {
+            "version": "0.1.16",
+            "publishTimestamp": 1796718445,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Lornatang/dsh-plugin",
+              "commit": "ccdad17d18addf8684d237cceb5214b56b97eeec",
+              "path": "packages/workflow/dsh-caveman"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "@lornatang/dsh-superpowers",
+      "version": "0.1.1",
+      "path": "packages/workflow/dsh-superpowers",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Lornatang/dsh-plugin",
+        "commit": "ccdad17d18addf8684d237cceb5214b56b97eeec",
+        "path": "packages/workflow/dsh-superpowers"
+      },
+      "manifestSha256": "a1d09dcb290e1e69f7f5ce67e632919c0a460a0361f30e224cad0fbd3886c571",
+      "manifestUrl": "https://github.com/Lornatang/dsh-plugin/blob/ccdad17d18addf8684d237cceb5214b56b97eeec/packages/workflow/dsh-superpowers/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.3-alpha.2 <0.3.0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": false,
+      "plugin": {
+        "name": "@lornatang/dsh-superpowers",
+        "versions": [
+          {
+            "version": "0.1.1",
+            "publishTimestamp": 1796718445,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Lornatang/dsh-plugin",
+              "commit": "ccdad17d18addf8684d237cceb5214b56b97eeec",
+              "path": "packages/workflow/dsh-superpowers"
+            },
+            "engines": {
+              "dsh": ">=0.2.3-alpha.2 <0.3.0"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Lornatang/dsh-plugin",
+    "commit": "ccdad17d18addf8684d237cceb5214b56b97eeec",
+    "releaseTags": 33,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-11T07:47:27.823Z"
+}

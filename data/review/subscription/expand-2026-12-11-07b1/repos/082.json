@@ -1,0 +1,74 @@
+{
+  "full_name": "tortoise014/dsh-tasks-panel",
+  "originalPosition": 82,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 82,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-11T07:47:45.903Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "3c35adc491f9b798686d48d29b6d2bb0b765e9466d39eb3be8ed5776f9540221",
+      "url": "https://github.com/tortoise014/dsh-tasks-panel/blob/32bac45ccbed574e445c69f06daa5f09ff0e13ee/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.zh-CN.md",
+      "sha256": "4a8aef476fef89de95d73fff5802dcb36d446599a9599ed7fe0b4dd462225f15",
+      "url": "https://github.com/tortoise014/dsh-tasks-panel/blob/32bac45ccbed574e445c69f06daa5f09ff0e13ee/README.zh-CN.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-tasks-panel",
+      "version": "0.5.4",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/tortoise014/dsh-tasks-panel",
+        "commit": "32bac45ccbed574e445c69f06daa5f09ff0e13ee"
+      },
+      "manifestSha256": "746b05546e780cddad4101b9312d16814fb34f51fad259ce6b5a324c89ef2b81",
+      "manifestUrl": "https://github.com/tortoise014/dsh-tasks-panel/blob/32bac45ccbed574e445c69f06daa5f09ff0e13ee/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-tasks-panel",
+        "versions": [
+          {
+            "version": "0.5.4",
+            "publishTimestamp": 1793956411,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/tortoise014/dsh-tasks-panel",
+              "commit": "32bac45ccbed574e445c69f06daa5f09ff0e13ee"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/tortoise014/dsh-tasks-panel",
+    "commit": "32bac45ccbed574e445c69f06daa5f09ff0e13ee",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-11T07:47:47.408Z"
+}

@@ -1,0 +1,69 @@
+{
+  "full_name": "sunzphy/dsh-sidebar-status",
+  "originalPosition": 36,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 36,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-11T07:47:32.627Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "6bcd8ee6d0f50a88050714ddde2bd254632baa7896bc1ff92ae87dfae385ba9c",
+      "url": "https://github.com/sunzphy/dsh-sidebar-status/blob/90d6da5030b89767fc3fb7cd990c29a4d0e6d3de/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-sidebar-status",
+      "version": "0.1.4",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/sunzphy/dsh-sidebar-status",
+        "commit": "90d6da5030b89767fc3fb7cd990c29a4d0e6d3de"
+      },
+      "manifestSha256": "48e75d59ca1ee058491efb62f72462644a13d166be2b4f28854afe518d3421ad",
+      "manifestUrl": "https://github.com/sunzphy/dsh-sidebar-status/blob/90d6da5030b89767fc3fb7cd990c29a4d0e6d3de/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.1.7-rc.2",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-sidebar-status",
+        "versions": [
+          {
+            "version": "0.1.4",
+            "publishTimestamp": 1792948367,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/sunzphy/dsh-sidebar-status",
+              "commit": "90d6da5030b89767fc3fb7cd990c29a4d0e6d3de"
+            },
+            "engines": {
+              "dsh": ">=0.1.7-rc.2"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/sunzphy/dsh-sidebar-status",
+    "commit": "90d6da5030b89767fc3fb7cd990c29a4d0e6d3de",
+    "releaseTags": 5,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-11T07:47:34.031Z"
+}

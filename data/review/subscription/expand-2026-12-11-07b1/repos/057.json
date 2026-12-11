@@ -1,0 +1,66 @@
+{
+  "full_name": "tang-coder-hub/dsh-prompt-hub",
+  "originalPosition": 57,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 57,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-11T07:47:38.689Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "33c90c782c1a7f7f9d977f253ce1919867e319c235ba87fb178589e07fbe250d",
+      "url": "https://github.com/tang-coder-hub/dsh-prompt-hub/blob/7ebe3a3c351468015c5843d28679c90cee7bd5e0/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-prompt-hub",
+      "version": "1.0.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/tang-coder-hub/dsh-prompt-hub",
+        "commit": "7ebe3a3c351468015c5843d28679c90cee7bd5e0"
+      },
+      "manifestSha256": "4761d43e4c6964082a95c53fdeee63a8deab9415d00d713a162eda3c8613de51",
+      "manifestUrl": "https://github.com/tang-coder-hub/dsh-prompt-hub/blob/7ebe3a3c351468015c5843d28679c90cee7bd5e0/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-prompt-hub",
+        "versions": [
+          {
+            "version": "1.0.0",
+            "publishTimestamp": 1790852450,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/tang-coder-hub/dsh-prompt-hub",
+              "commit": "7ebe3a3c351468015c5843d28679c90cee7bd5e0"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/tang-coder-hub/dsh-prompt-hub",
+    "commit": "7ebe3a3c351468015c5843d28679c90cee7bd5e0",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-11T07:47:40.064Z"
+}

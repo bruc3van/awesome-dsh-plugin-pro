@@ -1,0 +1,58 @@
+{
+  "full_name": "tenkrol/dsh_locale_ru",
+  "originalPosition": 65,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 65,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-11T07:47:41.443Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "47ff2d88f12951336f3b1062cc9d7137d2e9c2cb537a4fa8215bd9a9ac06cb47",
+      "url": "https://github.com/tenkrol/dsh_locale_ru/blob/1cead75cc668068a7589b4843dbfd519891514b4/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.ru.md",
+      "sha256": "cf372df3617e1c5e9e96401805b3f05b7f89752aed2aa796fdcaa56f4ca4db52",
+      "url": "https://github.com/tenkrol/dsh_locale_ru/blob/1cead75cc668068a7589b4843dbfd519891514b4/README.ru.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-locale-ru",
+      "version": "0.3.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/tenkrol/dsh_locale_ru",
+        "commit": "1cead75cc668068a7589b4843dbfd519891514b4"
+      },
+      "manifestSha256": "de0de5ba03be40a8c3faed96a8f4bbdbe12cd6e905462e6537bb44ee47706dfa",
+      "manifestUrl": "https://github.com/tenkrol/dsh_locale_ru/blob/1cead75cc668068a7589b4843dbfd519891514b4/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/tenkrol/dsh_locale_ru",
+    "commit": "1cead75cc668068a7589b4843dbfd519891514b4",
+    "releaseTags": 2,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-11T07:47:43.081Z"
+}

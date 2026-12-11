@@ -1,0 +1,42 @@
+{
+  "full_name": "v587d/dsh-icons-viewer",
+  "originalPosition": 103,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 103,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-11T07:47:51.669Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "2db62190cbb2cbee158cc9109530f04203b80fbe0945aca3e910cb9db49ab7a3",
+      "url": "https://github.com/v587d/dsh-icons-viewer/blob/9f115ed12698bbebbb9e70f0965001da2b0f5cb9/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/v587d/dsh-icons-viewer",
+    "commit": "9f115ed12698bbebbb9e70f0965001da2b0f5cb9",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "rootManifest": {
+    "name": "dsh-icons-viewer",
+    "version": "0.1.0",
+    "dsh": null,
+    "engines": {
+      "node": ">=22.6"
+    }
+  },
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-11T07:47:53.192Z"
+}

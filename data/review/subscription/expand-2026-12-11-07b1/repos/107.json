@@ -1,0 +1,66 @@
+{
+  "full_name": "vb2250158/dsh-openai-responses-web-search",
+  "originalPosition": 107,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 107,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-11T07:47:52.595Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "7d447a60a33eb6fd9e7454ed42b79143418c33b75f716aa79c6bb975ef8627a1",
+      "url": "https://github.com/vb2250158/dsh-openai-responses-web-search/blob/851de13017814451d9d7e9f7a48bcbd93ced50bd/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-openai-responses-web-search",
+      "version": "0.1.6",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/vb2250158/dsh-openai-responses-web-search",
+        "commit": "851de13017814451d9d7e9f7a48bcbd93ced50bd"
+      },
+      "manifestSha256": "f58ac4bbc68b10c7a8c642d0768caaba813ac80d91249bd11386d3ce4476e562",
+      "manifestUrl": "https://github.com/vb2250158/dsh-openai-responses-web-search/blob/851de13017814451d9d7e9f7a48bcbd93ced50bd/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-openai-responses-web-search",
+        "versions": [
+          {
+            "version": "0.1.6",
+            "publishTimestamp": 1793511840,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/vb2250158/dsh-openai-responses-web-search",
+              "commit": "851de13017814451d9d7e9f7a48bcbd93ced50bd"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/vb2250158/dsh-openai-responses-web-search",
+    "commit": "851de13017814451d9d7e9f7a48bcbd93ced50bd",
+    "releaseTags": 2,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-11T07:47:54.052Z"
+}

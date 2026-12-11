@@ -1,0 +1,50 @@
+{
+  "full_name": "wonderandyou/dsh-steer-priority",
+  "originalPosition": 188,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 188,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-11T07:48:15.722Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "6d5c2b12f119cff16eeac6a8b9dce007cc25715de55e24de0a31890e500ed54c",
+      "url": "https://github.com/wonderandyou/dsh-steer-priority/blob/93ae5ef8a375f73cdd2e21523fba8460d31b43d9/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-steer-priority",
+      "version": "0.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/wonderandyou/dsh-steer-priority",
+        "commit": "93ae5ef8a375f73cdd2e21523fba8460d31b43d9"
+      },
+      "manifestSha256": "f8d22b55ca98da1eb134d5cf645f8caffd01aec73e144207d89974c879a5910d",
+      "manifestUrl": "https://github.com/wonderandyou/dsh-steer-priority/blob/93ae5ef8a375f73cdd2e21523fba8460d31b43d9/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/wonderandyou/dsh-steer-priority",
+    "commit": "93ae5ef8a375f73cdd2e21523fba8460d31b43d9",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-11T07:48:17.048Z"
+}

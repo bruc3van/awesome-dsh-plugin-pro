@@ -1,0 +1,76 @@
+{
+  "full_name": "tony1duan/builder-hud",
+  "originalPosition": 81,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 81,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-11T07:47:45.215Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "21f0b6cb72945bada40ce62ab2c866f797c6b599bfbdbbba819edd8ce9a432ff",
+      "url": "https://github.com/tony1duan/builder-hud/blob/4ff7fff4f0d5b2ce28a99e9dd31200e09bb404a5/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "plugins/souls-hud/README.md",
+      "sha256": "718eb1c9cf9cca826495da953d1b0c24ce141475caaa724507769c0fb3c0e22f",
+      "url": "https://github.com/tony1duan/builder-hud/blob/4ff7fff4f0d5b2ce28a99e9dd31200e09bb404a5/plugins/souls-hud/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-plugin-builder-hud",
+      "version": "0.4.2",
+      "path": "plugins/builder-hud",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/tony1duan/builder-hud",
+        "commit": "4ff7fff4f0d5b2ce28a99e9dd31200e09bb404a5",
+        "path": "plugins/builder-hud"
+      },
+      "manifestSha256": "ded54cc0cfd3be7681ea0385c3dc7cc35bb279561f98d1e9396b1740331d5b4c",
+      "manifestUrl": "https://github.com/tony1duan/builder-hud/blob/4ff7fff4f0d5b2ce28a99e9dd31200e09bb404a5/plugins/builder-hud/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-plugin-builder-hud",
+        "versions": [
+          {
+            "version": "0.4.2",
+            "publishTimestamp": 1791431911,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/tony1duan/builder-hud",
+              "commit": "4ff7fff4f0d5b2ce28a99e9dd31200e09bb404a5",
+              "path": "plugins/builder-hud"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/tony1duan/builder-hud",
+    "commit": "4ff7fff4f0d5b2ce28a99e9dd31200e09bb404a5",
+    "releaseTags": 3,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-11T07:47:47.120Z"
+}

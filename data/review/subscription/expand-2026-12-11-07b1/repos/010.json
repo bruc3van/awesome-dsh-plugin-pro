@@ -1,0 +1,74 @@
+{
+  "full_name": "Woshidawenxi/PageBigBang-Skill",
+  "originalPosition": 10,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 10,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-11T07:47:26.084Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "0ecac26f15f5fa3cf6b3cd216c250adf150a826839be8e428e9e19d03b710449",
+      "url": "https://github.com/Woshidawenxi/PageBigBang-Skill/blob/63fec564c17c825815bd1eced7092b6fcc579309/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.zh-CN.md",
+      "sha256": "3118bc490545a8bdf83becb96230c8f2a1bfe684884a3f07cd967bd34e18a9ea",
+      "url": "https://github.com/Woshidawenxi/PageBigBang-Skill/blob/63fec564c17c825815bd1eced7092b6fcc579309/README.zh-CN.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-plugin-pagebigbang",
+      "version": "0.1.1",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Woshidawenxi/PageBigBang-Skill",
+        "commit": "63fec564c17c825815bd1eced7092b6fcc579309"
+      },
+      "manifestSha256": "971d89cd334d244adf27014a93f058de4c34d9160c5370ec0186f800e15b3d77",
+      "manifestUrl": "https://github.com/Woshidawenxi/PageBigBang-Skill/blob/63fec564c17c825815bd1eced7092b6fcc579309/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-plugin-pagebigbang",
+        "versions": [
+          {
+            "version": "0.1.1",
+            "publishTimestamp": 1796853339,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Woshidawenxi/PageBigBang-Skill",
+              "commit": "63fec564c17c825815bd1eced7092b6fcc579309"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Woshidawenxi/PageBigBang-Skill",
+    "commit": "63fec564c17c825815bd1eced7092b6fcc579309",
+    "releaseTags": 2,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-11T07:47:27.772Z"
+}

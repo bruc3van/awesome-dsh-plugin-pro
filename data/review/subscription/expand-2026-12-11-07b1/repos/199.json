@@ -1,0 +1,81 @@
+{
+  "full_name": "wuguanggan/dsh-session-move-delete",
+  "originalPosition": 199,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 199,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-11T07:48:18.506Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "d5f230aacd828e38005149565af36ac84bfb7cf2873d2645c14841dcc176d4f2",
+      "url": "https://github.com/wuguanggan/dsh-session-move-delete/blob/8e9fe0788dee64c20843ffab8e121a9d0cb0f5cb/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "https://github.com/wuguanggan/dsh-session-move-delete",
+          "command": "dsh plugin --profile <profile> add github:wuguanggan/dsh-session-move-delete",
+          "profile": "default"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-session-move-delete",
+      "version": "0.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/wuguanggan/dsh-session-move-delete",
+        "commit": "8e9fe0788dee64c20843ffab8e121a9d0cb0f5cb"
+      },
+      "manifestSha256": "73e6a73711efad693ff0cd18b7cc8cbbe539d114a6a6ff833284e6245324732f",
+      "manifestUrl": "https://github.com/wuguanggan/dsh-session-move-delete/blob/8e9fe0788dee64c20843ffab8e121a9d0cb0f5cb/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.1-rc.1 <0.3.0-0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-session-move-delete",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1795444269,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/wuguanggan/dsh-session-move-delete",
+              "commit": "8e9fe0788dee64c20843ffab8e121a9d0cb0f5cb"
+            },
+            "engines": {
+              "dsh": ">=0.2.1-rc.1 <0.3.0-0"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "https://github.com/wuguanggan/dsh-session-move-delete",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/wuguanggan/dsh-session-move-delete",
+    "commit": "8e9fe0788dee64c20843ffab8e121a9d0cb0f5cb",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-11T07:48:19.853Z"
+}

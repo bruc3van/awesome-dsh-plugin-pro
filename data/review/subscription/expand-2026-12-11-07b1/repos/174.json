@@ -1,0 +1,50 @@
+{
+  "full_name": "windwhiterain/dsh-model-proxy",
+  "originalPosition": 174,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 174,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-11T07:48:12.303Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "d61e8c390c82328d6fc469ed9e2ea3da4fa06aced39d875e0760c45d4876e938",
+      "url": "https://github.com/windwhiterain/dsh-model-proxy/blob/d4325126722c27ed32f14bef5d999a3011739346/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-model-proxy",
+      "version": "0.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/windwhiterain/dsh-model-proxy",
+        "commit": "d4325126722c27ed32f14bef5d999a3011739346"
+      },
+      "manifestSha256": "c8d7a4db21a00341ec0f5dae8834a073fbdb701e752963a8d67806e1691106fe",
+      "manifestUrl": "https://github.com/windwhiterain/dsh-model-proxy/blob/d4325126722c27ed32f14bef5d999a3011739346/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/windwhiterain/dsh-model-proxy",
+    "commit": "d4325126722c27ed32f14bef5d999a3011739346",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-11T07:48:13.701Z"
+}

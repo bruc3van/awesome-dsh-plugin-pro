@@ -1,0 +1,51 @@
+{
+  "full_name": "tq04qom/dsh-multirole",
+  "originalPosition": 83,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 83,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-11T07:47:46.048Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "eabea4992efab90fb6ef18b94fd87254d020e9fb6b6646855a2720ebee486151",
+      "url": "https://github.com/tq04qom/dsh-multirole/blob/ba70f2b51c8157b21d3caace9ea3ade71db00365/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-multirole",
+      "version": "0.1.6",
+      "path": "dsh-multirole",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/tq04qom/dsh-multirole",
+        "commit": "ba70f2b51c8157b21d3caace9ea3ade71db00365",
+        "path": "dsh-multirole"
+      },
+      "manifestSha256": "8f6b75d77b394663ad9615a1d471aeee050b13ce7edbcc993db5cf72c52dfda2",
+      "manifestUrl": "https://github.com/tq04qom/dsh-multirole/blob/ba70f2b51c8157b21d3caace9ea3ade71db00365/dsh-multirole/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/tq04qom/dsh-multirole",
+    "commit": "ba70f2b51c8157b21d3caace9ea3ade71db00365",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-11T07:47:47.315Z"
+}

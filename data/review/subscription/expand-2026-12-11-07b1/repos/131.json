@@ -1,0 +1,77 @@
+{
+  "full_name": "walvka-code/proj-doc-builder",
+  "originalPosition": 131,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 131,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-11T07:47:59.239Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "62c3593f7c9b4310b1a90085a50868389ebe257aa15c32e341e9ade9382140a0",
+      "url": "https://github.com/walvka-code/proj-doc-builder/blob/6a5803db21a955c1f27c5e926980d6137c960737/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.zh-CN.md",
+      "sha256": "f85b722ecdda1d9d3b91c68bb8e07659e5ee8a3825ba9dbb149ff4c52e8d693b",
+      "url": "https://github.com/walvka-code/proj-doc-builder/blob/6a5803db21a955c1f27c5e926980d6137c960737/README.zh-CN.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@walvka-code/proj-doc-builder",
+      "version": "4.5.2",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/walvka-code/proj-doc-builder",
+        "commit": "6a5803db21a955c1f27c5e926980d6137c960737"
+      },
+      "manifestSha256": "167ec307f92ea1b02faa19897fc7ef6d3ed5d6bb493e6c6cd0f065f0ced11279",
+      "manifestUrl": "https://github.com/walvka-code/proj-doc-builder/blob/6a5803db21a955c1f27c5e926980d6137c960737/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.1-rc.5",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "@walvka-code/proj-doc-builder",
+        "versions": [
+          {
+            "version": "4.5.2",
+            "publishTimestamp": 1796110317,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/walvka-code/proj-doc-builder",
+              "commit": "6a5803db21a955c1f27c5e926980d6137c960737"
+            },
+            "engines": {
+              "dsh": ">=0.2.1-rc.5"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/walvka-code/proj-doc-builder",
+    "commit": "6a5803db21a955c1f27c5e926980d6137c960737",
+    "releaseTags": 5,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-11T07:48:00.996Z"
+}

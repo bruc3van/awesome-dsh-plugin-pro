@@ -1,0 +1,69 @@
+{
+  "full_name": "tachi-sheri/dsh-claude-preset-memory",
+  "originalPosition": 55,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 55,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-11T07:47:38.152Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "5f030429c5800cfebd9dd3405c2c0904b97717b422ccb2789abd7c31c663be59",
+      "url": "https://github.com/tachi-sheri/dsh-claude-preset-memory/blob/c390dc1671d82cded384849dfc131b66f276f146/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-claude-preset-memory",
+      "version": "0.4.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/tachi-sheri/dsh-claude-preset-memory",
+        "commit": "c390dc1671d82cded384849dfc131b66f276f146"
+      },
+      "manifestSha256": "c66251b409baf5a06658a3652b677977ce5622190ba872161988a9a20f76be1b",
+      "manifestUrl": "https://github.com/tachi-sheri/dsh-claude-preset-memory/blob/c390dc1671d82cded384849dfc131b66f276f146/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-claude-preset-memory",
+        "versions": [
+          {
+            "version": "0.4.0",
+            "publishTimestamp": 1796741183,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/tachi-sheri/dsh-claude-preset-memory",
+              "commit": "c390dc1671d82cded384849dfc131b66f276f146"
+            },
+            "engines": {
+              "dsh": ">=0.2.0"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/tachi-sheri/dsh-claude-preset-memory",
+    "commit": "c390dc1671d82cded384849dfc131b66f276f146",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-11T07:47:39.533Z"
+}

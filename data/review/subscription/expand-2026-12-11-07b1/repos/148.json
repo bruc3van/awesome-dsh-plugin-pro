@@ -1,0 +1,66 @@
+{
+  "full_name": "web-Josson/dsh-overdrive-boot",
+  "originalPosition": 148,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 148,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-11T07:48:04.437Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "25d19021d345ea221c17a8e9d3996273e5a8faeb2889eff120a890e09010a825",
+      "url": "https://github.com/web-Josson/dsh-overdrive-boot/blob/1f350c5504809392dfa41e14bd1ea8fb91bee049/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-overdrive-boot",
+      "version": "1.2.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/web-Josson/dsh-overdrive-boot",
+        "commit": "1f350c5504809392dfa41e14bd1ea8fb91bee049"
+      },
+      "manifestSha256": "08ecce3bd05ec897f719ad71b2b0a1335323cf82764ab35a20763810e5aa39a0",
+      "manifestUrl": "https://github.com/web-Josson/dsh-overdrive-boot/blob/1f350c5504809392dfa41e14bd1ea8fb91bee049/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-overdrive-boot",
+        "versions": [
+          {
+            "version": "1.2.0",
+            "publishTimestamp": 1796652681,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/web-Josson/dsh-overdrive-boot",
+              "commit": "1f350c5504809392dfa41e14bd1ea8fb91bee049"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/web-Josson/dsh-overdrive-boot",
+    "commit": "1f350c5504809392dfa41e14bd1ea8fb91bee049",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-11T07:48:05.816Z"
+}

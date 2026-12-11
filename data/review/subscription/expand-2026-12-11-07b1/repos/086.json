@@ -1,0 +1,69 @@
+{
+  "full_name": "tshui1/dsh-skill-autoload",
+  "originalPosition": 86,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 86,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-11T07:47:46.709Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "59bc170f799a75137162b9f814a539326cabb868c5f5262dc0e1d3efad11c846",
+      "url": "https://github.com/tshui1/dsh-skill-autoload/blob/2684dbe15d12b4f2c0ecdf71b4926fa03f26c2cd/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-skill-autoload",
+      "version": "0.2.2",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/tshui1/dsh-skill-autoload",
+        "commit": "2684dbe15d12b4f2c0ecdf71b4926fa03f26c2cd"
+      },
+      "manifestSha256": "844249e613b729a78f23bc93ec74b80f8ec70f727faa30e2715cfce4ff00ffa2",
+      "manifestUrl": "https://github.com/tshui1/dsh-skill-autoload/blob/2684dbe15d12b4f2c0ecdf71b4926fa03f26c2cd/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.0-rc.2",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-skill-autoload",
+        "versions": [
+          {
+            "version": "0.2.2",
+            "publishTimestamp": 1795273214,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/tshui1/dsh-skill-autoload",
+              "commit": "2684dbe15d12b4f2c0ecdf71b4926fa03f26c2cd"
+            },
+            "engines": {
+              "dsh": ">=0.2.0-rc.2"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/tshui1/dsh-skill-autoload",
+    "commit": "2684dbe15d12b4f2c0ecdf71b4926fa03f26c2cd",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-11T07:47:48.072Z"
+}

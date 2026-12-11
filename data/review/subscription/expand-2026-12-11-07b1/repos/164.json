@@ -1,0 +1,78 @@
+{
+  "full_name": "why3316-g/why-gzh-writer",
+  "originalPosition": 164,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 164,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-11T07:48:09.014Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "556fd7978753926cafc6dcd1072e7b7eeab4fd37458892ebfd3caafdda79741c",
+      "url": "https://github.com/why3316-g/why-gzh-writer/blob/2e030f9f69a0db8fc60b14941707aef64efb787d/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "https://github.com/why3316-g/why-gzh-writer",
+          "command": "npx @deepseek-ai/dsh plugin --profile web add github:why3316-g/why-gzh-writer",
+          "profile": "web"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "why-gzh-writer",
+      "version": "0.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/why3316-g/why-gzh-writer",
+        "commit": "2e030f9f69a0db8fc60b14941707aef64efb787d"
+      },
+      "manifestSha256": "8af00a4a4ff8a2add6d4b8c5a5b04a7bbf4c82a7eaeaf91e3841cc2304b5894b",
+      "manifestUrl": "https://github.com/why3316-g/why-gzh-writer/blob/2e030f9f69a0db8fc60b14941707aef64efb787d/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "why-gzh-writer",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1795529254,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/why3316-g/why-gzh-writer",
+              "commit": "2e030f9f69a0db8fc60b14941707aef64efb787d"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "https://github.com/why3316-g/why-gzh-writer",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/why3316-g/why-gzh-writer",
+    "commit": "2e030f9f69a0db8fc60b14941707aef64efb787d",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-11T07:48:10.407Z"
+}

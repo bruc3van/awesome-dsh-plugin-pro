@@ -1,0 +1,172 @@
+{
+  "full_name": "westwall586/dsh-westwall-plugins",
+  "originalPosition": 160,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 160,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-11T07:48:07.883Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "1395bdea81c9b8f52da5d2a7c89fcfdf3ba23a9bead5f9f85637ba81d949716e",
+      "url": "https://github.com/westwall586/dsh-westwall-plugins/blob/2a05c05087d4f280309f6072a2a505bee162c7b8/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    },
+    {
+      "path": "packages/active-markdown/README.md",
+      "sha256": "983778efe05e73dc34421b5da44908b0785f2a9ac9c7bf1a21671406514061cd",
+      "url": "https://github.com/westwall586/dsh-westwall-plugins/blob/2a05c05087d4f280309f6072a2a505bee162c7b8/packages/active-markdown/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    },
+    {
+      "path": "packages/jira-worklogs/README.md",
+      "sha256": "ff6fe680088b93b0bfa92ec05023021e9bbe5816926fa33f76e43aeafe6a58dd",
+      "url": "https://github.com/westwall586/dsh-westwall-plugins/blob/2a05c05087d4f280309f6072a2a505bee162c7b8/packages/jira-worklogs/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    },
+    {
+      "path": "packages/feed-ultra/README.md",
+      "sha256": "7c0f3c662c90d6f76b432d08de381cfce2e652507a8e3c9d20d6c792c3d33cd7",
+      "url": "https://github.com/westwall586/dsh-westwall-plugins/blob/2a05c05087d4f280309f6072a2a505bee162c7b8/packages/feed-ultra/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    },
+    {
+      "path": "packages/web-clipper/README.md",
+      "sha256": "3dcb44dbacc448f3c1f5a78bdf65c39df488bcfb1ecb631370eb1e0c59fba5e1",
+      "url": "https://github.com/westwall586/dsh-westwall-plugins/blob/2a05c05087d4f280309f6072a2a505bee162c7b8/packages/web-clipper/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    },
+    {
+      "path": "packages/friendly-expression/README.md",
+      "sha256": "5d369f6f78e2e1fea0010ce7892b52a048e579991fb6ee23304f3622f634025b",
+      "url": "https://github.com/westwall586/dsh-westwall-plugins/blob/2a05c05087d4f280309f6072a2a505bee162c7b8/packages/friendly-expression/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "@westwall/dsh-friendly-expression",
+          "command": "dsh plugin --profile <profile> add @westwall/dsh-friendly-expression",
+          "profile": "default"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@westwall/dsh-plugins",
+      "version": "0.0.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/westwall586/dsh-westwall-plugins",
+        "commit": "2a05c05087d4f280309f6072a2a505bee162c7b8"
+      },
+      "manifestSha256": "fe5abcf125f8f186f5e01316bbb9b43f3ada8ec3a275e264de181db89b946f69",
+      "manifestUrl": "https://github.com/westwall586/dsh-westwall-plugins/blob/2a05c05087d4f280309f6072a2a505bee162c7b8/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    },
+    {
+      "target": "@westwall/dsh-friendly-expression",
+      "origin": "npm",
+      "name": "@westwall/dsh-friendly-expression",
+      "status": "eligible_metadata",
+      "plugin": {
+        "name": "@westwall/dsh-friendly-expression",
+        "title": {
+          "en": "Friendly expression",
+          "zh": "友好表达"
+        },
+        "description": {
+          "en": "Agent replies sprawl and flow diagrams often arrive as ASCII boxes. An editable expression contract constrains wording and structure, and Mermaid fences render as zoomable diagrams.",
+          "zh": "Agent 回复容易堆砌跑题，流程图常用 ASCII 方框。用可编辑的受控表达约束措辞与结构，并把 Mermaid 围栏渲染成可缩放的图。"
+        },
+        "homepage": "https://github.com/westwall586/dsh-westwall-plugins/tree/main/packages/friendly-expression#readme",
+        "repository": {
+          "url": "https://github.com/westwall586/dsh-westwall-plugins",
+          "directory": "packages/friendly-expression"
+        },
+        "metadata": {
+          "keywords": [
+            "dsh",
+            "dsh-plugin",
+            "deepseek-harness",
+            "mermaid",
+            "diagram",
+            "prompt",
+            "tone",
+            "expression"
+          ]
+        },
+        "icon": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMzYiIGhlaWdodD0iMzYiIHZpZXdCb3g9IjAgMCAzNiAzNiIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cGF0aCBkPSJNNyA5LjVoMjJhMyAzIDAgMCAxIDMgM3Y5YTMgMyAwIDAgMS0zIDNIMTdsLTYuNSA0LjVWMjQuNUg3YTMgMyAwIDAgMS0zLTN2LTlhMyAzIDAgMCAxIDMtM1oiIHN0cm9rZT0iIzNENUE4MCIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PGNpcmNsZSBjeD0iMTMiIGN5PSIxNyIgcj0iMS41IiBmaWxsPSIjM0Q1QTgwIi8+PGNpcmNsZSBjeD0iMTgiIGN5PSIxNyIgcj0iMS41IiBmaWxsPSIjM0Q1QTgwIi8+PGNpcmNsZSBjeD0iMjMiIGN5PSIxNyIgcj0iMS41IiBmaWxsPSIjM0Q1QTgwIi8+PC9zdmc+",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1794881543,
+            "source": {
+              "type": "npm"
+            },
+            "engines": {
+              "dsh": ">=0.2.2-rc.2 <0.3.0-0 <0.3.0"
+            }
+          }
+        ]
+      },
+      "registrySha256": "49a8e5f4629e61a2fb098ffa3d02e3c7c79bccb9a965243e5bbe13b6860e7fa9",
+      "evidence": [
+        {
+          "name": "@westwall/dsh-friendly-expression",
+          "version": "0.1.0",
+          "tarball": "https://registry.npmjs.org/@westwall/dsh-friendly-expression/-/dsh-friendly-expression-0.1.0.tgz",
+          "integrity": "sha512-yvBjuA0NICoY7Fwz3F6lhc0uvuIiZtzXS6+eRy99V4TdPhJuru2hQnKc/EyVXNwm+B2aMAGWLsa1JT+A8TlN2w=="
+        }
+      ],
+      "diagnostics": [
+        {
+          "name": "@westwall/dsh-friendly-expression",
+          "code": "icon_optimized",
+          "status": "info",
+          "reason": "内嵌 SVG 图标精简或转为不超过 72px 的 WebP",
+          "inputSha256": "377103f80e6fb5771a86476d1d4fb4a9365fbbb99b40bcf0b9b2136f0be66869",
+          "outputSha256": "d719711c97b223524bd4a891b9bce56a70e524a6b0b448a4aa87605b3f4e3351",
+          "inputBytes": 419,
+          "outputBytes": 405
+        }
+      ],
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "@westwall/dsh-friendly-expression",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/westwall586/dsh-westwall-plugins",
+    "commit": "2a05c05087d4f280309f6072a2a505bee162c7b8",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-11T07:48:11.296Z"
+}

@@ -1,0 +1,74 @@
+{
+  "full_name": "wisyh/dsh-session-compaction",
+  "originalPosition": 179,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 179,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-11T07:48:13.550Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "17ec4c12d8353cd9e64e9a54ed9d0b80e4297b2b791f664b90c13436d70bdfc5",
+      "url": "https://github.com/wisyh/dsh-session-compaction/blob/a1854c9ee1aec1b7ea2962476f9769395c8db025/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    },
+    {
+      "path": "README.zh.md",
+      "sha256": "a527e66f6de64e4fed089cf545b67ed3ecdf827e37b4a96930de4712032aa99e",
+      "url": "https://github.com/wisyh/dsh-session-compaction/blob/a1854c9ee1aec1b7ea2962476f9769395c8db025/README.zh.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@wisyh/dsh-session-compaction",
+      "version": "1.0.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/wisyh/dsh-session-compaction",
+        "commit": "a1854c9ee1aec1b7ea2962476f9769395c8db025"
+      },
+      "manifestSha256": "3a5ac0537119e7a8dad4e972e1fb275f8946df119734b8952aadfff904250be7",
+      "manifestUrl": "https://github.com/wisyh/dsh-session-compaction/blob/a1854c9ee1aec1b7ea2962476f9769395c8db025/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "@wisyh/dsh-session-compaction",
+        "versions": [
+          {
+            "version": "1.0.0",
+            "publishTimestamp": 1794802923,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/wisyh/dsh-session-compaction",
+              "commit": "a1854c9ee1aec1b7ea2962476f9769395c8db025"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/wisyh/dsh-session-compaction",
+    "commit": "a1854c9ee1aec1b7ea2962476f9769395c8db025",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-11T07:48:15.302Z"
+}

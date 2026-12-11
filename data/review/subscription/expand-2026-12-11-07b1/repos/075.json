@@ -1,0 +1,69 @@
+{
+  "full_name": "tingjhdhjsqjjsnshh152074-afk/dsh-message-queue",
+  "originalPosition": 75,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 75,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-11T07:47:43.746Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "0556d9eaa17e8ab3d0d843ddd8c962f9ebc8a4ceaa1b6ff891b806a3c8f78931",
+      "url": "https://github.com/tingjhdhjsqjjsnshh152074-afk/dsh-message-queue/blob/01b637efb760ae74cfcc78fcfb8e1aea305feae3/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-message-queue",
+      "version": "1.1.1",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/tingjhdhjsqjjsnshh152074-afk/dsh-message-queue",
+        "commit": "01b637efb760ae74cfcc78fcfb8e1aea305feae3"
+      },
+      "manifestSha256": "8e5ecc3efa4605f84976fefead75c9b4c5c04f9908c91c48853763210b04ede6",
+      "manifestUrl": "https://github.com/tingjhdhjsqjjsnshh152074-afk/dsh-message-queue/blob/01b637efb760ae74cfcc78fcfb8e1aea305feae3/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.1-rc.5 <0.4.0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-message-queue",
+        "versions": [
+          {
+            "version": "1.1.1",
+            "publishTimestamp": 1794637011,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/tingjhdhjsqjjsnshh152074-afk/dsh-message-queue",
+              "commit": "01b637efb760ae74cfcc78fcfb8e1aea305feae3"
+            },
+            "engines": {
+              "dsh": ">=0.2.1-rc.5 <0.4.0"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/tingjhdhjsqjjsnshh152074-afk/dsh-message-queue",
+    "commit": "01b637efb760ae74cfcc78fcfb8e1aea305feae3",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-11T07:47:45.214Z"
+}

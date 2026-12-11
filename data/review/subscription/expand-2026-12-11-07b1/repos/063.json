@@ -1,0 +1,76 @@
+{
+  "full_name": "taoqizhang55-code/stockproof",
+  "originalPosition": 63,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 63,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-11T07:47:40.395Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "5cecf38b42ffcc64449eef20a7c05a9c38dd2995511cd7da8c0a71e557b3cd1b",
+      "url": "https://github.com/taoqizhang55-code/stockproof/blob/15b217e29bef3a62289a20e6ba4da935fe48e629/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.zh-CN.md",
+      "sha256": "eadb1e007118326901081d36e0b32e7c888eaf2bc431be4a2258725617453508",
+      "url": "https://github.com/taoqizhang55-code/stockproof/blob/15b217e29bef3a62289a20e6ba4da935fe48e629/README.zh-CN.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-plugin-stockproof",
+      "version": "0.1.0",
+      "path": "dsh-plugin",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/taoqizhang55-code/stockproof",
+        "commit": "15b217e29bef3a62289a20e6ba4da935fe48e629",
+        "path": "dsh-plugin"
+      },
+      "manifestSha256": "31c410bbf00623d9ac5361e61580345e77f6ecdedd22027fbfe0ddbb73e8b724",
+      "manifestUrl": "https://github.com/taoqizhang55-code/stockproof/blob/15b217e29bef3a62289a20e6ba4da935fe48e629/dsh-plugin/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-plugin-stockproof",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1793927030,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/taoqizhang55-code/stockproof",
+              "commit": "15b217e29bef3a62289a20e6ba4da935fe48e629",
+              "path": "dsh-plugin"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/taoqizhang55-code/stockproof",
+    "commit": "15b217e29bef3a62289a20e6ba4da935fe48e629",
+    "releaseTags": 3,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-11T07:47:42.166Z"
+}

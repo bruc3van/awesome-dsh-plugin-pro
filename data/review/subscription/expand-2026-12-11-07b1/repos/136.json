@@ -1,0 +1,66 @@
+{
+  "full_name": "wangkang183/dsh-pm-workbench",
+  "originalPosition": 136,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 136,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-11T07:48:01.632Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "19493ce0ed27b0daed094e2bb837879040ff9c0af486a4ac2ec892e14e4c6894",
+      "url": "https://github.com/wangkang183/dsh-pm-workbench/blob/022aeb29df21ac9f560659442e8eaf24f8a2577d/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-common-workbench",
+      "version": "2.10.6",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/wangkang183/dsh-pm-workbench",
+        "commit": "022aeb29df21ac9f560659442e8eaf24f8a2577d"
+      },
+      "manifestSha256": "c76630f7b40dda871751fd525a21f9a37be5e7f56d5875187b3b9b01b19c685e",
+      "manifestUrl": "https://github.com/wangkang183/dsh-pm-workbench/blob/022aeb29df21ac9f560659442e8eaf24f8a2577d/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-common-workbench",
+        "versions": [
+          {
+            "version": "2.10.6",
+            "publishTimestamp": 1795585158,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/wangkang183/dsh-pm-workbench",
+              "commit": "022aeb29df21ac9f560659442e8eaf24f8a2577d"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/wangkang183/dsh-pm-workbench",
+    "commit": "022aeb29df21ac9f560659442e8eaf24f8a2577d",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-11T07:48:03.016Z"
+}

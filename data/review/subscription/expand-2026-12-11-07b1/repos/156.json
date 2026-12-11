@@ -1,0 +1,66 @@
+{
+  "full_name": "weihaobin0818-lgtm/dsh-system-monitor",
+  "originalPosition": 156,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 156,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-11T07:48:07.100Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "a586bd8679cb88005c33d96f1e16aa96d68af55f90949c15f2898bc0a66af0da",
+      "url": "https://github.com/weihaobin0818-lgtm/dsh-system-monitor/blob/48e7c275852ba47ba9c8b79c153268fe53bfe4bd/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-system-monitor",
+      "version": "1.0.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/weihaobin0818-lgtm/dsh-system-monitor",
+        "commit": "48e7c275852ba47ba9c8b79c153268fe53bfe4bd"
+      },
+      "manifestSha256": "3e82582ff014d7e7266396379d751eb676049c96355785c066d791b724450b32",
+      "manifestUrl": "https://github.com/weihaobin0818-lgtm/dsh-system-monitor/blob/48e7c275852ba47ba9c8b79c153268fe53bfe4bd/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-system-monitor",
+        "versions": [
+          {
+            "version": "1.0.0",
+            "publishTimestamp": 1791802434,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/weihaobin0818-lgtm/dsh-system-monitor",
+              "commit": "48e7c275852ba47ba9c8b79c153268fe53bfe4bd"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/weihaobin0818-lgtm/dsh-system-monitor",
+    "commit": "48e7c275852ba47ba9c8b79c153268fe53bfe4bd",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-11T07:48:08.724Z"
+}

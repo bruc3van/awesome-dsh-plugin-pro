@@ -1,0 +1,209 @@
+{
+  "full_name": "superpenshine/dsh-openviking-su",
+  "originalPosition": 39,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 39,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-11T07:47:33.989Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "d0393620dbeaeb5046b6cd79ce81aa0d5ddb8a41f7f24d2308bac7474db517ab",
+      "url": "https://github.com/superpenshine/dsh-openviking-su/blob/32925c669b290f718af4bc0cd25af0cfa3ecdd16/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "dsh-openviking-su",
+          "command": "dsh plugin add dsh-openviking-su",
+          "profile": "default"
+        },
+        {
+          "install": "dsh-openviking-su@0.2.0",
+          "command": "dsh plugin add dsh-openviking-su@0.2.0",
+          "profile": "default"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-openviking-su",
+      "version": "0.4.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/superpenshine/dsh-openviking-su",
+        "commit": "32925c669b290f718af4bc0cd25af0cfa3ecdd16"
+      },
+      "manifestSha256": "00b5d90e7d13324e5521fdb6001a223506025f54dc274223e2f79515c11ae583",
+      "manifestUrl": "https://github.com/superpenshine/dsh-openviking-su/blob/32925c669b290f718af4bc0cd25af0cfa3ecdd16/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.2-rc.1 <0.3.0-0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-openviking-su",
+        "versions": [
+          {
+            "version": "0.4.0",
+            "publishTimestamp": 1796893837,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/superpenshine/dsh-openviking-su",
+              "commit": "32925c669b290f718af4bc0cd25af0cfa3ecdd16"
+            },
+            "engines": {
+              "dsh": ">=0.2.2-rc.1 <0.3.0-0"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "target": "dsh-openviking-su",
+      "origin": "npm",
+      "name": "dsh-openviking-su",
+      "status": "eligible_metadata",
+      "plugin": {
+        "name": "dsh-openviking-su",
+        "title": {
+          "en": "OpenViking Accounts",
+          "zh": "OpenViking 多账户"
+        },
+        "description": {
+          "en": "Several OpenViking accounts, one per conversation: keep tokens in Settings and pick the account each conversation files its memory under and recalls from.",
+          "zh": "多个 OpenViking 账户，逐对话选择：在设置页管理 token，每个对话可将记忆归入并在召回时使用自己选定的账户。"
+        },
+        "author": "superpenshine",
+        "homepage": "https://github.com/superpenshine/dsh-openviking-su#readme",
+        "repository": {
+          "url": "https://github.com/superpenshine/dsh-openviking-su"
+        },
+        "metadata": {
+          "keywords": [
+            "deepseek-harness",
+            "dsh",
+            "dsh-plugin",
+            "openviking",
+            "account",
+            "token"
+          ]
+        },
+        "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzA3MDkwRCI+PHN0eWxlPkBtZWRpYSAocHJlZmVycy1jb2xvci1zY2hlbWU6IGRhcmspIHsgLm9wZW52aWtpbmctbWFyaywgLnN1LWxldHRlcnMgeyBmaWxsOiAjRjJGNEY2OyB9IH08L3N0eWxlPjxwYXRoIGNsYXNzPSJvcGVudmlraW5nLW1hcmsiIHRyYW5zZm9ybT0idHJhbnNsYXRlKC0zLjEyIDIuODgpIHNjYWxlKDAuMTgyKSIgZD0iTTIwLjUgODRIMzFMNzAgMTYuNDVINjdaTTM3IDg0IDc2IDE2LjQ1Vjg0WiIvPjx0ZXh0IGNsYXNzPSJzdS1sZXR0ZXJzIiB4PSIxMS41NyIgeT0iMTUuMDciIGZvbnQtZmFtaWx5PSJIZWx2ZXRpY2EsIEFyaWFsLCBzYW5zLXNlcmlmIiBmb250LXdlaWdodD0iNzAwIiBmb250LXNpemU9IjguNTEiPlNVPC90ZXh0Pjwvc3ZnPg==",
+        "versions": [
+          {
+            "version": "0.4.0",
+            "publishTimestamp": 1796894568,
+            "source": {
+              "type": "npm"
+            },
+            "engines": {
+              "dsh": ">=0.2.2-rc.1 <0.3.0-0"
+            }
+          }
+        ]
+      },
+      "registrySha256": "1e8ef02479e0d956c1155ea97c10ed259dfc97031293ad7670c3cdf60adce603",
+      "evidence": [
+        {
+          "name": "dsh-openviking-su",
+          "version": "0.4.0",
+          "tarball": "https://registry.npmjs.org/dsh-openviking-su/-/dsh-openviking-su-0.4.0.tgz",
+          "integrity": "sha512-p7jvqC/y1JEKKudYv6xuWca32+yfxlgAvIShalo6gvRfivbF2nGbwwS9wXmMe1b0ljo1P602MZTWt+Av6Ing/Q=="
+        }
+      ],
+      "diagnostics": [
+        {
+          "name": "dsh-openviking-su",
+          "code": "icon_optimized",
+          "status": "info",
+          "reason": "内嵌 SVG 图标精简或转为不超过 72px 的 WebP",
+          "inputSha256": "678971d400859f85b79449564a76b856676ddf605263e3c1d4dc070586c2c8fb",
+          "outputSha256": "8e7e6a9969e3034dbceff04bd7246bd2e28f733ce2941a3a49e742a7cd7e3b8d",
+          "inputBytes": 708,
+          "outputBytes": 442
+        }
+      ],
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true
+    },
+    {
+      "target": "dsh-openviking-su@0.2.0",
+      "origin": "npm",
+      "name": "dsh-openviking-su",
+      "status": "eligible_metadata",
+      "plugin": {
+        "name": "dsh-openviking-su",
+        "title": "dsh-openviking-su",
+        "description": "DeepSeek Harness plugin: manage several OpenViking tokens in Settings and pick one per conversation, so that dsh-memory-plugin stores and recalls each conversation under the chosen account.",
+        "author": "superpenshine",
+        "homepage": "https://github.com/superpenshine/dsh-openviking-su#readme",
+        "repository": {
+          "url": "https://github.com/superpenshine/dsh-openviking-su"
+        },
+        "metadata": {
+          "keywords": [
+            "deepseek-harness",
+            "dsh",
+            "dsh-plugin",
+            "openviking",
+            "account",
+            "token"
+          ]
+        },
+        "versions": [
+          {
+            "version": "0.2.0",
+            "publishTimestamp": 1796355337,
+            "source": {
+              "type": "npm"
+            },
+            "engines": {
+              "dsh": ">=0.2.2-rc.1 <0.3.0-0"
+            }
+          }
+        ]
+      },
+      "registrySha256": "1e8ef02479e0d956c1155ea97c10ed259dfc97031293ad7670c3cdf60adce603",
+      "evidence": [
+        {
+          "name": "dsh-openviking-su",
+          "version": "0.2.0",
+          "tarball": "https://registry.npmjs.org/dsh-openviking-su/-/dsh-openviking-su-0.2.0.tgz",
+          "integrity": "sha512-IlxY43adzZmqAFTz2UTxX4FsTwLOxGrqKf0N87yc/k5iDe10ZC5DB8IX69AavWQDSgcAorP0Bnd+L3nBEqqOMA=="
+        }
+      ],
+      "diagnostics": [],
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "dsh-openviking-su",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    },
+    {
+      "code": "documented_target_not_mapped",
+      "target": "dsh-openviking-su@0.2.0",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/superpenshine/dsh-openviking-su",
+    "commit": "32925c669b290f718af4bc0cd25af0cfa3ecdd16",
+    "releaseTags": 3,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-11T07:47:35.452Z"
+}

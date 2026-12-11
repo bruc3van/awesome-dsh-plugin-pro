@@ -1,0 +1,145 @@
+{
+  "full_name": "vicfei/dsh-WrenAI",
+  "originalPosition": 115,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 115,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-11T07:47:55.185Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "7a06955bb4b9f90591f1f601e1cea571d241b7593db73438f474967e1fc47ed0",
+      "url": "https://github.com/vicfei/dsh-WrenAI/blob/0cfb2c3010e62dd8fea0959d3d1d2613a68b4ec4/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "dsh-wrenai",
+          "command": "dsh plugin add dsh-wrenai",
+          "profile": "default"
+        }
+      ]
+    },
+    {
+      "path": "README.zh-CN.md",
+      "sha256": "8588d01d44eb7bdaa457567c8dbfc554233fa7c5a322c8f020a028cef72e9c7b",
+      "url": "https://github.com/vicfei/dsh-WrenAI/blob/0cfb2c3010e62dd8fea0959d3d1d2613a68b4ec4/README.zh-CN.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "dsh-wrenai",
+          "command": "dsh plugin add dsh-wrenai",
+          "profile": "default"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-wrenai",
+      "version": "0.3.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/vicfei/dsh-WrenAI",
+        "commit": "0cfb2c3010e62dd8fea0959d3d1d2613a68b4ec4"
+      },
+      "manifestSha256": "b2bc25206c48173862fc0b2f7998e568fd6669495cac26e8f412ad5bc1164ae5",
+      "manifestUrl": "https://github.com/vicfei/dsh-WrenAI/blob/0cfb2c3010e62dd8fea0959d3d1d2613a68b4ec4/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-wrenai",
+        "versions": [
+          {
+            "version": "0.3.0",
+            "publishTimestamp": 1796213216,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/vicfei/dsh-WrenAI",
+              "commit": "0cfb2c3010e62dd8fea0959d3d1d2613a68b4ec4"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "target": "dsh-wrenai",
+      "origin": "npm",
+      "name": "dsh-wrenai",
+      "status": "eligible_metadata",
+      "plugin": {
+        "name": "dsh-wrenai",
+        "title": "dsh-wrenai",
+        "description": "Self-hosted semantic layer for DeepSeek Harness — natural-language data questions where metric calibers ride with every result. Single-SELECT guard, self-heal SQL; SQLite / PostgreSQL (zero-dependency wire client) / DuckDB execution; a zero-config --weknora bridge; model lifecycle (--bootstrap / --check); caliber accountability (versioned calibers, --calibers drift alarm, --ledger / --replay ask evidence); WrenAI MDL files import in place; typed tools for the harness.",
+        "author": "vicfei",
+        "homepage": "https://github.com/vicfei/dsh-WrenAI#readme",
+        "repository": {
+          "url": "https://github.com/vicfei/dsh-WrenAI"
+        },
+        "metadata": {
+          "keywords": [
+            "deepseek-harness",
+            "dsh",
+            "dsh-plugin",
+            "wrenai",
+            "semantic-layer",
+            "text-to-sql",
+            "data-analytics",
+            "metrics-governance",
+            "weknora",
+            "postgresql",
+            "scram-sha-256",
+            "observability"
+          ]
+        },
+        "versions": [
+          {
+            "version": "0.3.0",
+            "publishTimestamp": 1796198925,
+            "source": {
+              "type": "npm"
+            }
+          }
+        ]
+      },
+      "registrySha256": "661a72a1b155fa2f458a9bb20bb44eab3a5332c876e1e54d35e6a81affdac5fe",
+      "evidence": [
+        {
+          "name": "dsh-wrenai",
+          "version": "0.3.0",
+          "tarball": "https://registry.npmjs.org/dsh-wrenai/-/dsh-wrenai-0.3.0.tgz",
+          "integrity": "sha512-iyF0Y4Pvnaer21Ys5MvbssGdaYy854XVNU+C6BAldS9n8rPyBpb/sVHLwNfm7ukX+L/tGoupA99wgZAkdV4ACg=="
+        }
+      ],
+      "diagnostics": [],
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "dsh-wrenai",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/vicfei/dsh-WrenAI",
+    "commit": "0cfb2c3010e62dd8fea0959d3d1d2613a68b4ec4",
+    "releaseTags": 2,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-11T07:47:57.233Z"
+}

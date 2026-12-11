@@ -1,0 +1,103 @@
+{
+  "full_name": "tangdancol-jpg/dsh-pipeline",
+  "originalPosition": 58,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 58,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-11T07:47:38.739Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "f2524f4ffb2adb75a7090ad470ec05fedc8cfa6bdddc77fde51bf21120f60677",
+      "url": "https://github.com/tangdancol-jpg/dsh-pipeline/blob/899892bc44ca12eb4f9d4d2976f9a0d40f4bcb3d/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.en-US.md",
+      "sha256": "ea61e558480c7e500ddf431a2908d8d768267af6999fa6aac3693ed8aa15bf6c",
+      "url": "https://github.com/tangdancol-jpg/dsh-pipeline/blob/899892bc44ca12eb4f9d4d2976f9a0d40f4bcb3d/README.en-US.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.ja.md",
+      "sha256": "fe40406154ece1b8fed874193cf52aff0596ca06fb27b47d05e287a83f88eb60",
+      "url": "https://github.com/tangdancol-jpg/dsh-pipeline/blob/899892bc44ca12eb4f9d4d2976f9a0d40f4bcb3d/README.ja.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.ru.md",
+      "sha256": "753f9a16b448ec9169ee85e64e723cd91cfefa0bcbf00f809f69711f5e099994",
+      "url": "https://github.com/tangdancol-jpg/dsh-pipeline/blob/899892bc44ca12eb4f9d4d2976f9a0d40f4bcb3d/README.ru.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "plugin/active/README.md",
+      "sha256": "bd86296a8f5b79a088efbb5d9d472ef0be71fa993d905a20506594bec1f419da",
+      "url": "https://github.com/tangdancol-jpg/dsh-pipeline/blob/899892bc44ca12eb4f9d4d2976f9a0d40f4bcb3d/plugin/active/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-pipeline",
+      "version": "0.1.0",
+      "path": "plugin/active",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/tangdancol-jpg/dsh-pipeline",
+        "commit": "899892bc44ca12eb4f9d4d2976f9a0d40f4bcb3d",
+        "path": "plugin/active"
+      },
+      "manifestSha256": "4ca4d59570c85cbbe90783b10e05eb7a87ea29cbe946dca114fa3830573f85f2",
+      "manifestUrl": "https://github.com/tangdancol-jpg/dsh-pipeline/blob/899892bc44ca12eb4f9d4d2976f9a0d40f4bcb3d/plugin/active/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.1-rc.2",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-pipeline",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1795355057,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/tangdancol-jpg/dsh-pipeline",
+              "commit": "899892bc44ca12eb4f9d4d2976f9a0d40f4bcb3d",
+              "path": "plugin/active"
+            },
+            "engines": {
+              "dsh": ">=0.2.1-rc.2"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/tangdancol-jpg/dsh-pipeline",
+    "commit": "899892bc44ca12eb4f9d4d2976f9a0d40f4bcb3d",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-11T07:47:41.384Z"
+}

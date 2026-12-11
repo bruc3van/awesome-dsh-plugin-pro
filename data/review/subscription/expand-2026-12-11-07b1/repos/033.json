@@ -1,0 +1,77 @@
+{
+  "full_name": "suntianc/dsh-ui-settings-icons",
+  "originalPosition": 33,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 33,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-11T07:47:32.264Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "cd76218ba37cf7eace027c132d2849abf4b4f44b8dedab659068afa39a5994aa",
+      "url": "https://github.com/suntianc/dsh-ui-settings-icons/blob/10d765c47b3d4878578e72d6667e87f8206fe87b/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.zh.md",
+      "sha256": "d0ba3600024fd0b8f6a60665c0a84fce0adf8dd43dde00b0c11639d8d2a5ba73",
+      "url": "https://github.com/suntianc/dsh-ui-settings-icons/blob/10d765c47b3d4878578e72d6667e87f8206fe87b/README.zh.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-ui-settings-icons",
+      "version": "0.2.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/suntianc/dsh-ui-settings-icons",
+        "commit": "10d765c47b3d4878578e72d6667e87f8206fe87b"
+      },
+      "manifestSha256": "273209aa22f55cab43b8b4b42e7eb74b7fef6c05a6f5bed7b42e04a9085ee01b",
+      "manifestUrl": "https://github.com/suntianc/dsh-ui-settings-icons/blob/10d765c47b3d4878578e72d6667e87f8206fe87b/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": "0.2.2-rc.1 || 0.2.2-rc.3",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-ui-settings-icons",
+        "versions": [
+          {
+            "version": "0.2.0",
+            "publishTimestamp": 1794667433,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/suntianc/dsh-ui-settings-icons",
+              "commit": "10d765c47b3d4878578e72d6667e87f8206fe87b"
+            },
+            "engines": {
+              "dsh": "0.2.2-rc.1 || 0.2.2-rc.3"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/suntianc/dsh-ui-settings-icons",
+    "commit": "10d765c47b3d4878578e72d6667e87f8206fe87b",
+    "releaseTags": 9,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-11T07:47:34.097Z"
+}

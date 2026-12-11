@@ -1,0 +1,68 @@
+{
+  "full_name": "tony113/dsh-memory-atlas",
+  "originalPosition": 80,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 80,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-11T07:47:44.943Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "628d7e6b4a8b7d83df84a765652360092cc851831d89808b8be3e01ace7cc9e9",
+      "url": "https://github.com/tony113/dsh-memory-atlas/blob/f3309fba527b3430a845341db2b32ee199f75bf6/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-memory-atlas",
+      "version": "0.1.0",
+      "path": "plugin",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/tony113/dsh-memory-atlas",
+        "commit": "f3309fba527b3430a845341db2b32ee199f75bf6",
+        "path": "plugin"
+      },
+      "manifestSha256": "173fb7e415dc50738c90fba5210e2dc049a315b0afe919ca5df7f688e62436ce",
+      "manifestUrl": "https://github.com/tony113/dsh-memory-atlas/blob/f3309fba527b3430a845341db2b32ee199f75bf6/plugin/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-memory-atlas",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1793519133,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/tony113/dsh-memory-atlas",
+              "commit": "f3309fba527b3430a845341db2b32ee199f75bf6",
+              "path": "plugin"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/tony113/dsh-memory-atlas",
+    "commit": "f3309fba527b3430a845341db2b32ee199f75bf6",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-11T07:47:46.470Z"
+}

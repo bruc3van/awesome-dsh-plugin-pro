@@ -1,0 +1,69 @@
+{
+  "full_name": "ububwudb/dsh-memory-agent",
+  "originalPosition": 92,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 92,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-11T07:47:48.955Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "a9732c3cca6df1de75a4b695fb726a8575ba99117b572bf14fab963637187202",
+      "url": "https://github.com/ububwudb/dsh-memory-agent/blob/7d04713c523143e5d3e1d6dca02769a3661c3a35/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-memory-agent",
+      "version": "0.1.1",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/ububwudb/dsh-memory-agent",
+        "commit": "7d04713c523143e5d3e1d6dca02769a3661c3a35"
+      },
+      "manifestSha256": "7c20740155f884d6aca42bd993c8f8479da32cb470630dbe3b9920684c987576",
+      "manifestUrl": "https://github.com/ububwudb/dsh-memory-agent/blob/7d04713c523143e5d3e1d6dca02769a3661c3a35/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": "0.2.1-rc.2",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-memory-agent",
+        "versions": [
+          {
+            "version": "0.1.1",
+            "publishTimestamp": 1792945449,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/ububwudb/dsh-memory-agent",
+              "commit": "7d04713c523143e5d3e1d6dca02769a3661c3a35"
+            },
+            "engines": {
+              "dsh": "0.2.1-rc.2"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/ububwudb/dsh-memory-agent",
+    "commit": "7d04713c523143e5d3e1d6dca02769a3661c3a35",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-11T07:47:50.370Z"
+}

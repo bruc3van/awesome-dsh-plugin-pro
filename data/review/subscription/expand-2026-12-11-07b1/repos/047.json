@@ -1,0 +1,152 @@
+{
+  "full_name": "swrabbit/dsh-keeper",
+  "originalPosition": 47,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 47,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-11T07:47:35.979Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "aaccf05143c8ad6b450eb0c68364d846df005cd814bb5832c9add3a07afb70c8",
+      "url": "https://github.com/swrabbit/dsh-keeper/blob/9c560772cd343bca91d024bec18c8a3fbb5a17f8/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "dsh-keeper-plugin",
+          "command": "dsh plugin --profile desktop add dsh-keeper-plugin",
+          "profile": "desktop"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-keeper-plugin",
+      "version": "0.2.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/swrabbit/dsh-keeper",
+        "commit": "9c560772cd343bca91d024bec18c8a3fbb5a17f8"
+      },
+      "manifestSha256": "25e768b8a17208e9e15424d3670a43514ae4f52294bdf83c9fdb888d7b0b4ad4",
+      "manifestUrl": "https://github.com/swrabbit/dsh-keeper/blob/9c560772cd343bca91d024bec18c8a3fbb5a17f8/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.2-rc.1",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-keeper-plugin",
+        "versions": [
+          {
+            "version": "0.2.0",
+            "publishTimestamp": 1796834170,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/swrabbit/dsh-keeper",
+              "commit": "9c560772cd343bca91d024bec18c8a3fbb5a17f8"
+            },
+            "engines": {
+              "dsh": ">=0.2.2-rc.1"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "target": "dsh-keeper-plugin",
+      "origin": "npm",
+      "name": "dsh-keeper-plugin",
+      "status": "eligible_metadata",
+      "plugin": {
+        "name": "dsh-keeper-plugin",
+        "title": {
+          "en": "DSH Keeper",
+          "zh": "DSH 管家"
+        },
+        "description": {
+          "en": "Manage DSH sessions, plugins, sidebar entries, and notifications in one place, with archive, trash, restore and a settings page that follows the Harness theme.",
+          "zh": "集中管理 DSH 的会话、插件、侧栏入口与通知：归档、回收站、恢复，并提供跟随 Harness 主题的设置页。"
+        },
+        "author": "supaleyer",
+        "homepage": "https://github.com/swrabbit/dsh-keeper#readme",
+        "repository": {
+          "url": "https://github.com/swrabbit/dsh-keeper"
+        },
+        "metadata": {
+          "keywords": [
+            "dsh",
+            "dsh-plugin",
+            "deepseek-harness",
+            "keeper",
+            "sessions",
+            "plugins",
+            "notifications",
+            "workspace",
+            "sidebar"
+          ]
+        },
+        "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgdmlld0JveD0iMCAwIDY0IDY0IiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IkRTSCBLZWVwZXIiPjxkZWZzPjxsaW5lYXJHcmFkaWVudCBpZD0iZHNoLWtlZXBlci1iZyIgeDE9IjAiIHkxPSIwIiB4Mj0iMSIgeTI9IjEiPjxzdG9wIG9mZnNldD0iMCIgc3RvcC1jb2xvcj0iIzRFNkJGRiIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iIzhBNUNGRiIvPjwvbGluZWFyR3JhZGllbnQ+PC9kZWZzPjxyZWN0IHg9IjIiIHk9IjIiIHdpZHRoPSI2MCIgaGVpZ2h0PSI2MCIgcng9IjE2IiBmaWxsPSJ1cmwoI2RzaC1rZWVwZXItYmcpIi8+PHJlY3QgeD0iOCIgeT0iOCIgd2lkdGg9IjQ4IiBoZWlnaHQ9IjQ4IiByeD0iMTIiIGZpbGw9IiMwRjEzMjAiIG9wYWNpdHk9IjAuMTYiLz48cmVjdCB4PSIxMCIgeT0iMTAiIHdpZHRoPSI0NCIgaGVpZ2h0PSI0NCIgcng9IjEyIiBmaWxsPSJub25lIiBzdHJva2U9IiNGRkZGRkYiIHN0cm9rZS1vcGFjaXR5PSIwLjk1IiBzdHJva2Utd2lkdGg9IjIuMiIvPjxnIGZpbGw9Im5vbmUiIHN0cm9rZT0iI0ZGRkZGRiIgc3Ryb2tlLW9wYWNpdHk9IjAuOTUiIHN0cm9rZS13aWR0aD0iMi4yIj48cmVjdCB4PSIxOCIgeT0iMzguNCIgd2lkdGg9IjI4IiBoZWlnaHQ9IjgiIHJ4PSI0Ii8+PHJlY3QgeD0iMjEiIHk9IjIyLjQiIHdpZHRoPSIyMSIgaGVpZ2h0PSI4IiByeD0iNCIvPjwvZz48cGF0aCBkPSJNNDcgMjIuNCBRNDcgMjcgNTEuNiAyNyBRNDcgMjcgNDcgMzEuNiBRNDcgMjcgNDIuNCAyNyBRNDcgMjcgNDcgMjIuNCBaIiBmaWxsPSIjRkZGRkZGIi8+PC9zdmc+",
+        "versions": [
+          {
+            "version": "0.2.0",
+            "publishTimestamp": 1796834743,
+            "source": {
+              "type": "npm"
+            },
+            "engines": {
+              "dsh": ">=0.2.2-rc.1"
+            }
+          }
+        ]
+      },
+      "registrySha256": "8630da5841cbbd73d935028abc9fdcb3cd4be9db7930fd92bb9e75e5665d4d78",
+      "evidence": [
+        {
+          "name": "dsh-keeper-plugin",
+          "version": "0.2.0",
+          "tarball": "https://registry.npmjs.org/dsh-keeper-plugin/-/dsh-keeper-plugin-0.2.0.tgz",
+          "integrity": "sha512-bcsYC5Iy8G6yAiy4GdlnCV2NIXoDDCb6eYiqRqD5Bgu/EF9YP6SpssdRcD42t9cClTcAkEVnYEV0hf71fa3cHA=="
+        }
+      ],
+      "diagnostics": [
+        {
+          "name": "dsh-keeper-plugin",
+          "code": "icon_optimized",
+          "status": "info",
+          "reason": "内嵌 SVG 图标精简或转为不超过 72px 的 WebP",
+          "inputSha256": "b16270ea738999e44a8598fb4366871f31f84469174f2f64fd6b6bc4f02312a8",
+          "outputSha256": "59dc217d288cef2183b65a615e9c5ab17b99ba01228580cf2b3a3852d4e12862",
+          "inputBytes": 912,
+          "outputBytes": 852
+        }
+      ],
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "dsh-keeper-plugin",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/swrabbit/dsh-keeper",
+    "commit": "9c560772cd343bca91d024bec18c8a3fbb5a17f8",
+    "releaseTags": 7,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-11T07:47:37.548Z"
+}

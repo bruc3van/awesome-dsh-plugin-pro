@@ -1,0 +1,76 @@
+{
+  "full_name": "theBeautifulIce/dsh-Immunity-memory",
+  "originalPosition": 66,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 66,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-11T07:47:41.716Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "b9a40792313a0dae7431d4e94041e97ed90682613570f5d0791bddb95b00add3",
+      "url": "https://github.com/theBeautifulIce/dsh-Immunity-memory/blob/26dc1619b4e430e681f8a17cbfed0297e518b0d3/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.en.md",
+      "sha256": "a134706b83d9e6580e38c81381a634c5a89ba08573cb2d432a26f5d43b410898",
+      "url": "https://github.com/theBeautifulIce/dsh-Immunity-memory/blob/26dc1619b4e430e681f8a17cbfed0297e518b0d3/README.en.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-memory-plugin",
+      "version": "0.6.0",
+      "path": "packages/memory-plugin",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/theBeautifulIce/dsh-Immunity-memory",
+        "commit": "26dc1619b4e430e681f8a17cbfed0297e518b0d3",
+        "path": "packages/memory-plugin"
+      },
+      "manifestSha256": "847861fdfd00886d7e8be4cabb2718206ddb3f7226f2ef0e301344bd630abe34",
+      "manifestUrl": "https://github.com/theBeautifulIce/dsh-Immunity-memory/blob/26dc1619b4e430e681f8a17cbfed0297e518b0d3/packages/memory-plugin/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-memory-plugin",
+        "versions": [
+          {
+            "version": "0.6.0",
+            "publishTimestamp": 1796542390,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/theBeautifulIce/dsh-Immunity-memory",
+              "commit": "26dc1619b4e430e681f8a17cbfed0297e518b0d3",
+              "path": "packages/memory-plugin"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/theBeautifulIce/dsh-Immunity-memory",
+    "commit": "26dc1619b4e430e681f8a17cbfed0297e518b0d3",
+    "releaseTags": 35,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-11T07:47:43.294Z"
+}

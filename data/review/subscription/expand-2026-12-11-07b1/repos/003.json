@@ -1,0 +1,40 @@
+{
+  "full_name": "KXL946/dsh-multi-model-council",
+  "originalPosition": 3,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 3,
+  "batch": 1,
+  "stargazers_count": 2,
+  "startedAt": "2026-12-11T07:47:23.316Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "5bf11a79048e2f04d77d15019ecbb6f3842a80032381ac3ccde512bedb2197b9",
+      "url": "https://github.com/KXL946/dsh-multi-model-council/blob/6d5bfd110fb0a87f86d07de7d2586e13a298ec37/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/KXL946/dsh-multi-model-council",
+    "commit": "6d5bfd110fb0a87f86d07de7d2586e13a298ec37",
+    "releaseTags": 3,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "rootManifest": {
+    "name": null,
+    "version": null,
+    "dsh": null,
+    "engines": null
+  },
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-11T07:47:24.723Z"
+}
