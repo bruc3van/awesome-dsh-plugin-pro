@@ -3,7 +3,9 @@
     "58catmiao/dsh-sciwork": 1416950630,
     "FuRongJun-1999/dsh-memory": 1334211162,
     "JerryLiu369/agent-web-search": 1340504349,
-    "NakamuraIA/dsh-plugin-speech": 1368599887
+    "NakamuraIA/dsh-plugin-speech": 1368599887,
+    "NieLingfeng/Nautilus": 1481613823,
+    "thibautrey/multivibe": 1168322081
   },
   "category_overrides": {
     "173787247/dsh-wsl-git": "developer-tools",
