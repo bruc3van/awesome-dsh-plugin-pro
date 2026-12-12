@@ -1,0 +1,97 @@
+{
+  "full_name": "AXHYHXA/dsh-peak-guard",
+  "originalPosition": 132,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 132,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-12T07:50:29.772Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "042bf42ff7937a9105726f04bc9285807a36faa890da5b5f62059b3866a13b5c",
+      "url": "https://github.com/AXHYHXA/dsh-peak-guard/blob/9f9a8107383094d99f64e5d68f078a989e5c17b5/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "https://github.com/AXHYHXA/dsh-peak-guard",
+          "command": "dsh plugin --profile desktop add github:AXHYHXA/dsh-peak-guard",
+          "profile": "desktop"
+        },
+        {
+          "install": "dsh-token-peak-guard",
+          "command": "dsh plugin --profile desktop add dsh-token-peak-guard",
+          "profile": "desktop"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-token-peak-guard",
+      "version": "1.0.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/AXHYHXA/dsh-peak-guard",
+        "commit": "9f9a8107383094d99f64e5d68f078a989e5c17b5"
+      },
+      "manifestSha256": "e508f07de6455f2aa7b5e9680072c1cc25607f51ec77f3a2fad261e87c5aca56",
+      "manifestUrl": "https://github.com/AXHYHXA/dsh-peak-guard/blob/9f9a8107383094d99f64e5d68f078a989e5c17b5/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.0-rc.1 <0.3.0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-token-peak-guard",
+        "versions": [
+          {
+            "version": "1.0.0",
+            "publishTimestamp": 1795757654,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/AXHYHXA/dsh-peak-guard",
+              "commit": "9f9a8107383094d99f64e5d68f078a989e5c17b5"
+            },
+            "engines": {
+              "dsh": ">=0.2.0-rc.1 <0.3.0"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "target": "dsh-token-peak-guard",
+      "origin": "npm",
+      "status": "source_not_found",
+      "reason": "npm registry 404"
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "https://github.com/AXHYHXA/dsh-peak-guard",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    },
+    {
+      "code": "documented_target_not_mapped",
+      "target": "dsh-token-peak-guard",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/AXHYHXA/dsh-peak-guard",
+    "commit": "9f9a8107383094d99f64e5d68f078a989e5c17b5",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-12T07:50:30.953Z"
+}

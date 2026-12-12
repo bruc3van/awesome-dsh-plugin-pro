@@ -1,0 +1,66 @@
+{
+  "full_name": "7gzgn/dsh-tool-gate",
+  "originalPosition": 62,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 62,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-12T07:50:13.850Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "2fb80d37f5c1a5a9fe68b3644028122af7e8206691160d27a088b2ab47429300",
+      "url": "https://github.com/7gzgn/dsh-tool-gate/blob/27776d19e4e89c5c705351d3fae66a7c2b94ae4e/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-ctx-gate",
+      "version": "0.1.1",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/7gzgn/dsh-tool-gate",
+        "commit": "27776d19e4e89c5c705351d3fae66a7c2b94ae4e"
+      },
+      "manifestSha256": "0c5c4b71c25e376a20a5565ec8508a81948795e57a93209fe4f7aee5c55c1fc8",
+      "manifestUrl": "https://github.com/7gzgn/dsh-tool-gate/blob/27776d19e4e89c5c705351d3fae66a7c2b94ae4e/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-ctx-gate",
+        "versions": [
+          {
+            "version": "0.1.1",
+            "publishTimestamp": 1793860277,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/7gzgn/dsh-tool-gate",
+              "commit": "27776d19e4e89c5c705351d3fae66a7c2b94ae4e"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/7gzgn/dsh-tool-gate",
+    "commit": "27776d19e4e89c5c705351d3fae66a7c2b94ae4e",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-12T07:50:14.958Z"
+}

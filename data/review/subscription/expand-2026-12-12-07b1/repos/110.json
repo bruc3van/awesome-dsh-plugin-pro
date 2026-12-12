@@ -1,0 +1,71 @@
+{
+  "full_name": "AFGSMSI/dsh-plugin-wechat-mp",
+  "originalPosition": 110,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 110,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-12T07:50:24.802Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "a81a0cacfb5ac730ad4e99a89d3ac1617f2066124f6df688815157e36eec2a3c",
+      "url": "https://github.com/AFGSMSI/dsh-plugin-wechat-mp/blob/7296b874795985655a3af346a49f1c8809bfe095/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "dsh-plugin-wechat-mp",
+          "command": "dsh plugin --profile desktop add dsh-plugin-wechat-mp",
+          "profile": "desktop"
+        },
+        {
+          "install": "https://github.com/AFGSMSI/dsh-plugin-wechat-mp",
+          "command": "dsh plugin --profile desktop add github:AFGSMSI/dsh-plugin-wechat-mp",
+          "profile": "desktop"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "target": "dsh-plugin-wechat-mp",
+      "origin": "npm",
+      "status": "source_not_found",
+      "reason": "npm registry 404"
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "dsh-plugin-wechat-mp",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    },
+    {
+      "code": "documented_target_not_mapped",
+      "target": "https://github.com/AFGSMSI/dsh-plugin-wechat-mp",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/AFGSMSI/dsh-plugin-wechat-mp",
+    "commit": "7296b874795985655a3af346a49f1c8809bfe095",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "rootManifest": {
+    "name": "dsh-plugin-wechat-mp",
+    "version": "0.1.0",
+    "dsh": null,
+    "engines": {
+      "dsh": ">=0.2.3-alpha.3"
+    }
+  },
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-12T07:50:26.012Z"
+}

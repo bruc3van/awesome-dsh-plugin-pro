@@ -1,0 +1,50 @@
+{
+  "full_name": "AiLunSin/dsh-reasoning-audit",
+  "originalPosition": 152,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 152,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-12T07:50:34.002Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "99d85ab4b3c5426ab781c0719bb865308cac70f4cbb6955a0ef47fd63faef656",
+      "url": "https://github.com/AiLunSin/dsh-reasoning-audit/blob/10451fa939674e265018ec5c725b7f5b377a63a8/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-reasoning-audit",
+      "version": "0.0.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/AiLunSin/dsh-reasoning-audit",
+        "commit": "10451fa939674e265018ec5c725b7f5b377a63a8"
+      },
+      "manifestSha256": "7bce3eda8a7a6152593d9b3547d81012ee27555d39bcf7f110a6016425c373cd",
+      "manifestUrl": "https://github.com/AiLunSin/dsh-reasoning-audit/blob/10451fa939674e265018ec5c725b7f5b377a63a8/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/AiLunSin/dsh-reasoning-audit",
+    "commit": "10451fa939674e265018ec5c725b7f5b377a63a8",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "manual_install_review",
+  "finishedAt": "2026-12-12T07:50:35.131Z"
+}

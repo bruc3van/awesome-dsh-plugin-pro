@@ -1,0 +1,62 @@
+{
+  "full_name": "123panbingsen/dsh-agent-dispatch",
+  "originalPosition": 30,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 30,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-12T07:50:04.820Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-agent-dispatch",
+      "version": "3.10.0",
+      "path": "plugin",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/123panbingsen/dsh-agent-dispatch",
+        "commit": "2cdfb539ad66cae1333c40b3ffda78f2d6f48ab2",
+        "path": "plugin"
+      },
+      "manifestSha256": "b82b622a4febbd1875cdb5dd96fbb6eb2c4b70bd7db7b72fcb9bc0ebc6de958d",
+      "manifestUrl": "https://github.com/123panbingsen/dsh-agent-dispatch/blob/2cdfb539ad66cae1333c40b3ffda78f2d6f48ab2/plugin/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.1-rc.2",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-agent-dispatch",
+        "versions": [
+          {
+            "version": "3.10.0",
+            "publishTimestamp": 1793158243,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/123panbingsen/dsh-agent-dispatch",
+              "commit": "2cdfb539ad66cae1333c40b3ffda78f2d6f48ab2",
+              "path": "plugin"
+            },
+            "engines": {
+              "dsh": ">=0.2.1-rc.2"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/123panbingsen/dsh-agent-dispatch",
+    "commit": "2cdfb539ad66cae1333c40b3ffda78f2d6f48ab2",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-12T07:50:05.644Z"
+}

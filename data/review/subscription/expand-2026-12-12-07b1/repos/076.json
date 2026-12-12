@@ -1,0 +1,50 @@
+{
+  "full_name": "8946ben/dsh-loomTree",
+  "originalPosition": 76,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 76,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-12T07:50:16.757Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "5d12b9a88372bd0d7f6976d08f7fd62a6347f960de6fddcb96c0d89410d66599",
+      "url": "https://github.com/8946ben/dsh-loomTree/blob/9c64d7c542c396f6b81a048a8b36a942af51ce55/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@learnmap/web-plugin",
+      "version": "0.3.12",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/8946ben/dsh-loomTree",
+        "commit": "9c64d7c542c396f6b81a048a8b36a942af51ce55"
+      },
+      "manifestSha256": "2d0245faced51118f709b0e6a2c6b99cb6f6078765bf87e88aa923cabf25a033",
+      "manifestUrl": "https://github.com/8946ben/dsh-loomTree/blob/9c64d7c542c396f6b81a048a8b36a942af51ce55/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/8946ben/dsh-loomTree",
+    "commit": "9c64d7c542c396f6b81a048a8b36a942af51ce55",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-12T07:50:17.870Z"
+}

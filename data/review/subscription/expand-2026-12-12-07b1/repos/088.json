@@ -1,0 +1,69 @@
+{
+  "full_name": "A-Meng-E/dsh-two-pane-sidebar",
+  "originalPosition": 88,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 88,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-12T07:50:19.523Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "324ddd991c886d4a39d878be2ba059f7b03c9a51f40f8058a8f336fa73a15ea7",
+      "url": "https://github.com/A-Meng-E/dsh-two-pane-sidebar/blob/0e2522e39b203501526799805d943364590ad6e2/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-two-pane-sidebar",
+      "version": "0.2.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/A-Meng-E/dsh-two-pane-sidebar",
+        "commit": "0e2522e39b203501526799805d943364590ad6e2"
+      },
+      "manifestSha256": "e1b3488913dda0ec447ea81dd3e1ec6a853d4cc3cd6f27e6f0157a5a5cd160bd",
+      "manifestUrl": "https://github.com/A-Meng-E/dsh-two-pane-sidebar/blob/0e2522e39b203501526799805d943364590ad6e2/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.1-rc.2 <0.3.0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-two-pane-sidebar",
+        "versions": [
+          {
+            "version": "0.2.0",
+            "publishTimestamp": 1792515623,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/A-Meng-E/dsh-two-pane-sidebar",
+              "commit": "0e2522e39b203501526799805d943364590ad6e2"
+            },
+            "engines": {
+              "dsh": ">=0.2.1-rc.2 <0.3.0"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/A-Meng-E/dsh-two-pane-sidebar",
+    "commit": "0e2522e39b203501526799805d943364590ad6e2",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-12T07:50:20.604Z"
+}

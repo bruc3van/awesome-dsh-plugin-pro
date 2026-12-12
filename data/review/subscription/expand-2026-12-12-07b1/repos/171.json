@@ -1,0 +1,77 @@
+{
+  "full_name": "AkotaP/dsh-mcp-glue",
+  "originalPosition": 171,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 171,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-12T07:50:38.295Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "936bb5d66bdc346b7465ab1eeb8c5ca5d0be11d2ad7e51190ba19a0dd1120403",
+      "url": "https://github.com/AkotaP/dsh-mcp-glue/blob/968d7346bc0c8055ce3362d94436cea29f26deee/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    },
+    {
+      "path": "README.en.md",
+      "sha256": "ae0716183dd788ee52c63bf119b3a4027162f636e7d41bfbdde0d4514346bee3",
+      "url": "https://github.com/AkotaP/dsh-mcp-glue/blob/968d7346bc0c8055ce3362d94436cea29f26deee/README.en.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-mcp-glue",
+      "version": "0.5.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/AkotaP/dsh-mcp-glue",
+        "commit": "968d7346bc0c8055ce3362d94436cea29f26deee"
+      },
+      "manifestSha256": "14d966edb07fb89d809531811a3e75e1bb431b0c1304efe0f725bc9e3f55f3f6",
+      "manifestUrl": "https://github.com/AkotaP/dsh-mcp-glue/blob/968d7346bc0c8055ce3362d94436cea29f26deee/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.3-alpha.2",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": false,
+      "plugin": {
+        "name": "dsh-mcp-glue",
+        "versions": [
+          {
+            "version": "0.5.0",
+            "publishTimestamp": 1795531557,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/AkotaP/dsh-mcp-glue",
+              "commit": "968d7346bc0c8055ce3362d94436cea29f26deee"
+            },
+            "engines": {
+              "dsh": ">=0.2.3-alpha.2"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/AkotaP/dsh-mcp-glue",
+    "commit": "968d7346bc0c8055ce3362d94436cea29f26deee",
+    "releaseTags": 7,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-12T07:50:39.644Z"
+}

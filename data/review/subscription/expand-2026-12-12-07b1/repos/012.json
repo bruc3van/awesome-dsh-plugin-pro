@@ -1,0 +1,40 @@
+{
+  "full_name": "yanggaihao5-sys/dsh-sci-figures",
+  "originalPosition": 12,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 12,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-12T07:49:59.994Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "38539768e1b7836985a213b85e020ca348c3556e26c871570eadc45d9e017563",
+      "url": "https://github.com/yanggaihao5-sys/dsh-sci-figures/blob/c265609bf459fcf6399f1c802a4b16aef172f2f6/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/yanggaihao5-sys/dsh-sci-figures",
+    "commit": "c265609bf459fcf6399f1c802a4b16aef172f2f6",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "rootManifest": {
+    "name": null,
+    "version": null,
+    "dsh": null,
+    "engines": null
+  },
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-12T07:50:00.948Z"
+}

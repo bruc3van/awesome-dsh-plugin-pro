@@ -1,0 +1,40 @@
+{
+  "full_name": "2073493463-crypto/dsh-splash-animation-setup",
+  "originalPosition": 35,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 35,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-12T07:50:06.380Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "1dafbf32078ab77c18d7a8d24855baf2f1af3966f4d396420b271e7584153165",
+      "url": "https://github.com/2073493463-crypto/dsh-splash-animation-setup/blob/b1365bce01f94890cd7ed1d5dc260d3afa95a9a8/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/2073493463-crypto/dsh-splash-animation-setup",
+    "commit": "b1365bce01f94890cd7ed1d5dc260d3afa95a9a8",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "rootManifest": {
+    "name": null,
+    "version": null,
+    "dsh": null,
+    "engines": null
+  },
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-12T07:50:07.255Z"
+}

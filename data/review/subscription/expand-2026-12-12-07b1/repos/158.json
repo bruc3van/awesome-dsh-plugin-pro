@@ -1,0 +1,66 @@
+{
+  "full_name": "Aily-DSH/dsh-autostart",
+  "originalPosition": 158,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 158,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-12T07:50:35.131Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "972efa2330499dddb84394c95e6c2ac8c208e9c1f76d62d029271fe13b65c02d",
+      "url": "https://github.com/Aily-DSH/dsh-autostart/blob/33b2c0b8a98b5e0df60f9dca29fad62eb6c2e59b/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-autostart",
+      "version": "0.1.2",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Aily-DSH/dsh-autostart",
+        "commit": "33b2c0b8a98b5e0df60f9dca29fad62eb6c2e59b"
+      },
+      "manifestSha256": "1252d9484f3ec0170c1b00e2c9c3798c2e3e37bad3e9f521173019d07b2e14b6",
+      "manifestUrl": "https://github.com/Aily-DSH/dsh-autostart/blob/33b2c0b8a98b5e0df60f9dca29fad62eb6c2e59b/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-autostart",
+        "versions": [
+          {
+            "version": "0.1.2",
+            "publishTimestamp": 1796216300,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Aily-DSH/dsh-autostart",
+              "commit": "33b2c0b8a98b5e0df60f9dca29fad62eb6c2e59b"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Aily-DSH/dsh-autostart",
+    "commit": "33b2c0b8a98b5e0df60f9dca29fad62eb6c2e59b",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-12T07:50:36.174Z"
+}

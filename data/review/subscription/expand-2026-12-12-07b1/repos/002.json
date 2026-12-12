@@ -1,0 +1,114 @@
+{
+  "full_name": "ADkun/dsh-adg-compact",
+  "originalPosition": 2,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 2,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-12T07:49:56.435Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "9555e5c9df4351a59d878bb6b73f9d1ee92acebe9403570b75d16855ba406e31",
+      "url": "https://github.com/ADkun/dsh-adg-compact/blob/fe8a5f10f5e1167ab6358b068fac5bf91a041091/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "https://github.com/ADkun/dsh-adg-compact#path:package",
+          "command": "dsh plugin add --profile <profile> 'github:ADkun/dsh-adg-compact#path:package'",
+          "profile": "default"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-adg-compact",
+      "version": "0.16.0",
+      "path": "package",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/ADkun/dsh-adg-compact",
+        "commit": "fe8a5f10f5e1167ab6358b068fac5bf91a041091",
+        "path": "package"
+      },
+      "manifestSha256": "07d43d689ab74be947cc3ad1c88348db2e9dead7809224b9b9f09ddc0994b5c1",
+      "manifestUrl": "https://github.com/ADkun/dsh-adg-compact/blob/fe8a5f10f5e1167ab6358b068fac5bf91a041091/package/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-adg-compact",
+        "versions": [
+          {
+            "version": "0.16.0",
+            "publishTimestamp": 1797029428,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/ADkun/dsh-adg-compact",
+              "commit": "fe8a5f10f5e1167ab6358b068fac5bf91a041091",
+              "path": "package"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "target": "https://github.com/ADkun/dsh-adg-compact#path:package",
+      "origin": "git_target",
+      "name": "dsh-adg-compact",
+      "status": "eligible_metadata",
+      "plugin": {
+        "name": "dsh-adg-compact",
+        "title": "dsh-adg-compact",
+        "description": "Fold settled conversation into notes, keep the originals searchable, and cut oversized tool results - with a Rust byte engine.",
+        "versions": [
+          {
+            "version": "0.16.0",
+            "publishTimestamp": 1797029428,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/ADkun/dsh-adg-compact",
+              "commit": "fe8a5f10f5e1167ab6358b068fac5bf91a041091",
+              "path": "package"
+            }
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "path": "package",
+          "commit": "fe8a5f10f5e1167ab6358b068fac5bf91a041091",
+          "name": "dsh-adg-compact",
+          "version": "0.16.0",
+          "url": "https://github.com/ADkun/dsh-adg-compact",
+          "manifestSha256": "07d43d689ab74be947cc3ad1c88348db2e9dead7809224b9b9f09ddc0994b5c1",
+          "publishTimestamp": 1797029428
+        }
+      ]
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "https://github.com/ADkun/dsh-adg-compact#path:package",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/ADkun/dsh-adg-compact",
+    "commit": "fe8a5f10f5e1167ab6358b068fac5bf91a041091",
+    "releaseTags": 22,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-12T07:49:59.930Z"
+}

@@ -1,0 +1,78 @@
+{
+  "full_name": "ARustamA/dsh-basalt-media",
+  "originalPosition": 127,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 127,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-12T07:50:28.199Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "4acf4cbad97356364d3afbabd86e3baadc04a745f80af63ffbfa8641896063ba",
+      "url": "https://github.com/ARustamA/dsh-basalt-media/blob/4bbe2a9ff048df455d9e04c2a189448c184a756e/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "https://github.com/ARustamA/dsh-basalt-media",
+          "command": "dsh plugin add github:ARustamA/dsh-basalt-media",
+          "profile": "default"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-basalt-media",
+      "version": "0.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/ARustamA/dsh-basalt-media",
+        "commit": "4bbe2a9ff048df455d9e04c2a189448c184a756e"
+      },
+      "manifestSha256": "0083ffe89199d1d91fa2108d6a06c941d86b531a4b619f61cbeb3f372f474c8e",
+      "manifestUrl": "https://github.com/ARustamA/dsh-basalt-media/blob/4bbe2a9ff048df455d9e04c2a189448c184a756e/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-basalt-media",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1796666301,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/ARustamA/dsh-basalt-media",
+              "commit": "4bbe2a9ff048df455d9e04c2a189448c184a756e"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "https://github.com/ARustamA/dsh-basalt-media",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/ARustamA/dsh-basalt-media",
+    "commit": "4bbe2a9ff048df455d9e04c2a189448c184a756e",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-12T07:50:29.257Z"
+}

@@ -1,0 +1,66 @@
+{
+  "full_name": "AKI2253/Sidor_Character",
+  "originalPosition": 114,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 114,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-12T07:50:25.225Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "b3bec6983c968aaf7e0acfc4a1ea2c0c7ceac31082e207666e1629c17c6016ee",
+      "url": "https://github.com/AKI2253/Sidor_Character/blob/4b4cb38d6ca281f715f449cb2ccdf61deb5da38c/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "sidor-character",
+      "version": "0.2.2",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/AKI2253/Sidor_Character",
+        "commit": "4b4cb38d6ca281f715f449cb2ccdf61deb5da38c"
+      },
+      "manifestSha256": "609c0b57b6794d242bf41d4eb74f1e60555e63d8a90e6074b661ac7ce26eff79",
+      "manifestUrl": "https://github.com/AKI2253/Sidor_Character/blob/4b4cb38d6ca281f715f449cb2ccdf61deb5da38c/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "sidor-character",
+        "versions": [
+          {
+            "version": "0.2.2",
+            "publishTimestamp": 1791289629,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/AKI2253/Sidor_Character",
+              "commit": "4b4cb38d6ca281f715f449cb2ccdf61deb5da38c"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/AKI2253/Sidor_Character",
+    "commit": "4b4cb38d6ca281f715f449cb2ccdf61deb5da38c",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-12T07:50:26.401Z"
+}

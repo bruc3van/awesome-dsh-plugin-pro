@@ -1,0 +1,50 @@
+{
+  "full_name": "Adrenaline036/MAGI",
+  "originalPosition": 147,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 147,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-12T07:50:32.676Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "a2979d1b5707d2faa828a8231bb5442f163a7093d3e1ff5de2f8ec071bb37298",
+      "url": "https://github.com/Adrenaline036/MAGI/blob/51fa04edf5a1994c339d6659e284b600558732d4/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "magi",
+      "version": "0.10.4",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Adrenaline036/MAGI",
+        "commit": "51fa04edf5a1994c339d6659e284b600558732d4"
+      },
+      "manifestSha256": "6736941a7001a7a786537ba50d3a31d795e1d6243f11ffcd3395cfe75e7008d2",
+      "manifestUrl": "https://github.com/Adrenaline036/MAGI/blob/51fa04edf5a1994c339d6659e284b600558732d4/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Adrenaline036/MAGI",
+    "commit": "51fa04edf5a1994c339d6659e284b600558732d4",
+    "releaseTags": 6,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "manual_install_review",
+  "finishedAt": "2026-12-12T07:50:33.780Z"
+}

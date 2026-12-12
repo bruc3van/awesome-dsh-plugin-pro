@@ -1,0 +1,166 @@
+{
+  "full_name": "ACCSCI/dsh-plugins",
+  "originalPosition": 100,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 100,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-12T07:50:21.913Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "dd0193fb55a1ad3b1cb67b2f0b270b287b0398c5621df7b11a005418519b6f5c",
+      "url": "https://github.com/ACCSCI/dsh-plugins/blob/7ca977b40c4dd15d9d48ca4692f9ba96135b5ec7/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@accsci/dsh-notifier",
+      "version": "1.2.0",
+      "path": "dsh-notifier",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/ACCSCI/dsh-plugins",
+        "commit": "7ca977b40c4dd15d9d48ca4692f9ba96135b5ec7",
+        "path": "dsh-notifier"
+      },
+      "manifestSha256": "64ba137a02bd43a71f4c612027c1de3b0ea5a8d3f84b7e067f90b05283ed085f",
+      "manifestUrl": "https://github.com/ACCSCI/dsh-plugins/blob/7ca977b40c4dd15d9d48ca4692f9ba96135b5ec7/dsh-notifier/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "@accsci/dsh-auto-retry",
+      "version": "1.0.0",
+      "path": "plugins/auto-retry",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/ACCSCI/dsh-plugins",
+        "commit": "7ca977b40c4dd15d9d48ca4692f9ba96135b5ec7",
+        "path": "plugins/auto-retry"
+      },
+      "manifestSha256": "e7e6744eda10ad49d2e305df759536de94d32b9891d82c282410bada132f94b6",
+      "manifestUrl": "https://github.com/ACCSCI/dsh-plugins/blob/7ca977b40c4dd15d9d48ca4692f9ba96135b5ec7/plugins/auto-retry/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "@accsci/dsh-auto-retry",
+        "versions": [
+          {
+            "version": "1.0.0",
+            "publishTimestamp": 1795664852,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/ACCSCI/dsh-plugins",
+              "commit": "7ca977b40c4dd15d9d48ca4692f9ba96135b5ec7",
+              "path": "plugins/auto-retry"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "@accsci/dsh-sysmon",
+      "version": "1.0.0",
+      "path": "plugins/sysmon",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/ACCSCI/dsh-plugins",
+        "commit": "7ca977b40c4dd15d9d48ca4692f9ba96135b5ec7",
+        "path": "plugins/sysmon"
+      },
+      "manifestSha256": "1f00291d44e8fabe05b0129e46d4c98ed61c17633b2561c8fa845d72e0d3d88c",
+      "manifestUrl": "https://github.com/ACCSCI/dsh-plugins/blob/7ca977b40c4dd15d9d48ca4692f9ba96135b5ec7/plugins/sysmon/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "@accsci/dsh-sysmon",
+        "versions": [
+          {
+            "version": "1.0.0",
+            "publishTimestamp": 1795664852,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/ACCSCI/dsh-plugins",
+              "commit": "7ca977b40c4dd15d9d48ca4692f9ba96135b5ec7",
+              "path": "plugins/sysmon"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-web-fetch-clash",
+      "version": "1.0.0",
+      "path": "plugins/web-fetch-clash",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/ACCSCI/dsh-plugins",
+        "commit": "7ca977b40c4dd15d9d48ca4692f9ba96135b5ec7",
+        "path": "plugins/web-fetch-clash"
+      },
+      "manifestSha256": "aff8d95bf16ad0fde09650fea820e3c8de6e8447b9d733deb7ce5a710a032c93",
+      "manifestUrl": "https://github.com/ACCSCI/dsh-plugins/blob/7ca977b40c4dd15d9d48ca4692f9ba96135b5ec7/plugins/web-fetch-clash/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "@accsci/dsh-workspace-todo",
+      "version": "0.1.0",
+      "path": "plugins/workspace-todo",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/ACCSCI/dsh-plugins",
+        "commit": "7ca977b40c4dd15d9d48ca4692f9ba96135b5ec7",
+        "path": "plugins/workspace-todo"
+      },
+      "manifestSha256": "fc8d2f0007084b86fa8a1ecd77981ccb8049c4c1247f336fc07ecdf87ac6ed7b",
+      "manifestUrl": "https://github.com/ACCSCI/dsh-plugins/blob/7ca977b40c4dd15d9d48ca4692f9ba96135b5ec7/plugins/workspace-todo/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "@accsci/dsh-workspace-todo",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1795664852,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/ACCSCI/dsh-plugins",
+              "commit": "7ca977b40c4dd15d9d48ca4692f9ba96135b5ec7",
+              "path": "plugins/workspace-todo"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/ACCSCI/dsh-plugins",
+    "commit": "7ca977b40c4dd15d9d48ca4692f9ba96135b5ec7",
+    "releaseTags": 3,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-12T07:50:23.914Z"
+}

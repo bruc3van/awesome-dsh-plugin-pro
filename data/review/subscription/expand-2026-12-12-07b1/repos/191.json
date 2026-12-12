@@ -1,0 +1,74 @@
+{
+  "full_name": "AliceSync/dsh_search_by_obscura",
+  "originalPosition": 191,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 191,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-12T07:50:42.475Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "e7ed191116912bc6d9f9b89d1308ceef142398fb1c57ffe659973b4ccb632815",
+      "url": "https://github.com/AliceSync/dsh_search_by_obscura/blob/b9605f1687b5507348d21d60c2b29a52e438a9dc/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    },
+    {
+      "path": "README.zh.md",
+      "sha256": "c4a92b1a6b5f4f567b316a27406bfffe3ce5419cf8540127f7cfcb55a644f65e",
+      "url": "https://github.com/AliceSync/dsh_search_by_obscura/blob/b9605f1687b5507348d21d60c2b29a52e438a9dc/README.zh.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-obscura-search",
+      "version": "0.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/AliceSync/dsh_search_by_obscura",
+        "commit": "b9605f1687b5507348d21d60c2b29a52e438a9dc"
+      },
+      "manifestSha256": "312680c62fcd45f1e85521ebacf0d4a09a6d555f8dfbdfedf4b0a3938697936c",
+      "manifestUrl": "https://github.com/AliceSync/dsh_search_by_obscura/blob/b9605f1687b5507348d21d60c2b29a52e438a9dc/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-obscura-search",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1796286630,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/AliceSync/dsh_search_by_obscura",
+              "commit": "b9605f1687b5507348d21d60c2b29a52e438a9dc"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/AliceSync/dsh_search_by_obscura",
+    "commit": "b9605f1687b5507348d21d60c2b29a52e438a9dc",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-12T07:50:43.782Z"
+}

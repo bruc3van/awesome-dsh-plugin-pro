@@ -1,0 +1,71 @@
+{
+  "full_name": "222wcnm/whalekeeper",
+  "originalPosition": 38,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 38,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-12T07:50:07.040Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "9fcfb1d195d6fec88156ba883066e462bc211e2ae212b406579de2019be9bcda",
+      "url": "https://github.com/222wcnm/whalekeeper/blob/7f7c57615846ada08a41abb09099716cfa095461/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-lifecycle",
+      "version": "0.4.2",
+      "path": "plugin/dsh-lifecycle",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/222wcnm/whalekeeper",
+        "commit": "7f7c57615846ada08a41abb09099716cfa095461",
+        "path": "plugin/dsh-lifecycle"
+      },
+      "manifestSha256": "a5143ea6236fda348be68b0ddb06b69160bcd38637442ee35fea0620f1f89506",
+      "manifestUrl": "https://github.com/222wcnm/whalekeeper/blob/7f7c57615846ada08a41abb09099716cfa095461/plugin/dsh-lifecycle/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.1.0-rc.6 <0.3.0-0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-lifecycle",
+        "versions": [
+          {
+            "version": "0.4.2",
+            "publishTimestamp": 1792950450,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/222wcnm/whalekeeper",
+              "commit": "7f7c57615846ada08a41abb09099716cfa095461",
+              "path": "plugin/dsh-lifecycle"
+            },
+            "engines": {
+              "dsh": ">=0.1.0-rc.6 <0.3.0-0"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/222wcnm/whalekeeper",
+    "commit": "7f7c57615846ada08a41abb09099716cfa095461",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-12T07:50:08.194Z"
+}

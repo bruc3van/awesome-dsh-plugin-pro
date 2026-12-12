@@ -1,0 +1,95 @@
+{
+  "full_name": "911638091/dsh-easyconnect-manager",
+  "originalPosition": 80,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 80,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-12T07:50:17.902Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "8e00c4c1b3caad1a28ae25e75cdf5a3a2f71cce8e59ed591be69ed0297144159",
+      "url": "https://github.com/911638091/dsh-easyconnect-manager/blob/e7b40b6e9e30fc8a91988ce0f4b42cbf0e2c33b7/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "https://github.com/911638091/dsh-easyconnect-manager",
+          "command": "dsh plugin --profile <profile> add github:911638091/dsh-easyconnect-manager",
+          "profile": "default"
+        }
+      ]
+    },
+    {
+      "path": "README.en.md",
+      "sha256": "d8eb3c431f89d7d1ea0c27a6137d482f5ac6df7dd3151c2adc018acbbbb22566",
+      "url": "https://github.com/911638091/dsh-easyconnect-manager/blob/e7b40b6e9e30fc8a91988ce0f4b42cbf0e2c33b7/README.en.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "https://github.com/911638091/dsh-easyconnect-manager",
+          "command": "dsh plugin --profile <profile> add github:911638091/dsh-easyconnect-manager",
+          "profile": "default"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-easyconnect-manager",
+      "version": "1.0.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/911638091/dsh-easyconnect-manager",
+        "commit": "e7b40b6e9e30fc8a91988ce0f4b42cbf0e2c33b7"
+      },
+      "manifestSha256": "0a6e86346770061a250dbe71a0f7ffefa091a10fbbc83bb5a2c0f0479bd6789b",
+      "manifestUrl": "https://github.com/911638091/dsh-easyconnect-manager/blob/e7b40b6e9e30fc8a91988ce0f4b42cbf0e2c33b7/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-easyconnect-manager",
+        "versions": [
+          {
+            "version": "1.0.0",
+            "publishTimestamp": 1796439348,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/911638091/dsh-easyconnect-manager",
+              "commit": "e7b40b6e9e30fc8a91988ce0f4b42cbf0e2c33b7"
+            },
+            "engines": {
+              "dsh": ">=0.2.0"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "https://github.com/911638091/dsh-easyconnect-manager",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/911638091/dsh-easyconnect-manager",
+    "commit": "e7b40b6e9e30fc8a91988ce0f4b42cbf0e2c33b7",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-12T07:50:19.224Z"
+}

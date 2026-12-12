@@ -1,0 +1,50 @@
+{
+  "full_name": "911319534/dsh-preset-bridge",
+  "originalPosition": 79,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 79,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-12T07:50:17.871Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "f82b847a734fb9a2d7ac0ef8155d335edd0d6c58501a2fcdc950c0622fb17dbf",
+      "url": "https://github.com/911319534/dsh-preset-bridge/blob/49723cddcf9510eaad80def9dfcca41618b0857c/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@local/preset-bridge",
+      "version": "0.2.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/911319534/dsh-preset-bridge",
+        "commit": "49723cddcf9510eaad80def9dfcca41618b0857c"
+      },
+      "manifestSha256": "32f03411a3ef37ca09bd3bdbdd7a7ef6ff24f1c41275ef2c633a9fcd2517e130",
+      "manifestUrl": "https://github.com/911319534/dsh-preset-bridge/blob/49723cddcf9510eaad80def9dfcca41618b0857c/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/911319534/dsh-preset-bridge",
+    "commit": "49723cddcf9510eaad80def9dfcca41618b0857c",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "manual_install_review",
+  "finishedAt": "2026-12-12T07:50:18.964Z"
+}

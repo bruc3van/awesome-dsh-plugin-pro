@@ -1,0 +1,74 @@
+{
+  "full_name": "962599627/agent-development-constraints",
+  "originalPosition": 84,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 84,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-12T07:50:18.965Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "e1ad5cf17ca1d8ac908e5108ad27faae475b3ed31a2cf90002a8644a2f68f4fb",
+      "url": "https://github.com/962599627/agent-development-constraints/blob/f25ad1250fd3312a1770c2e7392ef11b4b8cc587/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.zh-CN.md",
+      "sha256": "d29fbd716bd72d7647fb159b86b8527f52a3bf77e5a6a8983357ab9ebb9ec265",
+      "url": "https://github.com/962599627/agent-development-constraints/blob/f25ad1250fd3312a1770c2e7392ef11b4b8cc587/README.zh-CN.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "agent-development-constraints",
+      "version": "0.26.8",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/962599627/agent-development-constraints",
+        "commit": "f25ad1250fd3312a1770c2e7392ef11b4b8cc587"
+      },
+      "manifestSha256": "f112e338dec5c3239b518d92f53b6e88ffa5d4a7e579e4b5af3cc6a752c8e282",
+      "manifestUrl": "https://github.com/962599627/agent-development-constraints/blob/f25ad1250fd3312a1770c2e7392ef11b4b8cc587/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "agent-development-constraints",
+        "versions": [
+          {
+            "version": "0.26.8",
+            "publishTimestamp": 1796808354,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/962599627/agent-development-constraints",
+              "commit": "f25ad1250fd3312a1770c2e7392ef11b4b8cc587"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/962599627/agent-development-constraints",
+    "commit": "f25ad1250fd3312a1770c2e7392ef11b4b8cc587",
+    "releaseTags": 11,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-12T07:50:20.274Z"
+}

@@ -1,0 +1,157 @@
+{
+  "full_name": "AlexMillerOvO/dsh-imagen",
+  "originalPosition": 184,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 184,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-12T07:50:40.878Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "2c63bd4aaf7b28958afccf25d63314a3338bcdcf2c17aeec1adee2c727f86ec2",
+      "url": "https://github.com/AlexMillerOvO/dsh-imagen/blob/51145e68bd96e3835a0aefd8f073a104693c6b95/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "dsh-imagen",
+          "command": "dsh plugin --profile desktop add dsh-imagen",
+          "profile": "desktop"
+        },
+        {
+          "install": "https://github.com/AlexMillerOvO/dsh-imagen",
+          "command": "dsh plugin --profile desktop add github:AlexMillerOvO/dsh-imagen",
+          "profile": "desktop"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-imagen",
+      "version": "0.3.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/AlexMillerOvO/dsh-imagen",
+        "commit": "51145e68bd96e3835a0aefd8f073a104693c6b95"
+      },
+      "manifestSha256": "6e140117ba9941dd58eda078ada4e24ba6e713cba49e723b420a99d903a00d61",
+      "manifestUrl": "https://github.com/AlexMillerOvO/dsh-imagen/blob/51145e68bd96e3835a0aefd8f073a104693c6b95/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-imagen",
+        "versions": [
+          {
+            "version": "0.3.0",
+            "publishTimestamp": 1796288657,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/AlexMillerOvO/dsh-imagen",
+              "commit": "51145e68bd96e3835a0aefd8f073a104693c6b95"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "target": "dsh-imagen",
+      "origin": "npm",
+      "name": "dsh-imagen",
+      "status": "eligible_metadata",
+      "plugin": {
+        "name": "dsh-imagen",
+        "title": {
+          "en": "Image generation",
+          "zh": "文生图"
+        },
+        "description": {
+          "en": "Generate and edit images through a configurable image model (Volcengine Ark Seedream, OpenAI-compatible endpoints, Google Gemini), shown inline in the conversation.",
+          "zh": "通过可配置的生图模型生成与修改图片：支持火山方舟 Seedream、OpenAI Images 兼容接口与 Google Gemini，出图直接显示在对话里。"
+        },
+        "homepage": "https://github.com/AlexMillerOvO/dsh-imagen#readme",
+        "repository": {
+          "url": "https://github.com/AlexMillerOvO/dsh-imagen"
+        },
+        "metadata": {
+          "keywords": [
+            "dsh",
+            "dsh-plugin",
+            "deepseek-harness",
+            "image",
+            "image-generation",
+            "text-to-image",
+            "seedream",
+            "ark",
+            "volcengine",
+            "openai-images",
+            "gemini"
+          ]
+        },
+        "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCIgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiByb2xlPSJpbWciIGFyaWEtbGFiZWw9ImRzaC1pbWFnZW4iPjxkZWZzPjxsaW5lYXJHcmFkaWVudCBpZD0ic2t5IiB4MT0iMCIgeTE9IjAiIHgyPSIxIiB5Mj0iMSI+PHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjMWIyYTRhIi8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjMGQxNTI2Ii8+PC9saW5lYXJHcmFkaWVudD48bGluZWFyR3JhZGllbnQgaWQ9Imdsb3ciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAiIHN0b3AtY29sb3I9IiM3Y2M0ZmYiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiMzZjdkZmYiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB4PSIyIiB5PSIyIiB3aWR0aD0iNjAiIGhlaWdodD0iNjAiIHJ4PSIxNCIgZmlsbD0idXJsKCNza3kpIi8+PHJlY3QgeD0iMTAiIHk9IjE4IiB3aWR0aD0iNDQiIGhlaWdodD0iMzAiIHJ4PSI2IiBmaWxsPSJub25lIiBzdHJva2U9InVybCgjZ2xvdykiIHN0cm9rZS13aWR0aD0iMyIvPjxjaXJjbGUgY3g9IjMyIiBjeT0iMzMiIHI9IjgiIGZpbGw9Im5vbmUiIHN0cm9rZT0idXJsKCNnbG93KSIgc3Ryb2tlLXdpZHRoPSIzIi8+PGNpcmNsZSBjeD0iMzIiIGN5PSIzMyIgcj0iMi42IiBmaWxsPSIjN2NjNGZmIi8+PHBhdGggZD0iTTIyIDE4bDMtNWgxNGwzIDUiIGZpbGw9Im5vbmUiIHN0cm9rZT0idXJsKCNnbG93KSIgc3Ryb2tlLXdpZHRoPSIzIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHBhdGggZD0iTTQ2IDEybDEuNiA0LjRMNTIgMThsLTQuNCAxLjZMNDYgMjRsLTEuNi00LjRMNDAgMThsNC40LTEuNnoiIGZpbGw9IiM3Y2M0ZmYiLz48L3N2Zz4=",
+        "versions": [
+          {
+            "version": "0.3.0",
+            "publishTimestamp": 1795660371,
+            "source": {
+              "type": "npm"
+            }
+          }
+        ]
+      },
+      "registrySha256": "3679eb1f2488240ee0051536b3e36f3b83aae9967c8a9e111c155f6a502e59d2",
+      "evidence": [
+        {
+          "name": "dsh-imagen",
+          "version": "0.3.0",
+          "tarball": "https://registry.npmjs.org/dsh-imagen/-/dsh-imagen-0.3.0.tgz",
+          "integrity": "sha512-Y7IwPPGPTeqe1fQhCt6oFu2hDD91op0fl0GTaYKyhFX7ILa2i5XHXvRKkjICW+0Y1XU2aZDJMsR46hijykP9Kw=="
+        }
+      ],
+      "diagnostics": [
+        {
+          "name": "dsh-imagen",
+          "code": "icon_optimized",
+          "status": "info",
+          "reason": "内嵌 SVG 图标精简或转为不超过 72px 的 WebP",
+          "inputSha256": "1d4d82cee342c46cb3460752b78d3bc8afd5bc0ff0bbfd9682c19007a5554308",
+          "outputSha256": "9df7744b75e7aa040fb27374ad666aada02de27820407b81222c27848777aeb7",
+          "inputBytes": 991,
+          "outputBytes": 917
+        }
+      ],
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "dsh-imagen",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    },
+    {
+      "code": "documented_target_not_mapped",
+      "target": "https://github.com/AlexMillerOvO/dsh-imagen",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/AlexMillerOvO/dsh-imagen",
+    "commit": "51145e68bd96e3835a0aefd8f073a104693c6b95",
+    "releaseTags": 3,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-12T07:50:42.170Z"
+}

@@ -1,0 +1,79 @@
+{
+  "full_name": "Adolanium/dsh-phone",
+  "originalPosition": 146,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 146,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-12T07:50:32.640Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "4280cc7a4bbcd629b74224bdc7ccde68bdae156731d73e9ca1445c94511581d3",
+      "url": "https://github.com/Adolanium/dsh-phone/blob/1c1302f1d61f51d6fc3950d09de66dd80dc011b8/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "apps/ios/README.md",
+      "sha256": "54d3481427a5ccb94e8328464313b24419fbaf98d920b941cd300a338ff9b688",
+      "url": "https://github.com/Adolanium/dsh-phone/blob/1c1302f1d61f51d6fc3950d09de66dd80dc011b8/apps/ios/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-plugin-phone-bridge",
+      "version": "1.0.0",
+      "path": "packages/dsh-plugin-phone-bridge",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Adolanium/dsh-phone",
+        "commit": "1c1302f1d61f51d6fc3950d09de66dd80dc011b8",
+        "path": "packages/dsh-plugin-phone-bridge"
+      },
+      "manifestSha256": "ccbcbd97ecf7bf195ad336938462fbc19bb9cefbe56596e0c4c5fd7a7923978f",
+      "manifestUrl": "https://github.com/Adolanium/dsh-phone/blob/1c1302f1d61f51d6fc3950d09de66dd80dc011b8/packages/dsh-plugin-phone-bridge/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.1-rc.1",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-plugin-phone-bridge",
+        "versions": [
+          {
+            "version": "1.0.0",
+            "publishTimestamp": 1792259269,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Adolanium/dsh-phone",
+              "commit": "1c1302f1d61f51d6fc3950d09de66dd80dc011b8",
+              "path": "packages/dsh-plugin-phone-bridge"
+            },
+            "engines": {
+              "dsh": ">=0.2.1-rc.1"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Adolanium/dsh-phone",
+    "commit": "1c1302f1d61f51d6fc3950d09de66dd80dc011b8",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-12T07:50:34.176Z"
+}

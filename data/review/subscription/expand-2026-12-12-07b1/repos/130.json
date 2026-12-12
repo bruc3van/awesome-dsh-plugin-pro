@@ -1,0 +1,69 @@
+{
+  "full_name": "ASwang2205/dsh-xiaomi-ocr",
+  "originalPosition": 130,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 130,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-12T07:50:29.692Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "1652b222470959ed51b2c2dcb824ac9edb30fde50900d973eb5ef4dfa5d55326",
+      "url": "https://github.com/ASwang2205/dsh-xiaomi-ocr/blob/e1015509713ea5e1afeb417f5e5863d029a8ffa2/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-xiaomi-ocr",
+      "version": "0.2.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/ASwang2205/dsh-xiaomi-ocr",
+        "commit": "e1015509713ea5e1afeb417f5e5863d029a8ffa2"
+      },
+      "manifestSha256": "2a2ee8a4455c23a75a45043cee8cc00a806091856d2377678a3522bcc2ef29c5",
+      "manifestUrl": "https://github.com/ASwang2205/dsh-xiaomi-ocr/blob/e1015509713ea5e1afeb417f5e5863d029a8ffa2/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": "^0.1.7-rc.1 || ^0.2.0-rc.1",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-xiaomi-ocr",
+        "versions": [
+          {
+            "version": "0.2.0",
+            "publishTimestamp": 1794658638,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/ASwang2205/dsh-xiaomi-ocr",
+              "commit": "e1015509713ea5e1afeb417f5e5863d029a8ffa2"
+            },
+            "engines": {
+              "dsh": "^0.1.7-rc.1 || ^0.2.0-rc.1"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/ASwang2205/dsh-xiaomi-ocr",
+    "commit": "e1015509713ea5e1afeb417f5e5863d029a8ffa2",
+    "releaseTags": 2,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-12T07:50:30.852Z"
+}

@@ -1,0 +1,66 @@
+{
+  "full_name": "836157055/dsh-teleagent-pool",
+  "originalPosition": 68,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 68,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-12T07:50:14.959Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "6c2e1a24021f58848a7b73a01a8e9c17d6d28b7ff54782bf5cceba302456fa93",
+      "url": "https://github.com/836157055/dsh-teleagent-pool/blob/29a71bdd9e3802cb44233b28c46db7cd811819b0/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-teleagent-pool",
+      "version": "1.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/836157055/dsh-teleagent-pool",
+        "commit": "29a71bdd9e3802cb44233b28c46db7cd811819b0"
+      },
+      "manifestSha256": "8cae322e3d84a4b3ed0ef52eaaabf5a030801db2b90a167dbb40027c6aec24ca",
+      "manifestUrl": "https://github.com/836157055/dsh-teleagent-pool/blob/29a71bdd9e3802cb44233b28c46db7cd811819b0/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-teleagent-pool",
+        "versions": [
+          {
+            "version": "1.1.0",
+            "publishTimestamp": 1793699791,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/836157055/dsh-teleagent-pool",
+              "commit": "29a71bdd9e3802cb44233b28c46db7cd811819b0"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/836157055/dsh-teleagent-pool",
+    "commit": "29a71bdd9e3802cb44233b28c46db7cd811819b0",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-12T07:50:16.068Z"
+}

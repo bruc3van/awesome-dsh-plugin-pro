@@ -1,0 +1,66 @@
+{
+  "full_name": "AkaneRanma/dsh-cron",
+  "originalPosition": 165,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 165,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-12T07:50:37.236Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "2945440281ae267bfdb1c028c2729512a4f16c47fc4554ca15e3bc913bc6dd30",
+      "url": "https://github.com/AkaneRanma/dsh-cron/blob/0d7ba51256007a1526de30a026c7855988352ea3/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-cron",
+      "version": "0.4.1",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/AkaneRanma/dsh-cron",
+        "commit": "0d7ba51256007a1526de30a026c7855988352ea3"
+      },
+      "manifestSha256": "a8b0bae2e7e4836739848a4bf0ca1fb3568a2862abc037f82f92d049814d663e",
+      "manifestUrl": "https://github.com/AkaneRanma/dsh-cron/blob/0d7ba51256007a1526de30a026c7855988352ea3/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-cron",
+        "versions": [
+          {
+            "version": "0.4.1",
+            "publishTimestamp": 1794474599,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/AkaneRanma/dsh-cron",
+              "commit": "0d7ba51256007a1526de30a026c7855988352ea3"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/AkaneRanma/dsh-cron",
+    "commit": "0d7ba51256007a1526de30a026c7855988352ea3",
+    "releaseTags": 3,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-12T07:50:38.295Z"
+}

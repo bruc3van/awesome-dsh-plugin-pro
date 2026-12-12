@@ -1,0 +1,66 @@
+{
+  "full_name": "9Ashwin/dsh-computers",
+  "originalPosition": 87,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 87,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-12T07:50:19.454Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "ececc50c7a4242b21e27f382ed80b088aa44c4d3d16abf6c3965f8beb43ac137",
+      "url": "https://github.com/9Ashwin/dsh-computers/blob/b22a2be03ec6ac2b18c9545fdef0c3917ab9f62c/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-computers",
+      "version": "1.9.9",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/9Ashwin/dsh-computers",
+        "commit": "b22a2be03ec6ac2b18c9545fdef0c3917ab9f62c"
+      },
+      "manifestSha256": "ae9d35573bc7034cfc4c44f59554046adf24c7c131c5c93d481121b58fd6d63d",
+      "manifestUrl": "https://github.com/9Ashwin/dsh-computers/blob/b22a2be03ec6ac2b18c9545fdef0c3917ab9f62c/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-computers",
+        "versions": [
+          {
+            "version": "1.9.9",
+            "publishTimestamp": 1794555397,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/9Ashwin/dsh-computers",
+              "commit": "b22a2be03ec6ac2b18c9545fdef0c3917ab9f62c"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/9Ashwin/dsh-computers",
+    "commit": "b22a2be03ec6ac2b18c9545fdef0c3917ab9f62c",
+    "releaseTags": 28,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-12T07:50:20.545Z"
+}

@@ -1,0 +1,59 @@
+{
+  "full_name": "yesterday06/dsh-Ycp",
+  "originalPosition": 16,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 16,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-12T07:50:00.949Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "07a040d928a06fb6359ee42f7a046b4f107c4013cb08b6a48205651eb0a0b089",
+      "url": "https://github.com/yesterday06/dsh-Ycp/blob/44cd189e32cc20eb6d7321720a99c7353406ce86/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    },
+    {
+      "path": "dsh-Ycp/1.0/README.md",
+      "sha256": "6a021b39f5d9855bb18c3974ba13cc67e606c0f2d159d4192295ad9f31455ebc",
+      "url": "https://github.com/yesterday06/dsh-Ycp/blob/44cd189e32cc20eb6d7321720a99c7353406ce86/dsh-Ycp/1.0/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-Ycp",
+      "version": "0.2.2",
+      "path": "dsh-Ycp/1.0",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/yesterday06/dsh-Ycp",
+        "commit": "44cd189e32cc20eb6d7321720a99c7353406ce86",
+        "path": "dsh-Ycp/1.0"
+      },
+      "manifestSha256": "db1b3dd16a16827ad3e33448d017eadd2bb5a40a87657bbb33c4d697ca0b5112",
+      "manifestUrl": "https://github.com/yesterday06/dsh-Ycp/blob/44cd189e32cc20eb6d7321720a99c7353406ce86/dsh-Ycp/1.0/package.json",
+      "status": "invalid_manifest",
+      "reason": "$.plugins[0].name must be a valid npm package name"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/yesterday06/dsh-Ycp",
+    "commit": "44cd189e32cc20eb6d7321720a99c7353406ce86",
+    "releaseTags": 4,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "manual_install_review",
+  "finishedAt": "2026-12-12T07:50:02.564Z"
+}

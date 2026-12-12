@@ -1,0 +1,145 @@
+{
+  "full_name": "AleixRocal/dsh-subagent-routing",
+  "originalPosition": 179,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 179,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-12T07:50:39.889Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "8aaceffabb4bfbf9459ef10690c88ed2d64cbe891b48c2318f4567a76718df0a",
+      "url": "https://github.com/AleixRocal/dsh-subagent-routing/blob/c93f321a103a72ebe054b3590aa78c6281b01449/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "@aleixrocal/dsh-subagent-routing",
+          "command": "dsh plugin --profile <profile> add @aleixrocal/dsh-subagent-routing",
+          "profile": "default"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@aleixrocal/dsh-subagent-routing",
+      "version": "0.6.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/AleixRocal/dsh-subagent-routing",
+        "commit": "c93f321a103a72ebe054b3590aa78c6281b01449"
+      },
+      "manifestSha256": "8c6054faf1297fa9ee916452a2e9e6ef70ff705bbb43cf01aac96023566c1986",
+      "manifestUrl": "https://github.com/AleixRocal/dsh-subagent-routing/blob/c93f321a103a72ebe054b3590aa78c6281b01449/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "@aleixrocal/dsh-subagent-routing",
+        "versions": [
+          {
+            "version": "0.6.0",
+            "publishTimestamp": 1796370530,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/AleixRocal/dsh-subagent-routing",
+              "commit": "c93f321a103a72ebe054b3590aa78c6281b01449"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "target": "@aleixrocal/dsh-subagent-routing",
+      "origin": "npm",
+      "name": "@aleixrocal/dsh-subagent-routing",
+      "status": "eligible_metadata",
+      "plugin": {
+        "name": "@aleixrocal/dsh-subagent-routing",
+        "title": {
+          "en": "Subagent routing",
+          "ca": "Routing de subagents"
+        },
+        "description": {
+          "en": "Chooses which model a subagent runs: Flash for exploration and mechanical edits, Pro for planning and refactors, Kimi K3 for review. Adds the dsh-subagent-driven skill, the /dsh-subagent-routing command, and a subagent_route tool that answers with the route for a task kind.",
+          "ca": "Tria amb quin model corre cada subagent: Flash per explorar i editar, Pro per planificar i refactoritzar, Kimi K3 per revisar. Afegeix la skill dsh-subagent-driven, la comanda /dsh-subagent-routing i l'eina subagent_route, que respon amb la ruta per a cada tipus de tasca."
+        },
+        "author": "Aleix Rocal",
+        "homepage": "https://github.com/AleixRocal/dsh-subagent-routing#readme",
+        "repository": {
+          "url": "https://github.com/AleixRocal/dsh-subagent-routing"
+        },
+        "metadata": {
+          "keywords": [
+            "dsh",
+            "dsh-plugin",
+            "deepseek",
+            "deepseek-harness",
+            "harness",
+            "subagent",
+            "routing",
+            "model-routing"
+          ]
+        },
+        "icon": "data:image/webp;base64,UklGRnoEAABXRUJQVlA4WAoAAAAQAAAARwAARwAAQUxQSIUBAAARkKNtkyI3f1W1TGdQRMeQUm9mORPfxig8hZlZOPnudYzTNfUHi0/3xn4iYgIwsWiygpMKZm2KwtVmYwpZ3T94dtYUefbsYH9VoDadGNJGk1l0bu4lmEyhhrU+g56zF5qzM9hfh+lEqvqQdA8WHe7kA1GdQHD7Ld1ZoTvf3oaMEbH3bINVRssPJjLKcMSW1bY8go0w9NhFPdHxLgyAYKHPjhV37C9AAMMWnVU7N2GA4Ky+MwgUK78YdQV/LkMTtums3LmFZHjMXFvmI5jh1Tx4OXROr815NtTMg+b/ds7mwdnQC+baMl8MPZoHD2EJW/TanFtIiqWfjLqCP5egEJzR63KeQQDDdn1bMEBwY0CvyTlYgAAw9NhFPdGxB8Ow4YBtPS0PYBgpou/YRh3R8q2KjILgzke61+DOD7chGK+SDoLuUVa4Mw6SKCZVw/qAQc/ZC83ZGeyvwRSTiyHd//aTRf/8tpFggqlNgcWd0w+XTZGXH053FgE1zNQUhath5pqs4KSYHABWUDggzgIAALARAJ0BKkgASAA+lUCaSSWjoiEs1Nu4sBKJYg6tsm9lkG8sJH3+8A94fTTfQA6Xn/Z2BmlVQaJoXkEkuTLqXwPD32BrSQBm5EruWP+haaviaWABE9KTXP55Uhmg0SXQ7LzRVBOu42d2x0YPrNwL1+vUtRZuvJCj9njAJYeaOZyFWHJpDdfyT5LMJIhFagGv358+SiogAAD+/m4ZZhyv+nyvQt+wuSigG4n1N9lmjAy+1rt4pZo+vDDysQmQLPUyDlrh0Oz1gwDa++OjXbrjJNIIOl1QkyWQkISxsTGdRaFqeHOBZr5BxO6FzoL3+VRAIhuzvU/kTw1JNXn/Hmch3s5p8GbkB2prr7VOoLf6i+6aifCdjcH3DPiLmenCtBZl+gTLWVVcokjFlwZhKQsycaiKxfCoCdaQ1QDPh0W6D2To7AYRxhfdlFWQpxMxbv185T69qpgcl/VczsRDobta88vfL8dC/iLpFiTAWfnF+s0qy+jnUUEHywuwk3nwgl+VXCPrM/DNrD5ZhN2JQopXRn79niv/COgCaRDYsz7E4DpVgzgzq6tKAwr2BhXsDCvYGE3feZqHUhFnbxELWeyKxYg8LCkVTw5njKE1CbDAo/d4970UazA9LCZlcL8/2f/1/5BFM4PSM6+VA5nI9JvA+3g3zowtXjzIuh//2nqra71acvB3aZseoAMsYxAE3opJ/b+L+IsfbMs9J48Dt8NZqxSWf++ONm7q2AW91kCU3d/KJyH1DJpwnv5iW5QMDRXa2jMaQVhuforNZcQyCP1MDvOIj8mWJXJb6+S5y3qmoWwxXEq8kPfLWGJBiNzOJapqJR6Vogp14EdHlwl5FaEwXExXPIntcJZ976QWt8ipI6GbPZZU/VHV+bK1nuZVolT5WCs89pcAHul3MEBEWDfqIQxMXWwRbYESqw87mZuX8SDN12f6vvZ1eI8pXeiAAAA=",
+        "versions": [
+          {
+            "version": "0.6.0",
+            "publishTimestamp": 1796371307,
+            "source": {
+              "type": "npm"
+            }
+          }
+        ]
+      },
+      "registrySha256": "08f344943d906bf5f80aa05789cef1449c2b544fa72213663e1ff22f025cfaf9",
+      "evidence": [
+        {
+          "name": "@aleixrocal/dsh-subagent-routing",
+          "version": "0.6.0",
+          "tarball": "https://registry.npmjs.org/@aleixrocal/dsh-subagent-routing/-/dsh-subagent-routing-0.6.0.tgz",
+          "integrity": "sha512-WBuB11BiPWsgZqJwBIuTZxJoforxAsX3wuL9dW1De1eW2JnhdFAHk15RhDhMUJ9Z5cQZvnfkyUcNAy0BfL9Y+w=="
+        }
+      ],
+      "diagnostics": [
+        {
+          "name": "@aleixrocal/dsh-subagent-routing",
+          "code": "icon_optimized",
+          "status": "info",
+          "reason": "内嵌位图图标重编码为不超过 72px 的 WebP",
+          "inputSha256": "99b36da9533c808cb9f36f190a974232c93e3a2479708dfc938827c31525ff05",
+          "outputSha256": "20fc0d1073106257f8f2b6a1aa379ebe26058d4dea81c306639e1a6915143145",
+          "inputBytes": 11662,
+          "outputBytes": 1154
+        }
+      ],
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "@aleixrocal/dsh-subagent-routing",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/AleixRocal/dsh-subagent-routing",
+    "commit": "c93f321a103a72ebe054b3590aa78c6281b01449",
+    "releaseTags": 8,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-12T07:50:41.392Z"
+}

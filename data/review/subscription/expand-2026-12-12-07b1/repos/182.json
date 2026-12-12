@@ -1,0 +1,77 @@
+{
+  "full_name": "Alen-Leo/dsh-plugin-sidechat",
+  "originalPosition": 182,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 182,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-12T07:50:40.750Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "2d6628cbfc00735fe3a1b86de3e810ae1f17de18849156a68ff1800307badbbd",
+      "url": "https://github.com/Alen-Leo/dsh-plugin-sidechat/blob/b4801ef524feb097e85e23e68842afb453ba151a/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.zh-CN.md",
+      "sha256": "f1d4898978fcf03589e36f5fddd417400c6f7f9367b85cc76a254c02fbb4f028",
+      "url": "https://github.com/Alen-Leo/dsh-plugin-sidechat/blob/b4801ef524feb097e85e23e68842afb453ba151a/README.zh-CN.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-plugin-sidechat",
+      "version": "0.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Alen-Leo/dsh-plugin-sidechat",
+        "commit": "b4801ef524feb097e85e23e68842afb453ba151a"
+      },
+      "manifestSha256": "9b33b27aacf8ab01f48955f18ba5ba661dfca1df1e07ec3f6d5a59452074ed89",
+      "manifestUrl": "https://github.com/Alen-Leo/dsh-plugin-sidechat/blob/b4801ef524feb097e85e23e68842afb453ba151a/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.2-rc.5 <0.3.0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-plugin-sidechat",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1796228536,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Alen-Leo/dsh-plugin-sidechat",
+              "commit": "b4801ef524feb097e85e23e68842afb453ba151a"
+            },
+            "engines": {
+              "dsh": ">=0.2.2-rc.5 <0.3.0"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Alen-Leo/dsh-plugin-sidechat",
+    "commit": "b4801ef524feb097e85e23e68842afb453ba151a",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-12T07:50:42.056Z"
+}

@@ -1,0 +1,106 @@
+{
+  "full_name": "8778fkv694-hub/dsh-orchestrator",
+  "originalPosition": 72,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 72,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-12T07:50:15.613Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "844b2b625e616bdb41290d68c4f101b2ad1180ecfdfd7ac3650da6aed8984197",
+      "url": "https://github.com/8778fkv694-hub/dsh-orchestrator/blob/c3fed79e2d03a40bbf95bcbd7aa8aa7fa75b7017/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    },
+    {
+      "path": "README.en.md",
+      "sha256": "166db542201b67083c9229a99cf7bd9d0ac8457068832736e79b4ea3bb78043a",
+      "url": "https://github.com/8778fkv694-hub/dsh-orchestrator/blob/c3fed79e2d03a40bbf95bcbd7aa8aa7fa75b7017/README.en.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    },
+    {
+      "path": "docs/evidence/2026-10-30-dashboard-v5/README.md",
+      "sha256": "09575f9ff67c7c7116440eb463c404c0471e0c956ce7785e838f0d907ba44fd4",
+      "url": "https://github.com/8778fkv694-hub/dsh-orchestrator/blob/c3fed79e2d03a40bbf95bcbd7aa8aa7fa75b7017/docs/evidence/2026-10-30-dashboard-v5/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "docs/evidence/2026-10-30-viewer/README.md",
+      "sha256": "662e13614e8454e3d08130f5b62a4c40eb9d8881ca3d22fb67a770fa0cfa339c",
+      "url": "https://github.com/8778fkv694-hub/dsh-orchestrator/blob/c3fed79e2d03a40bbf95bcbd7aa8aa7fa75b7017/docs/evidence/2026-10-30-viewer/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "entry/README.md",
+      "sha256": "6f76fba922176fcc9816b32bd5441fa6181f45055c2bcb0e8005b1a46aabed2d",
+      "url": "https://github.com/8778fkv694-hub/dsh-orchestrator/blob/c3fed79e2d03a40bbf95bcbd7aa8aa7fa75b7017/entry/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "docs/evidence/2026-10-30-entry-integration/README.md",
+      "sha256": "4f4cdca61247532f8fea946a04a20ce29d4303eeca848e5ff91914e6a82793fd",
+      "url": "https://github.com/8778fkv694-hub/dsh-orchestrator/blob/c3fed79e2d03a40bbf95bcbd7aa8aa7fa75b7017/docs/evidence/2026-10-30-entry-integration/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-orchestrator",
+      "version": "0.1.0-alpha.1",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/8778fkv694-hub/dsh-orchestrator",
+        "commit": "c3fed79e2d03a40bbf95bcbd7aa8aa7fa75b7017"
+      },
+      "manifestSha256": "02fe38ae894578f2cbbc706e54d266420742933291739ef8242c67595b99feef",
+      "manifestUrl": "https://github.com/8778fkv694-hub/dsh-orchestrator/blob/c3fed79e2d03a40bbf95bcbd7aa8aa7fa75b7017/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-orchestrator",
+        "versions": [
+          {
+            "version": "0.1.0-alpha.1",
+            "publishTimestamp": 1794568560,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/8778fkv694-hub/dsh-orchestrator",
+              "commit": "c3fed79e2d03a40bbf95bcbd7aa8aa7fa75b7017"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/8778fkv694-hub/dsh-orchestrator",
+    "commit": "c3fed79e2d03a40bbf95bcbd7aa8aa7fa75b7017",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-12T07:50:17.901Z"
+}

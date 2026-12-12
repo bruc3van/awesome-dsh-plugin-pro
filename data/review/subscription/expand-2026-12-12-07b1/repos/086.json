@@ -1,0 +1,116 @@
+{
+  "full_name": "98ShufangZheng/research-focus-timer",
+  "originalPosition": 86,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 86,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-12T07:50:19.224Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "a117964f2b263bf02ea49e6838a181c4318829d07df82fd54972e0b2e0ba4141",
+      "url": "https://github.com/98ShufangZheng/research-focus-timer/blob/ff13d72a0993a2f1f90dfa4851fdf1956b6c20df/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "https://github.com/98ShufangZheng/research-focus-timer",
+          "command": "dsh plugin --profile <profile> add github:98ShufangZheng/research-focus-timer",
+          "profile": "default"
+        },
+        {
+          "install": "dsh-research-focus-timer",
+          "command": "dsh plugin --profile <profile> add dsh-research-focus-timer",
+          "profile": "default"
+        }
+      ]
+    },
+    {
+      "path": "README.zh-CN.md",
+      "sha256": "4a4977590baaae6f4aac5f1d5c3ae940e74838892ac227fc0c9b8dc7b755a3be",
+      "url": "https://github.com/98ShufangZheng/research-focus-timer/blob/ff13d72a0993a2f1f90dfa4851fdf1956b6c20df/README.zh-CN.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "https://github.com/98ShufangZheng/research-focus-timer",
+          "command": "dsh plugin --profile <profile> add github:98ShufangZheng/research-focus-timer",
+          "profile": "default"
+        },
+        {
+          "install": "dsh-research-focus-timer",
+          "command": "dsh plugin --profile <profile> add dsh-research-focus-timer",
+          "profile": "default"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-research-focus-timer",
+      "version": "0.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/98ShufangZheng/research-focus-timer",
+        "commit": "ff13d72a0993a2f1f90dfa4851fdf1956b6c20df"
+      },
+      "manifestSha256": "aa5e85f4c69c0fb6177026c7155492771d389be4f25889e15a4abad59d981b0c",
+      "manifestUrl": "https://github.com/98ShufangZheng/research-focus-timer/blob/ff13d72a0993a2f1f90dfa4851fdf1956b6c20df/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.2-rc.5 <0.3.0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-research-focus-timer",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1796005116,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/98ShufangZheng/research-focus-timer",
+              "commit": "ff13d72a0993a2f1f90dfa4851fdf1956b6c20df"
+            },
+            "engines": {
+              "dsh": ">=0.2.2-rc.5 <0.3.0"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "target": "dsh-research-focus-timer",
+      "origin": "npm",
+      "status": "source_not_found",
+      "reason": "npm registry 404"
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "https://github.com/98ShufangZheng/research-focus-timer",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    },
+    {
+      "code": "documented_target_not_mapped",
+      "target": "dsh-research-focus-timer",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/98ShufangZheng/research-focus-timer",
+    "commit": "ff13d72a0993a2f1f90dfa4851fdf1956b6c20df",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-12T07:50:20.623Z"
+}

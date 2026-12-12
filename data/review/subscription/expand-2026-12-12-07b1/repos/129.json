@@ -1,0 +1,50 @@
+{
+  "full_name": "ASharpHand/dsh-zotero-paper-reader",
+  "originalPosition": 129,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 129,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-12T07:50:29.257Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "a35bb01e3196b62e37292b865e55cf2b791295d0e0cecdb6a630f4864f084348",
+      "url": "https://github.com/ASharpHand/dsh-zotero-paper-reader/blob/8c2be90ce1bf9a44e672d54dc8616b969706cfaf/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@local/dsh-paper-reader",
+      "version": "1.2.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/ASharpHand/dsh-zotero-paper-reader",
+        "commit": "8c2be90ce1bf9a44e672d54dc8616b969706cfaf"
+      },
+      "manifestSha256": "d77391d23d792b58cc2eba0f2ba61b6f5f3213628cd7a628c2c6f496f8a2ee7e",
+      "manifestUrl": "https://github.com/ASharpHand/dsh-zotero-paper-reader/blob/8c2be90ce1bf9a44e672d54dc8616b969706cfaf/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/ASharpHand/dsh-zotero-paper-reader",
+    "commit": "8c2be90ce1bf9a44e672d54dc8616b969706cfaf",
+    "releaseTags": 4,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-12T07:50:30.266Z"
+}

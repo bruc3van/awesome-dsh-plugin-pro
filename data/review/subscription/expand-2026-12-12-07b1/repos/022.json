@@ -1,0 +1,71 @@
+{
+  "full_name": "zhong-1212/dsh-plugins",
+  "originalPosition": 22,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 22,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-12T07:50:02.733Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "43a3fdad9eb43f8c6e8f768fe5bdb052fa63f22694d4f9a5caffbb0adff69f6a",
+      "url": "https://github.com/zhong-1212/dsh-plugins/blob/fab41195cad0876efb73e20833936ee2729e6ffe/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-prompt-tweak",
+      "version": "1.0.0",
+      "path": "plugins/dsh-prompt-tweak",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/zhong-1212/dsh-plugins",
+        "commit": "fab41195cad0876efb73e20833936ee2729e6ffe",
+        "path": "plugins/dsh-prompt-tweak"
+      },
+      "manifestSha256": "4ef15699a5f3001bc2eb29d106fe3df13ab6450bff3146a9676b560dfab7bb63",
+      "manifestUrl": "https://github.com/zhong-1212/dsh-plugins/blob/fab41195cad0876efb73e20833936ee2729e6ffe/plugins/dsh-prompt-tweak/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": "^0.2.0-rc.1",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-prompt-tweak",
+        "versions": [
+          {
+            "version": "1.0.0",
+            "publishTimestamp": 1793344634,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/zhong-1212/dsh-plugins",
+              "commit": "fab41195cad0876efb73e20833936ee2729e6ffe",
+              "path": "plugins/dsh-prompt-tweak"
+            },
+            "engines": {
+              "dsh": "^0.2.0-rc.1"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/zhong-1212/dsh-plugins",
+    "commit": "fab41195cad0876efb73e20833936ee2729e6ffe",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-12T07:50:03.918Z"
+}

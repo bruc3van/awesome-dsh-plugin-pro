@@ -1,0 +1,66 @@
+{
+  "full_name": "AkiNoYo-desu/dsh-kimi-channel-guard",
+  "originalPosition": 169,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 169,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-12T07:50:37.980Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "6edf7a997a49169e288316533f86273e6e76b2d71a0399317317c2285e987811",
+      "url": "https://github.com/AkiNoYo-desu/dsh-kimi-channel-guard/blob/9a77ff31cb51311521befafc4048a291c4510a2e/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-kimi-channel-guard",
+      "version": "1.0.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/AkiNoYo-desu/dsh-kimi-channel-guard",
+        "commit": "9a77ff31cb51311521befafc4048a291c4510a2e"
+      },
+      "manifestSha256": "af78ab2c5b08b0b2e943b6f58a04a0f76df1154ddc9623ee0d7a5ee905a58975",
+      "manifestUrl": "https://github.com/AkiNoYo-desu/dsh-kimi-channel-guard/blob/9a77ff31cb51311521befafc4048a291c4510a2e/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-kimi-channel-guard",
+        "versions": [
+          {
+            "version": "1.0.0",
+            "publishTimestamp": 1793355492,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/AkiNoYo-desu/dsh-kimi-channel-guard",
+              "commit": "9a77ff31cb51311521befafc4048a291c4510a2e"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/AkiNoYo-desu/dsh-kimi-channel-guard",
+    "commit": "9a77ff31cb51311521befafc4048a291c4510a2e",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-12T07:50:39.070Z"
+}

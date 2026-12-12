@@ -1,0 +1,119 @@
+{
+  "full_name": "zz12138111/dsh-context-governance",
+  "originalPosition": 28,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 28,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-12T07:50:04.363Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "0b7d4bbb20fc83c01201c1d6c1336a762fd1f60be06a2a2f2b67952b0d4f761c",
+      "url": "https://github.com/zz12138111/dsh-context-governance/blob/819499149dafc4d5759a2638e29839de565ebd99/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "g4-probe",
+      "version": "0.0.1",
+      "path": "analysis/req-20261025-09/g4-probe-src",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/zz12138111/dsh-context-governance",
+        "commit": "819499149dafc4d5759a2638e29839de565ebd99",
+        "path": "analysis/req-20261025-09/g4-probe-src"
+      },
+      "manifestSha256": "05e4991f10bba30882c6b0735cda76752874af4f57c1198830a0458c7da43768",
+      "manifestUrl": "https://github.com/zz12138111/dsh-context-governance/blob/819499149dafc4d5759a2638e29839de565ebd99/analysis/req-20261025-09/g4-probe-src/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "gate-probe",
+      "version": "0.0.1",
+      "path": "analysis/req-20261025-09/gate-probe-src",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/zz12138111/dsh-context-governance",
+        "commit": "819499149dafc4d5759a2638e29839de565ebd99",
+        "path": "analysis/req-20261025-09/gate-probe-src"
+      },
+      "manifestSha256": "4a078bd921893e2835804324640bfdecbbc89976127b53f88b1ea0e765015964",
+      "manifestUrl": "https://github.com/zz12138111/dsh-context-governance/blob/819499149dafc4d5759a2638e29839de565ebd99/analysis/req-20261025-09/gate-probe-src/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "@local/dsh-cg-stub",
+      "version": "0.0.1",
+      "path": "packages/cg-stub",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/zz12138111/dsh-context-governance",
+        "commit": "819499149dafc4d5759a2638e29839de565ebd99",
+        "path": "packages/cg-stub"
+      },
+      "manifestSha256": "439557ebc4a4c0fee590641bce258f72f6a10d2db58fecd64fabc775aca9561a",
+      "manifestUrl": "https://github.com/zz12138111/dsh-context-governance/blob/819499149dafc4d5759a2638e29839de565ebd99/packages/cg-stub/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-context-governance",
+      "version": "1.1.1",
+      "path": "packages/dsh-context-governance",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/zz12138111/dsh-context-governance",
+        "commit": "819499149dafc4d5759a2638e29839de565ebd99",
+        "path": "packages/dsh-context-governance"
+      },
+      "manifestSha256": "67434ee2254cd0ea8c7a1c1cb07cf1fe171707e0f946650b9ea4458849e9d621",
+      "manifestUrl": "https://github.com/zz12138111/dsh-context-governance/blob/819499149dafc4d5759a2638e29839de565ebd99/packages/dsh-context-governance/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.1-rc.2 <0.2.2-0 || >=0.2.2-rc.3 <0.3.0-0 || >=0.3.0-0 <0.4.0-0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-context-governance",
+        "versions": [
+          {
+            "version": "1.1.1",
+            "publishTimestamp": 1797041375,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/zz12138111/dsh-context-governance",
+              "commit": "819499149dafc4d5759a2638e29839de565ebd99",
+              "path": "packages/dsh-context-governance"
+            },
+            "engines": {
+              "dsh": ">=0.2.1-rc.2 <0.2.2-0 || >=0.2.2-rc.3 <0.3.0-0 || >=0.3.0-0 <0.4.0-0"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/zz12138111/dsh-context-governance",
+    "commit": "819499149dafc4d5759a2638e29839de565ebd99",
+    "releaseTags": 9,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-12T07:50:06.481Z"
+}

@@ -1,0 +1,275 @@
+{
+  "full_name": "15926719006/dsh-plugins-market",
+  "originalPosition": 32,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 32,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-12T07:50:05.043Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "1210784e48cf86d53c48426f8bc0a8a76c53544860c7f5826409e286cf9c53ce",
+      "url": "https://github.com/15926719006/dsh-plugins-market/blob/4b2142445ddd9ad93b912902b406c25ab1274f27/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@local/dsh-advisor",
+      "version": "0.1.1",
+      "path": "plugins/dsh-advisor",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/15926719006/dsh-plugins-market",
+        "commit": "4b2142445ddd9ad93b912902b406c25ab1274f27",
+        "path": "plugins/dsh-advisor"
+      },
+      "manifestSha256": "176047ff7d5a36f441f628ed147ed9e2e409cceb7eb152f8a71dd3b4af8deb35",
+      "manifestUrl": "https://github.com/15926719006/dsh-plugins-market/blob/4b2142445ddd9ad93b912902b406c25ab1274f27/plugins/dsh-advisor/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "@local/dsh-autocomplete",
+      "version": "0.1.0",
+      "path": "plugins/dsh-autocomplete",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/15926719006/dsh-plugins-market",
+        "commit": "4b2142445ddd9ad93b912902b406c25ab1274f27",
+        "path": "plugins/dsh-autocomplete"
+      },
+      "manifestSha256": "e758ed05534407f9e01b64647234bb5c852093048812882082478cbc37e06c80",
+      "manifestUrl": "https://github.com/15926719006/dsh-plugins-market/blob/4b2142445ddd9ad93b912902b406c25ab1274f27/plugins/dsh-autocomplete/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "@local/cost-stat",
+      "version": "1.1.0",
+      "path": "plugins/dsh-cost-stat",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/15926719006/dsh-plugins-market",
+        "commit": "4b2142445ddd9ad93b912902b406c25ab1274f27",
+        "path": "plugins/dsh-cost-stat"
+      },
+      "manifestSha256": "8a101432b5c9b7a970ea0497ef255a5897956b6f4d953bc46582ec5dec2c7f42",
+      "manifestUrl": "https://github.com/15926719006/dsh-plugins-market/blob/4b2142445ddd9ad93b912902b406c25ab1274f27/plugins/dsh-cost-stat/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "@local/dsh-dot",
+      "version": "0.2.0",
+      "path": "plugins/dsh-dot",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/15926719006/dsh-plugins-market",
+        "commit": "4b2142445ddd9ad93b912902b406c25ab1274f27",
+        "path": "plugins/dsh-dot"
+      },
+      "manifestSha256": "e69f18f4d01283b2468d510a31794e8aaf8bd0e6d814ea1103078d759cfb42b2",
+      "manifestUrl": "https://github.com/15926719006/dsh-plugins-market/blob/4b2142445ddd9ad93b912902b406c25ab1274f27/plugins/dsh-dot/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "@local/dsh-fast-read",
+      "version": "0.2.0",
+      "path": "plugins/dsh-fast-read",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/15926719006/dsh-plugins-market",
+        "commit": "4b2142445ddd9ad93b912902b406c25ab1274f27",
+        "path": "plugins/dsh-fast-read"
+      },
+      "manifestSha256": "2edeef73850ece64b075b9874a6c0e18675d610ac852d4ac6da1cdc21c5897ce",
+      "manifestUrl": "https://github.com/15926719006/dsh-plugins-market/blob/4b2142445ddd9ad93b912902b406c25ab1274f27/plugins/dsh-fast-read/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "@local/dsh-meeting-notes",
+      "version": "0.2.2",
+      "path": "plugins/dsh-meeting-notes",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/15926719006/dsh-plugins-market",
+        "commit": "4b2142445ddd9ad93b912902b406c25ab1274f27",
+        "path": "plugins/dsh-meeting-notes"
+      },
+      "manifestSha256": "a24667ed4acce851978bf577ae61d70f28160afcefc6c8647479796431905a0c",
+      "manifestUrl": "https://github.com/15926719006/dsh-plugins-market/blob/4b2142445ddd9ad93b912902b406c25ab1274f27/plugins/dsh-meeting-notes/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "@local/dsh-opencode-quota",
+      "version": "0.1.3",
+      "path": "plugins/dsh-opencode-quota",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/15926719006/dsh-plugins-market",
+        "commit": "4b2142445ddd9ad93b912902b406c25ab1274f27",
+        "path": "plugins/dsh-opencode-quota"
+      },
+      "manifestSha256": "ff23137000be58b76fa5db7b2ce40450ba2d24732611b177cc4a0489f8b2ca0c",
+      "manifestUrl": "https://github.com/15926719006/dsh-plugins-market/blob/4b2142445ddd9ad93b912902b406c25ab1274f27/plugins/dsh-opencode-quota/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "@local/dsh-pinned-top",
+      "version": "0.2.1",
+      "path": "plugins/dsh-pinned-top",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/15926719006/dsh-plugins-market",
+        "commit": "4b2142445ddd9ad93b912902b406c25ab1274f27",
+        "path": "plugins/dsh-pinned-top"
+      },
+      "manifestSha256": "5c0c97824b77c8c11501df4c125d3e6e33a57cb2fff7b1e8c389f7c87d3d0b52",
+      "manifestUrl": "https://github.com/15926719006/dsh-plugins-market/blob/4b2142445ddd9ad93b912902b406c25ab1274f27/plugins/dsh-pinned-top/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "@local/dsh-plugin-export",
+      "version": "0.1.0",
+      "path": "plugins/dsh-plugin-export",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/15926719006/dsh-plugins-market",
+        "commit": "4b2142445ddd9ad93b912902b406c25ab1274f27",
+        "path": "plugins/dsh-plugin-export"
+      },
+      "manifestSha256": "582b210758b3d7662dfdfa9ef9f6907a2fa9bb85bc77ac4c0a04b714f123ee18",
+      "manifestUrl": "https://github.com/15926719006/dsh-plugins-market/blob/4b2142445ddd9ad93b912902b406c25ab1274f27/plugins/dsh-plugin-export/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "@local/dsh-plugin-panel-tight",
+      "version": "0.1.1",
+      "path": "plugins/dsh-plugin-panel-tight",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/15926719006/dsh-plugins-market",
+        "commit": "4b2142445ddd9ad93b912902b406c25ab1274f27",
+        "path": "plugins/dsh-plugin-panel-tight"
+      },
+      "manifestSha256": "4795281cc054309ca130853704cdf2b4f5d40c7fcac4c9b373db5b38f6f04f84",
+      "manifestUrl": "https://github.com/15926719006/dsh-plugins-market/blob/4b2142445ddd9ad93b912902b406c25ab1274f27/plugins/dsh-plugin-panel-tight/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "@local/dsh-remote-pair",
+      "version": "0.2.1",
+      "path": "plugins/dsh-remote-pair",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/15926719006/dsh-plugins-market",
+        "commit": "4b2142445ddd9ad93b912902b406c25ab1274f27",
+        "path": "plugins/dsh-remote-pair"
+      },
+      "manifestSha256": "68ce6f98c87b9518acd8398bd7d6835077524f48d722188084093780e18ced64",
+      "manifestUrl": "https://github.com/15926719006/dsh-plugins-market/blob/4b2142445ddd9ad93b912902b406c25ab1274f27/plugins/dsh-remote-pair/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "@local/session-rename",
+      "version": "0.1.2",
+      "path": "plugins/dsh-session-rename",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/15926719006/dsh-plugins-market",
+        "commit": "4b2142445ddd9ad93b912902b406c25ab1274f27",
+        "path": "plugins/dsh-session-rename"
+      },
+      "manifestSha256": "6e4a964196af15c7767f6282ecb7f9416b203110149a9adf0e18cebae25319e6",
+      "manifestUrl": "https://github.com/15926719006/dsh-plugins-market/blob/4b2142445ddd9ad93b912902b406c25ab1274f27/plugins/dsh-session-rename/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "@local/dsh-task-notify",
+      "version": "0.2.2",
+      "path": "plugins/dsh-task-notify",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/15926719006/dsh-plugins-market",
+        "commit": "4b2142445ddd9ad93b912902b406c25ab1274f27",
+        "path": "plugins/dsh-task-notify"
+      },
+      "manifestSha256": "3510c9b5f66651fcddb637e0fd7bad701c474d6baddf236b4a970454104c1c3e",
+      "manifestUrl": "https://github.com/15926719006/dsh-plugins-market/blob/4b2142445ddd9ad93b912902b406c25ab1274f27/plugins/dsh-task-notify/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "@local/turn-duration",
+      "version": "1.0.1",
+      "path": "plugins/dsh-turn-duration",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/15926719006/dsh-plugins-market",
+        "commit": "4b2142445ddd9ad93b912902b406c25ab1274f27",
+        "path": "plugins/dsh-turn-duration"
+      },
+      "manifestSha256": "a192bd692314a5eaba9b26efca5fe4999aeba63062ca48e05386c105cc77fbd9",
+      "manifestUrl": "https://github.com/15926719006/dsh-plugins-market/blob/4b2142445ddd9ad93b912902b406c25ab1274f27/plugins/dsh-turn-duration/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "@local/dsh-workbench",
+      "version": "0.1.0",
+      "path": "plugins/dsh-workbench",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/15926719006/dsh-plugins-market",
+        "commit": "4b2142445ddd9ad93b912902b406c25ab1274f27",
+        "path": "plugins/dsh-workbench"
+      },
+      "manifestSha256": "b04be4c3e72ca7c532b46bf74ef6dee7154582686452cbea30924dde3f1981af",
+      "manifestUrl": "https://github.com/15926719006/dsh-plugins-market/blob/4b2142445ddd9ad93b912902b406c25ab1274f27/plugins/dsh-workbench/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/15926719006/dsh-plugins-market",
+    "commit": "4b2142445ddd9ad93b912902b406c25ab1274f27",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-12T07:50:09.516Z"
+}

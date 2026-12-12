@@ -1,0 +1,40 @@
+{
+  "full_name": "334456777/dsh_plugins",
+  "originalPosition": 39,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 39,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-12T07:50:07.255Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "a7007af8466535f158533d3c8bd5446eadc66e296c9c932bbc8d44fb7689af62",
+      "url": "https://github.com/334456777/dsh_plugins/blob/9858ca38a92e502616c64de2b50d63dab2c426fa/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/334456777/dsh_plugins",
+    "commit": "9858ca38a92e502616c64de2b50d63dab2c426fa",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "rootManifest": {
+    "name": null,
+    "version": null,
+    "dsh": null,
+    "engines": null
+  },
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-12T07:50:08.679Z"
+}

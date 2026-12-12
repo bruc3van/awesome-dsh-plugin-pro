@@ -1,0 +1,51 @@
+{
+  "full_name": "AMap-Web/gaode-dsh-experts",
+  "originalPosition": 118,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 118,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-12T07:50:26.347Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "a40a4566acc4ff3dfd6dfb985cef77b021a18260b7bdeb72430b2c4b7091d6e3",
+      "url": "https://github.com/AMap-Web/gaode-dsh-experts/blob/b2d3e2e248344eeccc4a7048460c3648304f9f7a/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@gaode/dsh-experts",
+      "version": "0.1.6",
+      "path": "src",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/AMap-Web/gaode-dsh-experts",
+        "commit": "b2d3e2e248344eeccc4a7048460c3648304f9f7a",
+        "path": "src"
+      },
+      "manifestSha256": "9c2f3e5bbaec43a9bad9c556968453f0dbb23f48c4287f8e9e74a18a89e15c1e",
+      "manifestUrl": "https://github.com/AMap-Web/gaode-dsh-experts/blob/b2d3e2e248344eeccc4a7048460c3648304f9f7a/src/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/AMap-Web/gaode-dsh-experts",
+    "commit": "b2d3e2e248344eeccc4a7048460c3648304f9f7a",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "manual_install_review",
+  "finishedAt": "2026-12-12T07:50:27.469Z"
+}

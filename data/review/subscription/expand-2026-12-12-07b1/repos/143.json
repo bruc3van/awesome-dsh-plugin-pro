@@ -1,0 +1,165 @@
+{
+  "full_name": "Ade-hale/dsh-session-eraser",
+  "originalPosition": 143,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 143,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-12T07:50:32.133Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "4cad6cbe9343aaf73743bf519c2c53bfe46c891c610818be91673b86d49a2101",
+      "url": "https://github.com/Ade-hale/dsh-session-eraser/blob/aee73c1fff29ba955207073ec4355e8f99313c77/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "dsh-session-eraser",
+          "command": "dsh plugin --profile <name> add dsh-session-eraser",
+          "profile": "default"
+        }
+      ]
+    },
+    {
+      "path": "README.en.md",
+      "sha256": "ff0dd5c09bff1eb53532534f6696baeaea4a098548e4a6190c1686bf1bf99b9c",
+      "url": "https://github.com/Ade-hale/dsh-session-eraser/blob/aee73c1fff29ba955207073ec4355e8f99313c77/README.en.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "dsh-session-eraser",
+          "command": "dsh plugin --profile <name> add dsh-session-eraser",
+          "profile": "default"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-session-eraser",
+      "version": "0.2.2",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Ade-hale/dsh-session-eraser",
+        "commit": "aee73c1fff29ba955207073ec4355e8f99313c77"
+      },
+      "manifestSha256": "8516bcfc57f100023507318306961ec68bb7e343d710f040595fb952ef524da2",
+      "manifestUrl": "https://github.com/Ade-hale/dsh-session-eraser/blob/aee73c1fff29ba955207073ec4355e8f99313c77/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.2-rc.5",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-session-eraser",
+        "versions": [
+          {
+            "version": "0.2.2",
+            "publishTimestamp": 1795760645,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Ade-hale/dsh-session-eraser",
+              "commit": "aee73c1fff29ba955207073ec4355e8f99313c77"
+            },
+            "engines": {
+              "dsh": ">=0.2.2-rc.5"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "target": "dsh-session-eraser",
+      "origin": "npm",
+      "name": "dsh-session-eraser",
+      "status": "eligible_metadata",
+      "plugin": {
+        "name": "dsh-session-eraser",
+        "title": {
+          "en": "Delete session",
+          "zh": "删除会话"
+        },
+        "description": {
+          "en": "Adds Delete session and Trash entries to the session context menu. Deleting asks first: choosing Delete session opens a small card at the pointer asking whether to delete, with No (highlighted) and Yes; it never takes focus, and clicking No, clicking elsewhere, or pressing Esc closes it, while Yes performs the delete. A session that is still running is refused. A delete moves the session directory into $DSH_HOME/session-delete-trash/ instead of unlinking it, clears the projection cache, the workspace mount, the pin and the archive reference, and broadcasts the official removed event, so the sidebar updates without a page refresh. Trash opens a panel listing each entry with its session directory, workspace, deletion time and size, where an entry can be restored to its original workspace, purged individually, or the whole trash emptied. Entries older than the retention window (30 days by default, tunable with DSH_SESSION_DELETE_RETENTION_DAYS) are purged permanently when the trash is listed or a delete runs. Every Host route enforces a same-origin check (Origin/Host and Sec-Fetch-Site), so a page on another site cannot call it.",
+          "zh": "在会话右键菜单里增加「删除会话」与「回收站」。删除会先问：点「删除会话」后，在鼠标位置弹出一个小卡片询问是否删除，红色高亮的是「否」；它不抢焦点，点「否」、点别处或按 Esc 都会收起，选「是」才会真正删除。仍在运行的会话拒绝删除。删除会把会话目录移入 $DSH_HOME/session-delete-trash/ 而不是直接抹掉，同时清掉投影缓存、工作区挂载、置顶与归档引用，并广播官方 removed 事件，所以侧栏立即更新且不需要刷新页面。「回收站」会打开一个列表面板，显示每个条目的会话目录、所属工作区、删除时间与体积，可一键还原到原工作区、彻底删除单条或清空回收站；超过保留期（默认 30 天，可用 DSH_SESSION_DELETE_RETENTION_DAYS 调整）的条目在列举或删除时自动永久清除。所有 Host 路由都做同源校验（Origin/Host 与 Sec-Fetch-Site），跨站页面无法调用。"
+        },
+        "author": "Ade-hale",
+        "repository": {
+          "url": "https://github.com/Ade-hale/dsh-session-eraser"
+        },
+        "metadata": {
+          "keywords": [
+            "dsh",
+            "deepseek-harness",
+            "dsh-plugin",
+            "cordis",
+            "session",
+            "delete",
+            "trash",
+            "recycle",
+            "web-ui"
+          ]
+        },
+        "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCIgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0Ij48cmVjdCB4PSI2IiB5PSI2IiB3aWR0aD0iNTIiIGhlaWdodD0iNTIiIHJ4PSIxMiIgZmlsbD0iIzFmMjQzMCIvPjxwYXRoIGQ9Ik0yNiAyMGgxMmwtMSAyaC0xMHoiIGZpbGw9IiNjOGNjZDQiLz48cGF0aCBkPSJNMjQgMjRoMTZsLTEuNSAyNmEzIDMgMCAwIDEtMyAyLjVoLTdhMyAzIDAgMCAxLTMtMi41eiIgZmlsbD0iI2UwNTU1NSIvPjxwYXRoIGQ9Ik0yOCAyN3YxOU0zMiAyN3YxOU0zNiAyN3YxOSIgc3Ryb2tlPSIjMWYyNDMwIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgb3BhY2l0eT0iMC4zNSIvPjwvc3ZnPg==",
+        "versions": [
+          {
+            "version": "0.2.2",
+            "publishTimestamp": 1795764106,
+            "source": {
+              "type": "npm"
+            },
+            "engines": {
+              "dsh": ">=0.2.2-rc.5"
+            }
+          }
+        ]
+      },
+      "registrySha256": "fa702c91569fe52d818d76ce82e9cadeb011fdd3acf422cec1464d6726d207b3",
+      "evidence": [
+        {
+          "name": "dsh-session-eraser",
+          "version": "0.2.2",
+          "tarball": "https://registry.npmjs.org/dsh-session-eraser/-/dsh-session-eraser-0.2.2.tgz",
+          "integrity": "sha512-HpMoD4Lk7/kx5uiFZDl3iaSuWWgm2TEOX29LM68Yt2+H8tBuyGI7lylIw5WY592TXZDfJoB6/VfG7W6TsCtfIA=="
+        }
+      ],
+      "diagnostics": [
+        {
+          "name": "dsh-session-eraser",
+          "code": "icon_optimized",
+          "status": "info",
+          "reason": "内嵌 SVG 图标精简或转为不超过 72px 的 WebP",
+          "inputSha256": "42b6711f203556980aed362825774610b3ac43cc08ab1024831550b18c09a105",
+          "outputSha256": "2d59937c0beb23ff5ff1da48639fcc534a8b43073f4617a177afb90b63d3f290",
+          "inputBytes": 405,
+          "outputBytes": 391
+        }
+      ],
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "dsh-session-eraser",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Ade-hale/dsh-session-eraser",
+    "commit": "aee73c1fff29ba955207073ec4355e8f99313c77",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-12T07:50:33.441Z"
+}

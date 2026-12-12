@@ -1,0 +1,66 @@
+{
+  "full_name": "Abin1020/dsh-restart",
+  "originalPosition": 138,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 138,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-12T07:50:31.037Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "007e836024b492d51ae73b0b6f282674cbb14584268527295f99ba0f9b25c112",
+      "url": "https://github.com/Abin1020/dsh-restart/blob/f3584638841db0eaa23e55dc21f43574479df4be/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-restart",
+      "version": "0.1.1",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Abin1020/dsh-restart",
+        "commit": "f3584638841db0eaa23e55dc21f43574479df4be"
+      },
+      "manifestSha256": "bb6ca773d996ddb9a98b4c4b14826599157be58227c2313182f27e18b38fbaaa",
+      "manifestUrl": "https://github.com/Abin1020/dsh-restart/blob/f3584638841db0eaa23e55dc21f43574479df4be/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-restart",
+        "versions": [
+          {
+            "version": "0.1.1",
+            "publishTimestamp": 1793927309,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Abin1020/dsh-restart",
+              "commit": "f3584638841db0eaa23e55dc21f43574479df4be"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Abin1020/dsh-restart",
+    "commit": "f3584638841db0eaa23e55dc21f43574479df4be",
+    "releaseTags": 2,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-12T07:50:32.133Z"
+}

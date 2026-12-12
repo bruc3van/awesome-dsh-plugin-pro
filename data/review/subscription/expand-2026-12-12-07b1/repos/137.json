@@ -1,0 +1,132 @@
+{
+  "full_name": "Aaronlan2/dsh-image-merge",
+  "originalPosition": 137,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 137,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-12T07:50:30.954Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "5e33791e70a81c471138623e767ff69fad81f47a7bc0576e0ef4b2fa4eb2c488",
+      "url": "https://github.com/Aaronlan2/dsh-image-merge/blob/ab870ad905f2aefe6d6d969cdcc8b3b82189bc21/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "https://github.com/Aaronlan2/dsh-image-merge",
+          "command": "dsh plugin --profile desktop add github:Aaronlan2/dsh-image-merge",
+          "profile": "desktop"
+        },
+        {
+          "install": "https://github.com/Aaronlan2/dsh-image-merge/releases/latest/download/dsh-image-merge.tgz",
+          "command": "dsh plugin --profile desktop add https://github.com/Aaronlan2/dsh-image-merge/releases/latest/download/dsh-image-merge.tgz",
+          "profile": "desktop"
+        }
+      ]
+    },
+    {
+      "path": "README.zh-Hant.md",
+      "sha256": "6694aa9f5b19c1d36e3c1b5f1a162f1f543676d0475b4cefbc275a8995e550b6",
+      "url": "https://github.com/Aaronlan2/dsh-image-merge/blob/ab870ad905f2aefe6d6d969cdcc8b3b82189bc21/README.zh-Hant.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "https://github.com/Aaronlan2/dsh-image-merge",
+          "command": "dsh plugin --profile desktop add github:Aaronlan2/dsh-image-merge",
+          "profile": "desktop"
+        },
+        {
+          "install": "https://github.com/Aaronlan2/dsh-image-merge/releases/latest/download/dsh-image-merge.tgz",
+          "command": "dsh plugin --profile desktop add https://github.com/Aaronlan2/dsh-image-merge/releases/latest/download/dsh-image-merge.tgz",
+          "profile": "desktop"
+        }
+      ]
+    },
+    {
+      "path": "README.en.md",
+      "sha256": "1925e3904cc9cdc1bffbb140becc7728bb84b10f0887aa2a254bc653520c81be",
+      "url": "https://github.com/Aaronlan2/dsh-image-merge/blob/ab870ad905f2aefe6d6d969cdcc8b3b82189bc21/README.en.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "https://github.com/Aaronlan2/dsh-image-merge",
+          "command": "dsh plugin --profile desktop add github:Aaronlan2/dsh-image-merge",
+          "profile": "desktop"
+        },
+        {
+          "install": "https://github.com/Aaronlan2/dsh-image-merge/releases/latest/download/dsh-image-merge.tgz",
+          "command": "dsh plugin --profile desktop add https://github.com/Aaronlan2/dsh-image-merge/releases/latest/download/dsh-image-merge.tgz",
+          "profile": "desktop"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-image-merge",
+      "version": "1.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Aaronlan2/dsh-image-merge",
+        "commit": "ab870ad905f2aefe6d6d969cdcc8b3b82189bc21"
+      },
+      "manifestSha256": "cd5c329185cff1c9f968cd5960675c819a38e45fc50bab252e5ef453cae3030b",
+      "manifestUrl": "https://github.com/Aaronlan2/dsh-image-merge/blob/ab870ad905f2aefe6d6d969cdcc8b3b82189bc21/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-image-merge",
+        "versions": [
+          {
+            "version": "1.1.0",
+            "publishTimestamp": 1796483660,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Aaronlan2/dsh-image-merge",
+              "commit": "ab870ad905f2aefe6d6d969cdcc8b3b82189bc21"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "target": "https://github.com/Aaronlan2/dsh-image-merge/releases/latest/download/dsh-image-merge.tgz",
+      "status": "unsupported_source",
+      "code": "unsupported_tarball",
+      "reason": "format-1 不支持直接 tarball 来源；需提供 npm 包或可核实的 Git 来源"
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "https://github.com/Aaronlan2/dsh-image-merge",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    },
+    {
+      "code": "documented_target_not_mapped",
+      "target": "https://github.com/Aaronlan2/dsh-image-merge/releases/latest/download/dsh-image-merge.tgz",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Aaronlan2/dsh-image-merge",
+    "commit": "ab870ad905f2aefe6d6d969cdcc8b3b82189bc21",
+    "releaseTags": 2,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-12T07:50:32.676Z"
+}

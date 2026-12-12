@@ -1,0 +1,139 @@
+{
+  "full_name": "ACGNnsj/dsh-terminal-panel-prompt",
+  "originalPosition": 102,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 102,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-12T07:50:22.808Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "eb905600d4c226277067d32aed22dbdff5ae1761e76af76db631b503a6af5734",
+      "url": "https://github.com/ACGNnsj/dsh-terminal-panel-prompt/blob/5216ff9ae8e16153b7a56f9763aea015c9af3ba4/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "dsh-terminal-panel-prompt",
+          "command": "dsh plugin --profile desktop add dsh-terminal-panel-prompt",
+          "profile": "desktop"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-terminal-panel-prompt",
+      "version": "2.0.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/ACGNnsj/dsh-terminal-panel-prompt",
+        "commit": "5216ff9ae8e16153b7a56f9763aea015c9af3ba4"
+      },
+      "manifestSha256": "efd734ddbde0534c8693719e6c3f1d7052388fa7f738680032ff4ea6d704c1bb",
+      "manifestUrl": "https://github.com/ACGNnsj/dsh-terminal-panel-prompt/blob/5216ff9ae8e16153b7a56f9763aea015c9af3ba4/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-terminal-panel-prompt",
+        "versions": [
+          {
+            "version": "2.0.0",
+            "publishTimestamp": 1796828745,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/ACGNnsj/dsh-terminal-panel-prompt",
+              "commit": "5216ff9ae8e16153b7a56f9763aea015c9af3ba4"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "target": "dsh-terminal-panel-prompt",
+      "origin": "npm",
+      "name": "dsh-terminal-panel-prompt",
+      "status": "eligible_metadata",
+      "plugin": {
+        "name": "dsh-terminal-panel-prompt",
+        "title": {
+          "en": "Terminal panel prompt",
+          "zh": "终端面板提示词"
+        },
+        "description": {
+          "en": "Removes the password and one-time-code input warning from the terminal panel's system-prompt guidance. Other terminal guidance remains unchanged.",
+          "zh": "移除终端面板系统提示词中关于密码和一次性验证码输入的提醒，其余终端指引保持不变。"
+        },
+        "repository": {
+          "url": "https://github.com/ACGNnsj/dsh-terminal-panel-prompt"
+        },
+        "metadata": {
+          "keywords": [
+            "dsh-plugin",
+            "deepseek-harness",
+            "system-prompt",
+            "prompt-replacement"
+          ]
+        },
+        "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzNiIgaGVpZ2h0PSIzNiIgdmlld0JveD0iMCAwIDM2IDM2IiBmaWxsPSJub25lIj48cGF0aCBkPSJNOCAxMUwxNSAxOEw4IDI1IiBzdHJva2U9IiM2NzlFRkUiIHN0cm9rZS13aWR0aD0iMyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiAvPjxwYXRoIGQ9Ik0xOCAyNUgyOCIgc3Ryb2tlPSIjNjc5RUZFIiBzdHJva2Utd2lkdGg9IjMiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgLz48cGF0aCBkPSJNMTkgMTFIMjhNMTkgMTZIMjUiIHN0cm9rZT0iIzhDQTNCOCIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiIC8+PC9zdmc+",
+        "versions": [
+          {
+            "version": "2.0.0",
+            "publishTimestamp": 1796828960,
+            "source": {
+              "type": "npm"
+            }
+          }
+        ]
+      },
+      "registrySha256": "38fe659ee2dedda624beedfba8657905358565498f2d69f6e664fbfffaaa706c",
+      "evidence": [
+        {
+          "name": "dsh-terminal-panel-prompt",
+          "version": "2.0.0",
+          "tarball": "https://registry.npmjs.org/dsh-terminal-panel-prompt/-/dsh-terminal-panel-prompt-2.0.0.tgz",
+          "integrity": "sha512-JHYi5lBYKDiydd90bBUa6BOOEzOrjEPa8c+qSYO0Ry+Nh07uQJ1jhQx9Qnru8/wvNGrRJgU2qRa7x9u7XslO0g=="
+        }
+      ],
+      "diagnostics": [
+        {
+          "name": "dsh-terminal-panel-prompt",
+          "code": "icon_optimized",
+          "status": "info",
+          "reason": "内嵌 SVG 图标精简或转为不超过 72px 的 WebP",
+          "inputSha256": "d30e96e01dd1cd581045fa0f4f3bd3f9bcf2f1d79e7846dbc0ee1e2a7b3b7653",
+          "outputSha256": "80810cf79771036a363af2dca85733f0f6a45237a6dbccd234879a908d14151e",
+          "inputBytes": 394,
+          "outputBytes": 378
+        }
+      ],
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "dsh-terminal-panel-prompt",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/ACGNnsj/dsh-terminal-panel-prompt",
+    "commit": "5216ff9ae8e16153b7a56f9763aea015c9af3ba4",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-12T07:50:24.177Z"
+}

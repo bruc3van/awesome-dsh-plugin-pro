@@ -1,0 +1,74 @@
+{
+  "full_name": "AkiHaruka/companion-memory",
+  "originalPosition": 167,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 167,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-12T07:50:37.636Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "9c9fc0113f56807438ff31112ed955fa62941d139c3eaf7c7d0958d3c1897d29",
+      "url": "https://github.com/AkiHaruka/companion-memory/blob/86ac9597418fdb4a3ead3fe4f4780e83ad6cbd75/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    },
+    {
+      "path": "README.zh.md",
+      "sha256": "c5d144c8567ab9cadf61568afcc0ba65dd80bd596e227c959c61b50759122454",
+      "url": "https://github.com/AkiHaruka/companion-memory/blob/86ac9597418fdb4a3ead3fe4f4780e83ad6cbd75/README.zh.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@deepseek-ai/dsh-riko-memory",
+      "version": "0.1.6-alpha.2",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/AkiHaruka/companion-memory",
+        "commit": "86ac9597418fdb4a3ead3fe4f4780e83ad6cbd75"
+      },
+      "manifestSha256": "bee3fe4ffdc4444d3ae92a4753d9bed8d3dda7a6e3ffef03ca72202346441ba4",
+      "manifestUrl": "https://github.com/AkiHaruka/companion-memory/blob/86ac9597418fdb4a3ead3fe4f4780e83ad6cbd75/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "@deepseek-ai/dsh-riko-memory",
+        "versions": [
+          {
+            "version": "0.1.6-alpha.2",
+            "publishTimestamp": 1790228609,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/AkiHaruka/companion-memory",
+              "commit": "86ac9597418fdb4a3ead3fe4f4780e83ad6cbd75"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/AkiHaruka/companion-memory",
+    "commit": "86ac9597418fdb4a3ead3fe4f4780e83ad6cbd75",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-12T07:50:39.036Z"
+}

@@ -1,0 +1,68 @@
+{
+  "full_name": "GetFluvo/odoo-lint",
+  "originalPosition": 4,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 4,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-12T07:49:56.440Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "0a47c57ccc568f24a73b7ba2ae7e5537982a83f97fa224c16e796a38f2ab6f93",
+      "url": "https://github.com/GetFluvo/odoo-lint/blob/519ea595d4e016425cfd55e8f03d51cb26c2acd7/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-odoo-lint",
+      "version": "0.1.0-alpha.21",
+      "path": "integrations/dsh",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/GetFluvo/odoo-lint",
+        "commit": "519ea595d4e016425cfd55e8f03d51cb26c2acd7",
+        "path": "integrations/dsh"
+      },
+      "manifestSha256": "07a35526652c499616bae3000ff9fa4d6a3af3effe1be34c129b33bc22f294ec",
+      "manifestUrl": "https://github.com/GetFluvo/odoo-lint/blob/519ea595d4e016425cfd55e8f03d51cb26c2acd7/integrations/dsh/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-odoo-lint",
+        "versions": [
+          {
+            "version": "0.1.0-alpha.21",
+            "publishTimestamp": 1796809341,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/GetFluvo/odoo-lint",
+              "commit": "519ea595d4e016425cfd55e8f03d51cb26c2acd7",
+              "path": "integrations/dsh"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/GetFluvo/odoo-lint",
+    "commit": "519ea595d4e016425cfd55e8f03d51cb26c2acd7",
+    "releaseTags": 37,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-12T07:49:59.495Z"
+}

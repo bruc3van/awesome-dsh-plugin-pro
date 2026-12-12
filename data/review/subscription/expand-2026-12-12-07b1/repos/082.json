@@ -1,0 +1,66 @@
+{
+  "full_name": "939733580/dsh-skill-library",
+  "originalPosition": 82,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 82,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-12T07:50:18.372Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "6c4b82a4997426b5b1cd99d6f043134f34e8c7fc19ca6737b36d4ef736c1ad9e",
+      "url": "https://github.com/939733580/dsh-skill-library/blob/00e9c42db37afd718379d6b94fb11a9e9acb3fd9/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-skill-library",
+      "version": "1.0.3",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/939733580/dsh-skill-library",
+        "commit": "00e9c42db37afd718379d6b94fb11a9e9acb3fd9"
+      },
+      "manifestSha256": "52537b6da07900be14b820fda5c1aeb715c3926a3905f4df378cd7137ab5b977",
+      "manifestUrl": "https://github.com/939733580/dsh-skill-library/blob/00e9c42db37afd718379d6b94fb11a9e9acb3fd9/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-skill-library",
+        "versions": [
+          {
+            "version": "1.0.3",
+            "publishTimestamp": 1796960455,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/939733580/dsh-skill-library",
+              "commit": "00e9c42db37afd718379d6b94fb11a9e9acb3fd9"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/939733580/dsh-skill-library",
+    "commit": "00e9c42db37afd718379d6b94fb11a9e9acb3fd9",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-12T07:50:19.522Z"
+}

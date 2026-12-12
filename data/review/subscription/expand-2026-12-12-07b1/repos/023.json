@@ -1,0 +1,101 @@
+{
+  "full_name": "zhouxiansheng-good/yunshu-harness",
+  "originalPosition": 23,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 23,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-12T07:50:02.969Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "4f22174eb05865de6b290a1e4335ebff737fc593b501da5934038213396b61b9",
+      "url": "https://github.com/zhouxiansheng-good/yunshu-harness/blob/fdabde4c3d4cd94dd93a9c779cab07eaf534d3c2/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@yunshu/dsh-desktop",
+      "version": "0.6.12-preview.30",
+      "path": "packages/desktop",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/zhouxiansheng-good/yunshu-harness",
+        "commit": "fdabde4c3d4cd94dd93a9c779cab07eaf534d3c2",
+        "path": "packages/desktop"
+      },
+      "manifestSha256": "024e3c234af6d50a7aee85d843048f74fc2abdb4da10399d4bc4024da850e3b6",
+      "manifestUrl": "https://github.com/zhouxiansheng-good/yunshu-harness/blob/fdabde4c3d4cd94dd93a9c779cab07eaf534d3c2/packages/desktop/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "@yunshu/dsh-desktop",
+        "versions": [
+          {
+            "version": "0.6.12-preview.30",
+            "publishTimestamp": 1795222618,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/zhouxiansheng-good/yunshu-harness",
+              "commit": "fdabde4c3d4cd94dd93a9c779cab07eaf534d3c2",
+              "path": "packages/desktop"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "@yunshu/dsh-united",
+      "version": "0.2.1-preview.12",
+      "path": "packages/united",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/zhouxiansheng-good/yunshu-harness",
+        "commit": "fdabde4c3d4cd94dd93a9c779cab07eaf534d3c2",
+        "path": "packages/united"
+      },
+      "manifestSha256": "30012cded7e1340c635498adb0f714dbcc980be3abfac4cb9977f7da30679b50",
+      "manifestUrl": "https://github.com/zhouxiansheng-good/yunshu-harness/blob/fdabde4c3d4cd94dd93a9c779cab07eaf534d3c2/packages/united/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "@yunshu/dsh-united",
+        "versions": [
+          {
+            "version": "0.2.1-preview.12",
+            "publishTimestamp": 1795222618,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/zhouxiansheng-good/yunshu-harness",
+              "commit": "fdabde4c3d4cd94dd93a9c779cab07eaf534d3c2",
+              "path": "packages/united"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/zhouxiansheng-good/yunshu-harness",
+    "commit": "fdabde4c3d4cd94dd93a9c779cab07eaf534d3c2",
+    "releaseTags": 5,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-12T07:50:04.557Z"
+}

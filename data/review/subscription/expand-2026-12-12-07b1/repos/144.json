@@ -1,0 +1,156 @@
+{
+  "full_name": "Ade-hale/dsh-skill-conflicts",
+  "originalPosition": 144,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 144,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-12T07:50:32.320Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "1245d3b922e3eadb03836e894f6f7641232203f1bebbbae2dd678a6a85edda17",
+      "url": "https://github.com/Ade-hale/dsh-skill-conflicts/blob/1563c235e68af1a65cf23c5a1eb4cd5980a183fc/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "dsh-skill-conflicts",
+          "command": "dsh plugin --profile <profile> add dsh-skill-conflicts",
+          "profile": "default"
+        }
+      ]
+    },
+    {
+      "path": "README.en.md",
+      "sha256": "b4577aad8074fc28c4ae211a4fa2a1032fadf7139fc89cc174745bc31560d822",
+      "url": "https://github.com/Ade-hale/dsh-skill-conflicts/blob/1563c235e68af1a65cf23c5a1eb4cd5980a183fc/README.en.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "dsh-skill-conflicts",
+          "command": "dsh plugin --profile <profile> add dsh-skill-conflicts",
+          "profile": "default"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-skill-conflicts",
+      "version": "0.2.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Ade-hale/dsh-skill-conflicts",
+        "commit": "1563c235e68af1a65cf23c5a1eb4cd5980a183fc"
+      },
+      "manifestSha256": "44b5dfa789642c7b95aec87640e7014aea54b85180cd25f33f2058c5368b4ddf",
+      "manifestUrl": "https://github.com/Ade-hale/dsh-skill-conflicts/blob/1563c235e68af1a65cf23c5a1eb4cd5980a183fc/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-skill-conflicts",
+        "versions": [
+          {
+            "version": "0.2.0",
+            "publishTimestamp": 1795763563,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Ade-hale/dsh-skill-conflicts",
+              "commit": "1563c235e68af1a65cf23c5a1eb4cd5980a183fc"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "target": "dsh-skill-conflicts",
+      "origin": "npm",
+      "name": "dsh-skill-conflicts",
+      "status": "eligible_metadata",
+      "plugin": {
+        "name": "dsh-skill-conflicts",
+        "title": {
+          "en": "Skill conflicts",
+          "zh": "技能冲突检测"
+        },
+        "description": {
+          "en": "Groups installed skills by capability and separates compatible overlap from real conflicts (trigger collisions or opposing directives).",
+          "zh": "按能力把已安装的 skill 分组，区分「同类型但不冲突」与「互相冲突」两类，并说明各自的问题。"
+        },
+        "repository": {
+          "url": "https://github.com/Ade-hale/dsh-skill-conflicts"
+        },
+        "metadata": {
+          "keywords": [
+            "dsh",
+            "dsh-plugin",
+            "deepseek-harness",
+            "skill",
+            "skills",
+            "conflict",
+            "cordis"
+          ]
+        },
+        "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCIgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0Ij48Y2lyY2xlIGN4PSIyNiIgY3k9IjMyIiByPSIxNiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjNWI4ZGVmIiBzdHJva2Utd2lkdGg9IjUiIC8+PGNpcmNsZSBjeD0iMzgiIGN5PSIzMiIgcj0iMTYiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2Y1YTYyMyIgc3Ryb2tlLXdpZHRoPSI1IiAvPjxwYXRoIGQ9Ik0zMCAyNiBMMzggMzIgTDMwIDM4IEwyMiAzMiBaIiBmaWxsPSIjNmI3MjgwIiAvPjwvc3ZnPg==",
+        "versions": [
+          {
+            "version": "0.2.0",
+            "publishTimestamp": 1795698439,
+            "source": {
+              "type": "npm"
+            }
+          }
+        ]
+      },
+      "registrySha256": "becd836da68bf406ee1dc1f31622d1ebb537cdcaa5c1a62c1b87536b4bf3af12",
+      "evidence": [
+        {
+          "name": "dsh-skill-conflicts",
+          "version": "0.2.0",
+          "tarball": "https://registry.npmjs.org/dsh-skill-conflicts/-/dsh-skill-conflicts-0.2.0.tgz",
+          "integrity": "sha512-FrLwhxn9SMofaKpUCxYh0FfZbbyNyVGzxekNraKijpCCsoa63pBoFwCeP3AGWeIdKFUp2Ew9DRK3gHVaHnsPYg=="
+        }
+      ],
+      "diagnostics": [
+        {
+          "name": "dsh-skill-conflicts",
+          "code": "icon_optimized",
+          "status": "info",
+          "reason": "内嵌 SVG 图标精简或转为不超过 72px 的 WebP",
+          "inputSha256": "585b4ec67e27afc82d8a1b75a258ad7ee5e63c3318fa8051e12622e33bbb1f1a",
+          "outputSha256": "797c86ef0a3af1e51302d4e6d28845a72e0363d890b7b4fc909c318157669261",
+          "inputBytes": 315,
+          "outputBytes": 304
+        }
+      ],
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "dsh-skill-conflicts",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Ade-hale/dsh-skill-conflicts",
+    "commit": "1563c235e68af1a65cf23c5a1eb4cd5980a183fc",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-12T07:50:33.736Z"
+}

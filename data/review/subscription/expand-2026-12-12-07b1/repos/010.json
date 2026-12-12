@@ -1,0 +1,87 @@
+{
+  "full_name": "xu-jin-cs/dsh-skills",
+  "originalPosition": 10,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 10,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-12T07:49:59.931Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "01acc1de7a9eca6c9e799562c7e6755dc7234961a11af2594ed5083a2a855d0a",
+      "url": "https://github.com/xu-jin-cs/dsh-skills/blob/f7dcd6c94f675060cb1a6989e2a55fa51e43dfc2/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    },
+    {
+      "path": "README_zh.md",
+      "sha256": "07776f6cd85f825c9ccfc03f6abe208bc8f92775b71f12fb4ced407fff95c89e",
+      "url": "https://github.com/xu-jin-cs/dsh-skills/blob/f7dcd6c94f675060cb1a6989e2a55fa51e43dfc2/README_zh.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    },
+    {
+      "path": "Xj-engine/README.md",
+      "sha256": "3fc3a0c320d5bd4e561f3b7b7e9584f5a6470a2e0e6fa827bf6932b8138f1310",
+      "url": "https://github.com/xu-jin-cs/dsh-skills/blob/f7dcd6c94f675060cb1a6989e2a55fa51e43dfc2/Xj-engine/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-bundle-xj-engine",
+      "version": "0.1.0",
+      "path": "Xj-engine-cordis",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/xu-jin-cs/dsh-skills",
+        "commit": "f7dcd6c94f675060cb1a6989e2a55fa51e43dfc2",
+        "path": "Xj-engine-cordis"
+      },
+      "manifestSha256": "717ed5d52c98d9edeff3e54abb5b16ddb66ef8b804c6e9efd4e8a30f2d7722fe",
+      "manifestUrl": "https://github.com/xu-jin-cs/dsh-skills/blob/f7dcd6c94f675060cb1a6989e2a55fa51e43dfc2/Xj-engine-cordis/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.2-rc.5",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-bundle-xj-engine",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1796341898,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/xu-jin-cs/dsh-skills",
+              "commit": "f7dcd6c94f675060cb1a6989e2a55fa51e43dfc2",
+              "path": "Xj-engine-cordis"
+            },
+            "engines": {
+              "dsh": ">=0.2.2-rc.5"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/xu-jin-cs/dsh-skills",
+    "commit": "f7dcd6c94f675060cb1a6989e2a55fa51e43dfc2",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-12T07:50:01.551Z"
+}

@@ -1,0 +1,59 @@
+{
+  "full_name": "AION-Battlecruiser/dsh-worker-orchestrator",
+  "originalPosition": 111,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 111,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-12T07:50:24.903Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "0c89fecc4612c40a678c27ba1f1f17578e147da5f81938ec978faf065c05d801",
+      "url": "https://github.com/AION-Battlecruiser/dsh-worker-orchestrator/blob/9ba5dab10992bbf7e0a610638218098a4ecceaee/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README-en.md",
+      "sha256": "8999aa8fea6b546a99eae58c5b9bf884bfd25b9683897112e13fa500462998b9",
+      "url": "https://github.com/AION-Battlecruiser/dsh-worker-orchestrator/blob/9ba5dab10992bbf7e0a610638218098a4ecceaee/README-en.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-worker-orchestrator",
+      "version": "1.1.1",
+      "path": "plugins/dsh-worker-orchestrator",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/AION-Battlecruiser/dsh-worker-orchestrator",
+        "commit": "9ba5dab10992bbf7e0a610638218098a4ecceaee",
+        "path": "plugins/dsh-worker-orchestrator"
+      },
+      "manifestSha256": "a1651b00b1d7b2a69bc0b12351ec9c96163da31eb4d6b51faf01f8762dad541d",
+      "manifestUrl": "https://github.com/AION-Battlecruiser/dsh-worker-orchestrator/blob/9ba5dab10992bbf7e0a610638218098a4ecceaee/plugins/dsh-worker-orchestrator/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/AION-Battlecruiser/dsh-worker-orchestrator",
+    "commit": "9ba5dab10992bbf7e0a610638218098a4ecceaee",
+    "releaseTags": 3,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-12T07:50:26.163Z"
+}

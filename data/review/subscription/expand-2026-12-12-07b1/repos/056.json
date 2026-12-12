@@ -1,0 +1,66 @@
+{
+  "full_name": "7gzgn/dsh-frame",
+  "originalPosition": 56,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 56,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-12T07:50:12.753Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "3eae55905522aa92e6fe6f490f56cc5bb57b96e2731740d22d5e749c615dc196",
+      "url": "https://github.com/7gzgn/dsh-frame/blob/1df03b09c3e1cb88e821bd70c655da86b2c8129c/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-frame",
+      "version": "0.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/7gzgn/dsh-frame",
+        "commit": "1df03b09c3e1cb88e821bd70c655da86b2c8129c"
+      },
+      "manifestSha256": "ba8845094a3f6a7944e25535d1b20fc4ed6e2fe98f0a2cb18aefbfd861288016",
+      "manifestUrl": "https://github.com/7gzgn/dsh-frame/blob/1df03b09c3e1cb88e821bd70c655da86b2c8129c/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-frame",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1793860293,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/7gzgn/dsh-frame",
+              "commit": "1df03b09c3e1cb88e821bd70c655da86b2c8129c"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/7gzgn/dsh-frame",
+    "commit": "1df03b09c3e1cb88e821bd70c655da86b2c8129c",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-12T07:50:13.903Z"
+}

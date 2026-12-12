@@ -1,0 +1,93 @@
+{
+  "full_name": "AMeYunCloud/renpy-toolkit",
+  "originalPosition": 119,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 119,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-12T07:50:26.402Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "cff971325d4df3b95f257f331df998fa8e69916cc054fe3513f1d5a5b07deba5",
+      "url": "https://github.com/AMeYunCloud/renpy-toolkit/blob/121b269667956714f6da9b1d3e8a4abd7b1d9195/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.en.md",
+      "sha256": "57d82be2ab66a3800560b89f6f1c5961521b40e92c5ed2a6888ebed01c8e406c",
+      "url": "https://github.com/AMeYunCloud/renpy-toolkit/blob/121b269667956714f6da9b1d3e8a4abd7b1d9195/README.en.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "dsh-plugin/dsh-renpy-toolkit/README.md",
+      "sha256": "d4131604a9323e52eb3cb48efbef09cb18790fc25c63ed91998d6b0fab8e7613",
+      "url": "https://github.com/AMeYunCloud/renpy-toolkit/blob/121b269667956714f6da9b1d3e8a4abd7b1d9195/dsh-plugin/dsh-renpy-toolkit/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "docs/README.md",
+      "sha256": "779969225a9180ead80ef9c62bf52924210058d9c05a1e04fee7eb7fdea6538f",
+      "url": "https://github.com/AMeYunCloud/renpy-toolkit/blob/121b269667956714f6da9b1d3e8a4abd7b1d9195/docs/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-renpy-toolkit",
+      "version": "1.0.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/AMeYunCloud/renpy-toolkit",
+        "commit": "121b269667956714f6da9b1d3e8a4abd7b1d9195"
+      },
+      "manifestSha256": "15372f8b739d9580846e8e8a8aea6306f849e7304db44680469219e09892fc28",
+      "manifestUrl": "https://github.com/AMeYunCloud/renpy-toolkit/blob/121b269667956714f6da9b1d3e8a4abd7b1d9195/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.1-rc.3 <0.2.2 || >=0.2.2-rc.1",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-renpy-toolkit",
+        "versions": [
+          {
+            "version": "1.0.0",
+            "publishTimestamp": 1794417725,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/AMeYunCloud/renpy-toolkit",
+              "commit": "121b269667956714f6da9b1d3e8a4abd7b1d9195"
+            },
+            "engines": {
+              "dsh": ">=0.2.1-rc.3 <0.2.2 || >=0.2.2-rc.1"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/AMeYunCloud/renpy-toolkit",
+    "commit": "121b269667956714f6da9b1d3e8a4abd7b1d9195",
+    "releaseTags": 2,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-12T07:50:28.199Z"
+}

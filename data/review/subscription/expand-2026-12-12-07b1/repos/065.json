@@ -1,0 +1,74 @@
+{
+  "full_name": "7starsseeker/dsh-task-anchor",
+  "originalPosition": 65,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 65,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-12T07:50:14.230Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "005095ece9016636c6695f19f21363bfca6a6ccd14d31c892b3d58b75d5bd839",
+      "url": "https://github.com/7starsseeker/dsh-task-anchor/blob/846dce96c8e114c4885bbc381cafa6ff08481968/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.zh-CN.md",
+      "sha256": "87cf2eace4371cb6a408190fea5f3902926de4258db71d781408162b73c9aa9d",
+      "url": "https://github.com/7starsseeker/dsh-task-anchor/blob/846dce96c8e114c4885bbc381cafa6ff08481968/README.zh-CN.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-task-anchor",
+      "version": "0.4.1",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/7starsseeker/dsh-task-anchor",
+        "commit": "846dce96c8e114c4885bbc381cafa6ff08481968"
+      },
+      "manifestSha256": "1893ec8fc7d0688d023da50c13f030d115319a637eb72ba8bcaa2d94fb719c4e",
+      "manifestUrl": "https://github.com/7starsseeker/dsh-task-anchor/blob/846dce96c8e114c4885bbc381cafa6ff08481968/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-task-anchor",
+        "versions": [
+          {
+            "version": "0.4.1",
+            "publishTimestamp": 1795084245,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/7starsseeker/dsh-task-anchor",
+              "commit": "846dce96c8e114c4885bbc381cafa6ff08481968"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/7starsseeker/dsh-task-anchor",
+    "commit": "846dce96c8e114c4885bbc381cafa6ff08481968",
+    "releaseTags": 4,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-12T07:50:15.497Z"
+}

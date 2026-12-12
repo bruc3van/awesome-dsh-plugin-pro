@@ -1,0 +1,140 @@
+{
+  "full_name": "API4ward/dsh-weather",
+  "originalPosition": 126,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 126,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-12T07:50:27.881Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "563097dc8d174b559e2e570de5e27e2d4301665c51a10e02b16865f36c1d051e",
+      "url": "https://github.com/API4ward/dsh-weather/blob/fdebe3f91191cc0429cb7f282fc0b9384e5010d2/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "@api4ward/dsh-weather-bundle",
+          "command": "dsh plugin --profile web add @api4ward/dsh-weather-bundle",
+          "profile": "web"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@api4ward/dsh-weather-bundle",
+      "version": "0.1.0",
+      "path": "packages/weather-bundle",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/API4ward/dsh-weather",
+        "commit": "fdebe3f91191cc0429cb7f282fc0b9384e5010d2",
+        "path": "packages/weather-bundle"
+      },
+      "manifestSha256": "477c5086a4c2e59366427fbc5ec19d66aa4c9a74353e368aa61381a102fae043",
+      "manifestUrl": "https://github.com/API4ward/dsh-weather/blob/fdebe3f91191cc0429cb7f282fc0b9384e5010d2/packages/weather-bundle/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.1-rc.5 <0.3.0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "@api4ward/dsh-weather-bundle",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1796436034,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/API4ward/dsh-weather",
+              "commit": "fdebe3f91191cc0429cb7f282fc0b9384e5010d2",
+              "path": "packages/weather-bundle"
+            },
+            "engines": {
+              "dsh": ">=0.2.1-rc.5 <0.3.0"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "target": "@api4ward/dsh-weather-bundle",
+      "origin": "npm",
+      "name": "@api4ward/dsh-weather-bundle",
+      "status": "eligible_metadata",
+      "plugin": {
+        "name": "@api4ward/dsh-weather-bundle",
+        "title": {
+          "en": "Weather forecast",
+          "zh": "天气预报"
+        },
+        "description": {
+          "en": "Current weather and a 7-day forecast for any city, from Open-Meteo; agents can look it up with the weather_forecast tool.",
+          "zh": "按城市查询当前天气和未来 7 天预报（数据来自 Open-Meteo）；agent 也能用 weather_forecast 工具查询。"
+        },
+        "repository": {
+          "url": "https://github.com/API4ward/dsh-weather",
+          "directory": "packages/weather-bundle"
+        },
+        "icon": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMzYiIGhlaWdodD0iMzYiIHZpZXdCb3g9IjAgMCAzNiAzNiIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cGF0aCBkPSJNOCAxMS41TDE4IDZMMjggMTEuNVYyNC41TDE4IDMwTDggMjQuNVYxMS41WiIgZmlsbD0idXJsKCNwbHVnaW4tYm94KSIgLz48cGF0aCBkPSJNOCAxMS41TDE4IDE3TDI4IDExLjVNMTggMTdWMzAiIHN0cm9rZT0iI0ZGRkZGRiIgc3Ryb2tlLW9wYWNpdHk9IjAuNyIgc3Ryb2tlLXdpZHRoPSIxLjUiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIC8+PGRlZnM+PGxpbmVhckdyYWRpZW50IGlkPSJwbHVnaW4tYm94IiB4MT0iOCIgeTE9IjYiIHgyPSIyOCIgeTI9IjMwIiBncmFkaWVudFVuaXRzPSJ1c2VyU3BhY2VPblVzZSI+PHN0b3Agc3RvcC1jb2xvcj0iIzlDQ0JGRiIgLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiMzRTU4RDYiIC8+PC9saW5lYXJHcmFkaWVudD48L2RlZnM+PC9zdmc+",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1796436517,
+            "source": {
+              "type": "npm"
+            },
+            "engines": {
+              "dsh": ">=0.2.1-rc.5 <0.3.0"
+            }
+          }
+        ]
+      },
+      "registrySha256": "636e72124523075bf0280494b03874e7b17299a973e61b12b3d58390d5d2d754",
+      "evidence": [
+        {
+          "name": "@api4ward/dsh-weather-bundle",
+          "version": "0.1.0",
+          "tarball": "https://registry.npmjs.org/@api4ward/dsh-weather-bundle/-/dsh-weather-bundle-0.1.0.tgz",
+          "integrity": "sha512-m7xSMU9mkf/n4WQXFSP2vXcCzxPR9YDAFRyo9V/Wb8SpCXF7Xv4lGESLV2P9Q1duCOgkXLM9hlLDstYOPgz0bw=="
+        }
+      ],
+      "diagnostics": [
+        {
+          "name": "@api4ward/dsh-weather-bundle",
+          "code": "icon_optimized",
+          "status": "info",
+          "reason": "内嵌 SVG 图标精简或转为不超过 72px 的 WebP",
+          "inputSha256": "f995f925c34355a487ef4b11ef465d5826fa727071f92ba973327f0d6aa81c32",
+          "outputSha256": "8a77dffbd50458b46cf3a1b85c4854821382fdf232b5e559c4e93e1ec4ec03bd",
+          "inputBytes": 536,
+          "outputBytes": 498
+        }
+      ],
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "@api4ward/dsh-weather-bundle",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/API4ward/dsh-weather",
+    "commit": "fdebe3f91191cc0429cb7f282fc0b9384e5010d2",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-12T07:50:29.908Z"
+}

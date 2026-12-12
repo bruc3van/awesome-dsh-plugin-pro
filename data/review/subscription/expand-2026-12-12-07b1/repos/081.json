@@ -1,0 +1,66 @@
+{
+  "full_name": "9178159/dsh-napcat-bot",
+  "originalPosition": 81,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 81,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-12T07:50:17.978Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "4fac3bf1a389f5a1c4bfc3ece098d807611e9af235dddb48dac193c1919e2b6e",
+      "url": "https://github.com/9178159/dsh-napcat-bot/blob/26d747f22eb4e16905b806a6bb3f23a791fed09b/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-napcat-bot",
+      "version": "2.8.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/9178159/dsh-napcat-bot",
+        "commit": "26d747f22eb4e16905b806a6bb3f23a791fed09b"
+      },
+      "manifestSha256": "b633c686464986e3054c021d830cebc2893817761a94becd839bee5dd7c8493e",
+      "manifestUrl": "https://github.com/9178159/dsh-napcat-bot/blob/26d747f22eb4e16905b806a6bb3f23a791fed09b/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-napcat-bot",
+        "versions": [
+          {
+            "version": "2.8.0",
+            "publishTimestamp": 1792925502,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/9178159/dsh-napcat-bot",
+              "commit": "26d747f22eb4e16905b806a6bb3f23a791fed09b"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/9178159/dsh-napcat-bot",
+    "commit": "26d747f22eb4e16905b806a6bb3f23a791fed09b",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-12T07:50:19.080Z"
+}

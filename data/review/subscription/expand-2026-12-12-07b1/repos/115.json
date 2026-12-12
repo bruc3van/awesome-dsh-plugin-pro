@@ -1,0 +1,66 @@
+{
+  "full_name": "ALIZEN37/dsh-aspen-plugin",
+  "originalPosition": 115,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 115,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-12T07:50:25.396Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "b6128caab9f2981f81157d3746785e140c9b023bfac317e38b543dbdfcebf6ef",
+      "url": "https://github.com/ALIZEN37/dsh-aspen-plugin/blob/3a6fde481a1a7d18d99407c2506bce5c310bdbf0/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-aspen-plugin",
+      "version": "0.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/ALIZEN37/dsh-aspen-plugin",
+        "commit": "3a6fde481a1a7d18d99407c2506bce5c310bdbf0"
+      },
+      "manifestSha256": "c116371a1cb0f3cde23b0ac10c5e21c14b036114b4ff821894ccee545a0b92f3",
+      "manifestUrl": "https://github.com/ALIZEN37/dsh-aspen-plugin/blob/3a6fde481a1a7d18d99407c2506bce5c310bdbf0/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-aspen-plugin",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1795620059,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/ALIZEN37/dsh-aspen-plugin",
+              "commit": "3a6fde481a1a7d18d99407c2506bce5c310bdbf0"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/ALIZEN37/dsh-aspen-plugin",
+    "commit": "3a6fde481a1a7d18d99407c2506bce5c310bdbf0",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-12T07:50:26.815Z"
+}

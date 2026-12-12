@@ -1,0 +1,69 @@
+{
+  "full_name": "AXTUT/dsh-study-tools",
+  "originalPosition": 134,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 134,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-12T07:50:30.230Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "9238fbe47bd2026d3cd0c62500f0e327d318f7d4297b9b3792f6143b16de9144",
+      "url": "https://github.com/AXTUT/dsh-study-tools/blob/f7fea45d9ea7b93b0b9cfae75f7f0bc05bb35378/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-study-tools",
+      "version": "0.2.6",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/AXTUT/dsh-study-tools",
+        "commit": "f7fea45d9ea7b93b0b9cfae75f7f0bc05bb35378"
+      },
+      "manifestSha256": "d19de347399cb934c6d1de0d264f635b2977bbe8d349d170bd683d9cef61c465",
+      "manifestUrl": "https://github.com/AXTUT/dsh-study-tools/blob/f7fea45d9ea7b93b0b9cfae75f7f0bc05bb35378/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": "0.2.2-rc.5",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-study-tools",
+        "versions": [
+          {
+            "version": "0.2.6",
+            "publishTimestamp": 1796205274,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/AXTUT/dsh-study-tools",
+              "commit": "f7fea45d9ea7b93b0b9cfae75f7f0bc05bb35378"
+            },
+            "engines": {
+              "dsh": "0.2.2-rc.5"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/AXTUT/dsh-study-tools",
+    "commit": "f7fea45d9ea7b93b0b9cfae75f7f0bc05bb35378",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-12T07:50:31.278Z"
+}

@@ -1,0 +1,146 @@
+{
+  "full_name": "8589526/dsh-capability-safety-guard",
+  "originalPosition": 70,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 70,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-12T07:50:15.243Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "99e0d941c49c4454595ca93578a36ef991ffd0dc60f443ec6afbeaf90ce473a9",
+      "url": "https://github.com/8589526/dsh-capability-safety-guard/blob/af65c5f6d948efadb418a3e1767ade697e07b38b/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "dsh-capability-safety-guard",
+          "command": "dsh plugin --profile web add dsh-capability-safety-guard",
+          "profile": "web"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-capability-safety-guard",
+      "version": "1.1.2",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/8589526/dsh-capability-safety-guard",
+        "commit": "af65c5f6d948efadb418a3e1767ade697e07b38b"
+      },
+      "manifestSha256": "ee38f874ad0bf86c638b91a6daa337a0801d0d15de1b12b9aca282c229773128",
+      "manifestUrl": "https://github.com/8589526/dsh-capability-safety-guard/blob/af65c5f6d948efadb418a3e1767ade697e07b38b/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-capability-safety-guard",
+        "versions": [
+          {
+            "version": "1.1.2",
+            "publishTimestamp": 1795457821,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/8589526/dsh-capability-safety-guard",
+              "commit": "af65c5f6d948efadb418a3e1767ade697e07b38b"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "target": "dsh-capability-safety-guard",
+      "origin": "npm",
+      "name": "dsh-capability-safety-guard",
+      "status": "eligible_metadata",
+      "plugin": {
+        "name": "dsh-capability-safety-guard",
+        "title": {
+          "en": "DSH Safety Guard",
+          "zh": "DSH安全卫士"
+        },
+        "description": {
+          "en": "Automatic safety check after every capability change: 14 checks — GPU memory (multi-sample) / resident model processes / deploy readiness (GO/CAUTION/STOP, GPU+RAM combined), stuck jobs, plugin health, @deepseek-ai version channels, core plugin chain, system resources (double-sample + pagefile), error fingerprints (10 categories), failure loops, port watch, power plan; fixes what it safely can and explains the rest; deployment watch (2 s VRAM sampling, 20 s deep scans, 5 min idle heartbeat — report-only); plus safe_trial_run, a trial sandbox that runs new installs/programs in isolation (default 5 runs, exit-code/output assertions, VRAM-leak watch), applies only your approved fixes, and exports the verified product with an acceptance manifest.",
+          "zh": "新增或升级能力后自动安全体检:显存(多次采样)/常驻模型/部署就绪度(GO/CAUTION/STOP,显存+内存综合)、卡死任务、插件健康、版本通道、核心插件链、系统资源(双采样+页面文件)、错误指纹(10 类)、失败死循环、端口占用、电源计划共 14 项,能安全修复的自动修复,修不了的附原因向你解释;部署窗口每 2 秒盯显存、每 20 秒深扫,窗口外每 5 分钟轻量心跳(只提醒不动手);自带 safe_trial_run 试跑沙箱,新装/新写的东西先隔离试跑几遍(默认 5 遍,可断言退出码/输出,盯显存泄漏)、只修你批准的修复,验证干净再交付成品(含验收清单)。"
+        },
+        "author": "Zhang Ziyang",
+        "homepage": "https://github.com/8589526/dsh-capability-safety-guard#readme",
+        "repository": {
+          "url": "https://github.com/8589526/dsh-capability-safety-guard"
+        },
+        "metadata": {
+          "keywords": [
+            "dsh",
+            "deepseek-harness",
+            "plugin",
+            "safety",
+            "gpu",
+            "vram",
+            "sandbox",
+            "trial",
+            "guard"
+          ]
+        },
+        "icon": "data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSIwIDAgMTI4IDEyOCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImNzZy1ib2R5IiB4MT0iMjQiIHkxPSIxMiIgeDI9IjEwNCIgeTI9IjExNCIgZ3JhZGllbnRVbml0cz0idXNlclNwYWNlT25Vc2UiPjxzdG9wIHN0b3AtY29sb3I9IiMwRkI1RTgiLz48c3RvcCBvZmZzZXQ9IjAuNTUiIHN0b3AtY29sb3I9IiMzQjgyRjYiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiM2RDVDRkYiLz48L2xpbmVhckdyYWRpZW50PjxsaW5lYXJHcmFkaWVudCBpZD0iY3NnLWNyb3NzIiB4MT0iMCIgeTE9IjAiIHgyPSIxIiB5Mj0iMSI+PHN0b3Agc3RvcC1jb2xvcj0iI0ZGRkZGRiIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iI0Q5RkZGNiIvPjwvbGluZWFyR3JhZGllbnQ+PC9kZWZzPjxnIGZpbGw9Im5vbmUiIHN0cm9rZT0iI0ZGRkZGRiIgc3Ryb2tlLW9wYWNpdHk9IjAuMiIgc3Ryb2tlLXdpZHRoPSIxLjEiPjxwb2x5Z29uIHBvaW50cz0iNjQsMTQgOTIsMzAgOTIsNjIgNjQsNzggMzYsNjIgMzYsMzAiLz48cG9seWdvbiBwb2ludHM9IjY0LDQyIDgwLDUxIDgwLDY5IDY0LDc4IDQ4LDY5IDQ4LDUxIi8+PGxpbmUgeDE9IjM2IiB5MT0iNDYiIHgyPSI0OCIgeTI9IjQ2Ii8+PGxpbmUgeDE9IjkyIiB5MT0iNDYiIHgyPSI4MCIgeTI9IjQ2Ii8+PGxpbmUgeDE9IjQ4IiB5MT0iNzgiIHgyPSI0OCIgeTI9IjY5Ii8+PGxpbmUgeDE9IjgwIiB5MT0iNzgiIHgyPSI4MCIgeTI9IjY5Ii8+PC9nPjxwYXRoIGQ9Ik02NCAxMiBMOTggMjYuNSBWNTYgQzk4IDc5LjUgODQuNSA5NyA2NCAxMDggQzQzLjUgOTcgMzAgNzkuNSAzMCA1NiBWMjYuNSBaIiBmaWxsPSJ1cmwoI2NzZy1ib2R5KSIvPjxwYXRoIGQ9Ik02NCAxMiBMOTggMjYuNSBWNTYgQzk4IDc5LjUgODQuNSA5NyA2NCAxMDggQzQzLjUgOTcgMzAgNzkuNSAzMCA1NiBWMjYuNSBaIiBzdHJva2U9IiNGRkZGRkYiIHN0cm9rZS1vcGFjaXR5PSIwLjM1IiBzdHJva2Utd2lkdGg9IjEuNiIgZmlsbD0ibm9uZSIvPjxyZWN0IHg9IjQyIiB5PSI1NCIgd2lkdGg9IjQ0IiBoZWlnaHQ9IjEyIiByeD0iNiIgZmlsbD0iI0ZGRkZGRiIgZmlsbC1vcGFjaXR5PSIwLjMwIi8+PHJlY3QgeD0iNTgiIHk9IjM4IiB3aWR0aD0iMTIiIGhlaWdodD0iNDQiIHJ4PSI2IiBmaWxsPSIjRkZGRkZGIiBmaWxsLW9wYWNpdHk9IjAuMzAiLz48cmVjdCB4PSI0NSIgeT0iNTYiIHdpZHRoPSIzOCIgaGVpZ2h0PSI5IiByeD0iNC41IiBmaWxsPSJ1cmwoI2NzZy1jcm9zcykiLz48cmVjdCB4PSI1OS41IiB5PSI0MiIgd2lkdGg9IjkiIGhlaWdodD0iMzciIHJ4PSI0LjUiIGZpbGw9InVybCgjY3NnLWNyb3NzKSIvPjwvc3ZnPg==",
+        "versions": [
+          {
+            "version": "1.1.2",
+            "publishTimestamp": 1795457906,
+            "source": {
+              "type": "npm"
+            }
+          }
+        ]
+      },
+      "registrySha256": "ef592d9811af1d6a90e21ce6f7feb499b521340a3badfffd5992255b33f078bb",
+      "evidence": [
+        {
+          "name": "dsh-capability-safety-guard",
+          "version": "1.1.2",
+          "tarball": "https://registry.npmjs.org/dsh-capability-safety-guard/-/dsh-capability-safety-guard-1.1.2.tgz",
+          "integrity": "sha512-IBZrTwNS/0zrnSfjE2SG//PczfEMziceAo2t3AOfvujbl87zHWTgnMbml23q48l0FuejlDOb/vY0QUuK1OpS5Q=="
+        }
+      ],
+      "diagnostics": [
+        {
+          "name": "dsh-capability-safety-guard",
+          "code": "icon_optimized",
+          "status": "info",
+          "reason": "内嵌 SVG 图标精简或转为不超过 72px 的 WebP",
+          "inputSha256": "a3099798eb3c1b792eda8989062988b34ad39f4dec03055b0b65195755f0ea38",
+          "outputSha256": "e9c88eee38b195bfc9f90c8de978dbc1e3dddf56f4e0c04b92cd172e9f118637",
+          "inputBytes": 1492,
+          "outputBytes": 1375
+        }
+      ],
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "dsh-capability-safety-guard",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/8589526/dsh-capability-safety-guard",
+    "commit": "af65c5f6d948efadb418a3e1767ade697e07b38b",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-12T07:50:16.414Z"
+}

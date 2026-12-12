@@ -1,0 +1,255 @@
+{
+  "full_name": "822384810/dsh-plugin",
+  "originalPosition": 67,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 67,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-12T07:50:14.379Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "34fec7e1c2d0d8776a6a63254f8c6b01902f7c6aa3368a1baa26531972f97d50",
+      "url": "https://github.com/822384810/dsh-plugin/blob/687c54d62679a3b3f0f9ababef3798c1759001d5/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    },
+    {
+      "path": "plugins/session-persona-manager/README.md",
+      "sha256": "13ef39794a527a52244bef88986660fc5513042cc6ff664f7cf87e4991b92db8",
+      "url": "https://github.com/822384810/dsh-plugin/blob/687c54d62679a3b3f0f9ababef3798c1759001d5/plugins/session-persona-manager/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "@dsh-plugins-xz/session-persona-manager",
+          "command": "dsh plugin --profile web add @dsh-plugins-xz/session-persona-manager",
+          "profile": "web"
+        }
+      ]
+    },
+    {
+      "path": "plugins/llm-trace/README.md",
+      "sha256": "c2786fc25db069a6826c068558a8c4c7261f27c6b000bd86691d062fb513e55b",
+      "url": "https://github.com/822384810/dsh-plugin/blob/687c54d62679a3b3f0f9ababef3798c1759001d5/plugins/llm-trace/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "@dsh-plugins-xz/llm-trace",
+          "command": "dsh plugin --profile <profile> add @dsh-plugins-xz/llm-trace",
+          "profile": "default"
+        }
+      ]
+    },
+    {
+      "path": "plugins/llm-wiki/README.md",
+      "sha256": "6b588e04b2885ba9c82faad1d443c0116b1ff8a6dd2f4923f75283f1c87feea6",
+      "url": "https://github.com/822384810/dsh-plugin/blob/687c54d62679a3b3f0f9ababef3798c1759001d5/plugins/llm-wiki/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    },
+    {
+      "path": "packages/time-utils/README.md",
+      "sha256": "5a618784fefbf3e1ea5ceb130018e89fabe89ac21b15df1b5f4de12e985641b0",
+      "url": "https://github.com/822384810/dsh-plugin/blob/687c54d62679a3b3f0f9ababef3798c1759001d5/packages/time-utils/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "packages/result-utils/README.md",
+      "sha256": "1993409e54a0eea94b8e6b25b73088d2703386c1c61ba8d836879389e0966f65",
+      "url": "https://github.com/822384810/dsh-plugin/blob/687c54d62679a3b3f0f9ababef3798c1759001d5/packages/result-utils/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "packages/log-utils/README.md",
+      "sha256": "f8c89d443a6074b25cddcbbe2b85191e26544a106202c265f5586a45bf89522d",
+      "url": "https://github.com/822384810/dsh-plugin/blob/687c54d62679a3b3f0f9ababef3798c1759001d5/packages/log-utils/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@dsh-plugins-xz/llm-trace",
+      "version": "0.2.1",
+      "path": "plugins/llm-trace",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/822384810/dsh-plugin",
+        "commit": "687c54d62679a3b3f0f9ababef3798c1759001d5",
+        "path": "plugins/llm-trace"
+      },
+      "manifestSha256": "94716a3fa1a827942c63d8196f0ef9deaf81f08b3368614917eed7dc2c65e0b1",
+      "manifestUrl": "https://github.com/822384810/dsh-plugin/blob/687c54d62679a3b3f0f9ababef3798c1759001d5/plugins/llm-trace/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.1.7-rc.1",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "@dsh-plugins-xz/llm-trace",
+        "versions": [
+          {
+            "version": "0.2.1",
+            "publishTimestamp": 1793869869,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/822384810/dsh-plugin",
+              "commit": "687c54d62679a3b3f0f9ababef3798c1759001d5",
+              "path": "plugins/llm-trace"
+            },
+            "engines": {
+              "dsh": ">=0.1.7-rc.1"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "@dsh-plugins-xz/llm-wiki",
+      "version": "0.2.1",
+      "path": "plugins/llm-wiki",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/822384810/dsh-plugin",
+        "commit": "687c54d62679a3b3f0f9ababef3798c1759001d5",
+        "path": "plugins/llm-wiki"
+      },
+      "manifestSha256": "2d42c9aac59bece2436e6f189a836208052c901b0def14f87a177c78745d0693",
+      "manifestUrl": "https://github.com/822384810/dsh-plugin/blob/687c54d62679a3b3f0f9ababef3798c1759001d5/plugins/llm-wiki/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.1.7-rc.1",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "@dsh-plugins-xz/llm-wiki",
+        "versions": [
+          {
+            "version": "0.2.1",
+            "publishTimestamp": 1793869869,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/822384810/dsh-plugin",
+              "commit": "687c54d62679a3b3f0f9ababef3798c1759001d5",
+              "path": "plugins/llm-wiki"
+            },
+            "engines": {
+              "dsh": ">=0.1.7-rc.1"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "@dsh-plugins-xz/session-persona-manager",
+      "version": "0.2.1",
+      "path": "plugins/session-persona-manager",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/822384810/dsh-plugin",
+        "commit": "687c54d62679a3b3f0f9ababef3798c1759001d5",
+        "path": "plugins/session-persona-manager"
+      },
+      "manifestSha256": "3e841d37183a18670a41c3d9271c7af682ef655d46a27ef8823a0e9c8f15dcbf",
+      "manifestUrl": "https://github.com/822384810/dsh-plugin/blob/687c54d62679a3b3f0f9ababef3798c1759001d5/plugins/session-persona-manager/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.1.7-rc.1",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "@dsh-plugins-xz/session-persona-manager",
+        "versions": [
+          {
+            "version": "0.2.1",
+            "publishTimestamp": 1793869869,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/822384810/dsh-plugin",
+              "commit": "687c54d62679a3b3f0f9ababef3798c1759001d5",
+              "path": "plugins/session-persona-manager"
+            },
+            "engines": {
+              "dsh": ">=0.1.7-rc.1"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "target": "@dsh-plugins-xz/session-persona-manager",
+      "origin": "npm",
+      "name": "@dsh-plugins-xz/session-persona-manager",
+      "status": "eligible_metadata",
+      "plugin": {
+        "name": "@dsh-plugins-xz/session-persona-manager",
+        "title": "@dsh-plugins-xz/session-persona-manager",
+        "description": "Session-scoped persona management for DSH: bind a persona per session and inject it into the system prompt.",
+        "versions": [
+          {
+            "version": "0.2.1",
+            "publishTimestamp": 1792250573,
+            "source": {
+              "type": "npm"
+            },
+            "engines": {
+              "dsh": ">=0.1.7-rc.1"
+            }
+          }
+        ]
+      },
+      "registrySha256": "34d29877f998677e55d4645b7482713e39c599bcf5ae092686f331a393e3dbf5",
+      "evidence": [
+        {
+          "name": "@dsh-plugins-xz/session-persona-manager",
+          "version": "0.2.1",
+          "tarball": "https://registry.npmjs.org/@dsh-plugins-xz/session-persona-manager/-/session-persona-manager-0.2.1.tgz",
+          "integrity": "sha512-5tMP9fsoDerOsuGGWGOzYlZMVKemYfFzqWyX4JGOgo4pTDARZM3c5ufUZwBjBdpFlVZ97xYSFYtjwBozydT/Dg=="
+        }
+      ],
+      "diagnostics": [],
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true
+    },
+    {
+      "target": "@dsh-plugins-xz/llm-trace",
+      "origin": "npm",
+      "status": "source_not_found",
+      "reason": "npm registry 404"
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "@dsh-plugins-xz/session-persona-manager",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    },
+    {
+      "code": "documented_target_not_mapped",
+      "target": "@dsh-plugins-xz/llm-trace",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/822384810/dsh-plugin",
+    "commit": "687c54d62679a3b3f0f9ababef3798c1759001d5",
+    "releaseTags": 2,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-12T07:50:19.453Z"
+}

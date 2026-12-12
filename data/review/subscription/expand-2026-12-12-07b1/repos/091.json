@@ -1,0 +1,250 @@
+{
+  "full_name": "A-pei-lun/intelligent-ui",
+  "originalPosition": 91,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 91,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-12T07:50:20.307Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "32ee339edb8ffd3263f64ea230fcfe11e74bebec373611b1af470a32444cbbaa",
+      "url": "https://github.com/A-pei-lun/intelligent-ui/blob/261c61443182acecec4ee64337013af09d5e1ff9/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "https://github.com/A-pei-lun/intelligent-ui/releases/download/v0.1.1/a-pei-lun-dsh-intelligent-ui-0.1.1.tgz",
+          "command": "dsh plugin add https://github.com/A-pei-lun/intelligent-ui/releases/download/v0.1.1/a-pei-lun-dsh-intelligent-ui-0.1.1.tgz",
+          "profile": "default"
+        },
+        {
+          "install": "git+https://github.com/A-pei-lun/intelligent-ui.git#path:/packages/dsh",
+          "command": "dsh plugin add 'git+https://github.com/A-pei-lun/intelligent-ui.git#path:/packages/dsh'",
+          "profile": "default"
+        },
+        {
+          "install": "@a-pei-lun/dsh-intelligent-ui",
+          "command": "dsh plugin add @a-pei-lun/dsh-intelligent-ui",
+          "profile": "default"
+        }
+      ]
+    },
+    {
+      "path": "README.en.md",
+      "sha256": "2a2a9ed953c32a38160672b534a90388008140244d1caff4de8c347c5977c088",
+      "url": "https://github.com/A-pei-lun/intelligent-ui/blob/261c61443182acecec4ee64337013af09d5e1ff9/README.en.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "https://github.com/A-pei-lun/intelligent-ui/releases/download/v0.1.1/a-pei-lun-dsh-intelligent-ui-0.1.1.tgz",
+          "command": "dsh plugin add https://github.com/A-pei-lun/intelligent-ui/releases/download/v0.1.1/a-pei-lun-dsh-intelligent-ui-0.1.1.tgz",
+          "profile": "default"
+        },
+        {
+          "install": "git+https://github.com/A-pei-lun/intelligent-ui.git#path:/packages/dsh",
+          "command": "dsh plugin add 'git+https://github.com/A-pei-lun/intelligent-ui.git#path:/packages/dsh'",
+          "profile": "default"
+        },
+        {
+          "install": "@a-pei-lun/dsh-intelligent-ui",
+          "command": "dsh plugin add @a-pei-lun/dsh-intelligent-ui",
+          "profile": "default"
+        }
+      ]
+    },
+    {
+      "path": "packages/dsh/README.md",
+      "sha256": "a8b5d9d95a103fd959e252fe1cafdb50d7dea7d25c7b14512251bc668c1931e8",
+      "url": "https://github.com/A-pei-lun/intelligent-ui/blob/261c61443182acecec4ee64337013af09d5e1ff9/packages/dsh/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "https://github.com/A-pei-lun/intelligent-ui/releases/download/v0.1.1/a-pei-lun-dsh-intelligent-ui-0.1.1.tgz",
+          "command": "dsh plugin add https://github.com/A-pei-lun/intelligent-ui/releases/download/v0.1.1/a-pei-lun-dsh-intelligent-ui-0.1.1.tgz",
+          "profile": "default"
+        },
+        {
+          "install": "git+https://github.com/A-pei-lun/intelligent-ui.git#path:/packages/dsh",
+          "command": "dsh plugin add 'git+https://github.com/A-pei-lun/intelligent-ui.git#path:/packages/dsh'",
+          "profile": "default"
+        },
+        {
+          "install": "@a-pei-lun/dsh-intelligent-ui",
+          "command": "dsh plugin add @a-pei-lun/dsh-intelligent-ui",
+          "profile": "default"
+        }
+      ]
+    },
+    {
+      "path": "packages/dsh/README.en.md",
+      "sha256": "1d874220069ad26ba4d514094e682e7039ec8467415d7e4cd5ee6601031c45f6",
+      "url": "https://github.com/A-pei-lun/intelligent-ui/blob/261c61443182acecec4ee64337013af09d5e1ff9/packages/dsh/README.en.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "https://github.com/A-pei-lun/intelligent-ui/releases/download/v0.1.1/a-pei-lun-dsh-intelligent-ui-0.1.1.tgz",
+          "command": "dsh plugin add https://github.com/A-pei-lun/intelligent-ui/releases/download/v0.1.1/a-pei-lun-dsh-intelligent-ui-0.1.1.tgz",
+          "profile": "default"
+        },
+        {
+          "install": "git+https://github.com/A-pei-lun/intelligent-ui.git#path:/packages/dsh",
+          "command": "dsh plugin add 'git+https://github.com/A-pei-lun/intelligent-ui.git#path:/packages/dsh'",
+          "profile": "default"
+        },
+        {
+          "install": "@a-pei-lun/dsh-intelligent-ui",
+          "command": "dsh plugin add @a-pei-lun/dsh-intelligent-ui",
+          "profile": "default"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@a-pei-lun/dsh-intelligent-ui",
+      "version": "0.1.1",
+      "path": "packages/dsh",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/A-pei-lun/intelligent-ui",
+        "commit": "261c61443182acecec4ee64337013af09d5e1ff9",
+        "path": "packages/dsh"
+      },
+      "manifestSha256": "e9d3a6eb718619f7f19cf4deafcecc5af0248199c9ac97c72a7649ca3c4e42b4",
+      "manifestUrl": "https://github.com/A-pei-lun/intelligent-ui/blob/261c61443182acecec4ee64337013af09d5e1ff9/packages/dsh/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.3-alpha.1 <0.3.0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": false,
+      "plugin": {
+        "name": "@a-pei-lun/dsh-intelligent-ui",
+        "versions": [
+          {
+            "version": "0.1.1",
+            "publishTimestamp": 1796887079,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/A-pei-lun/intelligent-ui",
+              "commit": "261c61443182acecec4ee64337013af09d5e1ff9",
+              "path": "packages/dsh"
+            },
+            "engines": {
+              "dsh": ">=0.2.3-alpha.1 <0.3.0"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "target": "https://github.com/A-pei-lun/intelligent-ui/releases/download/v0.1.1/a-pei-lun-dsh-intelligent-ui-0.1.1.tgz",
+      "status": "unsupported_source",
+      "code": "unsupported_tarball",
+      "reason": "format-1 不支持直接 tarball 来源；需提供 npm 包或可核实的 Git 来源"
+    },
+    {
+      "target": "git+https://github.com/A-pei-lun/intelligent-ui.git#path:/packages/dsh",
+      "origin": "git_target",
+      "name": "@a-pei-lun/dsh-intelligent-ui",
+      "status": "eligible_metadata",
+      "plugin": {
+        "name": "@a-pei-lun/dsh-intelligent-ui",
+        "title": {
+          "en": "Intelligent UI",
+          "zh": "交互视图"
+        },
+        "description": {
+          "en": "Ask the assistant for an interactive view in chat.",
+          "zh": "在聊天中请助手生成可交互的视图。"
+        },
+        "repository": {
+          "url": "https://github.com/A-pei-lun/intelligent-ui",
+          "directory": "packages/dsh"
+        },
+        "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PHJlY3Qgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiByeD0iMTQiIGZpbGw9IiMxNzM5NDEiLz48ZyBmaWxsPSJub25lIiBzdHJva2U9IiNkNmY3ZTkiIHN0cm9rZS13aWR0aD0iMyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIj48cmVjdCB4PSIxMyIgeT0iMTUiIHdpZHRoPSIzOCIgaGVpZ2h0PSIzNCIgcng9IjUiLz48cGF0aCBkPSJNMTMgMjRoMzhtLTMwIDEwaDIybS0yMiA4aDIyIi8+PC9nPjxnIGZpbGw9IiM5OWU3YzUiPjxjaXJjbGUgY3g9IjI5IiBjeT0iMzQiIHI9IjQiLz48Y2lyY2xlIGN4PSIzNyIgY3k9IjQyIiByPSI0Ii8+PC9nPjwvc3ZnPg==",
+        "versions": [
+          {
+            "version": "0.1.1",
+            "publishTimestamp": 1796887079,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/A-pei-lun/intelligent-ui",
+              "commit": "261c61443182acecec4ee64337013af09d5e1ff9",
+              "path": "packages/dsh"
+            },
+            "engines": {
+              "dsh": ">=0.2.3-alpha.1 <0.3.0"
+            }
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "path": "packages/dsh",
+          "commit": "261c61443182acecec4ee64337013af09d5e1ff9",
+          "name": "@a-pei-lun/dsh-intelligent-ui",
+          "version": "0.1.1",
+          "url": "https://github.com/A-pei-lun/intelligent-ui",
+          "manifestSha256": "e9d3a6eb718619f7f19cf4deafcecc5af0248199c9ac97c72a7649ca3c4e42b4",
+          "publishTimestamp": 1796887079
+        }
+      ]
+    },
+    {
+      "target": "git+https://github.com/A-pei-lun/intelligent-ui.git#path:/packages/dsh",
+      "origin": "git_target",
+      "path": "packages/dsh",
+      "commit": "261c61443182acecec4ee64337013af09d5e1ff9",
+      "name": "@a-pei-lun/dsh-intelligent-ui",
+      "version": "0.1.1",
+      "code": "icon_optimized",
+      "status": "invalid_manifest",
+      "reason": "内嵌 SVG 图标精简或转为不超过 72px 的 WebP",
+      "inputSha256": "3b7e7d9947f88b3eb5a836525cc110cf6ccf25512d5868c03cd7eae55ba130a4",
+      "outputSha256": "66919fddcf1d3de2292d201cd6e8024b5c051d4f7b766527d9783f822db9c29e",
+      "inputBytes": 407,
+      "outputBytes": 370
+    },
+    {
+      "target": "@a-pei-lun/dsh-intelligent-ui",
+      "origin": "npm",
+      "status": "source_not_found",
+      "reason": "npm registry 404"
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "https://github.com/A-pei-lun/intelligent-ui/releases/download/v0.1.1/a-pei-lun-dsh-intelligent-ui-0.1.1.tgz",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    },
+    {
+      "code": "documented_target_not_mapped",
+      "target": "git+https://github.com/A-pei-lun/intelligent-ui.git#path:/packages/dsh",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    },
+    {
+      "code": "documented_target_not_mapped",
+      "target": "@a-pei-lun/dsh-intelligent-ui",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/A-pei-lun/intelligent-ui",
+    "commit": "261c61443182acecec4ee64337013af09d5e1ff9",
+    "releaseTags": 2,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-12T07:50:25.395Z"
+}

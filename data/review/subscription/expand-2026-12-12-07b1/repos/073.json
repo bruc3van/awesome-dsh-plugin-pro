@@ -1,0 +1,69 @@
+{
+  "full_name": "879745uhjun/dsh-apa-bridge",
+  "originalPosition": 73,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 73,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-12T07:50:16.068Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "6a76dc7f233e59591c33e3c873985af95077d8c51a3f14e8879b442341b3b8dd",
+      "url": "https://github.com/879745uhjun/dsh-apa-bridge/blob/025a796ee6a97570a16dc26760807656660c0666/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-apa-bridge",
+      "version": "0.2.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/879745uhjun/dsh-apa-bridge",
+        "commit": "025a796ee6a97570a16dc26760807656660c0666"
+      },
+      "manifestSha256": "8115d07f71b9e0f13069a4578b907ba715adf6233817ea7df39ff556c3a923e8",
+      "manifestUrl": "https://github.com/879745uhjun/dsh-apa-bridge/blob/025a796ee6a97570a16dc26760807656660c0666/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.2-rc.1 <0.3.0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-apa-bridge",
+        "versions": [
+          {
+            "version": "0.2.0",
+            "publishTimestamp": 1795352780,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/879745uhjun/dsh-apa-bridge",
+              "commit": "025a796ee6a97570a16dc26760807656660c0666"
+            },
+            "engines": {
+              "dsh": ">=0.2.2-rc.1 <0.3.0"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/879745uhjun/dsh-apa-bridge",
+    "commit": "025a796ee6a97570a16dc26760807656660c0666",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-12T07:50:17.110Z"
+}

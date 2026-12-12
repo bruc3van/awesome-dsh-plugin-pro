@@ -1,0 +1,50 @@
+{
+  "full_name": "6nh2nkdznz-dot/dsh-context-capacity",
+  "originalPosition": 50,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 50,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-12T07:50:10.698Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "eb12814fcce1d9a86b0f835879a5d59ac6c39e7fd3509443b74b8432a7e31c29",
+      "url": "https://github.com/6nh2nkdznz-dot/dsh-context-capacity/blob/a17e5253a183c9d6b5c5de99e37674b9c028c28d/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-context-capacity",
+      "version": "0.3.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/6nh2nkdznz-dot/dsh-context-capacity",
+        "commit": "a17e5253a183c9d6b5c5de99e37674b9c028c28d"
+      },
+      "manifestSha256": "13d5e849fe435c360e257a335f7e7c1029842070ff799a2a0a7a4521ca385eeb",
+      "manifestUrl": "https://github.com/6nh2nkdznz-dot/dsh-context-capacity/blob/a17e5253a183c9d6b5c5de99e37674b9c028c28d/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/6nh2nkdznz-dot/dsh-context-capacity",
+    "commit": "a17e5253a183c9d6b5c5de99e37674b9c028c28d",
+    "releaseTags": 4,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-12T07:50:11.842Z"
+}

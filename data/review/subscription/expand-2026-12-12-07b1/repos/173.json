@@ -1,0 +1,86 @@
+{
+  "full_name": "Alan79529/dsh-pkb",
+  "originalPosition": 173,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 173,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-12T07:50:38.771Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "90202ac37cd4ee6c31cdeb9441a9e3c209eef47c75e68d4ddb958c1792109e4e",
+      "url": "https://github.com/Alan79529/dsh-pkb/blob/f90d3fbca8dcfa564239ba38e059c4fcc477f76c/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "https://github.com/Alan79529/dsh-pkb",
+          "command": "dsh plugin add github:Alan79529/dsh-pkb",
+          "profile": "default"
+        },
+        {
+          "install": "https://github.com/Alan79529/dsh-pkb",
+          "command": "dsh plugin --profile web add github:Alan79529/dsh-pkb",
+          "profile": "web"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-pkb",
+      "version": "0.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Alan79529/dsh-pkb",
+        "commit": "f90d3fbca8dcfa564239ba38e059c4fcc477f76c"
+      },
+      "manifestSha256": "ba0589cca31b6619c78c80a2339fe06fffb1606ff0a18ee710cbc0fa3fe87b2c",
+      "manifestUrl": "https://github.com/Alan79529/dsh-pkb/blob/f90d3fbca8dcfa564239ba38e059c4fcc477f76c/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.1.0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-pkb",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1796047123,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Alan79529/dsh-pkb",
+              "commit": "f90d3fbca8dcfa564239ba38e059c4fcc477f76c"
+            },
+            "engines": {
+              "dsh": ">=0.1.0"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "https://github.com/Alan79529/dsh-pkb",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Alan79529/dsh-pkb",
+    "commit": "f90d3fbca8dcfa564239ba38e059c4fcc477f76c",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-12T07:50:39.795Z"
+}

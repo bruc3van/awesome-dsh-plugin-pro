@@ -1,0 +1,50 @@
+{
+  "full_name": "Activer007/solar-odyssey-dsh",
+  "originalPosition": 142,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 142,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-12T07:50:31.992Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "cb687a8689e3b5abb5863aa7000656881cc7148ba3c9623c2f6fe4f25eab6df7",
+      "url": "https://github.com/Activer007/solar-odyssey-dsh/blob/80111f5597e9dd48437612b402c7b7f468358271/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@local/solar-odyssey",
+      "version": "1.2.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Activer007/solar-odyssey-dsh",
+        "commit": "80111f5597e9dd48437612b402c7b7f468358271"
+      },
+      "manifestSha256": "2e52765e93dd3f39591c76434c874efc699f73ae23454252e54cb7d376168e18",
+      "manifestUrl": "https://github.com/Activer007/solar-odyssey-dsh/blob/80111f5597e9dd48437612b402c7b7f468358271/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Activer007/solar-odyssey-dsh",
+    "commit": "80111f5597e9dd48437612b402c7b7f468358271",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "manual_install_review",
+  "finishedAt": "2026-12-12T07:50:33.065Z"
+}

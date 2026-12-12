@@ -1,0 +1,69 @@
+{
+  "full_name": "Aaron-lmh/dsh-side-chat",
+  "originalPosition": 136,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 136,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-12T07:50:30.852Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "c54faafc2064eb7f1f1f852bc41c64daf710e507c43b14811d8642987214b946",
+      "url": "https://github.com/Aaron-lmh/dsh-side-chat/blob/dc45716f838f670b328ac514b2ca60ca1f6beeb8/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-side-chat",
+      "version": "0.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Aaron-lmh/dsh-side-chat",
+        "commit": "dc45716f838f670b328ac514b2ca60ca1f6beeb8"
+      },
+      "manifestSha256": "969de45f4f76540fb0565943ed71c9c14faa6d25b656a2c9c251efe7b26286b3",
+      "manifestUrl": "https://github.com/Aaron-lmh/dsh-side-chat/blob/dc45716f838f670b328ac514b2ca60ca1f6beeb8/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.0-rc.1",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-side-chat",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1794968346,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Aaron-lmh/dsh-side-chat",
+              "commit": "dc45716f838f670b328ac514b2ca60ca1f6beeb8"
+            },
+            "engines": {
+              "dsh": ">=0.2.0-rc.1"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Aaron-lmh/dsh-side-chat",
+    "commit": "dc45716f838f670b328ac514b2ca60ca1f6beeb8",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-12T07:50:31.991Z"
+}

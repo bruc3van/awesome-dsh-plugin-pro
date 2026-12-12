@@ -1,0 +1,66 @@
+{
+  "full_name": "777wtmsb/dsh-choice-buttons",
+  "originalPosition": 54,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 54,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-12T07:50:11.847Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "6b854edc8bf4e9b8a6a2d053bc4f29888ed48abe26bbbac1b0e79e51ce65b5c4",
+      "url": "https://github.com/777wtmsb/dsh-choice-buttons/blob/672f17ee5cc7fc2ef05c588aa8ba6585c112e892/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-choice-buttons",
+      "version": "0.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/777wtmsb/dsh-choice-buttons",
+        "commit": "672f17ee5cc7fc2ef05c588aa8ba6585c112e892"
+      },
+      "manifestSha256": "6c374278990f80d15269ac1ba77cf1984c8ff7d4a8824d5e16aca5833d3be6dd",
+      "manifestUrl": "https://github.com/777wtmsb/dsh-choice-buttons/blob/672f17ee5cc7fc2ef05c588aa8ba6585c112e892/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-choice-buttons",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1795362787,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/777wtmsb/dsh-choice-buttons",
+              "commit": "672f17ee5cc7fc2ef05c588aa8ba6585c112e892"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/777wtmsb/dsh-choice-buttons",
+    "commit": "672f17ee5cc7fc2ef05c588aa8ba6585c112e892",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-12T07:50:12.890Z"
+}

@@ -1,0 +1,77 @@
+{
+  "full_name": "Alen-Leo/dsh-plugin-model-usage",
+  "originalPosition": 181,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 181,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-12T07:50:40.249Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "d053dfd43cb0ce80d7503b53a7ba99d27a689a3b3b7998ccd59b9e2422d7d227",
+      "url": "https://github.com/Alen-Leo/dsh-plugin-model-usage/blob/1765ed161f776cfbd79c5b302a9935e00132eca1/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.zh-CN.md",
+      "sha256": "17af8067c78d4823d88243afede3b751ed1c0f642da20cba2a4d8936d41609cd",
+      "url": "https://github.com/Alen-Leo/dsh-plugin-model-usage/blob/1765ed161f776cfbd79c5b302a9935e00132eca1/README.zh-CN.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-plugin-model-usage",
+      "version": "0.2.8",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Alen-Leo/dsh-plugin-model-usage",
+        "commit": "1765ed161f776cfbd79c5b302a9935e00132eca1"
+      },
+      "manifestSha256": "7e85363994fcb3931c6ddb55ce8bca774f61751b6b21f55ae45800977009ce33",
+      "manifestUrl": "https://github.com/Alen-Leo/dsh-plugin-model-usage/blob/1765ed161f776cfbd79c5b302a9935e00132eca1/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.0-rc.0 <0.3.0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-plugin-model-usage",
+        "versions": [
+          {
+            "version": "0.2.8",
+            "publishTimestamp": 1795873953,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Alen-Leo/dsh-plugin-model-usage",
+              "commit": "1765ed161f776cfbd79c5b302a9935e00132eca1"
+            },
+            "engines": {
+              "dsh": ">=0.2.0-rc.0 <0.3.0"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Alen-Leo/dsh-plugin-model-usage",
+    "commit": "1765ed161f776cfbd79c5b302a9935e00132eca1",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-12T07:50:41.517Z"
+}

@@ -1,0 +1,167 @@
+{
+  "full_name": "ASD-2233996/dsh-auto-context",
+  "originalPosition": 128,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 128,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-12T07:50:28.512Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "b89fd890438a1d43ac690d72913e2761c825a3dffcfb8bc37a0736cb35d547b7",
+      "url": "https://github.com/ASD-2233996/dsh-auto-context/blob/a028cc78ad52cc71489678204d82c672a312cd29/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "@asd2233996/dsh-auto-context",
+          "command": "dsh plugin --profile web add @asd2233996/dsh-auto-context",
+          "profile": "web"
+        },
+        {
+          "install": "https://github.com/ASD-2233996/dsh-auto-context",
+          "command": "dsh plugin --profile web add github:ASD-2233996/dsh-auto-context",
+          "profile": "web"
+        }
+      ]
+    },
+    {
+      "path": "README.en.md",
+      "sha256": "b1be299843c4b40f2f3554857014f0e42c59c6ce1aabe08a8f62711510cdcdc2",
+      "url": "https://github.com/ASD-2233996/dsh-auto-context/blob/a028cc78ad52cc71489678204d82c672a312cd29/README.en.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "https://github.com/ASD-2233996/dsh-auto-context",
+          "command": "dsh plugin --profile web add github:ASD-2233996/dsh-auto-context",
+          "profile": "web"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@asd2233996/dsh-auto-context",
+      "version": "1.15.4",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/ASD-2233996/dsh-auto-context",
+        "commit": "a028cc78ad52cc71489678204d82c672a312cd29"
+      },
+      "manifestSha256": "04050e3d5e6ce405b89c52ac51d1187fa2421c35a07c3ea0ba707c79bb491c88",
+      "manifestUrl": "https://github.com/ASD-2233996/dsh-auto-context/blob/a028cc78ad52cc71489678204d82c672a312cd29/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.0 <0.3.0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "@asd2233996/dsh-auto-context",
+        "versions": [
+          {
+            "version": "1.15.4",
+            "publishTimestamp": 1796910563,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/ASD-2233996/dsh-auto-context",
+              "commit": "a028cc78ad52cc71489678204d82c672a312cd29"
+            },
+            "engines": {
+              "dsh": ">=0.2.0 <0.3.0"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "target": "@asd2233996/dsh-auto-context",
+      "origin": "npm",
+      "name": "@asd2233996/dsh-auto-context",
+      "status": "eligible_metadata",
+      "plugin": {
+        "name": "@asd2233996/dsh-auto-context",
+        "title": {
+          "en": "Context Manager",
+          "zh": "上下文管理"
+        },
+        "description": {
+          "en": "Fully automatic, AI-driven context management: evaluates after every turn, prunes by AI-judged importance when occupancy exceeds the target, and archives older turns into a structured knowledge base. No UI, no manual operations — occupancy stays low after you install it. Session logs and original data remain intact; the model can recall pruned content with context_recall and the knowledge_* tools.",
+          "zh": "完全自动、交给 AI 的上下文精简：每轮结束自动评估，占用超过目标时按 AI 判定的重要度精简，旧轮次自动归档为结构化信息库。无界面、零操作——装上后上下文占用一直保持低位；会话记录与原始数据完整保留，模型可用 context_recall / knowledge_* 工具取回旧信息。"
+        },
+        "author": "ASD-2233996",
+        "homepage": "https://github.com/ASD-2233996/dsh-auto-context#readme",
+        "repository": {
+          "url": "https://github.com/ASD-2233996/dsh-auto-context"
+        },
+        "metadata": {
+          "keywords": [
+            "deepseek-harness",
+            "dsh",
+            "dsh-plugin",
+            "context",
+            "context-management",
+            "context-window",
+            "auto-prune",
+            "knowledge-base",
+            "long-term-memory",
+            "llm",
+            "agent",
+            "ai"
+          ]
+        },
+        "versions": [
+          {
+            "version": "1.15.4",
+            "publishTimestamp": 1796519407,
+            "source": {
+              "type": "npm"
+            },
+            "engines": {
+              "dsh": ">=0.2.0 <0.3.0"
+            }
+          }
+        ]
+      },
+      "registrySha256": "7b348553aec9c21c2be70da66118ce3b6816b9db9d12a1bca84d02ca8ee58ff5",
+      "evidence": [
+        {
+          "name": "@asd2233996/dsh-auto-context",
+          "version": "1.15.4",
+          "tarball": "https://registry.npmjs.org/@asd2233996/dsh-auto-context/-/dsh-auto-context-1.15.4.tgz",
+          "integrity": "sha512-7Psp6bLBsrxnyFybjOmipthg0KgdVlTIUH/MHMG1BLinXtbd5d/54J38MPO223ZFU3IeuAaztXfr/yND4mRG6g=="
+        }
+      ],
+      "diagnostics": [],
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "@asd2233996/dsh-auto-context",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    },
+    {
+      "code": "documented_target_not_mapped",
+      "target": "https://github.com/ASD-2233996/dsh-auto-context",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/ASD-2233996/dsh-auto-context",
+    "commit": "a028cc78ad52cc71489678204d82c672a312cd29",
+    "releaseTags": 5,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-12T07:50:30.229Z"
+}

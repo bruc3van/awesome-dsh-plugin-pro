@@ -1,0 +1,81 @@
+{
+  "full_name": "965555/dsh-token-saver",
+  "originalPosition": 85,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 85,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-12T07:50:19.081Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "37ee322fb272fb9bce1862790adbe29371dadb954324425809e6c8e5aee0c416",
+      "url": "https://github.com/965555/dsh-token-saver/blob/ae426700d19e60996bc495bab13073878ec0080e/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "https://github.com/965555/dsh-token-saver",
+          "command": "dsh plugin --profile web add github:965555/dsh-token-saver",
+          "profile": "web"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-token-saver",
+      "version": "0.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/965555/dsh-token-saver",
+        "commit": "ae426700d19e60996bc495bab13073878ec0080e"
+      },
+      "manifestSha256": "0bfe30a7de3811926ec42e3f9849672259a9489071cac51de29e07f3d2e63e8f",
+      "manifestUrl": "https://github.com/965555/dsh-token-saver/blob/ae426700d19e60996bc495bab13073878ec0080e/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.0.1-rc.1",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-token-saver",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1796449265,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/965555/dsh-token-saver",
+              "commit": "ae426700d19e60996bc495bab13073878ec0080e"
+            },
+            "engines": {
+              "dsh": ">=0.0.1-rc.1"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "https://github.com/965555/dsh-token-saver",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/965555/dsh-token-saver",
+    "commit": "ae426700d19e60996bc495bab13073878ec0080e",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-12T07:50:20.306Z"
+}

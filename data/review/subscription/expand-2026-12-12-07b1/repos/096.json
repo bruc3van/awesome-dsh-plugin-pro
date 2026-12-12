@@ -1,0 +1,58 @@
+{
+  "full_name": "AAxium/dsh-usage",
+  "originalPosition": 96,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 96,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-12T07:50:21.431Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "d0316a0834f6bc825ce1587b82683a49af71ce13f95423575b3f13874c8a925a",
+      "url": "https://github.com/AAxium/dsh-usage/blob/1c81808f1fd1aa22d2af0de8c06ca644a5309445/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    },
+    {
+      "path": "README.zh.md",
+      "sha256": "d0316a0834f6bc825ce1587b82683a49af71ce13f95423575b3f13874c8a925a",
+      "url": "https://github.com/AAxium/dsh-usage/blob/1c81808f1fd1aa22d2af0de8c06ca644a5309445/README.zh.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-usage",
+      "version": "1.0.2",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/AAxium/dsh-usage",
+        "commit": "1c81808f1fd1aa22d2af0de8c06ca644a5309445"
+      },
+      "manifestSha256": "d58fc2ffd69e187815c98e3045b648f5208bb1502ed7e5601f7cf4cc67668aad",
+      "manifestUrl": "https://github.com/AAxium/dsh-usage/blob/1c81808f1fd1aa22d2af0de8c06ca644a5309445/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/AAxium/dsh-usage",
+    "commit": "1c81808f1fd1aa22d2af0de8c06ca644a5309445",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "manual_install_review",
+  "finishedAt": "2026-12-12T07:50:22.555Z"
+}

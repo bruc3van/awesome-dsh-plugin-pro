@@ -1,0 +1,50 @@
+{
+  "full_name": "AlanWYChen/dsh-github-actions",
+  "originalPosition": 176,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 176,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-12T07:50:39.645Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "476d89cafe41d80cfac8b32a35f465129e061aaccb095d9ad87b33a2841eaa83",
+      "url": "https://github.com/AlanWYChen/dsh-github-actions/blob/c479026501ade2e4e6350e13706bb965d6402757/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@local/dsh-github-actions",
+      "version": "0.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/AlanWYChen/dsh-github-actions",
+        "commit": "c479026501ade2e4e6350e13706bb965d6402757"
+      },
+      "manifestSha256": "30bcb0b5a19cafe58f245cd15e8d92639c4c7693f1ed5747ff5b4e910ea672de",
+      "manifestUrl": "https://github.com/AlanWYChen/dsh-github-actions/blob/c479026501ade2e4e6350e13706bb965d6402757/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/AlanWYChen/dsh-github-actions",
+    "commit": "c479026501ade2e4e6350e13706bb965d6402757",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "manual_install_review",
+  "finishedAt": "2026-12-12T07:50:40.750Z"
+}

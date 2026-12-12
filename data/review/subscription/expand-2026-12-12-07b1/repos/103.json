@@ -1,0 +1,66 @@
+{
+  "full_name": "ADBdad/dsh-agent-preset-switch-ui",
+  "originalPosition": 103,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 103,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-12T07:50:22.815Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "77b8e4ca3eb2e4d4c4bd01e6d9be281a5983624bdd6cec065bed2c212b3b776a",
+      "url": "https://github.com/ADBdad/dsh-agent-preset-switch-ui/blob/da881693b94d2cfcc624cf50d7e657263e09ff33/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@dsh-external/dsh-agent-preset-switch-ui",
+      "version": "1.0.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/ADBdad/dsh-agent-preset-switch-ui",
+        "commit": "da881693b94d2cfcc624cf50d7e657263e09ff33"
+      },
+      "manifestSha256": "d27a0a28c3db7a1fc1023307ef4f5659d031fed74f7059f495b63cbddb0b7b5b",
+      "manifestUrl": "https://github.com/ADBdad/dsh-agent-preset-switch-ui/blob/da881693b94d2cfcc624cf50d7e657263e09ff33/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "@dsh-external/dsh-agent-preset-switch-ui",
+        "versions": [
+          {
+            "version": "1.0.0",
+            "publishTimestamp": 1795536783,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/ADBdad/dsh-agent-preset-switch-ui",
+              "commit": "da881693b94d2cfcc624cf50d7e657263e09ff33"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/ADBdad/dsh-agent-preset-switch-ui",
+    "commit": "da881693b94d2cfcc624cf50d7e657263e09ff33",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-12T07:50:23.909Z"
+}

@@ -1,0 +1,77 @@
+{
+  "full_name": "ALexoyXD/dsh-free-time",
+  "originalPosition": 116,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 116,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-12T07:50:26.013Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "9930a9ce8c9cc79d217f9069218bafa3caf1c7fb1191d475974a86d50fcb4237",
+      "url": "https://github.com/ALexoyXD/dsh-free-time/blob/0670b19fb14baa95888613a1578d581954bf65a7/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.en.md",
+      "sha256": "a7c093f2f724e554c99923a2ee26a5b1e16b1e33a23f421cfdecd451c991736c",
+      "url": "https://github.com/ALexoyXD/dsh-free-time/blob/0670b19fb14baa95888613a1578d581954bf65a7/README.en.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-free-time",
+      "version": "0.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/ALexoyXD/dsh-free-time",
+        "commit": "0670b19fb14baa95888613a1578d581954bf65a7"
+      },
+      "manifestSha256": "b29ee9c38acfbbb345de9254ab88c78b686beca0ced0dc7a04839cbb5e5c1e5d",
+      "manifestUrl": "https://github.com/ALexoyXD/dsh-free-time/blob/0670b19fb14baa95888613a1578d581954bf65a7/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.1-rc.2",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-free-time",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1796867197,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/ALexoyXD/dsh-free-time",
+              "commit": "0670b19fb14baa95888613a1578d581954bf65a7"
+            },
+            "engines": {
+              "dsh": ">=0.2.1-rc.2"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/ALexoyXD/dsh-free-time",
+    "commit": "0670b19fb14baa95888613a1578d581954bf65a7",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-12T07:50:27.351Z"
+}

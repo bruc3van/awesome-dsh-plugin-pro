@@ -1,0 +1,50 @@
+{
+  "full_name": "6e6e6e/dsh-simple-calc",
+  "originalPosition": 47,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 47,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-12T07:50:09.517Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "90eebdf9daeb77d33933198ee6c6ab448fd55a872f3af8b7fce61649968bbd0f",
+      "url": "https://github.com/6e6e6e/dsh-simple-calc/blob/87e4e575e0c8a444cf98f57e92c84fa307316c78/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-simple-calc",
+      "version": "0.2.3",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/6e6e6e/dsh-simple-calc",
+        "commit": "87e4e575e0c8a444cf98f57e92c84fa307316c78"
+      },
+      "manifestSha256": "e49189286e2452a827f3d3794fa9dc60fc6f66fb9a460a20af977d45d5e51a53",
+      "manifestUrl": "https://github.com/6e6e6e/dsh-simple-calc/blob/87e4e575e0c8a444cf98f57e92c84fa307316c78/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/6e6e6e/dsh-simple-calc",
+    "commit": "87e4e575e0c8a444cf98f57e92c84fa307316c78",
+    "releaseTags": 2,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-12T07:50:10.706Z"
+}

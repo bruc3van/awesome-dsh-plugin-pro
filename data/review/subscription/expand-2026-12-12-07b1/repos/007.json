@@ -1,0 +1,42 @@
+{
+  "full_name": "x-mug/dsh-plugins",
+  "originalPosition": 7,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 7,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-12T07:49:58.847Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "b39c5072cabbe027463e8852b74a4f86ba3cc1084c9f025a773722b6584d1e75",
+      "url": "https://github.com/x-mug/dsh-plugins/blob/8608c79a90f4b35276a6f18209209af5e0f0dbfd/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/x-mug/dsh-plugins",
+    "commit": "8608c79a90f4b35276a6f18209209af5e0f0dbfd",
+    "releaseTags": 2,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "rootManifest": {
+    "name": "dsh-plugins",
+    "version": null,
+    "dsh": null,
+    "engines": {
+      "node": ">=24"
+    }
+  },
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-12T07:49:59.989Z"
+}

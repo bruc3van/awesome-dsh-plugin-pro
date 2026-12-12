@@ -1,0 +1,66 @@
+{
+  "full_name": "9-bai/dsh-external-toolbox",
+  "originalPosition": 78,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 78,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-12T07:50:17.538Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "95683682e9841b4c71548c3261a436e0b691f77389bba7bc7b8fbd397d6eda9d",
+      "url": "https://github.com/9-bai/dsh-external-toolbox/blob/78d0c3de4b38f4a5d35c3795d4553d9411057640/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-external-toolbox",
+      "version": "0.3.9",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/9-bai/dsh-external-toolbox",
+        "commit": "78d0c3de4b38f4a5d35c3795d4553d9411057640"
+      },
+      "manifestSha256": "1ec73ecdd4422ef3d8a3eb5ccdf3d8a8c32e8ca8234227aa08edd365dbf86a07",
+      "manifestUrl": "https://github.com/9-bai/dsh-external-toolbox/blob/78d0c3de4b38f4a5d35c3795d4553d9411057640/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-external-toolbox",
+        "versions": [
+          {
+            "version": "0.3.9",
+            "publishTimestamp": 1797061358,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/9-bai/dsh-external-toolbox",
+              "commit": "78d0c3de4b38f4a5d35c3795d4553d9411057640"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/9-bai/dsh-external-toolbox",
+    "commit": "78d0c3de4b38f4a5d35c3795d4553d9411057640",
+    "releaseTags": 3,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-12T07:50:18.571Z"
+}

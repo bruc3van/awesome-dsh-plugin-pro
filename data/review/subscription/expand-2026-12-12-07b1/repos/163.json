@@ -1,0 +1,78 @@
+{
+  "full_name": "Aj-LLY/dsh-relocate",
+  "originalPosition": 163,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 163,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-12T07:50:36.526Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "cbc8c701bf1a90f2b4384f880fc1a6cb63dd4f1bf441511cd12399a0e098b8c4",
+      "url": "https://github.com/Aj-LLY/dsh-relocate/blob/d93bff2d7451a2417733c50e0ea9476c7b381df3/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "https://github.com/Aj-LLY/dsh-relocate",
+          "command": "dsh plugin --profile desktop add github:Aj-LLY/dsh-relocate",
+          "profile": "desktop"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-workspace-relocate",
+      "version": "1.5.7",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Aj-LLY/dsh-relocate",
+        "commit": "d93bff2d7451a2417733c50e0ea9476c7b381df3"
+      },
+      "manifestSha256": "606c5ebcaee1c58ce7f9e1872e04aaf4935f9b9a5888097b5fdbe4316a966cbf",
+      "manifestUrl": "https://github.com/Aj-LLY/dsh-relocate/blob/d93bff2d7451a2417733c50e0ea9476c7b381df3/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-workspace-relocate",
+        "versions": [
+          {
+            "version": "1.5.7",
+            "publishTimestamp": 1796476450,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Aj-LLY/dsh-relocate",
+              "commit": "d93bff2d7451a2417733c50e0ea9476c7b381df3"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "https://github.com/Aj-LLY/dsh-relocate",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Aj-LLY/dsh-relocate",
+    "commit": "d93bff2d7451a2417733c50e0ea9476c7b381df3",
+    "releaseTags": 67,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-12T07:50:37.636Z"
+}

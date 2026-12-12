@@ -1,0 +1,66 @@
+{
+  "full_name": "AAAlenwow/dsh-spring-admin-kit",
+  "originalPosition": 94,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 94,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-12T07:50:20.624Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "1e9c559f5ee0f339664df32eef779876dc5a3193eb17e82a3d1c69ac38fb3b78",
+      "url": "https://github.com/AAAlenwow/dsh-spring-admin-kit/blob/46f407f29a9cc22f733962a8c56c00b65ef0e9d8/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-spring-admin-kit",
+      "version": "0.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/AAAlenwow/dsh-spring-admin-kit",
+        "commit": "46f407f29a9cc22f733962a8c56c00b65ef0e9d8"
+      },
+      "manifestSha256": "ba35de97b03be251b6e8a32843ed1a7067299cf503424978fee38cb2190eea31",
+      "manifestUrl": "https://github.com/AAAlenwow/dsh-spring-admin-kit/blob/46f407f29a9cc22f733962a8c56c00b65ef0e9d8/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-spring-admin-kit",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1791617015,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/AAAlenwow/dsh-spring-admin-kit",
+              "commit": "46f407f29a9cc22f733962a8c56c00b65ef0e9d8"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/AAAlenwow/dsh-spring-admin-kit",
+    "commit": "46f407f29a9cc22f733962a8c56c00b65ef0e9d8",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-12T07:50:21.694Z"
+}

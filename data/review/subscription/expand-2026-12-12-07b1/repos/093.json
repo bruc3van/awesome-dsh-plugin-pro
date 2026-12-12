@@ -1,0 +1,66 @@
+{
+  "full_name": "AAAAyano206/dsh-neko-persona",
+  "originalPosition": 93,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 93,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-12T07:50:20.605Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "73b5ec4a9a245d10d1fbeb41bb65c4ec59fb8233ffd6c46da51ded14bbd5a41b",
+      "url": "https://github.com/AAAAyano206/dsh-neko-persona/blob/e8f060ecef7edad57d3c37e392398e71c4869cdd/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-neko-persona",
+      "version": "1.2.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/AAAAyano206/dsh-neko-persona",
+        "commit": "e8f060ecef7edad57d3c37e392398e71c4869cdd"
+      },
+      "manifestSha256": "61c59a4871c75f07be00098daa78c65cf52ceba6acde3ff9c2b34ab21a960f43",
+      "manifestUrl": "https://github.com/AAAAyano206/dsh-neko-persona/blob/e8f060ecef7edad57d3c37e392398e71c4869cdd/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-neko-persona",
+        "versions": [
+          {
+            "version": "1.2.0",
+            "publishTimestamp": 1795927579,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/AAAAyano206/dsh-neko-persona",
+              "commit": "e8f060ecef7edad57d3c37e392398e71c4869cdd"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/AAAAyano206/dsh-neko-persona",
+    "commit": "e8f060ecef7edad57d3c37e392398e71c4869cdd",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-12T07:50:21.709Z"
+}

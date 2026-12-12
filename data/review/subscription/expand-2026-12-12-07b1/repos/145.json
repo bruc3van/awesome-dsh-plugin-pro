@@ -1,0 +1,66 @@
+{
+  "full_name": "AdekSisn215/dsh-openrouter-quota",
+  "originalPosition": 145,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 145,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-12T07:50:32.389Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "3c1a677fff1a65593a5eb7032539525511b4162141eebd2b0ae856c588d60bab",
+      "url": "https://github.com/AdekSisn215/dsh-openrouter-quota/blob/66d3eb66174e9f50f3e9c757607932a1afee22fd/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.zh-CN.md",
+      "sha256": "96efd15dfadf21ded545ed71ef3ea0ae7395e42e488ffbd8a90164bed65efef1",
+      "url": "https://github.com/AdekSisn215/dsh-openrouter-quota/blob/66d3eb66174e9f50f3e9c757607932a1afee22fd/README.zh-CN.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.ru.md",
+      "sha256": "625ccaeab9de0d7234f4c2f4ca53105334f4f0337cfab34e5ef18425d17b5cc8",
+      "url": "https://github.com/AdekSisn215/dsh-openrouter-quota/blob/66d3eb66174e9f50f3e9c757607932a1afee22fd/README.ru.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-openrouter-quota",
+      "version": "1.0.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/AdekSisn215/dsh-openrouter-quota",
+        "commit": "66d3eb66174e9f50f3e9c757607932a1afee22fd"
+      },
+      "manifestSha256": "b32225bdb17270d1f1354b1a9bc983d42c88aca987124f817cd87a5a725e54fa",
+      "manifestUrl": "https://github.com/AdekSisn215/dsh-openrouter-quota/blob/66d3eb66174e9f50f3e9c757607932a1afee22fd/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/AdekSisn215/dsh-openrouter-quota",
+    "commit": "66d3eb66174e9f50f3e9c757607932a1afee22fd",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-12T07:50:34.002Z"
+}

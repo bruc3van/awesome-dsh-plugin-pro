@@ -1,0 +1,95 @@
+{
+  "full_name": "ATimoDo/dsh-taskbar-badge",
+  "originalPosition": 131,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 131,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-12T07:50:29.765Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "9431832b80abdfad4b1482aa7d67adce2ba3ddd1d0136c0dc2b0501e51d07d46",
+      "url": "https://github.com/ATimoDo/dsh-taskbar-badge/blob/02e80444204f6203e6dfbb15feb58e069d1f43f4/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "https://github.com/ATimoDo/dsh-taskbar-badge",
+          "command": "dsh plugin --profile <name> add github:ATimoDo/dsh-taskbar-badge",
+          "profile": "default"
+        }
+      ]
+    },
+    {
+      "path": "README.zh.md",
+      "sha256": "86f4ecff1b8fa595eed45374c751a5b007e86596676b7085982ddbc6906fc932",
+      "url": "https://github.com/ATimoDo/dsh-taskbar-badge/blob/02e80444204f6203e6dfbb15feb58e069d1f43f4/README.zh.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "https://github.com/ATimoDo/dsh-taskbar-badge",
+          "command": "dsh plugin --profile <name> add github:ATimoDo/dsh-taskbar-badge",
+          "profile": "default"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-taskbar-badge",
+      "version": "1.2.1",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/ATimoDo/dsh-taskbar-badge",
+        "commit": "02e80444204f6203e6dfbb15feb58e069d1f43f4"
+      },
+      "manifestSha256": "fe422a3074cab9b74eb66efd0eaef018db5af278120772821708c32e7755ca96",
+      "manifestUrl": "https://github.com/ATimoDo/dsh-taskbar-badge/blob/02e80444204f6203e6dfbb15feb58e069d1f43f4/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.2-rc.5 <0.3.0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-taskbar-badge",
+        "versions": [
+          {
+            "version": "1.2.1",
+            "publishTimestamp": 1796613862,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/ATimoDo/dsh-taskbar-badge",
+              "commit": "02e80444204f6203e6dfbb15feb58e069d1f43f4"
+            },
+            "engines": {
+              "dsh": ">=0.2.2-rc.5 <0.3.0"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "https://github.com/ATimoDo/dsh-taskbar-badge",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/ATimoDo/dsh-taskbar-badge",
+    "commit": "02e80444204f6203e6dfbb15feb58e069d1f43f4",
+    "releaseTags": 10,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-12T07:50:31.106Z"
+}

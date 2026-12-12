@@ -1,0 +1,66 @@
+{
+  "full_name": "Alaraby527/dsh-vibe-sdd",
+  "originalPosition": 178,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 178,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-12T07:50:39.795Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "2666334d5de776b3f1ce0d18c8fb0e58fc5c51cf3be454b6dcebcfe6f81a2265",
+      "url": "https://github.com/Alaraby527/dsh-vibe-sdd/blob/b19f4dd5eb504c0ab5a5748dc70498875aa67f7b/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-vibe-sdd",
+      "version": "0.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Alaraby527/dsh-vibe-sdd",
+        "commit": "b19f4dd5eb504c0ab5a5748dc70498875aa67f7b"
+      },
+      "manifestSha256": "846e0be38cfd3fa2c396af3515b3a21c04d317f43fc106389967b25bf1110cca",
+      "manifestUrl": "https://github.com/Alaraby527/dsh-vibe-sdd/blob/b19f4dd5eb504c0ab5a5748dc70498875aa67f7b/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-vibe-sdd",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1796883958,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Alaraby527/dsh-vibe-sdd",
+              "commit": "b19f4dd5eb504c0ab5a5748dc70498875aa67f7b"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Alaraby527/dsh-vibe-sdd",
+    "commit": "b19f4dd5eb504c0ab5a5748dc70498875aa67f7b",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-12T07:50:40.826Z"
+}

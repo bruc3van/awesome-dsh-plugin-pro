@@ -1,0 +1,77 @@
+{
+  "full_name": "Alen-Leo/dsh-plugin-markdown",
+  "originalPosition": 180,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 180,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-12T07:50:40.180Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "c0e5491a77117b776921952fa9190746efb7d0da70ef1b0cacccd8906e94749d",
+      "url": "https://github.com/Alen-Leo/dsh-plugin-markdown/blob/19ea9fe69643f05d9dbe9568bf634e214af53ce8/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    },
+    {
+      "path": "README.zh-CN.md",
+      "sha256": "ac47cf83d8ed18d8c24102f4438e05fe95b77b25f90d36c2b329b2f269c3346d",
+      "url": "https://github.com/Alen-Leo/dsh-plugin-markdown/blob/19ea9fe69643f05d9dbe9568bf634e214af53ce8/README.zh-CN.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-plugin-markdown",
+      "version": "0.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Alen-Leo/dsh-plugin-markdown",
+        "commit": "19ea9fe69643f05d9dbe9568bf634e214af53ce8"
+      },
+      "manifestSha256": "224cc0c4cca54933dace205d3b180868eb9b86000f6a1e99b7ede403aaac3985",
+      "manifestUrl": "https://github.com/Alen-Leo/dsh-plugin-markdown/blob/19ea9fe69643f05d9dbe9568bf634e214af53ce8/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.2-rc.5 <0.3.0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-plugin-markdown",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1795871443,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Alen-Leo/dsh-plugin-markdown",
+              "commit": "19ea9fe69643f05d9dbe9568bf634e214af53ce8"
+            },
+            "engines": {
+              "dsh": ">=0.2.2-rc.5 <0.3.0"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Alen-Leo/dsh-plugin-markdown",
+    "commit": "19ea9fe69643f05d9dbe9568bf634e214af53ce8",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-12T07:50:41.471Z"
+}

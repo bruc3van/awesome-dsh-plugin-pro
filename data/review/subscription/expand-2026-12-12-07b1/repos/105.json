@@ -1,0 +1,50 @@
+{
+  "full_name": "ADkun/dsh-anysearch-fallback",
+  "originalPosition": 105,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 105,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-12T07:50:23.648Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "0354b43ded46a1fc9acf2c5cd20f925ada6eedd8b8b7a5540b30fc4f76e30b63",
+      "url": "https://github.com/ADkun/dsh-anysearch-fallback/blob/d8dba9218185d6bdaa3aa6cd33c6ccd5517c7571/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-anysearch-fallback",
+      "version": "1.0.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/ADkun/dsh-anysearch-fallback",
+        "commit": "d8dba9218185d6bdaa3aa6cd33c6ccd5517c7571"
+      },
+      "manifestSha256": "6aa2f93adb6b6ffd780d22d9ebb6826595586b651c4387a0e42bb503b83edfb7",
+      "manifestUrl": "https://github.com/ADkun/dsh-anysearch-fallback/blob/d8dba9218185d6bdaa3aa6cd33c6ccd5517c7571/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/ADkun/dsh-anysearch-fallback",
+    "commit": "d8dba9218185d6bdaa3aa6cd33c6ccd5517c7571",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-12T07:50:24.802Z"
+}

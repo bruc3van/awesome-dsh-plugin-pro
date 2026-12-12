@@ -1,0 +1,596 @@
+{
+  "full_name": "474885697-alt/dsh-kit",
+  "originalPosition": 41,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 41,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-12T07:50:07.923Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "6dcb10ae28ff336102b123e180a52f1b436c0d5f9995e4a47e31bf0bfbf3676f",
+      "url": "https://github.com/474885697-alt/dsh-kit/blob/a3afdb7ab5e1b14cd21c63427ca70a99ef58b81d/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-audio-post",
+      "version": "0.1.0",
+      "path": "plugins/dsh-audio-post",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/474885697-alt/dsh-kit",
+        "commit": "a3afdb7ab5e1b14cd21c63427ca70a99ef58b81d",
+        "path": "plugins/dsh-audio-post"
+      },
+      "manifestSha256": "d6ab888ebc4ca2d6cab237dea2c2ab50f3605d82b78922942d1bcfa7c3ab0e6c",
+      "manifestUrl": "https://github.com/474885697-alt/dsh-kit/blob/a3afdb7ab5e1b14cd21c63427ca70a99ef58b81d/plugins/dsh-audio-post/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-audio-post",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1794220897,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/474885697-alt/dsh-kit",
+              "commit": "a3afdb7ab5e1b14cd21c63427ca70a99ef58b81d",
+              "path": "plugins/dsh-audio-post"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-auto-approve",
+      "version": "0.1.0",
+      "path": "plugins/dsh-auto-approve",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/474885697-alt/dsh-kit",
+        "commit": "a3afdb7ab5e1b14cd21c63427ca70a99ef58b81d",
+        "path": "plugins/dsh-auto-approve"
+      },
+      "manifestSha256": "582e9548705d861648244bf756a7faeade54f6cbe2498197885c0134b8eb8ddb",
+      "manifestUrl": "https://github.com/474885697-alt/dsh-kit/blob/a3afdb7ab5e1b14cd21c63427ca70a99ef58b81d/plugins/dsh-auto-approve/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-auto-approve",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1794220897,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/474885697-alt/dsh-kit",
+              "commit": "a3afdb7ab5e1b14cd21c63427ca70a99ef58b81d",
+              "path": "plugins/dsh-auto-approve"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-auto-skill",
+      "version": "0.3.1",
+      "path": "plugins/dsh-auto-skill",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/474885697-alt/dsh-kit",
+        "commit": "a3afdb7ab5e1b14cd21c63427ca70a99ef58b81d",
+        "path": "plugins/dsh-auto-skill"
+      },
+      "manifestSha256": "b2f60383d4755a04ed602e149751c808386929b24b5b63ec061f5f186407af00",
+      "manifestUrl": "https://github.com/474885697-alt/dsh-kit/blob/a3afdb7ab5e1b14cd21c63427ca70a99ef58b81d/plugins/dsh-auto-skill/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-auto-skill",
+        "versions": [
+          {
+            "version": "0.3.1",
+            "publishTimestamp": 1794220897,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/474885697-alt/dsh-kit",
+              "commit": "a3afdb7ab5e1b14cd21c63427ca70a99ef58b81d",
+              "path": "plugins/dsh-auto-skill"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-build-ship",
+      "version": "0.1.0",
+      "path": "plugins/dsh-build-ship",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/474885697-alt/dsh-kit",
+        "commit": "a3afdb7ab5e1b14cd21c63427ca70a99ef58b81d",
+        "path": "plugins/dsh-build-ship"
+      },
+      "manifestSha256": "dd433780b846c727a9ed931ead2a52486d6cb18a76e73c08703cc1d76257bb73",
+      "manifestUrl": "https://github.com/474885697-alt/dsh-kit/blob/a3afdb7ab5e1b14cd21c63427ca70a99ef58b81d/plugins/dsh-build-ship/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-build-ship",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1794220897,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/474885697-alt/dsh-kit",
+              "commit": "a3afdb7ab5e1b14cd21c63427ca70a99ef58b81d",
+              "path": "plugins/dsh-build-ship"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-comfyui",
+      "version": "0.1.0",
+      "path": "plugins/dsh-comfyui",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/474885697-alt/dsh-kit",
+        "commit": "a3afdb7ab5e1b14cd21c63427ca70a99ef58b81d",
+        "path": "plugins/dsh-comfyui"
+      },
+      "manifestSha256": "375ff852b974342cf2e1da0effbf97f7dd4348d6db2e2c45f611dee57170ba16",
+      "manifestUrl": "https://github.com/474885697-alt/dsh-kit/blob/a3afdb7ab5e1b14cd21c63427ca70a99ef58b81d/plugins/dsh-comfyui/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-comfyui",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1794220897,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/474885697-alt/dsh-kit",
+              "commit": "a3afdb7ab5e1b14cd21c63427ca70a99ef58b81d",
+              "path": "plugins/dsh-comfyui"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-cost-gate",
+      "version": "0.2.1",
+      "path": "plugins/dsh-cost-gate",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/474885697-alt/dsh-kit",
+        "commit": "a3afdb7ab5e1b14cd21c63427ca70a99ef58b81d",
+        "path": "plugins/dsh-cost-gate"
+      },
+      "manifestSha256": "48ece2295ac5707507bcc525ace4b8e86b483b761f761ec0d7f0c73a6380a963",
+      "manifestUrl": "https://github.com/474885697-alt/dsh-kit/blob/a3afdb7ab5e1b14cd21c63427ca70a99ef58b81d/plugins/dsh-cost-gate/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-cost-gate",
+        "versions": [
+          {
+            "version": "0.2.1",
+            "publishTimestamp": 1794220897,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/474885697-alt/dsh-kit",
+              "commit": "a3afdb7ab5e1b14cd21c63427ca70a99ef58b81d",
+              "path": "plugins/dsh-cost-gate"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-kit-ai-gateway",
+      "version": "0.1.0",
+      "path": "plugins/dsh-kit-ai-gateway",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/474885697-alt/dsh-kit",
+        "commit": "a3afdb7ab5e1b14cd21c63427ca70a99ef58b81d",
+        "path": "plugins/dsh-kit-ai-gateway"
+      },
+      "manifestSha256": "046ba7e39a4a45138958cb244fde804ccc0fc5d8a121a48cea1fb6d2e6fae246",
+      "manifestUrl": "https://github.com/474885697-alt/dsh-kit/blob/a3afdb7ab5e1b14cd21c63427ca70a99ef58b81d/plugins/dsh-kit-ai-gateway/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-kit-ai-gateway",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1794220897,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/474885697-alt/dsh-kit",
+              "commit": "a3afdb7ab5e1b14cd21c63427ca70a99ef58b81d",
+              "path": "plugins/dsh-kit-ai-gateway"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-kit-config-sync",
+      "version": "0.1.0",
+      "path": "plugins/dsh-kit-config-sync",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/474885697-alt/dsh-kit",
+        "commit": "a3afdb7ab5e1b14cd21c63427ca70a99ef58b81d",
+        "path": "plugins/dsh-kit-config-sync"
+      },
+      "manifestSha256": "6055da0e8cb59ff6de9309b4f27131bb4a8ea60d700cd141810a7a53d1aa4cc1",
+      "manifestUrl": "https://github.com/474885697-alt/dsh-kit/blob/a3afdb7ab5e1b14cd21c63427ca70a99ef58b81d/plugins/dsh-kit-config-sync/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-kit-config-sync",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1794220897,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/474885697-alt/dsh-kit",
+              "commit": "a3afdb7ab5e1b14cd21c63427ca70a99ef58b81d",
+              "path": "plugins/dsh-kit-config-sync"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-kit-guardian",
+      "version": "0.1.0",
+      "path": "plugins/dsh-kit-guardian",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/474885697-alt/dsh-kit",
+        "commit": "a3afdb7ab5e1b14cd21c63427ca70a99ef58b81d",
+        "path": "plugins/dsh-kit-guardian"
+      },
+      "manifestSha256": "c1ee0af14427df1017d30cb2996958fa21ffa27633b606ec7020543794ede2eb",
+      "manifestUrl": "https://github.com/474885697-alt/dsh-kit/blob/a3afdb7ab5e1b14cd21c63427ca70a99ef58b81d/plugins/dsh-kit-guardian/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-kit-guardian",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1794220897,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/474885697-alt/dsh-kit",
+              "commit": "a3afdb7ab5e1b14cd21c63427ca70a99ef58b81d",
+              "path": "plugins/dsh-kit-guardian"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-kit-novel-studio",
+      "version": "0.1.0",
+      "path": "plugins/dsh-kit-novel-studio",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/474885697-alt/dsh-kit",
+        "commit": "a3afdb7ab5e1b14cd21c63427ca70a99ef58b81d",
+        "path": "plugins/dsh-kit-novel-studio"
+      },
+      "manifestSha256": "4061610d7043cfb0787151e051d6178d7dc5d34686eae7c33f2122987b64f855",
+      "manifestUrl": "https://github.com/474885697-alt/dsh-kit/blob/a3afdb7ab5e1b14cd21c63427ca70a99ef58b81d/plugins/dsh-kit-novel-studio/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-kit-novel-studio",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1794220897,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/474885697-alt/dsh-kit",
+              "commit": "a3afdb7ab5e1b14cd21c63427ca70a99ef58b81d",
+              "path": "plugins/dsh-kit-novel-studio"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-kit-session-hygiene",
+      "version": "0.1.0",
+      "path": "plugins/dsh-kit-session-hygiene",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/474885697-alt/dsh-kit",
+        "commit": "a3afdb7ab5e1b14cd21c63427ca70a99ef58b81d",
+        "path": "plugins/dsh-kit-session-hygiene"
+      },
+      "manifestSha256": "c7af5644938435398f20b681817e0cb84fb9f21c14ca9b87f14f139490066c03",
+      "manifestUrl": "https://github.com/474885697-alt/dsh-kit/blob/a3afdb7ab5e1b14cd21c63427ca70a99ef58b81d/plugins/dsh-kit-session-hygiene/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-kit-session-hygiene",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1794220897,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/474885697-alt/dsh-kit",
+              "commit": "a3afdb7ab5e1b14cd21c63427ca70a99ef58b81d",
+              "path": "plugins/dsh-kit-session-hygiene"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-project-checkup",
+      "version": "0.1.1",
+      "path": "plugins/dsh-project-checkup",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/474885697-alt/dsh-kit",
+        "commit": "a3afdb7ab5e1b14cd21c63427ca70a99ef58b81d",
+        "path": "plugins/dsh-project-checkup"
+      },
+      "manifestSha256": "8f84a37368c9ab7eafc884f0b0b86e97a82d5e3305bf40452c8bc51c2b494dae",
+      "manifestUrl": "https://github.com/474885697-alt/dsh-kit/blob/a3afdb7ab5e1b14cd21c63427ca70a99ef58b81d/plugins/dsh-project-checkup/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-project-checkup",
+        "versions": [
+          {
+            "version": "0.1.1",
+            "publishTimestamp": 1794220897,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/474885697-alt/dsh-kit",
+              "commit": "a3afdb7ab5e1b14cd21c63427ca70a99ef58b81d",
+              "path": "plugins/dsh-project-checkup"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-prose-polish",
+      "version": "0.1.0",
+      "path": "plugins/dsh-prose-polish",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/474885697-alt/dsh-kit",
+        "commit": "a3afdb7ab5e1b14cd21c63427ca70a99ef58b81d",
+        "path": "plugins/dsh-prose-polish"
+      },
+      "manifestSha256": "c7a0c03f5c4bd043c2d1bea00821481d313ad72d0a258c8caa216fc91c80ae32",
+      "manifestUrl": "https://github.com/474885697-alt/dsh-kit/blob/a3afdb7ab5e1b14cd21c63427ca70a99ef58b81d/plugins/dsh-prose-polish/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-prose-polish",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1794220897,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/474885697-alt/dsh-kit",
+              "commit": "a3afdb7ab5e1b14cd21c63427ca70a99ef58b81d",
+              "path": "plugins/dsh-prose-polish"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-round-triage",
+      "version": "0.1.0",
+      "path": "plugins/dsh-round-triage",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/474885697-alt/dsh-kit",
+        "commit": "a3afdb7ab5e1b14cd21c63427ca70a99ef58b81d",
+        "path": "plugins/dsh-round-triage"
+      },
+      "manifestSha256": "3140545939b5732e1cbf3f2951659a20339a90a112cda484e72462da91e84569",
+      "manifestUrl": "https://github.com/474885697-alt/dsh-kit/blob/a3afdb7ab5e1b14cd21c63427ca70a99ef58b81d/plugins/dsh-round-triage/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-round-triage",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1794220897,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/474885697-alt/dsh-kit",
+              "commit": "a3afdb7ab5e1b14cd21c63427ca70a99ef58b81d",
+              "path": "plugins/dsh-round-triage"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-rulebook",
+      "version": "0.1.0",
+      "path": "plugins/dsh-rulebook",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/474885697-alt/dsh-kit",
+        "commit": "a3afdb7ab5e1b14cd21c63427ca70a99ef58b81d",
+        "path": "plugins/dsh-rulebook"
+      },
+      "manifestSha256": "1f96310d92f5a9e408028b5bc982c05027544db981a3f60b1d6ae566bec48a91",
+      "manifestUrl": "https://github.com/474885697-alt/dsh-kit/blob/a3afdb7ab5e1b14cd21c63427ca70a99ef58b81d/plugins/dsh-rulebook/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-rulebook",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1794220897,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/474885697-alt/dsh-kit",
+              "commit": "a3afdb7ab5e1b14cd21c63427ca70a99ef58b81d",
+              "path": "plugins/dsh-rulebook"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-secret-audit",
+      "version": "0.1.0",
+      "path": "plugins/dsh-secret-audit",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/474885697-alt/dsh-kit",
+        "commit": "a3afdb7ab5e1b14cd21c63427ca70a99ef58b81d",
+        "path": "plugins/dsh-secret-audit"
+      },
+      "manifestSha256": "ff332cae40be6cc48d6a09c64c8e6ef06b82d98711c051e28a86fa1a5adc14dc",
+      "manifestUrl": "https://github.com/474885697-alt/dsh-kit/blob/a3afdb7ab5e1b14cd21c63427ca70a99ef58b81d/plugins/dsh-secret-audit/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-secret-audit",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1794220897,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/474885697-alt/dsh-kit",
+              "commit": "a3afdb7ab5e1b14cd21c63427ca70a99ef58b81d",
+              "path": "plugins/dsh-secret-audit"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-team-ops",
+      "version": "0.3.4",
+      "path": "plugins/dsh-team-ops",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/474885697-alt/dsh-kit",
+        "commit": "a3afdb7ab5e1b14cd21c63427ca70a99ef58b81d",
+        "path": "plugins/dsh-team-ops"
+      },
+      "manifestSha256": "48154fb840d686894a5bcac24709b894dc307ca8e6142213f026e821e6d8896a",
+      "manifestUrl": "https://github.com/474885697-alt/dsh-kit/blob/a3afdb7ab5e1b14cd21c63427ca70a99ef58b81d/plugins/dsh-team-ops/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-team-ops",
+        "versions": [
+          {
+            "version": "0.3.4",
+            "publishTimestamp": 1794220897,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/474885697-alt/dsh-kit",
+              "commit": "a3afdb7ab5e1b14cd21c63427ca70a99ef58b81d",
+              "path": "plugins/dsh-team-ops"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/474885697-alt/dsh-kit",
+    "commit": "a3afdb7ab5e1b14cd21c63427ca70a99ef58b81d",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-12T07:50:13.150Z"
+}

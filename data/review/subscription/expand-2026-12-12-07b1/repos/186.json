@@ -1,0 +1,68 @@
+{
+  "full_name": "Algovate/dsh-channels",
+  "originalPosition": 186,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 186,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-12T07:50:41.472Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "78ebb3cb380304d9c6d9c8a49a007b4d894994df80dfa6be094de073d9088bc5",
+      "url": "https://github.com/Algovate/dsh-channels/blob/fc1f1effafc396486c04a34d3bf17837882fe726/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@derekluo/dsh-channels",
+      "version": "0.1.0",
+      "path": "packages/core",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Algovate/dsh-channels",
+        "commit": "fc1f1effafc396486c04a34d3bf17837882fe726",
+        "path": "packages/core"
+      },
+      "manifestSha256": "13edd5500458f786ca681b80344fadab9fa3e6ca5bbebb478d4ddf9c4702861a",
+      "manifestUrl": "https://github.com/Algovate/dsh-channels/blob/fc1f1effafc396486c04a34d3bf17837882fe726/packages/core/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "@derekluo/dsh-channels",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1795143972,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Algovate/dsh-channels",
+              "commit": "fc1f1effafc396486c04a34d3bf17837882fe726",
+              "path": "packages/core"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Algovate/dsh-channels",
+    "commit": "fc1f1effafc396486c04a34d3bf17837882fe726",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-12T07:50:43.675Z"
+}

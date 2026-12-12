@@ -1,0 +1,58 @@
+{
+  "full_name": "Allenyou1126/dsh-im-adapter-milky",
+  "originalPosition": 196,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 196,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-12T07:50:43.675Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "bb0bfa6922f78bcb6f3f5af1222682fea8b693b160ab23f2e8e6012cc5b492be",
+      "url": "https://github.com/Allenyou1126/dsh-im-adapter-milky/blob/807d1dac9e98c921c6c8d0e13d06aaf6e0ca6b49/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.zh.md",
+      "sha256": "13eadb03be4c3dbf0b77ddd20708b133fd60ae8b07c27851c14f0b344fcb2968",
+      "url": "https://github.com/Allenyou1126/dsh-im-adapter-milky/blob/807d1dac9e98c921c6c8d0e13d06aaf6e0ca6b49/README.zh.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-im-adapter-milky",
+      "version": "0.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Allenyou1126/dsh-im-adapter-milky",
+        "commit": "807d1dac9e98c921c6c8d0e13d06aaf6e0ca6b49"
+      },
+      "manifestSha256": "bd66146ee39b3e023c1edb6f8b7ba1f9e2dcf75fda9aadbe1a9daf174441ca14",
+      "manifestUrl": "https://github.com/Allenyou1126/dsh-im-adapter-milky/blob/807d1dac9e98c921c6c8d0e13d06aaf6e0ca6b49/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Allenyou1126/dsh-im-adapter-milky",
+    "commit": "807d1dac9e98c921c6c8d0e13d06aaf6e0ca6b49",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-12T07:50:45.040Z"
+}

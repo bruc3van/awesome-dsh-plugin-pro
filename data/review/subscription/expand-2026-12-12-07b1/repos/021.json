@@ -1,0 +1,40 @@
+{
+  "full_name": "zhinuorao-ship-it/dsh-ascii-binary",
+  "originalPosition": 21,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 21,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-12T07:50:02.624Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "76166a2c0a34ccc60afbffffd852ee82b2339da3b6221fa2eac32dbac9867be1",
+      "url": "https://github.com/zhinuorao-ship-it/dsh-ascii-binary/blob/4de77359b0b2a7a47a19b73aa0accd28478af07d/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/zhinuorao-ship-it/dsh-ascii-binary",
+    "commit": "4de77359b0b2a7a47a19b73aa0accd28478af07d",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "rootManifest": {
+    "name": null,
+    "version": null,
+    "dsh": null,
+    "engines": null
+  },
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-12T07:50:03.636Z"
+}

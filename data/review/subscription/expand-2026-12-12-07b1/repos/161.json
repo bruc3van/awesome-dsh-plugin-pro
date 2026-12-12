@@ -1,0 +1,50 @@
+{
+  "full_name": "Aimer779/dsh-xiaoyaoyou",
+  "originalPosition": 161,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 161,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-12T07:50:35.872Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "3869ac880f34ee4ab262b6726718517a96afb83704dbc0608954f80bd9c4611c",
+      "url": "https://github.com/Aimer779/dsh-xiaoyaoyou/blob/bd32051905b371f4e4a124bb79ba67284b9376f8/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@local/dsh-xiaoyaoyou",
+      "version": "0.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Aimer779/dsh-xiaoyaoyou",
+        "commit": "bd32051905b371f4e4a124bb79ba67284b9376f8"
+      },
+      "manifestSha256": "8951fe7375287b9ef909c9ee519129795f0ab3f14c248f5f8a2f41081dfca5ec",
+      "manifestUrl": "https://github.com/Aimer779/dsh-xiaoyaoyou/blob/bd32051905b371f4e4a124bb79ba67284b9376f8/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Aimer779/dsh-xiaoyaoyou",
+    "commit": "bd32051905b371f4e4a124bb79ba67284b9376f8",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "manual_install_review",
+  "finishedAt": "2026-12-12T07:50:36.989Z"
+}

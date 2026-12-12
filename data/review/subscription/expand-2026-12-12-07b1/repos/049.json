@@ -1,0 +1,77 @@
+{
+  "full_name": "6mt/dsh-plugin-loopback-trust",
+  "originalPosition": 49,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 49,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-12T07:50:10.161Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "4a7210c3535c29670fb6b20108f25b06258a8ccd0cb99ee494acbbca89e116d5",
+      "url": "https://github.com/6mt/dsh-plugin-loopback-trust/blob/838ddf0d79fb977be896c6cb5dcd0bba68015832/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    },
+    {
+      "path": "README.zh.md",
+      "sha256": "2bc5e86de72ace6d2ab4b6e38589fb1309113031d7eb198d75d132899e64011d",
+      "url": "https://github.com/6mt/dsh-plugin-loopback-trust/blob/838ddf0d79fb977be896c6cb5dcd0bba68015832/README.zh.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-plugin-loopback-trust",
+      "version": "0.1.1",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/6mt/dsh-plugin-loopback-trust",
+        "commit": "838ddf0d79fb977be896c6cb5dcd0bba68015832"
+      },
+      "manifestSha256": "fb5ebc8dcfa4f290d57dde5093345a2f78c44cf60a6ccb1cb0b5e33a1605f726",
+      "manifestUrl": "https://github.com/6mt/dsh-plugin-loopback-trust/blob/838ddf0d79fb977be896c6cb5dcd0bba68015832/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.1.7 <0.3",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-plugin-loopback-trust",
+        "versions": [
+          {
+            "version": "0.1.1",
+            "publishTimestamp": 1791951971,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/6mt/dsh-plugin-loopback-trust",
+              "commit": "838ddf0d79fb977be896c6cb5dcd0bba68015832"
+            },
+            "engines": {
+              "dsh": ">=0.1.7 <0.3"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/6mt/dsh-plugin-loopback-trust",
+    "commit": "838ddf0d79fb977be896c6cb5dcd0bba68015832",
+    "releaseTags": 2,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-12T07:50:11.646Z"
+}

@@ -1,0 +1,155 @@
+{
+  "full_name": "zhuyeqi/dsh-plugin",
+  "originalPosition": 24,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 24,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-12T07:50:03.048Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "37b92e8d14be5879c3a40a8753da08667fcf1e67577b9ca228adb72b99dd0a56",
+      "url": "https://github.com/zhuyeqi/dsh-plugin/blob/af57173d82e017e76fc6bd19b36858ef9ec0427b/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    },
+    {
+      "path": "dsh-orchestrator/README.md",
+      "sha256": "73fb05c959f1ad08b760e4da4d8c886df99e5c70672af2eab7134b2add80f05e",
+      "url": "https://github.com/zhuyeqi/dsh-plugin/blob/af57173d82e017e76fc6bd19b36858ef9ec0427b/dsh-orchestrator/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "dsh-key-guard/README.md",
+      "sha256": "2a90ddf6fc4df59b22c24d3855a5e4b8be6426ced0e727c162d0d75f6a2e25f1",
+      "url": "https://github.com/zhuyeqi/dsh-plugin/blob/af57173d82e017e76fc6bd19b36858ef9ec0427b/dsh-key-guard/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "dsh-llm-mmsp/README.md",
+      "sha256": "d824bdd7c478d995d28f674db569fc23e0b268a0a98b40c4bc6462960bb83a7b",
+      "url": "https://github.com/zhuyeqi/dsh-plugin/blob/af57173d82e017e76fc6bd19b36858ef9ec0427b/dsh-llm-mmsp/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "dsh-quote-cn/README.md",
+      "sha256": "467886f338e2a4209ff246633412eab8ab91aeb46df0f87b5bc3b4129cfe3a09",
+      "url": "https://github.com/zhuyeqi/dsh-plugin/blob/af57173d82e017e76fc6bd19b36858ef9ec0427b/dsh-quote-cn/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "dsh-water-reminder/README.md",
+      "sha256": "1204aee8a98a6a8b0f71f8bc5d503b3feaa23004058223f2757deb9e6d79056d",
+      "url": "https://github.com/zhuyeqi/dsh-plugin/blob/af57173d82e017e76fc6bd19b36858ef9ec0427b/dsh-water-reminder/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@zhuyeqi/dsh-key-guard",
+      "version": "0.6.0",
+      "path": "dsh-key-guard",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/zhuyeqi/dsh-plugin",
+        "commit": "af57173d82e017e76fc6bd19b36858ef9ec0427b",
+        "path": "dsh-key-guard"
+      },
+      "manifestSha256": "dd52b0ca13b767deb337e920d5c09701dc000140d158adc39db66c2e1617348a",
+      "manifestUrl": "https://github.com/zhuyeqi/dsh-plugin/blob/af57173d82e017e76fc6bd19b36858ef9ec0427b/dsh-key-guard/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "@zhuyeqi/dsh-llm-mmsp",
+      "version": "0.2.0",
+      "path": "dsh-llm-mmsp",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/zhuyeqi/dsh-plugin",
+        "commit": "af57173d82e017e76fc6bd19b36858ef9ec0427b",
+        "path": "dsh-llm-mmsp"
+      },
+      "manifestSha256": "4e059dabd7f6d4fb4e087ea600399c20c07552f964e4e8b1518bdc40d10c5c42",
+      "manifestUrl": "https://github.com/zhuyeqi/dsh-plugin/blob/af57173d82e017e76fc6bd19b36858ef9ec0427b/dsh-llm-mmsp/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "@zhuyeqi/dsh-orchestrator",
+      "version": "0.6.0",
+      "path": "dsh-orchestrator",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/zhuyeqi/dsh-plugin",
+        "commit": "af57173d82e017e76fc6bd19b36858ef9ec0427b",
+        "path": "dsh-orchestrator"
+      },
+      "manifestSha256": "5265e465e7fc397290a8569b55c0bae69b9a72eb8b47dcf4fddb173e5907b608",
+      "manifestUrl": "https://github.com/zhuyeqi/dsh-plugin/blob/af57173d82e017e76fc6bd19b36858ef9ec0427b/dsh-orchestrator/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "@zhuyeqi/dsh-quote-cn",
+      "version": "0.3.0",
+      "path": "dsh-quote-cn",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/zhuyeqi/dsh-plugin",
+        "commit": "af57173d82e017e76fc6bd19b36858ef9ec0427b",
+        "path": "dsh-quote-cn"
+      },
+      "manifestSha256": "e1b560b0cad8307744cb3ccc90068ab46ff3974722acb1ec38cdfa3a4ecc0c28",
+      "manifestUrl": "https://github.com/zhuyeqi/dsh-plugin/blob/af57173d82e017e76fc6bd19b36858ef9ec0427b/dsh-quote-cn/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "@zhuyeqi/dsh-water-reminder",
+      "version": "1.1.0",
+      "path": "dsh-water-reminder",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/zhuyeqi/dsh-plugin",
+        "commit": "af57173d82e017e76fc6bd19b36858ef9ec0427b",
+        "path": "dsh-water-reminder"
+      },
+      "manifestSha256": "1384b69251121bc8aa9239f243259607c16984800143bbf861b078288ec1c233",
+      "manifestUrl": "https://github.com/zhuyeqi/dsh-plugin/blob/af57173d82e017e76fc6bd19b36858ef9ec0427b/dsh-water-reminder/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/zhuyeqi/dsh-plugin",
+    "commit": "af57173d82e017e76fc6bd19b36858ef9ec0427b",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "manual_install_review",
+  "finishedAt": "2026-12-12T07:50:06.219Z"
+}

@@ -1,0 +1,66 @@
+{
+  "full_name": "862287884-alt/dsh-month-timer",
+  "originalPosition": 71,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 71,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-12T07:50:15.498Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "c02a82281729790a8fc03c650bd41bb43739fae7720dcd2c981632481b8136d2",
+      "url": "https://github.com/862287884-alt/dsh-month-timer/blob/7c49bdaf123195b330d23c7853972cd39be66821/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-month-timer",
+      "version": "0.5.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/862287884-alt/dsh-month-timer",
+        "commit": "7c49bdaf123195b330d23c7853972cd39be66821"
+      },
+      "manifestSha256": "7731f9e12dd3e13b6ed5aabc22f22c597b6d623413e996c5e3d15c39594499a5",
+      "manifestUrl": "https://github.com/862287884-alt/dsh-month-timer/blob/7c49bdaf123195b330d23c7853972cd39be66821/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-month-timer",
+        "versions": [
+          {
+            "version": "0.5.0",
+            "publishTimestamp": 1795689664,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/862287884-alt/dsh-month-timer",
+              "commit": "7c49bdaf123195b330d23c7853972cd39be66821"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/862287884-alt/dsh-month-timer",
+    "commit": "7c49bdaf123195b330d23c7853972cd39be66821",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-12T07:50:16.615Z"
+}

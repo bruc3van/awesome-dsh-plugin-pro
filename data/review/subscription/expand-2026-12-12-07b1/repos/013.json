@@ -1,0 +1,160 @@
+{
+  "full_name": "yannikzz/narracat-dsh-workbench",
+  "originalPosition": 13,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 13,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-12T07:50:00.453Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "4dcdc39e3e4a306315acc046c2fcc966498885fa2d379c5cae26e0b09107202b",
+      "url": "https://github.com/yannikzz/narracat-dsh-workbench/blob/7c96fdcb1d76e0af344e99f58d14bec2946b3dc5/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "narracat-dsh-workbench",
+          "command": "dsh plugin --profile <profile> add narracat-dsh-workbench",
+          "profile": "default"
+        }
+      ]
+    },
+    {
+      "path": "novel-workbench/README.md",
+      "sha256": "6322c78380e5db6a7c6a723aae22c1380287c2fd8140e209434ed72b40b83642",
+      "url": "https://github.com/yannikzz/narracat-dsh-workbench/blob/7c96fdcb1d76e0af344e99f58d14bec2946b3dc5/novel-workbench/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "narracat-dsh-workbench",
+      "version": "1.0.11",
+      "path": "novel-workbench",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/yannikzz/narracat-dsh-workbench",
+        "commit": "7c96fdcb1d76e0af344e99f58d14bec2946b3dc5",
+        "path": "novel-workbench"
+      },
+      "manifestSha256": "4ccb85902cb2a195cb142e09431fc29d1b13fe77cdfbb3371989c176cd6a35f3",
+      "manifestUrl": "https://github.com/yannikzz/narracat-dsh-workbench/blob/7c96fdcb1d76e0af344e99f58d14bec2946b3dc5/novel-workbench/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.2-rc.5 <0.3.0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "narracat-dsh-workbench",
+        "versions": [
+          {
+            "version": "1.0.11",
+            "publishTimestamp": 1795372575,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/yannikzz/narracat-dsh-workbench",
+              "commit": "7c96fdcb1d76e0af344e99f58d14bec2946b3dc5",
+              "path": "novel-workbench"
+            },
+            "engines": {
+              "dsh": ">=0.2.2-rc.5 <0.3.0"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "target": "narracat-dsh-workbench",
+      "origin": "npm",
+      "name": "narracat-dsh-workbench",
+      "status": "eligible_metadata",
+      "plugin": {
+        "name": "narracat-dsh-workbench",
+        "title": {
+          "en": "Narracat · 叙述猫",
+          "zh": "Narracat · 叙述猫"
+        },
+        "description": {
+          "en": "A full-flow novel workbench inside DeepSeek Harness. Open it from the “Narracat · 叙述猫” entry in the left sidebar; create a book and follow the single next step shown on its overview through premise, outline, chapter writing and export. Books stay as ordinary .narracat folders in your workspace; the workbench only reads and writes inside that folder. Writing goes through the checked submit pipeline (machine checks, chapter memory, publish), so the agent cannot edit published prose directly, and stale memory is marked instead of silently reused. Export to Word, printable HTML, Markdown or TXT. Requires a Narracat book directory (.narracat/config.yaml) or create one from the empty shelf; no cloud sync and no PDF export. Use “Contact author” at the top right of the shelf for the author bio, the open-source GitHub link, and the Xiaohongshu / WeChat QR codes. The “Desktop Pro” entry and the contact popup link to the Mac/Windows Pro downloads and the official site.",
+          "zh": "在 DSH 里从零写一部长篇小说：左侧栏点「Narracat · 叙述猫」打开书架，新建作品后按概览里唯一的下一步完成立项、大纲、写章与导出。作品就是工作区里的 .narracat 文件夹，工作台只在这个目录内读写，不复制、不上传。写章走「检查 → 记记忆 → 发布」的提交程序，Agent 不能直接改正式正文；正文改过后的旧记忆会标为过期，不会静默沿用。支持导出 Word、可打印 HTML、Markdown 与 TXT。需要 Narracat 作品目录（.narracat/config.yaml），也可以在空书架直接新建；本版本不做云同步与 PDF 导出。 书架右上角的「联系作者」里有作者简介、GitHub 开源版、小红书与公众号二维码。 顶栏的「桌面专业版」和「联系作者」弹窗里有 Mac/Windows 专业版下载与官网入口。"
+        },
+        "author": "Narracat contributors",
+        "homepage": "https://narracat.com/dsh",
+        "repository": {
+          "url": "https://github.com/yannikzz/narracat-dsh-workbench"
+        },
+        "metadata": {
+          "keywords": [
+            "dsh",
+            "deepseek-harness",
+            "plugin",
+            "bundle",
+            "novel",
+            "writing",
+            "narracat"
+          ]
+        },
+        "icon": "data:image/webp;base64,UklGRjYDAABXRUJQVlA4WAoAAAAQAAAAPwAAPwAAQUxQSKgAAAARgFvbtqpqhVgTb1CLe+aS0p+XoUXYuxeJ+HZx3cR/RMQE8DmTffN1eNMv008+1rCHN9+17wvNDoKT0B3R9UHSejdC9iC6iVybHWTHV1oH4fqFVTJA5iCdhKFWF4yWD99aX+C0HBzE/4PhtBx8aX2B0fKhr9WBmFYcsEoGoKRUv2CiM+JqyKpsItfwrIb1uB0aK4wC3F2cv5up8nCs63+593B7vxvjcwJWUDggaAIAAFAPAJ0BKkAAQAA+lUaaSqWjoiGmFV2IsBKJaQAW1v0A7Mv73XLf5euB0KP7331uBrWBpjf9J/4X3AfFl/neUT5c/7HuEfyT+f/7DsAfsd7LX7RoQ/tf3Ty75cCOkt/UmupNYILDGveHsIKjyEJ5aRyKLgjW4C9n/w19Ge1ILKSxmNAAAP77lOr8Cmm5fK/fm74n0k8rXxEQqy4LNgrt9LlgTGPGWjyZYR/kfaDByZt6JNhvmuNyUTkgeT/UkXn/y1hNaMfiHa6uN7bcII0zXW/9SslHahAJvSR8rVW7xjy7RNCcFxned32tOyjZwMeSgeMfEfBj7X1Imq3qwjI4vWAYIE3Cdt2Qco+1ynFTI3fPWP81L/e45AjOn7Wi5b9h3Bnb079cI1JysNYTufhjtYzaSPUZQmjtpPgrkiYaUkHZudTBLTRYzEncyte69swR2XRCGhpn+l1AzfwvFrgH5V/m8BAxdr7qrf/hnC6Tt2I/O1Ma97i3QOpHJLFncLauZ7VDxkJKU4riRHP9iuq3zl/ogckATEdii/1yjwr9wYk5I9lOs3tCLXnOJNn+1Ikqq7h+vdc+TzYayfyi0wNtg7eKUHLKawjHO3QlXlLp3/snZI28r5JLbfudjGmJJd0DvQUeXKzl1vmmJrYPQxmFHXdt3DhekFd3blHTrePJXnI9/iY/FCKNdaiNkSfbxCQ/KyMcAcVGAE43ujYavHzCN9kXegGVnhfW08Ucl8w2xMXzEdvzfFreanDIHEMYrUfR0gKD5Uwf0Ug558lZIs4fMwA5CbEjOQ+ymEHhMvkv/+US82obSfYAAAA=",
+        "versions": [
+          {
+            "version": "1.0.11",
+            "publishTimestamp": 1795371990,
+            "source": {
+              "type": "npm"
+            },
+            "engines": {
+              "dsh": ">=0.2.2-rc.5 <0.3.0"
+            }
+          }
+        ]
+      },
+      "registrySha256": "6bdce3d993b2a4e85a9ccee41550fae0f5308b684983a1892d6f34e1ea838b40",
+      "evidence": [
+        {
+          "name": "narracat-dsh-workbench",
+          "version": "1.0.11",
+          "tarball": "https://registry.npmjs.org/narracat-dsh-workbench/-/narracat-dsh-workbench-1.0.11.tgz",
+          "integrity": "sha512-KoWfAHNbfOIE6hsgw8qwGjSqpbRFLsuvdL/40bO3viTcNkcbywczPJ9Y5N8mBRXi0Foktqpi5UCRy7ZCW1A9+w=="
+        }
+      ],
+      "diagnostics": [
+        {
+          "name": "narracat-dsh-workbench",
+          "code": "icon_optimized",
+          "status": "info",
+          "reason": "包内原始图标压缩为不超过 72px 的 WebP 后内联",
+          "inputSha256": "8b974d4dfe373439e3e597ac38411e48adcd88fc6692fe4204fa1e87c8363993",
+          "outputSha256": "7a4cdb2f80aad61ef5cb70d262a0b69d222b99f290729b2d6ef9c6a63454aa78",
+          "inputBytes": 44069,
+          "outputBytes": 830
+        }
+      ],
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "narracat-dsh-workbench",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/yannikzz/narracat-dsh-workbench",
+    "commit": "7c96fdcb1d76e0af344e99f58d14bec2946b3dc5",
+    "releaseTags": 2,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-12T07:50:02.624Z"
+}

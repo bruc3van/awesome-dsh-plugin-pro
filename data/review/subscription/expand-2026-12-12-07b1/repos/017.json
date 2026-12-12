@@ -1,0 +1,108 @@
+{
+  "full_name": "yeyuan98/bioresearcher-skills",
+  "originalPosition": 17,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 17,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-12T07:50:01.531Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "f6f40f2f17cbb9eaa12bbf6c3747799eb4bd6389a7d1a33e4e0bfde4c6ea8b45",
+      "url": "https://github.com/yeyuan98/bioresearcher-skills/blob/55712bf0052f22be1b6412cbb77f2cc5380c5312/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    },
+    {
+      "path": "agent-test/README.md",
+      "sha256": "1041b542320aeede3521dbe316cf6c1b1433c9f5f341469a8dbfd6181669a700",
+      "url": "https://github.com/yeyuan98/bioresearcher-skills/blob/55712bf0052f22be1b6412cbb77f2cc5380c5312/agent-test/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "agent-test/claude-plugin-specific/README.md",
+      "sha256": "5f404de6e8aa7caad9a53d19f893d693420d10dee323e651e4d252ebccad2d03",
+      "url": "https://github.com/yeyuan98/bioresearcher-skills/blob/55712bf0052f22be1b6412cbb77f2cc5380c5312/agent-test/claude-plugin-specific/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "agent-test/opencode-plugin-specific/README.md",
+      "sha256": "d03bcc5fa413cc6c0be2b72c8365467f1318202e281386e2e7f620bef9f899ce",
+      "url": "https://github.com/yeyuan98/bioresearcher-skills/blob/55712bf0052f22be1b6412cbb77f2cc5380c5312/agent-test/opencode-plugin-specific/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "agent-test/dsh-plugin-specific/README.md",
+      "sha256": "ebde3bb8f19e2f27138f1b547fb6a7268bc83032249af6e30c54d7ae2586497f",
+      "url": "https://github.com/yeyuan98/bioresearcher-skills/blob/55712bf0052f22be1b6412cbb77f2cc5380c5312/agent-test/dsh-plugin-specific/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "demos/README.md",
+      "sha256": "f11f625653f87dfc8a063a049bbc2c946f4ea7b0cdad2883d2df89e75d5a0042",
+      "url": "https://github.com/yeyuan98/bioresearcher-skills/blob/55712bf0052f22be1b6412cbb77f2cc5380c5312/demos/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-bioresearcher",
+      "version": "1.13.0",
+      "path": "connector/dsh",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/yeyuan98/bioresearcher-skills",
+        "commit": "55712bf0052f22be1b6412cbb77f2cc5380c5312",
+        "path": "connector/dsh"
+      },
+      "manifestSha256": "e3103daff5d5c7a7b9b94b3b9afdeab6011dd37ca3ba32856c972f90c8df0ca7",
+      "manifestUrl": "https://github.com/yeyuan98/bioresearcher-skills/blob/55712bf0052f22be1b6412cbb77f2cc5380c5312/connector/dsh/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-bioresearcher",
+        "versions": [
+          {
+            "version": "1.13.0",
+            "publishTimestamp": 1794044504,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/yeyuan98/bioresearcher-skills",
+              "commit": "55712bf0052f22be1b6412cbb77f2cc5380c5312",
+              "path": "connector/dsh"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/yeyuan98/bioresearcher-skills",
+    "commit": "55712bf0052f22be1b6412cbb77f2cc5380c5312",
+    "releaseTags": 16,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-12T07:50:04.362Z"
+}

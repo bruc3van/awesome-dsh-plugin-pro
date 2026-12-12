@@ -1,0 +1,74 @@
+{
+  "full_name": "822376583-hub/dsh-works-gallery",
+  "originalPosition": 66,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 66,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-12T07:50:14.264Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "418405e772590202ba62ad5e95b67831f8275eda6e8ec71a2807b759d0b3d0f0",
+      "url": "https://github.com/822376583-hub/dsh-works-gallery/blob/cbe6475f7efdb8073284e25ddbb11ac3acd3c573/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.zh.md",
+      "sha256": "b134fa196cb1e49ad45d740329262676fffeb9b25632837c796701685418280e",
+      "url": "https://github.com/822376583-hub/dsh-works-gallery/blob/cbe6475f7efdb8073284e25ddbb11ac3acd3c573/README.zh.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-works-gallery",
+      "version": "0.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/822376583-hub/dsh-works-gallery",
+        "commit": "cbe6475f7efdb8073284e25ddbb11ac3acd3c573"
+      },
+      "manifestSha256": "91a7e11bf6cb1e78282c4a5cbca15cfc9b150b017a4de812b211fb27e1dac8d8",
+      "manifestUrl": "https://github.com/822376583-hub/dsh-works-gallery/blob/cbe6475f7efdb8073284e25ddbb11ac3acd3c573/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-works-gallery",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1793428872,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/822376583-hub/dsh-works-gallery",
+              "commit": "cbe6475f7efdb8073284e25ddbb11ac3acd3c573"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/822376583-hub/dsh-works-gallery",
+    "commit": "cbe6475f7efdb8073284e25ddbb11ac3acd3c573",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-12T07:50:15.613Z"
+}

@@ -1,0 +1,162 @@
+{
+  "full_name": "Akira-yylm/dsh-session-calendar",
+  "originalPosition": 170,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 170,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-12T07:50:38.114Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "e62a072fa1484d12126a8fe2bebd09985fd5732c4a8f5a84b34d8c4da9e39a71",
+      "url": "https://github.com/Akira-yylm/dsh-session-calendar/blob/7e86b4179672245181503cffa10193027f3cdd74/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "@akira-yylm/session-calendar",
+          "command": "dsh plugin --profile <profile> add @akira-yylm/session-calendar",
+          "profile": "default"
+        }
+      ]
+    },
+    {
+      "path": "README.en.md",
+      "sha256": "7efb89147fa8262ac7a52fbc67f46c2950714032667e86748effae826efe7cde",
+      "url": "https://github.com/Akira-yylm/dsh-session-calendar/blob/7e86b4179672245181503cffa10193027f3cdd74/README.en.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "@akira-yylm/session-calendar",
+          "command": "dsh plugin --profile <profile> add @akira-yylm/session-calendar",
+          "profile": "default"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@akira-yylm/session-calendar",
+      "version": "2.0.2",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Akira-yylm/dsh-session-calendar",
+        "commit": "7e86b4179672245181503cffa10193027f3cdd74"
+      },
+      "manifestSha256": "f28ea125517642aacd200da8a459ab5deb1d42e075717e64bd78f50ddd10b534",
+      "manifestUrl": "https://github.com/Akira-yylm/dsh-session-calendar/blob/7e86b4179672245181503cffa10193027f3cdd74/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.2-rc.5 <0.3.0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "@akira-yylm/session-calendar",
+        "versions": [
+          {
+            "version": "2.0.2",
+            "publishTimestamp": 1796494014,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Akira-yylm/dsh-session-calendar",
+              "commit": "7e86b4179672245181503cffa10193027f3cdd74"
+            },
+            "engines": {
+              "dsh": ">=0.2.2-rc.5 <0.3.0"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "target": "@akira-yylm/session-calendar",
+      "origin": "npm",
+      "name": "@akira-yylm/session-calendar",
+      "status": "eligible_metadata",
+      "plugin": {
+        "name": "@akira-yylm/session-calendar",
+        "title": {
+          "en": "Session calendar",
+          "zh": "会话日历"
+        },
+        "description": {
+          "en": "Adds **one button, 'Session calendar'** (rounded, a faint brand-blue wash with the calendar mark) below the 'Free session' row; it opens a small calendar beside the sidebar with a full-width **First / Latest switch** under the month title — First files a session on the day its first conversation happened, Latest on the day you last messaged it, and the choice is remembered. A day lists its sessions grouped by their workspaces, and the day frames and dots take the workspace colours involved (a gradient when several). Clicking a row opens that session and leaves the calendar open. A cog in the title row opens an appearance editor: the background can be a colour (with opacity) or a local photo (zoom, drag to position, its own opacity); the colour family can be added to, removed and reordered; the selected colour, borders and text are editable; the font dropdown is searchable (Chinese, pinyin and English all match) and lists weight variants; the sidebar button has its own icon/text/border/background colours; profiles can be saved, renamed, switched and reset. Notes: the look lives in ~/.dsh/会话日历配置文件/settings.json on this machine (never deleted by the plugin, so reinstalling keeps it) and is never uploaded (localStorage is only a cache, so restarts keep it); photos are compressed to a 2400px longest edge at WebP 0.92 (JPEG 0.9 where unsupported) and every profile keeps its own copy, so a write that does not fit the quota is skipped silently; the photo is blended with the colour mode's colour and opacity; the font only affects this plugin. Entry: the 'Session calendar' button in the left sidebar; inside the calendar use ‹ › to page months, 'Today' to return, and × to close, and (with focus in the card) the arrow keys to move a day or a week. Usage: click a date, read the day's sessions grouped in sidebar order (title plus the active rule's time), then click any row to open it; clicking outside or pressing Esc also dismisses. Turning the plugin off removes the button and the window and leaves DSH sessions, workspaces, and their order untouched. Data: reads only bounded slices of this machine's session logs (the session object's creation time and the first user message at the head); 'Latest' reuses DSH's own session summary `updatedAt`; titles and grouping come from the page's existing session and workspace data, nothing is uploaded, no session is written, and command or status records are excluded from ordering; days follow the browser's local time zone; subagent, blank, and archived sessions are hidden by the sidebar's rules; workspace colours are assigned in registry order from an eight-colour family; the button follows the New-session row's visibility.",
+          "zh": "在左侧导航「免费会话」下面增加**一个按钮「会话日历」**（圆角、品牌蓝淡底 + 日历图标），点开后在左侧栏右边弹出小窗日历：月份标题下面有「首次｜最近」分段开关（整行、每格约 160px 宽）——首次 = 按会话第一次对话时间归日，最近 = 按你最近一次发消息的时间归日，开关的选择会记住。某一天的会话按各自所属的工作区分组列出，日期格边框与圆点是当天涉及的工作区颜色（多个工作区为渐变）；点条目直接打开该会话且小窗保持打开。标题行的齿轮打开外观设置：背景可用纯色（颜色 + 透明度）或本地照片（可缩放、拖动定位、单独调透明度），主界面色系可增删和排序，选中色/边框/文字可调，字体下拉菜单支持搜索（中文/拼音/英文互查）并按字重列出变体，侧栏入口的图标/字体/边框/背景可单独调色，配置文件可保存、重命名、切换并一键恢复默认。注意事项：外观存在本机文件 ~/.dsh/会话日历配置文件/settings.json（插件不删这个文件夹，卸载重装仍在）、不上传（localStorage 仅作缓存，重启/换端口不丢）；照片入库前压到最长边 2400px/WebP 0.92（不支持 WebP 用 JPEG 0.9），每份配置各存一份，配额不足时该次保存会被静默跳过；照片的底沿用纯色的颜色与透明度；字体只作用于本插件。入口：左侧导航「会话日历」；小窗内用 ‹ › 翻月、「今天」回到当天、右上角 × 关闭；焦点在日历里时可用方向键（← → 前后一天、↑ ↓ 前后一周）。使用：点日期 → 下方按工作区顺序分组列出当天会话（标题 + 当前规则的时间）→ 点任意一条即打开；点小窗外面或按 Esc 也能收起。关闭插件后按钮与小窗消失，DSH 的会话、工作区和会话顺序都不受影响。数据：只读本机会话日志的有界切片（对象创建时间、开头第一条用户消息），「最近」直接用 DSH 会话摘要里的 `updatedAt`；标题与分组取自页面已有的会话/工作区数据，不上传、不改写任何会话；命令/状态类事件不计入排序；日期按浏览器本地时区划分；子代理会话、空白会话与已归档会话按左侧栏同样的规则隐藏；工作区颜色按注册表顺序从 8 色阶分配；入口跟随「新会话」那一行显隐。"
+        },
+        "author": "Akira-yylm",
+        "homepage": "https://github.com/Akira-yylm/dsh-session-calendar#readme",
+        "repository": {
+          "url": "https://github.com/Akira-yylm/dsh-session-calendar"
+        },
+        "metadata": {
+          "keywords": [
+            "dsh",
+            "dsh-bundle",
+            "dsh-plugin",
+            "session",
+            "calendar"
+          ]
+        },
+        "icon": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMzYiIGhlaWdodD0iMzYiIHZpZXdCb3g9IjAgMCAzNiAzNiIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IlNlc3Npb24gY2FsZW5kYXIiPjxyZWN0IHg9IjUuNiIgeT0iOC42IiB3aWR0aD0iMjQuOCIgaGVpZ2h0PSIyMSIgcng9IjQuNiIgc3Ryb2tlPSIjNEQ2QkZFIiBzdHJva2Utd2lkdGg9IjIuNCIvPjxwYXRoIGQ9Ik03LjEgMTUuMmgyMS44IiBzdHJva2U9IiM0RDZCRkUiIHN0cm9rZS13aWR0aD0iMi4yIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48cGF0aCBkPSJNMTIuNiA1Ljl2NC4zTTIzLjQgNS45djQuMyIgc3Ryb2tlPSIjNEQ2QkZFIiBzdHJva2Utd2lkdGg9IjIuMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PHJlY3QgeD0iMTUuMyIgeT0iMTkuMyIgd2lkdGg9IjUuNCIgaGVpZ2h0PSI1LjQiIHJ4PSIxLjYiIGZpbGw9IiM0RDZCRkUiLz48Y2lyY2xlIGN4PSIxMS4xIiBjeT0iMjIiIHI9IjEuMzUiIGZpbGw9IiNBOUI4RkYiLz48Y2lyY2xlIGN4PSIyNC45IiBjeT0iMjIiIHI9IjEuMzUiIGZpbGw9IiNBOUI4RkYiLz48L3N2Zz4=",
+        "versions": [
+          {
+            "version": "2.0.2",
+            "publishTimestamp": 1796494247,
+            "source": {
+              "type": "npm"
+            },
+            "engines": {
+              "dsh": ">=0.2.2-rc.5 <0.3.0"
+            }
+          }
+        ]
+      },
+      "registrySha256": "ab7b80c2ebb47c10a9750dd35c371ec38cf2e1fe812e96ea0f04d634bb828b95",
+      "evidence": [
+        {
+          "name": "@akira-yylm/session-calendar",
+          "version": "2.0.2",
+          "tarball": "https://registry.npmjs.org/@akira-yylm/session-calendar/-/session-calendar-2.0.2.tgz",
+          "integrity": "sha512-z2oA+NdXNyI5eQv8MJOOSfACoazBNjmIb4EbBKid9ef8uKPcxo04/B8qh/yq69+8YpYp9cd26t7JXNKFFgFbYQ=="
+        }
+      ],
+      "diagnostics": [
+        {
+          "name": "@akira-yylm/session-calendar",
+          "code": "icon_optimized",
+          "status": "info",
+          "reason": "内嵌 SVG 图标精简或转为不超过 72px 的 WebP",
+          "inputSha256": "d6c2fe949fac1f0087b55e913e71022a6fca3b727b27988fc3c2eaf43ce23379",
+          "outputSha256": "93cc79a4b8f1f9c8b053779776ba1758d3d05130367d0671f528949058c343c0",
+          "inputBytes": 613,
+          "outputBytes": 593
+        }
+      ],
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "@akira-yylm/session-calendar",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Akira-yylm/dsh-session-calendar",
+    "commit": "7e86b4179672245181503cffa10193027f3cdd74",
+    "releaseTags": 11,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-12T07:50:39.885Z"
+}

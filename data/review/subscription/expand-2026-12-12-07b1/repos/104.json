@@ -1,0 +1,69 @@
+{
+  "full_name": "ADCCMYK/dsh-desktop-control",
+  "originalPosition": 104,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 104,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-12T07:50:22.921Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "c3e04bf89bbed04a66d45a421668661c17210e78614d17cd143c8001762776c5",
+      "url": "https://github.com/ADCCMYK/dsh-desktop-control/blob/7f34fd0f32e2cf2b5fe5af9ec376425579648a36/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-desktop-control",
+      "version": "0.1.118",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/ADCCMYK/dsh-desktop-control",
+        "commit": "7f34fd0f32e2cf2b5fe5af9ec376425579648a36"
+      },
+      "manifestSha256": "cf1b1b754ec329fe2434b2b3cd4ba402687d206ae67fa1f3ad2863b839aeb8b9",
+      "manifestUrl": "https://github.com/ADCCMYK/dsh-desktop-control/blob/7f34fd0f32e2cf2b5fe5af9ec376425579648a36/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.0.1-rc <2",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-desktop-control",
+        "versions": [
+          {
+            "version": "0.1.118",
+            "publishTimestamp": 1794830395,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/ADCCMYK/dsh-desktop-control",
+              "commit": "7f34fd0f32e2cf2b5fe5af9ec376425579648a36"
+            },
+            "engines": {
+              "dsh": ">=0.0.1-rc <2"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/ADCCMYK/dsh-desktop-control",
+    "commit": "7f34fd0f32e2cf2b5fe5af9ec376425579648a36",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-12T07:50:23.954Z"
+}

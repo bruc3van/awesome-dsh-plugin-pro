@@ -1,0 +1,79 @@
+{
+  "full_name": "xixifu018/LyricDisplay",
+  "originalPosition": 9,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 9,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-12T07:49:59.496Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "cc61ca01d59ea0b5f86509b87b25a9ed6632adb60e26e289fa9d1badeb7e7d8b",
+      "url": "https://github.com/xixifu018/LyricDisplay/blob/379a95066e7ff849164916cfa0184c5b242c943d/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "plugins/dsh-whalegirl-lyric/README.md",
+      "sha256": "f4a3d05ee974c4d40e48fd9105ad2a79e4bc83467334ed9556ae24633a80dda6",
+      "url": "https://github.com/xixifu018/LyricDisplay/blob/379a95066e7ff849164916cfa0184c5b242c943d/plugins/dsh-whalegirl-lyric/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-whalegirl-lyric",
+      "version": "1.1.0",
+      "path": "plugins/dsh-whalegirl-lyric",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/xixifu018/LyricDisplay",
+        "commit": "379a95066e7ff849164916cfa0184c5b242c943d",
+        "path": "plugins/dsh-whalegirl-lyric"
+      },
+      "manifestSha256": "217ac8b85056e006fef92cc762688dc907ab0dbadd0c2d089545e7f67811af0d",
+      "manifestUrl": "https://github.com/xixifu018/LyricDisplay/blob/379a95066e7ff849164916cfa0184c5b242c943d/plugins/dsh-whalegirl-lyric/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.0-rc.1",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-whalegirl-lyric",
+        "versions": [
+          {
+            "version": "1.1.0",
+            "publishTimestamp": 1792331050,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/xixifu018/LyricDisplay",
+              "commit": "379a95066e7ff849164916cfa0184c5b242c943d",
+              "path": "plugins/dsh-whalegirl-lyric"
+            },
+            "engines": {
+              "dsh": ">=0.2.0-rc.1"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/xixifu018/LyricDisplay",
+    "commit": "379a95066e7ff849164916cfa0184c5b242c943d",
+    "releaseTags": 3,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-12T07:50:00.940Z"
+}

@@ -1,0 +1,67 @@
+{
+  "full_name": "zjlgy610/dsh-memory-plugins",
+  "originalPosition": 25,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 25,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-12T07:50:03.637Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "9ccc1a4d5fd26f2f2d95d1d27d102ff33a15e49920eb194bedeec96d15f0f6b1",
+      "url": "https://github.com/zjlgy610/dsh-memory-plugins/blob/c6e9b93db64ae38e959ab8995e5d55980c645ab1/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@local/dsh-memory-context",
+      "version": "2.1.1",
+      "path": "packages/dsh-memory-context",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/zjlgy610/dsh-memory-plugins",
+        "commit": "c6e9b93db64ae38e959ab8995e5d55980c645ab1",
+        "path": "packages/dsh-memory-context"
+      },
+      "manifestSha256": "ca157320129534aea8ee775cdf5bc0f78ccfa08e43cbb1fd5d123b3b914f0ee4",
+      "manifestUrl": "https://github.com/zjlgy610/dsh-memory-plugins/blob/c6e9b93db64ae38e959ab8995e5d55980c645ab1/packages/dsh-memory-context/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "@local/dsh-time-hint",
+      "version": "1.0.0",
+      "path": "packages/dsh-time-hint",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/zjlgy610/dsh-memory-plugins",
+        "commit": "c6e9b93db64ae38e959ab8995e5d55980c645ab1",
+        "path": "packages/dsh-time-hint"
+      },
+      "manifestSha256": "4bdb56ac7e0482b144e3744c7f9e94c66ec323fcaa1439f387f8471dd1ded73b",
+      "manifestUrl": "https://github.com/zjlgy610/dsh-memory-plugins/blob/c6e9b93db64ae38e959ab8995e5d55980c645ab1/packages/dsh-time-hint/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/zjlgy610/dsh-memory-plugins",
+    "commit": "c6e9b93db64ae38e959ab8995e5d55980c645ab1",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-12T07:50:05.042Z"
+}

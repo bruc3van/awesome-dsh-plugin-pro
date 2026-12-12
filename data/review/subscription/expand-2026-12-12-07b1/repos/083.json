@@ -1,0 +1,46 @@
+{
+  "full_name": "9527ccccccc/dsh-xiangqi",
+  "originalPosition": 83,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 83,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-12T07:50:18.572Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "bf31c3e20905735cdb82be0a0a453deedf9e58a1209faa94325284418ecc5707",
+      "url": "https://github.com/9527ccccccc/dsh-xiangqi/blob/3ef663eb1c6d128fa901186b817b24fb9944d1b6/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/9527ccccccc/dsh-xiangqi",
+    "commit": "3ef663eb1c6d128fa901186b817b24fb9944d1b6",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "rootManifest": {
+    "name": "dsh-xiangqi",
+    "version": "0.1.0",
+    "dsh": {
+      "client": {
+        "platform": "web"
+      }
+    },
+    "engines": {
+      "node": ">=22"
+    }
+  },
+  "outcome": "manual_install_review",
+  "finishedAt": "2026-12-12T07:50:19.763Z"
+}

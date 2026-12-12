@@ -1,0 +1,69 @@
+{
+  "full_name": "7gzgn/dsh-leak-guard",
+  "originalPosition": 58,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 58,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-12T07:50:12.890Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "0d19fa428c38920b014241ffaaaf64b5d05b4fe4d0fe792cdea7945762b25aee",
+      "url": "https://github.com/7gzgn/dsh-leak-guard/blob/8b578f80898b80acc77285f3f4c095b433dda0a4/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-leak-guard",
+      "version": "0.1.1",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/7gzgn/dsh-leak-guard",
+        "commit": "8b578f80898b80acc77285f3f4c095b433dda0a4"
+      },
+      "manifestSha256": "d9287a19468c30f054f3d82671a1097143723481f756454c349915d7a728195f",
+      "manifestUrl": "https://github.com/7gzgn/dsh-leak-guard/blob/8b578f80898b80acc77285f3f4c095b433dda0a4/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.0-rc.2 <0.3.0-0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-leak-guard",
+        "versions": [
+          {
+            "version": "0.1.1",
+            "publishTimestamp": 1792281170,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/7gzgn/dsh-leak-guard",
+              "commit": "8b578f80898b80acc77285f3f4c095b433dda0a4"
+            },
+            "engines": {
+              "dsh": ">=0.2.0-rc.2 <0.3.0-0"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/7gzgn/dsh-leak-guard",
+    "commit": "8b578f80898b80acc77285f3f4c095b433dda0a4",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-12T07:50:14.087Z"
+}

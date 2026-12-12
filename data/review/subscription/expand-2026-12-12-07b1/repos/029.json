@@ -1,0 +1,92 @@
+{
+  "full_name": "0xnolanyu/anycubic-mcp",
+  "originalPosition": 29,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 29,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-12T07:50:04.558Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "e33551b10cf573aeb4e9d42126ad6a1b8878ef8f406590d414eb627f4aa548ca",
+      "url": "https://github.com/0xnolanyu/anycubic-mcp/blob/519a00f2982aa2998238f3a92c45ebd291a7be6a/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "native/README.md",
+      "sha256": "5dc017b3a98ebc9c1354b0fc854d08dcf070cc6b21ff313f5957a2d85ec4f80f",
+      "url": "https://github.com/0xnolanyu/anycubic-mcp/blob/519a00f2982aa2998238f3a92c45ebd291a7be6a/native/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "dsh-plugin/README.md",
+      "sha256": "d2c4e62884c3f5e744962370e06862e8226c7b19d4118ab923fed76a62153bfd",
+      "url": "https://github.com/0xnolanyu/anycubic-mcp/blob/519a00f2982aa2998238f3a92c45ebd291a7be6a/dsh-plugin/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "scripts/README.md",
+      "sha256": "c424c24705cc3b34155962a1029cccb16f7dafc5defb3bf71d776208267fa053",
+      "url": "https://github.com/0xnolanyu/anycubic-mcp/blob/519a00f2982aa2998238f3a92c45ebd291a7be6a/scripts/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-anycubic-mcp",
+      "version": "0.2.0",
+      "path": "dsh-plugin",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/0xnolanyu/anycubic-mcp",
+        "commit": "519a00f2982aa2998238f3a92c45ebd291a7be6a",
+        "path": "dsh-plugin"
+      },
+      "manifestSha256": "052b1fd3a8e1b0f3f0b75aedc3cde031880c60fe0d17af4de12fde616d9ef2b2",
+      "manifestUrl": "https://github.com/0xnolanyu/anycubic-mcp/blob/519a00f2982aa2998238f3a92c45ebd291a7be6a/dsh-plugin/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-anycubic-mcp",
+        "versions": [
+          {
+            "version": "0.2.0",
+            "publishTimestamp": 1796628121,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/0xnolanyu/anycubic-mcp",
+              "commit": "519a00f2982aa2998238f3a92c45ebd291a7be6a",
+              "path": "dsh-plugin"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/0xnolanyu/anycubic-mcp",
+    "commit": "519a00f2982aa2998238f3a92c45ebd291a7be6a",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-12T07:50:06.378Z"
+}

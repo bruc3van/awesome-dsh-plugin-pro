@@ -1,0 +1,69 @@
+{
+  "full_name": "7nian173/dsh-session-orchestrator",
+  "originalPosition": 64,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 64,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-12T07:50:14.087Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "7f8599a2ec28e51c60449afca1dd98cd7bb5779c0de4f324678026c2a4fd8dc1",
+      "url": "https://github.com/7nian173/dsh-session-orchestrator/blob/4a9e2309f058610d7f0017adf2c64402d585b409/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-session-orchestrator",
+      "version": "0.3.6",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/7nian173/dsh-session-orchestrator",
+        "commit": "4a9e2309f058610d7f0017adf2c64402d585b409"
+      },
+      "manifestSha256": "db76d9e212deddf2dee8403452ce58c853bdc24416be5e9ed67b016dd75bbb11",
+      "manifestUrl": "https://github.com/7nian173/dsh-session-orchestrator/blob/4a9e2309f058610d7f0017adf2c64402d585b409/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.2-0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-session-orchestrator",
+        "versions": [
+          {
+            "version": "0.3.6",
+            "publishTimestamp": 1796104554,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/7nian173/dsh-session-orchestrator",
+              "commit": "4a9e2309f058610d7f0017adf2c64402d585b409"
+            },
+            "engines": {
+              "dsh": ">=0.2.2-0"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/7nian173/dsh-session-orchestrator",
+    "commit": "4a9e2309f058610d7f0017adf2c64402d585b409",
+    "releaseTags": 15,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-12T07:50:15.209Z"
+}

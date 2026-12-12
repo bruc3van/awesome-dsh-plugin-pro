@@ -1,0 +1,71 @@
+{
+  "full_name": "zyf2492313716-cloud/dsh-session-hub",
+  "originalPosition": 27,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 27,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-12T07:50:03.920Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "0f590ff3cf1f8830c462f31b0c8d7b0407cab7d5fbb9bd8d5a8196d69959d4d4",
+      "url": "https://github.com/zyf2492313716-cloud/dsh-session-hub/blob/e5f82728c7466f65c969c03928096fdfe5436ea2/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@dsh-local/dsh-session-hub",
+      "version": "0.2.1",
+      "path": "plugin",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/zyf2492313716-cloud/dsh-session-hub",
+        "commit": "e5f82728c7466f65c969c03928096fdfe5436ea2",
+        "path": "plugin"
+      },
+      "manifestSha256": "e11dff4c623ab95a880d263c601c749e2654ba9aa4f2c041dda2910c00ef3c4a",
+      "manifestUrl": "https://github.com/zyf2492313716-cloud/dsh-session-hub/blob/e5f82728c7466f65c969c03928096fdfe5436ea2/plugin/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "@dsh-local/dsh-session-hub",
+        "versions": [
+          {
+            "version": "0.2.1",
+            "publishTimestamp": 1796989962,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/zyf2492313716-cloud/dsh-session-hub",
+              "commit": "e5f82728c7466f65c969c03928096fdfe5436ea2",
+              "path": "plugin"
+            },
+            "engines": {
+              "dsh": ">=0.2.0"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/zyf2492313716-cloud/dsh-session-hub",
+    "commit": "e5f82728c7466f65c969c03928096fdfe5436ea2",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-12T07:50:05.023Z"
+}

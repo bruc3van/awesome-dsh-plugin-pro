@@ -1,0 +1,66 @@
+{
+  "full_name": "Alexfoohao/dsh-llm-key-pool",
+  "originalPosition": 185,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 185,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-12T07:50:41.392Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "4cc53c4b32fab81623eb537104f3b27cddb00e969cad50b27c4e96cea5c62902",
+      "url": "https://github.com/Alexfoohao/dsh-llm-key-pool/blob/fdacf6d5903f89fa5ea6e61882dd9d79ff6120da/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-llm-key-pool",
+      "version": "0.6.5",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Alexfoohao/dsh-llm-key-pool",
+        "commit": "fdacf6d5903f89fa5ea6e61882dd9d79ff6120da"
+      },
+      "manifestSha256": "41efc62bab043393e8de2c3825e7e6ba7a15d32d119a6250c64b1f8f7dfebb44",
+      "manifestUrl": "https://github.com/Alexfoohao/dsh-llm-key-pool/blob/fdacf6d5903f89fa5ea6e61882dd9d79ff6120da/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-llm-key-pool",
+        "versions": [
+          {
+            "version": "0.6.5",
+            "publishTimestamp": 1796959207,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Alexfoohao/dsh-llm-key-pool",
+              "commit": "fdacf6d5903f89fa5ea6e61882dd9d79ff6120da"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Alexfoohao/dsh-llm-key-pool",
+    "commit": "fdacf6d5903f89fa5ea6e61882dd9d79ff6120da",
+    "releaseTags": 4,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-12T07:50:42.474Z"
+}

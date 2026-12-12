@@ -1,0 +1,66 @@
+{
+  "full_name": "6ch3oh/dsh-hust-langya-boot",
+  "originalPosition": 45,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 45,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-12T07:50:08.788Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "7e8a33010b8da07f2c668623a6171ae98bcae79056e132193e403c2b46c7ec8a",
+      "url": "https://github.com/6ch3oh/dsh-hust-langya-boot/blob/a4629b226ff92cbb26f2ae2c328898816ccbbca4/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-hust-langya-boot",
+      "version": "1.0.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/6ch3oh/dsh-hust-langya-boot",
+        "commit": "a4629b226ff92cbb26f2ae2c328898816ccbbca4"
+      },
+      "manifestSha256": "6326f84bfc001fd4f4178b77a56c5d488a21e40ea21ca783b5298c6052bea214",
+      "manifestUrl": "https://github.com/6ch3oh/dsh-hust-langya-boot/blob/a4629b226ff92cbb26f2ae2c328898816ccbbca4/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-hust-langya-boot",
+        "versions": [
+          {
+            "version": "1.0.0",
+            "publishTimestamp": 1794313534,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/6ch3oh/dsh-hust-langya-boot",
+              "commit": "a4629b226ff92cbb26f2ae2c328898816ccbbca4"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/6ch3oh/dsh-hust-langya-boot",
+    "commit": "a4629b226ff92cbb26f2ae2c328898816ccbbca4",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-12T07:50:09.878Z"
+}

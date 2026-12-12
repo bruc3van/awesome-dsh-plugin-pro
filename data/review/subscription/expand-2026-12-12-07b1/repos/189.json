@@ -1,0 +1,50 @@
+{
+  "full_name": "Alice-P197/dsh-xiaomi-home",
+  "originalPosition": 189,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 189,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-12T07:50:42.171Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "d1f86bef8d54482676ff16bbd0a19a33433418011e3dbae0b0bd4d097c65dcd6",
+      "url": "https://github.com/Alice-P197/dsh-xiaomi-home/blob/9e237c830471fc10cf9069526d088efc0a71b16e/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@local/xiaomi-home",
+      "version": "1.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Alice-P197/dsh-xiaomi-home",
+        "commit": "9e237c830471fc10cf9069526d088efc0a71b16e"
+      },
+      "manifestSha256": "004cc66ba607d9f84a93961032cd6ca85a8bab4b420a6779e3551320a1caa324",
+      "manifestUrl": "https://github.com/Alice-P197/dsh-xiaomi-home/blob/9e237c830471fc10cf9069526d088efc0a71b16e/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Alice-P197/dsh-xiaomi-home",
+    "commit": "9e237c830471fc10cf9069526d088efc0a71b16e",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-12T07:50:43.345Z"
+}

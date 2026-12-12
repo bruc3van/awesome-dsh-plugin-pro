@@ -1,0 +1,150 @@
+{
+  "full_name": "745403lkh/dsh-ai-analyze",
+  "originalPosition": 51,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 51,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-12T07:50:10.706Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "a6ba8b484e31664010cd1fedb537bda048de1b2b701a97f61b75ac647faad953",
+      "url": "https://github.com/745403lkh/dsh-ai-analyze/blob/58e1af10a1b384d4ae4c7b95976c1c942d113dac/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "dsh-ai-analyze",
+          "command": "dsh plugin --profile <profile> add dsh-ai-analyze",
+          "profile": "default"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-ai-analyze",
+      "version": "1.0.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/745403lkh/dsh-ai-analyze",
+        "commit": "58e1af10a1b384d4ae4c7b95976c1c942d113dac"
+      },
+      "manifestSha256": "2054088f903a8ac3837b867e7e7d5fa01281e2e078a877e48743bf9377fd86ef",
+      "manifestUrl": "https://github.com/745403lkh/dsh-ai-analyze/blob/58e1af10a1b384d4ae4c7b95976c1c942d113dac/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.2-rc.2",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-ai-analyze",
+        "versions": [
+          {
+            "version": "1.0.0",
+            "publishTimestamp": 1795937382,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/745403lkh/dsh-ai-analyze",
+              "commit": "58e1af10a1b384d4ae4c7b95976c1c942d113dac"
+            },
+            "engines": {
+              "dsh": ">=0.2.2-rc.2"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "target": "dsh-ai-analyze",
+      "origin": "npm",
+      "name": "dsh-ai-analyze",
+      "status": "eligible_metadata",
+      "plugin": {
+        "name": "dsh-ai-analyze",
+        "title": {
+          "en": "AI thought analysis",
+          "zh": "AI 思考分析"
+        },
+        "description": {
+          "en": "Inside dsh-better-sidebar, a second AI summarizes the current conversation as one flowing narration that blends what it is doing with what it seems to be weighing, plus rough progress; every analysis is appended to an analysis log with its timestamp (collapsed to the latest entry by default; expand to scroll through all of them). Requires dsh-better-sidebar (dependency). While the page is visible it refreshes at the configured monitoring frequency (a millisecond value you can type; 0 means manual only via “Analyze now”). Settings also offer a plain/professional output style. Verdicts are model inferences and may be wrong.",
+          "zh": "在 dsh-better-sidebar 里用一个旁观的 AI 汇总当前会话：把「它正在做什么」和「它大概在盘算什么」融成一段连贯旁白，并给出大致进度；每次分析都按时间点追加到「分析记录」（默认折叠显示最新一条，展开后可在卡片内滚动）。需要安装 dsh-better-sidebar（依赖）。页签可见期间按「监视频率」自动刷新（可手动填写毫秒数，填 0 表示只用「立即分析」手动更新）；设置里还可选「普通 / 专业」输出风格。判断由模型推断，可能出错，仅作参考。"
+        },
+        "author": "Akivelli",
+        "homepage": "https://github.com/745403lkh/dsh-ai-analyze#readme",
+        "repository": {
+          "url": "https://github.com/745403lkh/dsh-ai-analyze"
+        },
+        "metadata": {
+          "keywords": [
+            "deepseek",
+            "deepseek-harness",
+            "dsh",
+            "dsh-plugin",
+            "dsh-better-sidebar",
+            "observer",
+            "progress"
+          ]
+        },
+        "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzNiIgaGVpZ2h0PSIzNiIgdmlld0JveD0iMCAwIDM2IDM2IiBmaWxsPSJub25lIj48cGF0aCBkPSJNNSAyMC42QzkgMTQuNiAxMy4zIDEyLjEgMTggMTIuMUMyMi43IDEyLjEgMjcgMTQuNiAzMSAyMC42QzI3IDI2LjYgMjIuNyAyOS4xIDE4IDI5LjFDMTMuMyAyOS4xIDkgMjYuNiA1IDIwLjZaIiBzdHJva2U9IiM0RDZCRkUiIHN0cm9rZS13aWR0aD0iMi4yIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PGNpcmNsZSBjeD0iMTgiIGN5PSIyMC42IiByPSIzLjYiIGZpbGw9IiM0RDZCRkUiLz48cGF0aCBkPSJNMTEuNCA4LjJMMTIuOCAxMC40TTE4IDUuOFY4LjRNMjQuNiA4LjJMMjMuMiAxMC40IiBzdHJva2U9IiM3QzkzRkYiIHN0cm9rZS13aWR0aD0iMS45IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48L3N2Zz4=",
+        "versions": [
+          {
+            "version": "1.0.0",
+            "publishTimestamp": 1795936227,
+            "source": {
+              "type": "npm"
+            },
+            "engines": {
+              "dsh": ">=0.2.2-rc.2"
+            }
+          }
+        ]
+      },
+      "registrySha256": "3f7fb1dbd0fcade972368a85fe14cbddc00463e8db25924263543a6afa108b3a",
+      "evidence": [
+        {
+          "name": "dsh-ai-analyze",
+          "version": "1.0.0",
+          "tarball": "https://registry.npmjs.org/dsh-ai-analyze/-/dsh-ai-analyze-1.0.0.tgz",
+          "integrity": "sha512-ldgLI3YmHTId6hBqiyyGbRF/UhliFsy20qyG/44y4W1DwGhSiMOU6E1GV6Yh2tRJlkZXlKCNoPXhKGIZZvx4fQ=="
+        }
+      ],
+      "diagnostics": [
+        {
+          "name": "dsh-ai-analyze",
+          "code": "icon_optimized",
+          "status": "info",
+          "reason": "内嵌 SVG 图标精简或转为不超过 72px 的 WebP",
+          "inputSha256": "1d77031260bf9487b83d6d01ceded8e5a9dc2817b64900a63a722c693e42dee8",
+          "outputSha256": "b06cf62692d64e923d11e42cb5f6893c4bf51157c443d445bdf7f74777833fa1",
+          "inputBytes": 463,
+          "outputBytes": 452
+        }
+      ],
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "dsh-ai-analyze",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/745403lkh/dsh-ai-analyze",
+    "commit": "58e1af10a1b384d4ae4c7b95976c1c942d113dac",
+    "releaseTags": 2,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-12T07:50:12.070Z"
+}

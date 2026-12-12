@@ -1,0 +1,77 @@
+{
+  "full_name": "AllenLogo/dsh-restart-button",
+  "originalPosition": 194,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 194,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-12T07:50:43.345Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "bb4bc14a7c3ffe150e064f5e035f0b5144f65e9f350cf96b39d475f21cda3d72",
+      "url": "https://github.com/AllenLogo/dsh-restart-button/blob/0923cc32f048ee53553d7dc3f4c2f91aba9be9e9/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.zh.md",
+      "sha256": "6e96287e117b7ae2a24fdab90fcc4df6c673814f392c70de60d5567e54126547",
+      "url": "https://github.com/AllenLogo/dsh-restart-button/blob/0923cc32f048ee53553d7dc3f4c2f91aba9be9e9/README.zh.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-restart-button",
+      "version": "0.2.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/AllenLogo/dsh-restart-button",
+        "commit": "0923cc32f048ee53553d7dc3f4c2f91aba9be9e9"
+      },
+      "manifestSha256": "a2578724bf4a4488aa1b651189451fb89be219073e41bd9b949c8740735873fc",
+      "manifestUrl": "https://github.com/AllenLogo/dsh-restart-button/blob/0923cc32f048ee53553d7dc3f4c2f91aba9be9e9/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.0-rc.1",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-restart-button",
+        "versions": [
+          {
+            "version": "0.2.0",
+            "publishTimestamp": 1791200339,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/AllenLogo/dsh-restart-button",
+              "commit": "0923cc32f048ee53553d7dc3f4c2f91aba9be9e9"
+            },
+            "engines": {
+              "dsh": ">=0.2.0-rc.1"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/AllenLogo/dsh-restart-button",
+    "commit": "0923cc32f048ee53553d7dc3f4c2f91aba9be9e9",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-12T07:50:44.796Z"
+}

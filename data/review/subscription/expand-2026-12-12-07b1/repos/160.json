@@ -1,0 +1,95 @@
+{
+  "full_name": "Aimang2002/dsh-bridge",
+  "originalPosition": 160,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 160,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-12T07:50:35.845Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "c117ad6754ff2855e84d4b1259bcb11983411d9838bcfd353a477e6626a1e7f0",
+      "url": "https://github.com/Aimang2002/dsh-bridge/blob/2ca6353fbcba718eabc6c1282373bb6cec1a82d3/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.en.md",
+      "sha256": "d700e11f557529b48cdf864f913e6660e0ae1f5b39e2ee771cc9a3e6607097a3",
+      "url": "https://github.com/Aimang2002/dsh-bridge/blob/2ca6353fbcba718eabc6c1282373bb6cec1a82d3/README.en.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "market/README.md",
+      "sha256": "03cce4c1520c70273ddc2d998ad6be146413e65f0c5c1eee757659018ad15def",
+      "url": "https://github.com/Aimang2002/dsh-bridge/blob/2ca6353fbcba718eabc6c1282373bb6cec1a82d3/market/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "market/README.en.md",
+      "sha256": "2dfd5b0ad8d6f3c26ea195f8d70674dbd3d280f3953f135b852183818d5f416d",
+      "url": "https://github.com/Aimang2002/dsh-bridge/blob/2ca6353fbcba718eabc6c1282373bb6cec1a82d3/market/README.en.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@local/dsh-external-bridge",
+      "version": "0.1.0",
+      "path": "plugin",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Aimang2002/dsh-bridge",
+        "commit": "2ca6353fbcba718eabc6c1282373bb6cec1a82d3",
+        "path": "plugin"
+      },
+      "manifestSha256": "15a0f3b6ba912d20945ce98a6943730811f220bfb1807be372c092b45c1572da",
+      "manifestUrl": "https://github.com/Aimang2002/dsh-bridge/blob/2ca6353fbcba718eabc6c1282373bb6cec1a82d3/plugin/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.2-rc.5 <0.3.0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "@local/dsh-external-bridge",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1796808507,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Aimang2002/dsh-bridge",
+              "commit": "2ca6353fbcba718eabc6c1282373bb6cec1a82d3",
+              "path": "plugin"
+            },
+            "engines": {
+              "dsh": ">=0.2.2-rc.5 <0.3.0"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Aimang2002/dsh-bridge",
+    "commit": "2ca6353fbcba718eabc6c1282373bb6cec1a82d3",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-12T07:50:37.737Z"
+}

@@ -1,0 +1,50 @@
+{
+  "full_name": "AlleyRain/dsh-notifier",
+  "originalPosition": 199,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 199,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-12T07:50:44.564Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "ada2b79ee51a0b1561320c4506ac7125b531e46381b7409280cf5b1e9cc6b2f6",
+      "url": "https://github.com/AlleyRain/dsh-notifier/blob/12a2d816951edcba8cc3985d5927f3cfe85e503b/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@local/dsh-notifier",
+      "version": "0.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/AlleyRain/dsh-notifier",
+        "commit": "12a2d816951edcba8cc3985d5927f3cfe85e503b"
+      },
+      "manifestSha256": "308a65bd607896d59e0c4cdc728ff40a29bd568c7bde6e5613d01163260800af",
+      "manifestUrl": "https://github.com/AlleyRain/dsh-notifier/blob/12a2d816951edcba8cc3985d5927f3cfe85e503b/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/AlleyRain/dsh-notifier",
+    "commit": "12a2d816951edcba8cc3985d5927f3cfe85e503b",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-12T07:50:45.712Z"
+}

@@ -1,0 +1,50 @@
+{
+  "full_name": "ABccgh/dsh-ck3-mod-dev",
+  "originalPosition": 98,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 98,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-12T07:50:21.695Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "4396db5ea9a61fc8d642d96b39ab2cdc552c36c04bbd7e693c0d5d1b9d115cd9",
+      "url": "https://github.com/ABccgh/dsh-ck3-mod-dev/blob/3fa5be00fb0f3228546c006207840cf2ab703954/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@local/ck3moddev",
+      "version": "0.10.1",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/ABccgh/dsh-ck3-mod-dev",
+        "commit": "3fa5be00fb0f3228546c006207840cf2ab703954"
+      },
+      "manifestSha256": "703a5c59a569fee3bc3bda5af7fa941fbee432f8a71829d1e7fa4ab162ddc15c",
+      "manifestUrl": "https://github.com/ABccgh/dsh-ck3-mod-dev/blob/3fa5be00fb0f3228546c006207840cf2ab703954/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/ABccgh/dsh-ck3-mod-dev",
+    "commit": "3fa5be00fb0f3228546c006207840cf2ab703954",
+    "releaseTags": 4,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-12T07:50:22.815Z"
+}

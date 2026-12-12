@@ -1,0 +1,69 @@
+{
+  "full_name": "AhYi8/dsh-gotify-notify",
+  "originalPosition": 150,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 150,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-12T07:50:33.736Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "1e9c283857b3613f8cf87712972779dbee98c58e5f439fa32e0844107e657ded",
+      "url": "https://github.com/AhYi8/dsh-gotify-notify/blob/6fe16310caa4233bb09086cd76c8dfb4b3e871c7/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-gotify-notify",
+      "version": "2.4.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/AhYi8/dsh-gotify-notify",
+        "commit": "6fe16310caa4233bb09086cd76c8dfb4b3e871c7"
+      },
+      "manifestSha256": "023ee3fe9825ee8113b5cb6de0acd5cc77e80913a1f7aedb38ed4b00b161625e",
+      "manifestUrl": "https://github.com/AhYi8/dsh-gotify-notify/blob/6fe16310caa4233bb09086cd76c8dfb4b3e871c7/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.1.7-rc.1",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-gotify-notify",
+        "versions": [
+          {
+            "version": "2.4.0",
+            "publishTimestamp": 1791894906,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/AhYi8/dsh-gotify-notify",
+              "commit": "6fe16310caa4233bb09086cd76c8dfb4b3e871c7"
+            },
+            "engines": {
+              "dsh": ">=0.1.7-rc.1"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/AhYi8/dsh-gotify-notify",
+    "commit": "6fe16310caa4233bb09086cd76c8dfb4b3e871c7",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-12T07:50:34.896Z"
+}

@@ -1,0 +1,50 @@
+{
+  "full_name": "ADkun/dsh-maximize",
+  "originalPosition": 109,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 109,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-12T07:50:24.177Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "76b29500ec3ddf31a14a441159d59dcd9bbd57b5710d1c9fc0f18593a7421585",
+      "url": "https://github.com/ADkun/dsh-maximize/blob/1c1dce575429fcd415f3744e63978a646bb1d680/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-maximize",
+      "version": "1.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/ADkun/dsh-maximize",
+        "commit": "1c1dce575429fcd415f3744e63978a646bb1d680"
+      },
+      "manifestSha256": "fe377f2528c6c613d4ec4e44f884d5caaa65ef9715b83861508373c998669814",
+      "manifestUrl": "https://github.com/ADkun/dsh-maximize/blob/1c1dce575429fcd415f3744e63978a646bb1d680/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/ADkun/dsh-maximize",
+    "commit": "1c1dce575429fcd415f3744e63978a646bb1d680",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "manual_install_review",
+  "finishedAt": "2026-12-12T07:50:25.225Z"
+}

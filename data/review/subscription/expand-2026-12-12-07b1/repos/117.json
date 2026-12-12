@@ -1,0 +1,58 @@
+{
+  "full_name": "ALingStudio/dsh-cookie-sweep",
+  "originalPosition": 117,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 117,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-12T07:50:26.163Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "3dcb252849c4440397ccc6a7ac0cf84f476de066234f5496efe68a47dc9f0404",
+      "url": "https://github.com/ALingStudio/dsh-cookie-sweep/blob/bedb7f29620e8011fa49114b2d81047a174aedd8/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.en.md",
+      "sha256": "205c576c2b8d3290ed6f64b34004136747c2bcb55e087da7055a873afa58c7e7",
+      "url": "https://github.com/ALingStudio/dsh-cookie-sweep/blob/bedb7f29620e8011fa49114b2d81047a174aedd8/README.en.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-cookie-sweep",
+      "version": "1.0.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/ALingStudio/dsh-cookie-sweep",
+        "commit": "bedb7f29620e8011fa49114b2d81047a174aedd8"
+      },
+      "manifestSha256": "31a99eedff20ec98e07f092a90c5c28e28cb031c95daccc4542dcc1818b64a51",
+      "manifestUrl": "https://github.com/ALingStudio/dsh-cookie-sweep/blob/bedb7f29620e8011fa49114b2d81047a174aedd8/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/ALingStudio/dsh-cookie-sweep",
+    "commit": "bedb7f29620e8011fa49114b2d81047a174aedd8",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-12T07:50:27.523Z"
+}

@@ -1,0 +1,69 @@
+{
+  "full_name": "7gzgn/dsh-inpage-translator",
+  "originalPosition": 57,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 57,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-12T07:50:12.779Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "cd59bffe0854d4c2f8a51537c0055fbc92ae2e40c9bdfb2456636493d3ef309e",
+      "url": "https://github.com/7gzgn/dsh-inpage-translator/blob/f5edefd3aff0f1345f25e91dcaeb34e2716c5c98/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-inpage-translator",
+      "version": "0.2.6",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/7gzgn/dsh-inpage-translator",
+        "commit": "f5edefd3aff0f1345f25e91dcaeb34e2716c5c98"
+      },
+      "manifestSha256": "283c3d93be488081ffd6b46c82f254a0951526baa9f007abaf8f62373c55fdc4",
+      "manifestUrl": "https://github.com/7gzgn/dsh-inpage-translator/blob/f5edefd3aff0f1345f25e91dcaeb34e2716c5c98/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.0-rc.2 <0.3.0-0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-inpage-translator",
+        "versions": [
+          {
+            "version": "0.2.6",
+            "publishTimestamp": 1793860077,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/7gzgn/dsh-inpage-translator",
+              "commit": "f5edefd3aff0f1345f25e91dcaeb34e2716c5c98"
+            },
+            "engines": {
+              "dsh": ">=0.2.0-rc.2 <0.3.0-0"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/7gzgn/dsh-inpage-translator",
+    "commit": "f5edefd3aff0f1345f25e91dcaeb34e2716c5c98",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-12T07:50:13.850Z"
+}

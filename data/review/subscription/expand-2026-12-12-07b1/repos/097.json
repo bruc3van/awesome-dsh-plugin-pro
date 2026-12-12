@@ -1,0 +1,58 @@
+{
+  "full_name": "ABC144321/dsh-grok-bot",
+  "originalPosition": 97,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 97,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-12T07:50:21.646Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "2feb7d8df61675118248802e358dc4031a87039608cee0104e750068c7a9856e",
+      "url": "https://github.com/ABC144321/dsh-grok-bot/blob/d2d06c1b207dad785f1ffc48f77e74e11f534438/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.zh.md",
+      "sha256": "37111a6fa43a672c48c2391ab43c487b77cae62eff1daab913967a79e11972f9",
+      "url": "https://github.com/ABC144321/dsh-grok-bot/blob/d2d06c1b207dad785f1ffc48f77e74e11f534438/README.zh.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-grok-bot",
+      "version": "0.2.1",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/ABC144321/dsh-grok-bot",
+        "commit": "d2d06c1b207dad785f1ffc48f77e74e11f534438"
+      },
+      "manifestSha256": "22f8e55d9370a734387653474d2c3835a37373d8fdf4c0739c7239461f8cfe64",
+      "manifestUrl": "https://github.com/ABC144321/dsh-grok-bot/blob/d2d06c1b207dad785f1ffc48f77e74e11f534438/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/ABC144321/dsh-grok-bot",
+    "commit": "d2d06c1b207dad785f1ffc48f77e74e11f534438",
+    "releaseTags": 3,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-12T07:50:22.920Z"
+}

@@ -1,0 +1,89 @@
+{
+  "full_name": "137qufh/dsh-ctxpatch",
+  "originalPosition": 31,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 31,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-12T07:50:05.023Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "84a44ecbaf4d5ed047b498dfad648ab64ca458800bb3e93d2b7283ca52480bff",
+      "url": "https://github.com/137qufh/dsh-ctxpatch/blob/6c9a272cf3aa66115f85c6b7912317afa23b52ec/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "dsh-ctxpatch",
+          "command": "dsh plugin add dsh-ctxpatch",
+          "profile": "default"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-ctxpatch",
+      "version": "0.1.0",
+      "path": "packages/dsh-ctxpatch",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/137qufh/dsh-ctxpatch",
+        "commit": "6c9a272cf3aa66115f85c6b7912317afa23b52ec",
+        "path": "packages/dsh-ctxpatch"
+      },
+      "manifestSha256": "29d1f8b555f9c2b5ce4c3588efd24d429b2d48f93e5eb5ebaf1f68f59a90a01f",
+      "manifestUrl": "https://github.com/137qufh/dsh-ctxpatch/blob/6c9a272cf3aa66115f85c6b7912317afa23b52ec/packages/dsh-ctxpatch/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.2 <0.3.0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": false,
+      "plugin": {
+        "name": "dsh-ctxpatch",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1795968954,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/137qufh/dsh-ctxpatch",
+              "commit": "6c9a272cf3aa66115f85c6b7912317afa23b52ec",
+              "path": "packages/dsh-ctxpatch"
+            },
+            "engines": {
+              "dsh": ">=0.2.2 <0.3.0"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "target": "dsh-ctxpatch",
+      "origin": "npm",
+      "status": "source_not_found",
+      "reason": "npm registry 404"
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "dsh-ctxpatch",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/137qufh/dsh-ctxpatch",
+    "commit": "6c9a272cf3aa66115f85c6b7912317afa23b52ec",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-12T07:50:07.039Z"
+}

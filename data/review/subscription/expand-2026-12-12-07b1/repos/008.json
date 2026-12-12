@@ -1,0 +1,40 @@
+{
+  "full_name": "xinghailvzhe/memory-brain-graph-",
+  "originalPosition": 8,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 8,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-12T07:49:59.307Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "908aef95de72f43e931eb585772635e228af1b4ce1e0bb692e6a921c914382fc",
+      "url": "https://github.com/xinghailvzhe/memory-brain-graph-/blob/2dc56fd1c95463b5a10d936829c7fc35056927c6/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/xinghailvzhe/memory-brain-graph-",
+    "commit": "2dc56fd1c95463b5a10d936829c7fc35056927c6",
+    "releaseTags": 2,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "rootManifest": {
+    "name": null,
+    "version": null,
+    "dsh": null,
+    "engines": null
+  },
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-12T07:50:00.452Z"
+}

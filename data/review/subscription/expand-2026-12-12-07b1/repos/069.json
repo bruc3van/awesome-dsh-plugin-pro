@@ -1,0 +1,58 @@
+{
+  "full_name": "856tangbin/context-recap",
+  "originalPosition": 69,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 69,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-12T07:50:15.209Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "4b8add806a930e474ebf4c8527de9d226704f2b1d2f6f9b9fe521ba2f125016d",
+      "url": "https://github.com/856tangbin/context-recap/blob/2bc3b9e637a07cc97f17033ce313c256ae684ddc/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.zh-CN.md",
+      "sha256": "16faa0e9f0d66cdb77b52fa77d88855a140014e5db507813aaf39255c0dd0b6a",
+      "url": "https://github.com/856tangbin/context-recap/blob/2bc3b9e637a07cc97f17033ce313c256ae684ddc/README.zh-CN.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "context-recap",
+      "version": "0.8.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/856tangbin/context-recap",
+        "commit": "2bc3b9e637a07cc97f17033ce313c256ae684ddc"
+      },
+      "manifestSha256": "32d8d5f909a4a4f05ccefdac9e947d7ac248c6658354909a5644c0719f410441",
+      "manifestUrl": "https://github.com/856tangbin/context-recap/blob/2bc3b9e637a07cc97f17033ce313c256ae684ddc/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/856tangbin/context-recap",
+    "commit": "2bc3b9e637a07cc97f17033ce313c256ae684ddc",
+    "releaseTags": 10,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-12T07:50:16.752Z"
+}

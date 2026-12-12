@@ -1,0 +1,50 @@
+{
+  "full_name": "ABccgh/dsh-input",
+  "originalPosition": 99,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 99,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-12T07:50:21.710Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "6360fa80a316375d91484532a7efcd260b79bcebdf1b1c6ee18497723e4b6c49",
+      "url": "https://github.com/ABccgh/dsh-input/blob/d56c79779919718597900c3c987db6954ee0c149/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@local/input",
+      "version": "0.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/ABccgh/dsh-input",
+        "commit": "d56c79779919718597900c3c987db6954ee0c149"
+      },
+      "manifestSha256": "f5fbc9f19ad912574d8a05dfe602a0aee9f7b04327f005ae26011f7ad144f497",
+      "manifestUrl": "https://github.com/ABccgh/dsh-input/blob/d56c79779919718597900c3c987db6954ee0c149/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/ABccgh/dsh-input",
+    "commit": "d56c79779919718597900c3c987db6954ee0c149",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-12T07:50:22.808Z"
+}

@@ -1,0 +1,57 @@
+{
+  "full_name": "43aquarius/luna-plugin-army",
+  "originalPosition": 40,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 40,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-12T07:50:07.870Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "luna-plugin-army",
+      "version": "1.0.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/43aquarius/luna-plugin-army",
+        "commit": "19fb2a418b73d393d8b319b07cc824023ab5c035"
+      },
+      "manifestSha256": "ddebc02c42ecace44de9efdf125ce391977624ded6e148b11d63b2a80be98aa2",
+      "manifestUrl": "https://github.com/43aquarius/luna-plugin-army/blob/19fb2a418b73d393d8b319b07cc824023ab5c035/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "luna-plugin-army",
+        "versions": [
+          {
+            "version": "1.0.0",
+            "publishTimestamp": 1793028278,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/43aquarius/luna-plugin-army",
+              "commit": "19fb2a418b73d393d8b319b07cc824023ab5c035"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/43aquarius/luna-plugin-army",
+    "commit": "19fb2a418b73d393d8b319b07cc824023ab5c035",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-12T07:50:08.788Z"
+}

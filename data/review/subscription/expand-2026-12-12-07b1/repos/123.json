@@ -1,0 +1,42 @@
+{
+  "full_name": "API4ward/ClaudeWorkspaceDSH",
+  "originalPosition": 123,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 123,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-12T07:50:27.469Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "967510fc1ae5a8ade0cccf5a2776dd1f48b843e482296d7c16cc2b5537d897a3",
+      "url": "https://github.com/API4ward/ClaudeWorkspaceDSH/blob/399137fc57d739f3409d695661568be8c5ed75ea/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/API4ward/ClaudeWorkspaceDSH",
+    "commit": "399137fc57d739f3409d695661568be8c5ed75ea",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "rootManifest": {
+    "name": "claude-workspace-dsh",
+    "version": null,
+    "dsh": null,
+    "engines": {
+      "node": "^24.22.3 || >=26.13.1"
+    }
+  },
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-12T07:50:29.692Z"
+}

@@ -1,0 +1,81 @@
+{
+  "full_name": "694185819/dsh-translate-tool",
+  "originalPosition": 43,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 43,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-12T07:50:08.322Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "cad42e266320f095a93868efbcda2cfb252826bcc095438c602b0266b59df629",
+      "url": "https://github.com/694185819/dsh-translate-tool/blob/89352193e857d1790f5a1174b8d1a459aba9ff1e/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "https://github.com/694185819/dsh-translate-tool",
+          "command": "dsh plugin add github:694185819/dsh-translate-tool",
+          "profile": "default"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-translate-tool",
+      "version": "1.0.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/694185819/dsh-translate-tool",
+        "commit": "89352193e857d1790f5a1174b8d1a459aba9ff1e"
+      },
+      "manifestSha256": "d23f80d901d57610b87688fe720e9cd6ae8baace3d8a3c6862bb5e3206c9b5ed",
+      "manifestUrl": "https://github.com/694185819/dsh-translate-tool/blob/89352193e857d1790f5a1174b8d1a459aba9ff1e/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.1-rc.1 <0.3.0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-translate-tool",
+        "versions": [
+          {
+            "version": "1.0.0",
+            "publishTimestamp": 1796896968,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/694185819/dsh-translate-tool",
+              "commit": "89352193e857d1790f5a1174b8d1a459aba9ff1e"
+            },
+            "engines": {
+              "dsh": ">=0.2.1-rc.1 <0.3.0"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "https://github.com/694185819/dsh-translate-tool",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/694185819/dsh-translate-tool",
+    "commit": "89352193e857d1790f5a1174b8d1a459aba9ff1e",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-12T07:50:09.470Z"
+}

@@ -1,0 +1,50 @@
+{
+  "full_name": "Ajiu-yo/dsh-trae-bridge",
+  "originalPosition": 164,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 164,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-12T07:50:36.989Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "f6f58999999f9800667bc0f0c3ed381d43bb29c877e40779a38f868d82f2b43f",
+      "url": "https://github.com/Ajiu-yo/dsh-trae-bridge/blob/e2d19affceda0612781d4b84560f05121440944a/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@local/external-agent",
+      "version": "1.0.1",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Ajiu-yo/dsh-trae-bridge",
+        "commit": "e2d19affceda0612781d4b84560f05121440944a"
+      },
+      "manifestSha256": "7a55bfc7587bea3a8e9a0107198a15cfccc43070e3207c60f464424126f33d69",
+      "manifestUrl": "https://github.com/Ajiu-yo/dsh-trae-bridge/blob/e2d19affceda0612781d4b84560f05121440944a/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Ajiu-yo/dsh-trae-bridge",
+    "commit": "e2d19affceda0612781d4b84560f05121440944a",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-12T07:50:38.113Z"
+}

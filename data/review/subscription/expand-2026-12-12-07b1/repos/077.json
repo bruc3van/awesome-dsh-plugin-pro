@@ -1,0 +1,69 @@
+{
+  "full_name": "8zvd6qgcsy-creator/dsh-proof-board",
+  "originalPosition": 77,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 77,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-12T07:50:17.111Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "85e71e8e268aa6479bc1bcbdf9f2447977f90669ddc2c67f62197dfe7580d6c3",
+      "url": "https://github.com/8zvd6qgcsy-creator/dsh-proof-board/blob/6c190e660316cbbff1487f0e2bea009bd556be6a/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-proof-board",
+      "version": "1.0.1",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/8zvd6qgcsy-creator/dsh-proof-board",
+        "commit": "6c190e660316cbbff1487f0e2bea009bd556be6a"
+      },
+      "manifestSha256": "b316fa4f57ef32418a09094b699faf1212d37d4e67f79bd670b0eaa095063d92",
+      "manifestUrl": "https://github.com/8zvd6qgcsy-creator/dsh-proof-board/blob/6c190e660316cbbff1487f0e2bea009bd556be6a/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.1-rc.2 <0.3.0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-proof-board",
+        "versions": [
+          {
+            "version": "1.0.1",
+            "publishTimestamp": 1796179832,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/8zvd6qgcsy-creator/dsh-proof-board",
+              "commit": "6c190e660316cbbff1487f0e2bea009bd556be6a"
+            },
+            "engines": {
+              "dsh": ">=0.2.1-rc.2 <0.3.0"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/8zvd6qgcsy-creator/dsh-proof-board",
+    "commit": "6c190e660316cbbff1487f0e2bea009bd556be6a",
+    "releaseTags": 2,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-12T07:50:18.371Z"
+}

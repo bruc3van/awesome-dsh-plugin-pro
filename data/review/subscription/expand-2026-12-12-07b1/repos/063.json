@@ -1,0 +1,92 @@
+{
+  "full_name": "7icence1Z/dsh-context-classification",
+  "originalPosition": 63,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 63,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-12T07:50:13.904Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "c03d9d3258d34c4a77cc986c317dc8efc81914e02ee07eeb5a3cc58333305f80",
+      "url": "https://github.com/7icence1Z/dsh-context-classification/blob/9a883ff0fe8acb92ec31b6af96cb58b9ebd1e2aa/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "https://github.com/7icence1Z/dsh-context-classification",
+          "command": "dsh plugin add github:7icence1Z/dsh-context-classification",
+          "profile": "default"
+        }
+      ]
+    },
+    {
+      "path": "README.zh.md",
+      "sha256": "27aa77f725abab3a0f9d475d529436611010d945902c54897c0a428fb1bd9b9c",
+      "url": "https://github.com/7icence1Z/dsh-context-classification/blob/9a883ff0fe8acb92ec31b6af96cb58b9ebd1e2aa/README.zh.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "https://github.com/7icence1Z/dsh-context-classification",
+          "command": "dsh plugin add github:7icence1Z/dsh-context-classification",
+          "profile": "default"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-context-classification",
+      "version": "0.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/7icence1Z/dsh-context-classification",
+        "commit": "9a883ff0fe8acb92ec31b6af96cb58b9ebd1e2aa"
+      },
+      "manifestSha256": "9e8c51238d9fc57996517569abf1d8569771168eb84ac2f502116ddee4407c3c",
+      "manifestUrl": "https://github.com/7icence1Z/dsh-context-classification/blob/9a883ff0fe8acb92ec31b6af96cb58b9ebd1e2aa/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-context-classification",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1796972103,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/7icence1Z/dsh-context-classification",
+              "commit": "9a883ff0fe8acb92ec31b6af96cb58b9ebd1e2aa"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "https://github.com/7icence1Z/dsh-context-classification",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/7icence1Z/dsh-context-classification",
+    "commit": "9a883ff0fe8acb92ec31b6af96cb58b9ebd1e2aa",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-12T07:50:15.243Z"
+}

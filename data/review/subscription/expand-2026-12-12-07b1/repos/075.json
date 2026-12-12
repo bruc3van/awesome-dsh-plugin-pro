@@ -1,0 +1,74 @@
+{
+  "full_name": "881047/dsh-autopilot",
+  "originalPosition": 75,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 75,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-12T07:50:16.616Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "a1c01a943d900ed3352e1cd3a0f7b0ab2a4d45243508ea8897bc28bbd33ddaaa",
+      "url": "https://github.com/881047/dsh-autopilot/blob/a97275c6a6d2698242e3579f89cbb0b3e4443d36/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.zh.md",
+      "sha256": "20d8eb435b71681234d8906deeef088449861a15cf7933a262518c24847907ee",
+      "url": "https://github.com/881047/dsh-autopilot/blob/a97275c6a6d2698242e3579f89cbb0b3e4443d36/README.zh.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-autopilot-skill",
+      "version": "1.4.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/881047/dsh-autopilot",
+        "commit": "a97275c6a6d2698242e3579f89cbb0b3e4443d36"
+      },
+      "manifestSha256": "24a9b6663ac6abf9aa9ff287040d9775c5bcf6a1388e21ec17504cb66574b9ee",
+      "manifestUrl": "https://github.com/881047/dsh-autopilot/blob/a97275c6a6d2698242e3579f89cbb0b3e4443d36/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-autopilot-skill",
+        "versions": [
+          {
+            "version": "1.4.0",
+            "publishTimestamp": 1796442878,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/881047/dsh-autopilot",
+              "commit": "a97275c6a6d2698242e3579f89cbb0b3e4443d36"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/881047/dsh-autopilot",
+    "commit": "a97275c6a6d2698242e3579f89cbb0b3e4443d36",
+    "releaseTags": 4,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-12T07:50:17.978Z"
+}

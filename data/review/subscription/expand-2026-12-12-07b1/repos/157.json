@@ -1,0 +1,195 @@
+{
+  "full_name": "Ailirag/Plugins",
+  "originalPosition": 157,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 157,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-12T07:50:34.897Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "045e5825b7598eb3ef56e4f0a62b44a2e1c79564e8b9cde5b105b585db0a3e85",
+      "url": "https://github.com/Ailirag/Plugins/blob/38b8745d1433ebc29e685e16d655c65270b685f0/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@local/dsh-agent-modes",
+      "version": "1.0.0",
+      "path": "DeepSeek Harness/dsh-agent-modes",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Ailirag/Plugins",
+        "commit": "38b8745d1433ebc29e685e16d655c65270b685f0",
+        "path": "DeepSeek Harness/dsh-agent-modes"
+      },
+      "manifestSha256": "a18b497b37cf936197c09345b8e7fbcb525121e135d2b5efb2341406997f4c54",
+      "manifestUrl": "https://github.com/Ailirag/Plugins/blob/38b8745d1433ebc29e685e16d655c65270b685f0/DeepSeek Harness/dsh-agent-modes/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "@local/dsh-agent-packages",
+      "version": "1.0.0",
+      "path": "DeepSeek Harness/dsh-agent-packages",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Ailirag/Plugins",
+        "commit": "38b8745d1433ebc29e685e16d655c65270b685f0",
+        "path": "DeepSeek Harness/dsh-agent-packages"
+      },
+      "manifestSha256": "e551e3af298da376e8b32bc4a26655e00e0a4262d1d4270a2dd40a5e9a03d8d6",
+      "manifestUrl": "https://github.com/Ailirag/Plugins/blob/38b8745d1433ebc29e685e16d655c65270b685f0/DeepSeek Harness/dsh-agent-packages/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "@ailirag/dsh-antigravity-acp",
+      "version": "1.2.0",
+      "path": "DeepSeek Harness/dsh-antigravity-acp",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Ailirag/Plugins",
+        "commit": "38b8745d1433ebc29e685e16d655c65270b685f0",
+        "path": "DeepSeek Harness/dsh-antigravity-acp"
+      },
+      "manifestSha256": "410881eb4297c7b7e8db888b700165429234676611d071189e8460fb0c9fd745",
+      "manifestUrl": "https://github.com/Ailirag/Plugins/blob/38b8745d1433ebc29e685e16d655c65270b685f0/DeepSeek Harness/dsh-antigravity-acp/package.json",
+      "status": "invalid_manifest",
+      "reason": "$.plugins[0].versions[0].source.path must be a relative directory of letters, digits, and ._@+- segments without . or .."
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "@local/dsh-balance-dock",
+      "version": "1.0.0",
+      "path": "DeepSeek Harness/dsh-balance-dock",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Ailirag/Plugins",
+        "commit": "38b8745d1433ebc29e685e16d655c65270b685f0",
+        "path": "DeepSeek Harness/dsh-balance-dock"
+      },
+      "manifestSha256": "09829007d48778791eb67ecdc75120e22765be75cee09639b77dce500c8121f5",
+      "manifestUrl": "https://github.com/Ailirag/Plugins/blob/38b8745d1433ebc29e685e16d655c65270b685f0/DeepSeek Harness/dsh-balance-dock/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "@local/dsh-memory-status",
+      "version": "1.0.0",
+      "path": "DeepSeek Harness/dsh-memory-status",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Ailirag/Plugins",
+        "commit": "38b8745d1433ebc29e685e16d655c65270b685f0",
+        "path": "DeepSeek Harness/dsh-memory-status"
+      },
+      "manifestSha256": "bf00de4924a62d2e88dfb4b27082d369f242774793caebfcad197fc89acf324f",
+      "manifestUrl": "https://github.com/Ailirag/Plugins/blob/38b8745d1433ebc29e685e16d655c65270b685f0/DeepSeek Harness/dsh-memory-status/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "@local/dsh-next-input",
+      "version": "1.0.0",
+      "path": "DeepSeek Harness/dsh-next-input",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Ailirag/Plugins",
+        "commit": "38b8745d1433ebc29e685e16d655c65270b685f0",
+        "path": "DeepSeek Harness/dsh-next-input"
+      },
+      "manifestSha256": "8a63c9d44e2daf6c759a78213fef8814b5b3451b5c9330821b3cd3e427f1e98e",
+      "manifestUrl": "https://github.com/Ailirag/Plugins/blob/38b8745d1433ebc29e685e16d655c65270b685f0/DeepSeek Harness/dsh-next-input/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "@local/dsh-skill-crafter",
+      "version": "1.0.0",
+      "path": "DeepSeek Harness/dsh-skill-crafter",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Ailirag/Plugins",
+        "commit": "38b8745d1433ebc29e685e16d655c65270b685f0",
+        "path": "DeepSeek Harness/dsh-skill-crafter"
+      },
+      "manifestSha256": "3ad58a48e3352dc2cb4dd199e088a3fde0dbe80af8bd86d1d5c6f62958b49763",
+      "manifestUrl": "https://github.com/Ailirag/Plugins/blob/38b8745d1433ebc29e685e16d655c65270b685f0/DeepSeek Harness/dsh-skill-crafter/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "@local/dsh-team-studio",
+      "version": "0.2.1",
+      "path": "DeepSeek Harness/dsh-team-studio",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Ailirag/Plugins",
+        "commit": "38b8745d1433ebc29e685e16d655c65270b685f0",
+        "path": "DeepSeek Harness/dsh-team-studio"
+      },
+      "manifestSha256": "0ae537f7401b0cf37d40e139bd41b0a38d1fc6a768f7b11d79bd0f8619105d32",
+      "manifestUrl": "https://github.com/Ailirag/Plugins/blob/38b8745d1433ebc29e685e16d655c65270b685f0/DeepSeek Harness/dsh-team-studio/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "@local/dsh-voice-gigaam",
+      "version": "1.0.0",
+      "path": "DeepSeek Harness/dsh-voice-gigaam",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Ailirag/Plugins",
+        "commit": "38b8745d1433ebc29e685e16d655c65270b685f0",
+        "path": "DeepSeek Harness/dsh-voice-gigaam"
+      },
+      "manifestSha256": "8953b055e267f86e1c77d898210ab8f59eb216ed2e289fe83bff24e7aee267c0",
+      "manifestUrl": "https://github.com/Ailirag/Plugins/blob/38b8745d1433ebc29e685e16d655c65270b685f0/DeepSeek Harness/dsh-voice-gigaam/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "@local/dsh-voice-output",
+      "version": "1.0.0",
+      "path": "DeepSeek Harness/dsh-voice-output",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Ailirag/Plugins",
+        "commit": "38b8745d1433ebc29e685e16d655c65270b685f0",
+        "path": "DeepSeek Harness/dsh-voice-output"
+      },
+      "manifestSha256": "ae7c39f2e1824823c7f2c648d359532b7e66c3ecc3b1ff8c3a28300ac7dd4dbd",
+      "manifestUrl": "https://github.com/Ailirag/Plugins/blob/38b8745d1433ebc29e685e16d655c65270b685f0/DeepSeek Harness/dsh-voice-output/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Ailirag/Plugins",
+    "commit": "38b8745d1433ebc29e685e16d655c65270b685f0",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-12T07:50:37.979Z"
+}

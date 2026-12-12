@@ -1,0 +1,40 @@
+{
+  "full_name": "zdjmrq/dsh-text-open-source",
+  "originalPosition": 19,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 19,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-12T07:50:01.980Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "1fa49244468ac0d2de67c69d330f6edbfd62812ed0be39dc1be6de07ceda617f",
+      "url": "https://github.com/zdjmrq/dsh-text-open-source/blob/442a5d2ecc73b851510c2fc633f29aa0ebac35d0/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/zdjmrq/dsh-text-open-source",
+    "commit": "442a5d2ecc73b851510c2fc633f29aa0ebac35d0",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "rootManifest": {
+    "name": null,
+    "version": null,
+    "dsh": null,
+    "engines": null
+  },
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-12T07:50:02.969Z"
+}

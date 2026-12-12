@@ -1,0 +1,48 @@
+{
+  "full_name": "1x1-lab/dsh-start",
+  "originalPosition": 34,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 34,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-12T07:50:06.219Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "08371a47ecee57cae9985e8a31669666608c0b08164fb14479f13c9c310e26a5",
+      "url": "https://github.com/1x1-lab/dsh-start/blob/a31132fbdbb63053de1f078585bc766ab95fb4e6/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.en.md",
+      "sha256": "a6972db07367a7f373ff6f8d040567fd69f315e0cbfa7508c3882320f4748a48",
+      "url": "https://github.com/1x1-lab/dsh-start/blob/a31132fbdbb63053de1f078585bc766ab95fb4e6/README.en.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/1x1-lab/dsh-start",
+    "commit": "a31132fbdbb63053de1f078585bc766ab95fb4e6",
+    "releaseTags": 14,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "rootManifest": {
+    "name": "dsh-start",
+    "version": "0.1.3",
+    "dsh": null,
+    "engines": null
+  },
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-12T07:50:07.922Z"
+}

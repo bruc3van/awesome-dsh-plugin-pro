@@ -1,0 +1,69 @@
+{
+  "full_name": "AXTUT/dsh-latex-input",
+  "originalPosition": 133,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 133,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-12T07:50:29.909Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "bb5b70fbfa067574016be1e46071b0349fdd8f23b8a96bb38a104fa825ce3c55",
+      "url": "https://github.com/AXTUT/dsh-latex-input/blob/a6eb79b5cc2655aec4c637f35aa45853fc002018/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-latex-input",
+      "version": "0.1.3",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/AXTUT/dsh-latex-input",
+        "commit": "a6eb79b5cc2655aec4c637f35aa45853fc002018"
+      },
+      "manifestSha256": "bf3717b5186f41d99fc010fe4340a20fa175163e48df683bc2d52379868ee1da",
+      "manifestUrl": "https://github.com/AXTUT/dsh-latex-input/blob/a6eb79b5cc2655aec4c637f35aa45853fc002018/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": "0.2.2-rc.5",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-latex-input",
+        "versions": [
+          {
+            "version": "0.1.3",
+            "publishTimestamp": 1796202793,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/AXTUT/dsh-latex-input",
+              "commit": "a6eb79b5cc2655aec4c637f35aa45853fc002018"
+            },
+            "engines": {
+              "dsh": "0.2.2-rc.5"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/AXTUT/dsh-latex-input",
+    "commit": "a6eb79b5cc2655aec4c637f35aa45853fc002018",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-12T07:50:31.037Z"
+}

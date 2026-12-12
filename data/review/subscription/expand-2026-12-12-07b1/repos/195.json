@@ -1,0 +1,62 @@
+{
+  "full_name": "Allenyou1126/dsh-donetick-webhook",
+  "originalPosition": 195,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 195,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-12T07:50:43.524Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "99df6b607e988676d971831a152a216027e59776a54c981e29ca770f35d65cda",
+      "url": "https://github.com/Allenyou1126/dsh-donetick-webhook/blob/ea70e965356e07e400af9b58cbe032943cc115b9/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "https://github.com/Allenyou1126/dsh-donetick-webhook",
+          "command": "dsh plugin --profile <profile> add github:Allenyou1126/dsh-donetick-webhook",
+          "profile": "default"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-donetick-webhook",
+      "version": "0.1.1",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Allenyou1126/dsh-donetick-webhook",
+        "commit": "ea70e965356e07e400af9b58cbe032943cc115b9"
+      },
+      "manifestSha256": "cfa9569e204554c9981c4f9cd25c9b3fd3e90b5235dd24c7af17c4bd6c0970da",
+      "manifestUrl": "https://github.com/Allenyou1126/dsh-donetick-webhook/blob/ea70e965356e07e400af9b58cbe032943cc115b9/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "https://github.com/Allenyou1126/dsh-donetick-webhook",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Allenyou1126/dsh-donetick-webhook",
+    "commit": "ea70e965356e07e400af9b58cbe032943cc115b9",
+    "releaseTags": 2,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-12T07:50:44.695Z"
+}

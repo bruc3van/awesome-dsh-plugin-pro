@@ -1,0 +1,69 @@
+{
+  "full_name": "7gzgn/dsh-restart-dock",
+  "originalPosition": 60,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 60,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-12T07:50:13.151Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "0bc3127e6c9d8402f639521842ba8100c235fb1269bc66ea4bfe7117c5de7a0a",
+      "url": "https://github.com/7gzgn/dsh-restart-dock/blob/308cae353be22472e8af0b2c949e052afc86520a/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-restart-dock",
+      "version": "0.1.5",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/7gzgn/dsh-restart-dock",
+        "commit": "308cae353be22472e8af0b2c949e052afc86520a"
+      },
+      "manifestSha256": "616eb627a46a2e52a369bff2a0350bcd47c527e7d0adebba07a663b4611134d2",
+      "manifestUrl": "https://github.com/7gzgn/dsh-restart-dock/blob/308cae353be22472e8af0b2c949e052afc86520a/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.0-rc.2 <0.3.0-0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-restart-dock",
+        "versions": [
+          {
+            "version": "0.1.5",
+            "publishTimestamp": 1793859932,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/7gzgn/dsh-restart-dock",
+              "commit": "308cae353be22472e8af0b2c949e052afc86520a"
+            },
+            "engines": {
+              "dsh": ">=0.2.0-rc.2 <0.3.0-0"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/7gzgn/dsh-restart-dock",
+    "commit": "308cae353be22472e8af0b2c949e052afc86520a",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-12T07:50:14.229Z"
+}

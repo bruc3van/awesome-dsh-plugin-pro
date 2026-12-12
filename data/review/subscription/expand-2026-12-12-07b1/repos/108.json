@@ -1,0 +1,66 @@
+{
+  "full_name": "ADkun/dsh-insert-context",
+  "originalPosition": 108,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 108,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-12T07:50:23.954Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "da23559afacdeef075a3cb8f50f0969227ca933c83c45ecf6f8ba9542bcbc30f",
+      "url": "https://github.com/ADkun/dsh-insert-context/blob/76f6b0a7bd5049975f6b50ad8dfca94f19a5a4bf/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-insert-context",
+      "version": "1.5.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/ADkun/dsh-insert-context",
+        "commit": "76f6b0a7bd5049975f6b50ad8dfca94f19a5a4bf"
+      },
+      "manifestSha256": "99d89b037ccf6920e7a0923f7cec75b930e2e66e824e9b63e3b4d2510b668f4b",
+      "manifestUrl": "https://github.com/ADkun/dsh-insert-context/blob/76f6b0a7bd5049975f6b50ad8dfca94f19a5a4bf/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-insert-context",
+        "versions": [
+          {
+            "version": "1.5.0",
+            "publishTimestamp": 1792265222,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/ADkun/dsh-insert-context",
+              "commit": "76f6b0a7bd5049975f6b50ad8dfca94f19a5a4bf"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/ADkun/dsh-insert-context",
+    "commit": "76f6b0a7bd5049975f6b50ad8dfca94f19a5a4bf",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-12T07:50:25.154Z"
+}

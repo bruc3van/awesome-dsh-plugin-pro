@@ -1,0 +1,77 @@
+{
+  "full_name": "Acr1mony/dsh-proxy-port",
+  "originalPosition": 141,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 141,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-12T07:50:31.377Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "7d00b7bfcf3c4a319656c3478f601fb3ddfd48eb12da517bb0b0e6c4e9ca993d",
+      "url": "https://github.com/Acr1mony/dsh-proxy-port/blob/f3bdbf3e39f2229b3fc5946aa0263cd2fa122d32/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    },
+    {
+      "path": "README.zh.md",
+      "sha256": "8a6227ab4f43e27d689fde088526c991b781e4c739b936cac996e8e5bc477416",
+      "url": "https://github.com/Acr1mony/dsh-proxy-port/blob/f3bdbf3e39f2229b3fc5946aa0263cd2fa122d32/README.zh.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-proxy-port",
+      "version": "0.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Acr1mony/dsh-proxy-port",
+        "commit": "f3bdbf3e39f2229b3fc5946aa0263cd2fa122d32"
+      },
+      "manifestSha256": "fb92149b19bb7335a7ee72b2b315c71bccf54404490d5b52caa728be977d2123",
+      "manifestUrl": "https://github.com/Acr1mony/dsh-proxy-port/blob/f3bdbf3e39f2229b3fc5946aa0263cd2fa122d32/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": "^0.2.1-rc.2",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-proxy-port",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1792864918,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Acr1mony/dsh-proxy-port",
+              "commit": "f3bdbf3e39f2229b3fc5946aa0263cd2fa122d32"
+            },
+            "engines": {
+              "dsh": "^0.2.1-rc.2"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Acr1mony/dsh-proxy-port",
+    "commit": "f3bdbf3e39f2229b3fc5946aa0263cd2fa122d32",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-12T07:50:32.640Z"
+}

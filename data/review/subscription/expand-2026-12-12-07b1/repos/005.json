@@ -1,0 +1,107 @@
+{
+  "full_name": "PandaColour/dsh-im-bot-plugin",
+  "originalPosition": 5,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 5,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-12T07:49:56.443Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "38ae8d3d51434d5369de7b048db79239e01ce98e45c2a8f8766c9baa5c3fe834",
+      "url": "https://github.com/PandaColour/dsh-im-bot-plugin/blob/b736a8d047b58cbfd1f42c599749cb7c4eacbe6f/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    },
+    {
+      "path": "README.zh.md",
+      "sha256": "3b83184679b8211fb2bbe67a2388ce60eb10e059bb4eed0fa4ee5b3aa02589b8",
+      "url": "https://github.com/PandaColour/dsh-im-bot-plugin/blob/b736a8d047b58cbfd1f42c599749cb7c4eacbe6f/README.zh.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-bot-lark",
+      "version": "0.0.1",
+      "path": "packages/bot-lark",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/PandaColour/dsh-im-bot-plugin",
+        "commit": "b736a8d047b58cbfd1f42c599749cb7c4eacbe6f",
+        "path": "packages/bot-lark"
+      },
+      "manifestSha256": "70d8b37627d95d43519d6bdf92c49b193a2fc886702dfce5d04ea338ecb4c9e7",
+      "manifestUrl": "https://github.com/PandaColour/dsh-im-bot-plugin/blob/b736a8d047b58cbfd1f42c599749cb7c4eacbe6f/packages/bot-lark/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-bot-qq",
+      "version": "0.0.1",
+      "path": "packages/bot-qq",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/PandaColour/dsh-im-bot-plugin",
+        "commit": "b736a8d047b58cbfd1f42c599749cb7c4eacbe6f",
+        "path": "packages/bot-qq"
+      },
+      "manifestSha256": "97ee7d93858f955fa9c4c6f5adbe70e5d036bbdc5d6138c9dadeb1090ecd66cf",
+      "manifestUrl": "https://github.com/PandaColour/dsh-im-bot-plugin/blob/b736a8d047b58cbfd1f42c599749cb7c4eacbe6f/packages/bot-qq/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-bot-wecom",
+      "version": "0.0.1",
+      "path": "packages/bot-wecom",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/PandaColour/dsh-im-bot-plugin",
+        "commit": "b736a8d047b58cbfd1f42c599749cb7c4eacbe6f",
+        "path": "packages/bot-wecom"
+      },
+      "manifestSha256": "08631720a941b16c8c64db22fdf0b84379ca2e88ed3308bf9029b4eb71f249b1",
+      "manifestUrl": "https://github.com/PandaColour/dsh-im-bot-plugin/blob/b736a8d047b58cbfd1f42c599749cb7c4eacbe6f/packages/bot-wecom/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-task-orchestrator",
+      "version": "0.0.1",
+      "path": "packages/task-orchestrator",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/PandaColour/dsh-im-bot-plugin",
+        "commit": "b736a8d047b58cbfd1f42c599749cb7c4eacbe6f",
+        "path": "packages/task-orchestrator"
+      },
+      "manifestSha256": "00355321c687198d920ab84b7029400055f8bf388710b54746665f6b7266bfb6",
+      "manifestUrl": "https://github.com/PandaColour/dsh-im-bot-plugin/blob/b736a8d047b58cbfd1f42c599749cb7c4eacbe6f/packages/task-orchestrator/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/PandaColour/dsh-im-bot-plugin",
+    "commit": "b736a8d047b58cbfd1f42c599749cb7c4eacbe6f",
+    "releaseTags": 34,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "manual_install_review",
+  "finishedAt": "2026-12-12T07:50:00.465Z"
+}

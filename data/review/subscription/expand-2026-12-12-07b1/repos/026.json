@@ -1,0 +1,71 @@
+{
+  "full_name": "zwh0714/dsh-window-fusion",
+  "originalPosition": 26,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 26,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-12T07:50:03.692Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "2fa20cbb5c6e8d8dbb045765c8db9fc1b30a58af2d4e11e2ab3959bdb36e9034",
+      "url": "https://github.com/zwh0714/dsh-window-fusion/blob/5e083f84837324cda4128299e1805506f74034a9/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-window-fusion",
+      "version": "0.1.0",
+      "path": "plugin-dsh-window-fusion",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/zwh0714/dsh-window-fusion",
+        "commit": "5e083f84837324cda4128299e1805506f74034a9",
+        "path": "plugin-dsh-window-fusion"
+      },
+      "manifestSha256": "9ba269a4306d318419778de56a4281b8d6350b9da2264601a396557c3ef97c1e",
+      "manifestUrl": "https://github.com/zwh0714/dsh-window-fusion/blob/5e083f84837324cda4128299e1805506f74034a9/plugin-dsh-window-fusion/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.0-0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-window-fusion",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1795956796,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/zwh0714/dsh-window-fusion",
+              "commit": "5e083f84837324cda4128299e1805506f74034a9",
+              "path": "plugin-dsh-window-fusion"
+            },
+            "engines": {
+              "dsh": ">=0.2.0-0"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/zwh0714/dsh-window-fusion",
+    "commit": "5e083f84837324cda4128299e1805506f74034a9",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-12T07:50:04.819Z"
+}

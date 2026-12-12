@@ -1,0 +1,68 @@
+{
+  "full_name": "1973795553-art/dsh-coopanion",
+  "originalPosition": 33,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 33,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-12T07:50:05.645Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "17783de4f5b68739d92f0e1f5c342d90a7615e9a6721d9e95bfc90985896db37",
+      "url": "https://github.com/1973795553-art/dsh-coopanion/blob/c310bac747528eb0d1ef2891a469064f3a2f397b/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-coopanion-interop",
+      "version": "1.0.0",
+      "path": "packages/dsh-coopanion-interop",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/1973795553-art/dsh-coopanion",
+        "commit": "c310bac747528eb0d1ef2891a469064f3a2f397b",
+        "path": "packages/dsh-coopanion-interop"
+      },
+      "manifestSha256": "933293392e6fd1341d10c97a96052b68ad5b47765088e62891d06257500bbb4a",
+      "manifestUrl": "https://github.com/1973795553-art/dsh-coopanion/blob/c310bac747528eb0d1ef2891a469064f3a2f397b/packages/dsh-coopanion-interop/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-coopanion-interop",
+        "versions": [
+          {
+            "version": "1.0.0",
+            "publishTimestamp": 1795948209,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/1973795553-art/dsh-coopanion",
+              "commit": "c310bac747528eb0d1ef2891a469064f3a2f397b",
+              "path": "packages/dsh-coopanion-interop"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/1973795553-art/dsh-coopanion",
+    "commit": "c310bac747528eb0d1ef2891a469064f3a2f397b",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-12T07:50:06.902Z"
+}

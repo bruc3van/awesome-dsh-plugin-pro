@@ -1,0 +1,156 @@
+{
+  "full_name": "AIcivilization/dsh-voice-engine",
+  "originalPosition": 112,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 112,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-12T07:50:25.075Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "1e68ec4a9519d8f4420927e7f8ce2b89c5b2c26516e537b2a118f07b28f0ee9c",
+      "url": "https://github.com/AIcivilization/dsh-voice-engine/blob/aa15f74d52a7f18137276f266d1d198d20fc5bf0/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "dsh-voice-engine",
+          "command": "dsh plugin --profile desktop add dsh-voice-engine",
+          "profile": "desktop"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-voice-engine",
+      "version": "0.9.7",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/AIcivilization/dsh-voice-engine",
+        "commit": "aa15f74d52a7f18137276f266d1d198d20fc5bf0"
+      },
+      "manifestSha256": "fc62c7604594a322671f68f2b9aaed6794acbb9026061d6c8e0831132de5a251",
+      "manifestUrl": "https://github.com/AIcivilization/dsh-voice-engine/blob/aa15f74d52a7f18137276f266d1d198d20fc5bf0/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.0-0 <0.3.0-0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-voice-engine",
+        "versions": [
+          {
+            "version": "0.9.7",
+            "publishTimestamp": 1796811505,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/AIcivilization/dsh-voice-engine",
+              "commit": "aa15f74d52a7f18137276f266d1d198d20fc5bf0"
+            },
+            "engines": {
+              "dsh": ">=0.2.0-0 <0.3.0-0"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "target": "dsh-voice-engine",
+      "origin": "npm",
+      "name": "dsh-voice-engine",
+      "status": "eligible_metadata",
+      "plugin": {
+        "name": "dsh-voice-engine",
+        "title": "dsh-voice-engine",
+        "description": "AI 驱动的声音工作台，四大功能：文字转声音（配音、有声书、按字幕时间配音、背景音乐、克隆声音）、声音转文字（本机免费转写）、任何语言翻译成语音（按原句时间配外语）、给别的产品当声音引擎。讯飞、Edge、本机 Ming、VoiceStudio、小米 MiMo、DeepSeek 等免费和收费的声音任选。 · AI-driven voice studio with four jobs: text to speech (dubbing, audiobooks, subtitle-timed re-voicing, music, cloned voices), speech to text (free on-device transcription), translation into speech in any language on the original timing, and a voice engine for other apps. Free and paid voice sources of your choice.",
+        "author": "AIcivilization",
+        "homepage": "https://github.com/AIcivilization/dsh-voice-engine#readme",
+        "repository": {
+          "url": "https://github.com/AIcivilization/dsh-voice-engine"
+        },
+        "metadata": {
+          "keywords": [
+            "dsh-plugin",
+            "dsh-plugins",
+            "dsh",
+            "deepseek-harness",
+            "deepseek-harness-plugin",
+            "deepseek",
+            "cordis",
+            "voice-engine",
+            "voice",
+            "tts",
+            "text-to-speech",
+            "speech",
+            "iflytek",
+            "xfyun",
+            "edge-tts",
+            "ming",
+            "声音引擎",
+            "语音合成",
+            "配音",
+            "讯飞",
+            "转写",
+            "voice-clone",
+            "audiobook",
+            "realtime",
+            "openai-compatible",
+            "voice-studio",
+            "subtitle",
+            "speech-to-text",
+            "translation",
+            "翻译配音",
+            "dubbing"
+          ]
+        },
+        "versions": [
+          {
+            "version": "0.9.7",
+            "publishTimestamp": 1796811866,
+            "source": {
+              "type": "npm"
+            },
+            "engines": {
+              "dsh": ">=0.2.0-0 <0.3.0-0"
+            }
+          }
+        ]
+      },
+      "registrySha256": "6dfc14c2f45919b4a3cdc0656a26c358a435f8935d33f588ac07edf26e49142a",
+      "evidence": [
+        {
+          "name": "dsh-voice-engine",
+          "version": "0.9.7",
+          "tarball": "https://registry.npmjs.org/dsh-voice-engine/-/dsh-voice-engine-0.9.7.tgz",
+          "integrity": "sha512-0kborBtP8DligGr2JDXJ6U7hlY2VjEMuFDhvcEV0ux3IVmgH+I5xh+WXcO1lRWYnTRuHughbLdDy0JPrqn74SA=="
+        }
+      ],
+      "diagnostics": [],
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "dsh-voice-engine",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/AIcivilization/dsh-voice-engine",
+    "commit": "aa15f74d52a7f18137276f266d1d198d20fc5bf0",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-12T07:50:26.347Z"
+}

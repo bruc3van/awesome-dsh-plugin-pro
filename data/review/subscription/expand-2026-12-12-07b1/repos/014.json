@@ -1,0 +1,131 @@
+{
+  "full_name": "yellowbee686/agent-harness-plugin",
+  "originalPosition": 14,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 14,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-12T07:50:00.465Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "398b56e0f36cbc1d901117da89d9500dd500ea65da06f9cc07f7c44fbe5205ba",
+      "url": "https://github.com/yellowbee686/agent-harness-plugin/blob/b3ac4d79c07b9456e286614936a1856c3b5c0a38/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "packages/clm/README.md",
+      "sha256": "90e3cbf8b2aaf4ffe69ba6626443d3252e955ca409a94e2a3b30282ffbf6c70c",
+      "url": "https://github.com/yellowbee686/agent-harness-plugin/blob/b3ac4d79c07b9456e286614936a1856c3b5c0a38/packages/clm/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "packages/rlm/README.md",
+      "sha256": "ac9a803a20b296dcc7d5dda7d7cb64c3a5b00693bab104a3a254b3fadd64f65f",
+      "url": "https://github.com/yellowbee686/agent-harness-plugin/blob/b3ac4d79c07b9456e286614936a1856c3b5c0a38/packages/rlm/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "packages/rlm/vendor/README.md",
+      "sha256": "9edc52168ffa4c708c833ec9e2036efa724ffcca46a7786d566485bb36bfaeeb",
+      "url": "https://github.com/yellowbee686/agent-harness-plugin/blob/b3ac4d79c07b9456e286614936a1856c3b5c0a38/packages/rlm/vendor/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@yellowbee686/dsh-clm",
+      "version": "0.1.0",
+      "path": "packages/clm",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/yellowbee686/agent-harness-plugin",
+        "commit": "b3ac4d79c07b9456e286614936a1856c3b5c0a38",
+        "path": "packages/clm"
+      },
+      "manifestSha256": "3fdb1b671d602af5bcfb79d3799f09d1e8a9d3c2605f88789fcb9c3ff3063a2e",
+      "manifestUrl": "https://github.com/yellowbee686/agent-harness-plugin/blob/b3ac4d79c07b9456e286614936a1856c3b5c0a38/packages/clm/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.1.7-rc.2 || >=0.2.0-rc.2",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "@yellowbee686/dsh-clm",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1791446621,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/yellowbee686/agent-harness-plugin",
+              "commit": "b3ac4d79c07b9456e286614936a1856c3b5c0a38",
+              "path": "packages/clm"
+            },
+            "engines": {
+              "dsh": ">=0.1.7-rc.2 || >=0.2.0-rc.2"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "@yellowbee686/dsh-rlm",
+      "version": "0.1.0",
+      "path": "packages/rlm",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/yellowbee686/agent-harness-plugin",
+        "commit": "b3ac4d79c07b9456e286614936a1856c3b5c0a38",
+        "path": "packages/rlm"
+      },
+      "manifestSha256": "8c4ee0e29fd771c8c3da2f964698f740e2e8c775f67bab437a426dd438de319c",
+      "manifestUrl": "https://github.com/yellowbee686/agent-harness-plugin/blob/b3ac4d79c07b9456e286614936a1856c3b5c0a38/packages/rlm/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.1.7-rc.2 || >=0.2.0-rc.2",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "@yellowbee686/dsh-rlm",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1791446621,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/yellowbee686/agent-harness-plugin",
+              "commit": "b3ac4d79c07b9456e286614936a1856c3b5c0a38",
+              "path": "packages/rlm"
+            },
+            "engines": {
+              "dsh": ">=0.1.7-rc.2 || >=0.2.0-rc.2"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/yellowbee686/agent-harness-plugin",
+    "commit": "b3ac4d79c07b9456e286614936a1856c3b5c0a38",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-12T07:50:03.047Z"
+}

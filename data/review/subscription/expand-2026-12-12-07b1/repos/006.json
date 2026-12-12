@@ -1,0 +1,75 @@
+{
+  "full_name": "SearSuite/searsuite-agent-plugins",
+  "originalPosition": 6,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 6,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-12T07:49:56.447Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "70d715f0076aaf546c45d5c5ca7158f56bceb105faa51aa21b1547af1b2af5fa",
+      "url": "https://github.com/SearSuite/searsuite-agent-plugins/blob/ebf3d23ab3896c7f495b8b46381ba64585e161a1/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README_CN.md",
+      "sha256": "85456084581fccf42c1145fd2cd7155672cbc2e265f30bc74056c916e3c488ab",
+      "url": "https://github.com/SearSuite/searsuite-agent-plugins/blob/ebf3d23ab3896c7f495b8b46381ba64585e161a1/README_CN.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "packages/deepseek-harness/README.md",
+      "sha256": "a04d5b7f898b6dad05d6e891ff8b028859242f5bd7ec2a901c68f7c05a9148c6",
+      "url": "https://github.com/SearSuite/searsuite-agent-plugins/blob/ebf3d23ab3896c7f495b8b46381ba64585e161a1/packages/deepseek-harness/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "packages/deepseek-harness/README_CN.md",
+      "sha256": "d89487e2197e89fa39a487971c6bf67087551c56124ddbd7a9185397afa15dbf",
+      "url": "https://github.com/SearSuite/searsuite-agent-plugins/blob/ebf3d23ab3896c7f495b8b46381ba64585e161a1/packages/deepseek-harness/README_CN.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-plugin-searsuite",
+      "version": "0.0.2",
+      "path": "packages/deepseek-harness",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/SearSuite/searsuite-agent-plugins",
+        "commit": "ebf3d23ab3896c7f495b8b46381ba64585e161a1",
+        "path": "packages/deepseek-harness"
+      },
+      "manifestSha256": "bc85152526d4db4fbe5bfbbe33369dcb9dd755437c6cd40297d9451b6fa52e3e",
+      "manifestUrl": "https://github.com/SearSuite/searsuite-agent-plugins/blob/ebf3d23ab3896c7f495b8b46381ba64585e161a1/packages/deepseek-harness/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/SearSuite/searsuite-agent-plugins",
+    "commit": "ebf3d23ab3896c7f495b8b46381ba64585e161a1",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-12T07:49:59.993Z"
+}

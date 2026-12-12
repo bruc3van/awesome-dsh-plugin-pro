@@ -1,0 +1,50 @@
+{
+  "full_name": "6e6e6e/dsh-simple-quote",
+  "originalPosition": 48,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 48,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-12T07:50:09.896Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "bdfb5999918102ba691fef9fa4f117e03616564cf2b29ad95450f8acf89ce804",
+      "url": "https://github.com/6e6e6e/dsh-simple-quote/blob/d3f6803c734b003465258e4b962f34db963047d6/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-simple-quote",
+      "version": "0.0.6",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/6e6e6e/dsh-simple-quote",
+        "commit": "d3f6803c734b003465258e4b962f34db963047d6"
+      },
+      "manifestSha256": "bbf58df3f2f7d2a0b12a8efde4ef901c4ba390e498834c108b64454a3cbe4d56",
+      "manifestUrl": "https://github.com/6e6e6e/dsh-simple-quote/blob/d3f6803c734b003465258e4b962f34db963047d6/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/6e6e6e/dsh-simple-quote",
+    "commit": "d3f6803c734b003465258e4b962f34db963047d6",
+    "releaseTags": 3,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-12T07:50:11.099Z"
+}

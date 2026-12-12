@@ -1,0 +1,66 @@
+{
+  "full_name": "Aily-DSH/dsh-quick-chat",
+  "originalPosition": 159,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 159,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-12T07:50:35.442Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "73308cbb37d384c2738fbf5d058d83ec3f7356ef5f53efa3ff1474c98f00857f",
+      "url": "https://github.com/Aily-DSH/dsh-quick-chat/blob/a26dbfdcab867e53b0617bcceeecb7d5887a3075/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-quick-chat",
+      "version": "0.1.2",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Aily-DSH/dsh-quick-chat",
+        "commit": "a26dbfdcab867e53b0617bcceeecb7d5887a3075"
+      },
+      "manifestSha256": "761ec0970813ec7654ca124363dd3ef3a440ff02a965f8c7a3671488b59615b2",
+      "manifestUrl": "https://github.com/Aily-DSH/dsh-quick-chat/blob/a26dbfdcab867e53b0617bcceeecb7d5887a3075/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-quick-chat",
+        "versions": [
+          {
+            "version": "0.1.2",
+            "publishTimestamp": 1796216220,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Aily-DSH/dsh-quick-chat",
+              "commit": "a26dbfdcab867e53b0617bcceeecb7d5887a3075"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Aily-DSH/dsh-quick-chat",
+    "commit": "a26dbfdcab867e53b0617bcceeecb7d5887a3075",
+    "releaseTags": 2,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-12T07:50:36.525Z"
+}

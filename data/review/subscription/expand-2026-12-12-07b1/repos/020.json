@@ -1,0 +1,40 @@
+{
+  "full_name": "zhanghaoyudeyouxiang-sketch/dsbot-antigravity-bridge",
+  "originalPosition": 20,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 20,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-12T07:50:02.566Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "47bdafa77d8ff5ebdb64475a62a81345c18189769f2cb87945df48b0240d62c3",
+      "url": "https://github.com/zhanghaoyudeyouxiang-sketch/dsbot-antigravity-bridge/blob/c51c3560a52f89882bfceee59a681324dcae0903/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/zhanghaoyudeyouxiang-sketch/dsbot-antigravity-bridge",
+    "commit": "c51c3560a52f89882bfceee59a681324dcae0903",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "rootManifest": {
+    "name": null,
+    "version": null,
+    "dsh": null,
+    "engines": null
+  },
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-12T07:50:03.692Z"
+}

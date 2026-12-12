@@ -1,0 +1,66 @@
+{
+  "full_name": "6ch3oh/dsh-robomaster-boot",
+  "originalPosition": 46,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 46,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-12T07:50:09.470Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "dc8050050f40caef306b429992447838e8f6ca4cae55169c0522cb37308c8b9b",
+      "url": "https://github.com/6ch3oh/dsh-robomaster-boot/blob/a9ebeaee433bddc9863095fa1fb643109b93dcaf/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-robomaster-boot",
+      "version": "1.0.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/6ch3oh/dsh-robomaster-boot",
+        "commit": "a9ebeaee433bddc9863095fa1fb643109b93dcaf"
+      },
+      "manifestSha256": "d281fb22346641f3967550256636bea2a89f1049b094ddf7ec60bd31e8c339f5",
+      "manifestUrl": "https://github.com/6ch3oh/dsh-robomaster-boot/blob/a9ebeaee433bddc9863095fa1fb643109b93dcaf/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-robomaster-boot",
+        "versions": [
+          {
+            "version": "1.0.0",
+            "publishTimestamp": 1794313506,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/6ch3oh/dsh-robomaster-boot",
+              "commit": "a9ebeaee433bddc9863095fa1fb643109b93dcaf"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/6ch3oh/dsh-robomaster-boot",
+    "commit": "a9ebeaee433bddc9863095fa1fb643109b93dcaf",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-12T07:50:10.697Z"
+}
