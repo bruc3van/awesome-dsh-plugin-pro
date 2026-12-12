@@ -221,10 +221,6 @@
       "description": "单角色人格与按人记忆插件：支持导入旧聊天记录、日程自走与主动开口，并可按功能选模型统计用量，支持 QQ 与视频平台联动。"
     },
     {
-      "full_name": "openartifactsai/open-artifacts",
-      "description": "本地产物工作台：让 Agent 产出可编辑、可评论的幻灯、UI 设计、白板、表格、文档与动画并导出"
-    },
-    {
       "full_name": "AskTheWay/dsh-auto-memory",
       "description": "基于纯 Markdown 的可信记忆插件：无需外部数据库，提供四态可信度状态机、证据链与可审计上下文注入。"
     },

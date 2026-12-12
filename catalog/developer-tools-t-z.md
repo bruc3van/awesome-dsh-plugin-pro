@@ -4,9 +4,9 @@ DSH 插件全量目录的「开发者工具（T–Z）」分册 / The "Developer
 
 [← 目录总览 / Catalog index](../CATALOG.md) · [中文首页](../README.md) · [English home](../README_EN.md) · [Star Top 200](../TOP200.md) · [JSON data](../data/repositories.json)
 
-- 本册收录 / Entries in this volume: **1343**
+- 本册收录 / Entries in this volume: **1348**
 - 快照日期 / Snapshot date: **2026-12-11 UTC**
-- 最近人工复核 / Last review merge: **2026-12-11**
+- 最近人工复核 / Last review merge: **2026-12-12**
 
 | Project | Description | Language | Stars | License | Updated |
 | --- | --- | --- | ---: | --- | --- |
@@ -1088,6 +1088,7 @@ DSH 插件全量目录的「开发者工具（T–Z）」分册 / The "Developer
 | [xuanbaon/dsh-provider-hub](https://github.com/xuanbaon/dsh-provider-hub) | DeepSeek Harness 插件：设置页里的「供应商中心」——看清会话在用谁、配置引用了谁、谁缺定义，并一键补齐（消除 NO_ADAPTER） | JavaScript | 0 | MIT | 2026-11-03 |
 | [XuanFeiboss/dsh-split-mind](https://github.com/XuanFeiboss/dsh-split-mind) | DSH 分模型思考/执行插件：强模型负责想，当前会话模型负责做。 | TypeScript | 0 | MIT | 2026-12-06 |
 | [xuanfenglajiao/dsh-mcp-more-panel](https://github.com/xuanfenglajiao/dsh-mcp-more-panel) | DeepSeek Harness 的 MCP 服务器管理面板：全局与项目作用域、多来源配置读取、仓库配置批准与指纹校验。 | JavaScript | 0 | MIT | 2026-11-17 |
+| [xuanyuanchumo/dsh-env-general](https://github.com/xuanyuanchumo/dsh-env-general) | Unified environment and runtime manager for DeepSeek Harness | TypeScript | 0 | — | 2026-12-10 |
 | [xuanyuanchumo/dsh-plugin-git-dev-kb](https://github.com/xuanyuanchumo/dsh-plugin-git-dev-kb) | DSH 插件：团队 Git/GitHub 工程规范知识库 + 只读前置校验 + 可选提交门禁（离线、零运行时依赖、可溯源） | JavaScript | 0 | MIT | 2026-12-03 |
 | [xudongh123/dsh-terminal-run](https://github.com/xudongh123/dsh-terminal-run) | Run shell code blocks from the DSH conversation in the right sidebar terminal | JavaScript | 0 | — | 2026-11-13 |
 | [xuex991/dsh-working-changes](https://github.com/xuex991/dsh-working-changes) | See files changed from HEAD in the current DSH workspace and inspect each diff in the native right sidebar. | JavaScript | 0 | MIT | 2026-11-10 |
@@ -1296,9 +1297,13 @@ DSH 插件全量目录的「开发者工具（T–Z）」分册 / The "Developer
 | [zhiwuli0228/dsh-env-manager](https://github.com/zhiwuli0228/dsh-env-manager) | DSH Environment Manager plugin for web and desktop. | TypeScript | 0 | MIT | 2026-11-12 |
 | [zhiyu1998/dsh-pi-acp](https://github.com/zhiyu1998/dsh-pi-acp) | DeepSeek Harness 插件：通过 ACP（pi-acp）驱动 pi 编码代理，支持后台轮次和设置页面 | JavaScript | 0 | MIT | 2026-11-18 |
 | [zhiyuanvision-lang/ArchLens](https://github.com/zhiyuanvision-lang/ArchLens) | Codebase architecture graph, N-hop refactor blast radius, Tarjan SCC cycle &amp; layer-violation audit, and PageRank onboarding tour for TypeScript, Python, Go &amp; Rust — 100% locally. | JavaScript | 0 | NOASSERTION | 2026-12-09 |
+| [zhiyuanvision-lang/DomCraft](https://github.com/zhiyuanvision-lang/DomCraft) | Visual UI craft linter, exact sRGB WCAG contrast auditor, HTML/JSX/Vue/CSS source locator, and 10 commercial design system presets that compile &lt;domcraft_patch&gt; diffs locally at zero LLM cost. | JavaScript | 0 | NOASSERTION | 2026-12-10 |
+| [zhiyuanvision-lang/GlotGrid](https://github.com/zhiyuanvision-lang/GlotGrid) | Local-first i18n ally matrix, hardcoded string scanner &amp; 6-gate locale sync for Cursor, Claude Code, Codex &amp; VS Code. Audit JSON, YAML, ARB, XCStrings &amp; XML in &lt;1,500-token glossary-locked batches. | JavaScript | 0 | NOASSERTION | 2026-12-10 |
 | [zhiyuanvision-lang/PactPulse](https://github.com/zhiyuanvision-lang/PactPulse) | Local-first API client, 3-way OpenAPI 3.x contract drift detector (Backend ↔ OpenAPI ↔ Frontend), .http/SSE runner with secret masking, and deterministic 127.0.0.1 mock server for Cursor, Claude Code, Codex, VS Code &amp; dsh. | JavaScript | 0 | NOASSERTION | 2026-12-09 |
+| [zhiyuanvision-lang/ProofStage](https://github.com/zhiyuanvision-lang/ProofStage) | Local visual regression diffing (PNG YIQ + bounding boxes), Playwright journey compiler, DOM selector healer, and trace root-cause PR proof for Cursor, Claude Code, Codex &amp; VS Code — 100% locally. | JavaScript | 0 | NOASSERTION | 2026-12-10 |
 | [zhiyuanvision-lang/SchemaDock](https://github.com/zhiyuanvision-lang/SchemaDock) | Local database GUI, ER diagram, migration risk audit (0-100 score), and SQLite savepoint dry-run sandbox for SQL DDL, Prisma, and Drizzle ORM across Cursor, Claude Code, Codex, DeepSeek Harness, VS Code, and Antigravity. | JavaScript | 0 | NOASSERTION | 2026-12-09 |
 | [zhiyuanvision-lang/SheetForge](https://github.com/zhiyuanvision-lang/SheetForge) | Local data wrangler, &lt;800-token statistical profiler, N:M join invariant audit ledger, real .xlsx formula engine, and SVG BI studio for CSV, TSV, JSONL, Markdown &amp; Excel across Cursor, Claude Code, Codex, DSH &amp; VS Code. | JavaScript | 0 | NOASSERTION | 2026-12-09 |
+| [zhiyuanvision-lang/ShipShield](https://github.com/zhiyuanvision-lang/ShipShield) | Pre-flight code security, redacted secret scanning, AI slopsquatting supply-chain gate, CWE SAST, and CycloneDX SBOM compliance across Cursor, Claude Code, Codex, DeepSeek Harness, VS Code, and Antigravity, 100% locally. | JavaScript | 0 | NOASSERTION | 2026-12-10 |
 | [zhonghes/dsh-secret-variables](https://github.com/zhonghes/dsh-secret-variables) | DeepSeek Harness plugin: scoped secret variables that stay out of prompts and logs; the model uses $DSH_SECRET_* in shell. | JavaScript | 0 | MIT | 2026-11-16 |
 | [zhouatie/dsh-device-deck](https://github.com/zhouatie/dsh-device-deck) | Device mirror, emulator manager, and agent tools for DeepSeek Harness. | JavaScript | 0 | MIT | 2026-11-25 |
 | [zhounian6688-like/dsh-postman-desktop](https://github.com/zhounian6688-like/dsh-postman-desktop) | Postman-style HTTP workbench for DeepSeek Harness: collections, environments, request builder, response inspector, cURL import/export, plus an http_request_desktop agent tool. | JavaScript | 0 | MIT | 2026-11-16 |

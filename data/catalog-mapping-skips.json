@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-11",
+  "updated_at": "2026-12-12",
   "entries": {
     "daha1216/dsh-adult-tension": {
       "reason": "Agent Skill（原生 SKILL）：`skill/adult-tension/` 含 SKILL.md + references + 运行时，安装方式是把该目录复制进 ~/.dsh/skills/，没有 cordis 插件或 dsh bundle 清单",
@@ -577,6 +577,58 @@
     "yourtsao/offical-paper-wrighting--chinese--skill": {
       "reason": "Chinese official-document Agent Skill pack. README claims a dsh.bundle plugin layout, but the tree is only README.md, SKILL.md, config.json, references/, LICENSE. No package.json and no add target.",
       "date": "2026-12-11"
+    },
+    "piccolo123/url-manager": {
+      "reason": "agentskills.io skill + MCP server (hermes skills tap / git clone into ~/.dsh/skills or uvx url-manager-mcp); not a DSH plugin with an add target",
+      "date": "2026-12-12"
+    },
+    "hubert-hwk/dsh-loop-doctor": {
+      "reason": "Four-package plugin family meant to be pnpm-added and wired into cordis.patch.yml; @hubert-hwk/dsh-loop-doctor-* are unpublished (npm 404), root package.json has no dsh bundle, no dsh plugin add target",
+      "date": "2026-12-12"
+    },
+    "juliandzzz/dsh-ptc-kit": {
+      "reason": "Rust-backed PTC toolset mounted only inside a PTC preset via file:///path/to/dsh-ptc-kit/lib/index.js after a local native build; package.json has no dsh bundle and the npm name is unpublished",
+      "date": "2026-12-12"
+    },
+    "magicalyuyu/vizreport": {
+      "reason": "Claude Code / agent skill (npx skills add MagicalYuYu/vizreport + SKILL.md); not a DSH plugin with an install target",
+      "date": "2026-12-12"
+    },
+    "marorzou/qwen-video-skill": {
+      "reason": "Codex/agent skill (SKILL.md + video.js Node script, install into ~/.codex/skills); not a DSH plugin with an add target",
+      "date": "2026-12-12"
+    },
+    "phoenixlucky/business-data-analyst-skill": {
+      "reason": "Agent skill (SKILL.md + references + a Node intent router); package.json has no dsh bundle, not a DSH plugin with an add target",
+      "date": "2026-12-12"
+    },
+    "phoenixlucky/weiliaozi-skill": {
+      "reason": "Agent skill (SKILL.md + references, five-lens analysis framework); package.json has no dsh bundle, not a DSH plugin with an add target",
+      "date": "2026-12-12"
+    },
+    "regmeion/cancer-meta-pipeline": {
+      "reason": "DeepSeek Harness Skill (SKILL.md + plain Python scripts for systematic-review stages); not a DSH plugin with an add target",
+      "date": "2026-12-12"
+    },
+    "retampweb/dsh-have-voice": {
+      "reason": "Local Kokoro TTS daemon + MCP server + skill (./install.sh, vox serve, cordis mcp-client row); not a DSH plugin with an add target",
+      "date": "2026-12-12"
+    },
+    "sculptor815/scrna-seq-workbench": {
+      "reason": "Multi-host skill pack (Codex/Claude marketplace + DSH filesystem skills under .dsh/skills); DSH setup is open the clone as the project, not dsh plugin add",
+      "date": "2026-12-12"
+    },
+    "shelaghfahrenheit482/dsh-mini": {
+      "reason": "Portable single-file DSH engine/CLI (download docs/2.0.zip and run); not a DSH plugin with an add target",
+      "date": "2026-12-12"
+    },
+    "simonwen-oss/windows-context-menu-cleanup": {
+      "reason": "Windows Explorer context-menu cleaner (PowerShell scripts + CtxMenuCleaner.exe); not a DSH plugin with an add target",
+      "date": "2026-12-12"
+    },
+    "sssogin/malts": {
+      "reason": "Multi-host skill/MCP lifecycle installer (Install-MALTS.ps1 copies workflows into ~/.dsh); DeepSeek Harness adapter is skills/MCP, not a dsh plugin add target",
+      "date": "2026-12-12"
     }
   }
 }

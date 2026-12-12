@@ -4,9 +4,9 @@ DSH 插件全量目录的「网页与浏览器（N–Z）」分册 / The "Web & 
 
 [← 目录总览 / Catalog index](../CATALOG.md) · [中文首页](../README.md) · [English home](../README_EN.md) · [Star Top 200](../TOP200.md) · [JSON data](../data/repositories.json)
 
-- 本册收录 / Entries in this volume: **508**
+- 本册收录 / Entries in this volume: **509**
 - 快照日期 / Snapshot date: **2026-12-11 UTC**
-- 最近人工复核 / Last review merge: **2026-12-11**
+- 最近人工复核 / Last review merge: **2026-12-12**
 
 | Project | Description | Language | Stars | License | Updated |
 | --- | --- | --- | ---: | --- | --- |
@@ -486,6 +486,7 @@ DSH 插件全量目录的「网页与浏览器（N–Z）」分册 / The "Web & 
 | [youbuwei/dsh-zhipu-mcp](https://github.com/youbuwei/dsh-zhipu-mcp) | 智谱 BigModel MCP（联网搜索/网页读取/开源仓库）的 DeepSeek Harness 独立插件 · Zhipu BigModel MCP as a standalone DeepSeek Harness plugin | JavaScript | 0 | MIT | 2026-11-18 |
 | [youdotcom-oss/dsh-plugin-youcom](https://github.com/youdotcom-oss/dsh-plugin-youcom) | You.com search + fetch provider plugin for DeepSeek Harness (dsh), plus a research-focused agent preset | TypeScript | 0 | MIT | 2026-10-30 |
 | [youyli03/dsh-bib](https://github.com/youyli03/dsh-bib) | Embed a controllable real-browser viewport inside DeepSeek Harness — shared by humans and AI agents via an Edge extension + local relay bridge. | JavaScript | 0 | MIT | 2026-09-18 |
+| [yt-x/dsh-webview-quote](https://github.com/yt-x/dsh-webview-quote) | Right-sidebar web pane for DSH: embed DeepSeek / Qwen / Kimi through a loopback reverse proxy and quote selected text into the chat draft | JavaScript | 0 | MIT | 2026-12-11 |
 | [ytftu/dsh-ask-assistant](https://github.com/ytftu/dsh-ask-assistant) | DSH（DeepSeek Harness）插件：侧边栏底部动作区加「问助理」按钮，一键用内置浏览器打开 DeepSeek 网页版，随手问事不消耗会话 token。 | JavaScript | 0 | MIT | 2026-10-18 |
 | [yuehancn/dsh-tool-browser](https://github.com/yuehancn/dsh-tool-browser) | DeepSeek Harness plugin | JavaScript | 0 | MIT | 2026-10-20 |
 | [yueyexiayu/dsh-huoqu](https://github.com/yueyexiayu/dsh-huoqu) | DSH desktop plugin: capture a rendered webpage into a local offline HTML and MHTML copy. | JavaScript | 0 | MIT | 2026-11-09 |

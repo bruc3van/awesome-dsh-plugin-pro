@@ -46,48 +46,48 @@
 ## 🗺️ 生态全景
 
 <!-- dsh:panorama:start -->
-截至 2026-12-11 共收录 **34370** 个经核实的仓库。它们长这样：
+截至 2026-12-11 共收录 **34565** 个经核实的仓库。它们长这样：
 
 ```mermaid
 mindmap
-  root((DSH 插件生态 34370))
-    界面与体验 · 8496
+  root((DSH 插件生态 34565))
+    界面与体验 · 8536
       用量与计费面板
       侧边栏工作台
       皮肤与桌面宠物
       通知与输入增强
-    Agent 自动化与工作流 · 5702
+    Agent 自动化与工作流 · 5739
       会话与上下文管理
       定时循环与事件唤醒
       审批、预算与检查点
-    开发者工具 · 5477
+    开发者工具 · 5511
       Git 与 diff
       模型网关与密钥
       调试与诊断
-    实用工具与其他 · 3844
+    实用工具与其他 · 3867
       文件与编码
       格式转换
-    知识与研究 · 2379
+    知识与研究 · 2398
       知识库与跨会话记忆
       深度研究
       学术与数学
-    设计媒体与视觉 · 2344
+    设计媒体与视觉 · 2362
       图片理解与 OCR
       设计画布与 UI 还原
       语音合成与识别
-    集成与分享 · 2017
+    集成与分享 · 2029
       会话导入与分享
       远程访问
       IM 与外部集成
-    生态与资源 · 1856
+    生态与资源 · 1860
       插件市场与注册表
       技能库与插件管家
       开发模板与脚手架
-    网页与浏览器 · 1151
+    网页与浏览器 · 1152
       浏览器桥接与页面操作
       网页搜索与引用
       归档与网页取证
-    多 Agent 编排协作 · 1104
+    多 Agent 编排协作 · 1111
       子代理与编排看板
       舰队与团队协作
       角色分工与任务验收
@@ -355,14 +355,14 @@ mindmap
 近期筛选收录的新项目，不定期更新：
 
 | 项目 | 简介 | 创建日期 |
-| [Aletech-Solutions/dsh-generative](https://github.com/Aletech-Solutions/dsh-generative) | 侧栏接本地 ComfyUI：用自有 GPU 生成图像、视频、音乐、语音与 3D。 | 2026-12-10 |
-| [atomic-kernel/dsh-imi](https://github.com/atomic-kernel/dsh-imi) | 把 QQ、微信、Telegram、飞书做成 DSH 的远程入口：对话、工具、审批与会话都在聊天窗口完成。 | 2026-11-22 |
-| [kaipuyun/dsh-ucap-kb](https://github.com/kaipuyun/dsh-ucap-kb) | 把开普云开悟知识库接到 DSH：侧栏浏览上传文件，对话里做语义检索与知识库管理。 | 2026-12-09 |
-| [Meltllsy/dsh-session-attention](https://github.com/Meltllsy/dsh-session-attention) | 后台标签页在回合结束、提问或审批时发系统通知与提示音，并显示活跃会话悬浮球。 | 2026-10-11 |
-| [KXL946/dsh-multi-model-council](https://github.com/KXL946/dsh-multi-model-council) | 一次对话里并行问多个模型：投票聚合、两轮辩论、串行接力与规则路由。 | 2026-12-09 |
-| [cjb1234567/dsh-desktop-remote](https://github.com/cjb1234567/dsh-desktop-remote) | 受信局域网加密直连进入远端电脑的原生 DSH 界面与工作区，会话和工具留在 Host。 | 2026-11-09 |
-| [nazharmooduto37-hue/dsh-kezhou](https://github.com/nazharmooduto37-hue/dsh-kezhou) | 划词弹出解析/提问浮层：答案只在卡片里，不写入对话上下文，也不打断当前任务。 | 2026-12-09 |
-| [hanjc24/dsh-thu-learn](https://github.com/hanjc24/dsh-thu-learn) | 把清华网络学堂接入 DSH：课表、考试、公告、作业与文件，本机完成学号关联与审批提交。 | 2026-12-08 |
+| [A-pei-lun/intelligent-ui](https://github.com/A-pei-lun/intelligent-ui) | 在对话中渲染可交互的卡片、图表、拓扑与表单，支持控件联动续问。 | 2026-12-05 |
+| [Apple-TWININGS/DSH-Remote-Desktop](https://github.com/Apple-TWININGS/DSH-Remote-Desktop) | 在网页里全屏查看并键鼠操控运行本机 Harness 的 Windows 桌面，手机也可连。 | 2026-12-10 |
+| [dawangjiaowolaixunshan-dot/dsh-banana-canvas](https://github.com/dawangjiaowolaixunshan-dot/dsh-banana-canvas) | 多引擎无限画布：生图改图、圈选精修、抠图融合、图生视频与套图导出。 | 2026-12-09 |
+| [HermitKit/dsh-hermitkit-channel-connector](https://github.com/HermitKit/dsh-hermitkit-channel-connector) | 把 HermitChat 小程序绑定到 DSH，按会话收发消息并流式回传思考与结果。 | 2026-12-07 |
+| [RicardoZengg/braid](https://github.com/RicardoZengg/braid) | 把任务异步委派给 Codex、Claude Code、Antigravity 与 Grok，并支持交接与验收。 | 2026-12-05 |
+| [HUANGGUOHHUA/dsh-session-handoff](https://github.com/HUANGGUOHHUA/dsh-session-handoff) | 把对话、工作区与引用文件打成 ZIP，在另一台电脑解压并还原为新会话。 | 2026-12-11 |
+| [baobao1994/dsh-tone-deck](https://github.com/baobao1994/dsh-tone-deck) | 在侧栏提供纯前端照片调色台，含影调、曲线、局部蒙版与直方图。 | 2026-12-10 |
+| [pipefactory/dsh-plugin-btw](https://github.com/pipefactory/dsh-plugin-btw) | 在输入框用 /btw 旁问一句，答案进浮层卡片，不打断主 Agent、也不写入会话。 | 2026-11-29 |
 
 ## 📣 作者自荐
 
@@ -393,7 +393,7 @@ mindmap
 - **市场数据（npm feed）：** [awesome-dsh-plugin-feed](https://www.npmjs.com/package/awesome-dsh-plugin-feed) 发布 `market-catalog-v4.json`（schema 4 紧凑目录：含安装状态与映射、官方订阅及编辑精选）和 `packages.json`（安装映射源）；由 `scripts/safe-market-catalog.mjs` 投影、`publish-npm-feed.mjs` 打包，国内经 npmmirror 镜像分发。schema 3 已下线。字段见下游的[消费协议](https://github.com/bruc3van/dsh-market-pro/blob/master/docs/market-json-spec.md)。
 - **中文默认，中英双语：** 普通用户可以直接理解，英文读者也有独立入口。
 
-截至 2026-12-11，全量目录收录 **34370** 个仓库、**42** 种主要语言；其中 **31637** 个声明了许可证，**33974** 个未归档且未禁用（目录随审核合并更新，最新统计以 [CATALOG.md](./CATALOG.md) 为准）。
+截至 2026-12-11，全量目录收录 **34565** 个仓库、**42** 种主要语言；其中 **31809** 个声明了许可证，**34169** 个未归档且未禁用（目录随审核合并更新，最新统计以 [CATALOG.md](./CATALOG.md) 为准）。
 
 ## ⚠️ 使用与安全
 
