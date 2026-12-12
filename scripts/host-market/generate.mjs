@@ -8,7 +8,7 @@ import semver from 'semver'
 import { githubHeaders } from '../github.mjs'
 import { applyDiscovery } from './discovery.mjs'
 import { applyPresentation } from './presentation.mjs'
-import { presentationQuality, DISCOVERY_HOST_VERSION, DISCOVERY_HOST_VERSIONS } from './quality.mjs'
+import { presentationQuality, DISCOVERY_HOST_VERSION, COMPATIBILITY_HOSTS } from './quality.mjs'
 import { applyDownloadMetrics } from './metrics.mjs'
 import { verifyNpmPlugin } from './npm.mjs'
 import { retryOnce } from './retry.mjs'
@@ -198,7 +198,7 @@ export function projectPackage(name, selectors, packument) {
       .filter(version => semver.valid(packument['dist-tags']?.latest) && semver.lte(version.version, packument['dist-tags'].latest))
       .sort((a, b) => Number(semver.prerelease(a.version) !== null) - Number(semver.prerelease(b.version) !== null)
         || semver.rcompare(a.version, b.version))
-    for (const host of DISCOVERY_HOST_VERSIONS) {
+    for (const host of COMPATIBILITY_HOSTS) {
       const matches = version => !version.engines?.dsh || semver.satisfies(host, version.engines.dsh, { includePrerelease: true })
       if (versions.some(matches)) continue
       const fallback = eligible.find(matches)
@@ -367,6 +367,7 @@ export async function generateIndex(
   }
   if (currentWave) waves.push(currentWave)
 
+  const featuredManifests = new Map()
   const verifyOneNpm = async ([name, selectors]) => {
     try {
       // A registry edge 5xx/timeout must not cost the whole publication.
@@ -374,6 +375,22 @@ export async function generateIndex(
         onRetry: (error) => console.warn(`retrying packument ${name} after: ${error.message}`),
       })
       const result = projectPackage(name, [...selectors], packument)
+      if (selectors.has('latest') && featured.has(npmRanks.get(name).repo.toLowerCase())) {
+        const version = packument['dist-tags']?.latest
+        const latest = result.plugin?.versions.find(entry => entry.version === version)
+        if (latest) {
+          featuredManifests.set(name, { version, dshEngine: latest.engines?.dsh })
+        } else if (result.diagnostics.some(d => d.version === version && d.code === 'invalid_host_range'
+          && d.reason.includes('combine into more than'))) {
+          const peers = Object.entries(packument.versions[version].peerDependencies ?? {})
+            .filter(([key, value]) => /^@deepseek-ai\/dsh(?:-|$)/.test(key) && typeof value === 'string' && !value.startsWith('workspace:'))
+            .map(([, range]) => range)
+          const ranges = [...new Set(peers)]
+          const dshEngine = ranges.every(range => semver.validRange(range))
+            && ranges.find(range => ranges.every(other => semver.subset(range, other, { includePrerelease: true })))
+          if (dshEngine) featuredManifests.set(name, { version, dshEngine })
+        }
+      }
       if (result.plugin && verifyNpm) {
         const verified = await verifyNpm(result.plugin, packument)
         return {
@@ -636,6 +653,7 @@ export async function generateIndex(
     index,
     ranks,
     featured,
+    featuredManifests: Object.fromEntries([...featuredManifests].sort(([a], [b]) => a.localeCompare(b))),
     featuredRepositoryCount: featured.size,
     expectedFeaturedRepositoryCount: feed.featured?.expected_repository_count,
     selectionPolicy: hasPinnedPick ? PINNED_SELECTION_POLICY : SELECTION_POLICY,
@@ -789,10 +807,11 @@ async function main() {
     generator: {
       hostVersion: DISCOVERY_HOST_VERSION,
       discoveryHostVersion: DISCOVERY_HOST_VERSION,
-      discoveryHostVersions: DISCOVERY_HOST_VERSIONS,
+      discoveryHostVersions: COMPATIBILITY_HOSTS,
       compatibilityPolicy: 'official-dshRange-v1',
       gitReaderCommit: '39163dd30f703a79079e2d2446545cff3c453738',
     },
+    featuredManifests: result.featuredManifests,
     presentationQuality: presentationQuality(result.index),
     summary: {
       npmCandidates: result.npmCandidates,

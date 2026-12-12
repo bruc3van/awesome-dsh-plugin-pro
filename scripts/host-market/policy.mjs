@@ -9,8 +9,8 @@ export const SUBSCRIPTION_PICK = {
 
 export const SUBSCRIPTION_PICK_PRESENTATION = {
   description: {
-    zh: '本订阅仅收部分高星插件；安装后解锁 30,000+ 全量检索、200 精选/托管 MCP 与 100 技能管理，内置 /market-pro AI 选型、批量更新与安全审查。',
-    en: 'This feed only lists a top-star subset. Install for the full 30,000+ plugin catalog, 200 curated & managed MCP servers, 100 Agent Skills, /market-pro AI discovery, batch updates, and security audit.',
+    zh: '本订阅仅收部分高星插件；安装后解锁 30,000+ 全量检索、500 个精选 MCP 服务器与 500 个精选技能，内置 /market-pro AI 选型、批量更新与安全审查。',
+    en: 'This feed only lists a top-star subset. Install for the full 30,000+ plugin catalog, 500 curated MCP servers, 500 Agent Skills, /market-pro AI discovery, batch updates, and security audit.',
   },
   labels: ['full-catalog', 'mcp', 'skills'],
   keywords: [

@@ -224,10 +224,23 @@ export function buildSafeMarketCatalog(state, packages, index, report, indexRaw,
     if (day !== '') approvedAtByRepo.set(slug.toLowerCase(), day)
   }
   const entries = []
+  const featuredNames = new Set((featured?.entries ?? []).map(entry => entry.full_name.toLowerCase()))
+  const mismatches = new Set((report.diagnostics ?? []).filter(issue => issue.code === 'tarball_metadata_mismatch').map(issue => `${issue.name}@${issue.version}`))
   for (const repo of catalogRepositories(state)) {
     const key = repo.full_name.toLowerCase()
     if (marketBlocked.has(key)) continue
     const record = mappings.get(key)
+    const block = record && packagesBlockFor(record)
+    if (featuredNames.has(key) && block?.mode === 'command') {
+      for (const target of block.targets) {
+        const manifest = report.featuredManifests?.[target.install]
+        if (!manifest) continue
+        if (manifest.dshEngine) target.dshEngine = manifest.dshEngine
+        if (mismatches.has(`${target.install}@${manifest.version}`)) {
+          target.note = [target.note, 'npm 压缩包与注册表元数据不一致，请先核对来源与版本。'].filter(Boolean).join(' ')
+        }
+      }
+    }
     const plugin = pluginsByRepo.get(key)
     const addedAt = approvedAtByRepo.get(key) ?? ''
     const row = buildEntry(repo, categoryForRepo(state.curated, repo))
@@ -270,7 +283,7 @@ export function buildSafeMarketCatalog(state, packages, index, report, indexRaw,
       ...(searchByRepo.has(key) ? { keywords: [...searchByRepo.get(key)] } : {}),
       ...(repo.archived ? { archived: true } : {}),
       ...(repo.disabled ? { disabled: true } : {}),
-      ...(record ? { packages: packagesBlockFor(record) } : {}),
+      ...(block ? { packages: block } : {}),
     })
   }
   if (!entries.length) throw new Error('The reviewed repository catalog is empty')

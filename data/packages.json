@@ -252519,18 +252519,11 @@
       "manual_instructions": "git clone 后运行 node installer/install.mjs 自动给已装的 dsh-onebot-qq 打补丁（--check 预览 / --uninstall 还原），再按 examples/cordis-memory.yml 配 memory: 块并设 MEMORY_GRAPH_* 环境变量后重启。"
     },
     "rohitg00/agentmemory": {
-      "packages": [
-        {
-          "profile": "web",
-          "source": "npm:@agentmemory/agentmemory",
-          "command": "dsh plugin --profile web add @agentmemory/agentmemory",
-          "install": "@agentmemory/agentmemory"
-        }
-      ],
-      "status": "repo-fallback",
-      "verified_date": "2026-11-28",
-      "verified_via": "manifest@package.json (npm repository match) @main",
-      "verified_by": "ci-auto"
+      "install_mode": "manual",
+      "manual_instructions": "请按仓库 README 的 DeepSeek Harness 说明安装 AgentMemory，然后运行 agentmemory connect dsh 接入 MCP。自动捕获需要额外启用 --with-hooks。",
+      "status": "readme-verified",
+      "verified_date": "2026-12-12",
+      "verified_via": "README@main (Pi, Oh My Pi and DeepSeek Harness) + npm @agentmemory/agentmemory@0.9.35"
     },
     "xiazeying/dsh-liang-rheostat": {
       "packages": [
@@ -259140,16 +259133,16 @@
     "chenacc1/agentbridge": {
       "packages": [
         {
-          "profile": "web",
-          "source": "npm:@chenacc/agentbridge",
-          "command": "dsh plugin --profile web add @chenacc/agentbridge",
-          "install": "@chenacc/agentbridge"
+          "profile": "desktop",
+          "source": "npm:@chenacc/dsh-agentbridge",
+          "command": "dsh plugin --profile desktop add @chenacc/dsh-agentbridge",
+          "install": "@chenacc/dsh-agentbridge",
+          "note": "用于 DSH Desktop 的 /phone 指令。"
         }
       ],
-      "status": "repo-fallback",
-      "verified_date": "2026-11-29",
-      "verified_via": "manifest@package.json (npm repository match) @main",
-      "verified_by": "ci-auto"
+      "status": "readme-verified",
+      "verified_date": "2026-12-12",
+      "verified_via": "README@main + integrations/dsh-phone + npm @chenacc/dsh-agentbridge@0.4.18 dsh.bundle"
     },
     "cubequanter/dsh-fangkuai-ranking": {
       "packages": [

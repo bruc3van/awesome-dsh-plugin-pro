@@ -10,12 +10,13 @@ import { VALUE_LABELS } from './value-labels.mjs'
 // when npm latest moves past the tail of this list.
 export const DISCOVERY_HOST_VERSIONS = ['0.2.1-rc.2', '0.2.2-rc.1', '0.2.2-rc.3', '0.2.2-rc.5']
 export const DISCOVERY_HOST_VERSION = DISCOVERY_HOST_VERSIONS.at(-1)
+export const COMPATIBILITY_HOSTS = [...new Set([...DISCOVERY_HOST_VERSIONS, '0.3.0-rc.1'])]
 
 export function presentationQuality(index) {
   const plugins = index.plugins
   const count = test => plugins.filter(test).length
   const localized = value => typeof value === 'string' ? value : value?.zh ?? value?.en ?? ''
-  const compatibilityByHost = Object.fromEntries(DISCOVERY_HOST_VERSIONS.map(host => [host, {
+  const compatibilityByHost = Object.fromEntries(COMPATIBILITY_HOSTS.map(host => [host, {
     withoutMatchingVersion: count(p => !p.versions.some(v => !v.engines?.dsh || semver.satisfies(host, v.engines.dsh, { includePrerelease: true }))),
   }]))
   return {

@@ -19,6 +19,7 @@ test('compatibility coverage distinguishes current and older supported hosts wit
     '0.2.2-rc.1': { withoutMatchingVersion: 2 },
     '0.2.2-rc.3': { withoutMatchingVersion: 0 },
     '0.2.2-rc.5': { withoutMatchingVersion: 2 },
+    '0.3.0-rc.1': { withoutMatchingVersion: 2 },
   })
   assert.equal(result.withMultipleVersions, 1)
 })
