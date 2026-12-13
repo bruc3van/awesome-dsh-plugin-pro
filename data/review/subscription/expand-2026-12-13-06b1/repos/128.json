@@ -1,0 +1,66 @@
+{
+  "full_name": "Camus2001/dsh-pet-blivechat",
+  "originalPosition": 128,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 128,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-13T06:05:22.812Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "f83a6c94caf1928571a1a77bd22a7a6ccaac76d89e85ed91db7446def0a58521",
+      "url": "https://github.com/Camus2001/dsh-pet-blivechat/blob/753b8506a31cca0ed167982b989d7a4e035386ad/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-pet-blivechat",
+      "version": "0.1.4",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Camus2001/dsh-pet-blivechat",
+        "commit": "753b8506a31cca0ed167982b989d7a4e035386ad"
+      },
+      "manifestSha256": "8f99128f2807e5950b648698ce36c465bc724ee6fc0d1b6bb48c4b412de8fb48",
+      "manifestUrl": "https://github.com/Camus2001/dsh-pet-blivechat/blob/753b8506a31cca0ed167982b989d7a4e035386ad/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-pet-blivechat",
+        "versions": [
+          {
+            "version": "0.1.4",
+            "publishTimestamp": 1796660340,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Camus2001/dsh-pet-blivechat",
+              "commit": "753b8506a31cca0ed167982b989d7a4e035386ad"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Camus2001/dsh-pet-blivechat",
+    "commit": "753b8506a31cca0ed167982b989d7a4e035386ad",
+    "releaseTags": 5,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-13T06:05:24.319Z"
+}

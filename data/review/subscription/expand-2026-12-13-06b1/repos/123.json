@@ -1,0 +1,50 @@
+{
+  "full_name": "Caiccc-a11y/dsh-wyymusic-player",
+  "originalPosition": 123,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 123,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-13T06:05:21.288Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "139c3e49a6a0e931ef6d978f04623d4e76e8843de281e245b25cfc8164113f24",
+      "url": "https://github.com/Caiccc-a11y/dsh-wyymusic-player/blob/72599a6eb9d6ba846349c9f439ecae69c962aede/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@local/dsh-wyymusic-player",
+      "version": "1.0.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Caiccc-a11y/dsh-wyymusic-player",
+        "commit": "72599a6eb9d6ba846349c9f439ecae69c962aede"
+      },
+      "manifestSha256": "3b681fa3db3d5c6263471d2cb4ae033a9a9c86ff48ff6b07fabc30fd88c82fe8",
+      "manifestUrl": "https://github.com/Caiccc-a11y/dsh-wyymusic-player/blob/72599a6eb9d6ba846349c9f439ecae69c962aede/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Caiccc-a11y/dsh-wyymusic-player",
+    "commit": "72599a6eb9d6ba846349c9f439ecae69c962aede",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "manual_install_review",
+  "finishedAt": "2026-12-13T06:05:22.812Z"
+}

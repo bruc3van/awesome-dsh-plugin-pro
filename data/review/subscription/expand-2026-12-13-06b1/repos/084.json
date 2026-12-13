@@ -1,0 +1,50 @@
+{
+  "full_name": "BukSeong/dsh-weather",
+  "originalPosition": 84,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 84,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-13T06:05:10.190Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "3a1609e60fd0bb6d8aa45e1c46f21d41c1277799741eaa696c1a26f90140f3e6",
+      "url": "https://github.com/BukSeong/dsh-weather/blob/2ce06125c2fc46f0462193abb715ae8c8df4ccde/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@local/dsh-weather",
+      "version": "1.3.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/BukSeong/dsh-weather",
+        "commit": "2ce06125c2fc46f0462193abb715ae8c8df4ccde"
+      },
+      "manifestSha256": "ba0f55ca25a934fa1f5cd9bec390915d2048dae8715afa16ce701d473e87193c",
+      "manifestUrl": "https://github.com/BukSeong/dsh-weather/blob/2ce06125c2fc46f0462193abb715ae8c8df4ccde/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/BukSeong/dsh-weather",
+    "commit": "2ce06125c2fc46f0462193abb715ae8c8df4ccde",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-13T06:05:11.702Z"
+}

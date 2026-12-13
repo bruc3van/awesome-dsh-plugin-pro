@@ -1,0 +1,71 @@
+{
+  "full_name": "AzcHui/dsh-buddy-spike",
+  "originalPosition": 8,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 8,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-13T06:04:47.189Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "30d1d774261b9bff6bd41251ab2c3ace35c1da4d920fdd854993e260e10173b8",
+      "url": "https://github.com/AzcHui/dsh-buddy-spike/blob/361eff8cea9a00fb3c70cfe8a829e3efcfe56a98/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-buddy",
+      "version": "1.1.0",
+      "path": "dsh-buddy",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/AzcHui/dsh-buddy-spike",
+        "commit": "361eff8cea9a00fb3c70cfe8a829e3efcfe56a98",
+        "path": "dsh-buddy"
+      },
+      "manifestSha256": "319931ba7bdbe33832fbc24716ef28176cd98904221504c77a796913c4a91065",
+      "manifestUrl": "https://github.com/AzcHui/dsh-buddy-spike/blob/361eff8cea9a00fb3c70cfe8a829e3efcfe56a98/dsh-buddy/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.1.4",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-buddy",
+        "versions": [
+          {
+            "version": "1.1.0",
+            "publishTimestamp": 1791859254,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/AzcHui/dsh-buddy-spike",
+              "commit": "361eff8cea9a00fb3c70cfe8a829e3efcfe56a98",
+              "path": "dsh-buddy"
+            },
+            "engines": {
+              "dsh": ">=0.1.4"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/AzcHui/dsh-buddy-spike",
+    "commit": "361eff8cea9a00fb3c70cfe8a829e3efcfe56a98",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-13T06:04:49.646Z"
+}

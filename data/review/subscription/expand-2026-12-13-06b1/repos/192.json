@@ -1,0 +1,50 @@
+{
+  "full_name": "ChrisZqaq/dsh-cpamc-pill",
+  "originalPosition": 192,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 192,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-13T06:05:40.733Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "f32e77dc7c15efb7e6f98b692b4f9450a168f029d5d43e919acdfc7803ec133a",
+      "url": "https://github.com/ChrisZqaq/dsh-cpamc-pill/blob/7a9ac01017215f179a48115f1e1b806d6d9dbdc8/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@local/dsh-cpamc-pill",
+      "version": "0.1.1",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/ChrisZqaq/dsh-cpamc-pill",
+        "commit": "7a9ac01017215f179a48115f1e1b806d6d9dbdc8"
+      },
+      "manifestSha256": "090918e580b84de5e3656eaa719f6c5ce192ea7974e936936d422cecb5376965",
+      "manifestUrl": "https://github.com/ChrisZqaq/dsh-cpamc-pill/blob/7a9ac01017215f179a48115f1e1b806d6d9dbdc8/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/ChrisZqaq/dsh-cpamc-pill",
+    "commit": "7a9ac01017215f179a48115f1e1b806d6d9dbdc8",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-13T06:05:42.292Z"
+}

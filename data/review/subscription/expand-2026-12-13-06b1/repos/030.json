@@ -1,0 +1,50 @@
+{
+  "full_name": "BeckChiang/aris-wiki-panel",
+  "originalPosition": 30,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 30,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-13T06:04:53.667Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "646b3280646947e88767bfe80771dbc82bc2c9366208a0e4d198405e05b7b1d2",
+      "url": "https://github.com/BeckChiang/aris-wiki-panel/blob/cd4dce279008eef4b44f61408a34705fbb8c9b96/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@local/aris-wiki",
+      "version": "0.2.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/BeckChiang/aris-wiki-panel",
+        "commit": "cd4dce279008eef4b44f61408a34705fbb8c9b96"
+      },
+      "manifestSha256": "0ea260e9e90eb874438feb3854a8b32b5bf5d322e0877bc3f33975c75502d4c7",
+      "manifestUrl": "https://github.com/BeckChiang/aris-wiki-panel/blob/cd4dce279008eef4b44f61408a34705fbb8c9b96/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/BeckChiang/aris-wiki-panel",
+    "commit": "cd4dce279008eef4b44f61408a34705fbb8c9b96",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-13T06:04:55.166Z"
+}

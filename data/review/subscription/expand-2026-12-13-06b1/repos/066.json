@@ -1,0 +1,69 @@
+{
+  "full_name": "Boris-boomer/dsh-icon-grid",
+  "originalPosition": 66,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 66,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-13T06:05:05.010Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "5d5fde453e45dc81b4e9402337a5d504915f8af4bbb394f3b5a96d75248c5933",
+      "url": "https://github.com/Boris-boomer/dsh-icon-grid/blob/4496b1ca9d9aca107f1f13ff1d466ba30042dc0a/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-icon-grid",
+      "version": "0.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Boris-boomer/dsh-icon-grid",
+        "commit": "4496b1ca9d9aca107f1f13ff1d466ba30042dc0a"
+      },
+      "manifestSha256": "294af1dd9d9f28e1d5c53bcb9a845a9dbe8555d1fc2548157627f45c704023f4",
+      "manifestUrl": "https://github.com/Boris-boomer/dsh-icon-grid/blob/4496b1ca9d9aca107f1f13ff1d466ba30042dc0a/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.0-rc.1",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-icon-grid",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1794260899,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Boris-boomer/dsh-icon-grid",
+              "commit": "4496b1ca9d9aca107f1f13ff1d466ba30042dc0a"
+            },
+            "engines": {
+              "dsh": ">=0.2.0-rc.1"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Boris-boomer/dsh-icon-grid",
+    "commit": "4496b1ca9d9aca107f1f13ff1d466ba30042dc0a",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-13T06:05:06.476Z"
+}

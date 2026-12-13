@@ -1,0 +1,50 @@
+{
+  "full_name": "Buir5/_turn-sound",
+  "originalPosition": 83,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 83,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-13T06:05:09.547Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "6c9bfb045e96a7b4933e5e673c62bdc837ed3f7c12ec3d32e1f27fde0625ceb3",
+      "url": "https://github.com/Buir5/_turn-sound/blob/7a7733f1cc8bdccac81aa7bfe70fcfd9cde99467/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "_turn-sound",
+      "version": "0.3.1",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Buir5/_turn-sound",
+        "commit": "7a7733f1cc8bdccac81aa7bfe70fcfd9cde99467"
+      },
+      "manifestSha256": "cb8faf9979e36edab4df71be8c96589f98e82f1a54e28094bea18fec21f41f5c",
+      "manifestUrl": "https://github.com/Buir5/_turn-sound/blob/7a7733f1cc8bdccac81aa7bfe70fcfd9cde99467/package.json",
+      "status": "invalid_manifest",
+      "reason": "$.plugins[0].name must be a valid npm package name"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Buir5/_turn-sound",
+    "commit": "7a7733f1cc8bdccac81aa7bfe70fcfd9cde99467",
+    "releaseTags": 2,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-13T06:05:11.114Z"
+}

@@ -1,0 +1,74 @@
+{
+  "full_name": "CanGeng/yolo-mode",
+  "originalPosition": 129,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 129,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-13T06:05:22.915Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "873ad1ced7b374a67b6b00bc20c58bfc3906b2e2ee51bfa40bb1ad9a6f2c664a",
+      "url": "https://github.com/CanGeng/yolo-mode/blob/441aa151df2ab846cb78cf5657d5b2119a52ecf3/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.zh.md",
+      "sha256": "b5eb32b761d9749845e47912ebc5d5b3c9528cf56972fda0a474842604760e91",
+      "url": "https://github.com/CanGeng/yolo-mode/blob/441aa151df2ab846cb78cf5657d5b2119a52ecf3/README.zh.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "yolo-mode",
+      "version": "1.0.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/CanGeng/yolo-mode",
+        "commit": "441aa151df2ab846cb78cf5657d5b2119a52ecf3"
+      },
+      "manifestSha256": "3217b8b660f36189b22ee50757626686c81ad3592e9c7e74d5410c3335a153c6",
+      "manifestUrl": "https://github.com/CanGeng/yolo-mode/blob/441aa151df2ab846cb78cf5657d5b2119a52ecf3/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "yolo-mode",
+        "versions": [
+          {
+            "version": "1.0.0",
+            "publishTimestamp": 1789653979,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/CanGeng/yolo-mode",
+              "commit": "441aa151df2ab846cb78cf5657d5b2119a52ecf3"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/CanGeng/yolo-mode",
+    "commit": "441aa151df2ab846cb78cf5657d5b2119a52ecf3",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-13T06:05:24.851Z"
+}

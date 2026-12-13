@@ -1,0 +1,66 @@
+{
+  "full_name": "ChendarCe/dsh-perf-hud",
+  "originalPosition": 163,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 163,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-13T06:05:32.877Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "a5eeafc8b06e88d16f63aec5a4e754c25f10404b0d34ce7a4309bd5fbf008b7c",
+      "url": "https://github.com/ChendarCe/dsh-perf-hud/blob/3c1383774ca4001ca8230fcbc60394ad60d17ad7/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-perf-hud",
+      "version": "1.0.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/ChendarCe/dsh-perf-hud",
+        "commit": "3c1383774ca4001ca8230fcbc60394ad60d17ad7"
+      },
+      "manifestSha256": "f06764727865e561d325b06303605e4815da3f62dab814c55f5d0440d601ee8a",
+      "manifestUrl": "https://github.com/ChendarCe/dsh-perf-hud/blob/3c1383774ca4001ca8230fcbc60394ad60d17ad7/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-perf-hud",
+        "versions": [
+          {
+            "version": "1.0.0",
+            "publishTimestamp": 1792384683,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/ChendarCe/dsh-perf-hud",
+              "commit": "3c1383774ca4001ca8230fcbc60394ad60d17ad7"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/ChendarCe/dsh-perf-hud",
+    "commit": "3c1383774ca4001ca8230fcbc60394ad60d17ad7",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-13T06:05:34.336Z"
+}

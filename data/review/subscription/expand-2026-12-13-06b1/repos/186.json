@@ -1,0 +1,77 @@
+{
+  "full_name": "ChongYuGit/dsh-rider-mcp",
+  "originalPosition": 186,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 186,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-13T06:05:38.995Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "3aab89599b36bbcd5c3a8fd79d2dfbd0225553b0cf3860d1e687da5f1ec2c451",
+      "url": "https://github.com/ChongYuGit/dsh-rider-mcp/blob/5896e64654652c4676ba8168d70b53d3081bb01e/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.zh-CN.md",
+      "sha256": "a6828054d1d738e448986407bec9aaa2846a99d6e34da0b1e740e882baacfc03",
+      "url": "https://github.com/ChongYuGit/dsh-rider-mcp/blob/5896e64654652c4676ba8168d70b53d3081bb01e/README.zh-CN.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-rider-mcp",
+      "version": "0.2.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/ChongYuGit/dsh-rider-mcp",
+        "commit": "5896e64654652c4676ba8168d70b53d3081bb01e"
+      },
+      "manifestSha256": "814ef02c9e69b2c1137388e0240f9aec8c890677d3350ee5515efde8a16bf6c3",
+      "manifestUrl": "https://github.com/ChongYuGit/dsh-rider-mcp/blob/5896e64654652c4676ba8168d70b53d3081bb01e/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.2-rc.1",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-rider-mcp",
+        "versions": [
+          {
+            "version": "0.2.0",
+            "publishTimestamp": 1795875805,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/ChongYuGit/dsh-rider-mcp",
+              "commit": "5896e64654652c4676ba8168d70b53d3081bb01e"
+            },
+            "engines": {
+              "dsh": ">=0.2.2-rc.1"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/ChongYuGit/dsh-rider-mcp",
+    "commit": "5896e64654652c4676ba8168d70b53d3081bb01e",
+    "releaseTags": 2,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-13T06:05:40.733Z"
+}

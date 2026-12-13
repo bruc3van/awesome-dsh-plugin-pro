@@ -1,0 +1,58 @@
+{
+  "full_name": "Canvai1337/dsh-enhance-prompt",
+  "originalPosition": 132,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 132,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-13T06:05:23.665Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "51f18a01c3a5c61158f03af44b496d75f825880d3a9c045079a57f9204c480c6",
+      "url": "https://github.com/Canvai1337/dsh-enhance-prompt/blob/2e0cec74ca245299e919a2f5d030aca4e1c737a5/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.en.md",
+      "sha256": "12272d36f8359ba7ec4cddb50a626b98224cdccf835f9c900b68c8c06f32a3f8",
+      "url": "https://github.com/Canvai1337/dsh-enhance-prompt/blob/2e0cec74ca245299e919a2f5d030aca4e1c737a5/README.en.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-enhance-prompt",
+      "version": "1.2.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Canvai1337/dsh-enhance-prompt",
+        "commit": "2e0cec74ca245299e919a2f5d030aca4e1c737a5"
+      },
+      "manifestSha256": "7874389e7ee29551148759816736d1fc7e821b980ceb7276b05e0906434f2dcd",
+      "manifestUrl": "https://github.com/Canvai1337/dsh-enhance-prompt/blob/2e0cec74ca245299e919a2f5d030aca4e1c737a5/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Canvai1337/dsh-enhance-prompt",
+    "commit": "2e0cec74ca245299e919a2f5d030aca4e1c737a5",
+    "releaseTags": 2,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-13T06:05:25.543Z"
+}

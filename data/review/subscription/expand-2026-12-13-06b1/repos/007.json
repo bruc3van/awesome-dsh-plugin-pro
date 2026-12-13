@@ -1,0 +1,51 @@
+{
+  "full_name": "Auron0901/CET_assistant",
+  "originalPosition": 7,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 7,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-13T06:04:46.906Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "d461b79184151ade9cb5b9adabc1a24a0283b89245ae4049778172144cc0e367",
+      "url": "https://github.com/Auron0901/CET_assistant/blob/755a20e04270c8240e749060e02cf868bf450a8d/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-plugin-cet-assistant",
+      "version": "1.0.0",
+      "path": "dsh-plugin-cet-assistant",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Auron0901/CET_assistant",
+        "commit": "755a20e04270c8240e749060e02cf868bf450a8d",
+        "path": "dsh-plugin-cet-assistant"
+      },
+      "manifestSha256": "10f26c6d84228c0a661686a93fc891093b57323287943df7c59a64683db62987",
+      "manifestUrl": "https://github.com/Auron0901/CET_assistant/blob/755a20e04270c8240e749060e02cf868bf450a8d/dsh-plugin-cet-assistant/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Auron0901/CET_assistant",
+    "commit": "755a20e04270c8240e749060e02cf868bf450a8d",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-13T06:04:48.505Z"
+}

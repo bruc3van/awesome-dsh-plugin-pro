@@ -1,0 +1,66 @@
+{
+  "full_name": "CHIP-PHILO-GH/dsh-turn-cost",
+  "originalPosition": 103,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 103,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-13T06:05:15.995Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "e89ec31b2833722ecedb4ab70a9c106381b74d6f207d1cf70f4ddd2aa3c8e050",
+      "url": "https://github.com/CHIP-PHILO-GH/dsh-turn-cost/blob/a70ccbb2e251d649f5f482d72808e6c90c7271bd/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-turn-cost",
+      "version": "1.0.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/CHIP-PHILO-GH/dsh-turn-cost",
+        "commit": "a70ccbb2e251d649f5f482d72808e6c90c7271bd"
+      },
+      "manifestSha256": "af20fe9435e0070f0978c7c4e6920cb8c72c87787dc0b4343c23deb8ba0456aa",
+      "manifestUrl": "https://github.com/CHIP-PHILO-GH/dsh-turn-cost/blob/a70ccbb2e251d649f5f482d72808e6c90c7271bd/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-turn-cost",
+        "versions": [
+          {
+            "version": "1.0.0",
+            "publishTimestamp": 1789314931,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/CHIP-PHILO-GH/dsh-turn-cost",
+              "commit": "a70ccbb2e251d649f5f482d72808e6c90c7271bd"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/CHIP-PHILO-GH/dsh-turn-cost",
+    "commit": "a70ccbb2e251d649f5f482d72808e6c90c7271bd",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-13T06:05:17.575Z"
+}

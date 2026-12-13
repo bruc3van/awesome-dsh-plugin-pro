@@ -1,0 +1,66 @@
+{
+  "full_name": "Chengyunlai/dsh-ai-quick-links",
+  "originalPosition": 166,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 166,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-13T06:05:33.593Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "5db9b16af17f0f490793c9fc7e51d1d142c1be4aec22f7f89187374d38b2f36e",
+      "url": "https://github.com/Chengyunlai/dsh-ai-quick-links/blob/2dcf241cf51dd44f2955c88cc961afe2d92a1f7f/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@yunlai/dsh-ai-quick-links",
+      "version": "0.1.2",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Chengyunlai/dsh-ai-quick-links",
+        "commit": "2dcf241cf51dd44f2955c88cc961afe2d92a1f7f"
+      },
+      "manifestSha256": "e34fd76b8356ad2a70f718e6d9e7ad09c31aff42692e1f0e8dea15aab16cf0f0",
+      "manifestUrl": "https://github.com/Chengyunlai/dsh-ai-quick-links/blob/2dcf241cf51dd44f2955c88cc961afe2d92a1f7f/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "@yunlai/dsh-ai-quick-links",
+        "versions": [
+          {
+            "version": "0.1.2",
+            "publishTimestamp": 1794472913,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Chengyunlai/dsh-ai-quick-links",
+              "commit": "2dcf241cf51dd44f2955c88cc961afe2d92a1f7f"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Chengyunlai/dsh-ai-quick-links",
+    "commit": "2dcf241cf51dd44f2955c88cc961afe2d92a1f7f",
+    "releaseTags": 2,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-13T06:05:35.071Z"
+}

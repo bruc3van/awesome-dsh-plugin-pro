@@ -1,0 +1,74 @@
+{
+  "full_name": "BiliBiliACEGE/dsh-onebox",
+  "originalPosition": 52,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 52,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-13T06:05:00.642Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "1618c6f8cde850456308fe037d61099863285cecc996d4b286a02c23a39ef9a5",
+      "url": "https://github.com/BiliBiliACEGE/dsh-onebox/blob/066e9e5dbb56f90eaf03a7e5528a51cfd5ca71f3/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.zh.md",
+      "sha256": "f830e1892ffb49adc4709d4f9e55ab671b8e0863bb0c9e37bdc4e6a3b8edf8c2",
+      "url": "https://github.com/BiliBiliACEGE/dsh-onebox/blob/066e9e5dbb56f90eaf03a7e5528a51cfd5ca71f3/README.zh.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-onebox",
+      "version": "1.0.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/BiliBiliACEGE/dsh-onebox",
+        "commit": "066e9e5dbb56f90eaf03a7e5528a51cfd5ca71f3"
+      },
+      "manifestSha256": "8e79e3c50ad19d30f64185177ec5cd5329e75f69251352182a60725ac3e211f8",
+      "manifestUrl": "https://github.com/BiliBiliACEGE/dsh-onebox/blob/066e9e5dbb56f90eaf03a7e5528a51cfd5ca71f3/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-onebox",
+        "versions": [
+          {
+            "version": "1.0.0",
+            "publishTimestamp": 1797136078,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/BiliBiliACEGE/dsh-onebox",
+              "commit": "066e9e5dbb56f90eaf03a7e5528a51cfd5ca71f3"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/BiliBiliACEGE/dsh-onebox",
+    "commit": "066e9e5dbb56f90eaf03a7e5528a51cfd5ca71f3",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-13T06:05:02.459Z"
+}

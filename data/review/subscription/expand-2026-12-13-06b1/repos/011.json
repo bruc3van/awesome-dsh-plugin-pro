@@ -1,0 +1,78 @@
+{
+  "full_name": "BLDT-36/dsh-local-llm",
+  "originalPosition": 11,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 11,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-13T06:04:48.807Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "f6e3b9cd5da4f4d473f621db9d96088b59fea5fa3269d4adc916a95bd34a32be",
+      "url": "https://github.com/BLDT-36/dsh-local-llm/blob/ab64a74070c2fb4418766eafdd17e26b46c1ae80/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "https://github.com/BLDT-36/dsh-local-llm",
+          "command": "dsh plugin --profile desktop add github:BLDT-36/dsh-local-llm",
+          "profile": "desktop"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-local-llm",
+      "version": "0.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/BLDT-36/dsh-local-llm",
+        "commit": "ab64a74070c2fb4418766eafdd17e26b46c1ae80"
+      },
+      "manifestSha256": "9ec12ee8f154d900a6791c9099bcc89bcae1156a38fff332b880fa2d06838971",
+      "manifestUrl": "https://github.com/BLDT-36/dsh-local-llm/blob/ab64a74070c2fb4418766eafdd17e26b46c1ae80/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-local-llm",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1796636391,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/BLDT-36/dsh-local-llm",
+              "commit": "ab64a74070c2fb4418766eafdd17e26b46c1ae80"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "https://github.com/BLDT-36/dsh-local-llm",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/BLDT-36/dsh-local-llm",
+    "commit": "ab64a74070c2fb4418766eafdd17e26b46c1ae80",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-13T06:04:50.297Z"
+}

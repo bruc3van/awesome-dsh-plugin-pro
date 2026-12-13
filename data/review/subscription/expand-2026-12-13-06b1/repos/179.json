@@ -1,0 +1,66 @@
+{
+  "full_name": "ChenneyZhuang/template-instantiator",
+  "originalPosition": 179,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 179,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-13T06:05:36.956Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "58d63bc481ca98f9a35c9670ebd37c09c6c595fc42ca4a8340b4623c465f87aa",
+      "url": "https://github.com/ChenneyZhuang/template-instantiator/blob/fba5ef3d49ef0a7c98a4bc259c237bbf04d1365b/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "template-instantiator",
+      "version": "0.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/ChenneyZhuang/template-instantiator",
+        "commit": "fba5ef3d49ef0a7c98a4bc259c237bbf04d1365b"
+      },
+      "manifestSha256": "71e35b391e4aef14c8caf039d23caac1e9cb7b5e8e1b2a4bf30feced53c80cd7",
+      "manifestUrl": "https://github.com/ChenneyZhuang/template-instantiator/blob/fba5ef3d49ef0a7c98a4bc259c237bbf04d1365b/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "template-instantiator",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1790145264,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/ChenneyZhuang/template-instantiator",
+              "commit": "fba5ef3d49ef0a7c98a4bc259c237bbf04d1365b"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/ChenneyZhuang/template-instantiator",
+    "commit": "fba5ef3d49ef0a7c98a4bc259c237bbf04d1365b",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-13T06:05:38.409Z"
+}

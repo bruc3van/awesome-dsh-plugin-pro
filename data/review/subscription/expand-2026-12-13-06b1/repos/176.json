@@ -1,0 +1,66 @@
+{
+  "full_name": "ChenneyZhuang/onboarding-pack",
+  "originalPosition": 176,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 176,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-13T06:05:36.781Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "d9df49b0739a388e3cee9d38ffcb1705437a5a897918a1e87f523331b5ae5584",
+      "url": "https://github.com/ChenneyZhuang/onboarding-pack/blob/faf6ba92fea0e02d23c4a940d9165aa363bbb576/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "onboarding-pack",
+      "version": "0.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/ChenneyZhuang/onboarding-pack",
+        "commit": "faf6ba92fea0e02d23c4a940d9165aa363bbb576"
+      },
+      "manifestSha256": "afccbc4097e52b3462767a0daf33e04f2eacd4c232c8803163fa45df7f73ad53",
+      "manifestUrl": "https://github.com/ChenneyZhuang/onboarding-pack/blob/faf6ba92fea0e02d23c4a940d9165aa363bbb576/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "onboarding-pack",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1790145264,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/ChenneyZhuang/onboarding-pack",
+              "commit": "faf6ba92fea0e02d23c4a940d9165aa363bbb576"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/ChenneyZhuang/onboarding-pack",
+    "commit": "faf6ba92fea0e02d23c4a940d9165aa363bbb576",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-13T06:05:38.303Z"
+}

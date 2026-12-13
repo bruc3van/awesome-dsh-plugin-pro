@@ -1,0 +1,50 @@
+{
+  "full_name": "CQQOOQ123/jiheng",
+  "originalPosition": 112,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 112,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-13T06:05:18.229Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "dea594fc8e453156fee21658b455c8a812e1c50451bd7fecc23e0481631278b0",
+      "url": "https://github.com/CQQOOQ123/jiheng/blob/9aefbb07e4e5faab5b8319768bb48cfafd761507/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@local/jiheng",
+      "version": "0.3.9",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/CQQOOQ123/jiheng",
+        "commit": "9aefbb07e4e5faab5b8319768bb48cfafd761507"
+      },
+      "manifestSha256": "3e9197fed890b3940be4d788ed0072d17b0f00b54bff280960ca5b63a4b3f443",
+      "manifestUrl": "https://github.com/CQQOOQ123/jiheng/blob/9aefbb07e4e5faab5b8319768bb48cfafd761507/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/CQQOOQ123/jiheng",
+    "commit": "9aefbb07e4e5faab5b8319768bb48cfafd761507",
+    "releaseTags": 10,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-13T06:05:19.749Z"
+}

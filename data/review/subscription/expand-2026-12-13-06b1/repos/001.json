@@ -1,0 +1,188 @@
+{
+  "full_name": "agentearth-ai/agentearth-integrations",
+  "originalPosition": 1,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 1,
+  "batch": 1,
+  "stargazers_count": 2,
+  "startedAt": "2026-12-13T06:04:43.529Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "2129158ab368411bc1e799276a08759cc9cefacf99562c3f8de20bb4ba021054",
+      "url": "https://github.com/agentearth-ai/agentearth-integrations/blob/5427a6cb5266e59f70dd66d45ce5f18bdd379497/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "hermes/README.md",
+      "sha256": "7ea4dfdba4f683b0462757675fbeab1153d5cc18d5dccf39fc97a905a0c772e1",
+      "url": "https://github.com/agentearth-ai/agentearth-integrations/blob/5427a6cb5266e59f70dd66d45ce5f18bdd379497/hermes/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "cursor/README.md",
+      "sha256": "39ec884a120b573d18a450b731ab14a65ee5f747c928ac6f982fde2d6a321cff",
+      "url": "https://github.com/agentearth-ai/agentearth-integrations/blob/5427a6cb5266e59f70dd66d45ce5f18bdd379497/cursor/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "grok-bot/README.md",
+      "sha256": "599c8b82cdbd80a97eaddd320bc9033dae6a6f7980a19f1bd9e945484d900682",
+      "url": "https://github.com/agentearth-ai/agentearth-integrations/blob/5427a6cb5266e59f70dd66d45ce5f18bdd379497/grok-bot/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "dsh/agentearth/README.md",
+      "sha256": "5ae1dabc3df03bfc7889aa576e5430b50a35ea3ee368d949f12f28f0d5bc2dcd",
+      "url": "https://github.com/agentearth-ai/agentearth-integrations/blob/5427a6cb5266e59f70dd66d45ce5f18bdd379497/dsh/agentearth/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "@agentearth.ai/dsh-plugin",
+          "command": "dsh plugin --profile web add @agentearth.ai/dsh-plugin",
+          "profile": "web"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@agentearth.ai/dsh-plugin",
+      "version": "1.0.0",
+      "path": "dsh/agentearth",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/agentearth-ai/agentearth-integrations",
+        "commit": "5427a6cb5266e59f70dd66d45ce5f18bdd379497",
+        "path": "dsh/agentearth"
+      },
+      "manifestSha256": "6d038a99e9c64ca2630b49dade246242acf5d84ff6d98f010ad01dbc1ad384cb",
+      "manifestUrl": "https://github.com/agentearth-ai/agentearth-integrations/blob/5427a6cb5266e59f70dd66d45ce5f18bdd379497/dsh/agentearth/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.1",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "@agentearth.ai/dsh-plugin",
+        "versions": [
+          {
+            "version": "1.0.0",
+            "publishTimestamp": 1796992549,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/agentearth-ai/agentearth-integrations",
+              "commit": "5427a6cb5266e59f70dd66d45ce5f18bdd379497",
+              "path": "dsh/agentearth"
+            },
+            "engines": {
+              "dsh": ">=0.2.1"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "target": "@agentearth.ai/dsh-plugin",
+      "origin": "npm",
+      "name": "@agentearth.ai/dsh-plugin",
+      "status": "eligible_metadata",
+      "plugin": {
+        "name": "@agentearth.ai/dsh-plugin",
+        "title": {
+          "en": "AgentEarth·The all-in-one toolkit",
+          "zh": "AE互联·全网工具，一站搞定"
+        },
+        "description": {
+          "en": "The all-in-one toolkit with 2,800+ tools: AI image and video generation, e-commerce analytics, social media insights, and stock & financial data, all unlocked with one sign-up.",
+          "zh": "2800+ 工具一站调用：AI 生图生视频、电商选品分析、社媒内容与舆情、股票金融数据，注册一次全打通。"
+        },
+        "author": "AgentEarth",
+        "homepage": "https://github.com/agentearth-ai/agentearth-integrations/tree/main/dsh/agentearth#readme",
+        "repository": {
+          "url": "https://github.com/agentearth-ai/agentearth-integrations",
+          "directory": "dsh/agentearth"
+        },
+        "metadata": {
+          "keywords": [
+            "ecommerce",
+            "product-research",
+            "ai-image",
+            "ai-video",
+            "social-media",
+            "finance",
+            "stock-data",
+            "web-search",
+            "academic-papers",
+            "audio-generation"
+          ]
+        },
+        "icon": "data:image/webp;base64,UklGRl4DAABXRUJQVlA4IFIDAADwEwCdASpIAEgAPpU+mkoloyIhqPkriLASiWkAE83fZuj38LH234Dyg72dfneiuL/zviA0muMvzxP87+3eb75w/8H96+AT9Yf+D6y3rr9HI56Xxyer0NU0wSjDvZ68M2XK4ejXRbcD5nlxMwQjDtwUfXtKnlOGLQSpLBb4Y/uwoFkhmkisy2SC+/XMG+5ilD7zZEH6IJQoT4tc9+5o/4v2ZuVwN6at6AAA/vuUHPXI213U/OWXGaI+D5Vl+TKAwpO56RCKrWkH5M9c/4L9Zsy6xdyoEAuISNXb/zxefbiwWY0EXnASKVHNxawbLiN3Ff4n5KrE2LezzHE3lw9IRWw1Nh6q41HKLT0RAD89EDbviurlQyv9pA62RFvaSvjioE9M/1T39vtZT4HmnF/oABkE1T4AQuDH5Jsy5/UdFBjz3uQgeyo7oS6FQAC3nfs+qyrE+CTGaZDPHykHOw068/55/2qMxC+TXEf0zkQtNX22upD7sBb0hSuWSRfiD5bnV8S8nr4w+IXxgOys0ot5fB5Su74vlQvs/twGX41R2O5WTrx2SLkUKahx3/Z/1r7sVSKhkPxCUW3EcdtVqrweBPBIFchdAt8vVg9f9ZNzkfoJG2Ydv4CB2cTpYwfsIjIiiDxQfezEOcmvdI8cAihIb1tGZBkI/l+r6KLOCrV6AzDXuBAbfmfnfLFcFlgsLfHTNazI6VlBjGuNDaKendJr+dMdprtBP2u8y1RncEv68o7qI8mtSub9U4H5R/ElBaNP7YW2WbwS2fZTIhCrqw7vHOYCIhZOK5bDwGcX9oSWGaIP0sZDlTGIWCqh7UcN1q+hKdgnnjrPcheoLpTDt1gPWneGM/UMiWNc+kIHo2oRQ234si9Z89RPNvxD0170ju6bAGPp9f9oUH7jCEVppce/vOa/QFP/AlJezjLSGg/FPp8IspipJImzH0C2MhJi4JUVxYLH8Pl0DkoEsJGr7pwsdsAfQJbv9rjLISGunuySinhBzXrdtu6ypQTy5dtztkVrsoRA2xLv0k1dEW7F1I2+S32iTPbFyusLu+CrB36wpnsAGLhzDAeY8G5Y+9scV6spP5DmM+u3bZuRTSWb7mMYoVkQS+GCxmrWYJ4j++4I0AAAAAAA",
+        "versions": [
+          {
+            "version": "1.0.0",
+            "publishTimestamp": 1796993870,
+            "source": {
+              "type": "npm"
+            },
+            "engines": {
+              "dsh": ">=0.2.1"
+            }
+          }
+        ]
+      },
+      "registrySha256": "634a21e58339a8f1dbb093ccebb405bce3c18478eed8ea4a7218b257f46fa544",
+      "evidence": [
+        {
+          "name": "@agentearth.ai/dsh-plugin",
+          "version": "1.0.0",
+          "tarball": "https://registry.npmjs.org/@agentearth.ai/dsh-plugin/-/dsh-plugin-1.0.0.tgz",
+          "integrity": "sha512-G2riSxcK78WDi2clVYc+xykw+SQg7Bm1Lz+sTzZdcGI6DnaxJPn0xD0YO7CXKGfwza54Z99wBAHkS4BbDhUCpg=="
+        }
+      ],
+      "diagnostics": [
+        {
+          "name": "@agentearth.ai/dsh-plugin",
+          "code": "icon_optimized",
+          "status": "info",
+          "reason": "内嵌 SVG 图标精简或转为不超过 72px 的 WebP",
+          "inputSha256": "2e29c22441798e0d46d129a78013eb17aef88657687b2c9eabe492da5d5995c2",
+          "outputSha256": "b9e20914cf7517954452de22dfac82a6c7117ea709a4b179556f2b0e652f5b43",
+          "inputBytes": 5440,
+          "outputBytes": 870
+        }
+      ],
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "@agentearth.ai/dsh-plugin",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/agentearth-ai/agentearth-integrations",
+    "commit": "5427a6cb5266e59f70dd66d45ce5f18bdd379497",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-13T06:04:48.841Z"
+}

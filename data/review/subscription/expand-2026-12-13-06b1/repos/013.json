@@ -1,0 +1,50 @@
+{
+  "full_name": "BR-PC/dsh-flash-anchor",
+  "originalPosition": 13,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 13,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-13T06:04:48.989Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "92f4640b4f2a86f04b7ff6e7471cf43c7b7754cefcd573243d43564ebaaa8d12",
+      "url": "https://github.com/BR-PC/dsh-flash-anchor/blob/d60ff6ee51eb58ea5672a791f002445dda2688a6/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "flash-anchor",
+      "version": "2.0.1",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/BR-PC/dsh-flash-anchor",
+        "commit": "d60ff6ee51eb58ea5672a791f002445dda2688a6"
+      },
+      "manifestSha256": "b9d313147c0947b1325b3268135680b2215f845529235a3f3164c878999be522",
+      "manifestUrl": "https://github.com/BR-PC/dsh-flash-anchor/blob/d60ff6ee51eb58ea5672a791f002445dda2688a6/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/BR-PC/dsh-flash-anchor",
+    "commit": "d60ff6ee51eb58ea5672a791f002445dda2688a6",
+    "releaseTags": 11,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-13T06:04:50.581Z"
+}

@@ -1,0 +1,66 @@
+{
+  "full_name": "CHENKEYI-MAKER/dsh-team-reporter",
+  "originalPosition": 99,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 99,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-13T06:05:14.672Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "8c957f4972abb30c972b24be4b4ed2e2727fa2f48ef58d65a54118c852948fab",
+      "url": "https://github.com/CHENKEYI-MAKER/dsh-team-reporter/blob/2e2f11f846025d0ab6be0d35e7dff1f86876a857/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-team-reporter",
+      "version": "0.2.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/CHENKEYI-MAKER/dsh-team-reporter",
+        "commit": "2e2f11f846025d0ab6be0d35e7dff1f86876a857"
+      },
+      "manifestSha256": "ef03bdadb852635eb2ba82e6f682a7d6da6a716e970f48a68164b1ac5ad5340f",
+      "manifestUrl": "https://github.com/CHENKEYI-MAKER/dsh-team-reporter/blob/2e2f11f846025d0ab6be0d35e7dff1f86876a857/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-team-reporter",
+        "versions": [
+          {
+            "version": "0.2.0",
+            "publishTimestamp": 1791526206,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/CHENKEYI-MAKER/dsh-team-reporter",
+              "commit": "2e2f11f846025d0ab6be0d35e7dff1f86876a857"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/CHENKEYI-MAKER/dsh-team-reporter",
+    "commit": "2e2f11f846025d0ab6be0d35e7dff1f86876a857",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-13T06:05:16.133Z"
+}

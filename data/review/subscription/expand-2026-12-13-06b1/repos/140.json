@@ -1,0 +1,66 @@
+{
+  "full_name": "CatOlin-Zhang/dsh-camera-bridge",
+  "originalPosition": 140,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 140,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-13T06:05:26.068Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "c20087770ac5c0819ec9bef72bd4ea5d5ae6d4b505f6c7732764a19dc0234320",
+      "url": "https://github.com/CatOlin-Zhang/dsh-camera-bridge/blob/42ed8794c43951c7c712bc22e9e284a9dfd1a307/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-camera-bridge",
+      "version": "0.9.0-beta.3",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/CatOlin-Zhang/dsh-camera-bridge",
+        "commit": "42ed8794c43951c7c712bc22e9e284a9dfd1a307"
+      },
+      "manifestSha256": "65b176ff9dfc577f8c49e52004774b969715e0ccf9b67ab49b3b272e11cc70da",
+      "manifestUrl": "https://github.com/CatOlin-Zhang/dsh-camera-bridge/blob/42ed8794c43951c7c712bc22e9e284a9dfd1a307/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-camera-bridge",
+        "versions": [
+          {
+            "version": "0.9.0-beta.3",
+            "publishTimestamp": 1794369461,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/CatOlin-Zhang/dsh-camera-bridge",
+              "commit": "42ed8794c43951c7c712bc22e9e284a9dfd1a307"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/CatOlin-Zhang/dsh-camera-bridge",
+    "commit": "42ed8794c43951c7c712bc22e9e284a9dfd1a307",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-13T06:05:27.493Z"
+}

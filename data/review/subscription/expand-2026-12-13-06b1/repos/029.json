@@ -1,0 +1,51 @@
+{
+  "full_name": "BeckChiang/aris-dsh",
+  "originalPosition": 29,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 29,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-13T06:04:53.387Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "67e647cc8cd6dffceb34c188c64091a5d46e34dc1f51866db59244cdc8ea675f",
+      "url": "https://github.com/BeckChiang/aris-dsh/blob/bfb43ec947dd0ac0a91dd22b675064762b93edac/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@local/dsh-aris",
+      "version": "0.1.0",
+      "path": "plugins/dsh-aris",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/BeckChiang/aris-dsh",
+        "commit": "bfb43ec947dd0ac0a91dd22b675064762b93edac",
+        "path": "plugins/dsh-aris"
+      },
+      "manifestSha256": "ffcd127d0de7cc2f91308e778073aa26193757040bfd6974e0e2478eec8776be",
+      "manifestUrl": "https://github.com/BeckChiang/aris-dsh/blob/bfb43ec947dd0ac0a91dd22b675064762b93edac/plugins/dsh-aris/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/BeckChiang/aris-dsh",
+    "commit": "bfb43ec947dd0ac0a91dd22b675064762b93edac",
+    "releaseTags": 2,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-13T06:04:55.347Z"
+}

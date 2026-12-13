@@ -1,0 +1,74 @@
+{
+  "full_name": "BioAIEvolu/aios-plugin-forma",
+  "originalPosition": 56,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 56,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-13T06:05:02.002Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "992166d1db6a4f581a0b8965f10a1177ed3fe81b6ba9ccd2666ab2baf422c534",
+      "url": "https://github.com/BioAIEvolu/aios-plugin-forma/blob/a86c2a6bba43a576027073df01c4291a66215b70/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.zh-CN.md",
+      "sha256": "42358ec78f82d13a5cb693c77ee53d29c6f8098b7c8d8c271e146331c13e6315",
+      "url": "https://github.com/BioAIEvolu/aios-plugin-forma/blob/a86c2a6bba43a576027073df01c4291a66215b70/README.zh-CN.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "aios-plugin-forma",
+      "version": "0.2.1",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/BioAIEvolu/aios-plugin-forma",
+        "commit": "a86c2a6bba43a576027073df01c4291a66215b70"
+      },
+      "manifestSha256": "11684f96a94874f90cf60517f785464f0f3eccdb5a29ed463ec160fd410947e4",
+      "manifestUrl": "https://github.com/BioAIEvolu/aios-plugin-forma/blob/a86c2a6bba43a576027073df01c4291a66215b70/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "aios-plugin-forma",
+        "versions": [
+          {
+            "version": "0.2.1",
+            "publishTimestamp": 1796460125,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/BioAIEvolu/aios-plugin-forma",
+              "commit": "a86c2a6bba43a576027073df01c4291a66215b70"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/BioAIEvolu/aios-plugin-forma",
+    "commit": "a86c2a6bba43a576027073df01c4291a66215b70",
+    "releaseTags": 3,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-13T06:05:03.951Z"
+}

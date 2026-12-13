@@ -1,0 +1,66 @@
+{
+  "full_name": "ChenneyZhuang/delivery-checklist",
+  "originalPosition": 172,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 172,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-13T06:05:35.250Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "c3d1d94c7daf097cd1ecf082d9f3e581055d4019c58522946997841b2323e787",
+      "url": "https://github.com/ChenneyZhuang/delivery-checklist/blob/9a521f0e01db7145c7487bf6a57011156a876d7f/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "delivery-checklist",
+      "version": "0.2.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/ChenneyZhuang/delivery-checklist",
+        "commit": "9a521f0e01db7145c7487bf6a57011156a876d7f"
+      },
+      "manifestSha256": "255158e33ddc70defebc7b562922636a9e8252bfec3b0e7516100a79d1a4ce07",
+      "manifestUrl": "https://github.com/ChenneyZhuang/delivery-checklist/blob/9a521f0e01db7145c7487bf6a57011156a876d7f/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "delivery-checklist",
+        "versions": [
+          {
+            "version": "0.2.0",
+            "publishTimestamp": 1790167084,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/ChenneyZhuang/delivery-checklist",
+              "commit": "9a521f0e01db7145c7487bf6a57011156a876d7f"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/ChenneyZhuang/delivery-checklist",
+    "commit": "9a521f0e01db7145c7487bf6a57011156a876d7f",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-13T06:05:36.794Z"
+}

@@ -1,0 +1,77 @@
+{
+  "full_name": "CaiBai-Fish/dsh-desktop-restart",
+  "originalPosition": 121,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 121,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-13T06:05:21.176Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "d891b19999bddf6690ca0988e81b7c4081a86ff44b1580850776d5a8733ee606",
+      "url": "https://github.com/CaiBai-Fish/dsh-desktop-restart/blob/6c0c6dadc42342d9063f71ba1eef2a1b313b6a88/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.zh.md",
+      "sha256": "a7a6f621e4ae25bc09dbbf985ea0dba60670e0ff9d9552068eaabc37b46e4f8a",
+      "url": "https://github.com/CaiBai-Fish/dsh-desktop-restart/blob/6c0c6dadc42342d9063f71ba1eef2a1b313b6a88/README.zh.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-desktop-restart",
+      "version": "0.2.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/CaiBai-Fish/dsh-desktop-restart",
+        "commit": "6c0c6dadc42342d9063f71ba1eef2a1b313b6a88"
+      },
+      "manifestSha256": "31e5bdbc799f6de21b74df32835b12766c841f598a2437fba22de50623711a22",
+      "manifestUrl": "https://github.com/CaiBai-Fish/dsh-desktop-restart/blob/6c0c6dadc42342d9063f71ba1eef2a1b313b6a88/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.1.5-rc.1",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-desktop-restart",
+        "versions": [
+          {
+            "version": "0.2.0",
+            "publishTimestamp": 1796894504,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/CaiBai-Fish/dsh-desktop-restart",
+              "commit": "6c0c6dadc42342d9063f71ba1eef2a1b313b6a88"
+            },
+            "engines": {
+              "dsh": ">=0.1.5-rc.1"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/CaiBai-Fish/dsh-desktop-restart",
+    "commit": "6c0c6dadc42342d9063f71ba1eef2a1b313b6a88",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-13T06:05:22.915Z"
+}

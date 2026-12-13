@@ -1,0 +1,66 @@
+{
+  "full_name": "Chen9183/dsh-chart",
+  "originalPosition": 159,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 159,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-13T06:05:31.974Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "d8a770d04e93850d627997b9c00408bf636e3358370565bc88a0be3d540103d3",
+      "url": "https://github.com/Chen9183/dsh-chart/blob/54fac10892d04b26e55eddcf8bc36647a9c3eea2/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-chart",
+      "version": "1.3.2",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Chen9183/dsh-chart",
+        "commit": "54fac10892d04b26e55eddcf8bc36647a9c3eea2"
+      },
+      "manifestSha256": "32e377ee396a27600224c386bf432315006a148a8107d4db7e8b9439409bfdea",
+      "manifestUrl": "https://github.com/Chen9183/dsh-chart/blob/54fac10892d04b26e55eddcf8bc36647a9c3eea2/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-chart",
+        "versions": [
+          {
+            "version": "1.3.2",
+            "publishTimestamp": 1794571284,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Chen9183/dsh-chart",
+              "commit": "54fac10892d04b26e55eddcf8bc36647a9c3eea2"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Chen9183/dsh-chart",
+    "commit": "54fac10892d04b26e55eddcf8bc36647a9c3eea2",
+    "releaseTags": 10,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-13T06:05:33.559Z"
+}

@@ -1,0 +1,66 @@
+{
+  "full_name": "BunnyLutts/dsh-literature-workbench",
+  "originalPosition": 85,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 85,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-13T06:05:10.696Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "79f8d3193c68eb3a196eb1b3407cae67d889d5636ec136d7f1b9b229082f11f1",
+      "url": "https://github.com/BunnyLutts/dsh-literature-workbench/blob/7a36e6489e45b51185e973b768cb47ba54a208d4/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@bunnylutts/dsh-literature-workbench",
+      "version": "1.9.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/BunnyLutts/dsh-literature-workbench",
+        "commit": "7a36e6489e45b51185e973b768cb47ba54a208d4"
+      },
+      "manifestSha256": "7114f6422ea1396059aa8db749b6681941274377e5eaf444e645d13ea176dd43",
+      "manifestUrl": "https://github.com/BunnyLutts/dsh-literature-workbench/blob/7a36e6489e45b51185e973b768cb47ba54a208d4/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "@bunnylutts/dsh-literature-workbench",
+        "versions": [
+          {
+            "version": "1.9.0",
+            "publishTimestamp": 1796708719,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/BunnyLutts/dsh-literature-workbench",
+              "commit": "7a36e6489e45b51185e973b768cb47ba54a208d4"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/BunnyLutts/dsh-literature-workbench",
+    "commit": "7a36e6489e45b51185e973b768cb47ba54a208d4",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-13T06:05:12.206Z"
+}

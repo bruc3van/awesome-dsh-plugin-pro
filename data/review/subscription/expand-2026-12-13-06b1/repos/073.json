@@ -1,0 +1,74 @@
+{
+  "full_name": "Branwen050/dsh-pencil",
+  "originalPosition": 73,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 73,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-13T06:05:06.750Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "dd284c9110b0c8eb43c9d0a1dc71655a64c8c6b7256009b71ab1e052a5660fad",
+      "url": "https://github.com/Branwen050/dsh-pencil/blob/b0a00fbcff4acd0518aca48769adae0c6434f1f6/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.en.md",
+      "sha256": "58d35803f2c27b225ceb0fcf9d82802406edfb196368c3c43498da416b513d9b",
+      "url": "https://github.com/Branwen050/dsh-pencil/blob/b0a00fbcff4acd0518aca48769adae0c6434f1f6/README.en.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-pencil",
+      "version": "0.1.3",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Branwen050/dsh-pencil",
+        "commit": "b0a00fbcff4acd0518aca48769adae0c6434f1f6"
+      },
+      "manifestSha256": "c4b871bd386364a2fdda896cb61f3818c63a160617f3381e7301bd1b3e6ee1a6",
+      "manifestUrl": "https://github.com/Branwen050/dsh-pencil/blob/b0a00fbcff4acd0518aca48769adae0c6434f1f6/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-pencil",
+        "versions": [
+          {
+            "version": "0.1.3",
+            "publishTimestamp": 1793023069,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Branwen050/dsh-pencil",
+              "commit": "b0a00fbcff4acd0518aca48769adae0c6434f1f6"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Branwen050/dsh-pencil",
+    "commit": "b0a00fbcff4acd0518aca48769adae0c6434f1f6",
+    "releaseTags": 3,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-13T06:05:08.640Z"
+}

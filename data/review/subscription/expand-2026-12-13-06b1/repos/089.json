@@ -1,0 +1,143 @@
+{
+  "full_name": "C163q/dsh-bili-upstream-proxy-patch",
+  "originalPosition": 89,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 89,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-13T06:05:11.307Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "ee0f24a8ddaf537882fa666eac66c14d6a7b49cf5682c029591d5b6491a6bac7",
+      "url": "https://github.com/C163q/dsh-bili-upstream-proxy-patch/blob/a9d2cefbe1109748013853c35dcb93d7208a2604/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "billion-context@0.1.219",
+          "command": "dsh plugin --profile web add billion-context@0.1.219",
+          "profile": "web"
+        }
+      ]
+    },
+    {
+      "path": "docs/README.md",
+      "sha256": "539cb3c9b8f66ff9383a1c709a4dfcfc5f3da7419fd2587f9e1d292548337376",
+      "url": "https://github.com/C163q/dsh-bili-upstream-proxy-patch/blob/a9d2cefbe1109748013853c35dcb93d7208a2604/docs/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-bili-upstream-proxy-patch",
+      "version": "0.1.2",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/C163q/dsh-bili-upstream-proxy-patch",
+        "commit": "a9d2cefbe1109748013853c35dcb93d7208a2604"
+      },
+      "manifestSha256": "b699b8f65e981e8a513ff65a71503b0fe294c64d01705ea363ffbbe783c0fed4",
+      "manifestUrl": "https://github.com/C163q/dsh-bili-upstream-proxy-patch/blob/a9d2cefbe1109748013853c35dcb93d7208a2604/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.3-alpha.2 <=0.2.3-alpha.4",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": false,
+      "plugin": {
+        "name": "dsh-bili-upstream-proxy-patch",
+        "versions": [
+          {
+            "version": "0.1.2",
+            "publishTimestamp": 1796909157,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/C163q/dsh-bili-upstream-proxy-patch",
+              "commit": "a9d2cefbe1109748013853c35dcb93d7208a2604"
+            },
+            "engines": {
+              "dsh": ">=0.2.3-alpha.2 <=0.2.3-alpha.4"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "target": "billion-context@0.1.219",
+      "origin": "npm",
+      "name": "billion-context",
+      "status": "eligible_metadata",
+      "plugin": {
+        "name": "billion-context",
+        "title": "billion-context",
+        "description": "A context-compression plugin — small context windows (a 100K context is enough), 5x fewer tokens, month-long single sessions (billions of tokens), and compression quality — for all agents: pi, OpenCode, Codex, Claude Code, and more. billion-context is all you need.",
+        "author": "ranxianglei",
+        "homepage": "https://github.com/ranxianglei/billion-context#readme",
+        "repository": {
+          "url": "https://github.com/ranxianglei/billion-context"
+        },
+        "metadata": {
+          "keywords": [
+            "context",
+            "compression",
+            "proxy",
+            "acp",
+            "ai",
+            "agent",
+            "claude-code",
+            "cursor",
+            "codex",
+            "aider",
+            "anthropic",
+            "openai",
+            "pi-package"
+          ]
+        },
+        "versions": [
+          {
+            "version": "0.1.219",
+            "publishTimestamp": 1796553305,
+            "source": {
+              "type": "npm"
+            }
+          }
+        ]
+      },
+      "registrySha256": "52a689594f79051a8a31e5c1efbac264a5294242e1ffda91202a6a8cef303268",
+      "evidence": [
+        {
+          "name": "billion-context",
+          "version": "0.1.219",
+          "tarball": "https://registry.npmjs.org/billion-context/-/billion-context-0.1.219.tgz",
+          "integrity": "sha512-Ax/9CVu3ktR2Iva+lmquFxu2XBHM1oQhAwRkG8c/au/fSRv13+VGo8vruOVnZB+Jzyk/EySP502XcE8PFm394Q=="
+        }
+      ],
+      "diagnostics": [],
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "billion-context@0.1.219",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/C163q/dsh-bili-upstream-proxy-patch",
+    "commit": "a9d2cefbe1109748013853c35dcb93d7208a2604",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-13T06:05:13.996Z"
+}

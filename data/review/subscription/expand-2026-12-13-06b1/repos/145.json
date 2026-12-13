@@ -1,0 +1,66 @@
+{
+  "full_name": "Cesare97/dsh-balance-chip-cesare",
+  "originalPosition": 145,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 145,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-13T06:05:27.493Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "d36dbdddec052e77e2636881d10fa32feb9e058e6087f59e2eaae7196d8e0cdd",
+      "url": "https://github.com/Cesare97/dsh-balance-chip-cesare/blob/66ad258e9c1bb9149af874c5ffbea1a80b56e42d/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-balance-chip-cesare",
+      "version": "0.7.2",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Cesare97/dsh-balance-chip-cesare",
+        "commit": "66ad258e9c1bb9149af874c5ffbea1a80b56e42d"
+      },
+      "manifestSha256": "9708824c2a04f9926d29d876922c589ff6dfab0c975211d178d18feeaed57851",
+      "manifestUrl": "https://github.com/Cesare97/dsh-balance-chip-cesare/blob/66ad258e9c1bb9149af874c5ffbea1a80b56e42d/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-balance-chip-cesare",
+        "versions": [
+          {
+            "version": "0.7.2",
+            "publishTimestamp": 1794023441,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Cesare97/dsh-balance-chip-cesare",
+              "commit": "66ad258e9c1bb9149af874c5ffbea1a80b56e42d"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Cesare97/dsh-balance-chip-cesare",
+    "commit": "66ad258e9c1bb9149af874c5ffbea1a80b56e42d",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-13T06:05:29.083Z"
+}

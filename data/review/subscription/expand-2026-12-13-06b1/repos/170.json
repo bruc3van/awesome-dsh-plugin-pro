@@ -1,0 +1,66 @@
+{
+  "full_name": "ChenneyZhuang/competitor-recon",
+  "originalPosition": 170,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 170,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-13T06:05:35.212Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "c2bfdb0fcd046163e245f69938a09380ae4f8841a4f06801ef8cbc48ecdbca7a",
+      "url": "https://github.com/ChenneyZhuang/competitor-recon/blob/09c7ddb9d68343a11fa31465fd5d94288a64ebf3/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "competitor-recon",
+      "version": "0.2.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/ChenneyZhuang/competitor-recon",
+        "commit": "09c7ddb9d68343a11fa31465fd5d94288a64ebf3"
+      },
+      "manifestSha256": "0def624954bf37ea451860dbc8bbd34ba610745ea458ac992eb3a23239ca95ae",
+      "manifestUrl": "https://github.com/ChenneyZhuang/competitor-recon/blob/09c7ddb9d68343a11fa31465fd5d94288a64ebf3/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "competitor-recon",
+        "versions": [
+          {
+            "version": "0.2.0",
+            "publishTimestamp": 1790145264,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/ChenneyZhuang/competitor-recon",
+              "commit": "09c7ddb9d68343a11fa31465fd5d94288a64ebf3"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/ChenneyZhuang/competitor-recon",
+    "commit": "09c7ddb9d68343a11fa31465fd5d94288a64ebf3",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-13T06:05:36.780Z"
+}

@@ -1,0 +1,83 @@
+{
+  "full_name": "ChenXu233/shixu",
+  "originalPosition": 162,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 162,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-13T06:05:32.281Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "5a3f192831361efb4e27b7c6bab6d32a527a6d3e1ddd6af419df520872f44755",
+      "url": "https://github.com/ChenXu233/shixu/blob/0f5f5e70a52f242933c625ce1fb6d0fa6c190e1d/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "docs/README.md",
+      "sha256": "532b90340638ed855cb4bcd1d520f46be333f22034f0da7d31d0fccbaadbc911",
+      "url": "https://github.com/ChenXu233/shixu/blob/0f5f5e70a52f242933c625ce1fb6d0fa6c190e1d/docs/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "docs/adr/README.md",
+      "sha256": "fa800b943b3c0cfc9d19675bd380262cac2c094d01ae3e40623a3057a92dcdb5",
+      "url": "https://github.com/ChenXu233/shixu/blob/0f5f5e70a52f242933c625ce1fb6d0fa6c190e1d/docs/adr/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-shixu-channel",
+      "version": "0.0.27",
+      "path": "packages/channel",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/ChenXu233/shixu",
+        "commit": "0f5f5e70a52f242933c625ce1fb6d0fa6c190e1d",
+        "path": "packages/channel"
+      },
+      "manifestSha256": "38c3c30ced729c5d6ff1c9958026a2ea7ea5c76eee4a91a8b55f6a762fb3d6cc",
+      "manifestUrl": "https://github.com/ChenXu233/shixu/blob/0f5f5e70a52f242933c625ce1fb6d0fa6c190e1d/packages/channel/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-shixu-driver-onebot11",
+      "version": "0.0.1",
+      "path": "packages/driver-onebot11",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/ChenXu233/shixu",
+        "commit": "0f5f5e70a52f242933c625ce1fb6d0fa6c190e1d",
+        "path": "packages/driver-onebot11"
+      },
+      "manifestSha256": "618b3ea2d82c8c9b36d0b00d7d70a6ceb6ca0e26c5019a081dd89cb45909addc",
+      "manifestUrl": "https://github.com/ChenXu233/shixu/blob/0f5f5e70a52f242933c625ce1fb6d0fa6c190e1d/packages/driver-onebot11/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/ChenXu233/shixu",
+    "commit": "0f5f5e70a52f242933c625ce1fb6d0fa6c190e1d",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-13T06:05:35.412Z"
+}

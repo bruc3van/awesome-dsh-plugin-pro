@@ -1,0 +1,68 @@
+{
+  "full_name": "CarlosWonMore/cairn",
+  "originalPosition": 135,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 135,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-13T06:05:24.637Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "8f23375ea05e1b7c871702da866152f5cd6c302b30dfccd8d3e364f6c1f00e43",
+      "url": "https://github.com/CarlosWonMore/cairn/blob/f63c391da89a49dd05c9b0b9d8fa0e31a47037a7/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@carloswon/cairn-dsh-memory",
+      "version": "0.5.1",
+      "path": "plugin/dsh",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/CarlosWonMore/cairn",
+        "commit": "f63c391da89a49dd05c9b0b9d8fa0e31a47037a7",
+        "path": "plugin/dsh"
+      },
+      "manifestSha256": "40409d79feda2303cbf98b623a79c661673e12b1baaf624be9fc57d0c44a8e09",
+      "manifestUrl": "https://github.com/CarlosWonMore/cairn/blob/f63c391da89a49dd05c9b0b9d8fa0e31a47037a7/plugin/dsh/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "@carloswon/cairn-dsh-memory",
+        "versions": [
+          {
+            "version": "0.5.1",
+            "publishTimestamp": 1795741338,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/CarlosWonMore/cairn",
+              "commit": "f63c391da89a49dd05c9b0b9d8fa0e31a47037a7",
+              "path": "plugin/dsh"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/CarlosWonMore/cairn",
+    "commit": "f63c391da89a49dd05c9b0b9d8fa0e31a47037a7",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-13T06:05:27.466Z"
+}

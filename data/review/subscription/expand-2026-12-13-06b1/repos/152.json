@@ -1,0 +1,187 @@
+{
+  "full_name": "Charlieeeo/dsh-next-reply",
+  "originalPosition": 152,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 152,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-13T06:05:29.926Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "ff138f61f404bb5e72740d5868fd754a90da6006dd20a74a9d85418258fa48a2",
+      "url": "https://github.com/Charlieeeo/dsh-next-reply/blob/d31e548095863919eeb584f53a3a76c9b1073587/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "https://github.com/Charlieeeo/dsh-next-reply",
+          "command": "dsh plugin --profile desktop add \"github:Charlieeeo/dsh-next-reply\"",
+          "profile": "desktop"
+        },
+        {
+          "install": "dsh-next-reply",
+          "command": "dsh plugin --profile desktop add dsh-next-reply",
+          "profile": "desktop"
+        }
+      ]
+    },
+    {
+      "path": "README.en.md",
+      "sha256": "74f575cd4d74aa728483a631007a21bf60907d0ad2c8534651149b6fe3acef64",
+      "url": "https://github.com/Charlieeeo/dsh-next-reply/blob/d31e548095863919eeb584f53a3a76c9b1073587/README.en.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "https://github.com/Charlieeeo/dsh-next-reply",
+          "command": "dsh plugin --profile desktop add \"github:Charlieeeo/dsh-next-reply\"",
+          "profile": "desktop"
+        },
+        {
+          "install": "dsh-next-reply",
+          "command": "dsh plugin --profile desktop add dsh-next-reply",
+          "profile": "desktop"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-next-reply",
+      "version": "0.9.1",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Charlieeeo/dsh-next-reply",
+        "commit": "d31e548095863919eeb584f53a3a76c9b1073587"
+      },
+      "manifestSha256": "68cd1f2208081546afdfeac1f58417be2eead60e28e25537b615eb0ee5596e23",
+      "manifestUrl": "https://github.com/Charlieeeo/dsh-next-reply/blob/d31e548095863919eeb584f53a3a76c9b1073587/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.2-rc.2",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-next-reply",
+        "versions": [
+          {
+            "version": "0.9.1",
+            "publishTimestamp": 1796267537,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Charlieeeo/dsh-next-reply",
+              "commit": "d31e548095863919eeb584f53a3a76c9b1073587"
+            },
+            "engines": {
+              "dsh": ">=0.2.2-rc.2"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "target": "dsh-next-reply",
+      "origin": "npm",
+      "name": "dsh-next-reply",
+      "status": "eligible_metadata",
+      "plugin": {
+        "name": "dsh-next-reply",
+        "title": "dsh-next-reply",
+        "description": "在每条回答下方显示最多 3 条竖排的下一步建议：建议由主回复自身给出、不额外调用模型；点文字填入输入框，点按钮直接发送。",
+        "author": "Charlieeeo",
+        "homepage": "https://www.npmjs.com/package/dsh-next-reply",
+        "repository": {
+          "url": "https://github.com/Charlieeeo/dsh-next-reply"
+        },
+        "metadata": {
+          "keywords": [
+            "dsh",
+            "dsh-plugin",
+            "deepseek-harness",
+            "web",
+            "ui",
+            "suggestions",
+            "next-reply",
+            "下一步建议"
+          ]
+        },
+        "icon": "data:image/webp;base64,UklGRt4DAABXRUJQVlA4WAoAAAAQAAAARwAARwAAQUxQSBkCAAARDsnathfSVNXd45m9bdve2zsfQs9Z2J61sTZPwLZto/pH4bryJcPV99WbpCPCgdtIilTpoeXDhidwkmLITSYsO1MTgQyGlwnVIHSciThutfImNMBeAhdmqCBY8qmmEv34SStvWZC7Qoj0XBrtip8GGmDrIY3C5LTIgx7X+Ao0IR6Pc3bxnFvchYVGLKqOJbY9cdNrTpiLvDhuum0xO+74DhXdEljHvCIe9Q8ruHQZkX4xfGls3Ewwu86ENWDhT+OnCfJwAkMQNkUMgxEaKGaW6ANlgs9JPrwn4N33GlUTfF8+ZrQ6+fD512pYsUm5Zd8+BPTrOOKqmnnsaDl0AAlDOk+OoHIxxrzuA/vTMKh6XmmoYC6ZuNtZJf1Eud0QotY3f6q4uDWi2+BBBGBAuy2KJzIuT2pPQrfNYEDR3h3cu0+Z/TsvE/zLRWLM/4r8IIHxPx4if6nfb/r0RLfffOczAhG9fjMfsfRlTXqq12/2azPjTYbp9ZvV1uWs/06tftP3HfWeYhDMJdDItxnS6jcHd51akyGdfhN9/PGM2FGv3xx4KCOu1us3dz+kC88jMSaull/dYbIxzZx8xJz8yJx8zZz80Zx81pz82ph836D6gyn1EIPqMybVi5hDabSrxuv5C2HrIY1CCZIUBEs+1VQiS/zT9JYFuSuECNJIkVutvKmjYy+BCzkTJ9xkwrIzlL8phpcJ1fiVJ2AAVlA4IJ4BAAAwDACdASpIAEgAPpVAm0mlo6IiLhRpuLASiWUAzlmwMGdO/egrQUAHufSp/17ObRctlwvWW/pRfbWN8RT5vFhfkspQl9PwNMCHX2sa+AVVy5GXpHaRjC+sZtSEglRI9jFSzrnFe7F+EZXAAP7+D38FOLhwKQRwfENN4tGpGTiJJGrmLlQQxtWhWK1C7LWmidxpvrHwyW4w/4OP3w+sjBMK61fzasJ4JoLYvN9W6LhH8et8STfDBRY2YG8GyAtu58CrqNg3g37ABF5f2AyfVKJSNmmhekBaTaGxaM2WnUKBK05RFzrEXBQtFMPFPGVLhXS+i8WN17kFZZjorB4sEwro+o0wiLw3Xl/Dk6YO5Umc1sq+veJ/DOufJh0NmbKfg5r2ul5F0cM/BrptW46uX7RMzmlfAnKohozr7ksWoKuIuWuc+EBnvQYMSPwaUaf6YW2/M+KT/7BtsZofAM3XY4nStfDkDvAxOHSnLoOmQmCQKWNLKf1PycilXJjXFVD3KbhapV6ksbpjkHGxW9JnY3/NPQptxhRc6+qZpIWIQAA=",
+        "versions": [
+          {
+            "version": "0.9.1",
+            "publishTimestamp": 1796265582,
+            "source": {
+              "type": "npm"
+            },
+            "engines": {
+              "dsh": ">=0.2.2-rc.2"
+            }
+          },
+          {
+            "version": "0.8.0",
+            "publishTimestamp": 1795665363,
+            "source": {
+              "type": "npm"
+            }
+          }
+        ]
+      },
+      "registrySha256": "30d41865636de585fbb3c2a58ebbe63fc56052a17f92b9ab571cc2fd2b9a2875",
+      "evidence": [
+        {
+          "name": "dsh-next-reply",
+          "version": "0.9.1",
+          "tarball": "https://registry.npmjs.org/dsh-next-reply/-/dsh-next-reply-0.9.1.tgz",
+          "integrity": "sha512-JR4Vm22ZLODpcq8oCqS+rKleZdEPFUW+1qyBAcZPfi0lzEF7N2KWrooq98BBdkFa3XyTYq8JDo8gyDBth9lthQ=="
+        },
+        {
+          "name": "dsh-next-reply",
+          "version": "0.8.0",
+          "tarball": "https://registry.npmjs.org/dsh-next-reply/-/dsh-next-reply-0.8.0.tgz",
+          "integrity": "sha512-4ql3bYXx2/3IchFU+QKzZ4FdYSVWuEPd3bNE09fsPk3HbCVeo3Lv787RQ0Nde/5GRgy1BJFR13BhOz26qYEgFg=="
+        }
+      ],
+      "diagnostics": [
+        {
+          "name": "dsh-next-reply",
+          "code": "icon_optimized",
+          "status": "info",
+          "reason": "内嵌位图图标重编码为不超过 72px 的 WebP",
+          "inputSha256": "21bd72fa0592bc01cc7ee0505bb9d9747efdffdcaaacd7c9c6339af664b27a84",
+          "outputSha256": "2f3b77b750f4456e28b09422a6f3fdc6dcf8850b86e2b76b344dc2cc6ea0d29c",
+          "inputBytes": 1161,
+          "outputBytes": 998
+        }
+      ],
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "https://github.com/Charlieeeo/dsh-next-reply",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    },
+    {
+      "code": "documented_target_not_mapped",
+      "target": "dsh-next-reply",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Charlieeeo/dsh-next-reply",
+    "commit": "d31e548095863919eeb584f53a3a76c9b1073587",
+    "releaseTags": 3,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-13T06:05:31.843Z"
+}

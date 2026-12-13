@@ -1,0 +1,92 @@
+{
+  "full_name": "CGH999/dsh-chemdraw",
+  "originalPosition": 93,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 93,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-13T06:05:12.577Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "062951ce664d545cb82007af20a547933b9fd78d2984038524389acbae2126c5",
+      "url": "https://github.com/CGH999/dsh-chemdraw/blob/be5889463e22f01d99fdae5f5c2d5e0e95394e94/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "https://github.com/CGH999/dsh-chemdraw",
+          "command": "dsh plugin add github:CGH999/dsh-chemdraw",
+          "profile": "default"
+        }
+      ]
+    },
+    {
+      "path": "README.en.md",
+      "sha256": "34c9f4f46d35c0dab40435e035b600a7759502f1811f510beedbe17274dc86b5",
+      "url": "https://github.com/CGH999/dsh-chemdraw/blob/be5889463e22f01d99fdae5f5c2d5e0e95394e94/README.en.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "https://github.com/CGH999/dsh-chemdraw",
+          "command": "dsh plugin add github:CGH999/dsh-chemdraw",
+          "profile": "default"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-chemdraw",
+      "version": "0.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/CGH999/dsh-chemdraw",
+        "commit": "be5889463e22f01d99fdae5f5c2d5e0e95394e94"
+      },
+      "manifestSha256": "64a9389ea054d390810c67fc50d7670c9ae3c9dcd3a3bd307717bd4e640652e7",
+      "manifestUrl": "https://github.com/CGH999/dsh-chemdraw/blob/be5889463e22f01d99fdae5f5c2d5e0e95394e94/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-chemdraw",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1795519193,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/CGH999/dsh-chemdraw",
+              "commit": "be5889463e22f01d99fdae5f5c2d5e0e95394e94"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "https://github.com/CGH999/dsh-chemdraw",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/CGH999/dsh-chemdraw",
+    "commit": "be5889463e22f01d99fdae5f5c2d5e0e95394e94",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-13T06:05:14.768Z"
+}

@@ -1,0 +1,77 @@
+{
+  "full_name": "CHENJIAMIAN/dsh-effort-cycle",
+  "originalPosition": 96,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 96,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-13T06:05:13.997Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "7c13907553c15d415aa3a537bbecc8eca2fe8e75aed65fa4feb37cff7b6b9832",
+      "url": "https://github.com/CHENJIAMIAN/dsh-effort-cycle/blob/0c90444f59a84633ba2e0fb4bc1883fc05be5e5e/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.en.md",
+      "sha256": "faca3186639fe93e436a1b6b04fd235eb6ae9bb80d0b11354b433c27e733167f",
+      "url": "https://github.com/CHENJIAMIAN/dsh-effort-cycle/blob/0c90444f59a84633ba2e0fb4bc1883fc05be5e5e/README.en.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-effort-cycle",
+      "version": "1.0.1",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/CHENJIAMIAN/dsh-effort-cycle",
+        "commit": "0c90444f59a84633ba2e0fb4bc1883fc05be5e5e"
+      },
+      "manifestSha256": "7acf948ab822c1b483d93de31b4d6f22218e689d10873d50da35aedb452077d6",
+      "manifestUrl": "https://github.com/CHENJIAMIAN/dsh-effort-cycle/blob/0c90444f59a84633ba2e0fb4bc1883fc05be5e5e/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.2-rc.5 <0.4.0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-effort-cycle",
+        "versions": [
+          {
+            "version": "1.0.1",
+            "publishTimestamp": 1797009844,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/CHENJIAMIAN/dsh-effort-cycle",
+              "commit": "0c90444f59a84633ba2e0fb4bc1883fc05be5e5e"
+            },
+            "engines": {
+              "dsh": ">=0.2.2-rc.5 <0.4.0"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/CHENJIAMIAN/dsh-effort-cycle",
+    "commit": "0c90444f59a84633ba2e0fb4bc1883fc05be5e5e",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-13T06:05:15.717Z"
+}

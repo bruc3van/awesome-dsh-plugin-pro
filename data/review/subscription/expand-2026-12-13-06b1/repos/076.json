@@ -1,0 +1,50 @@
+{
+  "full_name": "BrightStonebody/dsh-native-tools",
+  "originalPosition": 76,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 76,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-13T06:05:07.844Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "a3d7b0231806b1d424739ac2fc2b158593624efc8b4c972ef0796d6ba5f8c0fa",
+      "url": "https://github.com/BrightStonebody/dsh-native-tools/blob/e6f53f23f47c411fb334904caf190ff75ff397b5/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-native-tools",
+      "version": "2.1.8",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/BrightStonebody/dsh-native-tools",
+        "commit": "e6f53f23f47c411fb334904caf190ff75ff397b5"
+      },
+      "manifestSha256": "af63a6a79a8da714ee09c77948506449074c9e6dbdcc307e5997d376affa68c9",
+      "manifestUrl": "https://github.com/BrightStonebody/dsh-native-tools/blob/e6f53f23f47c411fb334904caf190ff75ff397b5/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/BrightStonebody/dsh-native-tools",
+    "commit": "e6f53f23f47c411fb334904caf190ff75ff397b5",
+    "releaseTags": 10,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-13T06:05:09.388Z"
+}

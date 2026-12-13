@@ -1,0 +1,50 @@
+{
+  "full_name": "Chinayuesir/dsh-dreaming",
+  "originalPosition": 185,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 185,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-13T06:05:38.479Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "b1c8305d2d6e47759d812955af0784e39e2f88fea914ecf994906655f07df2e5",
+      "url": "https://github.com/Chinayuesir/dsh-dreaming/blob/075ff54e842b7bc933baa25a8b8191af9d4a060e/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@local/dsh-dreaming",
+      "version": "0.5.2",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Chinayuesir/dsh-dreaming",
+        "commit": "075ff54e842b7bc933baa25a8b8191af9d4a060e"
+      },
+      "manifestSha256": "b0e3f1bf206652265f75d67ef7d404e40610ff1c1131895d2a8452941cc1252b",
+      "manifestUrl": "https://github.com/Chinayuesir/dsh-dreaming/blob/075ff54e842b7bc933baa25a8b8191af9d4a060e/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Chinayuesir/dsh-dreaming",
+    "commit": "075ff54e842b7bc933baa25a8b8191af9d4a060e",
+    "releaseTags": 2,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "manual_install_review",
+  "finishedAt": "2026-12-13T06:05:39.973Z"
+}

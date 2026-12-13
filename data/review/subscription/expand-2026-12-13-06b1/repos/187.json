@@ -1,0 +1,66 @@
+{
+  "full_name": "Chonwai/dsh-gsap-skills",
+  "originalPosition": 187,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 187,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-13T06:05:39.671Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "78bbfd3a685096b7ee7d5103a434c36c776bcab5325325b9c088ab500bbc5774",
+      "url": "https://github.com/Chonwai/dsh-gsap-skills/blob/91f85e48b43d7dda3078e8300d82eec4a5832ddf/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.zh-CN.md",
+      "sha256": "7081c18192741c6c31012dfc71ab4cb9001d0989b816348c22296d175db98836",
+      "url": "https://github.com/Chonwai/dsh-gsap-skills/blob/91f85e48b43d7dda3078e8300d82eec4a5832ddf/README.zh-CN.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.zh-TW.md",
+      "sha256": "f88fa4f5507ba6f7fe56576a4f5e57a8cb250d3ae80917d2e71c150dcd10865c",
+      "url": "https://github.com/Chonwai/dsh-gsap-skills/blob/91f85e48b43d7dda3078e8300d82eec4a5832ddf/README.zh-TW.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@chonwai/dsh-gsap-skills",
+      "version": "1.0.9",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Chonwai/dsh-gsap-skills",
+        "commit": "91f85e48b43d7dda3078e8300d82eec4a5832ddf"
+      },
+      "manifestSha256": "73fcfa23b66bf3ba72cf34b165e701601c143e8e752eea334417dd42ba448c18",
+      "manifestUrl": "https://github.com/Chonwai/dsh-gsap-skills/blob/91f85e48b43d7dda3078e8300d82eec4a5832ddf/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Chonwai/dsh-gsap-skills",
+    "commit": "91f85e48b43d7dda3078e8300d82eec4a5832ddf",
+    "releaseTags": 10,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-13T06:05:41.855Z"
+}

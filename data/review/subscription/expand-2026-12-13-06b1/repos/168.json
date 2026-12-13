@@ -1,0 +1,66 @@
+{
+  "full_name": "ChenneyZhuang/backlog-triage",
+  "originalPosition": 168,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 168,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-13T06:05:34.337Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "fd4af0f5048e7ddcaa3f9d22e3904bd454aa06c54275c72195744400cce86208",
+      "url": "https://github.com/ChenneyZhuang/backlog-triage/blob/f052e7a66de068933813484afd891841da061023/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "backlog-triage",
+      "version": "0.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/ChenneyZhuang/backlog-triage",
+        "commit": "f052e7a66de068933813484afd891841da061023"
+      },
+      "manifestSha256": "73ae51a33ccb53d7a5526500801670e7e8da577c76543450f8aa0f2ff0d1e7ab",
+      "manifestUrl": "https://github.com/ChenneyZhuang/backlog-triage/blob/f052e7a66de068933813484afd891841da061023/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "backlog-triage",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1790145264,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/ChenneyZhuang/backlog-triage",
+              "commit": "f052e7a66de068933813484afd891841da061023"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/ChenneyZhuang/backlog-triage",
+    "commit": "f052e7a66de068933813484afd891841da061023",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-13T06:05:35.871Z"
+}

@@ -1,0 +1,77 @@
+{
+  "full_name": "Chih-Kai-Wang/dsh-second-agent-kit",
+  "originalPosition": 183,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 183,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-13T06:05:38.303Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "f32893a52e73323997794d4d7091a69b856a715301e5ae3dce4d732e668968af",
+      "url": "https://github.com/Chih-Kai-Wang/dsh-second-agent-kit/blob/2122f2983e967ebb23016a5824d8301440702565/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    },
+    {
+      "path": "README.zh-TW.md",
+      "sha256": "110ef09085a35cc896234ef537cbcc7e987be9b9a8682aac9e9e64c071a52d51",
+      "url": "https://github.com/Chih-Kai-Wang/dsh-second-agent-kit/blob/2122f2983e967ebb23016a5824d8301440702565/README.zh-TW.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-second-agent-kit",
+      "version": "0.1.4",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Chih-Kai-Wang/dsh-second-agent-kit",
+        "commit": "2122f2983e967ebb23016a5824d8301440702565"
+      },
+      "manifestSha256": "8b41da5b2bde85f49d5e105533f4a0a5c2e281ed5f591c86e1f08f52ffe8476a",
+      "manifestUrl": "https://github.com/Chih-Kai-Wang/dsh-second-agent-kit/blob/2122f2983e967ebb23016a5824d8301440702565/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": "0.1.5-rc.2",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": false,
+      "plugin": {
+        "name": "dsh-second-agent-kit",
+        "versions": [
+          {
+            "version": "0.1.4",
+            "publishTimestamp": 1794142118,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Chih-Kai-Wang/dsh-second-agent-kit",
+              "commit": "2122f2983e967ebb23016a5824d8301440702565"
+            },
+            "engines": {
+              "dsh": "0.1.5-rc.2"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Chih-Kai-Wang/dsh-second-agent-kit",
+    "commit": "2122f2983e967ebb23016a5824d8301440702565",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-13T06:05:40.103Z"
+}

@@ -1,0 +1,66 @@
+{
+  "full_name": "CNyaotian-Lunar/dsh-usage-tab",
+  "originalPosition": 109,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 109,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-13T06:05:17.575Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "4736c1b6c96b269f97d0f76e350668635769145e15ee86f4d227e7eb263744e3",
+      "url": "https://github.com/CNyaotian-Lunar/dsh-usage-tab/blob/7afc334edafacac63a14464f382507c6f06d45c5/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-usage-tab",
+      "version": "0.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/CNyaotian-Lunar/dsh-usage-tab",
+        "commit": "7afc334edafacac63a14464f382507c6f06d45c5"
+      },
+      "manifestSha256": "f2a71cbfc31bae64c6528e3610dcc84a59a24f35dec8a651fdc434a73c57d844",
+      "manifestUrl": "https://github.com/CNyaotian-Lunar/dsh-usage-tab/blob/7afc334edafacac63a14464f382507c6f06d45c5/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-usage-tab",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1791921064,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/CNyaotian-Lunar/dsh-usage-tab",
+              "commit": "7afc334edafacac63a14464f382507c6f06d45c5"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/CNyaotian-Lunar/dsh-usage-tab",
+    "commit": "7afc334edafacac63a14464f382507c6f06d45c5",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-13T06:05:19.079Z"
+}

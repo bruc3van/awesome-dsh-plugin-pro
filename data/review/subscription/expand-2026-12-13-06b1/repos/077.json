@@ -1,0 +1,66 @@
+{
+  "full_name": "BroCC57/dsh-pending-review-glow",
+  "originalPosition": 77,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 77,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-13T06:05:08.004Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "a0f5a2a4f047da9ee5af42c695d3d7c3194689590529a7dfd91dd33275f7130f",
+      "url": "https://github.com/BroCC57/dsh-pending-review-glow/blob/4365f7620420470120a6cd4581f11213deaf587a/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-pending-review-glow",
+      "version": "0.2.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/BroCC57/dsh-pending-review-glow",
+        "commit": "4365f7620420470120a6cd4581f11213deaf587a"
+      },
+      "manifestSha256": "099c6970a60ad03cda6d7b53fbb19a12956705d8c486550884cd7ff39bf29d21",
+      "manifestUrl": "https://github.com/BroCC57/dsh-pending-review-glow/blob/4365f7620420470120a6cd4581f11213deaf587a/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-pending-review-glow",
+        "versions": [
+          {
+            "version": "0.2.0",
+            "publishTimestamp": 1792589053,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/BroCC57/dsh-pending-review-glow",
+              "commit": "4365f7620420470120a6cd4581f11213deaf587a"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/BroCC57/dsh-pending-review-glow",
+    "commit": "4365f7620420470120a6cd4581f11213deaf587a",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-13T06:05:09.546Z"
+}

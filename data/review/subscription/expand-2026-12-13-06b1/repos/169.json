@@ -1,0 +1,66 @@
+{
+  "full_name": "ChenneyZhuang/changelog-capture",
+  "originalPosition": 169,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 169,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-13T06:05:35.071Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "0d41edddcea62465161b28d54fcb4219db2d84f86f5ad6b7cd02d05e072c6929",
+      "url": "https://github.com/ChenneyZhuang/changelog-capture/blob/44a7a0c6f31aa35fac651bccbd3b52391bfe3cb8/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "changelog-capture",
+      "version": "0.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/ChenneyZhuang/changelog-capture",
+        "commit": "44a7a0c6f31aa35fac651bccbd3b52391bfe3cb8"
+      },
+      "manifestSha256": "08e8bd2c5498896c89186d5ae95e340c15aa57638b890a5dcc470d7a9040af33",
+      "manifestUrl": "https://github.com/ChenneyZhuang/changelog-capture/blob/44a7a0c6f31aa35fac651bccbd3b52391bfe3cb8/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "changelog-capture",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1790145264,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/ChenneyZhuang/changelog-capture",
+              "commit": "44a7a0c6f31aa35fac651bccbd3b52391bfe3cb8"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/ChenneyZhuang/changelog-capture",
+    "commit": "44a7a0c6f31aa35fac651bccbd3b52391bfe3cb8",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-13T06:05:36.537Z"
+}

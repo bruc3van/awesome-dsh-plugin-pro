@@ -1,0 +1,77 @@
+{
+  "full_name": "ByeByeC/dsh-answer-variants",
+  "originalPosition": 86,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 86,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-13T06:05:10.710Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "b777606d3ac8a1f639841b52a9cddb05614c61afb5e79d04d3b55d65df2faada",
+      "url": "https://github.com/ByeByeC/dsh-answer-variants/blob/cd066637d8492cec0dab358c03284ea9b3e9e517/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    },
+    {
+      "path": "README.en.md",
+      "sha256": "2725a170709124072d9c69acbc7fe743413246e49cebc82b74577ce7e24ff7c9",
+      "url": "https://github.com/ByeByeC/dsh-answer-variants/blob/cd066637d8492cec0dab358c03284ea9b3e9e517/README.en.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@byebyec/dsh-answer-variants",
+      "version": "0.1.0-rc.10",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/ByeByeC/dsh-answer-variants",
+        "commit": "cd066637d8492cec0dab358c03284ea9b3e9e517"
+      },
+      "manifestSha256": "eb8b7294123fa2e0473750ba1b94f113c3193c9fe88f46dbfc60b93a742cd854",
+      "manifestUrl": "https://github.com/ByeByeC/dsh-answer-variants/blob/cd066637d8492cec0dab358c03284ea9b3e9e517/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": "0.2.2-rc.5 || 0.2.1-rc.5",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "@byebyec/dsh-answer-variants",
+        "versions": [
+          {
+            "version": "0.1.0-rc.10",
+            "publishTimestamp": 1797069218,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/ByeByeC/dsh-answer-variants",
+              "commit": "cd066637d8492cec0dab358c03284ea9b3e9e517"
+            },
+            "engines": {
+              "dsh": "0.2.2-rc.5 || 0.2.1-rc.5"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/ByeByeC/dsh-answer-variants",
+    "commit": "cd066637d8492cec0dab358c03284ea9b3e9e517",
+    "releaseTags": 3,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-13T06:05:12.472Z"
+}

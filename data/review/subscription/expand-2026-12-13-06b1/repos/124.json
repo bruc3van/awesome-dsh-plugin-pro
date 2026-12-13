@@ -1,0 +1,58 @@
+{
+  "full_name": "Callay02/dsh-ssh",
+  "originalPosition": 124,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 124,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-13T06:05:21.346Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "0a16096ac6d72e2d0258adc6fd80c465c599584ba03948b389077e919686460d",
+      "url": "https://github.com/Callay02/dsh-ssh/blob/ceb8b155f8eb502452712b30db5b5b7a4bdb6594/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.en.md",
+      "sha256": "49d95e5fd366afe93de26788028f9f7ad559952fc89efdd3c99b7a1cef995c50",
+      "url": "https://github.com/Callay02/dsh-ssh/blob/ceb8b155f8eb502452712b30db5b5b7a4bdb6594/README.en.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@local/dsh-ssh",
+      "version": "0.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Callay02/dsh-ssh",
+        "commit": "ceb8b155f8eb502452712b30db5b5b7a4bdb6594"
+      },
+      "manifestSha256": "f125fe457af75aabd64f43b63b9db011d2b948f98491d4a6c90b6bb5276ebff4",
+      "manifestUrl": "https://github.com/Callay02/dsh-ssh/blob/ceb8b155f8eb502452712b30db5b5b7a4bdb6594/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Callay02/dsh-ssh",
+    "commit": "ceb8b155f8eb502452712b30db5b5b7a4bdb6594",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-13T06:05:23.141Z"
+}

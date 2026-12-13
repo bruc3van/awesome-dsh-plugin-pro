@@ -1,0 +1,68 @@
+{
+  "full_name": "BrathonBai/whale-watcher",
+  "originalPosition": 75,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 75,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-13T06:05:07.826Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "3bea7651d77dad5ae5cae00fa53325eeae6d23c8d825cd5fe61f6dd004d44787",
+      "url": "https://github.com/BrathonBai/whale-watcher/blob/0c0cffa15aa08f9176116c940075119035aee772/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-embodied-bridge",
+      "version": "0.4.0",
+      "path": "bridge",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/BrathonBai/whale-watcher",
+        "commit": "0c0cffa15aa08f9176116c940075119035aee772",
+        "path": "bridge"
+      },
+      "manifestSha256": "9b64c39c5b55d7c9fd37c27e6c9be3ab653110b4cec8a6e28118372ccbdaca73",
+      "manifestUrl": "https://github.com/BrathonBai/whale-watcher/blob/0c0cffa15aa08f9176116c940075119035aee772/bridge/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-embodied-bridge",
+        "versions": [
+          {
+            "version": "0.4.0",
+            "publishTimestamp": 1795000901,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/BrathonBai/whale-watcher",
+              "commit": "0c0cffa15aa08f9176116c940075119035aee772",
+              "path": "bridge"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/BrathonBai/whale-watcher",
+    "commit": "0c0cffa15aa08f9176116c940075119035aee772",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-13T06:05:09.419Z"
+}

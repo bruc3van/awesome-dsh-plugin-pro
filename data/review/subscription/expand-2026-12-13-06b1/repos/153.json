@@ -1,0 +1,42 @@
+{
+  "full_name": "CharlotteN7/dsh-plugin-inspector",
+  "originalPosition": 153,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 153,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-13T06:05:30.221Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "d7cf13927404760a0c98d274f51b2c2966c6e3a62450d4df2d4291374d08c5f3",
+      "url": "https://github.com/CharlotteN7/dsh-plugin-inspector/blob/16a7bdf4002c4af2612384529657a51a4a11a925/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/CharlotteN7/dsh-plugin-inspector",
+    "commit": "16a7bdf4002c4af2612384529657a51a4a11a925",
+    "releaseTags": 10,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "rootManifest": {
+    "name": "dsh-plugin-inspector",
+    "version": "0.10.0",
+    "dsh": null,
+    "engines": {
+      "node": "^22.19.0 || >=24"
+    }
+  },
+  "outcome": "manual_install_review",
+  "finishedAt": "2026-12-13T06:05:32.032Z"
+}

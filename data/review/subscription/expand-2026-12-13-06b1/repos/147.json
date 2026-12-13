@@ -1,0 +1,69 @@
+{
+  "full_name": "ChAr11eG/dsh-realtime-voice",
+  "originalPosition": 147,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 147,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-13T06:05:28.464Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "300963202f59bf773c5ddf361c2df8c5973ad2972a6059d33a424e1e5d40ed5f",
+      "url": "https://github.com/ChAr11eG/dsh-realtime-voice/blob/cfba6fadb3995974b015e82ecb8b1947894c1d7c/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-realtime-voice",
+      "version": "0.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/ChAr11eG/dsh-realtime-voice",
+        "commit": "cfba6fadb3995974b015e82ecb8b1947894c1d7c"
+      },
+      "manifestSha256": "7eb02557bfa5d4921bacd35257e2a0e775c9125c2077d76e6814aef791d02ea9",
+      "manifestUrl": "https://github.com/ChAr11eG/dsh-realtime-voice/blob/cfba6fadb3995974b015e82ecb8b1947894c1d7c/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.2-rc.1 <0.3.0-0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-realtime-voice",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1794435723,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/ChAr11eG/dsh-realtime-voice",
+              "commit": "cfba6fadb3995974b015e82ecb8b1947894c1d7c"
+            },
+            "engines": {
+              "dsh": ">=0.2.2-rc.1 <0.3.0-0"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/ChAr11eG/dsh-realtime-voice",
+    "commit": "cfba6fadb3995974b015e82ecb8b1947894c1d7c",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-13T06:05:29.926Z"
+}

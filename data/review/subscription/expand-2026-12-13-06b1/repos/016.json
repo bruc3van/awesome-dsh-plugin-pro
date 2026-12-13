@@ -1,0 +1,81 @@
+{
+  "full_name": "BaihaiMianbaofang/dsh-liangdeng",
+  "originalPosition": 16,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 16,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-13T06:04:50.063Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "12f77b4aee079488d532ba2b2373a707e8acef2451c8f34fd8e8ec8fd23016e7",
+      "url": "https://github.com/BaihaiMianbaofang/dsh-liangdeng/blob/1eaefdeb5ddf3950e50057ef589d33f2c1dd6f15/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "https://github.com/BaihaiMianbaofang/dsh-liangdeng",
+          "command": "dsh plugin --profile <your-profile> add github:BaihaiMianbaofang/dsh-liangdeng",
+          "profile": "default"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-liangdeng",
+      "version": "0.4.2",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/BaihaiMianbaofang/dsh-liangdeng",
+        "commit": "1eaefdeb5ddf3950e50057ef589d33f2c1dd6f15"
+      },
+      "manifestSha256": "c06ccc809674d486ad21d42664e2dabd26550f5f455b62a8c0e9ac120461f8bc",
+      "manifestUrl": "https://github.com/BaihaiMianbaofang/dsh-liangdeng/blob/1eaefdeb5ddf3950e50057ef589d33f2c1dd6f15/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.3 <0.3.0-0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": false,
+      "plugin": {
+        "name": "dsh-liangdeng",
+        "versions": [
+          {
+            "version": "0.4.2",
+            "publishTimestamp": 1796468658,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/BaihaiMianbaofang/dsh-liangdeng",
+              "commit": "1eaefdeb5ddf3950e50057ef589d33f2c1dd6f15"
+            },
+            "engines": {
+              "dsh": ">=0.2.3 <0.3.0-0"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "https://github.com/BaihaiMianbaofang/dsh-liangdeng",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/BaihaiMianbaofang/dsh-liangdeng",
+    "commit": "1eaefdeb5ddf3950e50057ef589d33f2c1dd6f15",
+    "releaseTags": 2,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-13T06:04:51.721Z"
+}

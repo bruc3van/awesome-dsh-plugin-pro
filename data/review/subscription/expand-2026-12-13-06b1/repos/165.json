@@ -1,0 +1,50 @@
+{
+  "full_name": "ChengqianHuang/dsh-personal",
+  "originalPosition": 165,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 165,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-13T06:05:33.560Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "65253eeb4e9dd93cdf3131509eb02b8b873090c0f72533c067f6605605df2d60",
+      "url": "https://github.com/ChengqianHuang/dsh-personal/blob/13b12b6ed31a6c99193ece203741fe7a8bdfe588/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-personal",
+      "version": "1.0.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/ChengqianHuang/dsh-personal",
+        "commit": "13b12b6ed31a6c99193ece203741fe7a8bdfe588"
+      },
+      "manifestSha256": "a0b2d68023696164e8de4ac13a751d64951c273e302adf5d76a8c09a10be6a81",
+      "manifestUrl": "https://github.com/ChengqianHuang/dsh-personal/blob/13b12b6ed31a6c99193ece203741fe7a8bdfe588/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/ChengqianHuang/dsh-personal",
+    "commit": "13b12b6ed31a6c99193ece203741fe7a8bdfe588",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "manual_install_review",
+  "finishedAt": "2026-12-13T06:05:35.250Z"
+}

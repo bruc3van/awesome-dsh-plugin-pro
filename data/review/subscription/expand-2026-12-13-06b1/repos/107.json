@@ -1,0 +1,69 @@
+{
+  "full_name": "CN751/dsh-dafeiyu-voice",
+  "originalPosition": 107,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 107,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-13T06:05:16.812Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "aacbe56f2b1d1055a1f958fab14a61ddc5be5376de149945932d598cfb49d44a",
+      "url": "https://github.com/CN751/dsh-dafeiyu-voice/blob/ee71b5c1233cf941bd5ec286bf65726db38b34e7/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-dafeiyu-voice",
+      "version": "0.2.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/CN751/dsh-dafeiyu-voice",
+        "commit": "ee71b5c1233cf941bd5ec286bf65726db38b34e7"
+      },
+      "manifestSha256": "6ab6e4365a031db2c7ee1990396d32ab4caf61de083fe34fb6f54170b72b1d0d",
+      "manifestUrl": "https://github.com/CN751/dsh-dafeiyu-voice/blob/ee71b5c1233cf941bd5ec286bf65726db38b34e7/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.1-rc.3",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-dafeiyu-voice",
+        "versions": [
+          {
+            "version": "0.2.0",
+            "publishTimestamp": 1796723805,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/CN751/dsh-dafeiyu-voice",
+              "commit": "ee71b5c1233cf941bd5ec286bf65726db38b34e7"
+            },
+            "engines": {
+              "dsh": ">=0.2.1-rc.3"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/CN751/dsh-dafeiyu-voice",
+    "commit": "ee71b5c1233cf941bd5ec286bf65726db38b34e7",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-13T06:05:18.251Z"
+}

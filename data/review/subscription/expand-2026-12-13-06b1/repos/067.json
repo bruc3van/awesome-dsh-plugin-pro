@@ -1,0 +1,50 @@
+{
+  "full_name": "Boris-boomer/dsh-project-cockpit",
+  "originalPosition": 67,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 67,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-13T06:05:05.296Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "32a00e3f496eaea1caaaeaad22212d61335ba0d05c48e57e5c6f2b4bdecf16f8",
+      "url": "https://github.com/Boris-boomer/dsh-project-cockpit/blob/8032ca451bc77b2812bf2b2a5ca380da6629d7e8/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-project-cockpit",
+      "version": "0.2.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Boris-boomer/dsh-project-cockpit",
+        "commit": "8032ca451bc77b2812bf2b2a5ca380da6629d7e8"
+      },
+      "manifestSha256": "bb0913556c76c45c3e96e31d5ad933f89500049c1fd6e610af7fc5eadf5deaae",
+      "manifestUrl": "https://github.com/Boris-boomer/dsh-project-cockpit/blob/8032ca451bc77b2812bf2b2a5ca380da6629d7e8/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Boris-boomer/dsh-project-cockpit",
+    "commit": "8032ca451bc77b2812bf2b2a5ca380da6629d7e8",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-13T06:05:06.750Z"
+}

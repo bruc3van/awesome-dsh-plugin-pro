@@ -1,0 +1,67 @@
+{
+  "full_name": "Bocland/dsh-privacy-plugins",
+  "originalPosition": 64,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 64,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-13T06:05:04.612Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "57a8056634c7d8185aaca07ff2b4b94309e3b354c13e2a07b4d111e4f865cc1a",
+      "url": "https://github.com/Bocland/dsh-privacy-plugins/blob/3c37e5e38ff0beef5fe6afa0c032c710f41c1cb7/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@local/privacy-vault",
+      "version": "1.0.0",
+      "path": "privacy-vault",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Bocland/dsh-privacy-plugins",
+        "commit": "3c37e5e38ff0beef5fe6afa0c032c710f41c1cb7",
+        "path": "privacy-vault"
+      },
+      "manifestSha256": "f3c34c8f6071c6ee5b1165bfe176eaf2ce6a2d97bd098644b4915c785214d795",
+      "manifestUrl": "https://github.com/Bocland/dsh-privacy-plugins/blob/3c37e5e38ff0beef5fe6afa0c032c710f41c1cb7/privacy-vault/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "@local/session-purge",
+      "version": "1.0.0",
+      "path": "session-purge",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Bocland/dsh-privacy-plugins",
+        "commit": "3c37e5e38ff0beef5fe6afa0c032c710f41c1cb7",
+        "path": "session-purge"
+      },
+      "manifestSha256": "3ff2e2b59eac2f75c558e983416d5b984eda20941dbe4ae06d3060d947c2c37b",
+      "manifestUrl": "https://github.com/Bocland/dsh-privacy-plugins/blob/3c37e5e38ff0beef5fe6afa0c032c710f41c1cb7/session-purge/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Bocland/dsh-privacy-plugins",
+    "commit": "3c37e5e38ff0beef5fe6afa0c032c710f41c1cb7",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-13T06:05:06.351Z"
+}

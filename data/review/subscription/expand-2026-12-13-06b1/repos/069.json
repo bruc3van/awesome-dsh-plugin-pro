@@ -1,0 +1,69 @@
+{
+  "full_name": "Boris-boomer/dsh-token-optima",
+  "originalPosition": 69,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 69,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-13T06:05:06.288Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "bde6e6af4a87b6f452f968ef70fd8cda96a400b774bd642637f623b3f35cea72",
+      "url": "https://github.com/Boris-boomer/dsh-token-optima/blob/5c82252d01ae0641c87b42abda0fa846670837ee/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-token-optima",
+      "version": "0.5.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Boris-boomer/dsh-token-optima",
+        "commit": "5c82252d01ae0641c87b42abda0fa846670837ee"
+      },
+      "manifestSha256": "07cf8ebb7a54ce4493cd8249f4f44d0e416d8798c9b0766bbe7d7967314f01ea",
+      "manifestUrl": "https://github.com/Boris-boomer/dsh-token-optima/blob/5c82252d01ae0641c87b42abda0fa846670837ee/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.0-rc.2",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-token-optima",
+        "versions": [
+          {
+            "version": "0.5.0",
+            "publishTimestamp": 1794283169,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Boris-boomer/dsh-token-optima",
+              "commit": "5c82252d01ae0641c87b42abda0fa846670837ee"
+            },
+            "engines": {
+              "dsh": ">=0.2.0-rc.2"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Boris-boomer/dsh-token-optima",
+    "commit": "5c82252d01ae0641c87b42abda0fa846670837ee",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-13T06:05:07.826Z"
+}

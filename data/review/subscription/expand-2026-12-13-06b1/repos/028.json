@@ -1,0 +1,500 @@
+{
+  "full_name": "BeatAPI/beatapi-agent-plugin",
+  "originalPosition": 28,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 28,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-13T06:04:53.261Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "adc324bd9fdf0dd80353214df09e58f26a8051f1034a7e4d1eb72ad20b7d4629",
+      "url": "https://github.com/BeatAPI/beatapi-agent-plugin/blob/41f7ab60dbd112de5a610d74c639deef9230f232/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "cursor/README.md",
+      "sha256": "8f4830e8bd206d9586b583eb7b2c25dea38ce304c3176baec87d028478e8a155",
+      "url": "https://github.com/BeatAPI/beatapi-agent-plugin/blob/41f7ab60dbd112de5a610d74c639deef9230f232/cursor/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "harness/README.md",
+      "sha256": "c0461bd631481d9b231e59a5d739fe81509b65febcaa6a0b01e58db5cfa24798",
+      "url": "https://github.com/BeatAPI/beatapi-agent-plugin/blob/41f7ab60dbd112de5a610d74c639deef9230f232/harness/README.md",
+      "ambiguous": true,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "@beatapi/dsh-social@0.1.1",
+          "command": "dsh plugin --profile web add @beatapi/dsh-social@0.1.1",
+          "profile": "web"
+        },
+        {
+          "install": "@beatapi/dsh-media@0.1.1",
+          "command": "dsh plugin --profile web add @beatapi/dsh-media@0.1.1",
+          "profile": "web"
+        },
+        {
+          "install": "@beatapi/dsh-browser@0.1.1",
+          "command": "dsh plugin --profile web add @beatapi/dsh-browser@0.1.1",
+          "profile": "web"
+        },
+        {
+          "install": "@beatapi/dsh-design",
+          "command": "dsh plugin --profile web add @beatapi/dsh-design",
+          "profile": "web"
+        },
+        {
+          "install": "@beatapi/dsh-geo",
+          "command": "dsh plugin --profile web add @beatapi/dsh-geo",
+          "profile": "web"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@beatapi/dsh-browser",
+      "version": "0.1.1",
+      "path": "packages/dsh-browser",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/BeatAPI/beatapi-agent-plugin",
+        "commit": "41f7ab60dbd112de5a610d74c639deef9230f232",
+        "path": "packages/dsh-browser"
+      },
+      "manifestSha256": "b8a11a158fe9dbd44ad327b0f8a83dbc87001cb254effd0c12a307789d42d289",
+      "manifestUrl": "https://github.com/BeatAPI/beatapi-agent-plugin/blob/41f7ab60dbd112de5a610d74c639deef9230f232/packages/dsh-browser/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "@beatapi/dsh-browser",
+        "versions": [
+          {
+            "version": "0.1.1",
+            "publishTimestamp": 1796000906,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/BeatAPI/beatapi-agent-plugin",
+              "commit": "41f7ab60dbd112de5a610d74c639deef9230f232",
+              "path": "packages/dsh-browser"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "@beatapi/dsh-design",
+      "version": "0.1.0",
+      "path": "packages/dsh-design",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/BeatAPI/beatapi-agent-plugin",
+        "commit": "41f7ab60dbd112de5a610d74c639deef9230f232",
+        "path": "packages/dsh-design"
+      },
+      "manifestSha256": "5c58f2840bc7e64e94e0d3e3088c173f1da7d9f6b7412d125b60e91fb9ffe215",
+      "manifestUrl": "https://github.com/BeatAPI/beatapi-agent-plugin/blob/41f7ab60dbd112de5a610d74c639deef9230f232/packages/dsh-design/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "@beatapi/dsh-design",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1796000906,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/BeatAPI/beatapi-agent-plugin",
+              "commit": "41f7ab60dbd112de5a610d74c639deef9230f232",
+              "path": "packages/dsh-design"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "@beatapi/dsh-geo",
+      "version": "0.1.0",
+      "path": "packages/dsh-geo",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/BeatAPI/beatapi-agent-plugin",
+        "commit": "41f7ab60dbd112de5a610d74c639deef9230f232",
+        "path": "packages/dsh-geo"
+      },
+      "manifestSha256": "8925a8ebe324b6aa72f95a20c9e4f5ef8639f8643542992affcb8229c8c92876",
+      "manifestUrl": "https://github.com/BeatAPI/beatapi-agent-plugin/blob/41f7ab60dbd112de5a610d74c639deef9230f232/packages/dsh-geo/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "@beatapi/dsh-geo",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1796000906,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/BeatAPI/beatapi-agent-plugin",
+              "commit": "41f7ab60dbd112de5a610d74c639deef9230f232",
+              "path": "packages/dsh-geo"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "@beatapi/dsh-media",
+      "version": "0.1.1",
+      "path": "packages/dsh-media",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/BeatAPI/beatapi-agent-plugin",
+        "commit": "41f7ab60dbd112de5a610d74c639deef9230f232",
+        "path": "packages/dsh-media"
+      },
+      "manifestSha256": "8688a746358277c2b9237d354892fb6fa9a3e50d36ab1eec65265f052f7aa53a",
+      "manifestUrl": "https://github.com/BeatAPI/beatapi-agent-plugin/blob/41f7ab60dbd112de5a610d74c639deef9230f232/packages/dsh-media/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "@beatapi/dsh-media",
+        "versions": [
+          {
+            "version": "0.1.1",
+            "publishTimestamp": 1796000906,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/BeatAPI/beatapi-agent-plugin",
+              "commit": "41f7ab60dbd112de5a610d74c639deef9230f232",
+              "path": "packages/dsh-media"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "@beatapi/dsh-social",
+      "version": "0.1.1",
+      "path": "packages/dsh-social",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/BeatAPI/beatapi-agent-plugin",
+        "commit": "41f7ab60dbd112de5a610d74c639deef9230f232",
+        "path": "packages/dsh-social"
+      },
+      "manifestSha256": "ecb29de8faf7ad657e488643f0234fb0bf1d5d37e67b5531d962c32141e1936a",
+      "manifestUrl": "https://github.com/BeatAPI/beatapi-agent-plugin/blob/41f7ab60dbd112de5a610d74c639deef9230f232/packages/dsh-social/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "@beatapi/dsh-social",
+        "versions": [
+          {
+            "version": "0.1.1",
+            "publishTimestamp": 1796000906,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/BeatAPI/beatapi-agent-plugin",
+              "commit": "41f7ab60dbd112de5a610d74c639deef9230f232",
+              "path": "packages/dsh-social"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "target": "@beatapi/dsh-social@0.1.1",
+      "origin": "npm",
+      "name": "@beatapi/dsh-social",
+      "status": "eligible_metadata",
+      "plugin": {
+        "name": "@beatapi/dsh-social",
+        "title": "@beatapi/dsh-social",
+        "description": "Social post, account and comment research with source tables for DeepSeek Harness.",
+        "author": "BeatAPI",
+        "homepage": "https://github.com/BeatAPI/beatapi-agent-plugin/tree/harness-v0.1.1/packages/dsh-social",
+        "repository": {
+          "url": "https://github.com/BeatAPI/beatapi-agent-plugin",
+          "directory": "packages/dsh-social"
+        },
+        "metadata": {
+          "keywords": [
+            "deepseek-harness",
+            "dsh-plugin",
+            "beatapi",
+            "social"
+          ]
+        },
+        "versions": [
+          {
+            "version": "0.1.1",
+            "publishTimestamp": 1793548582,
+            "source": {
+              "type": "npm"
+            }
+          }
+        ]
+      },
+      "registrySha256": "ab1013a8b3c294163d6ca25e490fd33ceeed0130fb315b557b51d6aec20fac67",
+      "evidence": [
+        {
+          "name": "@beatapi/dsh-social",
+          "version": "0.1.1",
+          "tarball": "https://registry.npmjs.org/@beatapi/dsh-social/-/dsh-social-0.1.1.tgz",
+          "integrity": "sha512-MDohrX++Co4nIYPklMEYZ6/N/fpFIdRv+lo86YM9TO9zEgHiN/W3bhR7kFwb9C2Sf0W6t535e2AV92bHV+Rfmw=="
+        }
+      ],
+      "diagnostics": [],
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null
+    },
+    {
+      "target": "@beatapi/dsh-media@0.1.1",
+      "origin": "npm",
+      "name": "@beatapi/dsh-media",
+      "status": "eligible_metadata",
+      "plugin": {
+        "name": "@beatapi/dsh-media",
+        "title": "@beatapi/dsh-media",
+        "description": "Image/video model discovery, explicit pricing previews and resumable generation for DeepSeek Harness.",
+        "author": "BeatAPI",
+        "homepage": "https://github.com/BeatAPI/beatapi-agent-plugin/tree/harness-v0.1.1/packages/dsh-media",
+        "repository": {
+          "url": "https://github.com/BeatAPI/beatapi-agent-plugin",
+          "directory": "packages/dsh-media"
+        },
+        "metadata": {
+          "keywords": [
+            "deepseek-harness",
+            "dsh-plugin",
+            "beatapi",
+            "media"
+          ]
+        },
+        "versions": [
+          {
+            "version": "0.1.1",
+            "publishTimestamp": 1793548542,
+            "source": {
+              "type": "npm"
+            }
+          }
+        ]
+      },
+      "registrySha256": "61d968bd7d249813f0c603018b924d2dc9154b8c9d213cec357a265407da7684",
+      "evidence": [
+        {
+          "name": "@beatapi/dsh-media",
+          "version": "0.1.1",
+          "tarball": "https://registry.npmjs.org/@beatapi/dsh-media/-/dsh-media-0.1.1.tgz",
+          "integrity": "sha512-fr1BbAhjvpisILsHu5jlhcrQ0xCTSFCPOMKAOdmHO7d2bCxjXMMSyBNxPbCLW/jXOO++TsDrGw0xN8UYkcEOFg=="
+        }
+      ],
+      "diagnostics": [],
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null
+    },
+    {
+      "target": "@beatapi/dsh-browser@0.1.1",
+      "origin": "npm",
+      "name": "@beatapi/dsh-browser",
+      "status": "eligible_metadata",
+      "plugin": {
+        "name": "@beatapi/dsh-browser",
+        "title": "@beatapi/dsh-browser",
+        "description": "BeatBrowser signed-in Chrome TaskSpace connector for DeepSeek Harness.",
+        "author": "BeatAPI",
+        "homepage": "https://github.com/BeatAPI/beatapi-agent-plugin/tree/harness-v0.1.1/packages/dsh-browser",
+        "repository": {
+          "url": "https://github.com/BeatAPI/beatapi-agent-plugin",
+          "directory": "packages/dsh-browser"
+        },
+        "metadata": {
+          "keywords": [
+            "deepseek-harness",
+            "dsh-plugin",
+            "beatapi",
+            "browser"
+          ]
+        },
+        "versions": [
+          {
+            "version": "0.1.1",
+            "publishTimestamp": 1793548668,
+            "source": {
+              "type": "npm"
+            }
+          }
+        ]
+      },
+      "registrySha256": "e856944356365ea1c6c0da68990dfa87ac49f334841e6c79d485262b8b6461e7",
+      "evidence": [
+        {
+          "name": "@beatapi/dsh-browser",
+          "version": "0.1.1",
+          "tarball": "https://registry.npmjs.org/@beatapi/dsh-browser/-/dsh-browser-0.1.1.tgz",
+          "integrity": "sha512-uTEZQ8tIqHrOxBSmzerPxTeASkICuP/OSs3Gb6hwJclVX5IydFuTWsNaJjOGjmsE9h8sNVLXkDrD8eHggVAWdQ=="
+        }
+      ],
+      "diagnostics": [],
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null
+    },
+    {
+      "target": "@beatapi/dsh-design",
+      "origin": "npm",
+      "name": "@beatapi/dsh-design",
+      "status": "eligible_metadata",
+      "plugin": {
+        "name": "@beatapi/dsh-design",
+        "title": "@beatapi/dsh-design",
+        "description": "Local BeatDesign projects, Canvas, Assets and Timeline tools for DeepSeek Harness.",
+        "author": "BeatAPI",
+        "homepage": "https://github.com/BeatAPI/beatapi-agent-plugin/tree/main/packages/dsh-design",
+        "repository": {
+          "url": "https://github.com/BeatAPI/beatapi-agent-plugin",
+          "directory": "packages/dsh-design"
+        },
+        "metadata": {
+          "keywords": [
+            "deepseek-harness",
+            "dsh-plugin",
+            "beatdesign",
+            "canvas",
+            "video-editing"
+          ]
+        },
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1793587353,
+            "source": {
+              "type": "npm"
+            }
+          }
+        ]
+      },
+      "registrySha256": "635289623b057ce7cf29ad3ca5c3883f2e3b67aaa9836a63c45487781ccbba0a",
+      "evidence": [
+        {
+          "name": "@beatapi/dsh-design",
+          "version": "0.1.0",
+          "tarball": "https://registry.npmjs.org/@beatapi/dsh-design/-/dsh-design-0.1.0.tgz",
+          "integrity": "sha512-CjzQLLxsLD70ipkFGqcDDhj/bGv00tx/+kX5SNRDIdG3A+u+5z1QuQLAdJB8RWqAaSrCF7dIBxUNkiJ2pFq7YA=="
+        }
+      ],
+      "diagnostics": [],
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null
+    },
+    {
+      "target": "@beatapi/dsh-geo",
+      "origin": "npm",
+      "name": "@beatapi/dsh-geo",
+      "status": "eligible_metadata",
+      "plugin": {
+        "name": "@beatapi/dsh-geo",
+        "title": "@beatapi/dsh-geo",
+        "description": "Connect Harness to an existing local BeatGEO SEO and AI visibility workspace.",
+        "author": "BeatAPI",
+        "homepage": "https://github.com/BeatAPI/beatapi-agent-plugin/tree/main/packages/dsh-geo",
+        "repository": {
+          "url": "https://github.com/BeatAPI/beatapi-agent-plugin",
+          "directory": "packages/dsh-geo"
+        },
+        "metadata": {
+          "keywords": [
+            "deepseek-harness",
+            "dsh-plugin",
+            "beatgeo",
+            "seo",
+            "ai-visibility"
+          ]
+        },
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1793587199,
+            "source": {
+              "type": "npm"
+            }
+          }
+        ]
+      },
+      "registrySha256": "5622d77cc200107730fe42ebb81d0f0efe900279830560735f6e259aedc274fe",
+      "evidence": [
+        {
+          "name": "@beatapi/dsh-geo",
+          "version": "0.1.0",
+          "tarball": "https://registry.npmjs.org/@beatapi/dsh-geo/-/dsh-geo-0.1.0.tgz",
+          "integrity": "sha512-BTrIg32iqk0U/vDSA2/1b8kkr6xCtSa5k/+TdeOcPkF0RjIdDjotIIZ3NPzdlHwiWVfmuCoaevF9Y3i1I64ACA=="
+        }
+      ],
+      "diagnostics": [],
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "@beatapi/dsh-social@0.1.1",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    },
+    {
+      "code": "documented_target_not_mapped",
+      "target": "@beatapi/dsh-media@0.1.1",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    },
+    {
+      "code": "documented_target_not_mapped",
+      "target": "@beatapi/dsh-browser@0.1.1",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    },
+    {
+      "code": "documented_target_not_mapped",
+      "target": "@beatapi/dsh-design",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    },
+    {
+      "code": "documented_target_not_mapped",
+      "target": "@beatapi/dsh-geo",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/BeatAPI/beatapi-agent-plugin",
+    "commit": "41f7ab60dbd112de5a610d74c639deef9230f232",
+    "releaseTags": 3,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-13T06:04:58.598Z"
+}

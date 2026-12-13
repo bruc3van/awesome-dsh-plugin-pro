@@ -1,0 +1,77 @@
+{
+  "full_name": "CYBSYC-Nya/MuRaSame",
+  "originalPosition": 118,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 118,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-13T06:05:19.749Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "86dc487bd9555d8c391947b48d1cdffc80966ddb4a8cf62a0bdee5bfa6b0ab2b",
+      "url": "https://github.com/CYBSYC-Nya/MuRaSame/blob/f3f231e0517f789747fee7cbd23e19ca63b7d303/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.zh.md",
+      "sha256": "2f73ea344ca071e0624ce9d92f6b2f66558eb7ecec43b5896a2e24f2fffc270e",
+      "url": "https://github.com/CYBSYC-Nya/MuRaSame/blob/f3f231e0517f789747fee7cbd23e19ca63b7d303/README.zh.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-creative-console",
+      "version": "1.23.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/CYBSYC-Nya/MuRaSame",
+        "commit": "f3f231e0517f789747fee7cbd23e19ca63b7d303"
+      },
+      "manifestSha256": "a837793927db8974c44441230c8b9d0dc7b9e0795568a319cf5bbab7887cdc3c",
+      "manifestUrl": "https://github.com/CYBSYC-Nya/MuRaSame/blob/f3f231e0517f789747fee7cbd23e19ca63b7d303/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.0-rc.2",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-creative-console",
+        "versions": [
+          {
+            "version": "1.23.0",
+            "publishTimestamp": 1794924343,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/CYBSYC-Nya/MuRaSame",
+              "commit": "f3f231e0517f789747fee7cbd23e19ca63b7d303"
+            },
+            "engines": {
+              "dsh": ">=0.2.0-rc.2"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/CYBSYC-Nya/MuRaSame",
+    "commit": "f3f231e0517f789747fee7cbd23e19ca63b7d303",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-13T06:05:21.654Z"
+}

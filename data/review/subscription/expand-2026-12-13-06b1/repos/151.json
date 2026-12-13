@@ -1,0 +1,50 @@
+{
+  "full_name": "Charlestam218/dsh-github-publish",
+  "originalPosition": 151,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 151,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-13T06:05:29.201Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "db3b576521cfdd713ddb2a628167d3bbe6ab60746671f8e5ce9dbb48b1e0104b",
+      "url": "https://github.com/Charlestam218/dsh-github-publish/blob/8281be51ac0ea302e45bd39153625c8cc677e1fa/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-github-publish",
+      "version": "1.0.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Charlestam218/dsh-github-publish",
+        "commit": "8281be51ac0ea302e45bd39153625c8cc677e1fa"
+      },
+      "manifestSha256": "ffdba233504ba7be438ed676972b767f0e8c80be5508fc9b0573fb63cbb3861c",
+      "manifestUrl": "https://github.com/Charlestam218/dsh-github-publish/blob/8281be51ac0ea302e45bd39153625c8cc677e1fa/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Charlestam218/dsh-github-publish",
+    "commit": "8281be51ac0ea302e45bd39153625c8cc677e1fa",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-13T06:05:30.736Z"
+}

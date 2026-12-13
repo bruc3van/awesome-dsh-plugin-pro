@@ -1,0 +1,66 @@
+{
+  "full_name": "BevalZ/dsh-subagent-panel",
+  "originalPosition": 46,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 46,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-13T06:04:59.030Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "33890febcaf65795eb3b599d338bd373fc27b3f5b1b75f02df20f4b61959213a",
+      "url": "https://github.com/BevalZ/dsh-subagent-panel/blob/c5337f8bf679c0b6363c5639b08d6ef6d3e8fb63/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-subagent-panel",
+      "version": "1.9.2",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/BevalZ/dsh-subagent-panel",
+        "commit": "c5337f8bf679c0b6363c5639b08d6ef6d3e8fb63"
+      },
+      "manifestSha256": "0508d0fa585c616016fc8c9c8573dca714c80a9cf6f539a8d7982492d67c8c60",
+      "manifestUrl": "https://github.com/BevalZ/dsh-subagent-panel/blob/c5337f8bf679c0b6363c5639b08d6ef6d3e8fb63/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-subagent-panel",
+        "versions": [
+          {
+            "version": "1.9.2",
+            "publishTimestamp": 1795364674,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/BevalZ/dsh-subagent-panel",
+              "commit": "c5337f8bf679c0b6363c5639b08d6ef6d3e8fb63"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/BevalZ/dsh-subagent-panel",
+    "commit": "c5337f8bf679c0b6363c5639b08d6ef6d3e8fb63",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-13T06:05:00.642Z"
+}

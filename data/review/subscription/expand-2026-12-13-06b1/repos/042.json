@@ -1,0 +1,74 @@
+{
+  "full_name": "BenHanks303/dsh-shortcut-extensions",
+  "originalPosition": 42,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 42,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-13T06:04:58.599Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "1b1ad72b0a6cccef556accd3d9b8d77f1034a3363bf913243bfd9adda5c789e2",
+      "url": "https://github.com/BenHanks303/dsh-shortcut-extensions/blob/7389b5e73d87515ce19be17057d734a13abd35b1/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.zh.md",
+      "sha256": "894209707c49025d87c0430947eb608791c74c7d387a91d4ef0e8183d5751a09",
+      "url": "https://github.com/BenHanks303/dsh-shortcut-extensions/blob/7389b5e73d87515ce19be17057d734a13abd35b1/README.zh.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-shortcut-extensions",
+      "version": "1.4.2",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/BenHanks303/dsh-shortcut-extensions",
+        "commit": "7389b5e73d87515ce19be17057d734a13abd35b1"
+      },
+      "manifestSha256": "ef675e1782effbc268b871f72b5ab9a1f4889f2c7450f5ab8884bc8a0551bcf8",
+      "manifestUrl": "https://github.com/BenHanks303/dsh-shortcut-extensions/blob/7389b5e73d87515ce19be17057d734a13abd35b1/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-shortcut-extensions",
+        "versions": [
+          {
+            "version": "1.4.2",
+            "publishTimestamp": 1795447714,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/BenHanks303/dsh-shortcut-extensions",
+              "commit": "7389b5e73d87515ce19be17057d734a13abd35b1"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/BenHanks303/dsh-shortcut-extensions",
+    "commit": "7389b5e73d87515ce19be17057d734a13abd35b1",
+    "releaseTags": 9,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-13T06:05:00.509Z"
+}

@@ -1,0 +1,66 @@
+{
+  "full_name": "ChenneyZhuang/resume-localize-cn2en",
+  "originalPosition": 178,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 178,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-13T06:05:36.906Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "98e5ae0c1919542a461ce215865f7067663d161c733752b8aeb25ed9886100c2",
+      "url": "https://github.com/ChenneyZhuang/resume-localize-cn2en/blob/ca7517a70db0a2f02ea19f873f44ca4de7a9672b/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "resume-localize-cn2en",
+      "version": "0.2.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/ChenneyZhuang/resume-localize-cn2en",
+        "commit": "ca7517a70db0a2f02ea19f873f44ca4de7a9672b"
+      },
+      "manifestSha256": "537cc985b6f3b18816ac845340510c7fea268e326632188257dfbfaf39baaa93",
+      "manifestUrl": "https://github.com/ChenneyZhuang/resume-localize-cn2en/blob/ca7517a70db0a2f02ea19f873f44ca4de7a9672b/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "resume-localize-cn2en",
+        "versions": [
+          {
+            "version": "0.2.0",
+            "publishTimestamp": 1790145264,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/ChenneyZhuang/resume-localize-cn2en",
+              "commit": "ca7517a70db0a2f02ea19f873f44ca4de7a9672b"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/ChenneyZhuang/resume-localize-cn2en",
+    "commit": "ca7517a70db0a2f02ea19f873f44ca4de7a9672b",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-13T06:05:38.478Z"
+}

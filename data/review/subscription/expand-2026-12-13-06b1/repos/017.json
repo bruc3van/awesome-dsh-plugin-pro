@@ -1,0 +1,50 @@
+{
+  "full_name": "Baimacao/dsh-course-autoplay",
+  "originalPosition": 17,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 17,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-13T06:04:50.297Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "1ec7f8d09e656afd18a9e1aeff3a127e7dd46c0225af5d0e957806777ba86245",
+      "url": "https://github.com/Baimacao/dsh-course-autoplay/blob/e49ed35028e2863a836d9b07f4b8c2051fffe1c4/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-course-autoplay",
+      "version": "0.2.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Baimacao/dsh-course-autoplay",
+        "commit": "e49ed35028e2863a836d9b07f4b8c2051fffe1c4"
+      },
+      "manifestSha256": "5e31d070b39a89b69c63520a7f0f6d341ffc225259ff6fbe070b8a8a3c0ab341",
+      "manifestUrl": "https://github.com/Baimacao/dsh-course-autoplay/blob/e49ed35028e2863a836d9b07f4b8c2051fffe1c4/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Baimacao/dsh-course-autoplay",
+    "commit": "e49ed35028e2863a836d9b07f4b8c2051fffe1c4",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-13T06:04:51.738Z"
+}

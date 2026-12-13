@@ -1,0 +1,69 @@
+{
+  "full_name": "BakaCirno233/dsh-session-delete",
+  "originalPosition": 19,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 19,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-13T06:04:50.582Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "0420571779463df7b2c0ed80d637489a44505e0bdcea395d0c014a9dddad56b3",
+      "url": "https://github.com/BakaCirno233/dsh-session-delete/blob/566ff49a54543a000cc2af99218ba2775405c587/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-session-delete",
+      "version": "1.0.1",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/BakaCirno233/dsh-session-delete",
+        "commit": "566ff49a54543a000cc2af99218ba2775405c587"
+      },
+      "manifestSha256": "4480f090444edf83bbb80578a035ae09bb6601dddb76ac50b07842960307e39a",
+      "manifestUrl": "https://github.com/BakaCirno233/dsh-session-delete/blob/566ff49a54543a000cc2af99218ba2775405c587/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.1.5-rc.2 <0.3.0-0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-session-delete",
+        "versions": [
+          {
+            "version": "1.0.1",
+            "publishTimestamp": 1792987699,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/BakaCirno233/dsh-session-delete",
+              "commit": "566ff49a54543a000cc2af99218ba2775405c587"
+            },
+            "engines": {
+              "dsh": ">=0.1.5-rc.2 <0.3.0-0"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/BakaCirno233/dsh-session-delete",
+    "commit": "566ff49a54543a000cc2af99218ba2775405c587",
+    "releaseTags": 2,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-13T06:04:52.180Z"
+}

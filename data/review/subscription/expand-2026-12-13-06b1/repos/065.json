@@ -1,0 +1,66 @@
+{
+  "full_name": "Boenxia/dsh-plugin-notebook-tools",
+  "originalPosition": 65,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 65,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-13T06:05:04.967Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "f0513f9f8ff2177858b82389b9b7db8fd98f5880b20867f671a1ee30d976eac2",
+      "url": "https://github.com/Boenxia/dsh-plugin-notebook-tools/blob/18974ad667f4c1812e517475c1bc822bc69b40e9/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-plugin-notebook-tools",
+      "version": "0.2.3",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Boenxia/dsh-plugin-notebook-tools",
+        "commit": "18974ad667f4c1812e517475c1bc822bc69b40e9"
+      },
+      "manifestSha256": "6a04b977d5fd34595001efe89a539e4aab3bf9e937f59289d8b417fe89006919",
+      "manifestUrl": "https://github.com/Boenxia/dsh-plugin-notebook-tools/blob/18974ad667f4c1812e517475c1bc822bc69b40e9/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-plugin-notebook-tools",
+        "versions": [
+          {
+            "version": "0.2.3",
+            "publishTimestamp": 1792072216,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Boenxia/dsh-plugin-notebook-tools",
+              "commit": "18974ad667f4c1812e517475c1bc822bc69b40e9"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Boenxia/dsh-plugin-notebook-tools",
+    "commit": "18974ad667f4c1812e517475c1bc822bc69b40e9",
+    "releaseTags": 7,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-13T06:05:06.498Z"
+}

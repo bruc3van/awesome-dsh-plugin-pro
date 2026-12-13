@@ -1,0 +1,50 @@
+{
+  "full_name": "Chonwai/dsh-uupm",
+  "originalPosition": 188,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 188,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-13T06:05:39.973Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "e260f639e41910090d294045eea55c91cddb9ddeda7fde0bf6fcaf4b4d5bde2d",
+      "url": "https://github.com/Chonwai/dsh-uupm/blob/51bf164f0992f5268786ea40417ecf700b298e6d/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@chonwai/dsh-uupm",
+      "version": "1.0.5",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Chonwai/dsh-uupm",
+        "commit": "51bf164f0992f5268786ea40417ecf700b298e6d"
+      },
+      "manifestSha256": "111569247ee22eb58aac76f951bff771cb7f7a54f7cc723906f34c47abba2148",
+      "manifestUrl": "https://github.com/Chonwai/dsh-uupm/blob/51bf164f0992f5268786ea40417ecf700b298e6d/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Chonwai/dsh-uupm",
+    "commit": "51bf164f0992f5268786ea40417ecf700b298e6d",
+    "releaseTags": 3,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "manual_install_review",
+  "finishedAt": "2026-12-13T06:05:41.529Z"
+}

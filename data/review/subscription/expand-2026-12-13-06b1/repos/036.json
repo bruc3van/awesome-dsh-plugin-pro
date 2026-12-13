@@ -1,0 +1,66 @@
+{
+  "full_name": "BeiSheng2333/dsh-send-mode",
+  "originalPosition": 36,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 36,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-13T06:04:55.789Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "770e4302781328f69ba9876e52d8e690c47d8a14fa5f77338fc7cdb5e749b29d",
+      "url": "https://github.com/BeiSheng2333/dsh-send-mode/blob/0419aa9bb8778201a1767a0f04d87d47686429a6/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-send-mode",
+      "version": "1.0.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/BeiSheng2333/dsh-send-mode",
+        "commit": "0419aa9bb8778201a1767a0f04d87d47686429a6"
+      },
+      "manifestSha256": "00eaa96818f0f1939b72dd03d3c59e2abf00682bf3cc56c6b9048176f55d9a9b",
+      "manifestUrl": "https://github.com/BeiSheng2333/dsh-send-mode/blob/0419aa9bb8778201a1767a0f04d87d47686429a6/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-send-mode",
+        "versions": [
+          {
+            "version": "1.0.0",
+            "publishTimestamp": 1793888694,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/BeiSheng2333/dsh-send-mode",
+              "commit": "0419aa9bb8778201a1767a0f04d87d47686429a6"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/BeiSheng2333/dsh-send-mode",
+    "commit": "0419aa9bb8778201a1767a0f04d87d47686429a6",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-13T06:04:57.278Z"
+}

@@ -1,0 +1,92 @@
+{
+  "full_name": "CGH999/dsh-spectrum",
+  "originalPosition": 94,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 94,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-13T06:05:12.673Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "fdb40ef3642a8d1ca66c05f4d3398b1fd68db3a83fc213deaf699112b0d396fa",
+      "url": "https://github.com/CGH999/dsh-spectrum/blob/e105b7669b74b7a2ac6b8b647e62592804e42c7f/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "https://github.com/CGH999/dsh-spectrum",
+          "command": "dsh plugin add github:CGH999/dsh-spectrum",
+          "profile": "default"
+        }
+      ]
+    },
+    {
+      "path": "README.en.md",
+      "sha256": "eb342a8ef0518ecba6166986d47ce4721021ad3f7bc347815c345228453031d4",
+      "url": "https://github.com/CGH999/dsh-spectrum/blob/e105b7669b74b7a2ac6b8b647e62592804e42c7f/README.en.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "https://github.com/CGH999/dsh-spectrum",
+          "command": "dsh plugin add github:CGH999/dsh-spectrum",
+          "profile": "default"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-spectrum",
+      "version": "0.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/CGH999/dsh-spectrum",
+        "commit": "e105b7669b74b7a2ac6b8b647e62592804e42c7f"
+      },
+      "manifestSha256": "77b304c468f95446e9f1d85b76ec98cadc096ac7a1a7e5b41aa46b7e4cefdc19",
+      "manifestUrl": "https://github.com/CGH999/dsh-spectrum/blob/e105b7669b74b7a2ac6b8b647e62592804e42c7f/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-spectrum",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1795517730,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/CGH999/dsh-spectrum",
+              "commit": "e105b7669b74b7a2ac6b8b647e62592804e42c7f"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "https://github.com/CGH999/dsh-spectrum",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/CGH999/dsh-spectrum",
+    "commit": "e105b7669b74b7a2ac6b8b647e62592804e42c7f",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-13T06:05:14.671Z"
+}

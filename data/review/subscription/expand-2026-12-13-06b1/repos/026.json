@@ -1,0 +1,307 @@
+{
+  "full_name": "Bavoch/dsh-plugins",
+  "originalPosition": 26,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 26,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-13T06:04:52.553Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "f3efbdcfeaa1712ad6a7b0a6766fa365aa6d6c1505b356d325b45240b4cbab90",
+      "url": "https://github.com/Bavoch/dsh-plugins/blob/3500db97b668a75d39e19115f199a8765f456b96/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@local/dsh-answer-inline",
+      "version": "1.0.3",
+      "path": "plugins/dsh-answer-inline",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Bavoch/dsh-plugins",
+        "commit": "3500db97b668a75d39e19115f199a8765f456b96",
+        "path": "plugins/dsh-answer-inline"
+      },
+      "manifestSha256": "9fab1ae0c7a0b06f84d2392c50e2a4c1b8ef804685df8d23676720833b9a9cc4",
+      "manifestUrl": "https://github.com/Bavoch/dsh-plugins/blob/3500db97b668a75d39e19115f199a8765f456b96/plugins/dsh-answer-inline/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "@local/dsh-browser-tabs",
+      "version": "1.0.0",
+      "path": "plugins/dsh-browser-tabs",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Bavoch/dsh-plugins",
+        "commit": "3500db97b668a75d39e19115f199a8765f456b96",
+        "path": "plugins/dsh-browser-tabs"
+      },
+      "manifestSha256": "5d93f38ffe2bbba217b2978992aa66272fd324a536cb6c62cd07fbf4ebda879a",
+      "manifestUrl": "https://github.com/Bavoch/dsh-plugins/blob/3500db97b668a75d39e19115f199a8765f456b96/plugins/dsh-browser-tabs/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "@local/dsh-concise-replies",
+      "version": "1.3.11",
+      "path": "plugins/dsh-concise-replies",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Bavoch/dsh-plugins",
+        "commit": "3500db97b668a75d39e19115f199a8765f456b96",
+        "path": "plugins/dsh-concise-replies"
+      },
+      "manifestSha256": "493d83ced11d75362b6eaf0a3a656551b82416564180a82a50ea70832e829dd7",
+      "manifestUrl": "https://github.com/Bavoch/dsh-plugins/blob/3500db97b668a75d39e19115f199a8765f456b96/plugins/dsh-concise-replies/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "@local/dsh-header-project",
+      "version": "1.0.4",
+      "path": "plugins/dsh-header-project",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Bavoch/dsh-plugins",
+        "commit": "3500db97b668a75d39e19115f199a8765f456b96",
+        "path": "plugins/dsh-header-project"
+      },
+      "manifestSha256": "39131707b84d5803257f707fd9fe8748f2ca7b5ba215f70d68be2defe1459ac3",
+      "manifestUrl": "https://github.com/Bavoch/dsh-plugins/blob/3500db97b668a75d39e19115f199a8765f456b96/plugins/dsh-header-project/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "@local/dsh-latest-session-title",
+      "version": "1.0.0",
+      "path": "plugins/dsh-latest-session-title",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Bavoch/dsh-plugins",
+        "commit": "3500db97b668a75d39e19115f199a8765f456b96",
+        "path": "plugins/dsh-latest-session-title"
+      },
+      "manifestSha256": "e64007a162015be5cbd117eb6f7670e8743ba4c7cd8945259c1c36640844a9e6",
+      "manifestUrl": "https://github.com/Bavoch/dsh-plugins/blob/3500db97b668a75d39e19115f199a8765f456b96/plugins/dsh-latest-session-title/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "@local/dsh-preview-element-context",
+      "version": "1.0.0",
+      "path": "plugins/dsh-preview-element-context",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Bavoch/dsh-plugins",
+        "commit": "3500db97b668a75d39e19115f199a8765f456b96",
+        "path": "plugins/dsh-preview-element-context"
+      },
+      "manifestSha256": "ec9078d04137981a27b350d840979518500238a1b204b91ff8c44215eac21d68",
+      "manifestUrl": "https://github.com/Bavoch/dsh-plugins/blob/3500db97b668a75d39e19115f199a8765f456b96/plugins/dsh-preview-element-context/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "@local/dsh-project-icons",
+      "version": "1.4.5",
+      "path": "plugins/dsh-project-icons",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Bavoch/dsh-plugins",
+        "commit": "3500db97b668a75d39e19115f199a8765f456b96",
+        "path": "plugins/dsh-project-icons"
+      },
+      "manifestSha256": "1c064e828b6800d4b25b9e56cd5ef958c471f60cfd0fdaaab15a9fc3c0e828c3",
+      "manifestUrl": "https://github.com/Bavoch/dsh-plugins/blob/3500db97b668a75d39e19115f199a8765f456b96/plugins/dsh-project-icons/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "@local/dsh-project-runner",
+      "version": "1.0.5",
+      "path": "plugins/dsh-project-runner",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Bavoch/dsh-plugins",
+        "commit": "3500db97b668a75d39e19115f199a8765f456b96",
+        "path": "plugins/dsh-project-runner"
+      },
+      "manifestSha256": "87a1ef78aea37b385707c5474d338dcb4ed99cc78603e14e227d960e7f310076",
+      "manifestUrl": "https://github.com/Bavoch/dsh-plugins/blob/3500db97b668a75d39e19115f199a8765f456b96/plugins/dsh-project-runner/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "@local/dsh-prompt-snippets",
+      "version": "1.0.0",
+      "path": "plugins/dsh-prompt-snippets",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Bavoch/dsh-plugins",
+        "commit": "3500db97b668a75d39e19115f199a8765f456b96",
+        "path": "plugins/dsh-prompt-snippets"
+      },
+      "manifestSha256": "8c3c1921342d956a45195695c61936f9e09e18a74d8a019bf6baa55c3f940d60",
+      "manifestUrl": "https://github.com/Bavoch/dsh-plugins/blob/3500db97b668a75d39e19115f199a8765f456b96/plugins/dsh-prompt-snippets/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "@local/dsh-queue-expanded",
+      "version": "1.1.0",
+      "path": "plugins/dsh-queue-expanded",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Bavoch/dsh-plugins",
+        "commit": "3500db97b668a75d39e19115f199a8765f456b96",
+        "path": "plugins/dsh-queue-expanded"
+      },
+      "manifestSha256": "45d2e5502cd3aa57e941f6ee5b9c115db2e8c3396ea4b2fca85ca260be34e9b5",
+      "manifestUrl": "https://github.com/Bavoch/dsh-plugins/blob/3500db97b668a75d39e19115f199a8765f456b96/plugins/dsh-queue-expanded/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "@local/dsh-quota-bar",
+      "version": "1.2.1",
+      "path": "plugins/dsh-quota-bar",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Bavoch/dsh-plugins",
+        "commit": "3500db97b668a75d39e19115f199a8765f456b96",
+        "path": "plugins/dsh-quota-bar"
+      },
+      "manifestSha256": "d3c68f817ad44cc79901f143155f25a3c5d1efd4253279f6e174d6dfa5639780",
+      "manifestUrl": "https://github.com/Bavoch/dsh-plugins/blob/3500db97b668a75d39e19115f199a8765f456b96/plugins/dsh-quota-bar/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "@local/dsh-running-prompt-status",
+      "version": "1.6.12",
+      "path": "plugins/dsh-running-prompt-status",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Bavoch/dsh-plugins",
+        "commit": "3500db97b668a75d39e19115f199a8765f456b96",
+        "path": "plugins/dsh-running-prompt-status"
+      },
+      "manifestSha256": "dbb1114871a5dddc02b778938af533335248fefd0b9cfa4e1be8692266794ad9",
+      "manifestUrl": "https://github.com/Bavoch/dsh-plugins/blob/3500db97b668a75d39e19115f199a8765f456b96/plugins/dsh-running-prompt-status/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "@local/dsh-shared-rightbar",
+      "version": "1.1.0",
+      "path": "plugins/dsh-shared-rightbar",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Bavoch/dsh-plugins",
+        "commit": "3500db97b668a75d39e19115f199a8765f456b96",
+        "path": "plugins/dsh-shared-rightbar"
+      },
+      "manifestSha256": "91003f935de2d0d1ddf22acdc5b41edbf8a33175b4f12af6cc6f6804816980e4",
+      "manifestUrl": "https://github.com/Bavoch/dsh-plugins/blob/3500db97b668a75d39e19115f199a8765f456b96/plugins/dsh-shared-rightbar/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "@local/dsh-task-board",
+      "version": "1.1.0",
+      "path": "plugins/dsh-task-board",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Bavoch/dsh-plugins",
+        "commit": "3500db97b668a75d39e19115f199a8765f456b96",
+        "path": "plugins/dsh-task-board"
+      },
+      "manifestSha256": "1ddd83874fa47e0f3bcbcebf41a41e94dce0fd93b69feb5e848b57219e1b1b3c",
+      "manifestUrl": "https://github.com/Bavoch/dsh-plugins/blob/3500db97b668a75d39e19115f199a8765f456b96/plugins/dsh-task-board/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "@local/dsh-thought-stream",
+      "version": "0.1.0",
+      "path": "plugins/dsh-thought-stream",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Bavoch/dsh-plugins",
+        "commit": "3500db97b668a75d39e19115f199a8765f456b96",
+        "path": "plugins/dsh-thought-stream"
+      },
+      "manifestSha256": "4a84d51db3c77a0d4ad2bb2c3dc2ecb3bc704bfddffc0e820026fe2856aaaf93",
+      "manifestUrl": "https://github.com/Bavoch/dsh-plugins/blob/3500db97b668a75d39e19115f199a8765f456b96/plugins/dsh-thought-stream/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "@local/dsh-turn-diff",
+      "version": "0.2.0",
+      "path": "plugins/dsh-turn-diff",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Bavoch/dsh-plugins",
+        "commit": "3500db97b668a75d39e19115f199a8765f456b96",
+        "path": "plugins/dsh-turn-diff"
+      },
+      "manifestSha256": "579394ae0060b577df17f757c5f7c7e53bd0c3b4e0502692ae61ed02d70b49bd",
+      "manifestUrl": "https://github.com/Bavoch/dsh-plugins/blob/3500db97b668a75d39e19115f199a8765f456b96/plugins/dsh-turn-diff/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "@local/general-session-picker",
+      "version": "1.1.1",
+      "path": "plugins/general-session-picker",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Bavoch/dsh-plugins",
+        "commit": "3500db97b668a75d39e19115f199a8765f456b96",
+        "path": "plugins/general-session-picker"
+      },
+      "manifestSha256": "788662908315e6c99e6939e2423fee795f2d56899031f65193c1c8abfcfc69c9",
+      "manifestUrl": "https://github.com/Bavoch/dsh-plugins/blob/3500db97b668a75d39e19115f199a8765f456b96/plugins/general-session-picker/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Bavoch/dsh-plugins",
+    "commit": "3500db97b668a75d39e19115f199a8765f456b96",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "manual_install_review",
+  "finishedAt": "2026-12-13T06:04:59.030Z"
+}

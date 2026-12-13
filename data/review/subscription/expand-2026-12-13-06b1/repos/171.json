@@ -1,0 +1,66 @@
+{
+  "full_name": "ChenneyZhuang/context-budget",
+  "originalPosition": 171,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 171,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-13T06:05:35.217Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "687cd76e3eb417782b4d799d9394138d4b5af086f4327090d4e3c3afb0c354c2",
+      "url": "https://github.com/ChenneyZhuang/context-budget/blob/90f77672b78760ec2f1f3b5c68d12bdc62126b20/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "context-budget",
+      "version": "0.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/ChenneyZhuang/context-budget",
+        "commit": "90f77672b78760ec2f1f3b5c68d12bdc62126b20"
+      },
+      "manifestSha256": "b234fb3443dc9846beca3c89386f91bca05168aab19a32dae826133de214ea9f",
+      "manifestUrl": "https://github.com/ChenneyZhuang/context-budget/blob/90f77672b78760ec2f1f3b5c68d12bdc62126b20/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "context-budget",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1790145264,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/ChenneyZhuang/context-budget",
+              "commit": "90f77672b78760ec2f1f3b5c68d12bdc62126b20"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/ChenneyZhuang/context-budget",
+    "commit": "90f77672b78760ec2f1f3b5c68d12bdc62126b20",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-13T06:05:36.955Z"
+}

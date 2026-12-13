@@ -1,0 +1,74 @@
+{
+  "full_name": "ChenXu233/dsh-gemini-tool-schema",
+  "originalPosition": 161,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 161,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-13T06:05:32.045Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "863749dc583aad74458e5381d268287e7dfd5f316c1ce48accad284b76767a66",
+      "url": "https://github.com/ChenXu233/dsh-gemini-tool-schema/blob/1402f6f56af643c06287cab61058a23a46f455e7/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.zh.md",
+      "sha256": "56ae58b5db74538abb418ccf484442613d32f55189bc2f7bf8fb355bf706c2cb",
+      "url": "https://github.com/ChenXu233/dsh-gemini-tool-schema/blob/1402f6f56af643c06287cab61058a23a46f455e7/README.zh.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-gemini-tool-schema",
+      "version": "0.4.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/ChenXu233/dsh-gemini-tool-schema",
+        "commit": "1402f6f56af643c06287cab61058a23a46f455e7"
+      },
+      "manifestSha256": "546d345a8bf343ba6a3236ee58bfb4444afa59f16e59d54001fa87ea15d5042e",
+      "manifestUrl": "https://github.com/ChenXu233/dsh-gemini-tool-schema/blob/1402f6f56af643c06287cab61058a23a46f455e7/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-gemini-tool-schema",
+        "versions": [
+          {
+            "version": "0.4.0",
+            "publishTimestamp": 1795183860,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/ChenXu233/dsh-gemini-tool-schema",
+              "commit": "1402f6f56af643c06287cab61058a23a46f455e7"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/ChenXu233/dsh-gemini-tool-schema",
+    "commit": "1402f6f56af643c06287cab61058a23a46f455e7",
+    "releaseTags": 3,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-13T06:05:33.796Z"
+}

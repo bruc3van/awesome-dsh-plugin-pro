@@ -1,0 +1,66 @@
+{
+  "full_name": "BeckChiang/dsh-cost-meter",
+  "originalPosition": 31,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 31,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-13T06:04:53.827Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "f9c366998f632461f08c009866aec27c92480674f3bdb7f16126ec800158039f",
+      "url": "https://github.com/BeckChiang/dsh-cost-meter/blob/aa9202c392e4cbff74d811cc3fc9c79eee61ac65/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@beckchiang/dsh-cost-meter",
+      "version": "2.0.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/BeckChiang/dsh-cost-meter",
+        "commit": "aa9202c392e4cbff74d811cc3fc9c79eee61ac65"
+      },
+      "manifestSha256": "ee271dc61b0c08824541f4583f0ed6597ed0062cd4be63e8bafc20f0c70d64d4",
+      "manifestUrl": "https://github.com/BeckChiang/dsh-cost-meter/blob/aa9202c392e4cbff74d811cc3fc9c79eee61ac65/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "@beckchiang/dsh-cost-meter",
+        "versions": [
+          {
+            "version": "2.0.0",
+            "publishTimestamp": 1794624983,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/BeckChiang/dsh-cost-meter",
+              "commit": "aa9202c392e4cbff74d811cc3fc9c79eee61ac65"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/BeckChiang/dsh-cost-meter",
+    "commit": "aa9202c392e4cbff74d811cc3fc9c79eee61ac65",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-13T06:04:55.331Z"
+}

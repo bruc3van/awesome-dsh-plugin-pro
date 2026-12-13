@@ -1,0 +1,132 @@
+{
+  "full_name": "CIBUDAYI3906/dsh-browser-annotate",
+  "originalPosition": 105,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 105,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-13T06:05:16.342Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "a74ee4a7b679a169a7512cbc9838372e356d51025784986ee7141e2bd6b9221c",
+      "url": "https://github.com/CIBUDAYI3906/dsh-browser-annotate/blob/46f45ae1fe8e3532ddb8e729f7adb23627d6a6e4/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "dsh-browser-annotate",
+          "command": "dsh plugin --profile web add dsh-browser-annotate",
+          "profile": "web"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-browser-annotate",
+      "version": "0.1.1",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/CIBUDAYI3906/dsh-browser-annotate",
+        "commit": "46f45ae1fe8e3532ddb8e729f7adb23627d6a6e4"
+      },
+      "manifestSha256": "1b019b587d5369f5366044efb25969370d4946231592133c5041104f88552e19",
+      "manifestUrl": "https://github.com/CIBUDAYI3906/dsh-browser-annotate/blob/46f45ae1fe8e3532ddb8e729f7adb23627d6a6e4/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.2-rc.5 <0.4.0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-browser-annotate",
+        "versions": [
+          {
+            "version": "0.1.1",
+            "publishTimestamp": 1795436018,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/CIBUDAYI3906/dsh-browser-annotate",
+              "commit": "46f45ae1fe8e3532ddb8e729f7adb23627d6a6e4"
+            },
+            "engines": {
+              "dsh": ">=0.2.2-rc.5 <0.4.0"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "target": "dsh-browser-annotate",
+      "origin": "npm",
+      "name": "dsh-browser-annotate",
+      "status": "eligible_metadata",
+      "plugin": {
+        "name": "dsh-browser-annotate",
+        "title": "dsh-browser-annotate",
+        "description": "圈选 DSH 右侧浏览器里的页面元素，把定位信息和修改意见发给 AI（Desktop）",
+        "homepage": "https://github.com/CIBUDAYI3906/dsh-browser-annotate#readme",
+        "repository": {
+          "url": "https://github.com/CIBUDAYI3906/dsh-browser-annotate"
+        },
+        "metadata": {
+          "keywords": [
+            "dsh",
+            "dsh-plugin",
+            "deepseek-harness",
+            "browser",
+            "annotation",
+            "annotate",
+            "element-picker",
+            "html-preview"
+          ]
+        },
+        "versions": [
+          {
+            "version": "0.1.1",
+            "publishTimestamp": 1795436131,
+            "source": {
+              "type": "npm"
+            },
+            "engines": {
+              "dsh": ">=0.2.2-rc.5 <0.4.0"
+            }
+          }
+        ]
+      },
+      "registrySha256": "a7e273e94d147e7aa738cab527f37d88da534d6d36eae5d3ea9af5807f43687f",
+      "evidence": [
+        {
+          "name": "dsh-browser-annotate",
+          "version": "0.1.1",
+          "tarball": "https://registry.npmjs.org/dsh-browser-annotate/-/dsh-browser-annotate-0.1.1.tgz",
+          "integrity": "sha512-zINTK4eqyqsDUe9D94/ViAVRMTqTLhXW7pp5Bm6b/WeFRm0HfQbS4nGvSmYOB+e5zelWCHpx0dMsoLQkzKL5tA=="
+        }
+      ],
+      "diagnostics": [],
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "dsh-browser-annotate",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/CIBUDAYI3906/dsh-browser-annotate",
+    "commit": "46f45ae1fe8e3532ddb8e729f7adb23627d6a6e4",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-13T06:05:17.976Z"
+}

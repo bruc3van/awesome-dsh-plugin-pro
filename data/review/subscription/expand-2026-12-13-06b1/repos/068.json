@@ -1,0 +1,50 @@
+{
+  "full_name": "Boris-boomer/dsh-shepherd",
+  "originalPosition": 68,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 68,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-13T06:05:05.430Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "735b338121eae179b95ca5a42eee0e9b173cc3a53601c39f87e7a04ed49ebe00",
+      "url": "https://github.com/Boris-boomer/dsh-shepherd/blob/cbaf0f47214c333ffc24c40235749b175d60d3d2/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-shepherd",
+      "version": "0.5.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Boris-boomer/dsh-shepherd",
+        "commit": "cbaf0f47214c333ffc24c40235749b175d60d3d2"
+      },
+      "manifestSha256": "f62ed65abc9751687b7c653b45861d18afa7677b20d99a0655e76573cacae86b",
+      "manifestUrl": "https://github.com/Boris-boomer/dsh-shepherd/blob/cbaf0f47214c333ffc24c40235749b175d60d3d2/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Boris-boomer/dsh-shepherd",
+    "commit": "cbaf0f47214c333ffc24c40235749b175d60d3d2",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-13T06:05:07.127Z"
+}

@@ -1,0 +1,69 @@
+{
+  "full_name": "BeyondGu/klein-cat-pet",
+  "originalPosition": 47,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 47,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-13T06:04:59.973Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "f435341eba1e085e6c83c4a176842d20b7d92ab6a25c74cfee287a6d9d6df11d",
+      "url": "https://github.com/BeyondGu/klein-cat-pet/blob/78d65840919b9e848437357ed9b8d6b384e16676/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-klein-cat-pet",
+      "version": "0.1.2",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/BeyondGu/klein-cat-pet",
+        "commit": "78d65840919b9e848437357ed9b8d6b384e16676"
+      },
+      "manifestSha256": "869c9dda1001666c9c26e3e40512e5897edefac2e19c7ccd2151ad50f8c44cfd",
+      "manifestUrl": "https://github.com/BeyondGu/klein-cat-pet/blob/78d65840919b9e848437357ed9b8d6b384e16676/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": "^0.2.0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-klein-cat-pet",
+        "versions": [
+          {
+            "version": "0.1.2",
+            "publishTimestamp": 1794311653,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/BeyondGu/klein-cat-pet",
+              "commit": "78d65840919b9e848437357ed9b8d6b384e16676"
+            },
+            "engines": {
+              "dsh": "^0.2.0"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/BeyondGu/klein-cat-pet",
+    "commit": "78d65840919b9e848437357ed9b8d6b384e16676",
+    "releaseTags": 3,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-13T06:05:01.688Z"
+}

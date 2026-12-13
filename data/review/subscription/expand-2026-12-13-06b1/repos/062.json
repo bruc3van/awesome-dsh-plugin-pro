@@ -1,0 +1,50 @@
+{
+  "full_name": "BlakrPander/dsh-side-chat",
+  "originalPosition": 62,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 62,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-13T06:05:03.952Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "2e16dde8d71e59452bbab041b0bf5f934037353e1a4c42d8f168dd324de66d6b",
+      "url": "https://github.com/BlakrPander/dsh-side-chat/blob/3be054648bd582fe029d9445395ee185cc0fa6f1/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-side-chat",
+      "version": "1.0.1",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/BlakrPander/dsh-side-chat",
+        "commit": "3be054648bd582fe029d9445395ee185cc0fa6f1"
+      },
+      "manifestSha256": "62d800c965a781f396fc44554f4b27d8c738e6339eb882d3e67973a46ba69d0f",
+      "manifestUrl": "https://github.com/BlakrPander/dsh-side-chat/blob/3be054648bd582fe029d9445395ee185cc0fa6f1/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/BlakrPander/dsh-side-chat",
+    "commit": "3be054648bd582fe029d9445395ee185cc0fa6f1",
+    "releaseTags": 2,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "manual_install_review",
+  "finishedAt": "2026-12-13T06:05:05.429Z"
+}

@@ -1,0 +1,66 @@
+{
+  "full_name": "BJ1919810/dsh-session-mail",
+  "originalPosition": 10,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 10,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-13T06:04:48.506Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "617957d30912d417c2767a170fd023a85046dfb592a90e471c9e53b54fa9a61e",
+      "url": "https://github.com/BJ1919810/dsh-session-mail/blob/5845a4a298f23cc60119a02e9a7d2c971dbf83de/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-session-mail",
+      "version": "0.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/BJ1919810/dsh-session-mail",
+        "commit": "5845a4a298f23cc60119a02e9a7d2c971dbf83de"
+      },
+      "manifestSha256": "f8a9612233bc249fa6232309b6b2c876b614db1f8ee247b58d637d5f521e5bef",
+      "manifestUrl": "https://github.com/BJ1919810/dsh-session-mail/blob/5845a4a298f23cc60119a02e9a7d2c971dbf83de/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-session-mail",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1793943607,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/BJ1919810/dsh-session-mail",
+              "commit": "5845a4a298f23cc60119a02e9a7d2c971dbf83de"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/BJ1919810/dsh-session-mail",
+    "commit": "5845a4a298f23cc60119a02e9a7d2c971dbf83de",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-13T06:04:50.063Z"
+}

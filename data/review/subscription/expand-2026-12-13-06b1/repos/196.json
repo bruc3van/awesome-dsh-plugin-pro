@@ -1,0 +1,66 @@
+{
+  "full_name": "Chuyuxuan0v0/deepseek-harness-theme-linen",
+  "originalPosition": 196,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 196,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-13T06:05:41.870Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "2afd096b5b3f68a789bb6c31b09fc928035ea4bc4d8523cbf41ba49c11e85769",
+      "url": "https://github.com/Chuyuxuan0v0/deepseek-harness-theme-linen/blob/4afbb4aae301b2637f11789a924c99553fba3a3d/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-theme-linen",
+      "version": "1.1.2",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Chuyuxuan0v0/deepseek-harness-theme-linen",
+        "commit": "4afbb4aae301b2637f11789a924c99553fba3a3d"
+      },
+      "manifestSha256": "261448d91939d8cf71a567330c81261a4d2ccbfc2731b9b80f264223d6821a9d",
+      "manifestUrl": "https://github.com/Chuyuxuan0v0/deepseek-harness-theme-linen/blob/4afbb4aae301b2637f11789a924c99553fba3a3d/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-theme-linen",
+        "versions": [
+          {
+            "version": "1.1.2",
+            "publishTimestamp": 1793153103,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Chuyuxuan0v0/deepseek-harness-theme-linen",
+              "commit": "4afbb4aae301b2637f11789a924c99553fba3a3d"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Chuyuxuan0v0/deepseek-harness-theme-linen",
+    "commit": "4afbb4aae301b2637f11789a924c99553fba3a3d",
+    "releaseTags": 2,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-13T06:05:43.348Z"
+}

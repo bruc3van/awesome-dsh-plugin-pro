@@ -1,0 +1,42 @@
+{
+  "full_name": "ByxHuster/DSH-Paper-Highlighting-Agent",
+  "originalPosition": 87,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 87,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-13T06:05:11.114Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "paper-highlight",
+      "version": "0.1.0",
+      "path": "packages/paper-highlight",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/ByxHuster/DSH-Paper-Highlighting-Agent",
+        "commit": "c2d6310eab3b3db2bb4a21e178966ae90839be98",
+        "path": "packages/paper-highlight"
+      },
+      "manifestSha256": "175fcaca9880c09a892aad9850eef7cd145ad48c2ff62cef1ade599d748dbf88",
+      "manifestUrl": "https://github.com/ByxHuster/DSH-Paper-Highlighting-Agent/blob/c2d6310eab3b3db2bb4a21e178966ae90839be98/packages/paper-highlight/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/ByxHuster/DSH-Paper-Highlighting-Agent",
+    "commit": "c2d6310eab3b3db2bb4a21e178966ae90839be98",
+    "releaseTags": 24,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-13T06:05:12.577Z"
+}

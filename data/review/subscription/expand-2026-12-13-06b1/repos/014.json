@@ -1,0 +1,50 @@
+{
+  "full_name": "BVCDFRTYUJM/dsh-requirements-checklist",
+  "originalPosition": 14,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 14,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-13T06:04:49.514Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "ce2e84d02fe348d2bd3d2a63ff7ceb652cc60fce03d94fb549e899c1a04df121",
+      "url": "https://github.com/BVCDFRTYUJM/dsh-requirements-checklist/blob/5fa7cfb80b402155e2547245ad954e78bc21dc7f/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-prompt-lens",
+      "version": "0.7.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/BVCDFRTYUJM/dsh-requirements-checklist",
+        "commit": "5fa7cfb80b402155e2547245ad954e78bc21dc7f"
+      },
+      "manifestSha256": "66bc8d00bc05f05209a277ffd639035a3c6fc202379d96e63eafee3e48bce9c2",
+      "manifestUrl": "https://github.com/BVCDFRTYUJM/dsh-requirements-checklist/blob/5fa7cfb80b402155e2547245ad954e78bc21dc7f/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/BVCDFRTYUJM/dsh-requirements-checklist",
+    "commit": "5fa7cfb80b402155e2547245ad954e78bc21dc7f",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-13T06:04:51.010Z"
+}

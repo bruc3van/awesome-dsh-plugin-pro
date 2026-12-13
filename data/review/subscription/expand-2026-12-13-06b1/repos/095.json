@@ -1,0 +1,77 @@
+{
+  "full_name": "CHENJIAMIAN/dsh-editable-send",
+  "originalPosition": 95,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 95,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-13T06:05:13.322Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "3384cc082504a95cf1765e0b8db7f6f3d9c979a299020ac14f3bfb2cdc51accd",
+      "url": "https://github.com/CHENJIAMIAN/dsh-editable-send/blob/81910d8886e2a4019bf3f16918086fc743c573c2/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.en.md",
+      "sha256": "c51f18f919b4dae2cbb983df387a50de80b10e3bf06881e9aeae6f2ed7c78ae7",
+      "url": "https://github.com/CHENJIAMIAN/dsh-editable-send/blob/81910d8886e2a4019bf3f16918086fc743c573c2/README.en.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-editable-send",
+      "version": "1.0.1",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/CHENJIAMIAN/dsh-editable-send",
+        "commit": "81910d8886e2a4019bf3f16918086fc743c573c2"
+      },
+      "manifestSha256": "08cf2f950bdb28b308f373fcb6056d6a83adcae8d938effa03a148884fc66355",
+      "manifestUrl": "https://github.com/CHENJIAMIAN/dsh-editable-send/blob/81910d8886e2a4019bf3f16918086fc743c573c2/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.1-rc.2 <0.4.0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-editable-send",
+        "versions": [
+          {
+            "version": "1.0.1",
+            "publishTimestamp": 1797009839,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/CHENJIAMIAN/dsh-editable-send",
+              "commit": "81910d8886e2a4019bf3f16918086fc743c573c2"
+            },
+            "engines": {
+              "dsh": ">=0.2.1-rc.2 <0.4.0"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/CHENJIAMIAN/dsh-editable-send",
+    "commit": "81910d8886e2a4019bf3f16918086fc743c573c2",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-13T06:05:15.288Z"
+}

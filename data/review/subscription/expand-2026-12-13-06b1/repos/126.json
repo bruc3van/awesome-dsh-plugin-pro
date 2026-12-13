@@ -1,0 +1,147 @@
+{
+  "full_name": "Calvin-Xia/dsh-error-museum",
+  "originalPosition": 126,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 126,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-13T06:05:22.127Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "353b902683e7db24fab62059348bb54bda2b4ce6e0c10d84ccce922740704116",
+      "url": "https://github.com/Calvin-Xia/dsh-error-museum/blob/fc217612c0c78066303f4294bc228fbd3183bfb1/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "dsh-error-museum",
+          "command": "dsh plugin --profile <profile> add dsh-error-museum",
+          "profile": "default"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-error-museum",
+      "version": "0.3.1",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Calvin-Xia/dsh-error-museum",
+        "commit": "fc217612c0c78066303f4294bc228fbd3183bfb1"
+      },
+      "manifestSha256": "9c10a00db5901e9aaaf76222c1c2ffee823af50cde8f49bbf635520efe7091c6",
+      "manifestUrl": "https://github.com/Calvin-Xia/dsh-error-museum/blob/fc217612c0c78066303f4294bc228fbd3183bfb1/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-error-museum",
+        "versions": [
+          {
+            "version": "0.3.1",
+            "publishTimestamp": 1795530861,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Calvin-Xia/dsh-error-museum",
+              "commit": "fc217612c0c78066303f4294bc228fbd3183bfb1"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "target": "dsh-error-museum",
+      "origin": "npm",
+      "name": "dsh-error-museum",
+      "status": "eligible_metadata",
+      "plugin": {
+        "name": "dsh-error-museum",
+        "title": {
+          "en": "The Error Museum",
+          "zh": "错误博物馆"
+        },
+        "description": {
+          "en": "Turns the last 30 days (7 / 30 / 90 selectable) of confirmed failures into exhibits: each hall shows how the model handled the failure (restoration / retries / handed back / stalled), every exhibit keeps the real trajectory around the failure and the verbatim error, and the panel detects whether the model named its own mistake before continuing (regret). Above the halls: collection stats, a species wall, and curator's notes written only from this window's exhibits. The Sessions tab keeps the original risk board and the configured-model audit. Open it from the left rail's panel list. Session logs are read locally; a model request happens only when you press the audit button.",
+          "zh": "把最近 30 天（可切 7 / 30 / 90 天）的可确认失败做成展品：每个展厅按模型失败之后的处置陈列（复原 / 重试 / 交还 / 搁置），每件展品保留失败前后的真实轨迹与错误原文，并检测模型是否在继续之前明确承认了自己的错误（自省 / regret）。上方是馆藏概览、藏品类型墙与只根据本期展品写成的策展人按语；「会话」页签保留原有会话看板与用默认模型深挖的能力。入口在左侧栏面板列表的「错误博物馆」。会话日志只在本机读取；点「用模型深挖」时才会向已配置的模型发送该会话的日志摘要。"
+        },
+        "author": "Calvin-Xia",
+        "homepage": "https://github.com/Calvin-Xia/dsh-error-museum#readme",
+        "repository": {
+          "url": "https://github.com/Calvin-Xia/dsh-error-museum"
+        },
+        "metadata": {
+          "keywords": [
+            "deepseek-harness",
+            "dsh",
+            "dsh-plugin",
+            "cordis",
+            "plugin",
+            "session",
+            "insights",
+            "museum",
+            "errors",
+            "dashboard"
+          ]
+        },
+        "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCIgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiBmaWxsPSJub25lIj48cGF0aCBkPSJNOCAyNCAzMiA5bDI0IDE1IiBzdHJva2U9ImN1cnJlbnRDb2xvciIgc3Ryb2tlLXdpZHRoPSIzLjIiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxwYXRoIGQ9Ik0xMSAyNGg0MiIgc3Ryb2tlPSJjdXJyZW50Q29sb3IiIHN0cm9rZS13aWR0aD0iMy4yIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48cGF0aCBkPSJNMTcgMjl2MjBNMjcgMjl2MjBNMzcgMjl2MjBNNDcgMjl2MjAiIHN0cm9rZT0iY3VycmVudENvbG9yIiBzdHJva2Utd2lkdGg9IjMuMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PHBhdGggZD0iTTExIDUzaDQyTTE1IDQ5aDM0IiBzdHJva2U9ImN1cnJlbnRDb2xvciIgc3Ryb2tlLXdpZHRoPSIzLjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxjaXJjbGUgY3g9IjMyIiBjeT0iMTgiIHI9IjIuNCIgZmlsbD0iY3VycmVudENvbG9yIi8+PC9zdmc+",
+        "versions": [
+          {
+            "version": "0.3.1",
+            "publishTimestamp": 1795530864,
+            "source": {
+              "type": "npm"
+            }
+          }
+        ]
+      },
+      "registrySha256": "c483927968a37671774b7ecb34f13c7e0388f75c6f2779ffdcf51637e28f984c",
+      "evidence": [
+        {
+          "name": "dsh-error-museum",
+          "version": "0.3.1",
+          "tarball": "https://registry.npmjs.org/dsh-error-museum/-/dsh-error-museum-0.3.1.tgz",
+          "integrity": "sha512-0VkaqaQVKDOJT2YKjvx8Vz/em88kW+aRz5Kv3xP9jL0U4DBuqIzFhQXuuvyXrE7uL7w+ScIXzcGJoGzEY4Xyxg=="
+        }
+      ],
+      "diagnostics": [
+        {
+          "name": "dsh-error-museum",
+          "code": "icon_optimized",
+          "status": "info",
+          "reason": "内嵌 SVG 图标精简或转为不超过 72px 的 WebP",
+          "inputSha256": "c8d73ab7b5f650866916b5af00795caac5d3e7257b63cce6704fa1bec59c8260",
+          "outputSha256": "8a50c495c295e1a0053ed9ec51542c7595847d4f1d95b43f9d185bf90c429f7c",
+          "inputBytes": 578,
+          "outputBytes": 561
+        }
+      ],
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "dsh-error-museum",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Calvin-Xia/dsh-error-museum",
+    "commit": "fc217612c0c78066303f4294bc228fbd3183bfb1",
+    "releaseTags": 2,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-13T06:05:23.663Z"
+}

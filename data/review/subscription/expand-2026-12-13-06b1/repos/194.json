@@ -1,0 +1,69 @@
+{
+  "full_name": "Chronicle-IRAS/dsh-wandao",
+  "originalPosition": 194,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 194,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-13T06:05:41.614Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "c5b2ad38dffeeee161cfb92c52266be647cf988caa2e19d53d58f7b28a4fc483",
+      "url": "https://github.com/Chronicle-IRAS/dsh-wandao/blob/8ff6101fad3b3b14a27f116b849745b85222f51d/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@chronicle-iras/dsh-wandao",
+      "version": "0.3.5",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Chronicle-IRAS/dsh-wandao",
+        "commit": "8ff6101fad3b3b14a27f116b849745b85222f51d"
+      },
+      "manifestSha256": "8f176efd180bdf356d52f1dd5689e9bb26ad35f4802a3c2eb4361dadb5604ca0",
+      "manifestUrl": "https://github.com/Chronicle-IRAS/dsh-wandao/blob/8ff6101fad3b3b14a27f116b849745b85222f51d/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": "0.2.2-rc.1",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "@chronicle-iras/dsh-wandao",
+        "versions": [
+          {
+            "version": "0.3.5",
+            "publishTimestamp": 1795082117,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Chronicle-IRAS/dsh-wandao",
+              "commit": "8ff6101fad3b3b14a27f116b849745b85222f51d"
+            },
+            "engines": {
+              "dsh": "0.2.2-rc.1"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Chronicle-IRAS/dsh-wandao",
+    "commit": "8ff6101fad3b3b14a27f116b849745b85222f51d",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-13T06:05:43.431Z"
+}
