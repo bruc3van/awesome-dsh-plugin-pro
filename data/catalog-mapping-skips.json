@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-12",
+  "updated_at": "2026-12-13",
   "entries": {
     "daha1216/dsh-adult-tension": {
       "reason": "Agent Skill（原生 SKILL）：`skill/adult-tension/` 含 SKILL.md + references + 运行时，安装方式是把该目录复制进 ~/.dsh/skills/，没有 cordis 插件或 dsh bundle 清单",
@@ -629,6 +629,86 @@
     "sssogin/malts": {
       "reason": "Multi-host skill/MCP lifecycle installer (Install-MALTS.ps1 copies workflows into ~/.dsh); DeepSeek Harness adapter is skills/MCP, not a dsh plugin add target",
       "date": "2026-12-12"
+    },
+    "sudoun/memo_harness": {
+      "reason": "Posterior Memory Harness 是可移植 Agent Skill（SKILL.md）+ PyPI 包 posterior-memory-harness；安装是 pip 与 clone 到 ~/.dsh/skills/，无 cordis 插件或 dsh bundle。",
+      "date": "2026-12-13"
+    },
+    "tobycai/image-mcp": {
+      "reason": "Pillow 本地图片 MCP server（stdio JSON-RPC），经 @deepseek-ai/dsh-mcp-client 手写 cordis.patch.yml 接入；不是 DSH 插件/bundle。npm 上 image-mcp 属 iplanwebsites/image-mcp。",
+      "date": "2026-12-13"
+    },
+    "v587d/dsh-icons-viewer": {
+      "reason": "DSH UI 图标索引文档（从 @deepseek-ai/dsh-client-ui-primitives 提取 SVG 供开发者复制导出名），package.json 为 private、无 dsh bundle，不是可安装插件。",
+      "date": "2026-12-13"
+    },
+    "vicfei/dsh-freqtrade": {
+      "reason": "Agent skill（根目录 SKILL.md）+ Python 策略机器人 CLI，无 cordis 插件/dsh bundle。README 安装是 clone 后 `python3 scripts/bot.py`；npm 上 dsh-freqtrade@0.0.1 仅 2 文件占位包。",
+      "date": "2026-12-13"
+    },
+    "vicfei/dsh-hummingbot": {
+      "reason": "Agent skill（根目录 SKILL.md）+ Python 做市模拟 CLI，无 cordis 插件/dsh bundle。README 安装是 clone 后 `python3 scripts/mm_sim.py`；npm 上 dsh-hummingbot@0.0.1 仅 2 文件占位包。",
+      "date": "2026-12-13"
+    },
+    "vicfei/dsh-nautilus_trader": {
+      "reason": "Agent skill（根目录 SKILL.md）+ Python NautilusTrader 桥，无 cordis 插件/dsh bundle。README 安装是 pip 装 nautilus_trader 后跑 `python3 scripts/nautilus_bridge.py`。",
+      "date": "2026-12-13"
+    },
+    "vicfei/dsh-quantlib": {
+      "reason": "Agent skill（根目录 SKILL.md）+ Python 期权定价 CLI，无 cordis 插件/dsh bundle。README 安装是 clone 后 `python3 scripts/pricing.py`；npm 上 dsh-quantlib@0.0.1 仅 2 文件占位包。",
+      "date": "2026-12-13"
+    },
+    "weft-audit/dsh-judgement": {
+      "reason": "DSH skill 包（skills/judgement/SKILL.md，中英 20 条判断力清单），靠 skill-filesystem customSkillDirs 指向 skills/ 发现；无 cordis 插件、无 dsh bundle。",
+      "date": "2026-12-13"
+    },
+    "woaichina123/guitar-tab-maker": {
+      "reason": "agent skill bundle（SKILL.md + Python 扒谱脚本），安装是复制到 ~/.dsh/skills/，无 cordis 插件或 dsh bundle。",
+      "date": "2026-12-13"
+    },
+    "writecasually/deepseek-harness-plugins": {
+      "reason": "DSH 社区插件汇总站（GitHub Pages + docs/plugins.json awesome-list），本身不是可安装插件。",
+      "date": "2026-12-13"
+    },
+    "x-mug/dsh-plugins": {
+      "reason": "合集索引（submodule 挂 4 个独立插件仓）。README 明说本仓库不能当作插件安装；根包 private、无 dsh bundle。",
+      "date": "2026-12-13"
+    },
+    "yanggaihao5-sys/dsh-sci-figures": {
+      "reason": "DSH agent skill（SKILL.md + 科研作图脚本），复制到 ~/.dsh/skills/sci-figures，无 cordis 插件或 dsh bundle。",
+      "date": "2026-12-13"
+    },
+    "yellpoliovirusvaccine37/dsh-launcher": {
+      "reason": "Windows 桌面启动器（双击启动 DSH），README 几乎为空且无 package.json/cordis 清单，不是可安装 DSH 插件。",
+      "date": "2026-12-13"
+    },
+    "yoobinkim541/dsh-figma-mcp": {
+      "reason": "Figma MCP stdio 桥，经 @deepseek-ai/dsh-mcp-client 手写 cordis.patch.yml 接入；不是 DSH 插件/bundle。npm 上 dsh-figma-mcp 属 lubanqihao9875/dsh-figma-mcp。",
+      "date": "2026-12-13"
+    },
+    "zdjmrq/dsh-text-open-source": {
+      "reason": "已废弃的文字开源枢纽：只存插件描述/提示词（plugins/*.md），让 AI 复刻；仓库本身不是可安装 DSH 插件。",
+      "date": "2026-12-13"
+    },
+    "zhinuorao-ship-it/dsh-ascii-binary": {
+      "reason": "dsh-ascii-ocean 的 client.js 补丁副本：apply.ps1 覆盖已安装包文件，不是独立 cordis 插件。npm 无 dsh-ascii-binary。",
+      "date": "2026-12-13"
+    },
+    "zhucy123/dsh-delegation": {
+      "reason": "给任意编码 agent 调用本机 DSH 的 CLI + SKILL.md（装进 .codex/skills）；DSH 是被调用对象，不是可装入 DSH 的插件。",
+      "date": "2026-12-13"
+    },
+    "15926719006/dsh-plugins-market": {
+      "reason": "个人 DSH 插件市场索引（GitHub Pages Format 1 index.json），使用者在发现页添加索引源，仓库本身不是可安装的 DSH 插件包。",
+      "date": "2026-12-13"
+    },
+    "1x1-lab/dsh-start": {
+      "reason": "跨平台 Tauri 桌面启动器/托管壳：一键安装并自启动 DSH 进程，产物是 NSIS/dmg/deb/AppImage，不是 DSH 插件。",
+      "date": "2026-12-13"
+    },
+    "2073493463-crypto/dsh-splash-animation-setup": {
+      "reason": "第三方开屏插件 dsh-splash-animation 的安装指南与 PowerShell 脚本，明确不含插件代码；属文档/安装器，不是 DSH 插件。",
+      "date": "2026-12-13"
     }
   }
 }

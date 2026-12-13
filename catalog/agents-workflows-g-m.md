@@ -4,9 +4,9 @@ DSH 插件全量目录的「Agent、自动化与工作流（G–M）」分册 / 
 
 [← 目录总览 / Catalog index](../CATALOG.md) · [中文首页](../README.md) · [English home](../README_EN.md) · [Star Top 200](../TOP200.md) · [JSON data](../data/repositories.json)
 
-- 本册收录 / Entries in this volume: **1758**
+- 本册收录 / Entries in this volume: **1763**
 - 快照日期 / Snapshot date: **2026-12-12 UTC**
-- 最近人工复核 / Last review merge: **2026-12-12**
+- 最近人工复核 / Last review merge: **2026-12-13**
 
 | Project | Description | Language | Stars | License | Updated |
 | --- | --- | --- | ---: | --- | --- |
@@ -888,6 +888,7 @@ DSH 插件全量目录的「Agent、自动化与工作流（G–M）」分册 / 
 | [Gcd1949/dsh-tools](https://github.com/Gcd1949/dsh-tools) | DeepSeek Harness (dsh) utilities: session-manager plugin &amp; Windows control panel | C# | 0 | MIT | 2026-08-21 |
 | [gechengli/dsh-checkpoint](https://github.com/gechengli/dsh-checkpoint) | 给 agent 的每一步操作自动打快照，后悔随时回滚 | Python | 0 | — | 2026-11-27 |
 | [gechengli/dsh-scope-guard](https://github.com/gechengli/dsh-scope-guard) | Block out-of-scope coding-agent writes and restricted commands before DeepSeek Harness runs them. | JavaScript | 0 | — | 2026-11-27 |
+| [gehuhu/dsh-claude-bridge-sync](https://github.com/gehuhu/dsh-claude-bridge-sync) | Claude Code memory/skills bridge for DeepSeek Harness 0.2.x — synchronous rewrite of dsh-plugin-claude-bridge with correct project-path encoding and tiered memory injection | JavaScript | 0 | MIT | 2026-12-11 |
 | [GemChance/dsh-chinese-minimal-mode](https://github.com/GemChance/dsh-chinese-minimal-mode) | DeepSeek Harness Minimal preset with an editable Markdown system prompt | JavaScript | 0 | MIT | 2026-10-07 |
 | [geml-spec/gemworks](https://github.com/geml-spec/gemworks) | GEML workflows for coding agents: a Claude Code plugin (a band above the prompt, a board), DeepSeek Harness and Pi adapters, an MCP server and a CLI. | TypeScript | 0 | AGPL-3.0 | 2026-11-12 |
 | [gengmao/dsh-session-s3](https://github.com/gengmao/dsh-session-s3) | Community DSH plugin: S3-backed SessionPersistence (wal3-Lite). Immutable JSONL fragments + CAS manifest. | TypeScript | 0 | MIT | 2026-09-12 |
@@ -981,6 +982,7 @@ DSH 插件全量目录的「Agent、自动化与工作流（G–M）」分册 / 
 | [Hashing2030/dsh-bulwark](https://github.com/Hashing2030/dsh-bulwark) | DSH plugin: enforce AI rules and protect tools/paths from accidental modification. | TypeScript | 0 | MIT | 2026-10-11 |
 | [HatsuneMiku030/dsh-dotnet-skills](https://github.com/HatsuneMiku030/dsh-dotnet-skills) | DeepSeek Harness plugin: install the .NET team's agent skills (github.com/dotnet/skills) as DSH skills, with a sidebar manager page. | JavaScript | 0 | MIT | 2026-12-04 |
 | [HatsuneMiku030/dsh-skills-manager](https://github.com/HatsuneMiku030/dsh-skills-manager) | DeepSeek Harness plugin: manage every non-official skill — group tree, global/workspace scope, per-conversation picker. | JavaScript | 0 | MIT | 2026-12-04 |
+| [Hawking300Lee/dsh-skill-creator-hawking300](https://github.com/Hawking300Lee/dsh-skill-creator-hawking300) | DeepSeek Harness 插件：问答式把一段长推理蒸馏成可复用的 SKILL.md，附 /zh-grill-me 拷问命令。/ A DeepSeek Harness plugin that distils long reasoning into a reusable SKILL.md through an interview, plus a /zh-grill-me cross-examination command. | JavaScript | 0 | MIT | 2026-12-12 |
 | [hawkqiang/dsh-tool-slice](https://github.com/hawkqiang/dsh-tool-slice) | DSH plugin: per-conversation tool switches, named scenarios, and a slice workflow that runs one plan step per fresh subagent to keep local small models focused. | JavaScript | 0 | MIT | 2026-11-20 |
 | [hbx111/dsh-unlock](https://github.com/hbx111/dsh-unlock) | DSH 插件：给系统提示词挂上宽松内容政策与末尾兜底段，并把别处带来的严格 content_policy 块就地换掉 | JavaScript | 0 | MIT | 2026-11-26 |
 | [HCQM/dsh-session-merge](https://github.com/HCQM/dsh-session-merge) | Merge or append DSH sessions through DSH's own writer — fork clone, full copy, time-window mix, JSONL range write. Never edits session files on disk. | JavaScript | 0 | MIT | 2026-11-13 |
@@ -1064,6 +1066,7 @@ DSH 插件全量目录的「Agent、自动化与工作流（G–M）」分册 / 
 | [huangjua/dsh-session-index](https://github.com/huangjua/dsh-session-index) | 🔍 Full-text session search &amp; bookmarking engine for DSH with native CJK substring search | TypeScript | 0 | BSD-3-Clause | 2026-10-02 |
 | [HuangLM03/dsh-plugin-session-archive](https://github.com/HuangLM03/dsh-plugin-session-archive) | Browse and permanently delete archived DeepSeek Harness sessions from the sidebar footer. | JavaScript | 0 | MIT | 2026-11-09 |
 | [huangminzhe/dsh-conversation-deleter](https://github.com/huangminzhe/dsh-conversation-deleter) | DeepSeek Harness plugin: list archived conversations by workspace in Settings and delete the selected ones while keeping the files they created. | JavaScript | 0 | — | 2026-11-21 |
+| [huangziyuan-general/taichu-memory](https://github.com/huangziyuan-general/taichu-memory) | 太初 Taichu — append-only 的时点世界模型账本：谁在第 N 轮以为世界是什么样、欠着什么账、状态如何演化。写入须证据、时点可重放、零模型可判定，自带召回评测；DSH 插件即装即用。An append-only point-in-time world-model ledger. | JavaScript | 0 | Apache-2.0 | 2026-12-12 |
 | [HuanLinOTO/dsh-plugin-preface-context](https://github.com/HuanLinOTO/dsh-plugin-preface-context) | 在每次会话开头固定注入一段用户配置的文本上下文（设置页输入框可编辑），作为模型可见的 instructions 注入第一轮请求。 \| Injects a user-configured text block as model-visible instructions context at the start of every DSH session (editable from the settings page). | TypeScript | 0 | — | 2026-11-07 |
 | [HuanLinOTO/dsh-plugin-toolsets](https://github.com/HuanLinOTO/dsh-plugin-toolsets) | 按需加载命名工具集：一条目录 + get_tools 元工具，把工具 schema 的上下文成本推迟到模型确认需要时 \| On-demand toolset loading: a catalog plus a get_tools meta-tool that defers tool-schema cost until the model asks | TypeScript | 0 | — | 2026-11-07 |
 | [HuanLinOTO/dsh-plugin-workspace-system](https://github.com/HuanLinOTO/dsh-plugin-workspace-system) | 按 workspace 注入一段用户可编辑的 system 提示词，sidebar 面板内编辑、保存后下一轮生效 \| Workspace-scoped user-editable system-prompt section with a sidebar editor | TypeScript | 0 | — | 2026-11-07 |
@@ -1152,6 +1155,7 @@ DSH 插件全量目录的「Agent、自动化与工作流（G–M）」分册 / 
 | [JackZo400/dsh-group-feed](https://github.com/JackZo400/dsh-group-feed) | dsh 插件：群聊上下文投喂——非 @ 的消息攒批挂进上下文（零 token、不唤醒模型），每天再压成日结 · Batched group-chat context feeding for dsh: zero-token injection plus daily digests. | JavaScript | 0 | MIT | 2026-09-27 |
 | [JadeL-Kemo/dsh-session-delete-menu](https://github.com/JadeL-Kemo/dsh-session-delete-menu) | DSH 桌面版会话右键菜单「删除会话」插件（软删除，24 小时内可恢复） | JavaScript | 0 | MIT | 2026-11-12 |
 | [jalllychun/dsh-managed-approval](https://github.com/jalllychun/dsh-managed-approval) | Codex-inspired managed approval for DeepSeek Harness | TypeScript | 0 | MIT | 2026-08-17 |
+| [janpauldahlke/dsh-cache-pilot](https://github.com/janpauldahlke/dsh-cache-pilot) | KV-cache warmth indicator, smart compaction router, and closed-form EOQ cost-optimum cockpit for DeepSeek Harness (dsh) | TypeScript | 0 | MIT | 2026-12-12 |
 | [jarvisai615-debug/dsh-plugin-a-gate-must-read-what-the-reader-reads](https://github.com/jarvisai615-debug/dsh-plugin-a-gate-must-read-what-the-reader-reads) | a-gate-must-read-what-the-reader-reads: a skill published from Jarvis | — | 0 | NOASSERTION | 2026-09-26 |
 | [jarvisai615-debug/dsh-plugin-reply-short](https://github.com/jarvisai615-debug/dsh-plugin-reply-short) | reply-short: a skill published from Jarvis | — | 0 | NOASSERTION | 2026-09-26 |
 | [jarvisai615-debug/dsh-plugin-the-supervisor-also-sleeps](https://github.com/jarvisai615-debug/dsh-plugin-the-supervisor-also-sleeps) | the-supervisor-also-sleeps: a skill published from Jarvis | — | 0 | NOASSERTION | 2026-09-26 |
@@ -1528,6 +1532,7 @@ DSH 插件全量目录的「Agent、自动化与工作流（G–M）」分册 / 
 | [Lqg97/dsh-session-suspend](https://github.com/Lqg97/dsh-session-suspend) | DSH（DeepSeek Harness）侧边栏会话挂起插件：把空闲会话收进底部「已挂起」折叠组，可逐个/整批恢复 | JavaScript | 0 | MIT | 2026-11-03 |
 | [lqq151510/dsh-computer-use](https://github.com/lqq151510/dsh-computer-use) | macOS computer-use plugin for DeepSeek Harness: seven computer_* tools for screenshots, accessibility-tree reading, Vision OCR, and mouse/keyboard control. | JavaScript | 0 | MIT | 2026-11-05 |
 | [LSAI2023/dsh-ide-context](https://github.com/LSAI2023/dsh-ide-context) | dsh-ide-context — DeepSeek Harness bundle: inject your IDE's open files and current selection into each turn (IntelliJ IDEA &amp; VS Code). | TypeScript | 0 | MIT | 2026-09-12 |
+| [LShang001/dsh-skill-budget](https://github.com/LShang001/dsh-skill-budget) | DeepSeek Harness 按需技能目录：只推荐当前任务相关技能，支持 Agent 全库补查和本地检索。 | JavaScript | 0 | MIT | 2026-12-12 |
 | [Lstalu/dsh-prompt-polish](https://github.com/Lstalu/dsh-prompt-polish) | DSH 插件：输入框工具行里的「优化」按钮——按一下用当前默认模型改写草稿提示词，结果回填可继续编辑 | JavaScript | 0 | MIT | 2026-10-26 |
 | [lt123456b/dsh-global-fonts](https://github.com/lt123456b/dsh-global-fonts) | Pin a fixed font table (Source Han Sans/Serif) into the DSH system prompt so the model never re-detects or asks about fonts; ships a settings panel to remap every role. | JavaScript | 0 | MIT | 2026-11-19 |
 | [LTP414/dsh-btw-marginalia](https://github.com/LTP414/dsh-btw-marginalia) | Read-only /btw side questions for DeepSeek Harness: fork the current session, ask in the margin, keep the main transcript untouched. DeepSeek Harness 的 /btw 只读旁问：fork 当前会话、答案留在页边，不污染主对话。Host + Web Client 插件。 | TypeScript | 0 | Apache-2.0 | 2026-11-04 |

@@ -4,9 +4,9 @@ DSH 插件全量目录的「Agent、自动化与工作流（A–F）」分册 / 
 
 [← 目录总览 / Catalog index](../CATALOG.md) · [中文首页](../README.md) · [English home](../README_EN.md) · [Star Top 200](../TOP200.md) · [JSON data](../data/repositories.json)
 
-- 本册收录 / Entries in this volume: **1570**
+- 本册收录 / Entries in this volume: **1573**
 - 快照日期 / Snapshot date: **2026-12-12 UTC**
-- 最近人工复核 / Last review merge: **2026-12-12**
+- 最近人工复核 / Last review merge: **2026-12-13**
 
 | Project | Description | Language | Stars | License | Updated |
 | --- | --- | --- | ---: | --- | --- |
@@ -699,6 +699,7 @@ DSH 插件全量目录的「Agent、自动化与工作流（A–F）」分册 / 
 | [daxianya/dsh-session-manager](https://github.com/daxianya/dsh-session-manager) | DeepSeek Harness 会话管理插件：在侧边栏列出会话，按时间/体积/回合排序，勾选批量硬删除，支持清理空会话与失效记录 | JavaScript | 1 | MIT | 2026-10-23 |
 | [DDDFXYqiming/dsh-session-recap](https://github.com/DDDFXYqiming/dsh-session-recap) | Session recap plugin for DeepSeek Harness (Claude Code-style away summaries) | JavaScript | 1 | MIT | 2026-10-29 |
 | [DDDMUC/dsh-bare-preset](https://github.com/DDDMUC/dsh-bare-preset) | DSH 裸模模式预设（插件形态）：空系统提示词、零工具、零运行时上下文 | JavaScript | 1 | MIT | 2026-12-08 |
+| [DDNdles/dsh-orchestrator](https://github.com/DDNdles/dsh-orchestrator) | Local-first planner and executor model orchestration for DeepSeek Harness, with a native composer control and same-turn hand-offs | TypeScript | 1 | Apache-2.0 | 2026-12-12 |
 | [DDTomTom/dsh-code-pipeline](https://github.com/DDTomTom/dsh-code-pipeline) | DSH 复合代码开发流水线插件：Sol/Opus/DeepSeek 分阶段协作、独立验收、进度浮窗、逐环节模型与推理等级设置、中英双语 | JavaScript | 1 | MIT | 2026-11-20 |
 | [deadbushxw/dsh-self-restart](https://github.com/deadbushxw/dsh-self-restart) | DSH 桌面端插件：改完插件后由 AI 自己触发重启，重启完在同一条会话里接着往下做，并补上打包版桌面端缺失的「刷新界面」入口 \| DSH (DeepSeek Harness) desktop plugin: restarts the app from a tool call, resumes the same conversation, and adds the page-reload entry point the packaged desktop build lacks | JavaScript | 1 | MIT | 2026-10-06 |
 | [dearacknowl/dsh-tavern-knock-knock](https://github.com/dearacknowl/dsh-tavern-knock-knock) | DSH Tavern 长局后续提醒插件：记录约定、托办与来信，到时间提醒正文 | JavaScript | 1 | MIT | 2026-10-18 |
@@ -1257,6 +1258,7 @@ DSH 插件全量目录的「Agent、自动化与工作流（A–F）」分册 / 
 | [CODERH42/dsh-compact-kit](https://github.com/CODERH42/dsh-compact-kit) | 上下文压缩的时机管理：水位提醒 + 主动压缩，两个开关可独立关闭。配套 SKILL.md 提供通用的压缩时机判据。 | JavaScript | 0 | MIT | 2026-11-24 |
 | [cofy-x/dsh-evolver](https://github.com/cofy-x/dsh-evolver) | Auditable, verifier-gated self-evolution for DeepSeek Harness. | JavaScript | 0 | MIT | 2026-09-11 |
 | [ColaFly-if/dsh-acceptance-gate](https://github.com/ColaFly-if/dsh-acceptance-gate) | DSH 验收闭环插件：改动先登记验收单，插件自己跑证据，没清零不许收尾。 | JavaScript | 0 | MIT | 2026-11-16 |
+| [colin4k/dsh-del-msg](https://github.com/colin4k/dsh-del-msg) | DSH bundle: delete a conversation range from the model-visible context through a dedicated Conversation View. | JavaScript | 0 | MIT | 2026-12-12 |
 | [Congcong19655/dsh-projects](https://github.com/Congcong19655/dsh-projects) | claude project style experience in deepseek harness  | JavaScript | 0 | MIT | 2026-11-15 |
 | [coolluo/dsh-plugin-artemis](https://github.com/coolluo/dsh-plugin-artemis) | dsh-plugin-artemis | JavaScript | 0 | MIT | 2026-11-02 |
 | [CoolrfulDARkness/dsh-handover-protocol](https://github.com/CoolrfulDARkness/dsh-handover-protocol) | 会话头部的标准化交接手续开关按钮，按会话记忆开关状态，注入交接协议指针与全套触发词手续。 | JavaScript | 0 | MIT | 2026-11-20 |
@@ -1567,6 +1569,7 @@ DSH 插件全量目录的「Agent、自动化与工作流（A–F）」分册 / 
 | [FrankieeW/dsh-remote-agents](https://github.com/FrankieeW/dsh-remote-agents) | Unified DSH workspaces for Claude Code, Codex and OMP, with local and SSH conversations, tool approvals and persistent history. | JavaScript | 0 | MIT | 2026-11-08 |
 | [Fred-wizard/dsh-session-assistant](https://github.com/Fred-wizard/dsh-session-assistant) | DSH Session Assistant: pinned and recent sessions with local Codex conversation and memory import | JavaScript | 0 | MIT | 2026-11-26 |
 | [free5394/dsh-prompt-optimizer-plus](https://github.com/free5394/dsh-prompt-optimizer-plus) | DSH 插件：输入框内一键优化提示词，vendor 上游 prompt-optimizer 模板并保持逐字保真（AGPL-3.0-only） | TypeScript | 0 | AGPL-3.0 | 2026-12-03 |
+| [freezeLUO/DSH-rules](https://github.com/freezeLUO/DSH-rules) | DeepSeek Harness 规则管理插件：用户规则（对所有工作区生效）与工作区规则（仅当前工作区生效），已启用规则自动注入 Agent 系统提示词；提供设置页与 Agent 工具。Rules manager plugin for DSH. | JavaScript | 0 | MIT | 2026-12-11 |
 | [FrontierMindLab/dsh-quick-compact](https://github.com/FrontierMindLab/dsh-quick-compact) | DSH composer 上下文小环 + 一键 /compact：看用量、看构成、点一下压缩（客户端插件，无遥测、无第三方上报） | JavaScript | 0 | MIT | 2026-11-08 |
 | [frostnova04/dsh-permission-guard](https://github.com/frostnova04/dsh-permission-guard) | A Permission Settings page for DSH: one button makes every new session default to full access, and existing sessions can be allowlisted one by one. | JavaScript | 0 | MIT | 2026-11-04 |
 | [FrozMN/dsh-session-adopt](https://github.com/FrozMN/dsh-session-adopt) | DeepSeek Harness plugin: adopts sessions created outside the running window and imports sessions from other local agent harnesses (pi) as native DSH sessions in matching or new Workspaces. | JavaScript | 0 | MIT | 2026-11-11 |

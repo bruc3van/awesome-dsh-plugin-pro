@@ -4,9 +4,9 @@ DSH 插件全量目录的「开发者工具（A–F）」分册 / The "Developer
 
 [← 目录总览 / Catalog index](../CATALOG.md) · [中文首页](../README.md) · [English home](../README_EN.md) · [Star Top 200](../TOP200.md) · [JSON data](../data/repositories.json)
 
-- 本册收录 / Entries in this volume: **1566**
+- 本册收录 / Entries in this volume: **1568**
 - 快照日期 / Snapshot date: **2026-12-12 UTC**
-- 最近人工复核 / Last review merge: **2026-12-12**
+- 最近人工复核 / Last review merge: **2026-12-13**
 
 | Project | Description | Language | Stars | License | Updated |
 | --- | --- | --- | ---: | --- | --- |
@@ -978,6 +978,7 @@ DSH 插件全量目录的「开发者工具（A–F）」分册 / The "Developer
 | [amzingluo/dsh-py-runner](https://github.com/amzingluo/dsh-py-runner) | VSCode-style Python run/debug console for the DeepSeek Harness (DSH) sidebar: open a .py file, hit Run or Debug, watch the output stream live. | JavaScript | 0 | MIT | 2026-11-15 |
 | [analystsandeep/Chatgpt-DSH](https://github.com/analystsandeep/Chatgpt-DSH) | DSH plugin: use ChatGPT Plus/Pro subscription models in DeepSeek Harness via OAuth, no API key. | JavaScript | 0 | MIT | 2026-10-16 |
 | [andrepontesmelo/dsh-model-router](https://github.com/andrepontesmelo/dsh-model-router) | DSH plugin: virtual model ids backed by pluggable routing algorithms (priority, round-robin) over real provider candidates, with transparent failover. | JavaScript | 0 | MIT | 2026-10-12 |
+| [AndrewGPU/dsh-codex-cli-native](https://github.com/AndrewGPU/dsh-codex-cli-native) | 独立路由 codex-cli-native。DSH 通过标准输入输出调用本机官方 codex app-server，把对话、图片/附件与 DSH 工具调用交给本机 Codex CLI 处理；鉴权、配置与模型请求完全由 Codex CLI 自身完成（支持 ChatGPT 订阅、官方 API Key 及第三方 sub2api 等自定义 model_provider）。 | JavaScript | 0 | MIT | 2026-12-11 |
 | [andyfan1094/dsh-devforge](https://github.com/andyfan1094/dsh-devforge) | Spec-driven service forge and integrated operations plugin for DSH | TypeScript | 0 | MIT | 2026-10-22 |
 | [AndyYJF/dsh-lan-web-auth](https://github.com/AndyYJF/dsh-lan-web-auth) | DeepSeek Harness (dsh) host plugin: crypto.randomUUID polyfill + password auth for running the web GUI over LAN / ZeroTier | JavaScript | 0 | — | 2026-08-14 |
 | [AngChow/xrxs-dsh-harmony-publish](https://github.com/AngChow/xrxs-dsh-harmony-publish) | DSH plugin: safe HarmonyOS build, Bugly symbol upload, AppGallery Connect upload and review submission with credential redaction and human approval | TypeScript | 0 | MIT | 2026-11-04 |
@@ -1159,6 +1160,7 @@ DSH 插件全量目录的「开发者工具（A–F）」分册 / The "Developer
 | [ccr-wer/dsh-workbuddy-lite](https://github.com/ccr-wer/dsh-workbuddy-lite) | Bring WorkBuddy accounts and your paid subscriptions (Codex / Claude / Gemini) into DeepSeek Harness, with image understanding and read-only memory tools. | JavaScript | 0 | MIT | 2026-12-03 |
 | [CDeZT/better-basicfun](https://github.com/CDeZT/better-basicfun) | Native DSH default workspace with complete paged read-only access to plugins, skills, memory, sessions, storage, settings, credentials, and DSH_HOME files. | JavaScript | 0 | MIT | 2026-09-02 |
 | [CeruleanCode/dsh-downloader](https://github.com/CeruleanCode/dsh-downloader) | DeepSeek Harness 下载代理插件：模型下载境外文件时自动走插件自带的代理内核（订阅自包含，不依赖本机 Clash），境内直连，带 sha256 / 大小上限 / 停滞检测与「设置 -&gt; 下载代理」管理面板。 | JavaScript | 0 | NOASSERTION | 2026-11-29 |
+| [cfg666666/dsh-workspace-snapshot](https://github.com/cfg666666/dsh-workspace-snapshot) | Snapshot and rollback tools for DeepSeek Harness agents — checkpoint the workspace before an edit, undo the whole change if it goes wrong. | JavaScript | 0 | MIT | 2026-12-12 |
 | [cglyvip/dsh-auto-continue](https://github.com/cglyvip/dsh-auto-continue) | DeepSeek Harness 插件：模型请求失败自动注入「继续」并切换兜底模型，免手动干预 | JavaScript | 0 | MIT | 2026-11-10 |
 | [ch1bug/dsh-pty-session](https://github.com/ch1bug/dsh-pty-session) | DSH plugin exposing the harness's owner-scoped PTY seam as four protocol-agnostic tools (pty_open/send/tail/close) plus a ctx.pty consumer facade. | JavaScript | 0 | — | 2026-10-16 |
 | [ch1bug/dsh-shell-host](https://github.com/ch1bug/dsh-shell-host) | DSH bundle: native MSYS2 (UCRT64) bash for the DSH shell seam — fork of @deepseek-ai/dsh-bash-local with configurable bash path | TypeScript | 0 | MIT | 2026-11-25 |

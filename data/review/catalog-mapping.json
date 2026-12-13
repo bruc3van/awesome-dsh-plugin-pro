@@ -1,405 +1,2852 @@
 {
-  "generated_at": "2026-12-12T07:50:47.158Z",
+  "generated_at": "2026-12-13T02:49:04.651Z",
   "min_stars": 0,
-  "scanned": 0,
-  "scan_review": 0,
-  "carried_forward": 56,
-  "applied": [],
+  "scanned": 200,
+  "scan_review": 20,
+  "carried_forward": 0,
+  "applied": [
+    {
+      "slug": "YaoQC-Ai/dsh-temporal-memory",
+      "stars": 20,
+      "branches": "main",
+      "packages": [
+        {
+          "profile": "web",
+          "source": "npm:dsh-temporal-memory",
+          "command": "dsh plugin --profile web add dsh-temporal-memory",
+          "install": "dsh-temporal-memory"
+        }
+      ],
+      "via": "manifest",
+      "evidence": "manifest@package.json (npm repository match)"
+    },
+    {
+      "slug": "Swingland-coder/dsh-video-workbench",
+      "stars": 2,
+      "branches": "main",
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:swingland-coder/dsh-video-workbench",
+          "command": "dsh plugin --profile web add github:swingland-coder/dsh-video-workbench",
+          "install": "https://github.com/swingland-coder/dsh-video-workbench"
+        }
+      ],
+      "via": "manifest",
+      "evidence": "manifest@package.json#dsh"
+    },
+    {
+      "slug": "Yotaku304/Jmcomic-tools",
+      "stars": 2,
+      "branches": "main",
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:yotaku304/jmcomic-tools",
+          "command": "dsh plugin --profile web add github:yotaku304/jmcomic-tools",
+          "install": "https://github.com/yotaku304/jmcomic-tools"
+        }
+      ],
+      "via": "manifest",
+      "evidence": "manifest@package.json#dsh"
+    },
+    {
+      "slug": "0-atom/dsh-session-delete-plus",
+      "stars": 1,
+      "branches": "main",
+      "packages": [
+        {
+          "profile": "web",
+          "source": "npm:dsh-session-delete-plus",
+          "command": "dsh plugin --profile web add dsh-session-delete-plus",
+          "install": "dsh-session-delete-plus"
+        }
+      ],
+      "via": "manifest",
+      "evidence": "manifest@package.json (npm repository match)"
+    },
+    {
+      "slug": "1shero/dsh-pinocchio",
+      "stars": 1,
+      "branches": "main",
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:1shero/dsh-pinocchio",
+          "command": "dsh plugin --profile web add github:1shero/dsh-pinocchio",
+          "install": "https://github.com/1shero/dsh-pinocchio"
+        }
+      ],
+      "via": "readme"
+    },
+    {
+      "slug": "562855250jcf-stack/dsh-coffee-bridge",
+      "stars": 1,
+      "branches": "main",
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:562855250jcf-stack/dsh-coffee-bridge",
+          "command": "dsh plugin --profile web add github:562855250jcf-stack/dsh-coffee-bridge",
+          "install": "https://github.com/562855250jcf-stack/dsh-coffee-bridge"
+        }
+      ],
+      "via": "manifest",
+      "evidence": "manifest@package.json#dsh"
+    },
+    {
+      "slug": "785Coder/dsh-mermaid-fence",
+      "stars": 1,
+      "branches": "main",
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:785Coder/dsh-mermaid-fence",
+          "command": "dsh plugin --profile web add github:785Coder/dsh-mermaid-fence",
+          "install": "https://github.com/785Coder/dsh-mermaid-fence"
+        }
+      ],
+      "via": "readme"
+    },
+    {
+      "slug": "antoinewakim/dsh-delete-chats",
+      "stars": 1,
+      "branches": "main",
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:antoinewakim/dsh-delete-chats",
+          "command": "dsh plugin --profile web add github:antoinewakim/dsh-delete-chats",
+          "install": "https://github.com/antoinewakim/dsh-delete-chats"
+        }
+      ],
+      "via": "manifest",
+      "evidence": "manifest@package.json#dsh"
+    },
+    {
+      "slug": "DDNdles/dsh-orchestrator",
+      "stars": 1,
+      "branches": "main",
+      "packages": [
+        {
+          "profile": "web",
+          "source": "npm:@ddnoodles/dsh-orchestrator",
+          "command": "dsh plugin --profile web add @ddnoodles/dsh-orchestrator",
+          "install": "@ddnoodles/dsh-orchestrator"
+        },
+        {
+          "profile": "desktop",
+          "source": "npm:@ddnoodles/dsh-orchestrator",
+          "command": "dsh plugin --profile desktop add @ddnoodles/dsh-orchestrator",
+          "install": "@ddnoodles/dsh-orchestrator"
+        }
+      ],
+      "via": "readme"
+    },
+    {
+      "slug": "Magica-Chen/kicad-guided-routing",
+      "stars": 1,
+      "branches": "main",
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:magica-chen/kicad-guided-routing",
+          "command": "dsh plugin --profile web add github:magica-chen/kicad-guided-routing",
+          "install": "https://github.com/magica-chen/kicad-guided-routing"
+        }
+      ],
+      "via": "manifest",
+      "evidence": "manifest@package.json#dsh"
+    },
+    {
+      "slug": "nothing-to-say-oh/dsh-winbg",
+      "stars": 1,
+      "branches": "main",
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:nothing-to-say-oh/dsh-winbg",
+          "command": "dsh plugin --profile web add github:nothing-to-say-oh/dsh-winbg",
+          "install": "https://github.com/nothing-to-say-oh/dsh-winbg"
+        }
+      ],
+      "via": "manifest",
+      "evidence": "manifest@package.json#dsh"
+    },
+    {
+      "slug": "Oneone12345/dsh-prompt-optimizer",
+      "stars": 1,
+      "branches": "main",
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:oneone12345/dsh-prompt-optimizer",
+          "command": "dsh plugin --profile web add github:oneone12345/dsh-prompt-optimizer",
+          "install": "https://github.com/oneone12345/dsh-prompt-optimizer"
+        }
+      ],
+      "via": "manifest",
+      "evidence": "manifest@package.json#dsh"
+    },
+    {
+      "slug": "qcy-good/dsh-compact-once",
+      "stars": 1,
+      "branches": "main",
+      "packages": [
+        {
+          "profile": "default",
+          "source": "github:qcy-good/dsh-compact-once",
+          "command": "dsh plugin add github:qcy-good/dsh-compact-once",
+          "install": "https://github.com/qcy-good/dsh-compact-once"
+        }
+      ],
+      "via": "readme"
+    },
+    {
+      "slug": "qcy-good/dsh-session-log",
+      "stars": 1,
+      "branches": "main",
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:qcy-good/dsh-session-log",
+          "command": "dsh plugin --profile web add github:qcy-good/dsh-session-log",
+          "install": "https://github.com/qcy-good/dsh-session-log"
+        }
+      ],
+      "via": "manifest",
+      "evidence": "manifest@package.json#dsh"
+    },
+    {
+      "slug": "qinmanjiang1/agent-plugin-inventory",
+      "stars": 1,
+      "branches": "main",
+      "packages": [
+        {
+          "profile": "web",
+          "source": "npm:agent-plugin-inventory",
+          "command": "dsh plugin --profile web add agent-plugin-inventory",
+          "install": "agent-plugin-inventory"
+        }
+      ],
+      "via": "readme",
+      "note": "unsupported source url:https://github.com/qinmanjiang1/agent-plugin-inventory/releases/download/v0.4.0/agent-plugin-inventory-0.4.0.tgz"
+    },
+    {
+      "slug": "SiveAlice/dsh-upstream-radar",
+      "stars": 1,
+      "branches": "main",
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:sivealice/dsh-upstream-radar",
+          "command": "dsh plugin --profile web add github:sivealice/dsh-upstream-radar",
+          "install": "https://github.com/sivealice/dsh-upstream-radar"
+        }
+      ],
+      "via": "manifest",
+      "evidence": "manifest@package.json#dsh"
+    },
+    {
+      "slug": "TC-ai-max/dsh-model-quota",
+      "stars": 1,
+      "branches": "main",
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:tc-ai-max/dsh-model-quota",
+          "command": "dsh plugin --profile web add github:tc-ai-max/dsh-model-quota",
+          "install": "https://github.com/tc-ai-max/dsh-model-quota"
+        }
+      ],
+      "via": "manifest",
+      "evidence": "manifest@package.json#dsh"
+    },
+    {
+      "slug": "yupaoa/dsh-workspace-hide",
+      "stars": 1,
+      "branches": "main",
+      "packages": [
+        {
+          "profile": "desktop",
+          "source": "npm:@yupaoa/dsh-workspace-hide",
+          "command": "dsh plugin --profile desktop add @yupaoa/dsh-workspace-hide",
+          "install": "@yupaoa/dsh-workspace-hide"
+        }
+      ],
+      "via": "readme"
+    },
+    {
+      "slug": "Yyhy110421/dsh-session-doctor",
+      "stars": 1,
+      "branches": "main",
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:yyhy110421/dsh-session-doctor",
+          "command": "dsh plugin --profile web add github:yyhy110421/dsh-session-doctor",
+          "install": "https://github.com/yyhy110421/dsh-session-doctor"
+        }
+      ],
+      "via": "manifest",
+      "evidence": "manifest@package.json#dsh"
+    },
+    {
+      "slug": "1521036689/dsh-qingzhou",
+      "stars": 0,
+      "branches": "main",
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:1521036689/dsh-qingzhou",
+          "command": "dsh plugin --profile web add github:1521036689/dsh-qingzhou",
+          "install": "https://github.com/1521036689/dsh-qingzhou"
+        }
+      ],
+      "via": "manifest",
+      "evidence": "manifest@package.json#dsh"
+    },
+    {
+      "slug": "666su/dsh-multi-balance",
+      "stars": 0,
+      "branches": "main",
+      "packages": [
+        {
+          "profile": "desktop",
+          "source": "npm:dsh-multi-balance",
+          "command": "dsh plugin --profile desktop add dsh-multi-balance",
+          "install": "dsh-multi-balance"
+        },
+        {
+          "profile": "desktop",
+          "source": "github:666su/dsh-multi-balance",
+          "command": "dsh plugin --profile desktop add github:666su/dsh-multi-balance",
+          "install": "https://github.com/666su/dsh-multi-balance"
+        }
+      ],
+      "via": "readme"
+    },
+    {
+      "slug": "6977-com/dsh-ai-security-lab",
+      "stars": 0,
+      "branches": "main",
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:6977-com/dsh-ai-security-lab",
+          "command": "dsh plugin --profile web add github:6977-com/dsh-ai-security-lab",
+          "install": "https://github.com/6977-com/dsh-ai-security-lab"
+        }
+      ],
+      "via": "manifest",
+      "evidence": "manifest@package.json#dsh"
+    },
+    {
+      "slug": "6e6e6e/dsh-simple-calc",
+      "stars": 0,
+      "branches": "main",
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:6e6e6e/dsh-simple-calc",
+          "command": "dsh plugin --profile web add github:6e6e6e/dsh-simple-calc",
+          "install": "https://github.com/6e6e6e/dsh-simple-calc"
+        }
+      ],
+      "via": "manifest",
+      "evidence": "manifest@package.json#dsh"
+    },
+    {
+      "slug": "6e6e6e/dsh-simple-quote",
+      "stars": 0,
+      "branches": "main",
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:6e6e6e/dsh-simple-quote",
+          "command": "dsh plugin --profile web add github:6e6e6e/dsh-simple-quote",
+          "install": "https://github.com/6e6e6e/dsh-simple-quote"
+        }
+      ],
+      "via": "manifest",
+      "evidence": "manifest@package.json#dsh"
+    },
+    {
+      "slug": "6nh2nkdznz-dot/dsh-context-capacity",
+      "stars": 0,
+      "branches": "main",
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:6nh2nkdznz-dot/dsh-context-capacity",
+          "command": "dsh plugin --profile web add github:6nh2nkdznz-dot/dsh-context-capacity",
+          "install": "https://github.com/6nh2nkdznz-dot/dsh-context-capacity"
+        }
+      ],
+      "via": "manifest",
+      "evidence": "manifest@package.json#dsh"
+    },
+    {
+      "slug": "856tangbin/context-recap",
+      "stars": 0,
+      "branches": "main",
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:856tangbin/context-recap",
+          "command": "dsh plugin --profile web add github:856tangbin/context-recap",
+          "install": "https://github.com/856tangbin/context-recap"
+        }
+      ],
+      "via": "manifest",
+      "evidence": "manifest@package.json#dsh"
+    },
+    {
+      "slug": "8946ben/dsh-loomTree",
+      "stars": 0,
+      "branches": "main",
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:8946ben/dsh-loomtree",
+          "command": "dsh plugin --profile web add github:8946ben/dsh-loomtree",
+          "install": "https://github.com/8946ben/dsh-loomtree"
+        }
+      ],
+      "via": "manifest",
+      "evidence": "manifest@package.json#dsh"
+    },
+    {
+      "slug": "911319534/dsh-preset-bridge",
+      "stars": 0,
+      "branches": "main",
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:911319534/dsh-preset-bridge",
+          "command": "dsh plugin --profile web add github:911319534/dsh-preset-bridge",
+          "install": "https://github.com/911319534/dsh-preset-bridge"
+        }
+      ],
+      "via": "manifest",
+      "evidence": "manifest@package.json#dsh"
+    },
+    {
+      "slug": "9527ccccccc/dsh-xiangqi",
+      "stars": 0,
+      "branches": "master",
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:9527ccccccc/dsh-xiangqi",
+          "command": "dsh plugin --profile web add github:9527ccccccc/dsh-xiangqi",
+          "install": "https://github.com/9527ccccccc/dsh-xiangqi"
+        }
+      ],
+      "via": "manifest",
+      "evidence": "manifest@package.json#dsh"
+    },
+    {
+      "slug": "a-molecule-of-ATP/dsh-bandizip",
+      "stars": 0,
+      "branches": "main",
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:a-molecule-of-atp/dsh-bandizip",
+          "command": "dsh plugin --profile web add github:a-molecule-of-atp/dsh-bandizip",
+          "install": "https://github.com/a-molecule-of-atp/dsh-bandizip"
+        }
+      ],
+      "via": "manifest",
+      "evidence": "manifest@package.json#dsh"
+    },
+    {
+      "slug": "a-molecule-of-ATP/dsh-ghost-download",
+      "stars": 0,
+      "branches": "main",
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:a-molecule-of-atp/dsh-ghost-download",
+          "command": "dsh plugin --profile web add github:a-molecule-of-atp/dsh-ghost-download",
+          "install": "https://github.com/a-molecule-of-atp/dsh-ghost-download"
+        }
+      ],
+      "via": "manifest",
+      "evidence": "manifest@package.json#dsh"
+    },
+    {
+      "slug": "a-molecule-of-ATP/dsh-subagent-model-guard",
+      "stars": 0,
+      "branches": "main",
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:a-molecule-of-atp/dsh-subagent-model-guard",
+          "command": "dsh plugin --profile web add github:a-molecule-of-atp/dsh-subagent-model-guard",
+          "install": "https://github.com/a-molecule-of-atp/dsh-subagent-model-guard"
+        }
+      ],
+      "via": "manifest",
+      "evidence": "manifest@package.json#dsh"
+    },
+    {
+      "slug": "A-Zee029/dsh-model-palette",
+      "stars": 0,
+      "branches": "main",
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:a-zee029/dsh-model-palette",
+          "command": "dsh plugin --profile web add github:a-zee029/dsh-model-palette",
+          "install": "https://github.com/a-zee029/dsh-model-palette"
+        }
+      ],
+      "via": "manifest",
+      "evidence": "manifest@package.json#dsh"
+    },
+    {
+      "slug": "a0035s/dsh-workspace-mgr",
+      "stars": 0,
+      "branches": "main",
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:a0035s/dsh-workspace-mgr",
+          "command": "dsh plugin --profile web add github:a0035s/dsh-workspace-mgr",
+          "install": "https://github.com/a0035s/dsh-workspace-mgr"
+        }
+      ],
+      "via": "manifest",
+      "evidence": "manifest@package.json#dsh"
+    },
+    {
+      "slug": "a1286743184/dsh-subagent-ops",
+      "stars": 0,
+      "branches": "main",
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:a1286743184/dsh-subagent-ops",
+          "command": "dsh plugin --profile web add github:a1286743184/dsh-subagent-ops",
+          "install": "https://github.com/a1286743184/dsh-subagent-ops"
+        }
+      ],
+      "via": "manifest",
+      "evidence": "manifest@package.json#dsh"
+    },
+    {
+      "slug": "a1286743184/dsh-workspace-dispatch",
+      "stars": 0,
+      "branches": "main",
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:a1286743184/dsh-workspace-dispatch",
+          "command": "dsh plugin --profile web add github:a1286743184/dsh-workspace-dispatch",
+          "install": "https://github.com/a1286743184/dsh-workspace-dispatch"
+        }
+      ],
+      "via": "manifest",
+      "evidence": "manifest@package.json#dsh"
+    },
+    {
+      "slug": "a1398394385/dsh-active-compression",
+      "stars": 0,
+      "branches": "main",
+      "packages": [
+        {
+          "profile": "default",
+          "source": "npm:dsh-active-compression",
+          "command": "dsh plugin add dsh-active-compression",
+          "install": "dsh-active-compression"
+        }
+      ],
+      "via": "readme"
+    },
+    {
+      "slug": "a1ertx5s/dsh-blog",
+      "stars": 0,
+      "branches": "main",
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:a1ertx5s/dsh-blog",
+          "command": "dsh plugin --profile web add github:a1ertx5s/dsh-blog",
+          "install": "https://github.com/a1ertx5s/dsh-blog"
+        }
+      ],
+      "via": "manifest",
+      "evidence": "manifest@package.json#dsh"
+    },
+    {
+      "slug": "a2042798096-debug/dsh-deepseek-search",
+      "stars": 0,
+      "branches": "main",
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:a2042798096-debug/dsh-deepseek-search",
+          "command": "dsh plugin --profile web add github:a2042798096-debug/dsh-deepseek-search",
+          "install": "https://github.com/a2042798096-debug/dsh-deepseek-search"
+        }
+      ],
+      "via": "manifest",
+      "evidence": "manifest@package.json#dsh"
+    },
+    {
+      "slug": "a3025sdf/dsh-pathmap",
+      "stars": 0,
+      "branches": "main",
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:a3025sdf/dsh-pathmap",
+          "command": "dsh plugin --profile web add github:a3025sdf/dsh-pathmap",
+          "install": "https://github.com/a3025sdf/dsh-pathmap"
+        }
+      ],
+      "via": "manifest",
+      "evidence": "manifest@package.json#dsh"
+    },
+    {
+      "slug": "a3025sdf/dsh-pathmap-panel",
+      "stars": 0,
+      "branches": "main",
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:a3025sdf/dsh-pathmap-panel",
+          "command": "dsh plugin --profile web add github:a3025sdf/dsh-pathmap-panel",
+          "install": "https://github.com/a3025sdf/dsh-pathmap-panel"
+        }
+      ],
+      "via": "manifest",
+      "evidence": "manifest@package.json#dsh"
+    },
+    {
+      "slug": "a30300/dsh-infinite-context-orchestrator",
+      "stars": 0,
+      "branches": "main",
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:a30300/dsh-infinite-context-orchestrator",
+          "command": "dsh plugin --profile web add github:a30300/dsh-infinite-context-orchestrator",
+          "install": "https://github.com/a30300/dsh-infinite-context-orchestrator"
+        }
+      ],
+      "via": "manifest",
+      "evidence": "manifest@package.json#dsh"
+    },
+    {
+      "slug": "a3079566007-pixel/dsh-forage",
+      "stars": 0,
+      "branches": "main",
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:a3079566007-pixel/dsh-forage",
+          "command": "dsh plugin --profile web add github:a3079566007-pixel/dsh-forage",
+          "install": "https://github.com/a3079566007-pixel/dsh-forage"
+        }
+      ],
+      "via": "manifest",
+      "evidence": "manifest@package.json#dsh"
+    },
+    {
+      "slug": "a348579184/dsh-report-auditor",
+      "stars": 0,
+      "branches": "main",
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:a348579184/dsh-report-auditor",
+          "command": "dsh plugin --profile web add github:a348579184/dsh-report-auditor",
+          "install": "https://github.com/a348579184/dsh-report-auditor"
+        }
+      ],
+      "via": "manifest",
+      "evidence": "manifest@package.json#dsh"
+    },
+    {
+      "slug": "a404670637-ch/dsh-session-prompt",
+      "stars": 0,
+      "branches": "main",
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:a404670637-ch/dsh-session-prompt",
+          "command": "dsh plugin --profile web add github:a404670637-ch/dsh-session-prompt",
+          "install": "https://github.com/a404670637-ch/dsh-session-prompt"
+        }
+      ],
+      "via": "manifest",
+      "evidence": "manifest@package.json#dsh"
+    },
+    {
+      "slug": "a4223091/dsh-memory-book",
+      "stars": 0,
+      "branches": "main",
+      "packages": [
+        {
+          "profile": "web",
+          "source": "npm:dsh-memory-book",
+          "command": "dsh plugin --profile web add dsh-memory-book",
+          "install": "dsh-memory-book"
+        }
+      ],
+      "via": "manifest",
+      "evidence": "manifest@package.json (npm repository match)"
+    },
+    {
+      "slug": "a5899/dsh-lan-peers",
+      "stars": 0,
+      "branches": "main",
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:a5899/dsh-lan-peers",
+          "command": "dsh plugin --profile web add github:a5899/dsh-lan-peers",
+          "install": "https://github.com/a5899/dsh-lan-peers"
+        }
+      ],
+      "via": "manifest",
+      "evidence": "manifest@package.json#dsh"
+    },
+    {
+      "slug": "a643036114-sys/dsh-whale-pet",
+      "stars": 0,
+      "branches": "main",
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:a643036114-sys/dsh-whale-pet",
+          "command": "dsh plugin --profile web add github:a643036114-sys/dsh-whale-pet",
+          "install": "https://github.com/a643036114-sys/dsh-whale-pet"
+        }
+      ],
+      "via": "manifest",
+      "evidence": "manifest@package.json#dsh"
+    },
+    {
+      "slug": "a792883583/dsh-smart-reminder",
+      "stars": 0,
+      "branches": "main",
+      "packages": [
+        {
+          "profile": "web",
+          "source": "npm:dsh-smart-reminder",
+          "command": "dsh plugin --profile web add dsh-smart-reminder",
+          "install": "dsh-smart-reminder"
+        }
+      ],
+      "via": "manifest",
+      "evidence": "manifest@package.json (npm repository match)"
+    },
+    {
+      "slug": "a8848a1/dsh-affinity",
+      "stars": 0,
+      "branches": "main",
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:a8848a1/dsh-affinity",
+          "command": "dsh plugin --profile web add github:a8848a1/dsh-affinity",
+          "install": "https://github.com/a8848a1/dsh-affinity"
+        }
+      ],
+      "via": "manifest",
+      "evidence": "manifest@package.json#dsh"
+    },
+    {
+      "slug": "a88le/dsh-keepawake",
+      "stars": 0,
+      "branches": "main",
+      "packages": [
+        {
+          "profile": "default",
+          "source": "github:a88le/dsh-keepawake",
+          "command": "dsh plugin add github:a88le/dsh-keepawake",
+          "install": "https://github.com/a88le/dsh-keepawake"
+        }
+      ],
+      "via": "readme",
+      "note": "npm package dsh-keepawake does not exist"
+    },
+    {
+      "slug": "aa0330/Pixel-Clock",
+      "stars": 0,
+      "branches": "main",
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:aa0330/pixel-clock",
+          "command": "dsh plugin --profile web add github:aa0330/pixel-clock",
+          "install": "https://github.com/aa0330/pixel-clock"
+        }
+      ],
+      "via": "manifest",
+      "evidence": "manifest@package.json#dsh"
+    },
+    {
+      "slug": "AA1AAAOQ/dsh-beginner-mode",
+      "stars": 0,
+      "branches": "main",
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:aa1aaaoq/dsh-beginner-mode",
+          "command": "dsh plugin --profile web add github:aa1aaaoq/dsh-beginner-mode",
+          "install": "https://github.com/aa1aaaoq/dsh-beginner-mode"
+        }
+      ],
+      "via": "manifest",
+      "evidence": "manifest@package.json#dsh"
+    },
+    {
+      "slug": "aaaLittleCloud/dsh-loan-cal",
+      "stars": 0,
+      "branches": "main",
+      "packages": [
+        {
+          "profile": "web",
+          "source": "npm:dsh-loan-cal",
+          "command": "dsh plugin --profile web add dsh-loan-cal",
+          "install": "dsh-loan-cal"
+        }
+      ],
+      "via": "manifest",
+      "evidence": "manifest@package.json (npm repository match)"
+    },
+    {
+      "slug": "aaalog/dsh-chat-bridge",
+      "stars": 0,
+      "branches": "main",
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:aaalog/dsh-chat-bridge",
+          "command": "dsh plugin --profile web add github:aaalog/dsh-chat-bridge",
+          "install": "https://github.com/aaalog/dsh-chat-bridge"
+        }
+      ],
+      "via": "manifest",
+      "evidence": "manifest@package.json#dsh"
+    },
+    {
+      "slug": "aaron999-h/dsh-screenshot",
+      "stars": 0,
+      "branches": "main",
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:aaron999-h/dsh-screenshot",
+          "command": "dsh plugin --profile web add github:aaron999-h/dsh-screenshot",
+          "install": "https://github.com/aaron999-h/dsh-screenshot"
+        }
+      ],
+      "via": "manifest",
+      "evidence": "manifest@package.json#dsh"
+    },
+    {
+      "slug": "aarondyl/dsh-desktop-pet",
+      "stars": 0,
+      "branches": "main",
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:aarondyl/dsh-desktop-pet",
+          "command": "dsh plugin --profile web add github:aarondyl/dsh-desktop-pet",
+          "install": "https://github.com/aarondyl/dsh-desktop-pet"
+        }
+      ],
+      "via": "manifest",
+      "evidence": "manifest@package.json#dsh"
+    },
+    {
+      "slug": "AAxium/dsh-usage",
+      "stars": 0,
+      "branches": "main",
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:aaxium/dsh-usage",
+          "command": "dsh plugin --profile web add github:aaxium/dsh-usage",
+          "install": "https://github.com/aaxium/dsh-usage"
+        }
+      ],
+      "via": "manifest",
+      "evidence": "manifest@package.json#dsh"
+    },
+    {
+      "slug": "aazh2026/dsh-specgate",
+      "stars": 0,
+      "branches": "main",
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:aazh2026/dsh-specgate",
+          "command": "dsh plugin --profile web add github:aazh2026/dsh-specgate",
+          "install": "https://github.com/aazh2026/dsh-specgate"
+        }
+      ],
+      "via": "readme",
+      "note": "npm package dsh-specgate does not exist"
+    },
+    {
+      "slug": "abangbang/dsh-delete-chat",
+      "stars": 0,
+      "branches": "main",
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:abangbang/dsh-delete-chat",
+          "command": "dsh plugin --profile web add github:abangbang/dsh-delete-chat",
+          "install": "https://github.com/abangbang/dsh-delete-chat"
+        }
+      ],
+      "via": "manifest",
+      "evidence": "manifest@package.json#dsh"
+    },
+    {
+      "slug": "ABC144321/dsh-grok-bot",
+      "stars": 0,
+      "branches": "main",
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:abc144321/dsh-grok-bot",
+          "command": "dsh plugin --profile web add github:abc144321/dsh-grok-bot",
+          "install": "https://github.com/abc144321/dsh-grok-bot"
+        }
+      ],
+      "via": "manifest",
+      "evidence": "manifest@package.json#dsh"
+    },
+    {
+      "slug": "abc3147342582-ship-it/dsh-quote-bookmarks",
+      "stars": 0,
+      "branches": "main",
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:abc3147342582-ship-it/dsh-quote-bookmarks",
+          "command": "dsh plugin --profile web add github:abc3147342582-ship-it/dsh-quote-bookmarks",
+          "install": "https://github.com/abc3147342582-ship-it/dsh-quote-bookmarks"
+        }
+      ],
+      "via": "readme"
+    },
+    {
+      "slug": "ABccgh/dsh-ck3-mod-dev",
+      "stars": 0,
+      "branches": "main",
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:abccgh/dsh-ck3-mod-dev",
+          "command": "dsh plugin --profile web add github:abccgh/dsh-ck3-mod-dev",
+          "install": "https://github.com/abccgh/dsh-ck3-mod-dev"
+        }
+      ],
+      "via": "manifest",
+      "evidence": "manifest@package.json#dsh"
+    },
+    {
+      "slug": "ABccgh/dsh-input",
+      "stars": 0,
+      "branches": "main",
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:abccgh/dsh-input",
+          "command": "dsh plugin --profile web add github:abccgh/dsh-input",
+          "install": "https://github.com/abccgh/dsh-input"
+        }
+      ],
+      "via": "manifest",
+      "evidence": "manifest@package.json#dsh"
+    },
+    {
+      "slug": "abcd753951-gg/dsh-claude-mode",
+      "stars": 0,
+      "branches": "main",
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:abcd753951-gg/dsh-claude-mode",
+          "command": "dsh plugin --profile web add github:abcd753951-gg/dsh-claude-mode",
+          "install": "https://github.com/abcd753951-gg/dsh-claude-mode"
+        }
+      ],
+      "via": "manifest",
+      "evidence": "manifest@package.json#dsh"
+    },
+    {
+      "slug": "abdelhamiderrahmouni/dsh-plugin-dev-manager",
+      "stars": 0,
+      "branches": "main",
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:abdelhamiderrahmouni/dsh-plugin-dev-manager",
+          "command": "dsh plugin --profile web add github:abdelhamiderrahmouni/dsh-plugin-dev-manager",
+          "install": "https://github.com/abdelhamiderrahmouni/dsh-plugin-dev-manager"
+        }
+      ],
+      "via": "manifest",
+      "evidence": "manifest@package.json#dsh"
+    },
+    {
+      "slug": "abdounasser202/dsh-deepseek-budget",
+      "stars": 0,
+      "branches": "main",
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:abdounasser202/dsh-deepseek-budget",
+          "command": "dsh plugin --profile web add github:abdounasser202/dsh-deepseek-budget",
+          "install": "https://github.com/abdounasser202/dsh-deepseek-budget"
+        }
+      ],
+      "via": "manifest",
+      "evidence": "manifest@package.json#dsh"
+    },
+    {
+      "slug": "abogitoff/fuxux-claude-plugin",
+      "stars": 0,
+      "branches": "main",
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:abogitoff/fuxux-claude-plugin#path:/plugins/dsh-fuxux",
+          "command": "dsh plugin --profile web add \"github:abogitoff/fuxux-claude-plugin#path:/plugins/dsh-fuxux\"",
+          "install": "https://github.com/abogitoff/fuxux-claude-plugin#path:/plugins/dsh-fuxux"
+        }
+      ],
+      "via": "readme"
+    },
+    {
+      "slug": "abraxasLi/dsh-desktop-capsule",
+      "stars": 0,
+      "branches": "main",
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:abraxasli/dsh-desktop-capsule",
+          "command": "dsh plugin --profile web add github:abraxasli/dsh-desktop-capsule",
+          "install": "https://github.com/abraxasli/dsh-desktop-capsule"
+        }
+      ],
+      "via": "manifest",
+      "evidence": "manifest@package.json#dsh"
+    },
+    {
+      "slug": "abworks-dev/dsh-hooks",
+      "stars": 0,
+      "branches": "main",
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:abworks-dev/dsh-hooks",
+          "command": "dsh plugin --profile web add github:abworks-dev/dsh-hooks",
+          "install": "https://github.com/abworks-dev/dsh-hooks"
+        }
+      ],
+      "via": "manifest",
+      "evidence": "manifest@package.json#dsh"
+    },
+    {
+      "slug": "acae2w3/dsh-soviet-console",
+      "stars": 0,
+      "branches": "main",
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:acae2w3/dsh-soviet-console",
+          "command": "dsh plugin --profile web add github:acae2w3/dsh-soviet-console",
+          "install": "https://github.com/acae2w3/dsh-soviet-console"
+        }
+      ],
+      "via": "manifest",
+      "evidence": "manifest@package.json#dsh"
+    },
+    {
+      "slug": "accoutmissing/dsh-codex-workbench",
+      "stars": 0,
+      "branches": "main",
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:accoutmissing/dsh-codex-workbench",
+          "command": "dsh plugin --profile web add github:accoutmissing/dsh-codex-workbench",
+          "install": "https://github.com/accoutmissing/dsh-codex-workbench"
+        }
+      ],
+      "via": "manifest",
+      "evidence": "manifest@package.json#dsh"
+    },
+    {
+      "slug": "accoutmissing/dsh-feishu-board",
+      "stars": 0,
+      "branches": "main",
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:accoutmissing/dsh-feishu-board",
+          "command": "dsh plugin --profile web add github:accoutmissing/dsh-feishu-board",
+          "install": "https://github.com/accoutmissing/dsh-feishu-board"
+        }
+      ],
+      "via": "manifest",
+      "evidence": "manifest@package.json#dsh"
+    },
+    {
+      "slug": "accoutmissing/dsh-herdr",
+      "stars": 0,
+      "branches": "main",
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:accoutmissing/dsh-herdr",
+          "command": "dsh plugin --profile web add github:accoutmissing/dsh-herdr",
+          "install": "https://github.com/accoutmissing/dsh-herdr"
+        }
+      ],
+      "via": "manifest",
+      "evidence": "manifest@package.json#dsh"
+    },
+    {
+      "slug": "accoutmissing/dsh-material-cards",
+      "stars": 0,
+      "branches": "main",
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:accoutmissing/dsh-material-cards",
+          "command": "dsh plugin --profile web add github:accoutmissing/dsh-material-cards",
+          "install": "https://github.com/accoutmissing/dsh-material-cards"
+        }
+      ],
+      "via": "manifest",
+      "evidence": "manifest@package.json#dsh"
+    },
+    {
+      "slug": "accoutmissing/dsh-restart-button",
+      "stars": 0,
+      "branches": "main",
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:accoutmissing/dsh-restart-button",
+          "command": "dsh plugin --profile web add github:accoutmissing/dsh-restart-button",
+          "install": "https://github.com/accoutmissing/dsh-restart-button"
+        }
+      ],
+      "via": "manifest",
+      "evidence": "manifest@package.json#dsh"
+    },
+    {
+      "slug": "accoutmissing/dsh-visual-mcp",
+      "stars": 0,
+      "branches": "main",
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:accoutmissing/dsh-visual-mcp",
+          "command": "dsh plugin --profile web add github:accoutmissing/dsh-visual-mcp",
+          "install": "https://github.com/accoutmissing/dsh-visual-mcp"
+        }
+      ],
+      "via": "manifest",
+      "evidence": "manifest@package.json#dsh"
+    },
+    {
+      "slug": "ace202321-cloud/dsh-agent-chat",
+      "stars": 0,
+      "branches": "main",
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:ace202321-cloud/dsh-agent-chat",
+          "command": "dsh plugin --profile web add github:ace202321-cloud/dsh-agent-chat",
+          "install": "https://github.com/ace202321-cloud/dsh-agent-chat"
+        }
+      ],
+      "via": "manifest",
+      "evidence": "manifest@package.json#dsh"
+    },
+    {
+      "slug": "achievejia/session-title-summary",
+      "stars": 0,
+      "branches": "main",
+      "packages": [
+        {
+          "profile": "web",
+          "source": "npm:dsh-session-title-summary",
+          "command": "dsh plugin --profile web add dsh-session-title-summary",
+          "install": "dsh-session-title-summary"
+        }
+      ],
+      "via": "manifest",
+      "evidence": "manifest@package.json (npm repository match)"
+    },
+    {
+      "slug": "Activer007/solar-odyssey-dsh",
+      "stars": 0,
+      "branches": "main",
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:activer007/solar-odyssey-dsh",
+          "command": "dsh plugin --profile web add github:activer007/solar-odyssey-dsh",
+          "install": "https://github.com/activer007/solar-odyssey-dsh"
+        }
+      ],
+      "via": "manifest",
+      "evidence": "manifest@package.json#dsh"
+    },
+    {
+      "slug": "adamcjm/dsh-genui-bugfix",
+      "stars": 0,
+      "branches": "main",
+      "packages": [
+        {
+          "profile": "web",
+          "source": "npm:@adamcjm/dsh-genui-bugfix",
+          "command": "dsh plugin --profile web add @adamcjm/dsh-genui-bugfix",
+          "install": "@adamcjm/dsh-genui-bugfix"
+        }
+      ],
+      "via": "manifest",
+      "evidence": "manifest@package.json (npm repository match)"
+    },
+    {
+      "slug": "adcgesdad/dsh-blob-download",
+      "stars": 0,
+      "branches": "main",
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:adcgesdad/dsh-blob-download",
+          "command": "dsh plugin --profile web add github:adcgesdad/dsh-blob-download",
+          "install": "https://github.com/adcgesdad/dsh-blob-download"
+        }
+      ],
+      "via": "manifest",
+      "evidence": "manifest@package.json#dsh"
+    },
+    {
+      "slug": "AdekSisn215/dsh-openrouter-quota",
+      "stars": 0,
+      "branches": "main",
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:adeksisn215/dsh-openrouter-quota",
+          "command": "dsh plugin --profile web add github:adeksisn215/dsh-openrouter-quota",
+          "install": "https://github.com/adeksisn215/dsh-openrouter-quota"
+        }
+      ],
+      "via": "manifest",
+      "evidence": "manifest@package.json#dsh"
+    },
+    {
+      "slug": "ADkun/dsh-anysearch-fallback",
+      "stars": 0,
+      "branches": "main",
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:adkun/dsh-anysearch-fallback",
+          "command": "dsh plugin --profile web add github:adkun/dsh-anysearch-fallback",
+          "install": "https://github.com/adkun/dsh-anysearch-fallback"
+        }
+      ],
+      "via": "manifest",
+      "evidence": "manifest@package.json#dsh"
+    },
+    {
+      "slug": "ADkun/dsh-anysearch-key-mgm",
+      "stars": 0,
+      "branches": "main",
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:adkun/dsh-anysearch-key-mgm",
+          "command": "dsh plugin --profile web add github:adkun/dsh-anysearch-key-mgm",
+          "install": "https://github.com/adkun/dsh-anysearch-key-mgm"
+        }
+      ],
+      "via": "manifest",
+      "evidence": "manifest@package.json#dsh"
+    },
+    {
+      "slug": "ADkun/dsh-git-bash",
+      "stars": 0,
+      "branches": "main",
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:adkun/dsh-git-bash",
+          "command": "dsh plugin --profile web add github:adkun/dsh-git-bash",
+          "install": "https://github.com/adkun/dsh-git-bash"
+        }
+      ],
+      "via": "manifest",
+      "evidence": "manifest@package.json#dsh"
+    },
+    {
+      "slug": "ADkun/dsh-maximize",
+      "stars": 0,
+      "branches": "main",
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:adkun/dsh-maximize",
+          "command": "dsh plugin --profile web add github:adkun/dsh-maximize",
+          "install": "https://github.com/adkun/dsh-maximize"
+        }
+      ],
+      "via": "manifest",
+      "evidence": "manifest@package.json#dsh"
+    },
+    {
+      "slug": "admiremaozhuxi/dsh-steamtools",
+      "stars": 0,
+      "branches": "main",
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:admiremaozhuxi/dsh-steamtools",
+          "command": "dsh plugin --profile web add github:admiremaozhuxi/dsh-steamtools",
+          "install": "https://github.com/admiremaozhuxi/dsh-steamtools"
+        }
+      ],
+      "via": "manifest",
+      "evidence": "manifest@package.json#dsh"
+    },
+    {
+      "slug": "Adrenaline036/MAGI",
+      "stars": 0,
+      "branches": "main",
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:adrenaline036/magi",
+          "command": "dsh plugin --profile web add github:adrenaline036/magi",
+          "install": "https://github.com/adrenaline036/magi"
+        }
+      ],
+      "via": "manifest",
+      "evidence": "manifest@package.json#dsh"
+    },
+    {
+      "slug": "adrian-atlas/dsh-avatar-balance",
+      "stars": 0,
+      "branches": "main",
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:adrian-atlas/dsh-avatar-balance",
+          "command": "dsh plugin --profile web add github:adrian-atlas/dsh-avatar-balance",
+          "install": "https://github.com/adrian-atlas/dsh-avatar-balance"
+        }
+      ],
+      "via": "manifest",
+      "evidence": "manifest@package.json#dsh"
+    },
+    {
+      "slug": "adrianzeng/dsh-plugin-scratchpad",
+      "stars": 0,
+      "branches": "main",
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:adrianzeng/dsh-plugin-scratchpad",
+          "command": "dsh plugin --profile web add github:adrianzeng/dsh-plugin-scratchpad",
+          "install": "https://github.com/adrianzeng/dsh-plugin-scratchpad"
+        }
+      ],
+      "via": "manifest",
+      "evidence": "manifest@package.json#dsh"
+    },
+    {
+      "slug": "adsorgcn/dsh-plugin-media-timeline",
+      "stars": 0,
+      "branches": "main",
+      "packages": [
+        {
+          "profile": "desktop",
+          "source": "npm:dsh-plugin-media-timeline",
+          "command": "dsh plugin --profile desktop add dsh-plugin-media-timeline",
+          "install": "dsh-plugin-media-timeline"
+        }
+      ],
+      "via": "readme"
+    },
+    {
+      "slug": "adsorgcn/dsh-plugin-seo",
+      "stars": 0,
+      "branches": "main",
+      "packages": [
+        {
+          "profile": "desktop",
+          "source": "npm:dsh-plugin-seo",
+          "command": "dsh plugin --profile desktop add dsh-plugin-seo",
+          "install": "dsh-plugin-seo"
+        }
+      ],
+      "via": "readme"
+    },
+    {
+      "slug": "advance-lion/dsh-history-plugin",
+      "stars": 0,
+      "branches": "main",
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:advance-lion/dsh-history-plugin",
+          "command": "dsh plugin --profile web add github:advance-lion/dsh-history-plugin",
+          "install": "https://github.com/advance-lion/dsh-history-plugin"
+        }
+      ],
+      "via": "manifest",
+      "evidence": "manifest@package.json#dsh"
+    },
+    {
+      "slug": "advance-lion/dsh-lan-link",
+      "stars": 0,
+      "branches": "main",
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:advance-lion/dsh-lan-link",
+          "command": "dsh plugin --profile web add github:advance-lion/dsh-lan-link",
+          "install": "https://github.com/advance-lion/dsh-lan-link"
+        }
+      ],
+      "via": "manifest",
+      "evidence": "manifest@package.json#dsh"
+    },
+    {
+      "slug": "aeonsscope/dsh-fellowmoon-theme",
+      "stars": 0,
+      "branches": "main",
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:aeonsscope/dsh-fellowmoon-theme",
+          "command": "dsh plugin --profile web add github:aeonsscope/dsh-fellowmoon-theme",
+          "install": "https://github.com/aeonsscope/dsh-fellowmoon-theme"
+        }
+      ],
+      "via": "manifest",
+      "evidence": "manifest@package.json#dsh"
+    },
+    {
+      "slug": "Aeroflot2021/dsh-chat-cleanup",
+      "stars": 0,
+      "branches": "main",
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:aeroflot2021/dsh-chat-cleanup",
+          "command": "dsh plugin --profile web add github:aeroflot2021/dsh-chat-cleanup",
+          "install": "https://github.com/aeroflot2021/dsh-chat-cleanup"
+        }
+      ],
+      "via": "manifest",
+      "evidence": "manifest@package.json#dsh"
+    },
+    {
+      "slug": "aestheticses/k-boost-cmyk",
+      "stars": 0,
+      "branches": "main",
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:aestheticses/k-boost-cmyk",
+          "command": "dsh plugin --profile web add github:aestheticses/k-boost-cmyk",
+          "install": "https://github.com/aestheticses/k-boost-cmyk"
+        }
+      ],
+      "via": "manifest",
+      "evidence": "manifest@package.json#dsh"
+    },
+    {
+      "slug": "AFGSMSI/dsh-plugin-wechat-mp",
+      "stars": 0,
+      "branches": "main",
+      "packages": [
+        {
+          "profile": "desktop",
+          "source": "github:AFGSMSI/dsh-plugin-wechat-mp",
+          "command": "dsh plugin --profile desktop add github:AFGSMSI/dsh-plugin-wechat-mp",
+          "install": "https://github.com/AFGSMSI/dsh-plugin-wechat-mp"
+        }
+      ],
+      "via": "readme",
+      "note": "npm package dsh-plugin-wechat-mp does not exist"
+    },
+    {
+      "slug": "agenius666/dsh-ai-database-assistant",
+      "stars": 0,
+      "branches": "main",
+      "packages": [
+        {
+          "profile": "web",
+          "source": "npm:@agenius/dsh-ai-database-assistant",
+          "command": "dsh plugin --profile web add @agenius/dsh-ai-database-assistant",
+          "install": "@agenius/dsh-ai-database-assistant"
+        }
+      ],
+      "via": "manifest",
+      "evidence": "manifest@package.json (npm repository match)"
+    },
+    {
+      "slug": "ags-neto/dsh-status-telemetry",
+      "stars": 0,
+      "branches": "main",
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:ags-neto/dsh-status-telemetry",
+          "command": "dsh plugin --profile web add github:ags-neto/dsh-status-telemetry",
+          "install": "https://github.com/ags-neto/dsh-status-telemetry"
+        }
+      ],
+      "via": "manifest",
+      "evidence": "manifest@package.json#dsh"
+    },
+    {
+      "slug": "ahhTou/dsh-mcp-bridge",
+      "stars": 0,
+      "branches": "main",
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:ahhtou/dsh-mcp-bridge",
+          "command": "dsh plugin --profile web add github:ahhtou/dsh-mcp-bridge",
+          "install": "https://github.com/ahhtou/dsh-mcp-bridge"
+        }
+      ],
+      "via": "manifest",
+      "evidence": "manifest@package.json#dsh"
+    },
+    {
+      "slug": "Ahjol-XDN/dsh-tts-baidu",
+      "stars": 0,
+      "branches": "main",
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:ahjol-xdn/dsh-tts-baidu",
+          "command": "dsh plugin --profile web add github:ahjol-xdn/dsh-tts-baidu",
+          "install": "https://github.com/ahjol-xdn/dsh-tts-baidu"
+        }
+      ],
+      "via": "manifest",
+      "evidence": "manifest@package.json#dsh"
+    },
+    {
+      "slug": "ahmedtohamy1/dsh-commandcode-deepseek",
+      "stars": 0,
+      "branches": "main",
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:ahmedtohamy1/dsh-commandcode-deepseek",
+          "command": "dsh plugin --profile web add github:ahmedtohamy1/dsh-commandcode-deepseek",
+          "install": "https://github.com/ahmedtohamy1/dsh-commandcode-deepseek"
+        }
+      ],
+      "via": "manifest",
+      "evidence": "manifest@package.json#dsh"
+    },
+    {
+      "slug": "ai-workspace-lab/dsh-connectors",
+      "stars": 0,
+      "branches": "main",
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:ai-workspace-lab/dsh-connectors",
+          "command": "dsh plugin --profile web add github:ai-workspace-lab/dsh-connectors",
+          "install": "https://github.com/ai-workspace-lab/dsh-connectors"
+        }
+      ],
+      "via": "manifest",
+      "evidence": "manifest@package.json#dsh"
+    },
+    {
+      "slug": "ai-workspace-lab/dsh-workbench-analytics",
+      "stars": 0,
+      "branches": "main",
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:ai-workspace-lab/dsh-workbench-analytics",
+          "command": "dsh plugin --profile web add github:ai-workspace-lab/dsh-workbench-analytics",
+          "install": "https://github.com/ai-workspace-lab/dsh-workbench-analytics"
+        }
+      ],
+      "via": "manifest",
+      "evidence": "manifest@package.json#dsh"
+    },
+    {
+      "slug": "Aiasti/dsh-amdl-suite",
+      "stars": 0,
+      "branches": "main",
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:aiasti/dsh-amdl-suite",
+          "command": "dsh plugin --profile web add github:aiasti/dsh-amdl-suite",
+          "install": "https://github.com/aiasti/dsh-amdl-suite"
+        }
+      ],
+      "via": "manifest",
+      "evidence": "manifest@package.json#dsh"
+    },
+    {
+      "slug": "AidenX0704/dsh-mcp",
+      "stars": 0,
+      "branches": "main",
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:aidenx0704/dsh-mcp",
+          "command": "dsh plugin --profile web add github:aidenx0704/dsh-mcp",
+          "install": "https://github.com/aidenx0704/dsh-mcp"
+        }
+      ],
+      "via": "manifest",
+      "evidence": "manifest@package.json#dsh"
+    },
+    {
+      "slug": "ailixiya24865-alt/dsh-jellyfish-theme",
+      "stars": 0,
+      "branches": "main",
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:ailixiya24865-alt/dsh-jellyfish-theme",
+          "command": "dsh plugin --profile web add github:ailixiya24865-alt/dsh-jellyfish-theme",
+          "install": "https://github.com/ailixiya24865-alt/dsh-jellyfish-theme"
+        }
+      ],
+      "via": "manifest",
+      "evidence": "manifest@package.json#dsh"
+    },
+    {
+      "slug": "AiLunSin/dsh-reasoning-audit",
+      "stars": 0,
+      "branches": "main",
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:ailunsin/dsh-reasoning-audit",
+          "command": "dsh plugin --profile web add github:ailunsin/dsh-reasoning-audit",
+          "install": "https://github.com/ailunsin/dsh-reasoning-audit"
+        }
+      ],
+      "via": "manifest",
+      "evidence": "manifest@package.json#dsh"
+    },
+    {
+      "slug": "aimedweboff-ai/dsh-balance-strip",
+      "stars": 0,
+      "branches": "main",
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:aimedweboff-ai/dsh-balance-strip",
+          "command": "dsh plugin --profile web add github:aimedweboff-ai/dsh-balance-strip",
+          "install": "https://github.com/aimedweboff-ai/dsh-balance-strip"
+        }
+      ],
+      "via": "manifest",
+      "evidence": "manifest@package.json#dsh"
+    },
+    {
+      "slug": "Aimer779/dsh-xiaoyaoyou",
+      "stars": 0,
+      "branches": "main",
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:aimer779/dsh-xiaoyaoyou",
+          "command": "dsh plugin --profile web add github:aimer779/dsh-xiaoyaoyou",
+          "install": "https://github.com/aimer779/dsh-xiaoyaoyou"
+        }
+      ],
+      "via": "manifest",
+      "evidence": "manifest@package.json#dsh"
+    },
+    {
+      "slug": "airfloats/dsh-context-selector",
+      "stars": 0,
+      "branches": "main",
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:airfloats/dsh-context-selector",
+          "command": "dsh plugin --profile web add github:airfloats/dsh-context-selector",
+          "install": "https://github.com/airfloats/dsh-context-selector"
+        }
+      ],
+      "via": "manifest",
+      "evidence": "manifest@package.json#dsh"
+    },
+    {
+      "slug": "aiShuiJiaoDeXioShou/dsh-chat-dock",
+      "stars": 0,
+      "branches": "main",
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:aishuijiaodexioshou/dsh-chat-dock",
+          "command": "dsh plugin --profile web add github:aishuijiaodexioshou/dsh-chat-dock",
+          "install": "https://github.com/aishuijiaodexioshou/dsh-chat-dock"
+        }
+      ],
+      "via": "manifest",
+      "evidence": "manifest@package.json#dsh"
+    },
+    {
+      "slug": "aizhawai/dsh-session-cost-foraliyun",
+      "stars": 0,
+      "branches": "main",
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:aizhawai/dsh-session-cost-foraliyun",
+          "command": "dsh plugin --profile web add github:aizhawai/dsh-session-cost-foraliyun",
+          "install": "https://github.com/aizhawai/dsh-session-cost-foraliyun"
+        }
+      ],
+      "via": "manifest",
+      "evidence": "manifest@package.json#dsh"
+    },
+    {
+      "slug": "Ajiu-yo/dsh-trae-bridge",
+      "stars": 0,
+      "branches": "main",
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:ajiu-yo/dsh-trae-bridge",
+          "command": "dsh plugin --profile web add github:ajiu-yo/dsh-trae-bridge",
+          "install": "https://github.com/ajiu-yo/dsh-trae-bridge"
+        }
+      ],
+      "via": "manifest",
+      "evidence": "manifest@package.json#dsh"
+    },
+    {
+      "slug": "AJYDX-swj/dsh-deepseek-web-dock",
+      "stars": 0,
+      "branches": "main",
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:ajydx-swj/dsh-deepseek-web-dock",
+          "command": "dsh plugin --profile web add github:ajydx-swj/dsh-deepseek-web-dock",
+          "install": "https://github.com/ajydx-swj/dsh-deepseek-web-dock"
+        }
+      ],
+      "via": "manifest",
+      "evidence": "manifest@package.json#dsh"
+    },
+    {
+      "slug": "ak471220/dsh-snowbreak-vow",
+      "stars": 0,
+      "branches": "main",
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:ak471220/dsh-snowbreak-vow",
+          "command": "dsh plugin --profile web add github:ak471220/dsh-snowbreak-vow",
+          "install": "https://github.com/ak471220/dsh-snowbreak-vow"
+        }
+      ],
+      "via": "manifest",
+      "evidence": "manifest@package.json#dsh"
+    },
+    {
+      "slug": "akamuyyds/dsh-hindsight-panel",
+      "stars": 0,
+      "branches": "main",
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:akamuyyds/dsh-hindsight-panel",
+          "command": "dsh plugin --profile web add github:akamuyyds/dsh-hindsight-panel",
+          "install": "https://github.com/akamuyyds/dsh-hindsight-panel"
+        }
+      ],
+      "via": "manifest",
+      "evidence": "manifest@package.json#dsh"
+    },
+    {
+      "slug": "akeno6388/dsh-plugin-avalonia-mcp",
+      "stars": 0,
+      "branches": "main",
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:akeno6388/dsh-plugin-avalonia-mcp",
+          "command": "dsh plugin --profile web add github:akeno6388/dsh-plugin-avalonia-mcp",
+          "install": "https://github.com/akeno6388/dsh-plugin-avalonia-mcp"
+        }
+      ],
+      "via": "manifest",
+      "evidence": "manifest@package.json#dsh"
+    },
+    {
+      "slug": "akira5646/dsh-teahouse",
+      "stars": 0,
+      "branches": "main",
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:akira5646/dsh-teahouse",
+          "command": "dsh plugin --profile web add github:akira5646/dsh-teahouse",
+          "install": "https://github.com/akira5646/dsh-teahouse"
+        }
+      ],
+      "via": "manifest",
+      "evidence": "manifest@package.json#dsh"
+    },
+    {
+      "slug": "akisukaro/dsh-turn-error-retry",
+      "stars": 0,
+      "branches": "main",
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:akisukaro/dsh-turn-error-retry",
+          "command": "dsh plugin --profile web add github:akisukaro/dsh-turn-error-retry",
+          "install": "https://github.com/akisukaro/dsh-turn-error-retry"
+        }
+      ],
+      "via": "manifest",
+      "evidence": "manifest@package.json#dsh"
+    },
+    {
+      "slug": "akizono/dsh-settings-resize",
+      "stars": 0,
+      "branches": "main",
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:akizono/dsh-settings-resize",
+          "command": "dsh plugin --profile web add github:akizono/dsh-settings-resize",
+          "install": "https://github.com/akizono/dsh-settings-resize"
+        }
+      ],
+      "via": "manifest",
+      "evidence": "manifest@package.json#dsh"
+    },
+    {
+      "slug": "akopichin/dsh-afm",
+      "stars": 0,
+      "branches": "main",
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:akopichin/dsh-afm",
+          "command": "dsh plugin --profile web add github:akopichin/dsh-afm",
+          "install": "https://github.com/akopichin/dsh-afm"
+        }
+      ],
+      "via": "manifest",
+      "evidence": "manifest@package.json#dsh"
+    },
+    {
+      "slug": "AkotaP/dsh-mcp-glue",
+      "stars": 0,
+      "branches": "main",
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:akotap/dsh-mcp-glue",
+          "command": "dsh plugin --profile web add github:akotap/dsh-mcp-glue",
+          "install": "https://github.com/akotap/dsh-mcp-glue"
+        }
+      ],
+      "via": "manifest",
+      "evidence": "manifest@package.json#dsh"
+    },
+    {
+      "slug": "AlanQi1/zju-campus",
+      "stars": 0,
+      "branches": "main",
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:alanqi1/zju-campus",
+          "command": "dsh plugin --profile web add github:alanqi1/zju-campus",
+          "install": "https://github.com/alanqi1/zju-campus"
+        }
+      ],
+      "via": "manifest",
+      "evidence": "manifest@package.json#dsh"
+    },
+    {
+      "slug": "AlanWYChen/dsh-github-actions",
+      "stars": 0,
+      "branches": "main",
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:alanwychen/dsh-github-actions",
+          "command": "dsh plugin --profile web add github:alanwychen/dsh-github-actions",
+          "install": "https://github.com/alanwychen/dsh-github-actions"
+        }
+      ],
+      "via": "manifest",
+      "evidence": "manifest@package.json#dsh"
+    },
+    {
+      "slug": "Alaraby527/dsh-plan-board",
+      "stars": 0,
+      "branches": "main",
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:alaraby527/dsh-plan-board",
+          "command": "dsh plugin --profile web add github:alaraby527/dsh-plan-board",
+          "install": "https://github.com/alaraby527/dsh-plan-board"
+        }
+      ],
+      "via": "manifest",
+      "evidence": "manifest@package.json#dsh"
+    },
+    {
+      "slug": "albedo-1/dsh-auto-plan-mode",
+      "stars": 0,
+      "branches": "main",
+      "packages": [
+        {
+          "profile": "web",
+          "source": "npm:dsh-auto-plan-mode",
+          "command": "dsh plugin --profile web add dsh-auto-plan-mode",
+          "install": "dsh-auto-plan-mode"
+        }
+      ],
+      "via": "manifest",
+      "evidence": "manifest@package.json (npm repository match)"
+    },
+    {
+      "slug": "albumsean441-lang/psyche-core",
+      "stars": 0,
+      "branches": "main",
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:albumsean441-lang/psyche-core",
+          "command": "dsh plugin --profile web add github:albumsean441-lang/psyche-core",
+          "install": "https://github.com/albumsean441-lang/psyche-core"
+        }
+      ],
+      "via": "readme"
+    },
+    {
+      "slug": "alei37/dsh-english-coach",
+      "stars": 0,
+      "branches": "main",
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:alei37/dsh-english-coach",
+          "command": "dsh plugin --profile web add github:alei37/dsh-english-coach",
+          "install": "https://github.com/alei37/dsh-english-coach"
+        }
+      ],
+      "via": "manifest",
+      "evidence": "manifest@package.json#dsh"
+    },
+    {
+      "slug": "alei37/dsh-lectero",
+      "stars": 0,
+      "branches": "main",
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:alei37/dsh-lectero",
+          "command": "dsh plugin --profile web add github:alei37/dsh-lectero",
+          "install": "https://github.com/alei37/dsh-lectero"
+        }
+      ],
+      "via": "manifest",
+      "evidence": "manifest@package.json#dsh"
+    },
+    {
+      "slug": "aleksandr-ermakov/dsh-yandex-wiki",
+      "stars": 0,
+      "branches": "main",
+      "packages": [
+        {
+          "profile": "default",
+          "source": "github:aleksandr-ermakov/dsh-yandex-wiki",
+          "command": "dsh plugin add github:aleksandr-ermakov/dsh-yandex-wiki",
+          "install": "https://github.com/aleksandr-ermakov/dsh-yandex-wiki"
+        }
+      ],
+      "via": "readme"
+    },
+    {
+      "slug": "alexbigdic/dsh-memo-kit",
+      "stars": 0,
+      "branches": "main",
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:alexbigdic/dsh-memo-kit",
+          "command": "dsh plugin --profile web add github:alexbigdic/dsh-memo-kit",
+          "install": "https://github.com/alexbigdic/dsh-memo-kit"
+        }
+      ],
+      "via": "manifest",
+      "evidence": "manifest@package.json#dsh"
+    },
+    {
+      "slug": "alexey-marochkin/dsh-chatgpt-codex",
+      "stars": 0,
+      "branches": "main",
+      "packages": [
+        {
+          "profile": "web",
+          "source": "npm:@devos-dsh/dsh-chatgpt-codex",
+          "command": "dsh plugin --profile web add @devos-dsh/dsh-chatgpt-codex",
+          "install": "@devos-dsh/dsh-chatgpt-codex"
+        }
+      ],
+      "via": "manifest",
+      "evidence": "manifest@package.json (npm repository match)"
+    },
+    {
+      "slug": "AlexLin0803/dsh-usage-panel",
+      "stars": 0,
+      "branches": "main",
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:alexlin0803/dsh-usage-panel",
+          "command": "dsh plugin --profile web add github:alexlin0803/dsh-usage-panel",
+          "install": "https://github.com/alexlin0803/dsh-usage-panel"
+        }
+      ],
+      "via": "manifest",
+      "evidence": "manifest@package.json#dsh"
+    },
+    {
+      "slug": "alexz949/dsh-personal-agent",
+      "stars": 0,
+      "branches": "main",
+      "packages": [
+        {
+          "profile": "web",
+          "source": "npm:dsh-personal-agent",
+          "command": "dsh plugin --profile web add dsh-personal-agent",
+          "install": "dsh-personal-agent"
+        }
+      ],
+      "via": "manifest",
+      "evidence": "manifest@package.json (npm repository match)"
+    },
+    {
+      "slug": "alfredhuang211/dsh-configandplugin-sync",
+      "stars": 0,
+      "branches": "main",
+      "packages": [
+        {
+          "profile": "desktop",
+          "source": "npm:@alfredhuang211/dsh-configandplugin-sync",
+          "command": "dsh plugin --profile desktop add @alfredhuang211/dsh-configandplugin-sync",
+          "install": "@alfredhuang211/dsh-configandplugin-sync"
+        }
+      ],
+      "via": "readme"
+    },
+    {
+      "slug": "alfredhuang211/dsh-ssh-hosts",
+      "stars": 0,
+      "branches": "main",
+      "packages": [
+        {
+          "profile": "web",
+          "source": "npm:@alfredhuang211/dsh-ssh-hosts",
+          "command": "dsh plugin --profile web add @alfredhuang211/dsh-ssh-hosts",
+          "install": "@alfredhuang211/dsh-ssh-hosts"
+        }
+      ],
+      "via": "manifest",
+      "evidence": "manifest@package.json (npm repository match)"
+    },
+    {
+      "slug": "alfredhuang211/dsh-tailscale",
+      "stars": 0,
+      "branches": "master",
+      "packages": [
+        {
+          "profile": "web",
+          "source": "npm:@alfredhuang211/dsh-tailscale",
+          "command": "dsh plugin --profile web add @alfredhuang211/dsh-tailscale",
+          "install": "@alfredhuang211/dsh-tailscale"
+        }
+      ],
+      "via": "manifest",
+      "evidence": "manifest@package.json (npm repository match)"
+    },
+    {
+      "slug": "ali-shahabi/dsh-client-ui-auto-direction",
+      "stars": 0,
+      "branches": "main",
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:ali-shahabi/dsh-client-ui-auto-direction",
+          "command": "dsh plugin --profile web add github:ali-shahabi/dsh-client-ui-auto-direction",
+          "install": "https://github.com/ali-shahabi/dsh-client-ui-auto-direction"
+        }
+      ],
+      "via": "manifest",
+      "evidence": "manifest@package.json#dsh"
+    },
+    {
+      "slug": "ali-shahabi/dsh-client-ui-ports",
+      "stars": 0,
+      "branches": "main",
+      "packages": [
+        {
+          "profile": "web",
+          "source": "npm:dsh-client-ui-ports",
+          "command": "dsh plugin --profile web add dsh-client-ui-ports",
+          "install": "dsh-client-ui-ports"
+        }
+      ],
+      "via": "manifest",
+      "evidence": "manifest@package.json (npm repository match)"
+    },
+    {
+      "slug": "ali-shahabi/dsh-client-ui-vazirmatn",
+      "stars": 0,
+      "branches": "main",
+      "packages": [
+        {
+          "profile": "web",
+          "source": "npm:dsh-client-ui-vazirmatn",
+          "command": "dsh plugin --profile web add dsh-client-ui-vazirmatn",
+          "install": "dsh-client-ui-vazirmatn"
+        }
+      ],
+      "via": "manifest",
+      "evidence": "manifest@package.json (npm repository match)"
+    },
+    {
+      "slug": "Aliax-LI/dsh-photoshop-genfill",
+      "stars": 0,
+      "branches": "main",
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:aliax-li/dsh-photoshop-genfill",
+          "command": "dsh plugin --profile web add github:aliax-li/dsh-photoshop-genfill",
+          "install": "https://github.com/aliax-li/dsh-photoshop-genfill"
+        }
+      ],
+      "via": "manifest",
+      "evidence": "manifest@package.json#dsh"
+    },
+    {
+      "slug": "Alice-P197/dsh-xiaomi-home",
+      "stars": 0,
+      "branches": "main",
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:alice-p197/dsh-xiaomi-home",
+          "command": "dsh plugin --profile web add github:alice-p197/dsh-xiaomi-home",
+          "install": "https://github.com/alice-p197/dsh-xiaomi-home"
+        }
+      ],
+      "via": "manifest",
+      "evidence": "manifest@package.json#dsh"
+    },
+    {
+      "slug": "alifirozjaei/dsh-fa-bidi",
+      "stars": 0,
+      "branches": "main",
+      "packages": [
+        {
+          "profile": "default",
+          "source": "github:alifirozjaei/dsh-fa-bidi",
+          "command": "dsh plugin add github:alifirozjaei/dsh-fa-bidi",
+          "install": "https://github.com/alifirozjaei/dsh-fa-bidi"
+        }
+      ],
+      "via": "readme"
+    },
+    {
+      "slug": "ALingStudio/dsh-cookie-sweep",
+      "stars": 0,
+      "branches": "main",
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:alingstudio/dsh-cookie-sweep",
+          "command": "dsh plugin --profile web add github:alingstudio/dsh-cookie-sweep",
+          "install": "https://github.com/alingstudio/dsh-cookie-sweep"
+        }
+      ],
+      "via": "manifest",
+      "evidence": "manifest@package.json#dsh"
+    },
+    {
+      "slug": "Allenyou1126/dsh-donetick-webhook",
+      "stars": 0,
+      "branches": "main",
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:allenyou1126/dsh-donetick-webhook",
+          "command": "dsh plugin --profile web add github:allenyou1126/dsh-donetick-webhook",
+          "install": "https://github.com/allenyou1126/dsh-donetick-webhook"
+        }
+      ],
+      "via": "manifest",
+      "evidence": "manifest@package.json#dsh"
+    },
+    {
+      "slug": "Allenyou1126/dsh-im-adapter-milky",
+      "stars": 0,
+      "branches": "main",
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:allenyou1126/dsh-im-adapter-milky",
+          "command": "dsh plugin --profile web add github:allenyou1126/dsh-im-adapter-milky",
+          "install": "https://github.com/allenyou1126/dsh-im-adapter-milky"
+        }
+      ],
+      "via": "manifest",
+      "evidence": "manifest@package.json#dsh"
+    },
+    {
+      "slug": "Allenyou1126/dsh-prompt-overrides",
+      "stars": 0,
+      "branches": "main",
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:allenyou1126/dsh-prompt-overrides",
+          "command": "dsh plugin --profile web add github:allenyou1126/dsh-prompt-overrides",
+          "install": "https://github.com/allenyou1126/dsh-prompt-overrides"
+        }
+      ],
+      "via": "manifest",
+      "evidence": "manifest@package.json#dsh"
+    },
+    {
+      "slug": "Allenyou1126/dsh-pwa",
+      "stars": 0,
+      "branches": "main",
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:allenyou1126/dsh-pwa",
+          "command": "dsh plugin --profile web add github:allenyou1126/dsh-pwa",
+          "install": "https://github.com/allenyou1126/dsh-pwa"
+        }
+      ],
+      "via": "manifest",
+      "evidence": "manifest@package.json#dsh"
+    },
+    {
+      "slug": "AlleyRain/dsh-notifier",
+      "stars": 0,
+      "branches": "main",
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:alleyrain/dsh-notifier",
+          "command": "dsh plugin --profile web add github:alleyrain/dsh-notifier",
+          "install": "https://github.com/alleyrain/dsh-notifier"
+        }
+      ],
+      "via": "manifest",
+      "evidence": "manifest@package.json#dsh"
+    },
+    {
+      "slug": "Almost-Noob/dsh-wordx",
+      "stars": 0,
+      "branches": "main",
+      "packages": [
+        {
+          "profile": "web",
+          "source": "npm:dsh-wordx",
+          "command": "dsh plugin --profile web add dsh-wordx",
+          "install": "dsh-wordx"
+        },
+        {
+          "profile": "web",
+          "source": "github:Almost-Noob/dsh-wordx",
+          "command": "dsh plugin --profile web add github:Almost-Noob/dsh-wordx",
+          "install": "https://github.com/Almost-Noob/dsh-wordx"
+        }
+      ],
+      "via": "readme"
+    },
+    {
+      "slug": "alorsss/dsh-agenda",
+      "stars": 0,
+      "branches": "main",
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:alorsss/dsh-agenda",
+          "command": "dsh plugin --profile web add github:alorsss/dsh-agenda",
+          "install": "https://github.com/alorsss/dsh-agenda"
+        }
+      ],
+      "via": "manifest",
+      "evidence": "manifest@package.json#dsh"
+    },
+    {
+      "slug": "aloscha-elk/dsh-context-panel",
+      "stars": 0,
+      "branches": "main",
+      "packages": [
+        {
+          "profile": "web",
+          "source": "npm:dsh-context-panel",
+          "command": "dsh plugin --profile web add dsh-context-panel",
+          "install": "dsh-context-panel"
+        }
+      ],
+      "via": "readme"
+    },
+    {
+      "slug": "alphaaaaa001/dsh-chloe-ding-pop",
+      "stars": 0,
+      "branches": "main",
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:alphaaaaa001/dsh-chloe-ding-pop",
+          "command": "dsh plugin --profile web add github:alphaaaaa001/dsh-chloe-ding-pop",
+          "install": "https://github.com/alphaaaaa001/dsh-chloe-ding-pop"
+        }
+      ],
+      "via": "manifest",
+      "evidence": "manifest@package.json#dsh"
+    },
+    {
+      "slug": "Alphazer01214/dsh-usage-dashboard",
+      "stars": 0,
+      "branches": "main",
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:alphazer01214/dsh-usage-dashboard",
+          "command": "dsh plugin --profile web add github:alphazer01214/dsh-usage-dashboard",
+          "install": "https://github.com/alphazer01214/dsh-usage-dashboard"
+        }
+      ],
+      "via": "manifest",
+      "evidence": "manifest@package.json#dsh"
+    },
+    {
+      "slug": "alst123/dsh-session-delete",
+      "stars": 0,
+      "branches": "main",
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:alst123/dsh-session-delete",
+          "command": "dsh plugin --profile web add github:alst123/dsh-session-delete",
+          "install": "https://github.com/alst123/dsh-session-delete"
+        }
+      ],
+      "via": "manifest",
+      "evidence": "manifest@package.json#dsh"
+    },
+    {
+      "slug": "Altairpaca/dsh-windows-desktop",
+      "stars": 0,
+      "branches": "master",
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:altairpaca/dsh-windows-desktop",
+          "command": "dsh plugin --profile web add github:altairpaca/dsh-windows-desktop",
+          "install": "https://github.com/altairpaca/dsh-windows-desktop"
+        }
+      ],
+      "via": "manifest",
+      "evidence": "manifest@package.json#dsh"
+    },
+    {
+      "slug": "Altermoe/dsh-onedev",
+      "stars": 0,
+      "branches": "main",
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:altermoe/dsh-onedev",
+          "command": "dsh plugin --profile web add github:altermoe/dsh-onedev",
+          "install": "https://github.com/altermoe/dsh-onedev"
+        }
+      ],
+      "via": "manifest",
+      "evidence": "manifest@package.json#dsh"
+    },
+    {
+      "slug": "alvachhhhh/dsh-linkify",
+      "stars": 0,
+      "branches": "main",
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:alvachhhhh/dsh-linkify",
+          "command": "dsh plugin --profile web add github:alvachhhhh/dsh-linkify",
+          "install": "https://github.com/alvachhhhh/dsh-linkify"
+        }
+      ],
+      "via": "manifest",
+      "evidence": "manifest@package.json#dsh"
+    },
+    {
+      "slug": "am87tt-sys/dsh-googledrive",
+      "stars": 0,
+      "branches": "main",
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:am87tt-sys/dsh-googledrive",
+          "command": "dsh plugin --profile web add github:am87tt-sys/dsh-googledrive",
+          "install": "https://github.com/am87tt-sys/dsh-googledrive"
+        }
+      ],
+      "via": "manifest",
+      "evidence": "manifest@package.json#dsh"
+    },
+    {
+      "slug": "amaji61/dsh-pet-extras",
+      "stars": 0,
+      "branches": "main",
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:amaji61/dsh-pet-extras",
+          "command": "dsh plugin --profile web add github:amaji61/dsh-pet-extras",
+          "install": "https://github.com/amaji61/dsh-pet-extras"
+        }
+      ],
+      "via": "manifest",
+      "evidence": "manifest@package.json#dsh"
+    },
+    {
+      "slug": "amazon-yu/dsh-skill-link-sentinel",
+      "stars": 0,
+      "branches": "main",
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:amazon-yu/dsh-skill-link-sentinel",
+          "command": "dsh plugin --profile web add github:amazon-yu/dsh-skill-link-sentinel",
+          "install": "https://github.com/amazon-yu/dsh-skill-link-sentinel"
+        }
+      ],
+      "via": "manifest",
+      "evidence": "manifest@package.json#dsh"
+    },
+    {
+      "slug": "amberpulse/dsh-storymine",
+      "stars": 0,
+      "branches": "main",
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:amberpulse/dsh-storymine",
+          "command": "dsh plugin --profile web add github:amberpulse/dsh-storymine",
+          "install": "https://github.com/amberpulse/dsh-storymine"
+        }
+      ],
+      "via": "manifest",
+      "evidence": "manifest@package.json#dsh"
+    },
+    {
+      "slug": "AmethystLuna/dsh-model-everything",
+      "stars": 0,
+      "branches": "main",
+      "packages": [
+        {
+          "profile": "web",
+          "source": "npm:dsh-model-everything",
+          "command": "dsh plugin --profile web add dsh-model-everything",
+          "install": "dsh-model-everything"
+        }
+      ],
+      "via": "manifest",
+      "evidence": "manifest@package.json (npm repository match)"
+    },
+    {
+      "slug": "ami3go/dsh-sidebar-sysmon",
+      "stars": 0,
+      "branches": "main",
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:ami3go/dsh-sidebar-sysmon",
+          "command": "dsh plugin --profile web add github:ami3go/dsh-sidebar-sysmon",
+          "install": "https://github.com/ami3go/dsh-sidebar-sysmon"
+        }
+      ],
+      "via": "manifest",
+      "evidence": "manifest@package.json#dsh"
+    },
+    {
+      "slug": "AmigaMeow/dsh-asset-library",
+      "stars": 0,
+      "branches": "master",
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:amigameow/dsh-asset-library",
+          "command": "dsh plugin --profile web add github:amigameow/dsh-asset-library",
+          "install": "https://github.com/amigameow/dsh-asset-library"
+        }
+      ],
+      "via": "manifest",
+      "evidence": "manifest@package.json#dsh"
+    },
+    {
+      "slug": "Amir83Nasr/dsh-rastin",
+      "stars": 0,
+      "branches": "main",
+      "packages": [
+        {
+          "profile": "web",
+          "source": "npm:@amir83nasr/dsh-rastin",
+          "command": "dsh plugin --profile web add @amir83nasr/dsh-rastin",
+          "install": "@amir83nasr/dsh-rastin"
+        }
+      ],
+      "via": "manifest",
+      "evidence": "manifest@package.json (npm repository match)"
+    },
+    {
+      "slug": "AmirReeve/dsh-meeting-ears",
+      "stars": 0,
+      "branches": "main",
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:amirreeve/dsh-meeting-ears",
+          "command": "dsh plugin --profile web add github:amirreeve/dsh-meeting-ears",
+          "install": "https://github.com/amirreeve/dsh-meeting-ears"
+        }
+      ],
+      "via": "manifest",
+      "evidence": "manifest@package.json#dsh"
+    },
+    {
+      "slug": "amonisachicken/dsh-shift-enter",
+      "stars": 0,
+      "branches": "main",
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:amonisachicken/dsh-shift-enter",
+          "command": "dsh plugin --profile web add github:amonisachicken/dsh-shift-enter",
+          "install": "https://github.com/amonisachicken/dsh-shift-enter"
+        }
+      ],
+      "via": "manifest",
+      "evidence": "manifest@package.json#dsh"
+    },
+    {
+      "slug": "amoswzw/dsh-macos-menu-bar",
+      "stars": 0,
+      "branches": "main",
+      "packages": [
+        {
+          "profile": "web",
+          "source": "npm:@amoswzw/dsh-macos-menu-bar",
+          "command": "dsh plugin --profile web add @amoswzw/dsh-macos-menu-bar",
+          "install": "@amoswzw/dsh-macos-menu-bar"
+        }
+      ],
+      "via": "manifest",
+      "evidence": "manifest@package.json (npm repository match)"
+    },
+    {
+      "slug": "amumulam/dsh-tldraw-canvas",
+      "stars": 0,
+      "branches": "main",
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:amumulam/dsh-tldraw-canvas",
+          "command": "dsh plugin --profile web add github:amumulam/dsh-tldraw-canvas",
+          "install": "https://github.com/amumulam/dsh-tldraw-canvas"
+        }
+      ],
+      "via": "manifest",
+      "evidence": "manifest@package.json#dsh"
+    },
+    {
+      "slug": "amvchillsad/dsh-file-integrity-check",
+      "stars": 0,
+      "branches": "main",
+      "packages": [
+        {
+          "profile": "desktop",
+          "source": "github:amvchillsad/dsh-file-integrity-check",
+          "command": "dsh plugin --profile desktop add github:amvchillsad/dsh-file-integrity-check",
+          "install": "https://github.com/amvchillsad/dsh-file-integrity-check"
+        }
+      ],
+      "via": "readme"
+    },
+    {
+      "slug": "amvchillsad/dsh-live-wallpaper",
+      "stars": 0,
+      "branches": "main",
+      "packages": [
+        {
+          "profile": "desktop",
+          "source": "github:amvchillsad/dsh-live-wallpaper",
+          "command": "dsh plugin --profile desktop add github:amvchillsad/dsh-live-wallpaper",
+          "install": "https://github.com/amvchillsad/dsh-live-wallpaper"
+        }
+      ],
+      "via": "readme"
+    },
+    {
+      "slug": "amyaxy/dsh-prompt-boost-model",
+      "stars": 0,
+      "branches": "main",
+      "packages": [
+        {
+          "profile": "web",
+          "source": "npm:@amyaxy/dsh-prompt-boost-model",
+          "command": "dsh plugin --profile web add @amyaxy/dsh-prompt-boost-model",
+          "install": "@amyaxy/dsh-prompt-boost-model"
+        }
+      ],
+      "via": "manifest",
+      "evidence": "manifest@package.json (npm repository match)"
+    },
+    {
+      "slug": "ana0643/dsh-skill-panel",
+      "stars": 0,
+      "branches": "main",
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:ana0643/dsh-skill-panel",
+          "command": "dsh plugin --profile web add github:ana0643/dsh-skill-panel",
+          "install": "https://github.com/ana0643/dsh-skill-panel"
+        }
+      ],
+      "via": "manifest",
+      "evidence": "manifest@package.json#dsh"
+    },
+    {
+      "slug": "Anakonda124/dsh-peak-status",
+      "stars": 0,
+      "branches": "main",
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:anakonda124/dsh-peak-status",
+          "command": "dsh plugin --profile web add github:anakonda124/dsh-peak-status",
+          "install": "https://github.com/anakonda124/dsh-peak-status"
+        }
+      ],
+      "via": "manifest",
+      "evidence": "manifest@package.json#dsh"
+    },
+    {
+      "slug": "Anakonda124/dsh-uno-office-win",
+      "stars": 0,
+      "branches": "main",
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:anakonda124/dsh-uno-office-win",
+          "command": "dsh plugin --profile web add github:anakonda124/dsh-uno-office-win",
+          "install": "https://github.com/anakonda124/dsh-uno-office-win"
+        }
+      ],
+      "via": "manifest",
+      "evidence": "manifest@package.json#dsh"
+    },
+    {
+      "slug": "Ananpng123/dsh-disk-manager",
+      "stars": 0,
+      "branches": "main",
+      "packages": [
+        {
+          "profile": "web",
+          "source": "npm:@ananyang/dsh-disk-manager",
+          "command": "dsh plugin --profile web add @ananyang/dsh-disk-manager",
+          "install": "@ananyang/dsh-disk-manager"
+        }
+      ],
+      "via": "manifest",
+      "evidence": "manifest@package.json (npm repository match)"
+    }
+  ],
   "review": [
     {
-      "slug": "dshanpi/dsh-lynx-releases",
-      "stars": 6,
-      "reason": "unsupported source url:https://github.com/dshanpi/dsh-lynx-releases/releases/download/v0.1.2/dsh-lynx-0.1.2.tgz; unsupported source url:https://github.com/dshanpi/dsh-lynx-releases/releases/download/v0.1.2/dsh-lynx-0.1.2.tgz; no package.json",
-      "hint": "dsh plugin --profile web add https://github.com/dshanpi/dsh-lynx-releases/releases/download/v0.1.2/dsh-lynx-0.1.2.tgz",
+      "slug": "agentearth-ai/agentearth-integrations",
+      "stars": 2,
+      "reason": "no install command extracted; no package.json",
+      "hint": "",
+      "candidates": []
+    },
+    {
+      "slug": "A-pei-lun/intelligent-ui",
+      "stars": 0,
+      "reason": "unsupported source url:https://github.com/A-pei-lun/intelligent-ui/releases/download/v0.1.1/a-pei-lun-dsh-intelligent-ui-0.1.1.tgz; unsupported source url:git+https://github.com/A-pei-lun/intelligent-ui.git#path:/packages/dsh; package.json declares no dsh bundle",
+      "hint": "dsh plugin add https://github.com/A-pei-lun/intelligent-ui/releases/download/v0.1.1/a-pei-lun-dsh-intelligent-ui-0.1.1.tgz",
       "candidates": [
-        "url:https://github.com/dshanpi/dsh-lynx-releases/releases/download/v0.1.2/dsh-lynx-0.1.2.tgz",
-        "url:https://github.com/dshanpi/dsh-lynx-releases/releases/download/v0.1.2/dsh-lynx-0.1.2.tgz"
+        "url:https://github.com/A-pei-lun/intelligent-ui/releases/download/v0.1.1/a-pei-lun-dsh-intelligent-ui-0.1.1.tgz",
+        "url:git+https://github.com/A-pei-lun/intelligent-ui.git#path:/packages/dsh"
       ]
     },
     {
-      "slug": "FGCGDroid/dsh-forge",
-      "stars": 1,
-      "reason": "no install command extracted; no package.json",
-      "hint": "",
-      "candidates": []
-    },
-    {
-      "slug": "PandaColour/dsh-im-bot-plugin",
-      "stars": 1,
-      "reason": "no install command extracted; package.json declares no dsh bundle",
-      "hint": "dsh plugin --profile web add file:/absolute/path/to/packages/bot-lark",
-      "candidates": []
-    },
-    {
-      "slug": "SearSuite/searsuite-agent-plugins",
-      "stars": 1,
-      "reason": "no install command extracted; package.json declares no dsh bundle",
-      "hint": "",
-      "candidates": []
-    },
-    {
-      "slug": "suanlv/dsh-local-compute-pool",
-      "stars": 1,
-      "reason": "no install command extracted; no package.json",
-      "hint": "",
-      "candidates": []
-    },
-    {
-      "slug": "sudoun/memo_harness",
-      "stars": 1,
-      "reason": "no install command extracted; no package.json",
-      "hint": "",
-      "candidates": []
-    },
-    {
-      "slug": "Sun-L1/DSH-WhaleMaid-Companion",
-      "stars": 1,
-      "reason": "no install command extracted; no package.json",
-      "hint": "dsh plugin --profile web add link:<repo>\\plugin —— bundle 层在启动时读取，所以这条路径需要重启 dsh。",
-      "candidates": []
-    },
-    {
-      "slug": "TheCarey/Dsh-astrbot-memory-bridge",
-      "stars": 1,
-      "reason": "no install command extracted; no package.json",
-      "hint": "",
-      "candidates": []
-    },
-    {
-      "slug": "TOBYCAI/image-mcp",
-      "stars": 1,
-      "reason": "no install command extracted; no package.json",
-      "hint": "",
-      "candidates": []
-    },
-    {
-      "slug": "tq04qom/dsh-multirole",
-      "stars": 1,
-      "reason": "no install command extracted; no package.json",
-      "hint": "",
-      "candidates": []
-    },
-    {
-      "slug": "uchiha086/dshremote",
-      "stars": 1,
-      "reason": "no install command extracted; no package.json",
-      "hint": "",
-      "candidates": []
-    },
-    {
-      "slug": "usamoilov/dsh-model-settings",
-      "stars": 1,
-      "reason": "no install command extracted; no package.json",
-      "hint": "dsh plugin add (it forwards to pnpm).",
-      "candidates": []
-    },
-    {
-      "slug": "utiwaaaaaien/DeepSeekDesign",
-      "stars": 1,
-      "reason": "no install command extracted; no package.json",
-      "hint": "dsh plugin --profile web add /绝对路径/deepseek-design-1.1.0.tgz",
-      "candidates": []
-    },
-    {
-      "slug": "v587d/dsh-icons-viewer",
-      "stars": 1,
-      "reason": "no install command extracted; package.json declares no dsh bundle",
-      "hint": "",
-      "candidates": []
-    },
-    {
-      "slug": "valuelesser/pipeline-mode",
-      "stars": 1,
-      "reason": "no install command extracted; package.json declares no dsh bundle",
-      "hint": "",
-      "candidates": []
-    },
-    {
-      "slug": "vector-c-li/dsh-plugins",
-      "stars": 1,
-      "reason": "no install command extracted; no package.json",
-      "hint": "",
-      "candidates": []
-    },
-    {
-      "slug": "vicfei/dsh-freqtrade",
-      "stars": 1,
-      "reason": "no install command extracted; no package.json",
-      "hint": "",
-      "candidates": []
-    },
-    {
-      "slug": "vicfei/dsh-hummingbot",
-      "stars": 1,
-      "reason": "no install command extracted; no package.json",
-      "hint": "",
-      "candidates": []
-    },
-    {
-      "slug": "vicfei/dsh-nautilus_trader",
-      "stars": 1,
-      "reason": "no install command extracted; no package.json",
-      "hint": "",
-      "candidates": []
-    },
-    {
-      "slug": "vicfei/dsh-QuantLib",
-      "stars": 1,
-      "reason": "no install command extracted; no package.json",
-      "hint": "",
-      "candidates": []
-    },
-    {
-      "slug": "vuldin/yapa",
-      "stars": 1,
-      "reason": "no install command extracted; package.json declares no dsh bundle",
-      "hint": "",
-      "candidates": []
-    },
-    {
-      "slug": "wcnz-coder/dsh-kb-notebook",
-      "stars": 1,
-      "reason": "no install command extracted; no package.json",
-      "hint": "",
-      "candidates": []
-    },
-    {
-      "slug": "webcatevan/aiwork-editor-knowledgegraph",
-      "stars": 1,
-      "reason": "no install command extracted; package.json declares no dsh bundle",
-      "hint": "",
-      "candidates": []
-    },
-    {
-      "slug": "weft-audit/dsh-audit",
-      "stars": 1,
-      "reason": "no install command extracted; package.json declares no dsh bundle",
-      "hint": "",
-      "candidates": []
-    },
-    {
-      "slug": "weft-audit/dsh-checkpoint",
-      "stars": 1,
-      "reason": "no install command extracted; package.json declares no dsh bundle",
-      "hint": "",
-      "candidates": []
-    },
-    {
-      "slug": "weft-audit/dsh-dod",
-      "stars": 1,
-      "reason": "no install command extracted; package.json declares no dsh bundle",
-      "hint": "",
-      "candidates": []
-    },
-    {
-      "slug": "weft-audit/dsh-judgement",
-      "stars": 1,
-      "reason": "no install command extracted; package.json declares no dsh bundle",
-      "hint": "",
-      "candidates": []
-    },
-    {
-      "slug": "weft-audit/dsh-ledger",
-      "stars": 1,
-      "reason": "no install command extracted; package.json declares no dsh bundle",
-      "hint": "",
-      "candidates": []
-    },
-    {
-      "slug": "weiiiiis/dsh-cost-plugins",
-      "stars": 1,
-      "reason": "no install command extracted; package.json declares no dsh bundle",
-      "hint": "dsh plugin --profile desktop add \"<repo>\\packages\\dsh-turn-cost\"",
-      "candidates": []
-    },
-    {
-      "slug": "weiweisudo/juzi-remote-shell",
-      "stars": 1,
-      "reason": "no install command extracted; no package.json",
-      "hint": "",
-      "candidates": []
-    },
-    {
-      "slug": "windwhiterain/dsh-history-access",
-      "stars": 1,
-      "reason": "no install command extracted; package.json declares no dsh bundle",
-      "hint": "dsh plugin --profile web add ./dsh-history-access",
-      "candidates": []
-    },
-    {
-      "slug": "windwhiterain/dsh-skill-gate",
-      "stars": 1,
-      "reason": "no install command extracted; package.json declares no dsh bundle",
-      "hint": "dsh plugin --profile web add ./dsh-skill-gate",
-      "candidates": []
-    },
-    {
-      "slug": "Woaichina123/guitar-tab-maker",
-      "stars": 1,
-      "reason": "no install command extracted; no package.json",
-      "hint": "",
-      "candidates": []
-    },
-    {
-      "slug": "writeCasually/deepseek-harness-plugins",
-      "stars": 1,
-      "reason": "no install command extracted; no package.json",
-      "hint": "",
-      "candidates": []
-    },
-    {
-      "slug": "wsj895490208/dsh-conversation-bridge",
-      "stars": 1,
-      "reason": "no install command extracted; no package.json",
-      "hint": "dsh plugin --profile desktop add .\\dsh-conversation-bridge-0.2.0.tgz --ignore-scripts",
-      "candidates": []
-    },
-    {
-      "slug": "x-mug/dsh-plugins",
-      "stars": 1,
-      "reason": "no install command extracted; package.json declares no dsh bundle",
-      "hint": "",
-      "candidates": []
-    },
-    {
-      "slug": "xinghailvzhe/memory-brain-graph-",
-      "stars": 1,
-      "reason": "no install command extracted; no package.json",
-      "hint": "",
-      "candidates": []
-    },
-    {
-      "slug": "yanggaihao5-sys/dsh-sci-figures",
-      "stars": 1,
-      "reason": "no install command extracted; no package.json",
-      "hint": "",
-      "candidates": []
-    },
-    {
-      "slug": "yellpoliovirusvaccine37/dsh-launcher",
-      "stars": 1,
-      "reason": "README unreachable on main",
-      "hint": ""
-    },
-    {
-      "slug": "yesterday06/dsh-Ycp",
-      "stars": 1,
-      "reason": "no install command extracted; no package.json",
-      "hint": "dsh plugin --profile desktop 安装，必须 pnpm add + 改 bundles。",
-      "candidates": []
-    },
-    {
-      "slug": "yoobinkim541/dsh-figma-mcp",
-      "stars": 1,
-      "reason": "no install command extracted; package.json declares no dsh bundle",
-      "hint": "",
-      "candidates": []
-    },
-    {
-      "slug": "Yves11923331/dsh-go-march7th",
-      "stars": 1,
-      "reason": "no install command extracted; no package.json",
-      "hint": "",
-      "candidates": []
-    },
-    {
-      "slug": "zdjmrq/dsh-text-open-source",
-      "stars": 1,
-      "reason": "no install command extracted; no package.json",
-      "hint": "",
-      "candidates": []
-    },
-    {
-      "slug": "zhanghaoyudeyouxiang-sketch/dsbot-antigravity-bridge",
-      "stars": 1,
-      "reason": "no install command extracted; no package.json",
-      "hint": "",
-      "candidates": []
-    },
-    {
-      "slug": "zhinuorao-ship-it/dsh-ascii-binary",
-      "stars": 1,
-      "reason": "no install command extracted; no package.json",
-      "hint": "",
-      "candidates": []
-    },
-    {
-      "slug": "Zhucy123/dsh-delegation",
-      "stars": 1,
-      "reason": "no install command extracted; package.json declares no dsh bundle",
-      "hint": "",
-      "candidates": []
-    },
-    {
-      "slug": "zhuyeqi/dsh-plugin",
-      "stars": 1,
-      "reason": "no install command extracted; no package.json",
-      "hint": "dsh plugin --profile web add github:zhuyeqi/dsh-plugin/<插件目录>",
-      "candidates": []
-    },
-    {
-      "slug": "ZIRAN456/dsh-plugins",
-      "stars": 1,
-      "reason": "no install command extracted; package.json declares no dsh bundle",
-      "hint": "",
-      "candidates": []
-    },
-    {
-      "slug": "zjlgy610/dsh-memory-plugins",
-      "stars": 1,
-      "reason": "no install command extracted; no package.json",
-      "hint": "",
-      "candidates": []
-    },
-    {
-      "slug": "137qufh/dsh-ctxpatch",
-      "stars": 0,
-      "reason": "npm package dsh-ctxpatch does not exist; package.json declares no dsh bundle",
-      "hint": "dsh plugin add dsh-ctxpatch",
-      "candidates": [
-        "npm:dsh-ctxpatch"
-      ]
-    },
-    {
-      "slug": "15926719006/dsh-plugins-market",
-      "stars": 0,
-      "reason": "no install command extracted; package.json declares no dsh bundle",
-      "hint": "",
-      "candidates": []
-    },
-    {
-      "slug": "1x1-lab/dsh-start",
-      "stars": 0,
-      "reason": "no install command extracted; package.json declares no dsh bundle",
-      "hint": "",
-      "candidates": []
-    },
-    {
-      "slug": "2073493463-crypto/dsh-splash-animation-setup",
+      "slug": "abadiegie/dsh-jetbrains",
       "stars": 0,
       "reason": "no install command extracted; no package.json",
       "hint": "",
       "candidates": []
     },
     {
-      "slug": "22225555wwwww/dsh-exec-trace",
-      "stars": 0,
-      "reason": "no install command extracted; package.json declares no dsh bundle",
-      "hint": "",
-      "candidates": []
-    },
-    {
-      "slug": "222406569/dsh-uitest",
-      "stars": 0,
-      "reason": "no install command extracted; package.json declares no dsh bundle",
-      "hint": "",
-      "candidates": []
-    },
-    {
-      "slug": "334456777/dsh_plugins",
+      "slug": "ad-vertly/adextract-mcp-server",
       "stars": 0,
       "reason": "no install command extracted; no package.json",
       "hint": "",
+      "candidates": []
+    },
+    {
+      "slug": "Ailirag/Plugins",
+      "stars": 0,
+      "reason": "no install command extracted; no package.json",
+      "hint": "",
+      "candidates": []
+    },
+    {
+      "slug": "AION-Battlecruiser/dsh-worker-orchestrator",
+      "stars": 0,
+      "reason": "no install command extracted; no package.json",
+      "hint": "",
+      "candidates": []
+    },
+    {
+      "slug": "aix-plugin/ai-courses",
+      "stars": 0,
+      "reason": "no install command extracted; no package.json",
+      "hint": "dsh plugin --profile web add dsh-ai-courses",
+      "candidates": []
+    },
+    {
+      "slug": "AksuRedapple/dsh-paseo-provider",
+      "stars": 0,
+      "reason": "no install command extracted; package.json declares no dsh bundle",
+      "hint": "",
+      "candidates": []
+    },
+    {
+      "slug": "akvi0921/dsh-build-progress",
+      "stars": 0,
+      "reason": "no install command extracted; no package.json",
+      "hint": "",
+      "candidates": []
+    },
+    {
+      "slug": "alebgl77/dsh-plugin-otel-genai",
+      "stars": 0,
+      "reason": "no install command extracted; package.json declares no dsh bundle",
+      "hint": "",
+      "candidates": []
+    },
+    {
+      "slug": "aliez656/pre-optimization-audit",
+      "stars": 0,
+      "reason": "no install command extracted; no package.json",
+      "hint": "",
+      "candidates": []
+    },
+    {
+      "slug": "Alih-b/fox-pet",
+      "stars": 0,
+      "reason": "no install command extracted; no package.json",
+      "hint": "",
+      "candidates": []
+    },
+    {
+      "slug": "alotherss/DeepSeekHarness-plugin",
+      "stars": 0,
+      "reason": "no install command extracted; no package.json",
+      "hint": "dsh plugin --profile web add dsh-pdf-tools",
+      "candidates": []
+    },
+    {
+      "slug": "Altermoe/fluent2-design-skills",
+      "stars": 0,
+      "reason": "no install command extracted; no package.json",
+      "hint": "",
+      "candidates": []
+    },
+    {
+      "slug": "alxraun/frostline",
+      "stars": 0,
+      "reason": "no install command extracted; no package.json",
+      "hint": "",
+      "candidates": []
+    },
+    {
+      "slug": "AMap-Web/gaode-dsh-experts",
+      "stars": 0,
+      "reason": "no install command extracted; no package.json",
+      "hint": "dsh plugin --profile web add \"$(pwd)/dist/gaode-dsh-experts-0.1.6.tgz\"",
+      "candidates": []
+    },
+    {
+      "slug": "amazing-fish/dsh-plugins",
+      "stars": 0,
+      "reason": "no install command extracted; no package.json",
+      "hint": "",
+      "candidates": []
+    },
+    {
+      "slug": "amd47802574/dsh-auto-full-permission",
+      "stars": 0,
+      "reason": "no install command extracted; package.json declares no dsh bundle",
+      "hint": "",
+      "candidates": []
+    },
+    {
+      "slug": "amosogra/dsh-subscription-signin",
+      "stars": 0,
+      "reason": "no install command extracted; no package.json",
+      "hint": "",
+      "candidates": []
+    },
+    {
+      "slug": "analystsandeep/Chatgpt-DSH",
+      "stars": 0,
+      "reason": "no install command extracted; no package.json",
+      "hint": "dsh plugin add <path> — see your DSH",
       "candidates": []
     }
   ]
