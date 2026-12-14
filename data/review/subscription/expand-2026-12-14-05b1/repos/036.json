@@ -1,0 +1,66 @@
+{
+  "full_name": "CrazyHao/dsh-pet-venti",
+  "originalPosition": 36,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 36,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-14T05:52:52.413Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "feef6bfa741c3e7582e616ed786ab97e9520252a625959c7c1eacfd3b8e01b04",
+      "url": "https://github.com/CrazyHao/dsh-pet-venti/blob/7fb6b07fbcf00a98322c3153e911f9b564d16ee0/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-pet-venti",
+      "version": "2.0.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/CrazyHao/dsh-pet-venti",
+        "commit": "7fb6b07fbcf00a98322c3153e911f9b564d16ee0"
+      },
+      "manifestSha256": "07c3135173f77941848ad85854abd1dab9d11c55ee1a83c77c2714b10283b6ad",
+      "manifestUrl": "https://github.com/CrazyHao/dsh-pet-venti/blob/7fb6b07fbcf00a98322c3153e911f9b564d16ee0/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-pet-venti",
+        "versions": [
+          {
+            "version": "2.0.0",
+            "publishTimestamp": 1794170982,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/CrazyHao/dsh-pet-venti",
+              "commit": "7fb6b07fbcf00a98322c3153e911f9b564d16ee0"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/CrazyHao/dsh-pet-venti",
+    "commit": "7fb6b07fbcf00a98322c3153e911f9b564d16ee0",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-14T05:52:53.812Z"
+}

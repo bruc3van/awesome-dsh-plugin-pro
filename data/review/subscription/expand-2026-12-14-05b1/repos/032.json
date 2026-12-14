@@ -1,0 +1,51 @@
+{
+  "full_name": "CoolrfulDARkness/resource-lease",
+  "originalPosition": 32,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 32,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-14T05:52:51.688Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "8d28400a939c838be91fc8cb30664ccf74419d3ac40b5ce6b8d726d79b4433d0",
+      "url": "https://github.com/CoolrfulDARkness/resource-lease/blob/684642960e9793f583501b03967e08319e1bb86a/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-resource-lease",
+      "version": "0.2.0",
+      "path": "plugin",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/CoolrfulDARkness/resource-lease",
+        "commit": "684642960e9793f583501b03967e08319e1bb86a",
+        "path": "plugin"
+      },
+      "manifestSha256": "11b4b4b6843a89e730381f803d4d27d9c59213f53ac08edb9ba965a72ef0ef89",
+      "manifestUrl": "https://github.com/CoolrfulDARkness/resource-lease/blob/684642960e9793f583501b03967e08319e1bb86a/plugin/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/CoolrfulDARkness/resource-lease",
+    "commit": "684642960e9793f583501b03967e08319e1bb86a",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-14T05:52:53.492Z"
+}

@@ -1,0 +1,78 @@
+{
+  "full_name": "Closegamer/kitchen-boops-dsh",
+  "originalPosition": 17,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 17,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-14T05:52:46.880Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "92fff99f9b8d52b98eb9335185452e062cb890296d6d44b007a445102acbdd1e",
+      "url": "https://github.com/Closegamer/kitchen-boops-dsh/blob/a5bd9dd070cf9a3549350ef0a887d85c731bc4fa/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "https://github.com/Closegamer/kitchen-boops-dsh",
+          "command": "dsh plugin --profile desktop add github:Closegamer/kitchen-boops-dsh",
+          "profile": "desktop"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "kitchen-boops-dsh",
+      "version": "0.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Closegamer/kitchen-boops-dsh",
+        "commit": "a5bd9dd070cf9a3549350ef0a887d85c731bc4fa"
+      },
+      "manifestSha256": "e40994f98e1fa0373e36374cab7416cdce7c19b86e46538603b46259a1eedf2c",
+      "manifestUrl": "https://github.com/Closegamer/kitchen-boops-dsh/blob/a5bd9dd070cf9a3549350ef0a887d85c731bc4fa/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "kitchen-boops-dsh",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1796304818,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Closegamer/kitchen-boops-dsh",
+              "commit": "a5bd9dd070cf9a3549350ef0a887d85c731bc4fa"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "https://github.com/Closegamer/kitchen-boops-dsh",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Closegamer/kitchen-boops-dsh",
+    "commit": "a5bd9dd070cf9a3549350ef0a887d85c731bc4fa",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-14T05:52:48.178Z"
+}

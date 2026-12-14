@@ -1,0 +1,66 @@
+{
+  "full_name": "Dstrue/dsh-private-persona",
+  "originalPosition": 167,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 167,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-14T05:53:26.635Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "b33c1071b9ce3d50f47cd5ede039aa7161e914984b6d045765fbe57bea775907",
+      "url": "https://github.com/Dstrue/dsh-private-persona/blob/b348b8c9615a88f0a1c8c932ca2c3f12c6ade9cf/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-private-persona",
+      "version": "0.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Dstrue/dsh-private-persona",
+        "commit": "b348b8c9615a88f0a1c8c932ca2c3f12c6ade9cf"
+      },
+      "manifestSha256": "238e00d604f6f70dc7bd96cf63431023cfedffa510212fd24ade9fa6a2c32f7b",
+      "manifestUrl": "https://github.com/Dstrue/dsh-private-persona/blob/b348b8c9615a88f0a1c8c932ca2c3f12c6ade9cf/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-private-persona",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1795721751,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Dstrue/dsh-private-persona",
+              "commit": "b348b8c9615a88f0a1c8c932ca2c3f12c6ade9cf"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Dstrue/dsh-private-persona",
+    "commit": "b348b8c9615a88f0a1c8c932ca2c3f12c6ade9cf",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-14T05:53:27.949Z"
+}

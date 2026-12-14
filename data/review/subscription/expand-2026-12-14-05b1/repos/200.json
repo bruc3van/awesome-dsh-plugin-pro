@@ -1,0 +1,66 @@
+{
+  "full_name": "Elec11/dsh-trello",
+  "originalPosition": 200,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 200,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-14T05:53:35.951Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "702475906d9fe48132a37d40eaa634cf2f7f77cdcdd2c095c3f48e3effb0cfb3",
+      "url": "https://github.com/Elec11/dsh-trello/blob/0c1b5b2fe1ae333355d3648f3378ded203d258c4/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-trello",
+      "version": "0.1.1",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Elec11/dsh-trello",
+        "commit": "0c1b5b2fe1ae333355d3648f3378ded203d258c4"
+      },
+      "manifestSha256": "94a8531e9cd46d1c7d3f982865a9f90f79964e73fff48434311d81e19c7c5737",
+      "manifestUrl": "https://github.com/Elec11/dsh-trello/blob/0c1b5b2fe1ae333355d3648f3378ded203d258c4/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-trello",
+        "versions": [
+          {
+            "version": "0.1.1",
+            "publishTimestamp": 1791748247,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Elec11/dsh-trello",
+              "commit": "0c1b5b2fe1ae333355d3648f3378ded203d258c4"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Elec11/dsh-trello",
+    "commit": "0c1b5b2fe1ae333355d3648f3378ded203d258c4",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-14T05:53:37.537Z"
+}

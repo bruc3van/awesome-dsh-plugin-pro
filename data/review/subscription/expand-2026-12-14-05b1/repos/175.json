@@ -1,0 +1,77 @@
+{
+  "full_name": "Dylanslin/dsh-session-tidy",
+  "originalPosition": 175,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 175,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-14T05:53:28.596Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "6bfafcae5c5e378a57a2a5ea569d390f2c73c637da39015bb251992bebd5bd20",
+      "url": "https://github.com/Dylanslin/dsh-session-tidy/blob/ef2f7cad174c71649fce7c1266b2779b8bd8f5a1/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    },
+    {
+      "path": "README.zh-CN.md",
+      "sha256": "ee552f02da61fe3e7c71b69cf62dec70f37c8c6d88a0fe5a1e0dc5445523c7c1",
+      "url": "https://github.com/Dylanslin/dsh-session-tidy/blob/ef2f7cad174c71649fce7c1266b2779b8bd8f5a1/README.zh-CN.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-session-tidy",
+      "version": "0.2.1",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Dylanslin/dsh-session-tidy",
+        "commit": "ef2f7cad174c71649fce7c1266b2779b8bd8f5a1"
+      },
+      "manifestSha256": "7cb35e17eef2f7ab1f70fdb4e6d682115b5fab12c65916e3333e6b14a90cccf8",
+      "manifestUrl": "https://github.com/Dylanslin/dsh-session-tidy/blob/ef2f7cad174c71649fce7c1266b2779b8bd8f5a1/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-session-tidy",
+        "versions": [
+          {
+            "version": "0.2.1",
+            "publishTimestamp": 1796884231,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Dylanslin/dsh-session-tidy",
+              "commit": "ef2f7cad174c71649fce7c1266b2779b8bd8f5a1"
+            },
+            "engines": {
+              "dsh": ">=0.2.0"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Dylanslin/dsh-session-tidy",
+    "commit": "ef2f7cad174c71649fce7c1266b2779b8bd8f5a1",
+    "releaseTags": 2,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-14T05:53:30.202Z"
+}

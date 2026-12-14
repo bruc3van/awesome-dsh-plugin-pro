@@ -1,0 +1,66 @@
+{
+  "full_name": "Data338/dsh-mcp-defer",
+  "originalPosition": 97,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 97,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-14T05:53:08.389Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "e6ce37caad21526b455b660e08f3a1972c2f5c1d801a783f00eec38ad50be2e7",
+      "url": "https://github.com/Data338/dsh-mcp-defer/blob/38381bdbf495d14d1372c683b1331b992fc02627/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-mcp-defer",
+      "version": "0.2.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Data338/dsh-mcp-defer",
+        "commit": "38381bdbf495d14d1372c683b1331b992fc02627"
+      },
+      "manifestSha256": "7145e25ee1521c9eb161e372513d2fb482a589cfa6b217dbb188cc84749ed640",
+      "manifestUrl": "https://github.com/Data338/dsh-mcp-defer/blob/38381bdbf495d14d1372c683b1331b992fc02627/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-mcp-defer",
+        "versions": [
+          {
+            "version": "0.2.0",
+            "publishTimestamp": 1796913410,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Data338/dsh-mcp-defer",
+              "commit": "38381bdbf495d14d1372c683b1331b992fc02627"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Data338/dsh-mcp-defer",
+    "commit": "38381bdbf495d14d1372c683b1331b992fc02627",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-14T05:53:09.896Z"
+}

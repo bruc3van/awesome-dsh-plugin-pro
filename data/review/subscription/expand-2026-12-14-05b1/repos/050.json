@@ -1,0 +1,151 @@
+{
+  "full_name": "Cyrene-xl/dsh-super-cards",
+  "originalPosition": 50,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 50,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-14T05:52:56.320Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "ad026af49ba1f143d5a0bddc204438e59cb1eb6c8e6adc5ac95f48a30b5242d7",
+      "url": "https://github.com/Cyrene-xl/dsh-super-cards/blob/048c9938fe8db5d64e176946c618615a55ddd0b5/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "dsh-super-cards",
+          "command": "dsh plugin --profile web add dsh-super-cards",
+          "profile": "web"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-super-cards",
+      "version": "0.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Cyrene-xl/dsh-super-cards",
+        "commit": "048c9938fe8db5d64e176946c618615a55ddd0b5"
+      },
+      "manifestSha256": "4f43672cc1ab33150af0638b06855bf73bbc7f720277772ae5733834fb395c1b",
+      "manifestUrl": "https://github.com/Cyrene-xl/dsh-super-cards/blob/048c9938fe8db5d64e176946c618615a55ddd0b5/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.1-rc.2 <0.3.0-0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-super-cards",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1797074388,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Cyrene-xl/dsh-super-cards",
+              "commit": "048c9938fe8db5d64e176946c618615a55ddd0b5"
+            },
+            "engines": {
+              "dsh": ">=0.2.1-rc.2 <0.3.0-0"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "target": "dsh-super-cards",
+      "origin": "npm",
+      "name": "dsh-super-cards",
+      "status": "eligible_metadata",
+      "plugin": {
+        "name": "dsh-super-cards",
+        "title": {
+          "en": "Super Cards",
+          "zh": "超级卡片"
+        },
+        "description": {
+          "en": "The assistant answers structured questions with native UI cards — metric grids, tables, bar and sparkline charts, timelines, callouts and action buttons — rendered inline in the conversation instead of a Markdown wall. Cards are reconstructed from the session log, so they survive replay and resume.",
+          "zh": "助手对结构化问题直接用原生 UI 卡片回答——指标网格、表格、条形图与走势图、时间线、提示框和操作按钮——在对话里内联渲染，取代大段 Markdown。卡片由会话日志重建，回放、恢复会话后依然在。"
+        },
+        "author": "baitouwuya",
+        "homepage": "https://github.com/baitouwuya/dsh-super-cards#readme",
+        "repository": {
+          "url": "https://github.com/baitouwuya/dsh-super-cards"
+        },
+        "metadata": {
+          "keywords": [
+            "dsh",
+            "dsh-plugin",
+            "deepseek-harness",
+            "ui",
+            "cards",
+            "generative-ui",
+            "agent",
+            "web"
+          ]
+        },
+        "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCIgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IlN1cGVyIENhcmRzIj48cmVjdCB4PSIyIiB5PSIyIiB3aWR0aD0iNjAiIGhlaWdodD0iNjAiIHJ4PSIxNSIgZmlsbD0iIzFGNkZDMCIvPjxyZWN0IHg9IjExIiB5PSIxOCIgd2lkdGg9IjQyIiBoZWlnaHQ9IjMxIiByeD0iNiIgZmlsbD0iI0ZGRkZGRiIgZmlsbC1vcGFjaXR5PSIwLjk3Ii8+PHJlY3QgeD0iMTYiIHk9IjIzIiB3aWR0aD0iMTMiIGhlaWdodD0iNCIgcng9IjIiIGZpbGw9IiMxRjZGQzAiIGZpbGwtb3BhY2l0eT0iMC45Ii8+PHJlY3QgeD0iMTYiIHk9IjMxIiB3aWR0aD0iOCIgaGVpZ2h0PSIxMiIgcng9IjIiIGZpbGw9IiMxRjZGQzAiIGZpbGwtb3BhY2l0eT0iMC42MiIvPjxyZWN0IHg9IjI3IiB5PSIzNiIgd2lkdGg9IjgiIGhlaWdodD0iNyIgcng9IjIiIGZpbGw9IiMxRjZGQzAiIGZpbGwtb3BhY2l0eT0iMC42MiIvPjxyZWN0IHg9IjM4IiB5PSIzMCIgd2lkdGg9IjkiIGhlaWdodD0iMTMiIHJ4PSIyIiBmaWxsPSIjMUY2RkMwIiBmaWxsLW9wYWNpdHk9IjAuNjIiLz48cGF0aCBkPSJNNDcgNy41bDIuNCA1LjEgNS4xIDIuNC01LjEgMi40TDQ3IDIyLjVsLTIuNC01LjEtNS4xLTIuNCA1LjEtMi40eiIgZmlsbD0iIzhGRDNGRiIvPjwvc3ZnPg==",
+        "versions": [
+          {
+            "version": "0.16.1",
+            "publishTimestamp": 1794822477,
+            "source": {
+              "type": "npm"
+            },
+            "engines": {
+              "dsh": ">=0.2.0-0 <1.0.0-0"
+            }
+          }
+        ]
+      },
+      "registrySha256": "a668ebc23ef7c1c6f370db1a1e5a09d8ef93d7fd8e7e1771d4860e4276debc70",
+      "evidence": [
+        {
+          "name": "dsh-super-cards",
+          "version": "0.16.1",
+          "tarball": "https://registry.npmjs.org/dsh-super-cards/-/dsh-super-cards-0.16.1.tgz",
+          "integrity": "sha512-WBbp02vsxm/HVKV4yEXozKmeWoD3V2dneHbv2WX6Yk04t7bWmiHRoDEuGBqJnBvj8LtrjPB+3aNZ3jsb0a8VGA=="
+        }
+      ],
+      "diagnostics": [
+        {
+          "name": "dsh-super-cards",
+          "code": "icon_optimized",
+          "status": "info",
+          "reason": "内嵌 SVG 图标精简或转为不超过 72px 的 WebP",
+          "inputSha256": "0ac484705dc9582d2df66e3e96bfe879b8a003c7ac2d4fca1818ebda7c1c37ef",
+          "outputSha256": "20c1fb8ea6686c69b2c42a2d1c82b47345459c748b2955a33b6eaec3eaecb754",
+          "inputBytes": 728,
+          "outputBytes": 706
+        }
+      ],
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "dsh-super-cards",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Cyrene-xl/dsh-super-cards",
+    "commit": "048c9938fe8db5d64e176946c618615a55ddd0b5",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-14T05:52:57.832Z"
+}

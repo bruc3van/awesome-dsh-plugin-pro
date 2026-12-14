@@ -1,0 +1,66 @@
+{
+  "full_name": "CoraxEldridge/dsh-win11-material",
+  "originalPosition": 33,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 33,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-14T05:52:51.870Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "9780a92c355c72813066f481fdb517ed1579b5765ad40efe2ac355476fca3ced",
+      "url": "https://github.com/CoraxEldridge/dsh-win11-material/blob/f23b0a829022fe2052d255e730f91487e91c6259/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-win11-material",
+      "version": "0.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/CoraxEldridge/dsh-win11-material",
+        "commit": "f23b0a829022fe2052d255e730f91487e91c6259"
+      },
+      "manifestSha256": "b9e7c6c783a97a7075b3eb6a5c2c3318707d3d01c4b419a8d11f6cf8dd7b9e03",
+      "manifestUrl": "https://github.com/CoraxEldridge/dsh-win11-material/blob/f23b0a829022fe2052d255e730f91487e91c6259/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-win11-material",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1794377143,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/CoraxEldridge/dsh-win11-material",
+              "commit": "f23b0a829022fe2052d255e730f91487e91c6259"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/CoraxEldridge/dsh-win11-material",
+    "commit": "f23b0a829022fe2052d255e730f91487e91c6259",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-14T05:52:53.211Z"
+}

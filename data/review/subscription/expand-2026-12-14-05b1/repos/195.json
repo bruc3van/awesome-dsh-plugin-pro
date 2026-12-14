@@ -1,0 +1,50 @@
+{
+  "full_name": "EchoTint/dsh-pomodoro",
+  "originalPosition": 195,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 195,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-14T05:53:34.708Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "85382e38a0f67f4b1d565c9bbb300bdd790984fbfecea2e1c5a10c3aabc44e17",
+      "url": "https://github.com/EchoTint/dsh-pomodoro/blob/015857cda0bc120e0498cb78c41dd2db00e6eb1b/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@echotint/dsh-pomodoro",
+      "version": "0.1.1",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/EchoTint/dsh-pomodoro",
+        "commit": "015857cda0bc120e0498cb78c41dd2db00e6eb1b"
+      },
+      "manifestSha256": "1d04a58eb39f66cc8471c1f92224b6770b9916f817ff06e279587ce2a8fd15b4",
+      "manifestUrl": "https://github.com/EchoTint/dsh-pomodoro/blob/015857cda0bc120e0498cb78c41dd2db00e6eb1b/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/EchoTint/dsh-pomodoro",
+    "commit": "015857cda0bc120e0498cb78c41dd2db00e6eb1b",
+    "releaseTags": 2,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-14T05:53:36.038Z"
+}

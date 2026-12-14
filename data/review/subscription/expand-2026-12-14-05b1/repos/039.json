@@ -1,0 +1,66 @@
+{
+  "full_name": "CrystalVibe28/dsh-locale-zh-tw",
+  "originalPosition": 39,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 39,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-14T05:52:53.493Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "30b951deb019f0feec4e40f10a1cc2db43fb709366ed34510c77f6422d1653f7",
+      "url": "https://github.com/CrystalVibe28/dsh-locale-zh-tw/blob/13a89e3b0e52dbda1eed330b84d6c20be3e2f531/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@crystalvibe28/dsh-locale-zh-tw",
+      "version": "1.2.1",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/CrystalVibe28/dsh-locale-zh-tw",
+        "commit": "13a89e3b0e52dbda1eed330b84d6c20be3e2f531"
+      },
+      "manifestSha256": "de9455855d49fdcc6c8772cb39a5ecdf81de1af1b61b62b70ff248433a7895f4",
+      "manifestUrl": "https://github.com/CrystalVibe28/dsh-locale-zh-tw/blob/13a89e3b0e52dbda1eed330b84d6c20be3e2f531/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "@crystalvibe28/dsh-locale-zh-tw",
+        "versions": [
+          {
+            "version": "1.2.1",
+            "publishTimestamp": 1795145470,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/CrystalVibe28/dsh-locale-zh-tw",
+              "commit": "13a89e3b0e52dbda1eed330b84d6c20be3e2f531"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/CrystalVibe28/dsh-locale-zh-tw",
+    "commit": "13a89e3b0e52dbda1eed330b84d6c20be3e2f531",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-14T05:52:55.013Z"
+}

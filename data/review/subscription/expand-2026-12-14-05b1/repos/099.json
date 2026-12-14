@@ -1,0 +1,69 @@
+{
+  "full_name": "DavidCarliez/ds-cover",
+  "originalPosition": 99,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 99,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-14T05:53:09.069Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "3dd86b18775b3d78f25e3b90740d415810dd478b46c66886681447f828e4fec9",
+      "url": "https://github.com/DavidCarliez/ds-cover/blob/a97d8770439887acbe29677d563280067368503c/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "ds-cover",
+      "version": "0.1.1",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/DavidCarliez/ds-cover",
+        "commit": "a97d8770439887acbe29677d563280067368503c"
+      },
+      "manifestSha256": "9e54516f025a959b0288fdba76e1cdcf2b97f988dd8c3ee9dfb4deaaf485cae3",
+      "manifestUrl": "https://github.com/DavidCarliez/ds-cover/blob/a97d8770439887acbe29677d563280067368503c/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.1-rc.2 <0.3.0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "ds-cover",
+        "versions": [
+          {
+            "version": "0.1.1",
+            "publishTimestamp": 1792405310,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/DavidCarliez/ds-cover",
+              "commit": "a97d8770439887acbe29677d563280067368503c"
+            },
+            "engines": {
+              "dsh": ">=0.2.1-rc.2 <0.3.0"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/DavidCarliez/ds-cover",
+    "commit": "a97d8770439887acbe29677d563280067368503c",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-14T05:53:10.475Z"
+}

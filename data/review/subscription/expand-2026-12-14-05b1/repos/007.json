@@ -1,0 +1,68 @@
+{
+  "full_name": "yuxiaole-bili/dsh-mobile-proxy-agent",
+  "originalPosition": 7,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 7,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-14T05:52:44.102Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "5f471a6fd471c8d7a2d0b474741df61e97b5fc326ef9a40fa639a2eeccf05cfe",
+      "url": "https://github.com/yuxiaole-bili/dsh-mobile-proxy-agent/blob/ec23475778aa52a6e7a9287c72abf9a974e5235d/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-mobile-kit",
+      "version": "0.2.1",
+      "path": "plugin",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/yuxiaole-bili/dsh-mobile-proxy-agent",
+        "commit": "ec23475778aa52a6e7a9287c72abf9a974e5235d",
+        "path": "plugin"
+      },
+      "manifestSha256": "96d51cafe90dd7a3666cafc5c17e328ca664deceb55e5db29d485fd69ef61dab",
+      "manifestUrl": "https://github.com/yuxiaole-bili/dsh-mobile-proxy-agent/blob/ec23475778aa52a6e7a9287c72abf9a974e5235d/plugin/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-mobile-kit",
+        "versions": [
+          {
+            "version": "0.2.1",
+            "publishTimestamp": 1792930786,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/yuxiaole-bili/dsh-mobile-proxy-agent",
+              "commit": "ec23475778aa52a6e7a9287c72abf9a974e5235d",
+              "path": "plugin"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/yuxiaole-bili/dsh-mobile-proxy-agent",
+    "commit": "ec23475778aa52a6e7a9287c72abf9a974e5235d",
+    "releaseTags": 3,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-14T05:52:45.543Z"
+}

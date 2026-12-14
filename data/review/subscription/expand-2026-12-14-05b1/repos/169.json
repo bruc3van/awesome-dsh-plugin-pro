@@ -1,0 +1,66 @@
+{
+  "full_name": "DusklitSakura/dsh-vigil",
+  "originalPosition": 169,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 169,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-14T05:53:26.910Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "54671de359aaa723246f231ddf5cd178b949173f462f6f5c0f9431c4799f4ac1",
+      "url": "https://github.com/DusklitSakura/dsh-vigil/blob/70612d93117dbf54190da33683a4277e3cc1b937/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-vigil",
+      "version": "0.4.6",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/DusklitSakura/dsh-vigil",
+        "commit": "70612d93117dbf54190da33683a4277e3cc1b937"
+      },
+      "manifestSha256": "b8bcf55d3630d33efac9e97fff84788985044e869f38bcf383f5c5fe3ad4e714",
+      "manifestUrl": "https://github.com/DusklitSakura/dsh-vigil/blob/70612d93117dbf54190da33683a4277e3cc1b937/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-vigil",
+        "versions": [
+          {
+            "version": "0.4.6",
+            "publishTimestamp": 1796650809,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/DusklitSakura/dsh-vigil",
+              "commit": "70612d93117dbf54190da33683a4277e3cc1b937"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/DusklitSakura/dsh-vigil",
+    "commit": "70612d93117dbf54190da33683a4277e3cc1b937",
+    "releaseTags": 15,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-14T05:53:28.415Z"
+}

@@ -1,0 +1,50 @@
+{
+  "full_name": "DevTarlow/dsh-peak-price-pal",
+  "originalPosition": 123,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 123,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-14T05:53:14.956Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "32c5b95303507d19b0432aed370b8986d6715ece6412a8ca555b753b5aa3cc84",
+      "url": "https://github.com/DevTarlow/dsh-peak-price-pal/blob/e71139d2558ee77e81195839a45541932a699ab0/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-peak-price-pal",
+      "version": "0.5.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/DevTarlow/dsh-peak-price-pal",
+        "commit": "e71139d2558ee77e81195839a45541932a699ab0"
+      },
+      "manifestSha256": "a8197de575849aea65c97fb6cd97fdf3dc1da56649b705462f2cc82f8b6293a0",
+      "manifestUrl": "https://github.com/DevTarlow/dsh-peak-price-pal/blob/e71139d2558ee77e81195839a45541932a699ab0/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/DevTarlow/dsh-peak-price-pal",
+    "commit": "e71139d2558ee77e81195839a45541932a699ab0",
+    "releaseTags": 3,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-14T05:53:16.376Z"
+}

@@ -1,0 +1,66 @@
+{
+  "full_name": "EastChilde/dsh-svn",
+  "originalPosition": 189,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 189,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-14T05:53:32.817Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "0cf770d76f974a1bc3154ca7a65844cf593ae56accbb5f43c0fa7ebf2cbdb690",
+      "url": "https://github.com/EastChilde/dsh-svn/blob/b8fb0e4e92835670738aea5e8d6641afe7992aef/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-svn",
+      "version": "0.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/EastChilde/dsh-svn",
+        "commit": "b8fb0e4e92835670738aea5e8d6641afe7992aef"
+      },
+      "manifestSha256": "65261fdac6b16945bc546a8af76f9f9c4524a7d3fc038a9af09d6fbbbe34b92f",
+      "manifestUrl": "https://github.com/EastChilde/dsh-svn/blob/b8fb0e4e92835670738aea5e8d6641afe7992aef/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-svn",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1794378761,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/EastChilde/dsh-svn",
+              "commit": "b8fb0e4e92835670738aea5e8d6641afe7992aef"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/EastChilde/dsh-svn",
+    "commit": "b8fb0e4e92835670738aea5e8d6641afe7992aef",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-14T05:53:34.230Z"
+}

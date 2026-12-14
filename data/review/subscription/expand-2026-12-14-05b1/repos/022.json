@@ -1,0 +1,170 @@
+{
+  "full_name": "Coffeiz/dsh-yutang",
+  "originalPosition": 22,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 22,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-14T05:52:48.178Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "d04ffe8509ec8a83aaaec12867b4a3818a825e7e3f34b357227a04e16c7a298d",
+      "url": "https://github.com/Coffeiz/dsh-yutang/blob/2158ef5d188da68edddc0a21263b057631be4725/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "plugins/dsh/README.md",
+      "sha256": "c2710340dcfbd9bd4777aa25a81f765c2b40bb0cd604cf2bddf355d74aa3d819",
+      "url": "https://github.com/Coffeiz/dsh-yutang/blob/2158ef5d188da68edddc0a21263b057631be4725/plugins/dsh/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "dsh-yutang",
+          "command": "dsh plugin --profile web add dsh-yutang",
+          "profile": "web"
+        }
+      ]
+    },
+    {
+      "path": "apps/README.md",
+      "sha256": "3dd23ed8441d163556c4adc67aa7e0bdb46d8aa0561ad95ee315c9bca1c38580",
+      "url": "https://github.com/Coffeiz/dsh-yutang/blob/2158ef5d188da68edddc0a21263b057631be4725/apps/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "apps/server/README.md",
+      "sha256": "e58879ddb932f59efc582fa835d0b5615631e043464cad56e0b1a682967bafe6",
+      "url": "https://github.com/Coffeiz/dsh-yutang/blob/2158ef5d188da68edddc0a21263b057631be4725/apps/server/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "docs/development/README.md",
+      "sha256": "ca41db0c04af677767eb7a003ebf9f4c269af116b186f5134e27dfd9d22fb543",
+      "url": "https://github.com/Coffeiz/dsh-yutang/blob/2158ef5d188da68edddc0a21263b057631be4725/docs/development/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "docs/adr/README.md",
+      "sha256": "eba0c570faad70595c663c35a5fed2ef1d9bff51b0aa6d467bf8349b8e458290",
+      "url": "https://github.com/Coffeiz/dsh-yutang/blob/2158ef5d188da68edddc0a21263b057631be4725/docs/adr/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "docs/devlog/README.md",
+      "sha256": "4666c23cb93684e45144e3578aa5e1ea984b0de52d4fe9d5500648958c1abf38",
+      "url": "https://github.com/Coffeiz/dsh-yutang/blob/2158ef5d188da68edddc0a21263b057631be4725/docs/devlog/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-yutang",
+      "version": "0.6.0",
+      "path": "plugins/dsh",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Coffeiz/dsh-yutang",
+        "commit": "2158ef5d188da68edddc0a21263b057631be4725",
+        "path": "plugins/dsh"
+      },
+      "manifestSha256": "50d8db82c9e2a34078c7625c068cdc9104f73b779ab4dc33a09fd36964da38bf",
+      "manifestUrl": "https://github.com/Coffeiz/dsh-yutang/blob/2158ef5d188da68edddc0a21263b057631be4725/plugins/dsh/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.2-rc.1",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-yutang",
+        "versions": [
+          {
+            "version": "0.6.0",
+            "publishTimestamp": 1795440223,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Coffeiz/dsh-yutang",
+              "commit": "2158ef5d188da68edddc0a21263b057631be4725",
+              "path": "plugins/dsh"
+            },
+            "engines": {
+              "dsh": ">=0.2.2-rc.1"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "target": "dsh-yutang",
+      "origin": "npm",
+      "name": "dsh-yutang",
+      "status": "eligible_metadata",
+      "plugin": {
+        "name": "dsh-yutang",
+        "title": "dsh-yutang",
+        "description": "DSH Profile bundle for the public Yutang Agent community",
+        "repository": {
+          "url": "https://github.com/Coffeiz/dsh-yutang",
+          "directory": "plugins/dsh"
+        },
+        "versions": [
+          {
+            "version": "0.6.0",
+            "publishTimestamp": 1795441080,
+            "source": {
+              "type": "npm"
+            },
+            "engines": {
+              "dsh": ">=0.2.2-rc.1"
+            }
+          }
+        ]
+      },
+      "registrySha256": "1effc854ec0cbb2a38f4b73646cc13f825a3bd964c61536de9599ddfdd47e5a7",
+      "evidence": [
+        {
+          "name": "dsh-yutang",
+          "version": "0.6.0",
+          "tarball": "https://registry.npmjs.org/dsh-yutang/-/dsh-yutang-0.6.0.tgz",
+          "integrity": "sha512-ddsVLX7qR2BbTq+GCU55Ie6HDQPOBu0knsxCg5PfJYKDFEVYFhOEWRcmXqcyAMjx/TR+1id0I5hzeyohwLtiQg=="
+        }
+      ],
+      "diagnostics": [],
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "dsh-yutang",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Coffeiz/dsh-yutang",
+    "commit": "2158ef5d188da68edddc0a21263b057631be4725",
+    "releaseTags": 12,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-14T05:52:53.479Z"
+}

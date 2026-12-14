@@ -1,0 +1,66 @@
+{
+  "full_name": "CyberHunter775/dsh-auto-split",
+  "originalPosition": 46,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 46,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-14T05:52:55.146Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "b454d966ffb8a9dbcc90bf930b39e7244a3857b3ffb730fc171a24d28419cd34",
+      "url": "https://github.com/CyberHunter775/dsh-auto-split/blob/635a1d113a270e7dd10b27721f811e4bf6ef2539/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-auto-split",
+      "version": "1.0.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/CyberHunter775/dsh-auto-split",
+        "commit": "635a1d113a270e7dd10b27721f811e4bf6ef2539"
+      },
+      "manifestSha256": "f880233e0ee41191878d4044684cb6582821d80c8387a22f1e9ed68e91451603",
+      "manifestUrl": "https://github.com/CyberHunter775/dsh-auto-split/blob/635a1d113a270e7dd10b27721f811e4bf6ef2539/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-auto-split",
+        "versions": [
+          {
+            "version": "1.0.0",
+            "publishTimestamp": 1796795765,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/CyberHunter775/dsh-auto-split",
+              "commit": "635a1d113a270e7dd10b27721f811e4bf6ef2539"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/CyberHunter775/dsh-auto-split",
+    "commit": "635a1d113a270e7dd10b27721f811e4bf6ef2539",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-14T05:52:56.545Z"
+}

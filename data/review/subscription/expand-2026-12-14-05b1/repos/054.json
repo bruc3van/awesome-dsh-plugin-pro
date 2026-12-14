@@ -1,0 +1,69 @@
+{
+  "full_name": "DASHAN-0079/dsh-evidence-pages",
+  "originalPosition": 54,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 54,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-14T05:52:57.763Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "d48a5a510cddb1abd5caeb9b4fffcb63da1430eff3f79768239d610a6ad3ec77",
+      "url": "https://github.com/DASHAN-0079/dsh-evidence-pages/blob/8210233f3ca8a2d903dbbe31c69b622598dfdc2c/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-evidence-pages",
+      "version": "0.3.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/DASHAN-0079/dsh-evidence-pages",
+        "commit": "8210233f3ca8a2d903dbbe31c69b622598dfdc2c"
+      },
+      "manifestSha256": "87955f5175423c72408c4af735fafc4bfd46323e6bf046fb6d2539db7cfc213c",
+      "manifestUrl": "https://github.com/DASHAN-0079/dsh-evidence-pages/blob/8210233f3ca8a2d903dbbe31c69b622598dfdc2c/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": "0.2.2-rc.5",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-evidence-pages",
+        "versions": [
+          {
+            "version": "0.3.0",
+            "publishTimestamp": 1795143009,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/DASHAN-0079/dsh-evidence-pages",
+              "commit": "8210233f3ca8a2d903dbbe31c69b622598dfdc2c"
+            },
+            "engines": {
+              "dsh": "0.2.2-rc.5"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/DASHAN-0079/dsh-evidence-pages",
+    "commit": "8210233f3ca8a2d903dbbe31c69b622598dfdc2c",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-14T05:52:59.146Z"
+}

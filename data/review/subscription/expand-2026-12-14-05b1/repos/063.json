@@ -1,0 +1,77 @@
+{
+  "full_name": "DMu03/DSH-ModelEntry",
+  "originalPosition": 63,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 63,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-14T05:52:59.534Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "774ff7dcb3869207d0cb8e64e596d61d2ee17f560f2d15b2657cdda4ec055639",
+      "url": "https://github.com/DMu03/DSH-ModelEntry/blob/1e036bb5b76f5728b0a37f079fadab62bd397d58/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.zh-CN.md",
+      "sha256": "05d34e4a94b37fff8367653842bc6a71ed624bc8684e760cb16536821fd1ae71",
+      "url": "https://github.com/DMu03/DSH-ModelEntry/blob/1e036bb5b76f5728b0a37f079fadab62bd397d58/README.zh-CN.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-models-entry",
+      "version": "1.0.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/DMu03/DSH-ModelEntry",
+        "commit": "1e036bb5b76f5728b0a37f079fadab62bd397d58"
+      },
+      "manifestSha256": "f572fc3f7a54e1a3333bbf39d1aacf643f3c5a5278407fa2dd8364e73ea54809",
+      "manifestUrl": "https://github.com/DMu03/DSH-ModelEntry/blob/1e036bb5b76f5728b0a37f079fadab62bd397d58/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.1-rc.1 <0.3.0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-models-entry",
+        "versions": [
+          {
+            "version": "1.0.0",
+            "publishTimestamp": 1794824142,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/DMu03/DSH-ModelEntry",
+              "commit": "1e036bb5b76f5728b0a37f079fadab62bd397d58"
+            },
+            "engines": {
+              "dsh": ">=0.2.1-rc.1 <0.3.0"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/DMu03/DSH-ModelEntry",
+    "commit": "1e036bb5b76f5728b0a37f079fadab62bd397d58",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-14T05:53:01.122Z"
+}

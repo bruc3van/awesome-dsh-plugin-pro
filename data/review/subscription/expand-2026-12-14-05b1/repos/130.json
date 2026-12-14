@@ -1,0 +1,50 @@
+{
+  "full_name": "DiegoShan/user-request-guard",
+  "originalPosition": 130,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 130,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-14T05:53:17.057Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "ca9f51e14a7d27001749413fd243b2a87ec6132af77993ae5517370cfca27173",
+      "url": "https://github.com/DiegoShan/user-request-guard/blob/64ad8643c1b3213df8a7cd46af272c058da7bf7e/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@local/user-request-guard",
+      "version": "1.0.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/DiegoShan/user-request-guard",
+        "commit": "64ad8643c1b3213df8a7cd46af272c058da7bf7e"
+      },
+      "manifestSha256": "9601aaeeb6d05e5b6af2529a9ffe53b478f6a6c7834cf607341f22dae35459a5",
+      "manifestUrl": "https://github.com/DiegoShan/user-request-guard/blob/64ad8643c1b3213df8a7cd46af272c058da7bf7e/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/DiegoShan/user-request-guard",
+    "commit": "64ad8643c1b3213df8a7cd46af272c058da7bf7e",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-14T05:53:18.435Z"
+}

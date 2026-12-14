@@ -1,0 +1,74 @@
+{
+  "full_name": "Clmzz-gra/dsh-ask-autopilot",
+  "originalPosition": 12,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 12,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-14T05:52:45.127Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "38290444bf48b345cba4b406ce3dd2d9f465318a666bf5c4d08b2eeed8478525",
+      "url": "https://github.com/Clmzz-gra/dsh-ask-autopilot/blob/dcde743e4a07995d30bce7547740726718d1394c/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.zh.md",
+      "sha256": "87bdd6c4c13634c7acc62567c1b02d6923fab4ce9e9aabd8e98e544aa6850e2b",
+      "url": "https://github.com/Clmzz-gra/dsh-ask-autopilot/blob/dcde743e4a07995d30bce7547740726718d1394c/README.zh.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-ask-autopilot",
+      "version": "0.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Clmzz-gra/dsh-ask-autopilot",
+        "commit": "dcde743e4a07995d30bce7547740726718d1394c"
+      },
+      "manifestSha256": "6cfdc820056abfa5da4602a4f20f8ce4459351c5ff49af3a6a515d33ecb48367",
+      "manifestUrl": "https://github.com/Clmzz-gra/dsh-ask-autopilot/blob/dcde743e4a07995d30bce7547740726718d1394c/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-ask-autopilot",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1792941785,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Clmzz-gra/dsh-ask-autopilot",
+              "commit": "dcde743e4a07995d30bce7547740726718d1394c"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Clmzz-gra/dsh-ask-autopilot",
+    "commit": "dcde743e4a07995d30bce7547740726718d1394c",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-14T05:52:46.880Z"
+}

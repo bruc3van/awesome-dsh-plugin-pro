@@ -1,0 +1,59 @@
+{
+  "full_name": "DestinyGeng/dsh-confirm-first",
+  "originalPosition": 121,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 121,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-14T05:53:14.362Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "ed14955e8d1fa755bdd792c44848cdf7d80f78ab70e5076d1a61c361bbb9b1f2",
+      "url": "https://github.com/DestinyGeng/dsh-confirm-first/blob/fdc5ccf9fccc3a1d2b212276b18ed599019a0996/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "dsh-confirm-first",
+          "command": "dsh plugin --profile desktop add dsh-confirm-first",
+          "profile": "desktop"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "target": "dsh-confirm-first",
+      "origin": "npm",
+      "status": "source_not_found",
+      "reason": "npm registry 404"
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "dsh-confirm-first",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/DestinyGeng/dsh-confirm-first",
+    "commit": "fdc5ccf9fccc3a1d2b212276b18ed599019a0996",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "rootManifest": {
+    "name": "dsh-confirm-first",
+    "version": "0.1.0",
+    "dsh": null,
+    "engines": null
+  },
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-14T05:53:15.891Z"
+}

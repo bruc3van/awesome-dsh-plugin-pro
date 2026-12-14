@@ -1,0 +1,272 @@
+{
+  "full_name": "Codenestra/deepseek-harness-plugins",
+  "originalPosition": 20,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 20,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-14T05:52:47.545Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "fbc4218b9b2ea2247a4b9f9c704e64afc1106fd6b040a3f82daf0448ae4bf58f",
+      "url": "https://github.com/Codenestra/deepseek-harness-plugins/blob/437f4fa57188f6373286ed9bc96beabd0d44f446/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@local/dsh-plugin-devkit",
+      "version": "0.1.0",
+      "path": "plugins/dsh-plugin-devkit",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Codenestra/deepseek-harness-plugins",
+        "commit": "437f4fa57188f6373286ed9bc96beabd0d44f446",
+        "path": "plugins/dsh-plugin-devkit"
+      },
+      "manifestSha256": "a72972ad1d574bab15da34afdd5055608237395175e592efdefc012e47c2d95b",
+      "manifestUrl": "https://github.com/Codenestra/deepseek-harness-plugins/blob/437f4fa57188f6373286ed9bc96beabd0d44f446/plugins/dsh-plugin-devkit/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "@local/dsh-plugin-devkit",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1794745286,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Codenestra/deepseek-harness-plugins",
+              "commit": "437f4fa57188f6373286ed9bc96beabd0d44f446",
+              "path": "plugins/dsh-plugin-devkit"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "@local/dsh-plugin-doctor",
+      "version": "0.1.0",
+      "path": "plugins/dsh-plugin-doctor",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Codenestra/deepseek-harness-plugins",
+        "commit": "437f4fa57188f6373286ed9bc96beabd0d44f446",
+        "path": "plugins/dsh-plugin-doctor"
+      },
+      "manifestSha256": "f95dd3ad160b670d554cf815c678b760e913b60be7dccd9ca007787ab7a4a6ad",
+      "manifestUrl": "https://github.com/Codenestra/deepseek-harness-plugins/blob/437f4fa57188f6373286ed9bc96beabd0d44f446/plugins/dsh-plugin-doctor/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "@local/dsh-plugin-doctor",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1794745286,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Codenestra/deepseek-harness-plugins",
+              "commit": "437f4fa57188f6373286ed9bc96beabd0d44f446",
+              "path": "plugins/dsh-plugin-doctor"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "@local/dsh-project-hub",
+      "version": "0.1.0",
+      "path": "plugins/dsh-project-hub",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Codenestra/deepseek-harness-plugins",
+        "commit": "437f4fa57188f6373286ed9bc96beabd0d44f446",
+        "path": "plugins/dsh-project-hub"
+      },
+      "manifestSha256": "51fd1c63aff26a9b39140604a9f9cf2e5f1a9cb63a18cecb7d52095adc177c8b",
+      "manifestUrl": "https://github.com/Codenestra/deepseek-harness-plugins/blob/437f4fa57188f6373286ed9bc96beabd0d44f446/plugins/dsh-project-hub/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "@local/dsh-project-hub",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1794745286,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Codenestra/deepseek-harness-plugins",
+              "commit": "437f4fa57188f6373286ed9bc96beabd0d44f446",
+              "path": "plugins/dsh-project-hub"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "@local/dsh-runaway-watchdog",
+      "version": "1.2.1",
+      "path": "plugins/dsh-runaway-watchdog",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Codenestra/deepseek-harness-plugins",
+        "commit": "437f4fa57188f6373286ed9bc96beabd0d44f446",
+        "path": "plugins/dsh-runaway-watchdog"
+      },
+      "manifestSha256": "aed8e34703aa695871e25285010430922c2a4cc30c096e8de8d41ae593ca62f8",
+      "manifestUrl": "https://github.com/Codenestra/deepseek-harness-plugins/blob/437f4fa57188f6373286ed9bc96beabd0d44f446/plugins/dsh-runaway-watchdog/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "@local/dsh-runaway-watchdog",
+        "versions": [
+          {
+            "version": "1.2.1",
+            "publishTimestamp": 1794745286,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Codenestra/deepseek-harness-plugins",
+              "commit": "437f4fa57188f6373286ed9bc96beabd0d44f446",
+              "path": "plugins/dsh-runaway-watchdog"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "@local/dsh-storage-doctor",
+      "version": "0.1.0",
+      "path": "plugins/dsh-storage-doctor",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Codenestra/deepseek-harness-plugins",
+        "commit": "437f4fa57188f6373286ed9bc96beabd0d44f446",
+        "path": "plugins/dsh-storage-doctor"
+      },
+      "manifestSha256": "610b0634ec291b8f55026135ef2c9c23ba08120cbdbed1bd0481d6eb83119809",
+      "manifestUrl": "https://github.com/Codenestra/deepseek-harness-plugins/blob/437f4fa57188f6373286ed9bc96beabd0d44f446/plugins/dsh-storage-doctor/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "@local/dsh-storage-doctor",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1794745286,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Codenestra/deepseek-harness-plugins",
+              "commit": "437f4fa57188f6373286ed9bc96beabd0d44f446",
+              "path": "plugins/dsh-storage-doctor"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "@local/dsh-turn-profiler",
+      "version": "0.1.0",
+      "path": "plugins/dsh-turn-profiler",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Codenestra/deepseek-harness-plugins",
+        "commit": "437f4fa57188f6373286ed9bc96beabd0d44f446",
+        "path": "plugins/dsh-turn-profiler"
+      },
+      "manifestSha256": "95c5a7cdfd10c2544b0db723c18f3b160732117659f71345bde0c3538b5d1301",
+      "manifestUrl": "https://github.com/Codenestra/deepseek-harness-plugins/blob/437f4fa57188f6373286ed9bc96beabd0d44f446/plugins/dsh-turn-profiler/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.1.7-rc.2",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "@local/dsh-turn-profiler",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1794745286,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Codenestra/deepseek-harness-plugins",
+              "commit": "437f4fa57188f6373286ed9bc96beabd0d44f446",
+              "path": "plugins/dsh-turn-profiler"
+            },
+            "engines": {
+              "dsh": ">=0.1.7-rc.2"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "@local/dsh-usage-center",
+      "version": "1.1.0",
+      "path": "plugins/dsh-usage-center",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Codenestra/deepseek-harness-plugins",
+        "commit": "437f4fa57188f6373286ed9bc96beabd0d44f446",
+        "path": "plugins/dsh-usage-center"
+      },
+      "manifestSha256": "88a986a7aefafe2bad9da8d8d82ee4f4b7c525635d62a0e25799fce56b111757",
+      "manifestUrl": "https://github.com/Codenestra/deepseek-harness-plugins/blob/437f4fa57188f6373286ed9bc96beabd0d44f446/plugins/dsh-usage-center/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.1.7-rc.2",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "@local/dsh-usage-center",
+        "versions": [
+          {
+            "version": "1.1.0",
+            "publishTimestamp": 1794745286,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Codenestra/deepseek-harness-plugins",
+              "commit": "437f4fa57188f6373286ed9bc96beabd0d44f446",
+              "path": "plugins/dsh-usage-center"
+            },
+            "engines": {
+              "dsh": ">=0.1.7-rc.2"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Codenestra/deepseek-harness-plugins",
+    "commit": "437f4fa57188f6373286ed9bc96beabd0d44f446",
+    "releaseTags": 5,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-14T05:52:50.637Z"
+}

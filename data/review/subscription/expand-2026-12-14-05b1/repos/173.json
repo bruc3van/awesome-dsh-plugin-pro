@@ -1,0 +1,133 @@
+{
+  "full_name": "DyingWallet/memory-hub",
+  "originalPosition": 173,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 173,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-14T05:53:28.329Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "b77755332cc0f1aee4c56c916edc57852896982035fbd20f21a618adda3834ba",
+      "url": "https://github.com/DyingWallet/memory-hub/blob/97f30eae91d2744d140a5710a6a3e80fdd7ba41d/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-memory",
+      "version": "0.1.0",
+      "path": "plugins/dsh-memory",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/DyingWallet/memory-hub",
+        "commit": "97f30eae91d2744d140a5710a6a3e80fdd7ba41d",
+        "path": "plugins/dsh-memory"
+      },
+      "manifestSha256": "a3e58f3665449dcc0873315f1dd4f5b2788474445c283160bc95115b792e46af",
+      "manifestUrl": "https://github.com/DyingWallet/memory-hub/blob/97f30eae91d2744d140a5710a6a3e80fdd7ba41d/plugins/dsh-memory/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-memory-panel",
+      "version": "0.1.0",
+      "path": "plugins/dsh-memory-panel",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/DyingWallet/memory-hub",
+        "commit": "97f30eae91d2744d140a5710a6a3e80fdd7ba41d",
+        "path": "plugins/dsh-memory-panel"
+      },
+      "manifestSha256": "ee5cbc28671611e2eddbbac26fd16ca04ac3ec120ba9c53c24e27c0090543487",
+      "manifestUrl": "https://github.com/DyingWallet/memory-hub/blob/97f30eae91d2744d140a5710a6a3e80fdd7ba41d/plugins/dsh-memory-panel/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "qq-agent-presets",
+      "version": "1.0.3",
+      "path": "qq-bridge/plugins/qq-agent-presets",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/DyingWallet/memory-hub",
+        "commit": "97f30eae91d2744d140a5710a6a3e80fdd7ba41d",
+        "path": "qq-bridge/plugins/qq-agent-presets"
+      },
+      "manifestSha256": "9f287dc34b0fb2c0bbf8c9a350fb39cee91cda7ab724973f027f345181106da5",
+      "manifestUrl": "https://github.com/DyingWallet/memory-hub/blob/97f30eae91d2744d140a5710a6a3e80fdd7ba41d/qq-bridge/plugins/qq-agent-presets/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "qq-agent-presets",
+        "versions": [
+          {
+            "version": "1.0.3",
+            "publishTimestamp": 1794484769,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/DyingWallet/memory-hub",
+              "commit": "97f30eae91d2744d140a5710a6a3e80fdd7ba41d",
+              "path": "qq-bridge/plugins/qq-agent-presets"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "qq-mode-console",
+      "version": "1.0.3",
+      "path": "qq-bridge/plugins/qq-mode-console",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/DyingWallet/memory-hub",
+        "commit": "97f30eae91d2744d140a5710a6a3e80fdd7ba41d",
+        "path": "qq-bridge/plugins/qq-mode-console"
+      },
+      "manifestSha256": "78eb2ee46aa817396e67b8c924cf189a3ceb2cd3d8f0c79805ab4f52ca5173dc",
+      "manifestUrl": "https://github.com/DyingWallet/memory-hub/blob/97f30eae91d2744d140a5710a6a3e80fdd7ba41d/qq-bridge/plugins/qq-mode-console/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "qq-mode-console",
+        "versions": [
+          {
+            "version": "1.0.3",
+            "publishTimestamp": 1794484769,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/DyingWallet/memory-hub",
+              "commit": "97f30eae91d2744d140a5710a6a3e80fdd7ba41d",
+              "path": "qq-bridge/plugins/qq-mode-console"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/DyingWallet/memory-hub",
+    "commit": "97f30eae91d2744d140a5710a6a3e80fdd7ba41d",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-14T05:53:33.688Z"
+}

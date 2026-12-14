@@ -1,0 +1,150 @@
+{
+  "full_name": "CyclicRedundancyCHK/dsh-readable-fetch",
+  "originalPosition": 49,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 49,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-14T05:52:55.961Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "a06af62ba86bd9fc06386664e707d6343bb9e3e2b1de896ef018655ee62ec220",
+      "url": "https://github.com/CyclicRedundancyCHK/dsh-readable-fetch/blob/fd299943770ec9a7077546457359d8c1be5763cc/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "git+https://github.com/CyclicRedundancyCHK/dsh-readable-fetch.git#v1.0.0",
+          "command": "dsh plugin --profile headless add \"git+https://github.com/CyclicRedundancyCHK/dsh-readable-fetch.git#v1.0.0\"",
+          "profile": "headless"
+        }
+      ]
+    },
+    {
+      "path": "README.zh-CN.md",
+      "sha256": "182bc4c5c0aae3952739bbd07674c7a074b5139c99aa0a62177e5de2196cc8bb",
+      "url": "https://github.com/CyclicRedundancyCHK/dsh-readable-fetch/blob/fd299943770ec9a7077546457359d8c1be5763cc/README.zh-CN.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "git+https://github.com/CyclicRedundancyCHK/dsh-readable-fetch.git#v1.0.0",
+          "command": "dsh plugin --profile headless add \"git+https://github.com/CyclicRedundancyCHK/dsh-readable-fetch.git#v1.0.0\"",
+          "profile": "headless"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-readable-fetch",
+      "version": "1.0.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/CyclicRedundancyCHK/dsh-readable-fetch",
+        "commit": "fd299943770ec9a7077546457359d8c1be5763cc"
+      },
+      "manifestSha256": "ce932f78e24db5959609afe28998b0e9ef8293548f5d8afd63c95909ba634977",
+      "manifestUrl": "https://github.com/CyclicRedundancyCHK/dsh-readable-fetch/blob/fd299943770ec9a7077546457359d8c1be5763cc/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.2-rc.5 <0.3.0 || >=0.3.0-rc.1 <0.4.0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-readable-fetch",
+        "versions": [
+          {
+            "version": "1.0.0",
+            "publishTimestamp": 1797087511,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/CyclicRedundancyCHK/dsh-readable-fetch",
+              "commit": "fd299943770ec9a7077546457359d8c1be5763cc"
+            },
+            "engines": {
+              "dsh": ">=0.2.2-rc.5 <0.3.0 || >=0.3.0-rc.1 <0.4.0"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "target": "git+https://github.com/CyclicRedundancyCHK/dsh-readable-fetch.git#v1.0.0",
+      "origin": "git_target",
+      "name": "dsh-readable-fetch",
+      "status": "eligible_metadata",
+      "plugin": {
+        "name": "dsh-readable-fetch",
+        "title": {
+          "en": "Readable fetch",
+          "zh": "网页正文与源码抓取"
+        },
+        "description": {
+          "en": "An optional web_fetch provider for HTML, YAML, source code and paged text.",
+          "zh": "为 web_fetch 增加可选提供方，读取网页正文、YAML、脚本源码和长文后续页。"
+        },
+        "author": "CyclicRedundancyCHK",
+        "repository": {
+          "url": "https://github.com/CyclicRedundancyCHK/dsh-readable-fetch"
+        },
+        "metadata": {
+          "keywords": [
+            "dsh-plugin",
+            "web-fetch",
+            "yaml",
+            "html",
+            "gb18030"
+          ]
+        },
+        "versions": [
+          {
+            "version": "1.0.0",
+            "publishTimestamp": 1797087409,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/CyclicRedundancyCHK/dsh-readable-fetch",
+              "commit": "578f87f78730751d12c89173ee90ba3241fac5bf"
+            },
+            "engines": {
+              "dsh": ">=0.2.2-rc.5 <0.3.0 || >=0.3.0-rc.1 <0.4.0"
+            }
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "path": "",
+          "commit": "578f87f78730751d12c89173ee90ba3241fac5bf",
+          "name": "dsh-readable-fetch",
+          "version": "1.0.0",
+          "url": "https://github.com/CyclicRedundancyCHK/dsh-readable-fetch",
+          "manifestSha256": "ce932f78e24db5959609afe28998b0e9ef8293548f5d8afd63c95909ba634977",
+          "publishTimestamp": 1797087409
+        }
+      ]
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "git+https://github.com/CyclicRedundancyCHK/dsh-readable-fetch.git#v1.0.0",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/CyclicRedundancyCHK/dsh-readable-fetch",
+    "commit": "fd299943770ec9a7077546457359d8c1be5763cc",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-14T05:52:59.186Z"
+}

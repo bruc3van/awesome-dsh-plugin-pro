@@ -1,0 +1,50 @@
+{
+  "full_name": "ClassmateYue/dsh-connect-dbwork",
+  "originalPosition": 9,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 9,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-14T05:52:44.296Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "64bdc152764989bb4dc070fbe5879e5e3b63aefae6d26db088d034d47a47b9c1",
+      "url": "https://github.com/ClassmateYue/dsh-connect-dbwork/blob/8825fb87b66e2deffa8a1e2123f2717e49581f0c/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-connect-dbwork",
+      "version": "0.9.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/ClassmateYue/dsh-connect-dbwork",
+        "commit": "8825fb87b66e2deffa8a1e2123f2717e49581f0c"
+      },
+      "manifestSha256": "54257b2277159d56b2648b61655a655f9c32f5535a7c10da03229c8c2922180b",
+      "manifestUrl": "https://github.com/ClassmateYue/dsh-connect-dbwork/blob/8825fb87b66e2deffa8a1e2123f2717e49581f0c/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/ClassmateYue/dsh-connect-dbwork",
+    "commit": "8825fb87b66e2deffa8a1e2123f2717e49581f0c",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-14T05:52:45.738Z"
+}

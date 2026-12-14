@@ -1,0 +1,69 @@
+{
+  "full_name": "Crinstaniev/dsh-experience-index",
+  "originalPosition": 37,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 37,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-14T05:52:53.211Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "66bdac25044e359d8adce1b1068d727f1e65f9becf4d6c06cec31ffc42e76c0d",
+      "url": "https://github.com/Crinstaniev/dsh-experience-index/blob/bf2fa80147dd54d1a6e64d50d02a3ae2d0600996/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-experience-index",
+      "version": "0.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Crinstaniev/dsh-experience-index",
+        "commit": "bf2fa80147dd54d1a6e64d50d02a3ae2d0600996"
+      },
+      "manifestSha256": "1df4fd1ade6b939cb45f613a9e6197cea6fb56053d35cf5ad414a9b085e8a23f",
+      "manifestUrl": "https://github.com/Crinstaniev/dsh-experience-index/blob/bf2fa80147dd54d1a6e64d50d02a3ae2d0600996/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.0-rc.1 <0.3.0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-experience-index",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1792411794,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Crinstaniev/dsh-experience-index",
+              "commit": "bf2fa80147dd54d1a6e64d50d02a3ae2d0600996"
+            },
+            "engines": {
+              "dsh": ">=0.2.0-rc.1 <0.3.0"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Crinstaniev/dsh-experience-index",
+    "commit": "bf2fa80147dd54d1a6e64d50d02a3ae2d0600996",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-14T05:52:54.618Z"
+}

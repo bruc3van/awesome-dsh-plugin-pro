@@ -1,0 +1,166 @@
+{
+  "full_name": "DSHJJJ/dsh-oauth",
+  "originalPosition": 76,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 76,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-14T05:53:03.169Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "8d6bcd578ab3d5066a724667b5923082b0a9644acf285ddf947ab99a105a30bf",
+      "url": "https://github.com/DSHJJJ/dsh-oauth/blob/e3e94b92130ee31c562f4d241e13a9f7d536d772/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "@dshj/dsh-oauth",
+          "command": "dsh plugin --profile web add @dshj/dsh-oauth",
+          "profile": "web"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@dshj/dsh-oauth",
+      "version": "0.1.2",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/DSHJJJ/dsh-oauth",
+        "commit": "e3e94b92130ee31c562f4d241e13a9f7d536d772"
+      },
+      "manifestSha256": "ab70173bf2cdb6b0dbff1819c79b11889fb1dcf5afba12621bd50f8583faffd5",
+      "manifestUrl": "https://github.com/DSHJJJ/dsh-oauth/blob/e3e94b92130ee31c562f4d241e13a9f7d536d772/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": "^0.2.3-alpha.2",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": false,
+      "plugin": {
+        "name": "@dshj/dsh-oauth",
+        "versions": [
+          {
+            "version": "0.1.2",
+            "publishTimestamp": 1795424389,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/DSHJJJ/dsh-oauth",
+              "commit": "e3e94b92130ee31c562f4d241e13a9f7d536d772"
+            },
+            "engines": {
+              "dsh": "^0.2.3-alpha.2"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "target": "@dshj/dsh-oauth",
+      "origin": "npm",
+      "name": "@dshj/dsh-oauth",
+      "status": "eligible_metadata",
+      "plugin": {
+        "name": "@dshj/dsh-oauth",
+        "title": {
+          "en": "OAuth sign-in",
+          "zh": "OAuth 登录"
+        },
+        "description": {
+          "en": "Let people sign in to DSH Web with GitHub, Google, GitLab, Gitee, Microsoft, Discord, Slack, Feishu/Lark or any OIDC issuer. Configure it in Settings → OAuth: pick a provider, paste its client ID and secret, list the accounts allowed in. Changes apply on the next request, with no restart, and removing an account locks it out immediately.",
+          "zh": "用 GitHub、Google、GitLab、Gitee、Microsoft、Discord、Slack、飞书/Lark 或任意 OIDC 登录 DSH Web。在「设置 → OAuth」里选 provider、填 Client ID / Secret、列出允许的账号即可。保存后下一个请求就生效，不用重启；把账号从白名单删掉，它的会话立刻失效。"
+        },
+        "author": "jokcy",
+        "homepage": "https://github.com/DSHJJJ/dsh-oauth#readme",
+        "repository": {
+          "url": "https://github.com/DSHJJJ/dsh-oauth"
+        },
+        "metadata": {
+          "keywords": [
+            "deepseek-harness",
+            "dsh",
+            "dsh-plugin",
+            "dsh-bundle",
+            "oauth",
+            "oidc",
+            "sso",
+            "github-oauth",
+            "feishu",
+            "lark"
+          ]
+        },
+        "icon": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMzYiIGhlaWdodD0iMzYiIHZpZXdCb3g9IjAgMCAzNiAzNiIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48ZyB0cmFuc2Zvcm09InJvdGF0ZSgtNDAgMTggMTgpIj48cGF0aCBkPSJNMTAgMTIuOGE1LjIgNS4yIDAgMSAxIDAgMTAuNCA1LjIgNS4yIDAgMCAxIDAtMTAuNFptMCAyLjlhMi4zIDIuMyAwIDEgMCAwIDQuNiAyLjMgMi4zIDAgMCAwIDAtNC42WiIgZmlsbD0idXJsKCNvYXV0aC1rZXkpIiBmaWxsLXJ1bGU9ImV2ZW5vZGQiIGNsaXAtcnVsZT0iZXZlbm9kZCIgLz48cGF0aCBkPSJNMTQuMyAxNi4zNWgxNGExLjY1IDEuNjUgMCAwIDEgMCAzLjNoLTE0YTEuNjUgMS42NSAwIDAgMSAwLTMuM1oiIGZpbGw9InVybCgjb2F1dGgta2V5KSIgLz48cmVjdCB4PSIyMy40IiB5PSIxOS4zNSIgd2lkdGg9IjIuNiIgaGVpZ2h0PSIzLjUiIHJ4PSIwLjkiIGZpbGw9InVybCgjb2F1dGgta2V5KSIgLz48cmVjdCB4PSIxOS40IiB5PSIxOS4zNSIgd2lkdGg9IjIuMSIgaGVpZ2h0PSIyLjUiIHJ4PSIwLjg1IiBmaWxsPSJ1cmwoI29hdXRoLWtleSkiIC8+PC9nPjxkZWZzPjxsaW5lYXJHcmFkaWVudCBpZD0ib2F1dGgta2V5IiB4MT0iNSIgeTE9IjE4IiB4Mj0iMjkiIHkyPSIxOCIgZ3JhZGllbnRVbml0cz0idXNlclNwYWNlT25Vc2UiPjxzdG9wIHN0b3AtY29sb3I9IiM2N0M3RkUiIC8+PHN0b3Agb2Zmc2V0PSIwLjU1IiBzdG9wLWNvbG9yPSIjM0Y3N0Q4IiAvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iIzUyNjlFMSIgLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48L3N2Zz4=",
+        "versions": [
+          {
+            "version": "0.1.2",
+            "publishTimestamp": 1795424857,
+            "source": {
+              "type": "npm"
+            },
+            "engines": {
+              "dsh": "^0.2.3-alpha.2"
+            }
+          },
+          {
+            "version": "0.1.1",
+            "publishTimestamp": 1795420659,
+            "source": {
+              "type": "npm"
+            }
+          }
+        ]
+      },
+      "registrySha256": "96be2628342521262cb0cad9a98e4c62b0c335f5984f7c4a21b87921f5ec8040",
+      "evidence": [
+        {
+          "name": "@dshj/dsh-oauth",
+          "version": "0.1.2",
+          "tarball": "https://registry.npmjs.org/@dshj/dsh-oauth/-/dsh-oauth-0.1.2.tgz",
+          "integrity": "sha512-m3StCwNahghe+VQ+qy7wpm66nscpxqgRePzn22XMqUYzfhUsIKjS8FvE/W4ujfxnM3BYUj3V5+wdr9HR6rWD1w=="
+        },
+        {
+          "name": "@dshj/dsh-oauth",
+          "version": "0.1.1",
+          "tarball": "https://registry.npmjs.org/@dshj/dsh-oauth/-/dsh-oauth-0.1.1.tgz",
+          "integrity": "sha512-h8W8mqsKEcOVbhK7lDgCuPPab47BkkGo8Tc5TQ5VkHJwf+w6fptk5ocOrkzwzVDvevBiHDL1d4tDYSSF8IARbw=="
+        }
+      ],
+      "diagnostics": [
+        {
+          "name": "@dshj/dsh-oauth",
+          "code": "icon_optimized",
+          "status": "info",
+          "reason": "内嵌 SVG 图标精简或转为不超过 72px 的 WebP",
+          "inputSha256": "f9433fbddca24cf7c03695cd106876e524e86b5be2bd063f0e9ddab4c39a45f5",
+          "outputSha256": "136635ec51c4a2c04b5fc2bee73b462d8ce68ca90157422cfde29d1a1f5582f5",
+          "inputBytes": 880,
+          "outputBytes": 815
+        }
+      ],
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "@dshj/dsh-oauth",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/DSHJJJ/dsh-oauth",
+    "commit": "e3e94b92130ee31c562f4d241e13a9f7d536d772",
+    "releaseTags": 3,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-14T05:53:04.932Z"
+}

@@ -1,0 +1,69 @@
+{
+  "full_name": "DriverWangNB/dsh-model-switchboard",
+  "originalPosition": 165,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 165,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-14T05:53:25.597Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "7c12ac1a6e054dc694d9b8e4933f8fcf6d8e4eac7c19264c19d3a89af30a3307",
+      "url": "https://github.com/DriverWangNB/dsh-model-switchboard/blob/49a804d33d9c879991d6dd24626a9e1ffc1c1475/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-model-switchboard",
+      "version": "0.1.1",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/DriverWangNB/dsh-model-switchboard",
+        "commit": "49a804d33d9c879991d6dd24626a9e1ffc1c1475"
+      },
+      "manifestSha256": "415ff86f1e4ec0151cd0c41f0aeb0669766a224307f4a76b72bf7a84188e1694",
+      "manifestUrl": "https://github.com/DriverWangNB/dsh-model-switchboard/blob/49a804d33d9c879991d6dd24626a9e1ffc1c1475/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.1.0-rc.6 <0.3.0-0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-model-switchboard",
+        "versions": [
+          {
+            "version": "0.1.1",
+            "publishTimestamp": 1792085938,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/DriverWangNB/dsh-model-switchboard",
+              "commit": "49a804d33d9c879991d6dd24626a9e1ffc1c1475"
+            },
+            "engines": {
+              "dsh": ">=0.1.0-rc.6 <0.3.0-0"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/DriverWangNB/dsh-model-switchboard",
+    "commit": "49a804d33d9c879991d6dd24626a9e1ffc1c1475",
+    "releaseTags": 3,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-14T05:53:26.965Z"
+}

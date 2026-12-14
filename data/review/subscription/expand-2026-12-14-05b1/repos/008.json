@@ -1,0 +1,59 @@
+{
+  "full_name": "Ck-epsilon/Aura",
+  "originalPosition": 8,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 8,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-14T05:52:44.276Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "e6ee19acb0f80097d7d470ba4d9012ef515d8ed4a8179dc89235cab413501e33",
+      "url": "https://github.com/Ck-epsilon/Aura/blob/d67b5dd6100b2387f49ea8eb12c09df793ccca13/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    },
+    {
+      "path": "README.zh.md",
+      "sha256": "2dc8bde4fea63705535b4e62d9912bdd786f0a312271c2229f2c838b3d2e27f6",
+      "url": "https://github.com/Ck-epsilon/Aura/blob/d67b5dd6100b2387f49ea8eb12c09df793ccca13/README.zh.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@aurafolio/bundle",
+      "version": "0.1.2",
+      "path": "aura-folio/packages/bundle",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Ck-epsilon/Aura",
+        "commit": "d67b5dd6100b2387f49ea8eb12c09df793ccca13",
+        "path": "aura-folio/packages/bundle"
+      },
+      "manifestSha256": "ff9db11b656cf7d4cfe4fc3eb1167627385a07a604ecf780841808f7b5a0bca6",
+      "manifestUrl": "https://github.com/Ck-epsilon/Aura/blob/d67b5dd6100b2387f49ea8eb12c09df793ccca13/aura-folio/packages/bundle/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Ck-epsilon/Aura",
+    "commit": "d67b5dd6100b2387f49ea8eb12c09df793ccca13",
+    "releaseTags": 31,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "manual_install_review",
+  "finishedAt": "2026-12-14T05:52:48.828Z"
+}

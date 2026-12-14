@@ -1,0 +1,66 @@
+{
+  "full_name": "Dreamaniax/dsh-weekly-retro",
+  "originalPosition": 163,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 163,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-14T05:53:25.411Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "09bd934a13c9824a7e0cb8cb88f6b85a5f889258d1e53a6c367bfebbe5009eee",
+      "url": "https://github.com/Dreamaniax/dsh-weekly-retro/blob/2c6b5ec5e202c659b158465feb0f5cc20a71a8e7/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-weekly-retro",
+      "version": "0.5.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Dreamaniax/dsh-weekly-retro",
+        "commit": "2c6b5ec5e202c659b158465feb0f5cc20a71a8e7"
+      },
+      "manifestSha256": "b4884d42bb9eb85ae712e8a70061894e454709882efe93f39615411700cb0593",
+      "manifestUrl": "https://github.com/Dreamaniax/dsh-weekly-retro/blob/2c6b5ec5e202c659b158465feb0f5cc20a71a8e7/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-weekly-retro",
+        "versions": [
+          {
+            "version": "0.5.0",
+            "publishTimestamp": 1794799239,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Dreamaniax/dsh-weekly-retro",
+              "commit": "2c6b5ec5e202c659b158465feb0f5cc20a71a8e7"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Dreamaniax/dsh-weekly-retro",
+    "commit": "2c6b5ec5e202c659b158465feb0f5cc20a71a8e7",
+    "releaseTags": 11,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-14T05:53:26.909Z"
+}

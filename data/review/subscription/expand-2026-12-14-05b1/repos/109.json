@@ -1,0 +1,77 @@
+{
+  "full_name": "DeepSlacking/dsh-sidebar-console",
+  "originalPosition": 109,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 109,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-14T05:53:11.310Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "e787157213d0cdbd04681ce43976789353eb6d47886727d03708ab9bfacacf07",
+      "url": "https://github.com/DeepSlacking/dsh-sidebar-console/blob/840a0a2a702221dac4edaa98c2da81cbbf071d09/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.en.md",
+      "sha256": "676f3739460eb73932de327e4b1256c7e1469218bc67f6be9e34cbfde9724ffe",
+      "url": "https://github.com/DeepSlacking/dsh-sidebar-console/blob/840a0a2a702221dac4edaa98c2da81cbbf071d09/README.en.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-sidebar-console",
+      "version": "0.1.4",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/DeepSlacking/dsh-sidebar-console",
+        "commit": "840a0a2a702221dac4edaa98c2da81cbbf071d09"
+      },
+      "manifestSha256": "215e42c7022a6e7d9927ec2713a53290d7859c18ce16a08885079b56a29dabfc",
+      "manifestUrl": "https://github.com/DeepSlacking/dsh-sidebar-console/blob/840a0a2a702221dac4edaa98c2da81cbbf071d09/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.1-rc.3 <0.3.0-0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-sidebar-console",
+        "versions": [
+          {
+            "version": "0.1.4",
+            "publishTimestamp": 1795172331,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/DeepSlacking/dsh-sidebar-console",
+              "commit": "840a0a2a702221dac4edaa98c2da81cbbf071d09"
+            },
+            "engines": {
+              "dsh": ">=0.2.1-rc.3 <0.3.0-0"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/DeepSlacking/dsh-sidebar-console",
+    "commit": "840a0a2a702221dac4edaa98c2da81cbbf071d09",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-14T05:53:12.908Z"
+}

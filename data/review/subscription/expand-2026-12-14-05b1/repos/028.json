@@ -1,0 +1,82 @@
+{
+  "full_name": "Constantine-mty/dsh-protein-workbench",
+  "originalPosition": 28,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 28,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-14T05:52:50.337Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "8f51cd0990566427dc73e849c35ffd23edb72a6731edd039f0f2d40c0d8c99ed",
+      "url": "https://github.com/Constantine-mty/dsh-protein-workbench/blob/5becdb8653a1f59c0eea29ba6fdc77c0e9c0ca5b/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.en.md",
+      "sha256": "16b610f9a27deb400ea0a1221f7e3611eb2d3272585e654ac5ea3dfebd6d3dd6",
+      "url": "https://github.com/Constantine-mty/dsh-protein-workbench/blob/5becdb8653a1f59c0eea29ba6fdc77c0e9c0ca5b/README.en.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "data/README.md",
+      "sha256": "5e5d19e0dad6e52dc0d004773ac4013c97a8bc50630f5f00a6766ac4546760fb",
+      "url": "https://github.com/Constantine-mty/dsh-protein-workbench/blob/5becdb8653a1f59c0eea29ba6fdc77c0e9c0ca5b/data/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-protein-workbench",
+      "version": "0.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Constantine-mty/dsh-protein-workbench",
+        "commit": "5becdb8653a1f59c0eea29ba6fdc77c0e9c0ca5b"
+      },
+      "manifestSha256": "0d3549214a8f53cd7395275e5504e98219d2e3bf93bf9281d9f854180a70ff17",
+      "manifestUrl": "https://github.com/Constantine-mty/dsh-protein-workbench/blob/5becdb8653a1f59c0eea29ba6fdc77c0e9c0ca5b/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-protein-workbench",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1795783237,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Constantine-mty/dsh-protein-workbench",
+              "commit": "5becdb8653a1f59c0eea29ba6fdc77c0e9c0ca5b"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Constantine-mty/dsh-protein-workbench",
+    "commit": "5becdb8653a1f59c0eea29ba6fdc77c0e9c0ca5b",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-14T05:52:52.251Z"
+}

@@ -1,0 +1,50 @@
+{
+  "full_name": "El4nnn/dsh-todo-table",
+  "originalPosition": 199,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 199,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-14T05:53:35.685Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "2b29f0f9575f540606d10813ca2cb63c06f7843bf699316659fb326e2623c569",
+      "url": "https://github.com/El4nnn/dsh-todo-table/blob/ecae2f41e1d5d9f2f51923c151b5de24ae693118/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-todo-table",
+      "version": "0.2.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/El4nnn/dsh-todo-table",
+        "commit": "ecae2f41e1d5d9f2f51923c151b5de24ae693118"
+      },
+      "manifestSha256": "514c5b66b7ab6d5b25ed50a17640ea5693cce02bc964a3976887ccd67a1782b8",
+      "manifestUrl": "https://github.com/El4nnn/dsh-todo-table/blob/ecae2f41e1d5d9f2f51923c151b5de24ae693118/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/El4nnn/dsh-todo-table",
+    "commit": "ecae2f41e1d5d9f2f51923c151b5de24ae693118",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-14T05:53:37.030Z"
+}

@@ -1,0 +1,66 @@
+{
+  "full_name": "Daphne999/dsh-prompt-reverse",
+  "originalPosition": 93,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 93,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-14T05:53:07.769Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "32fdfe9b43a3913f43f5f2718667374bb6d058ee368b68d804e984d4f9c24aeb",
+      "url": "https://github.com/Daphne999/dsh-prompt-reverse/blob/c5e09e92f6ece696e0c3f183ca60d0e06670b1e3/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-prompt-reverse",
+      "version": "0.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Daphne999/dsh-prompt-reverse",
+        "commit": "c5e09e92f6ece696e0c3f183ca60d0e06670b1e3"
+      },
+      "manifestSha256": "d786cba54defde8cac355fd21df09eefce581449abfacb69dd7a546b2a0f01fc",
+      "manifestUrl": "https://github.com/Daphne999/dsh-prompt-reverse/blob/c5e09e92f6ece696e0c3f183ca60d0e06670b1e3/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-prompt-reverse",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1794453095,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Daphne999/dsh-prompt-reverse",
+              "commit": "c5e09e92f6ece696e0c3f183ca60d0e06670b1e3"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Daphne999/dsh-prompt-reverse",
+    "commit": "c5e09e92f6ece696e0c3f183ca60d0e06670b1e3",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-14T05:53:09.068Z"
+}

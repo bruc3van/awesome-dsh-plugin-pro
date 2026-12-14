@@ -1,0 +1,69 @@
+{
+  "full_name": "EddyLee1010/wage-calculator",
+  "originalPosition": 196,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 196,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-14T05:53:35.089Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "b9f02206d0fd55d1566361dab394ba263dbd784df9068fbd775b5fb1d61dbde2",
+      "url": "https://github.com/EddyLee1010/wage-calculator/blob/8a56759608131bd43b2b25c3b0757ea8f7281bba/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "wage-calculator",
+      "version": "0.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/EddyLee1010/wage-calculator",
+        "commit": "8a56759608131bd43b2b25c3b0757ea8f7281bba"
+      },
+      "manifestSha256": "b59ac52bfd19dd1d71bad3747810d391c796a21ec6ad1b99e2d5ad0463b17fc0",
+      "manifestUrl": "https://github.com/EddyLee1010/wage-calculator/blob/8a56759608131bd43b2b25c3b0757ea8f7281bba/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.0-rc.1 <0.3.0-0 || >=0.2.1-rc.1 <0.2.2-0 || >=0.2.2-rc.1 <0.3.0-0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "wage-calculator",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1794826930,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/EddyLee1010/wage-calculator",
+              "commit": "8a56759608131bd43b2b25c3b0757ea8f7281bba"
+            },
+            "engines": {
+              "dsh": ">=0.2.0-rc.1 <0.3.0-0 || >=0.2.1-rc.1 <0.2.2-0 || >=0.2.2-rc.1 <0.3.0-0"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/EddyLee1010/wage-calculator",
+    "commit": "8a56759608131bd43b2b25c3b0757ea8f7281bba",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-14T05:53:36.571Z"
+}

@@ -1,0 +1,77 @@
+{
+  "full_name": "DokeDev/dsh-session-trash-bin",
+  "originalPosition": 141,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 141,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-14T05:53:19.564Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "0dc9f4acb186db10ab58284d28c27b5b56bc80030a3e7d886dd024015f309c65",
+      "url": "https://github.com/DokeDev/dsh-session-trash-bin/blob/29b01911a075b095dff25e3ab2c1bee4cdc8c02d/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.zh.md",
+      "sha256": "810c94dddfec1f644998aa83cef1ccbaa48cbf29518c81dc37ac1af1d637e5c4",
+      "url": "https://github.com/DokeDev/dsh-session-trash-bin/blob/29b01911a075b095dff25e3ab2c1bee4cdc8c02d/README.zh.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-session-trash-bin",
+      "version": "0.2.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/DokeDev/dsh-session-trash-bin",
+        "commit": "29b01911a075b095dff25e3ab2c1bee4cdc8c02d"
+      },
+      "manifestSha256": "bdc727dc71011371ed0ab1048142a0de2acf792817456632f2bdd1cee1ba3ba2",
+      "manifestUrl": "https://github.com/DokeDev/dsh-session-trash-bin/blob/29b01911a075b095dff25e3ab2c1bee4cdc8c02d/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.1-alpha.1",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-session-trash-bin",
+        "versions": [
+          {
+            "version": "0.2.0",
+            "publishTimestamp": 1795756858,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/DokeDev/dsh-session-trash-bin",
+              "commit": "29b01911a075b095dff25e3ab2c1bee4cdc8c02d"
+            },
+            "engines": {
+              "dsh": ">=0.2.1-alpha.1"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/DokeDev/dsh-session-trash-bin",
+    "commit": "29b01911a075b095dff25e3ab2c1bee4cdc8c02d",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-14T05:53:21.135Z"
+}

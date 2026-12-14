@@ -1,0 +1,92 @@
+{
+  "full_name": "DHX1123/dsh-knowledge-base",
+  "originalPosition": 60,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 60,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-14T05:52:59.187Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "a8bfd359340febb5c0c94c87831d68a9ba918f5df3549f8ff5f2ba6fcb843bb8",
+      "url": "https://github.com/DHX1123/dsh-knowledge-base/blob/6b4671652749afd3866c85ccee6061c6f5102a34/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "https://github.com/DHX1123/dsh-knowledge-base",
+          "command": "dsh plugin --profile web add github:DHX1123/dsh-knowledge-base",
+          "profile": "web"
+        }
+      ]
+    },
+    {
+      "path": "README_EN.md",
+      "sha256": "7cea0905f5ffe9de88f6f703d93f5832d0269bdb775ba08d31261d042c051a4c",
+      "url": "https://github.com/DHX1123/dsh-knowledge-base/blob/6b4671652749afd3866c85ccee6061c6f5102a34/README_EN.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "https://github.com/DHX1123/dsh-knowledge-base",
+          "command": "dsh plugin --profile web add github:DHX1123/dsh-knowledge-base",
+          "profile": "web"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-knowledge-base",
+      "version": "2.4.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/DHX1123/dsh-knowledge-base",
+        "commit": "6b4671652749afd3866c85ccee6061c6f5102a34"
+      },
+      "manifestSha256": "fbd9887caa5fc761ace426b2be7531a2e80558d2140219cce36a8c25c294c1a1",
+      "manifestUrl": "https://github.com/DHX1123/dsh-knowledge-base/blob/6b4671652749afd3866c85ccee6061c6f5102a34/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-knowledge-base",
+        "versions": [
+          {
+            "version": "2.4.0",
+            "publishTimestamp": 1796701791,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/DHX1123/dsh-knowledge-base",
+              "commit": "6b4671652749afd3866c85ccee6061c6f5102a34"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "https://github.com/DHX1123/dsh-knowledge-base",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/DHX1123/dsh-knowledge-base",
+    "commit": "6b4671652749afd3866c85ccee6061c6f5102a34",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-14T05:53:00.824Z"
+}

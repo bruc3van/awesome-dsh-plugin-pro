@@ -1,0 +1,89 @@
+{
+  "full_name": "DAnonyvinciT/dsh-preset-composer",
+  "originalPosition": 55,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 55,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-14T05:52:57.834Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "4fee6577713aae0e0c88f342e6332eef4d8139eb3188c0dbe35dc86adffd153b",
+      "url": "https://github.com/DAnonyvinciT/dsh-preset-composer/blob/3c1d4fc4b0f9657a0ba06e0404b8c1a629723da9/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "https://github.com/DAnonyvinciT/dsh-preset-composer",
+          "command": "dsh plugin --profile <name> add github:DAnonyvinciT/dsh-preset-composer",
+          "profile": "default"
+        }
+      ]
+    },
+    {
+      "path": "README.zh.md",
+      "sha256": "580511c2aeb53b37b60a6c28fc3610eae4735888e975eb61f55fa2c41fde9b50",
+      "url": "https://github.com/DAnonyvinciT/dsh-preset-composer/blob/3c1d4fc4b0f9657a0ba06e0404b8c1a629723da9/README.zh.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-preset-composer",
+      "version": "0.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/DAnonyvinciT/dsh-preset-composer",
+        "commit": "3c1d4fc4b0f9657a0ba06e0404b8c1a629723da9"
+      },
+      "manifestSha256": "ff36fd528058faa97ce5607413e520127c1b292181cd6b7f8b88297f1b3a62e0",
+      "manifestUrl": "https://github.com/DAnonyvinciT/dsh-preset-composer/blob/3c1d4fc4b0f9657a0ba06e0404b8c1a629723da9/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.0 <0.3.0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-preset-composer",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1795677849,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/DAnonyvinciT/dsh-preset-composer",
+              "commit": "3c1d4fc4b0f9657a0ba06e0404b8c1a629723da9"
+            },
+            "engines": {
+              "dsh": ">=0.2.0 <0.3.0"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "https://github.com/DAnonyvinciT/dsh-preset-composer",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/DAnonyvinciT/dsh-preset-composer",
+    "commit": "3c1d4fc4b0f9657a0ba06e0404b8c1a629723da9",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-14T05:52:59.425Z"
+}

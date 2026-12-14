@@ -1,0 +1,50 @@
+{
+  "full_name": "DNZJSJ/dsh-odestudyplug",
+  "originalPosition": 64,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 64,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-14T05:52:59.542Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "0fb878c9ca7b69e54c288390197cbcebdcceca0f5a9060a5c918d363668358f4",
+      "url": "https://github.com/DNZJSJ/dsh-odestudyplug/blob/a578bf6c99b2a2f6f00ab9c5bb8e36426455de19/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-ode-lab",
+      "version": "1.0.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/DNZJSJ/dsh-odestudyplug",
+        "commit": "a578bf6c99b2a2f6f00ab9c5bb8e36426455de19"
+      },
+      "manifestSha256": "7d9a48f368d3697b7ebc9a5000cfc968b5ef1bf93e54c6165da9186137576043",
+      "manifestUrl": "https://github.com/DNZJSJ/dsh-odestudyplug/blob/a578bf6c99b2a2f6f00ab9c5bb8e36426455de19/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/DNZJSJ/dsh-odestudyplug",
+    "commit": "a578bf6c99b2a2f6f00ab9c5bb8e36426455de19",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "manual_install_review",
+  "finishedAt": "2026-12-14T05:53:00.943Z"
+}

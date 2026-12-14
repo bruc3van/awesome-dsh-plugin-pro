@@ -1,0 +1,69 @@
+{
+  "full_name": "EYADAGHARIRE/dsh-plugin-delete-chat",
+  "originalPosition": 183,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 183,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-14T05:53:30.886Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "e673e6b5fbf441efc7ac0a038a0e9ed4c85f64a5cd7f9d674ca2c227f4a5e4d9",
+      "url": "https://github.com/EYADAGHARIRE/dsh-plugin-delete-chat/blob/5e0d82beb92d1bc0688da4bdc2dd15809b430978/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-plugin-delete-chat",
+      "version": "1.0.4",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/EYADAGHARIRE/dsh-plugin-delete-chat",
+        "commit": "5e0d82beb92d1bc0688da4bdc2dd15809b430978"
+      },
+      "manifestSha256": "3e593677e9eb12873f7bdb3a79f65ee1163689aa8191098298464a2327a1d48f",
+      "manifestUrl": "https://github.com/EYADAGHARIRE/dsh-plugin-delete-chat/blob/5e0d82beb92d1bc0688da4bdc2dd15809b430978/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.1-rc.5",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-plugin-delete-chat",
+        "versions": [
+          {
+            "version": "1.0.4",
+            "publishTimestamp": 1793771606,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/EYADAGHARIRE/dsh-plugin-delete-chat",
+              "commit": "5e0d82beb92d1bc0688da4bdc2dd15809b430978"
+            },
+            "engines": {
+              "dsh": ">=0.2.1-rc.5"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/EYADAGHARIRE/dsh-plugin-delete-chat",
+    "commit": "5e0d82beb92d1bc0688da4bdc2dd15809b430978",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-14T05:53:32.502Z"
+}

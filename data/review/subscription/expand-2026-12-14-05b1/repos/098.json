@@ -1,0 +1,128 @@
+{
+  "full_name": "David-Martinez-worldexecute/dsh-multi-workspace",
+  "originalPosition": 98,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 98,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-14T05:53:08.770Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "fb6d461892defe2b7cbb4b368e12edc6bcde0fc47c080e6d4835b33e50dfe86a",
+      "url": "https://github.com/David-Martinez-worldexecute/dsh-multi-workspace/blob/fe85ab8a5fc0cd611e211fa6a619f253af94c07a/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "dsh-multi-workspace",
+          "command": "npx -y @deepseek-ai/dsh plugin --profile desktop add dsh-multi-workspace",
+          "profile": "desktop"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-multi-workspace",
+      "version": "0.5.5",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/David-Martinez-worldexecute/dsh-multi-workspace",
+        "commit": "fe85ab8a5fc0cd611e211fa6a619f253af94c07a"
+      },
+      "manifestSha256": "3c7ecaadbebf26cc7f867b87c89ceda32966b3b9878df5f329aa584d5e113bac",
+      "manifestUrl": "https://github.com/David-Martinez-worldexecute/dsh-multi-workspace/blob/fe85ab8a5fc0cd611e211fa6a619f253af94c07a/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-multi-workspace",
+        "versions": [
+          {
+            "version": "0.5.5",
+            "publishTimestamp": 1795435464,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/David-Martinez-worldexecute/dsh-multi-workspace",
+              "commit": "fe85ab8a5fc0cd611e211fa6a619f253af94c07a"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "target": "dsh-multi-workspace",
+      "origin": "npm",
+      "name": "dsh-multi-workspace",
+      "status": "eligible_metadata",
+      "plugin": {
+        "name": "dsh-multi-workspace",
+        "title": "dsh-multi-workspace",
+        "description": "Give a DSH agent extra writable roots, then see the proof: per-root read/write/delete/move bits, a sensitive-file deny list, and a JSONL audit trail you can read as plain-language trust summaries.",
+        "author": "David-Martinez-worldexecute",
+        "homepage": "https://github.com/David-Martinez-worldexecute/dsh-multi-workspace#readme",
+        "repository": {
+          "url": "https://github.com/David-Martinez-worldexecute/dsh-multi-workspace"
+        },
+        "metadata": {
+          "keywords": [
+            "dsh",
+            "deepseek-harness",
+            "plugin",
+            "sandbox",
+            "workspace",
+            "writable-roots",
+            "agent-safety",
+            "audit",
+            "permissions"
+          ]
+        },
+        "versions": [
+          {
+            "version": "0.5.5",
+            "publishTimestamp": 1795435622,
+            "source": {
+              "type": "npm"
+            }
+          }
+        ]
+      },
+      "registrySha256": "694cc2dd51c645b618539c5aeaabb402a27ebdcab4b8e0221c50beb40938fc03",
+      "evidence": [
+        {
+          "name": "dsh-multi-workspace",
+          "version": "0.5.5",
+          "tarball": "https://registry.npmjs.org/dsh-multi-workspace/-/dsh-multi-workspace-0.5.5.tgz",
+          "integrity": "sha512-2OcXeQBY4EnFtV8XwG/n0LpZxo4kaqXxqfMSkVLq2kYuy6d+5NeoYkWfcaLbCpAl5jqdFCGYa3Uq7jBrtcAyBg=="
+        }
+      ],
+      "diagnostics": [],
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "dsh-multi-workspace",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/David-Martinez-worldexecute/dsh-multi-workspace",
+    "commit": "fe85ab8a5fc0cd611e211fa6a619f253af94c07a",
+    "releaseTags": 2,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-14T05:53:10.424Z"
+}

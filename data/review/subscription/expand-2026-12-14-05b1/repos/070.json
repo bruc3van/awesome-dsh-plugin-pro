@@ -1,0 +1,69 @@
+{
+  "full_name": "DSH-Extensions-list/dsh-elephant-goldfish-model",
+  "originalPosition": 70,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 70,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-14T05:53:01.434Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "54caa85189b01c79df8dbb7a75c9ff8532675411162625bc6aaef21e230f1e7b",
+      "url": "https://github.com/DSH-Extensions-list/dsh-elephant-goldfish-model/blob/73f1980d72c9be100eee590e3147975efd52f947/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-elephant-goldfish-model",
+      "version": "0.1.3",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/DSH-Extensions-list/dsh-elephant-goldfish-model",
+        "commit": "73f1980d72c9be100eee590e3147975efd52f947"
+      },
+      "manifestSha256": "6010927d22b25ff06a8e1ba7eeca0d6d0e02de2320e9b7c90c10c464c3fab895",
+      "manifestUrl": "https://github.com/DSH-Extensions-list/dsh-elephant-goldfish-model/blob/73f1980d72c9be100eee590e3147975efd52f947/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.2-alpha.3 <0.3.0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-elephant-goldfish-model",
+        "versions": [
+          {
+            "version": "0.1.3",
+            "publishTimestamp": 1796136398,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/DSH-Extensions-list/dsh-elephant-goldfish-model",
+              "commit": "73f1980d72c9be100eee590e3147975efd52f947"
+            },
+            "engines": {
+              "dsh": ">=0.2.2-alpha.3 <0.3.0"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/DSH-Extensions-list/dsh-elephant-goldfish-model",
+    "commit": "73f1980d72c9be100eee590e3147975efd52f947",
+    "releaseTags": 2,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-14T05:53:03.167Z"
+}

@@ -1,0 +1,66 @@
+{
+  "full_name": "Depar7ure/dsh-time-timer",
+  "originalPosition": 119,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 119,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-14T05:53:14.296Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "9e85ec9ace84bbe95126a408b3c1f66fb232028046efba072f9d7ebfc719e302",
+      "url": "https://github.com/Depar7ure/dsh-time-timer/blob/728898fd376915e91de568ee0258548c52688808/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-time-timer",
+      "version": "0.0.1",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Depar7ure/dsh-time-timer",
+        "commit": "728898fd376915e91de568ee0258548c52688808"
+      },
+      "manifestSha256": "f2ea0090b9279c3661cf007282904bfad2e114bf22bd89c32b88c4ee094440ff",
+      "manifestUrl": "https://github.com/Depar7ure/dsh-time-timer/blob/728898fd376915e91de568ee0258548c52688808/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-time-timer",
+        "versions": [
+          {
+            "version": "0.0.1",
+            "publishTimestamp": 1792324217,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Depar7ure/dsh-time-timer",
+              "commit": "728898fd376915e91de568ee0258548c52688808"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Depar7ure/dsh-time-timer",
+    "commit": "728898fd376915e91de568ee0258548c52688808",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-14T05:53:15.708Z"
+}

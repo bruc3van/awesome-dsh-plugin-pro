@@ -1,0 +1,69 @@
+{
+  "full_name": "EEEtPn/dsh-plasticity-plugin",
+  "originalPosition": 181,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 181,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-14T05:53:30.203Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "9783e1d4739edf522c44b0c0e7ede4ffc2d9da13054c8dfaec92b1726f2b93af",
+      "url": "https://github.com/EEEtPn/dsh-plasticity-plugin/blob/0a6f4fbb962f04a56ac3dfd484ade956c738d8cf/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-plasticity-plugin",
+      "version": "0.2.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/EEEtPn/dsh-plasticity-plugin",
+        "commit": "0a6f4fbb962f04a56ac3dfd484ade956c738d8cf"
+      },
+      "manifestSha256": "f1eb2d974066379af9b7df07f6150ef3c8abfac9bb1776f5570ba4ce0f7ff96f",
+      "manifestUrl": "https://github.com/EEEtPn/dsh-plasticity-plugin/blob/0a6f4fbb962f04a56ac3dfd484ade956c738d8cf/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.1.0-rc.7",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-plasticity-plugin",
+        "versions": [
+          {
+            "version": "0.2.0",
+            "publishTimestamp": 1793175859,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/EEEtPn/dsh-plasticity-plugin",
+              "commit": "0a6f4fbb962f04a56ac3dfd484ade956c738d8cf"
+            },
+            "engines": {
+              "dsh": ">=0.1.0-rc.7"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/EEEtPn/dsh-plasticity-plugin",
+    "commit": "0a6f4fbb962f04a56ac3dfd484ade956c738d8cf",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-14T05:53:31.688Z"
+}

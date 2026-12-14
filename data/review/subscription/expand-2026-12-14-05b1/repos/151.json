@@ -1,0 +1,66 @@
+{
+  "full_name": "Doomsgeats/dsh-bili-feed",
+  "originalPosition": 151,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 151,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-14T05:53:22.437Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "1e31b64b32f7cf6f1c0c4c9d39a7cf1b7367b0d1aa8c7411088fe712e09f2bc9",
+      "url": "https://github.com/Doomsgeats/dsh-bili-feed/blob/c956cb695fbd5b7636dc218ecc778f722e361cd2/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-bili-feed",
+      "version": "0.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Doomsgeats/dsh-bili-feed",
+        "commit": "c956cb695fbd5b7636dc218ecc778f722e361cd2"
+      },
+      "manifestSha256": "061360eeac0a5dc87af98f16b8549b70d2521025a5a2932cf75a41120f2e088b",
+      "manifestUrl": "https://github.com/Doomsgeats/dsh-bili-feed/blob/c956cb695fbd5b7636dc218ecc778f722e361cd2/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-bili-feed",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1792658979,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Doomsgeats/dsh-bili-feed",
+              "commit": "c956cb695fbd5b7636dc218ecc778f722e361cd2"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Doomsgeats/dsh-bili-feed",
+    "commit": "c956cb695fbd5b7636dc218ecc778f722e361cd2",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-14T05:53:23.877Z"
+}

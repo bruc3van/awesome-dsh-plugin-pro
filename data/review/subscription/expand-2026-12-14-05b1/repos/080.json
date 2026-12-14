@@ -1,0 +1,66 @@
+{
+  "full_name": "DaQianL/dsh-multi-model-router",
+  "originalPosition": 80,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 80,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-14T05:53:04.201Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "53b2d971880857a74daf97f3bd6a8cb74211492ef1f4d91ea080ed2f0eb5736a",
+      "url": "https://github.com/DaQianL/dsh-multi-model-router/blob/1e7c33bdb29bca70dda790917828ecd7d20d77cc/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-multi-model-router",
+      "version": "1.2.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/DaQianL/dsh-multi-model-router",
+        "commit": "1e7c33bdb29bca70dda790917828ecd7d20d77cc"
+      },
+      "manifestSha256": "b4b6869382064b0307163ac32c3b8f760d81d0ba796cc208347f9660f7846411",
+      "manifestUrl": "https://github.com/DaQianL/dsh-multi-model-router/blob/1e7c33bdb29bca70dda790917828ecd7d20d77cc/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-multi-model-router",
+        "versions": [
+          {
+            "version": "1.2.0",
+            "publishTimestamp": 1796554282,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/DaQianL/dsh-multi-model-router",
+              "commit": "1e7c33bdb29bca70dda790917828ecd7d20d77cc"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/DaQianL/dsh-multi-model-router",
+    "commit": "1e7c33bdb29bca70dda790917828ecd7d20d77cc",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-14T05:53:05.529Z"
+}

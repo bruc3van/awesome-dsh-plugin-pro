@@ -1,0 +1,163 @@
+{
+  "full_name": "DreamPerday/dsh-team-toolkit",
+  "originalPosition": 160,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 160,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-14T05:53:24.519Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "05f1a7e68acd5e5fdad3e05eff51076ccec86f11583e29fe3eb05f164f8ee16e",
+      "url": "https://github.com/DreamPerday/dsh-team-toolkit/blob/92429618a5a2bc3f00b23df42eefb79d807f991c/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.zh.md",
+      "sha256": "a1cd4354fa378c4504c25cb5a4e4f1f4cf18561f10ba3621208085886d1a5877",
+      "url": "https://github.com/DreamPerday/dsh-team-toolkit/blob/92429618a5a2bc3f00b23df42eefb79d807f991c/README.zh.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "packages/team-compact/README.md",
+      "sha256": "1dc948ff581418aaba9e47c87b9958e2cf821ff29dcd3b2a870e55e109e379cc",
+      "url": "https://github.com/DreamPerday/dsh-team-toolkit/blob/92429618a5a2bc3f00b23df42eefb79d807f991c/packages/team-compact/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "packages/team-ext/README.md",
+      "sha256": "d2f09eb9ada2971bac50e0604fe3603495c6eabfc31186a7960cbde6787c83c3",
+      "url": "https://github.com/DreamPerday/dsh-team-toolkit/blob/92429618a5a2bc3f00b23df42eefb79d807f991c/packages/team-ext/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "packages/team-panel/README.md",
+      "sha256": "81fda50c5e709f46be06aab17b92a86030c0052c2025ad9d1d172da008b481a6",
+      "url": "https://github.com/DreamPerday/dsh-team-toolkit/blob/92429618a5a2bc3f00b23df42eefb79d807f991c/packages/team-panel/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "packages/team-effort/README.md",
+      "sha256": "72d89d2c326811fb62a08b4ee3427c6f48da2de27c7f60263777058201f27dd8",
+      "url": "https://github.com/DreamPerday/dsh-team-toolkit/blob/92429618a5a2bc3f00b23df42eefb79d807f991c/packages/team-effort/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "patches/team-model-selection/README.md",
+      "sha256": "c093fcc89737bb17f44a4f0ba125da7e58f62f761fded633201d08ae2f020768",
+      "url": "https://github.com/DreamPerday/dsh-team-toolkit/blob/92429618a5a2bc3f00b23df42eefb79d807f991c/patches/team-model-selection/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "patches/team-member-remove/README.md",
+      "sha256": "973a257a30e0a1f17edc04731ddee487eb62cb4086923a5ec043edb31dffd625",
+      "url": "https://github.com/DreamPerday/dsh-team-toolkit/blob/92429618a5a2bc3f00b23df42eefb79d807f991c/patches/team-member-remove/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "patches/team-panel-remove/README.md",
+      "sha256": "0605a03f4b0092957c5cb5dcfd19cbaa7414d8f292641e041b3767d7a7265492",
+      "url": "https://github.com/DreamPerday/dsh-team-toolkit/blob/92429618a5a2bc3f00b23df42eefb79d807f991c/patches/team-panel-remove/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-team-compact",
+      "version": "0.1.1",
+      "path": "packages/team-compact",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/DreamPerday/dsh-team-toolkit",
+        "commit": "92429618a5a2bc3f00b23df42eefb79d807f991c",
+        "path": "packages/team-compact"
+      },
+      "manifestSha256": "6bab957f5544668497c084dc4ea21e2b5e337d83e77c84a47330285b0f55f2ea",
+      "manifestUrl": "https://github.com/DreamPerday/dsh-team-toolkit/blob/92429618a5a2bc3f00b23df42eefb79d807f991c/packages/team-compact/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-team-effort",
+      "version": "0.1.0",
+      "path": "packages/team-effort",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/DreamPerday/dsh-team-toolkit",
+        "commit": "92429618a5a2bc3f00b23df42eefb79d807f991c",
+        "path": "packages/team-effort"
+      },
+      "manifestSha256": "e7467fe4245c7ba470f2bdf0e82f6865c40bf6fa18982438ce03fed9896af5d1",
+      "manifestUrl": "https://github.com/DreamPerday/dsh-team-toolkit/blob/92429618a5a2bc3f00b23df42eefb79d807f991c/packages/team-effort/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-team-ext",
+      "version": "0.1.0",
+      "path": "packages/team-ext",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/DreamPerday/dsh-team-toolkit",
+        "commit": "92429618a5a2bc3f00b23df42eefb79d807f991c",
+        "path": "packages/team-ext"
+      },
+      "manifestSha256": "a7a1bc0976868ddfd0837102dbc97062c7727caa857cc276a8ea105af7339818",
+      "manifestUrl": "https://github.com/DreamPerday/dsh-team-toolkit/blob/92429618a5a2bc3f00b23df42eefb79d807f991c/packages/team-ext/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-team-panel",
+      "version": "0.1.2",
+      "path": "packages/team-panel",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/DreamPerday/dsh-team-toolkit",
+        "commit": "92429618a5a2bc3f00b23df42eefb79d807f991c",
+        "path": "packages/team-panel"
+      },
+      "manifestSha256": "a907dae06c0ff0d7a02d138c832ab0f09dee569c0204bd4e76c62f0971e0bb88",
+      "manifestUrl": "https://github.com/DreamPerday/dsh-team-toolkit/blob/92429618a5a2bc3f00b23df42eefb79d807f991c/packages/team-panel/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/DreamPerday/dsh-team-toolkit",
+    "commit": "92429618a5a2bc3f00b23df42eefb79d807f991c",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-14T05:53:28.791Z"
+}

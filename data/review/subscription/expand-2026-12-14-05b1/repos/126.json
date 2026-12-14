@@ -1,0 +1,87 @@
+{
+  "full_name": "Dhappier/dsh-zhixiaohang-connect",
+  "originalPosition": 126,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 126,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-14T05:53:15.892Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "0624dbfb141f26286903f9e19edb111506c8a77fcb22956491ac231175bb2ec2",
+      "url": "https://github.com/Dhappier/dsh-zhixiaohang-connect/blob/330514b9eec2fe672b40e34cfafd943bf97703f2/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "dsh-zhixiaohang-connect",
+          "command": "dsh plugin --profile desktop add \"dsh-zhixiaohang-connect\"",
+          "profile": "desktop"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-zhixiaohang-connect",
+      "version": "0.6.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Dhappier/dsh-zhixiaohang-connect",
+        "commit": "330514b9eec2fe672b40e34cfafd943bf97703f2"
+      },
+      "manifestSha256": "4bcb1946ea18a9c4b80cf6ded3a3898c6ff788d4384f2eb18315fdc3bb6e5795",
+      "manifestUrl": "https://github.com/Dhappier/dsh-zhixiaohang-connect/blob/330514b9eec2fe672b40e34cfafd943bf97703f2/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.2-rc.5 <0.3.0-0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-zhixiaohang-connect",
+        "versions": [
+          {
+            "version": "0.6.0",
+            "publishTimestamp": 1797102351,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Dhappier/dsh-zhixiaohang-connect",
+              "commit": "330514b9eec2fe672b40e34cfafd943bf97703f2"
+            },
+            "engines": {
+              "dsh": ">=0.2.2-rc.5 <0.3.0-0"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "target": "dsh-zhixiaohang-connect",
+      "origin": "npm",
+      "status": "source_not_found",
+      "reason": "npm registry 404"
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "dsh-zhixiaohang-connect",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Dhappier/dsh-zhixiaohang-connect",
+    "commit": "330514b9eec2fe672b40e34cfafd943bf97703f2",
+    "releaseTags": 7,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-14T05:53:17.354Z"
+}

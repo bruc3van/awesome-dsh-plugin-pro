@@ -1,0 +1,58 @@
+{
+  "full_name": "Dippppper/dsh-history-search",
+  "originalPosition": 133,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 133,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-14T05:53:17.551Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "b3f84cc91a84b23f8d911e16f5cb1c8c9181347fa011b9308e02f15546a29d9d",
+      "url": "https://github.com/Dippppper/dsh-history-search/blob/39a43c9be3c54a93c93f7916e52187ddd98c06f6/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.zh.md",
+      "sha256": "2d5ee0718fa821d1a161c1d2a5b480f372925263912bf9594c92705fc91c36c5",
+      "url": "https://github.com/Dippppper/dsh-history-search/blob/39a43c9be3c54a93c93f7916e52187ddd98c06f6/README.zh.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@local/dsh-history-search",
+      "version": "1.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Dippppper/dsh-history-search",
+        "commit": "39a43c9be3c54a93c93f7916e52187ddd98c06f6"
+      },
+      "manifestSha256": "0d8d2b2f537b78d3f8d2209b8fe19120cf286b90e0e2b73aa25140bc55059d8b",
+      "manifestUrl": "https://github.com/Dippppper/dsh-history-search/blob/39a43c9be3c54a93c93f7916e52187ddd98c06f6/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Dippppper/dsh-history-search",
+    "commit": "39a43c9be3c54a93c93f7916e52187ddd98c06f6",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-14T05:53:19.112Z"
+}

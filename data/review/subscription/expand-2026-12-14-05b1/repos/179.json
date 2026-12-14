@@ -1,0 +1,50 @@
+{
+  "full_name": "ECHOUniverse/dsh-balance",
+  "originalPosition": 179,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 179,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-14T05:53:29.971Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "bffdabb037ccd1c8820ba4ca452617f222edfcc9e43021be277bbbb88101b613",
+      "url": "https://github.com/ECHOUniverse/dsh-balance/blob/ed8db72140ffba165ed773e3364c3a3cfa50512f/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@local/dsh-balance",
+      "version": "0.1.1",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/ECHOUniverse/dsh-balance",
+        "commit": "ed8db72140ffba165ed773e3364c3a3cfa50512f"
+      },
+      "manifestSha256": "a2b3f6b120878860ea6ee3f3ab8405fb1b0785a33df8e7ca67f7bddd3142c953",
+      "manifestUrl": "https://github.com/ECHOUniverse/dsh-balance/blob/ed8db72140ffba165ed773e3364c3a3cfa50512f/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/ECHOUniverse/dsh-balance",
+    "commit": "ed8db72140ffba165ed773e3364c3a3cfa50512f",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-14T05:53:31.443Z"
+}

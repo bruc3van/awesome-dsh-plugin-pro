@@ -1,0 +1,69 @@
+{
+  "full_name": "Donkey-Kurt/fullstack-pair",
+  "originalPosition": 150,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 150,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-14T05:53:22.223Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "5b15028f9264f88da9275a3bdb2d0f03e150175a7743b11883881a07630d128f",
+      "url": "https://github.com/Donkey-Kurt/fullstack-pair/blob/76b823921c61dc578086197bb4d55a5d97b15c60/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-fullstack-pair",
+      "version": "1.2.3",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Donkey-Kurt/fullstack-pair",
+        "commit": "76b823921c61dc578086197bb4d55a5d97b15c60"
+      },
+      "manifestSha256": "5bd1e978ccd6b93915c9f11b8ec6ee17aaba5902ff6fe6301f7408b67d81d927",
+      "manifestUrl": "https://github.com/Donkey-Kurt/fullstack-pair/blob/76b823921c61dc578086197bb4d55a5d97b15c60/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": "^0.2.2-rc.1",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-fullstack-pair",
+        "versions": [
+          {
+            "version": "1.2.3",
+            "publishTimestamp": 1795071894,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Donkey-Kurt/fullstack-pair",
+              "commit": "76b823921c61dc578086197bb4d55a5d97b15c60"
+            },
+            "engines": {
+              "dsh": "^0.2.2-rc.1"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Donkey-Kurt/fullstack-pair",
+    "commit": "76b823921c61dc578086197bb4d55a5d97b15c60",
+    "releaseTags": 2,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-14T05:53:23.619Z"
+}

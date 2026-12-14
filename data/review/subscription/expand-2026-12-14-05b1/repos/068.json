@@ -1,0 +1,77 @@
+{
+  "full_name": "DRAG0NM/Protean-DSH",
+  "originalPosition": 68,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 68,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-14T05:53:01.123Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "f9a48f9ce2f4d3a62759c7227bf7ae09b53214065fc5aeee0f14f1bd87538565",
+      "url": "https://github.com/DRAG0NM/Protean-DSH/blob/a5437fbc20477019fb4bb181d513ae978768d74b/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    },
+    {
+      "path": "README.zh-CN.md",
+      "sha256": "763d412e0a5dfcac65bf6235c2d671535571270554f46437e0a9675e5ea4d8f7",
+      "url": "https://github.com/DRAG0NM/Protean-DSH/blob/a5437fbc20477019fb4bb181d513ae978768d74b/README.zh-CN.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@drag0nm/protean",
+      "version": "0.10.1",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/DRAG0NM/Protean-DSH",
+        "commit": "a5437fbc20477019fb4bb181d513ae978768d74b"
+      },
+      "manifestSha256": "86d375dd7ccd8256c46f9256d3b3e01b1bd5bec66dd0d8a71bf7bef51a61afc0",
+      "manifestUrl": "https://github.com/DRAG0NM/Protean-DSH/blob/a5437fbc20477019fb4bb181d513ae978768d74b/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.2-rc.5 <0.3.0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "@drag0nm/protean",
+        "versions": [
+          {
+            "version": "0.10.1",
+            "publishTimestamp": 1797072382,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/DRAG0NM/Protean-DSH",
+              "commit": "a5437fbc20477019fb4bb181d513ae978768d74b"
+            },
+            "engines": {
+              "dsh": ">=0.2.2-rc.5 <0.3.0"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/DRAG0NM/Protean-DSH",
+    "commit": "a5437fbc20477019fb4bb181d513ae978768d74b",
+    "releaseTags": 9,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-14T05:53:02.844Z"
+}

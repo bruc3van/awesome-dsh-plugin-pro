@@ -1,0 +1,78 @@
+{
+  "full_name": "Daphne999/dsh-error-firstaid",
+  "originalPosition": 88,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 88,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-14T05:53:06.719Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "02f29c88f3c9ae491745d5bda226e79cfecfcc794d1441b1548ba2083ce82dd4",
+      "url": "https://github.com/Daphne999/dsh-error-firstaid/blob/88a48efeb1a101e8b3ea9846b1f20caeb0c889ea/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "https://github.com/Daphne999/dsh-error-firstaid",
+          "command": "dsh plugin --profile desktop add https://github.com/Daphne999/dsh-error-firstaid",
+          "profile": "desktop"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-error-firstaid",
+      "version": "0.1.2",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Daphne999/dsh-error-firstaid",
+        "commit": "88a48efeb1a101e8b3ea9846b1f20caeb0c889ea"
+      },
+      "manifestSha256": "1afb0d96813ee52a94c7b54ffd66f2236c63efafa428c3eb301fbc723b447e34",
+      "manifestUrl": "https://github.com/Daphne999/dsh-error-firstaid/blob/88a48efeb1a101e8b3ea9846b1f20caeb0c889ea/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-error-firstaid",
+        "versions": [
+          {
+            "version": "0.1.2",
+            "publishTimestamp": 1796214853,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Daphne999/dsh-error-firstaid",
+              "commit": "88a48efeb1a101e8b3ea9846b1f20caeb0c889ea"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "https://github.com/Daphne999/dsh-error-firstaid",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Daphne999/dsh-error-firstaid",
+    "commit": "88a48efeb1a101e8b3ea9846b1f20caeb0c889ea",
+    "releaseTags": 3,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-14T05:53:08.221Z"
+}

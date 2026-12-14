@@ -1,0 +1,51 @@
+{
+  "full_name": "ColorlessBoy/murdoku-teacher",
+  "originalPosition": 26,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 26,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-14T05:52:48.965Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "37bf21f3b1bdc2e57af40696aa2dc2c99720d6b3102860ddf9d6b0f4e4fd013c",
+      "url": "https://github.com/ColorlessBoy/murdoku-teacher/blob/0cc04de7093dfc6c09578db95b577f5012bd4318/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@local/dsh-webpane",
+      "version": "1.0.0",
+      "path": "dsh-webpane",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/ColorlessBoy/murdoku-teacher",
+        "commit": "0cc04de7093dfc6c09578db95b577f5012bd4318",
+        "path": "dsh-webpane"
+      },
+      "manifestSha256": "9f103b7f2f50d5bb374ef53f539eeaac7d22f17beea784ff845d01dd96608340",
+      "manifestUrl": "https://github.com/ColorlessBoy/murdoku-teacher/blob/0cc04de7093dfc6c09578db95b577f5012bd4318/dsh-webpane/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/ColorlessBoy/murdoku-teacher",
+    "commit": "0cc04de7093dfc6c09578db95b577f5012bd4318",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-14T05:52:50.717Z"
+}

@@ -1,0 +1,40 @@
+{
+  "full_name": "Danreelkow/HDCS",
+  "originalPosition": 84,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 84,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-14T05:53:05.529Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "997a57a920c36a5172c6cb566536ec52cf1e2b0c5221e871cd909755dcf876d0",
+      "url": "https://github.com/Danreelkow/HDCS/blob/e43a99b5b25aba4c08fa76b3e082e72376d7bc5d/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Danreelkow/HDCS",
+    "commit": "e43a99b5b25aba4c08fa76b3e082e72376d7bc5d",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "rootManifest": {
+    "name": null,
+    "version": null,
+    "dsh": null,
+    "engines": null
+  },
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-14T05:53:06.719Z"
+}

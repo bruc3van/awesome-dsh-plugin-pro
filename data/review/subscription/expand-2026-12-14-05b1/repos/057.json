@@ -1,0 +1,66 @@
+{
+  "full_name": "DDDMUC/dsh-log-trim",
+  "originalPosition": 57,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 57,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-14T05:52:58.010Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "8631e23bc0fa6d05a93f314db79debb4c72ee75043ee337669b9fb58c93de1ea",
+      "url": "https://github.com/DDDMUC/dsh-log-trim/blob/1cdfec0af4bcd7297f287d9e6cd5782006a37361/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-log-trim",
+      "version": "0.8.5",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/DDDMUC/dsh-log-trim",
+        "commit": "1cdfec0af4bcd7297f287d9e6cd5782006a37361"
+      },
+      "manifestSha256": "ab90e7324e47baa64a8812bf17c9f6e538f579d7c4f419f94397d896bb7ec2b8",
+      "manifestUrl": "https://github.com/DDDMUC/dsh-log-trim/blob/1cdfec0af4bcd7297f287d9e6cd5782006a37361/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-log-trim",
+        "versions": [
+          {
+            "version": "0.8.5",
+            "publishTimestamp": 1796230062,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/DDDMUC/dsh-log-trim",
+              "commit": "1cdfec0af4bcd7297f287d9e6cd5782006a37361"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/DDDMUC/dsh-log-trim",
+    "commit": "1cdfec0af4bcd7297f287d9e6cd5782006a37361",
+    "releaseTags": 26,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-14T05:52:59.541Z"
+}

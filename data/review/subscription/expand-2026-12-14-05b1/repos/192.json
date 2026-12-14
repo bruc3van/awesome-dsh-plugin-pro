@@ -1,0 +1,62 @@
+{
+  "full_name": "Echo-Li130/dsh-turn-cost",
+  "originalPosition": 192,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 192,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-14T05:53:33.621Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "f3ef5fb0af8b47604c86c5b22b03e91f828d448a0406e62179519e062fc8e1aa",
+      "url": "https://github.com/Echo-Li130/dsh-turn-cost/blob/89eaedc8a214891e85631eaa0e6810190584a4b3/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "https://github.com/Echo-Li130/dsh-turn-cost",
+          "command": "dsh plugin --profile web add github:Echo-Li130/dsh-turn-cost",
+          "profile": "web"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-turn-cost",
+      "version": "0.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Echo-Li130/dsh-turn-cost",
+        "commit": "89eaedc8a214891e85631eaa0e6810190584a4b3"
+      },
+      "manifestSha256": "420f83864b554f37c1d702530c6436ad5e5841f4239fb67b28a4846845584704",
+      "manifestUrl": "https://github.com/Echo-Li130/dsh-turn-cost/blob/89eaedc8a214891e85631eaa0e6810190584a4b3/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "https://github.com/Echo-Li130/dsh-turn-cost",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Echo-Li130/dsh-turn-cost",
+    "commit": "89eaedc8a214891e85631eaa0e6810190584a4b3",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-14T05:53:35.126Z"
+}

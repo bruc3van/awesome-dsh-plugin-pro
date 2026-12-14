@@ -1,0 +1,69 @@
+{
+  "full_name": "DonGeeo87/cg-media-viewer",
+  "originalPosition": 145,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 145,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-14T05:53:20.809Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "2bab97b1ec4d0c04cfae77e911cc76e2ba00d99c6016a702c974f137e257dc1f",
+      "url": "https://github.com/DonGeeo87/cg-media-viewer/blob/ca5bd894374b9d1434e874f624c90a5d16c79ecc/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "cg-media-viewer",
+      "version": "1.0.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/DonGeeo87/cg-media-viewer",
+        "commit": "ca5bd894374b9d1434e874f624c90a5d16c79ecc"
+      },
+      "manifestSha256": "af8a0d2690d59c5692349f66212d3aa963b6a4c9aadab83d804fa93ceae47478",
+      "manifestUrl": "https://github.com/DonGeeo87/cg-media-viewer/blob/ca5bd894374b9d1434e874f624c90a5d16c79ecc/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.1-rc.2 <0.3.0-0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "cg-media-viewer",
+        "versions": [
+          {
+            "version": "1.0.0",
+            "publishTimestamp": 1794318711,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/DonGeeo87/cg-media-viewer",
+              "commit": "ca5bd894374b9d1434e874f624c90a5d16c79ecc"
+            },
+            "engines": {
+              "dsh": ">=0.2.1-rc.2 <0.3.0-0"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/DonGeeo87/cg-media-viewer",
+    "commit": "ca5bd894374b9d1434e874f624c90a5d16c79ecc",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-14T05:53:22.222Z"
+}

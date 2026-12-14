@@ -1,0 +1,78 @@
+{
+  "full_name": "Daphne999/dsh-market-census",
+  "originalPosition": 89,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 89,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-14T05:53:06.812Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "82f09b80b2f4bfb9f0e2314743e6a61a4dccc830c3148813eccda1e6d32e8c50",
+      "url": "https://github.com/Daphne999/dsh-market-census/blob/b9f4914b3e6ec1d61ae7dbc2aa565aee73fdc6b9/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "https://github.com/Daphne999/dsh-market-census",
+          "command": "dsh plugin --profile desktop add https://github.com/Daphne999/dsh-market-census",
+          "profile": "desktop"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-market-census",
+      "version": "0.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Daphne999/dsh-market-census",
+        "commit": "b9f4914b3e6ec1d61ae7dbc2aa565aee73fdc6b9"
+      },
+      "manifestSha256": "9429fc404161b0a2398e14c74c8a0aca84ee106d3635766c4b1ecb57c3c75612",
+      "manifestUrl": "https://github.com/Daphne999/dsh-market-census/blob/b9f4914b3e6ec1d61ae7dbc2aa565aee73fdc6b9/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-market-census",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1795437316,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Daphne999/dsh-market-census",
+              "commit": "b9f4914b3e6ec1d61ae7dbc2aa565aee73fdc6b9"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "https://github.com/Daphne999/dsh-market-census",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Daphne999/dsh-market-census",
+    "commit": "b9f4914b3e6ec1d61ae7dbc2aa565aee73fdc6b9",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-14T05:53:08.237Z"
+}

@@ -1,0 +1,149 @@
+{
+  "full_name": "Dclef/dsh-cursor-acp",
+  "originalPosition": 103,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 103,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-14T05:53:09.896Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "57d14500cec2b0bf5a0fb8e63e07e9a1805910122206fa44dd1ef7da07d0f23b",
+      "url": "https://github.com/Dclef/dsh-cursor-acp/blob/f00e94716bd87e9cf5971a7c68bc30f9c85402d9/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "dsh-bundle-cursor-acp",
+          "command": "dsh plugin --profile <profile> add dsh-bundle-cursor-acp",
+          "profile": "default"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-bundle-cursor-acp",
+      "version": "0.1.1",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Dclef/dsh-cursor-acp",
+        "commit": "f00e94716bd87e9cf5971a7c68bc30f9c85402d9"
+      },
+      "manifestSha256": "1e4c353a4cb12c99ad8e64266b903e1f8d5e29bc025d92bec3159e5fb89d873d",
+      "manifestUrl": "https://github.com/Dclef/dsh-cursor-acp/blob/f00e94716bd87e9cf5971a7c68bc30f9c85402d9/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.0-rc.1 <0.2.1-0 || >=0.2.1-0 <0.3.0-0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-bundle-cursor-acp",
+        "versions": [
+          {
+            "version": "0.1.1",
+            "publishTimestamp": 1796576164,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Dclef/dsh-cursor-acp",
+              "commit": "f00e94716bd87e9cf5971a7c68bc30f9c85402d9"
+            },
+            "engines": {
+              "dsh": ">=0.2.0-rc.1 <0.2.1-0 || >=0.2.1-0 <0.3.0-0"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "target": "dsh-bundle-cursor-acp",
+      "origin": "npm",
+      "name": "dsh-bundle-cursor-acp",
+      "status": "eligible_metadata",
+      "plugin": {
+        "name": "dsh-bundle-cursor-acp",
+        "title": {
+          "en": "Cursor ACP",
+          "zh": "Cursor ACP"
+        },
+        "description": {
+          "en": "Connects the official Cursor CLI ACP agent to DeepSeek Harness as a native LLM provider with per-model isolated configs, concurrent loopback MCP tool bridging, session/load continuation, multi-account management, and live quota views.",
+          "zh": "通过官方 Cursor CLI ACP（stdio）将 Cursor 模型接入 DeepSeek Harness：支持按模型隔离配置目录的多并发常驻进程、私有 loopback MCP 工具桥、跨进程 session/load 续聊、多账号管理与实时额度查看。"
+        },
+        "homepage": "https://github.com/Dclef/dsh-cursor-acp#readme",
+        "repository": {
+          "url": "https://github.com/Dclef/dsh-cursor-acp"
+        },
+        "metadata": {
+          "keywords": [
+            "dsh",
+            "dsh-plugin",
+            "dsh-bundle",
+            "cursor",
+            "acp",
+            "agent-client-protocol",
+            "model-provider"
+          ]
+        },
+        "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCIgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiBmaWxsPSJub25lIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImN1cnNvci1hY3AtYmciIHgxPSI4IiB5MT0iNiIgeDI9IjU2IiB5Mj0iNTgiIGdyYWRpZW50VW5pdHM9InVzZXJTcGFjZU9uVXNlIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMTgxYjI0Ii8+PHN0b3Agb2Zmc2V0PSIxMDAlIiBzdG9wLWNvbG9yPSIjMGQxMDE3Ii8+PC9saW5lYXJHcmFkaWVudD48bGluZWFyR3JhZGllbnQgaWQ9ImN1cnNvci1hY3AtZmFjZSIgeDE9IjE2IiB5MT0iMTQiIHgyPSI0OCIgeTI9IjUwIiBncmFkaWVudFVuaXRzPSJ1c2VyU3BhY2VPblVzZSI+PHN0b3Agb2Zmc2V0PSIwJSIgc3RvcC1jb2xvcj0iI2Y4ZmFmYyIvPjxzdG9wIG9mZnNldD0iNTUlIiBzdG9wLWNvbG9yPSIjY2JkNWUxIi8+PHN0b3Agb2Zmc2V0PSIxMDAlIiBzdG9wLWNvbG9yPSIjNjQ3NDhiIi8+PC9saW5lYXJHcmFkaWVudD48bGluZWFyR3JhZGllbnQgaWQ9ImN1cnNvci1hY3AtYWNjZW50IiB4MT0iMjAiIHkxPSIxOCIgeDI9IjQ2IiB5Mj0iNDYiIGdyYWRpZW50VW5pdHM9InVzZXJTcGFjZU9uVXNlIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjNjBhNWZhIi8+PHN0b3Agb2Zmc2V0PSIxMDAlIiBzdG9wLWNvbG9yPSIjMzhiZGY4Ii8+PC9saW5lYXJHcmFkaWVudD48L2RlZnM+PHJlY3QgeD0iNCIgeT0iNCIgd2lkdGg9IjU2IiBoZWlnaHQ9IjU2IiByeD0iMTQiIGZpbGw9InVybCgjY3Vyc29yLWFjcC1iZykiIHN0cm9rZT0iIzMzNDE1NSIgc3Ryb2tlLXdpZHRoPSIxLjUiLz48cG9seWdvbiBwb2ludHM9IjMyLDEyIDUwLDIyLjUgNTAsNDEuNSAzMiw1MiAxNCw0MS41IDE0LDIyLjUiIGZpbGw9Im5vbmUiIHN0cm9rZT0idXJsKCNjdXJzb3ItYWNwLWZhY2UpIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIG9wYWNpdHk9IjAuODUiLz48cG9seWdvbiBwb2ludHM9IjMyLDE0IDQ4LDIzLjIgMzIsMzIuNCAxNiwyMy4yIiBmaWxsPSJ1cmwoI2N1cnNvci1hY3AtZmFjZSkiIG9wYWNpdHk9IjAuOTIiLz48cG9seWdvbiBwb2ludHM9IjMyLDMyLjQgNDgsMjMuMiA0OCw0MC44IDMyLDUwIiBmaWxsPSJ1cmwoI2N1cnNvci1hY3AtYWNjZW50KSIgb3BhY2l0eT0iMC45Ii8+PHBvbHlnb24gcG9pbnRzPSIzMiwzMi40IDE2LDIzLjIgMTYsNDAuOCAzMiw1MCIgZmlsbD0iIzQ3NTU2OSIgb3BhY2l0eT0iMC43MiIvPjxjaXJjbGUgY3g9IjMyIiBjeT0iMzIuNCIgcj0iMyIgZmlsbD0iIzBmMTcyYSIvPjwvc3ZnPg==",
+        "versions": [
+          {
+            "version": "0.1.1",
+            "publishTimestamp": 1796576084,
+            "source": {
+              "type": "npm"
+            },
+            "engines": {
+              "dsh": ">=0.2.0-rc.1 <0.2.1-0 || >=0.2.1-0 <0.3.0-0"
+            }
+          }
+        ]
+      },
+      "registrySha256": "cbcefd75b0a77103d184ee48b62a99ba723df3a30ba94c0f458d7941aada8831",
+      "evidence": [
+        {
+          "name": "dsh-bundle-cursor-acp",
+          "version": "0.1.1",
+          "tarball": "https://registry.npmjs.org/dsh-bundle-cursor-acp/-/dsh-bundle-cursor-acp-0.1.1.tgz",
+          "integrity": "sha512-GO95fuDmbdl1Fp9wl/xOsn3e+rDo6BcuAR6j4qVlF4y1HIW2C/D3i79FX1g8ZxaKCKcJRu4m6braKozyUnVyGg=="
+        }
+      ],
+      "diagnostics": [
+        {
+          "name": "dsh-bundle-cursor-acp",
+          "code": "icon_optimized",
+          "status": "info",
+          "reason": "内嵌 SVG 图标精简或转为不超过 72px 的 WebP",
+          "inputSha256": "3506158a4696fe1f4b04c03a627f3e9def9ae13441ac0913fdeb654ce710ff16",
+          "outputSha256": "5dc25fce1d84a93df2b14312427343a2c27601dc99f6c37007386addf8fb565e",
+          "inputBytes": 1444,
+          "outputBytes": 1339
+        }
+      ],
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "dsh-bundle-cursor-acp",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Dclef/dsh-cursor-acp",
+    "commit": "f00e94716bd87e9cf5971a7c68bc30f9c85402d9",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-14T05:53:11.308Z"
+}

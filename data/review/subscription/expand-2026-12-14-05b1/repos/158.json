@@ -1,0 +1,50 @@
+{
+  "full_name": "DreamAlone666/dsh-gemini-native",
+  "originalPosition": 158,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 158,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-14T05:53:23.997Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "b23a9f5c517a01a901a76e39c1fb85eec45471d250c30b834067f62c91512191",
+      "url": "https://github.com/DreamAlone666/dsh-gemini-native/blob/9b71765fd15b08c8306867e51ac42d13731891aa/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-gemini-native",
+      "version": "0.4.1",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/DreamAlone666/dsh-gemini-native",
+        "commit": "9b71765fd15b08c8306867e51ac42d13731891aa"
+      },
+      "manifestSha256": "2fe1e1398e663c9cba8def268118205dc167967a1e7200539f50730ef755c6bc",
+      "manifestUrl": "https://github.com/DreamAlone666/dsh-gemini-native/blob/9b71765fd15b08c8306867e51ac42d13731891aa/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/DreamAlone666/dsh-gemini-native",
+    "commit": "9b71765fd15b08c8306867e51ac42d13731891aa",
+    "releaseTags": 2,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-14T05:53:25.411Z"
+}

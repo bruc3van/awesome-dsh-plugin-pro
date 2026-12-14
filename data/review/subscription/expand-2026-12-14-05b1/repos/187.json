@@ -1,0 +1,66 @@
+{
+  "full_name": "Eason-zys/dsh-550c-monitor",
+  "originalPosition": 187,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 187,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-14T05:53:32.150Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "31b26c0260b4f805776a3dd6f93e6c46760714021ffbb5032616ab022317d2fe",
+      "url": "https://github.com/Eason-zys/dsh-550c-monitor/blob/9a593d77987991c38e20b37670e8a100c04c4915/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-550c-monitor",
+      "version": "0.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Eason-zys/dsh-550c-monitor",
+        "commit": "9a593d77987991c38e20b37670e8a100c04c4915"
+      },
+      "manifestSha256": "c1d4e0574967730ddfa34f52340d18a2c9bbd05af1302418c13f024906160b6d",
+      "manifestUrl": "https://github.com/Eason-zys/dsh-550c-monitor/blob/9a593d77987991c38e20b37670e8a100c04c4915/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-550c-monitor",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1792852153,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Eason-zys/dsh-550c-monitor",
+              "commit": "9a593d77987991c38e20b37670e8a100c04c4915"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Eason-zys/dsh-550c-monitor",
+    "commit": "9a593d77987991c38e20b37670e8a100c04c4915",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-14T05:53:33.620Z"
+}

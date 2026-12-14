@@ -1,0 +1,58 @@
+{
+  "full_name": "Echo-Smith/dsh-hy-memory",
+  "originalPosition": 193,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 193,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-14T05:53:33.689Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "5c096eeb24042aeaabe9336a3fe62b7198d722454740b725f81e842412b8bb86",
+      "url": "https://github.com/Echo-Smith/dsh-hy-memory/blob/6fd62fafdbb102a9e4c7cc875311bbdc63b10a1b/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    },
+    {
+      "path": "README.en.md",
+      "sha256": "a892b462fcfcd3e7b5caed6c3c7ab96abd922826bd680ef9c934edbc0754231e",
+      "url": "https://github.com/Echo-Smith/dsh-hy-memory/blob/6fd62fafdbb102a9e4c7cc875311bbdc63b10a1b/README.en.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-hy-memory",
+      "version": "0.2.3",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Echo-Smith/dsh-hy-memory",
+        "commit": "6fd62fafdbb102a9e4c7cc875311bbdc63b10a1b"
+      },
+      "manifestSha256": "37c6ecb00236e21bd92cb37b58b9b8da3eb567d09176eb2eeda3ccd2ebacae8e",
+      "manifestUrl": "https://github.com/Echo-Smith/dsh-hy-memory/blob/6fd62fafdbb102a9e4c7cc875311bbdc63b10a1b/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Echo-Smith/dsh-hy-memory",
+    "commit": "6fd62fafdbb102a9e4c7cc875311bbdc63b10a1b",
+    "releaseTags": 12,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "manual_install_review",
+  "finishedAt": "2026-12-14T05:53:35.468Z"
+}

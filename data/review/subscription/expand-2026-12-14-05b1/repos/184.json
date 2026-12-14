@@ -1,0 +1,50 @@
+{
+  "full_name": "EZForever/dsh-idasql-mode",
+  "originalPosition": 184,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 184,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-14T05:53:31.443Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "bae207d0f768a1d596c06865758014e3b25c49dc7575682282a77b1f5652d1b2",
+      "url": "https://github.com/EZForever/dsh-idasql-mode/blob/0515c368ac6f8c04716efec624c8a2b0554f3dfe/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-idasql-mode",
+      "version": "1.2.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/EZForever/dsh-idasql-mode",
+        "commit": "0515c368ac6f8c04716efec624c8a2b0554f3dfe"
+      },
+      "manifestSha256": "b79f608351fb3fb07a523756bf470f6703ee06d1c01e428703d8289637a6b35e",
+      "manifestUrl": "https://github.com/EZForever/dsh-idasql-mode/blob/0515c368ac6f8c04716efec624c8a2b0554f3dfe/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/EZForever/dsh-idasql-mode",
+    "commit": "0515c368ac6f8c04716efec624c8a2b0554f3dfe",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-14T05:53:32.816Z"
+}

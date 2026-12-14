@@ -1,0 +1,74 @@
+{
+  "full_name": "EchoChan314/dsh-mijia-sidebar",
+  "originalPosition": 194,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 194,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-14T05:53:34.230Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "a4c7494773adab9ad212960aeeadbb060bc6354a5f49b319da5ecdac71ffd243",
+      "url": "https://github.com/EchoChan314/dsh-mijia-sidebar/blob/f05f8fddb451015b38c5958f74e7ff7052f2caa1/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.en.md",
+      "sha256": "2f7f309f954afac2517fe17fa78c336bf7fbef8ecd94e3fd96e840ae520fc07e",
+      "url": "https://github.com/EchoChan314/dsh-mijia-sidebar/blob/f05f8fddb451015b38c5958f74e7ff7052f2caa1/README.en.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-mijia-sidebar",
+      "version": "1.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/EchoChan314/dsh-mijia-sidebar",
+        "commit": "f05f8fddb451015b38c5958f74e7ff7052f2caa1"
+      },
+      "manifestSha256": "708c6246805349738c95045a4a19f7ce5413c1f5b77404febaeb99327f2f1411",
+      "manifestUrl": "https://github.com/EchoChan314/dsh-mijia-sidebar/blob/f05f8fddb451015b38c5958f74e7ff7052f2caa1/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-mijia-sidebar",
+        "versions": [
+          {
+            "version": "1.1.0",
+            "publishTimestamp": 1793719716,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/EchoChan314/dsh-mijia-sidebar",
+              "commit": "f05f8fddb451015b38c5958f74e7ff7052f2caa1"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/EchoChan314/dsh-mijia-sidebar",
+    "commit": "f05f8fddb451015b38c5958f74e7ff7052f2caa1",
+    "releaseTags": 2,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-14T05:53:35.950Z"
+}

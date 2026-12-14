@@ -1,0 +1,66 @@
+{
+  "full_name": "CuteMangogo/dsh-archive-cleanup",
+  "originalPosition": 42,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 42,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-14T05:52:53.812Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "289b9c18d5d2682591f5a0848416c1d9876cd0bfc9d38943ce46f8219c0b4f42",
+      "url": "https://github.com/CuteMangogo/dsh-archive-cleanup/blob/20335e1106d9c4c3738fb20f64899c7615e9cb42/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-archive-cleanup",
+      "version": "0.4.1",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/CuteMangogo/dsh-archive-cleanup",
+        "commit": "20335e1106d9c4c3738fb20f64899c7615e9cb42"
+      },
+      "manifestSha256": "b347546dff642e6cb8425416fa89b89802a5084473126b3ab7dbb5d0f98882ea",
+      "manifestUrl": "https://github.com/CuteMangogo/dsh-archive-cleanup/blob/20335e1106d9c4c3738fb20f64899c7615e9cb42/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-archive-cleanup",
+        "versions": [
+          {
+            "version": "0.4.1",
+            "publishTimestamp": 1796443429,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/CuteMangogo/dsh-archive-cleanup",
+              "commit": "20335e1106d9c4c3738fb20f64899c7615e9cb42"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/CuteMangogo/dsh-archive-cleanup",
+    "commit": "20335e1106d9c4c3738fb20f64899c7615e9cb42",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-14T05:52:55.160Z"
+}

@@ -1,0 +1,66 @@
+{
+  "full_name": "Ding200602/dsh-yuyue",
+  "originalPosition": 131,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 131,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-14T05:53:17.161Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "4e47d55dbe01980467bee23114dc9a5650d717fcc6f3921f44d2a371ab8adc52",
+      "url": "https://github.com/Ding200602/dsh-yuyue/blob/314139c76aff67eea213dad6ebe1e4e5bdfd65cc/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-yuyue",
+      "version": "0.2.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Ding200602/dsh-yuyue",
+        "commit": "314139c76aff67eea213dad6ebe1e4e5bdfd65cc"
+      },
+      "manifestSha256": "d76a83370a7d56f7784fe7bbd78e519511a276a2efe207cfc5f418b0a9984c14",
+      "manifestUrl": "https://github.com/Ding200602/dsh-yuyue/blob/314139c76aff67eea213dad6ebe1e4e5bdfd65cc/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-yuyue",
+        "versions": [
+          {
+            "version": "0.2.0",
+            "publishTimestamp": 1795019167,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Ding200602/dsh-yuyue",
+              "commit": "314139c76aff67eea213dad6ebe1e4e5bdfd65cc"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Ding200602/dsh-yuyue",
+    "commit": "314139c76aff67eea213dad6ebe1e4e5bdfd65cc",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-14T05:53:18.533Z"
+}

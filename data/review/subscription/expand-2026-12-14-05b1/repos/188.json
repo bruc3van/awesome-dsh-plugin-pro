@@ -1,0 +1,189 @@
+{
+  "full_name": "East-erhuan/deepseek-harness",
+  "originalPosition": 188,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 188,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-14T05:53:32.503Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "6c3fb0c13a513e0c88d2b0b8ed8d75abff7b2cde41fbb1b5f1be3cc9b2914717",
+      "url": "https://github.com/East-erhuan/deepseek-harness/blob/fc1ff9f9b351bcc5a635e1fe27b9c1a5d23af4f6/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    },
+    {
+      "path": "skills/README.md",
+      "sha256": "e3cead3e591d545f2be1cdc22eeb16bbd66e728cb892828e3a1ee6230c157de9",
+      "url": "https://github.com/East-erhuan/deepseek-harness/blob/fc1ff9f9b351bcc5a635e1fe27b9c1a5d23af4f6/skills/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-douyin-dashboard",
+      "version": "0.1.0",
+      "path": "plugins/dsh-douyin-dashboard",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/East-erhuan/deepseek-harness",
+        "commit": "fc1ff9f9b351bcc5a635e1fe27b9c1a5d23af4f6",
+        "path": "plugins/dsh-douyin-dashboard"
+      },
+      "manifestSha256": "b3aaeb7c33b371a191ae12bd341c9059a9e550f2f75aa1b9f328012935015648",
+      "manifestUrl": "https://github.com/East-erhuan/deepseek-harness/blob/fc1ff9f9b351bcc5a635e1fe27b9c1a5d23af4f6/plugins/dsh-douyin-dashboard/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-douyin-dashboard",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1796976657,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/East-erhuan/deepseek-harness",
+              "commit": "fc1ff9f9b351bcc5a635e1fe27b9c1a5d23af4f6",
+              "path": "plugins/dsh-douyin-dashboard"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "@local/dsh-douyin-panel",
+      "version": "0.1.0",
+      "path": "plugins/dsh-douyin-panel",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/East-erhuan/deepseek-harness",
+        "commit": "fc1ff9f9b351bcc5a635e1fe27b9c1a5d23af4f6",
+        "path": "plugins/dsh-douyin-panel"
+      },
+      "manifestSha256": "0675828e93405d14a13c7fc791d803e1ae31cb8a56090dcf94e49af2ee176dec",
+      "manifestUrl": "https://github.com/East-erhuan/deepseek-harness/blob/fc1ff9f9b351bcc5a635e1fe27b9c1a5d23af4f6/plugins/dsh-douyin-panel/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "@local/dsh-douyin-panel",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1796976657,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/East-erhuan/deepseek-harness",
+              "commit": "fc1ff9f9b351bcc5a635e1fe27b9c1a5d23af4f6",
+              "path": "plugins/dsh-douyin-panel"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-owso-dashboard",
+      "version": "0.1.0",
+      "path": "plugins/dsh-owso-dashboard",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/East-erhuan/deepseek-harness",
+        "commit": "fc1ff9f9b351bcc5a635e1fe27b9c1a5d23af4f6",
+        "path": "plugins/dsh-owso-dashboard"
+      },
+      "manifestSha256": "6f58385cb9b9ac45a41b6cd7433e4aeee2cf98fbf4dfe1c179ab73b0c87782f8",
+      "manifestUrl": "https://github.com/East-erhuan/deepseek-harness/blob/fc1ff9f9b351bcc5a635e1fe27b9c1a5d23af4f6/plugins/dsh-owso-dashboard/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-quant-db-refresh",
+      "version": "0.1.0",
+      "path": "plugins/dsh-quant-db-refresh",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/East-erhuan/deepseek-harness",
+        "commit": "fc1ff9f9b351bcc5a635e1fe27b9c1a5d23af4f6",
+        "path": "plugins/dsh-quant-db-refresh"
+      },
+      "manifestSha256": "09454f1741381270ed43248504390ffa1134a02c2fc1668864f05b133247c5b2",
+      "manifestUrl": "https://github.com/East-erhuan/deepseek-harness/blob/fc1ff9f9b351bcc5a635e1fe27b9c1a5d23af4f6/plugins/dsh-quant-db-refresh/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-tdx-screen",
+      "version": "1.0.0",
+      "path": "plugins/dsh-tdx-screen",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/East-erhuan/deepseek-harness",
+        "commit": "fc1ff9f9b351bcc5a635e1fe27b9c1a5d23af4f6",
+        "path": "plugins/dsh-tdx-screen"
+      },
+      "manifestSha256": "9d19c9422c6584d67ab889844ed840e048e3adea6ab711c7fb8ae3d0b06740ac",
+      "manifestUrl": "https://github.com/East-erhuan/deepseek-harness/blob/fc1ff9f9b351bcc5a635e1fe27b9c1a5d23af4f6/plugins/dsh-tdx-screen/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-voicestudio",
+      "version": "1.0.0",
+      "path": "plugins/dsh-voicestudio",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/East-erhuan/deepseek-harness",
+        "commit": "fc1ff9f9b351bcc5a635e1fe27b9c1a5d23af4f6",
+        "path": "plugins/dsh-voicestudio"
+      },
+      "manifestSha256": "4b07127140c9a5ea2170fbe5d11e833d716dd9f95dac6062a9b3367be6f15c41",
+      "manifestUrl": "https://github.com/East-erhuan/deepseek-harness/blob/fc1ff9f9b351bcc5a635e1fe27b9c1a5d23af4f6/plugins/dsh-voicestudio/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-wyckoff-count",
+      "version": "0.3.0",
+      "path": "plugins/dsh-wyckoff-count",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/East-erhuan/deepseek-harness",
+        "commit": "fc1ff9f9b351bcc5a635e1fe27b9c1a5d23af4f6",
+        "path": "plugins/dsh-wyckoff-count"
+      },
+      "manifestSha256": "e75068b35bf04c4924f5fa64872e952b9a2042fc2e13bbc494ce83b4bc98166e",
+      "manifestUrl": "https://github.com/East-erhuan/deepseek-harness/blob/fc1ff9f9b351bcc5a635e1fe27b9c1a5d23af4f6/plugins/dsh-wyckoff-count/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/East-erhuan/deepseek-harness",
+    "commit": "fc1ff9f9b351bcc5a635e1fe27b9c1a5d23af4f6",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-14T05:53:35.685Z"
+}

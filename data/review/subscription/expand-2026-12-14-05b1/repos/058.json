@@ -1,0 +1,50 @@
+{
+  "full_name": "DDTomTom/dsh-plugin-manager",
+  "originalPosition": 58,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 58,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-14T05:52:58.024Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "fce54b6ebfef78018ed8c572707f770bf275624bfbf89b6ef0c4d7269319214c",
+      "url": "https://github.com/DDTomTom/dsh-plugin-manager/blob/cec2bd795801a9b9f60b99199e06eb8d76f3f830/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@local/dsh-plugin-manager",
+      "version": "0.3.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/DDTomTom/dsh-plugin-manager",
+        "commit": "cec2bd795801a9b9f60b99199e06eb8d76f3f830"
+      },
+      "manifestSha256": "55c6172ee5b82da74d895566e0348f552e1ecd1a5a229b61c5c2ef6c591efb96",
+      "manifestUrl": "https://github.com/DDTomTom/dsh-plugin-manager/blob/cec2bd795801a9b9f60b99199e06eb8d76f3f830/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/DDTomTom/dsh-plugin-manager",
+    "commit": "cec2bd795801a9b9f60b99199e06eb8d76f3f830",
+    "releaseTags": 3,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-14T05:52:59.534Z"
+}

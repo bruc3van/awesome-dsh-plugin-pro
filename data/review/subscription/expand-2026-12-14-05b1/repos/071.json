@@ -1,0 +1,66 @@
+{
+  "full_name": "DSH-USER-GTB/dsh-answer-top",
+  "originalPosition": 71,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 71,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-14T05:53:02.184Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "a08fae6a43ca9371f3a7a0074203054ad4cae345becb60031896083b286c6e56",
+      "url": "https://github.com/DSH-USER-GTB/dsh-answer-top/blob/1f36e128cf112b626e04306c2974dc3dda1d98f8/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-answer-top",
+      "version": "1.0.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/DSH-USER-GTB/dsh-answer-top",
+        "commit": "1f36e128cf112b626e04306c2974dc3dda1d98f8"
+      },
+      "manifestSha256": "126464e06e28ec954c337f6acf70e63973378e1a1f020015ff76de3276a78c52",
+      "manifestUrl": "https://github.com/DSH-USER-GTB/dsh-answer-top/blob/1f36e128cf112b626e04306c2974dc3dda1d98f8/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-answer-top",
+        "versions": [
+          {
+            "version": "1.0.0",
+            "publishTimestamp": 1794073257,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/DSH-USER-GTB/dsh-answer-top",
+              "commit": "1f36e128cf112b626e04306c2974dc3dda1d98f8"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/DSH-USER-GTB/dsh-answer-top",
+    "commit": "1f36e128cf112b626e04306c2974dc3dda1d98f8",
+    "releaseTags": 6,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-14T05:53:03.826Z"
+}

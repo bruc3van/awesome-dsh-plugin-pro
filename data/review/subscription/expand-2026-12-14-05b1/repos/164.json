@@ -1,0 +1,50 @@
+{
+  "full_name": "Dried-Persimmon-JPG/dsh-plugin-publisher",
+  "originalPosition": 164,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 164,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-14T05:53:25.542Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "78fb910add3a3e0c9be0f43024029467c6f8ebf6ce3a3d4695a03a7e26b63250",
+      "url": "https://github.com/Dried-Persimmon-JPG/dsh-plugin-publisher/blob/812a2e0f1a83de92ade5fd201f3578ea303d0940/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-plugin-publisher",
+      "version": "0.1.3",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Dried-Persimmon-JPG/dsh-plugin-publisher",
+        "commit": "812a2e0f1a83de92ade5fd201f3578ea303d0940"
+      },
+      "manifestSha256": "7d5ef95853e4dc723fd3a136a3361165f1e24307e6e29dbb5bbe1b7bd763f36e",
+      "manifestUrl": "https://github.com/Dried-Persimmon-JPG/dsh-plugin-publisher/blob/812a2e0f1a83de92ade5fd201f3578ea303d0940/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Dried-Persimmon-JPG/dsh-plugin-publisher",
+    "commit": "812a2e0f1a83de92ade5fd201f3578ea303d0940",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-14T05:53:26.904Z"
+}

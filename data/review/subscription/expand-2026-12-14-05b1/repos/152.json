@@ -1,0 +1,66 @@
+{
+  "full_name": "DorododoG11/bili-whale-studio",
+  "originalPosition": 152,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 152,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-14T05:53:22.561Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "ac8d150dcbc07e3a8c86ef043cbf930b2d371f9737140f36730fe40e30698d1c",
+      "url": "https://github.com/DorododoG11/bili-whale-studio/blob/4a205d7154d7a1cd7612dc970c00ed4d915b9dca/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-bili-whale-studio",
+      "version": "0.2.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/DorododoG11/bili-whale-studio",
+        "commit": "4a205d7154d7a1cd7612dc970c00ed4d915b9dca"
+      },
+      "manifestSha256": "35eed1e04ef3d63167f8b813de5311297a874903472f01deec5d2ba127f1a965",
+      "manifestUrl": "https://github.com/DorododoG11/bili-whale-studio/blob/4a205d7154d7a1cd7612dc970c00ed4d915b9dca/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-bili-whale-studio",
+        "versions": [
+          {
+            "version": "0.2.0",
+            "publishTimestamp": 1793358483,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/DorododoG11/bili-whale-studio",
+              "commit": "4a205d7154d7a1cd7612dc970c00ed4d915b9dca"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/DorododoG11/bili-whale-studio",
+    "commit": "4a205d7154d7a1cd7612dc970c00ed4d915b9dca",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-14T05:53:24.518Z"
+}

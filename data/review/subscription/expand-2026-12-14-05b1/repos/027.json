@@ -1,0 +1,66 @@
+{
+  "full_name": "Comtach/dsh-theme-lcars",
+  "originalPosition": 27,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 27,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-14T05:52:49.775Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "30db869c8d688a9fe5a59bfb686a78c0d988d919adc99eb3879ecdf5dd94724d",
+      "url": "https://github.com/Comtach/dsh-theme-lcars/blob/c10f516b6b8e07d38c963bc6f77ae26b77592749/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-theme-lcars",
+      "version": "1.64.58",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Comtach/dsh-theme-lcars",
+        "commit": "c10f516b6b8e07d38c963bc6f77ae26b77592749"
+      },
+      "manifestSha256": "ddeec8cdd0662ef8903ba27120976bea047d08fbca901dccc9301c33d9daf816",
+      "manifestUrl": "https://github.com/Comtach/dsh-theme-lcars/blob/c10f516b6b8e07d38c963bc6f77ae26b77592749/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-theme-lcars",
+        "versions": [
+          {
+            "version": "1.64.58",
+            "publishTimestamp": 1795096418,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Comtach/dsh-theme-lcars",
+              "commit": "c10f516b6b8e07d38c963bc6f77ae26b77592749"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Comtach/dsh-theme-lcars",
+    "commit": "c10f516b6b8e07d38c963bc6f77ae26b77592749",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-14T05:52:51.688Z"
+}

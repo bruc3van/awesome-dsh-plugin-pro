@@ -1,0 +1,74 @@
+{
+  "full_name": "Diccup/dsh-team",
+  "originalPosition": 129,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 129,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-14T05:53:16.376Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "8d140b1e0466d51cdcd0219569bef37d5621527549c67a227dd44ae43adffa00",
+      "url": "https://github.com/Diccup/dsh-team/blob/383614315d1b8b8006afcdd73226ba38823dcc9d/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.zh.md",
+      "sha256": "6478da246f23b85b2d2077034f8209db4e4a33d9ca2634ef449204e4d0617060",
+      "url": "https://github.com/Diccup/dsh-team/blob/383614315d1b8b8006afcdd73226ba38823dcc9d/README.zh.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-team",
+      "version": "1.0.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Diccup/dsh-team",
+        "commit": "383614315d1b8b8006afcdd73226ba38823dcc9d"
+      },
+      "manifestSha256": "87e5c88485eb21c2643942833b32698e1e0d618004a4439f9837a67364c13818",
+      "manifestUrl": "https://github.com/Diccup/dsh-team/blob/383614315d1b8b8006afcdd73226ba38823dcc9d/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-team",
+        "versions": [
+          {
+            "version": "1.0.0",
+            "publishTimestamp": 1795424268,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Diccup/dsh-team",
+              "commit": "383614315d1b8b8006afcdd73226ba38823dcc9d"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Diccup/dsh-team",
+    "commit": "383614315d1b8b8006afcdd73226ba38823dcc9d",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-14T05:53:18.129Z"
+}

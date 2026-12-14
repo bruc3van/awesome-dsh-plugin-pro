@@ -1,0 +1,78 @@
+{
+  "full_name": "Closegamer/ai-short-answer-dsh",
+  "originalPosition": 15,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 15,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-14T05:52:46.244Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "ecc0d2d97de267e7b7e2eea071a98b8c1185735691c7539b82d88c451e29b285",
+      "url": "https://github.com/Closegamer/ai-short-answer-dsh/blob/3b6f246ff997db6064acea6ece456befa45d4222/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "https://github.com/Closegamer/ai-short-answer-dsh",
+          "command": "dsh plugin --profile desktop add github:Closegamer/ai-short-answer-dsh",
+          "profile": "desktop"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "ai-short-answer-dsh",
+      "version": "0.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Closegamer/ai-short-answer-dsh",
+        "commit": "3b6f246ff997db6064acea6ece456befa45d4222"
+      },
+      "manifestSha256": "2d73b9e20e8466d1a99b35adc5351d2e5909a8ef4f8fa417d200acec4f1eb117",
+      "manifestUrl": "https://github.com/Closegamer/ai-short-answer-dsh/blob/3b6f246ff997db6064acea6ece456befa45d4222/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "ai-short-answer-dsh",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1796304816,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Closegamer/ai-short-answer-dsh",
+              "commit": "3b6f246ff997db6064acea6ece456befa45d4222"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "https://github.com/Closegamer/ai-short-answer-dsh",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Closegamer/ai-short-answer-dsh",
+    "commit": "3b6f246ff997db6064acea6ece456befa45d4222",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-14T05:52:47.544Z"
+}

@@ -1,0 +1,66 @@
+{
+  "full_name": "Dstrue/dsh-whale-loli-standard",
+  "originalPosition": 168,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 168,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-14T05:53:26.904Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "482248ebcf0e651c9e545078270c7e84f6130513ec3fb4a5148a511a0de1ddae",
+      "url": "https://github.com/Dstrue/dsh-whale-loli-standard/blob/c34ed55a9b46e494beefe960ad4b81c0c0933b94/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-whale-loli-standard",
+      "version": "0.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Dstrue/dsh-whale-loli-standard",
+        "commit": "c34ed55a9b46e494beefe960ad4b81c0c0933b94"
+      },
+      "manifestSha256": "3b1568eac6e47f1f85726efb58d37adee9cc35479d417e80e3b70d510a81b2c7",
+      "manifestUrl": "https://github.com/Dstrue/dsh-whale-loli-standard/blob/c34ed55a9b46e494beefe960ad4b81c0c0933b94/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-whale-loli-standard",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1795721209,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Dstrue/dsh-whale-loli-standard",
+              "commit": "c34ed55a9b46e494beefe960ad4b81c0c0933b94"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Dstrue/dsh-whale-loli-standard",
+    "commit": "c34ed55a9b46e494beefe960ad4b81c0c0933b94",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-14T05:53:28.329Z"
+}

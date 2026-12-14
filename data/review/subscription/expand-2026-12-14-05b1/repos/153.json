@@ -1,0 +1,66 @@
+{
+  "full_name": "DoshinJiu/dsh-ui-boost",
+  "originalPosition": 153,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 153,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-14T05:53:22.620Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "7a2850efe4ab7e8b1b61e281b4d500d89778a1d49c580f91469bbf0bd28eb609",
+      "url": "https://github.com/DoshinJiu/dsh-ui-boost/blob/f87ed371bc035bacd328d4958580453b27ee27d1/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-ui-boost",
+      "version": "0.7.5",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/DoshinJiu/dsh-ui-boost",
+        "commit": "f87ed371bc035bacd328d4958580453b27ee27d1"
+      },
+      "manifestSha256": "05cac45d0e9b7d35703c7bbc18e9e86f9282ac458b4a1501c8c3d08da5de07ce",
+      "manifestUrl": "https://github.com/DoshinJiu/dsh-ui-boost/blob/f87ed371bc035bacd328d4958580453b27ee27d1/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-ui-boost",
+        "versions": [
+          {
+            "version": "0.7.5",
+            "publishTimestamp": 1796140287,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/DoshinJiu/dsh-ui-boost",
+              "commit": "f87ed371bc035bacd328d4958580453b27ee27d1"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/DoshinJiu/dsh-ui-boost",
+    "commit": "f87ed371bc035bacd328d4958580453b27ee27d1",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-14T05:53:23.996Z"
+}

@@ -1,0 +1,78 @@
+{
+  "full_name": "Closegamer/universal-llm-prompt-anonymizer-dsh",
+  "originalPosition": 18,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 18,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-14T05:52:46.949Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "67a7f030f3502f38c11293e99921165bb0175dabcaf0cee9dec841da41130208",
+      "url": "https://github.com/Closegamer/universal-llm-prompt-anonymizer-dsh/blob/3ef9e3f8a7e73eca30e861bdb1200a708a94ba63/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "https://github.com/Closegamer/universal-llm-prompt-anonymizer-dsh",
+          "command": "dsh plugin --profile desktop add github:Closegamer/universal-llm-prompt-anonymizer-dsh",
+          "profile": "desktop"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "universal-llm-prompt-anonymizer-dsh",
+      "version": "0.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Closegamer/universal-llm-prompt-anonymizer-dsh",
+        "commit": "3ef9e3f8a7e73eca30e861bdb1200a708a94ba63"
+      },
+      "manifestSha256": "d49da0899e07aa367ed6f15bd0ae12302278c7ffc77d4cf8783d5e765e5d2709",
+      "manifestUrl": "https://github.com/Closegamer/universal-llm-prompt-anonymizer-dsh/blob/3ef9e3f8a7e73eca30e861bdb1200a708a94ba63/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "universal-llm-prompt-anonymizer-dsh",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1796304820,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Closegamer/universal-llm-prompt-anonymizer-dsh",
+              "commit": "3ef9e3f8a7e73eca30e861bdb1200a708a94ba63"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "https://github.com/Closegamer/universal-llm-prompt-anonymizer-dsh",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Closegamer/universal-llm-prompt-anonymizer-dsh",
+    "commit": "3ef9e3f8a7e73eca30e861bdb1200a708a94ba63",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-14T05:52:48.385Z"
+}

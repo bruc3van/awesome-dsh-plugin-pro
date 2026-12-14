@@ -1,0 +1,77 @@
+{
+  "full_name": "Dreagonmon/vault-manager",
+  "originalPosition": 157,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 157,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-14T05:53:23.877Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "4fc6516d79062a441e25eb228c2699a25f3704895bd455c513ef19f4b831e457",
+      "url": "https://github.com/Dreagonmon/vault-manager/blob/db4d3897cc64344ff54862250c6344bf2db3c638/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.zh.md",
+      "sha256": "c46edd2fd561524374d8fae5d468824ba0450089cd01d9cdf887b90b8a34ca03",
+      "url": "https://github.com/Dreagonmon/vault-manager/blob/db4d3897cc64344ff54862250c6344bf2db3c638/README.zh.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@dreagonmon/vault-manager",
+      "version": "1.0.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Dreagonmon/vault-manager",
+        "commit": "db4d3897cc64344ff54862250c6344bf2db3c638"
+      },
+      "manifestSha256": "75fa711a99918c24d79a15a34ce84d5da3bcd3fb1d9a9fb7aee0b272a305c155",
+      "manifestUrl": "https://github.com/Dreagonmon/vault-manager/blob/db4d3897cc64344ff54862250c6344bf2db3c638/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "@dreagonmon/vault-manager",
+        "versions": [
+          {
+            "version": "1.0.0",
+            "publishTimestamp": 1794019185,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Dreagonmon/vault-manager",
+              "commit": "db4d3897cc64344ff54862250c6344bf2db3c638"
+            },
+            "engines": {
+              "dsh": ">=0.2.0"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Dreagonmon/vault-manager",
+    "commit": "db4d3897cc64344ff54862250c6344bf2db3c638",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-14T05:53:25.541Z"
+}
