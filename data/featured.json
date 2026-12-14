@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-12",
+  "updated_at": "2026-12-14",
   "title_zh": "编辑精选",
   "title_en": "Editor's Picks",
   "entries": [
@@ -1057,8 +1057,8 @@
       "description": "让两条 DSH 鱼互相做朋友：跨机器端到端加密、公共 MQTT 传输、免注册"
     },
     {
-      "full_name": "koopmannleon19977-cmyk/dsh-unthrottle",
-      "description": "把自有订阅与 API Key 变成原生模型路由，附故障切换池与驾驶舱"
+      "full_name": "Lenonss/DSH_VsCodeMode",
+      "description": "提供 Monaco 代码编辑、差异审查、LSP 智能补全、DAP 调试和 SVN 集成的开发环境"
     },
     {
       "full_name": "Wenaixi/dsh-ponytail",
