@@ -26562,7 +26562,8 @@
     "Sonnet360/dsh-market-ru": "the market cannot include another market",
     "BHWLKJ/BHWLKJ": "free-model giveaway: Star-gated anonymous gateway unlocking DeepSeek/Claude/GPT without the user's own API key; kept visible in the catalog, the market does not distribute free-model funnel tooling",
     "LZ-jun/dsh-purge-changer": "prompt-layer only, no host patching / stream hooks / approval changes; kept visible in the catalog, the market does not distribute jailbreak tooling",
-    "wanghaoxin659/claude-desktop-pet": "Desktop client / standalone app: the market does not distribute desktop shells or overlay pets that run as a separate Electron process."
+    "wanghaoxin659/claude-desktop-pet": "Desktop client / standalone app: the market does not distribute desktop shells or overlay pets that run as a separate Electron process.",
+    "rohitg00/agentmemory": "Not an installable DSH plugin bundle — standalone multi-host CLI/MCP daemon (@agentmemory/agentmemory has no dsh.bundle and connects via `agentmemory connect dsh --with-hooks` writing $DSH_HOME/cordis.patch.yml); stays in the catalog, excluded from the star board and the downstream market."
   },
   "updated_at": {
     "0": "2",
