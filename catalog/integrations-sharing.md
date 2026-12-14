@@ -4,9 +4,9 @@ DSH 插件全量目录的「集成与分享」分册 / The "Integrations & Shari
 
 [← 目录总览 / Catalog index](../CATALOG.md) · [中文首页](../README.md) · [English home](../README_EN.md) · [Star Top 200](../TOP200.md) · [JSON data](../data/repositories.json)
 
-- 本册收录 / Entries in this volume: **2033**
+- 本册收录 / Entries in this volume: **2050**
 - 快照日期 / Snapshot date: **2026-12-13 UTC**
-- 最近人工复核 / Last review merge: **2026-12-13**
+- 最近人工复核 / Last review merge: **2026-12-14**
 
 | Project | Description | Language | Stars | License | Updated |
 | --- | --- | --- | ---: | --- | --- |
@@ -20,6 +20,7 @@ DSH 插件全量目录的「集成与分享」分册 / The "Integrations & Shari
 | [TencentCloudBase/CloudBase-AI-Toolkit](https://github.com/TencentCloudBase/CloudBase-AI-Toolkit) | Backend for AI Agents — Database, Auth, Functions,Storage,Hosting via Plugin, Skills &amp; MCP. | TypeScript | 1178 | MIT | 2026-12-11 |
 | [saya-ch/dsh-mobile](https://github.com/saya-ch/dsh-mobile) | DeepSeek Harness 的安全远程访问插件与 Android App，支持局域网和多种远程通道、iPhone/iPad 主屏幕 Web App 与网页推送，并提供移动界面适配、设备管理和自定义扩展。 | TypeScript | 1096 | Apache-2.0 | 2026-12-13 |
 | [Clarklevis1995/dsh-mobile](https://github.com/Clarklevis1995/dsh-mobile) | DeepSeek Harness Mobile 是一个面向 DeepSeek Harness 的原生移动端客户端。它通过 dsh-plugin-mobile-gateway 与 Harness 建立 WebSocket 连接，将工作区、会话、实时回复和 Agent 执行轨迹带到 iPhone，同时延续 DeepSeek WebUI 克制、清晰的视觉语言 | Kotlin | 888 | MIT | 2026-12-12 |
+| [aureth-labs/dsh-aurabot](https://github.com/aureth-labs/dsh-aurabot) | 运行在 DeepSeek Harness 上的机器人框架：可以为机器人设定性格和声音，在 QQ、B站等平台和大家聊天。 | TypeScript | 853 | MIT | 2026-12-13 |
 | [tencent-connect/dsh-qqbot](https://github.com/tencent-connect/dsh-qqbot) | 让 QQ Bot 接入 DeepSeek Harness（dsh）的官方插件 | TypeScript | 669 | MIT | 2026-12-12 |
 | [gitroomhq/postiz-agent](https://github.com/gitroomhq/postiz-agent) | Postiz Agents CLI - connect it to Claude / OpenClaw / etc, to schedule social media posts 🤖 | TypeScript | 615 | NOASSERTION | 2026-12-12 |
 | [tianacloud/dsh-tiana](https://github.com/tianacloud/dsh-tiana) | 在 DeepSeek Harness 中，无论是网页、数据库还是后端 API，都可以部署到 TianaCloud；也可以从丰富的模板开始开发并发布。 | JavaScript | 507 | Apache-2.0 | 2026-12-11 |
@@ -728,6 +729,7 @@ DSH 插件全量目录的「集成与分享」分册 / The "Integrations & Shari
 | [dawnStamp/dsh-live-orchestrator](https://github.com/dawnStamp/dsh-live-orchestrator) | Orchestrate local DeepSeek Harness (DSH) Desktop as a live worker from Antigravity, Codex, or any MCP host. · 让 Antigravity、Codex 等外部编排端实时调度本机 DSH 桌面端干活 | JavaScript | 1 | MIT | 2026-12-10 |
 | [dawsondx/dsh-doc-share](https://github.com/dawsondx/dsh-doc-share) | DSH 对话报告化分享插件：生成带封面、摘要统计与章节排版的精美报告，导出为 PNG 图片 / 单 HTML 文件 / PDF。 | JavaScript | 1 | MIT | 2026-09-27 |
 | [dbydd/dsh-onlyne](https://github.com/dbydd/dsh-onlyne) | IM gateway for DeepSeek Harness agents — send and receive QQ, WeChat, Feishu and Telegram messages from dsh sessions. | TypeScript | 1 | MIT | 2026-09-12 |
+| [DDNdles/dsh-share](https://github.com/DDNdles/dsh-share) | Selective session log export (by turns &amp; custom title) and native session import for DeepSeek Harness | TypeScript | 1 | Apache-2.0 | 2026-12-12 |
 | [ddssh/dsh-joplin](https://github.com/ddssh/dsh-joplin) | Joplin notes plugin for DeepSeek Harness: search, read and (opt-in) edit notes via the local Web Clipper API. Zero runtime dependencies. | JavaScript | 1 | MIT | 2026-10-25 |
 | [ddtcorex/dsh-maestro-notifier](https://github.com/ddtcorex/dsh-maestro-notifier) | Maestro Notifier — pluggable notifier service for DeepSeek Harness (Telegram first; registry open to further providers) | TypeScript | 1 | MIT | 2026-11-04 |
 | [ddtcorex/dsh-maestro-remote](https://github.com/ddtcorex/dsh-maestro-remote) | Remote access for DeepSeek Harness: cloudflared tunnel, LAN and public proxies with a PIN gate, QR pairing and Maestro PWA branding | TypeScript | 1 | MIT | 2026-11-04 |
@@ -941,6 +943,7 @@ DSH 插件全量目录的「集成与分享」分册 / The "Integrations & Shari
 | [qwdqd-dwqd/dsh-codex-bridge](https://github.com/qwdqd-dwqd/dsh-codex-bridge) | Codex 没有远程入口，会话和 CLI 都在那台电脑上。本插件把本机 Codex 会话接进 DSH 侧栏：按项目列出、点开读取、派发任务在后台续跑；面板复用 DSH 登录连接，已配对的手机也能操作，出门在外接着推进电脑上的任务。Codex has no remote entry point. Put local Codex sessions in the DSH sidebar and keep them moving from a paired phone. | JavaScript | 1 | MIT | 2026-11-24 |
 | [ravenli059/dsh-android-agent](https://github.com/ravenli059/dsh-android-agent) | 支持从dshweb连接到android手机，进行各种操作 | TypeScript | 1 | — | 2026-09-12 |
 | [Red-eyed-fruit-flyProMax/dsh-osr6](https://github.com/Red-eyed-fruit-flyProMax/dsh-osr6) | DSH NEXT 插件：关键词驱动六轴设备 + 六轴手动控轴 | JavaScript | 1 | MIT | 2026-12-10 |
+| [regrevia/pocket-harness](https://github.com/regrevia/pocket-harness) | DeepSeek Harness 手机端：会说话的像素鲸鱼娘桌宠 + 语音对话，语音指挥你电脑上的 AI 干活——切项目、派活、换人设全靠嘴。配对码直连，零服务器、零账号，30 MB 自签 APK 扫码即用。 | JavaScript | 1 | MIT | 2026-12-12 |
 | [reisen0327-sudo/dsh-matlab-control](https://github.com/reisen0327-sudo/dsh-matlab-control) | MATLAB/Simulink control-engineering assistant for DeepSeek Harness: MCP bridge + Simulink checks, App Designer, control-design skills | — | 1 | NOASSERTION | 2026-11-05 |
 | [renger185/dsh-phone-remote](https://github.com/renger185/dsh-phone-remote) | 手机远程操控 DSH：手机浏览器原生页面 + 限时门 + 企微机器人长连接 | JavaScript | 1 | — | 2026-10-22 |
 | [RestartBaiYe/dsh-share](https://github.com/RestartBaiYe/dsh-share) | DSH conversation sharing with account-free 1/3/7/30-day links, local redaction and revocation. | JavaScript | 1 | MIT | 2026-12-01 |
@@ -1255,6 +1258,7 @@ DSH 插件全量目录的「集成与分享」分册 / The "Integrations & Shari
 | [DeepseekHarnessPlugins/Notification](https://github.com/DeepseekHarnessPlugins/Notification) | DeepseekHarnessPlugin | JavaScript | 0 | MIT | 2026-08-26 |
 | [demacia1314/dsh-remote-deliver](https://github.com/demacia1314/dsh-remote-deliver) | 🚀 告别繁琐 SCP！远程部署 DSH 一键下载修改后的文件与图片预览交付插件 | JavaScript | 0 | — | 2026-10-17 |
 | [dengkun0/dsh-erp-bridge](https://github.com/dengkun0/dsh-erp-bridge) | Two-way ERP integration plugin for DeepSeek Harness (DSH): signed inbound events, durable outbound delivery, adapters, approval-gated write-back, and audit. | JavaScript | 0 | MIT | 2026-10-24 |
+| [dev2019zheng/dsh-x-studio](https://github.com/dev2019zheng/dsh-x-studio) | X (Twitter) studio for DeepSeek Harness: OAuth2 PKCE host, 9 agent tools, approval + cost gates, and an aggregated timeline panel. | TypeScript | 0 | NOASSERTION | 2026-12-12 |
 | [dHR-P/dsh-git-sync](https://github.com/dHR-P/dsh-git-sync) | Git-based multi-device sync for the DSH web GUI: workspace conversation/file sync plus preset/plugin manifests | JavaScript | 0 | MIT | 2026-08-23 |
 | [dieWehmut/dsh-qq-reaction-menu](https://github.com/dieWehmut/dsh-qq-reaction-menu) | QQ emoji-reaction menus for DeepSeek Harness: post a menu, bind reactions, and read group members choices over OneBot. | JavaScript | 0 | MIT | 2026-12-11 |
 | [dieWehmut/dsh-summary-relay](https://github.com/dieWehmut/dsh-summary-relay) | Explicit, immutable summary sharing between DeepSeek Harness hosts over LAN | JavaScript | 0 | MIT | 2026-12-05 |
@@ -1305,6 +1309,7 @@ DSH 插件全量目录的「集成与分享」分册 / The "Integrations & Shari
 | [Fruneng/dsh-share-session](https://github.com/Fruneng/dsh-share-session) | 把一个会话里选中的对话内容生成一张可分享的长图 | JavaScript | 0 | MIT | 2026-11-16 |
 | [fsyyft-ai/dsh-feishu-bridge](https://github.com/fsyyft-ai/dsh-feishu-bridge) | DSH 的飞书桥接插件。 | JavaScript | 0 | MIT | 2026-12-03 |
 | [FuLuTang/dsh-message-hub](https://github.com/FuLuTang/dsh-message-hub) | Transport-neutral communication hub plugin for DeepSeek Harness | JavaScript | 0 | MIT | 2026-09-29 |
+| [fusiren25-droid/dsh-go-bot-team](https://github.com/fusiren25-droid/dsh-go-bot-team) | Native dsh-go panels for AgentTeams: view the team, add or remove members, switch a member's model on the phone. | JavaScript | 0 | MIT | 2026-12-12 |
 | [future/dsh-tailscale-link](https://github.com/future/dsh-tailscale-link) | Publishes the DSH Web GUI on your tailnet and writes the ready-to-open login URL to ~/.dsh/tailnet-url.json and .txt. | JavaScript | 0 | MIT | 2026-11-26 |
 | [fzcohq/dsh-ipv6-gate](https://github.com/fzcohq/dsh-ipv6-gate) | IPv6 remote access gateway for DeepSeek Harness | JavaScript | 0 | MIT | 2026-11-11 |
 | [fzqfzqfzq/dsh-checkin-hub](https://github.com/fzqfzqfzq/dsh-checkin-hub) | DeepSeek Harness sidebar plugin: one-click daily check-in and credit overview for WorkBuddy, Trae and Qoder accounts | JavaScript | 0 | MIT | 2026-11-08 |
@@ -1323,6 +1328,7 @@ DSH 插件全量目录的「集成与分享」分册 / The "Integrations & Shari
 | [gitMFQ/dsh-oih](https://github.com/gitMFQ/dsh-oih) | DSH OpeniLink 微信通道插件：让 DeepSeek Harness Agent 通过 OpeniLink Hub 收发微信消息（github:gitMFQ/dsh-oih 安装） | JavaScript | 0 | MIT | 2026-10-29 |
 | [GnaneshKunal/dsh-duet](https://github.com/GnaneshKunal/dsh-duet) | A messaging-style app for DeepSeek Harness: channels, tasks, routines, dictation and voice, served at /duet by the dsh web host. | TypeScript | 0 | MIT | 2026-12-06 |
 | [GnaneshKunal/dsh-hermes-facade](https://github.com/GnaneshKunal/dsh-hermes-facade) | Drive a local DeepSeek Harness agent from the Hermex iOS app - a DSH host plugin that impersonates a hermes-webui server (HTTP + SSE): sessions, streaming tokens, thinking, tool cards, approvals, images and projects. | JavaScript | 0 | MIT | 2026-11-08 |
+| [Gnatnaituy/dsh-android](https://github.com/Gnatnaituy/dsh-android) | A live Android device inside DeepSeek Harness: the device's own hardware H.264 encoder streamed to a WebCodecs decoder, plus 20 adb-driven agent tools to inspect and control an emulator or USB phone. | JavaScript | 0 | MIT | 2026-12-12 |
 | [gokucai/dsh-open-in-codebuddy](https://github.com/gokucai/dsh-open-in-codebuddy) | Adds a Session-header CodeBuddy button that opens the current workspace folder in CodeBuddy. | JavaScript | 0 | MIT | 2026-11-05 |
 | [gongxianjin/agentranch-dsh](https://github.com/gongxianjin/agentranch-dsh) | DSH plugin: bounded DSH control of AgentRanch aw-cli (agentranch-dsh) | JavaScript | 0 | MIT | 2026-11-17 |
 | [GooDAnDReaDY/dsh-issue-reporter](https://github.com/GooDAnDReaDY/dsh-issue-reporter) | Issue reporter and diagnostic telemetry tool for DeepSeek Harness with AI optimization, issue watcher, and one-click updater | JavaScript | 0 | MIT | 2026-11-07 |
@@ -1393,6 +1399,7 @@ DSH 插件全量目录的「集成与分享」分册 / The "Integrations & Shari
 | [ivanant/dsh-simple-remote](https://github.com/ivanant/dsh-simple-remote) | 这是一款 DeepSeek Harness Plugin，安装后无需设置，手机即可访问 | JavaScript | 0 | MIT | 2026-10-16 |
 | [iwker/dsh-htmlrun](https://github.com/iwker/dsh-htmlrun) | Publish local single-file HTML to shareable html.run links as a DeepSeek Harness model tool (wraps the zero-dependency htmlrun.cjs CLI) | JavaScript | 0 | MIT | 2026-08-17 |
 | [IyNew/dsh-bark-me](https://github.com/IyNew/dsh-bark-me) | Bark push notifications for DeepSeek Harness: model-written alerts, natural-language watch rules, and automation-task integration | JavaScript | 0 | MIT | 2026-11-25 |
+| [Jacendev/dsh-tailscale-access](https://github.com/Jacendev/dsh-tailscale-access) | Publish this machine's DSH Web GUI to your own tailnet devices via Tailscale Serve (never public), with a settings panel and an agent tool. ｜ 通过 Tailscale Serve 把本机 DSH Web GUI 发布到你自己的 tailnet 设备（绝不公网），并在设置面板与 agent 工具中管理该 Serve 条目。 | TypeScript | 0 | MIT | 2026-12-11 |
 | [jackdu2333/dsh-hermes-workspace](https://github.com/jackdu2333/dsh-hermes-workspace) | DSH 原生插件：直连 Hermes TUI Gateway JSON-RPC，恢复 canonical Bot Chat | JavaScript | 0 | MIT | 2026-11-12 |
 | [JackyZhou0227/dsh-phone-fleet](https://github.com/JackyZhou0227/dsh-phone-fleet) | DSH 插件：同时操作多台手机，一会话一设备互不抢占，右侧栏实时投屏 · Drive multiple phones from DSH sessions at once, one session per device. | JavaScript | 0 | MIT | 2026-11-26 |
 | [Jake-Ranch/dsh-status-beacon](https://github.com/Jake-Ranch/dsh-status-beacon) | DeepSeek Harness plugin: broadcast agent status on UDP for a Tiny Engineer desk robot. | JavaScript | 0 | MIT | 2026-12-01 |
@@ -1569,6 +1576,7 @@ DSH 插件全量目录的「集成与分享」分册 / The "Integrations & Shari
 | [MaYuQiNB/dsh-douyin-link-video](https://github.com/MaYuQiNB/dsh-douyin-link-video) | 抖音链接 → 视频：在 QQ 聊天里发一条抖音视频链接，自动下载该视频（MP4）并发回同一个 QQ 会话——只存视频，不抽帧、不转写。 | JavaScript | 0 | MIT | 2026-11-17 |
 | [mayuri-wylty/dsh-feiyu-xiaozhi-esp32](https://github.com/mayuri-wylty/dsh-feiyu-xiaozhi-esp32) | 大肥鱼（dsh-feiyu）DSH 插件：小智 ESP32-S3 语音终端 + B站/QQ/微信/抖音多平台 AI 陪伴角色，支持 GPT-SoVITS 语音克隆、火山引擎 ASR/TTS | C++ | 0 | — | 2026-11-19 |
 | [MC0571/Shuttle](https://github.com/MC0571/Shuttle) | 文件穿梭机 Shuttle：DSH 插件，手机扫二维码通过局域网把照片、视频和文件直接传到电脑，无需安装 App、无需数据线、不经过云端。支持 iPhone/Android、微信内使用与 macOS/Windows，内置接收记录、文件浏览和搜索。 | JavaScript | 0 | MIT | 2026-11-09 |
+| [mcsweb/dsh-plugin-team-chat](https://github.com/mcsweb/dsh-plugin-team-chat) | Shared project chat for DSH: self-hosted server, invite codes, automatic delivery into sessions, and team skills. | JavaScript | 0 | MIT | 2026-12-12 |
 | [MCviseron/dsh-qqbot-bridge](https://github.com/MCviseron/dsh-qqbot-bridge) | 用 QQ 直接和 DSH 里的 agent 对话：群里 @机器人 聊天，私聊里远程办公。 QQ 侧只做搬运，真正干活的是 DSH 里的 Session（有工具、有工作目录、有审批）。 | Python | 0 | Apache-2.0 | 2026-12-08 |
 | [Mechman/dsh-pushover-notify](https://github.com/Mechman/dsh-pushover-notify) | Pushover push notifications for DeepSeek Harness: a ping when the agent asks a question, waits for an approval, or finishes a turn. | JavaScript | 0 | MIT | 2026-11-13 |
 | [men-qingzheng/dsh-bili-creator](https://github.com/men-qingzheng/dsh-bili-creator) | 给 DSH 装一个会刷 B 站、也会当 UP 主的插件：看懂视频、自己做视频、投稿、发动态、运营、看数据。 | JavaScript | 0 | MIT | 2026-11-07 |
@@ -1653,6 +1661,7 @@ DSH 插件全量目录的「集成与分享」分册 / The "Integrations & Shari
 | [parolkar/dsh-zapier-mcp](https://github.com/parolkar/dsh-zapier-mcp) | Zapier MCP plugin for Deepseek Harness (DSH) | JavaScript | 0 | MIT | 2026-10-24 |
 | [pddrwang/dsh-ddj-go](https://github.com/pddrwang/dsh-ddj-go) | 叮咚鸡 Go：DSH Go 移动端研究工作台插件（仪表盘 + 工作区文件下载/WPS） | JavaScript | 0 | MIT | 2026-11-24 |
 | [Pegasus02/dsh-siri](https://github.com/Pegasus02/dsh-siri) | Talk to DeepSeek Harness with Siri and iPhone Shortcuts. 用 Siri 和 iPhone 快捷指令对话 DeepSeek Harness。 | JavaScript | 0 | MIT | 2026-11-05 |
+| [pengivy-yan/dsh-mail](https://github.com/pengivy-yan/dsh-mail) | DSH 邮件插件：多账户 IMAP 收件、Gmail API、OAuth 网页登录、纯文本发信与安全阅读 | JavaScript | 0 | MIT | 2026-12-12 |
 | [pgg-www/dsh-feishu-agent](https://github.com/pgg-www/dsh-feishu-agent) | 飞书智能体助手：把 DeepSeek Harness 接入飞书私聊与群聊（原消息回复、人工审核、延迟交付、细粒度授权、可视化面板） | Python | 0 | MIT | 2026-12-11 |
 | [phfb/dsh-qq-bot](https://github.com/phfb/dsh-qq-bot) | 把 QQ 私聊接进 DeepSeek Harness：私聊陪伴向的 DSH 插件（dsh-qq-bot + dsh-alive） | JavaScript | 0 | MIT | 2026-11-07 |
 | [PhoenixQian/dsh-codex-bridge](https://github.com/PhoenixQian/dsh-codex-bridge) | 同舟 Tongzhou — local Codex × DeepSeek Harness collaboration with shared, readable discussions. | JavaScript | 0 | MIT | 2026-11-09 |
@@ -1724,6 +1733,7 @@ DSH 插件全量目录的「集成与分享」分册 / The "Integrations & Shari
 | [seiriosPlus/miaoda_for_deepseek_harness](https://github.com/seiriosPlus/miaoda_for_deepseek_harness) | miaoda_for_deepseek harness | Python | 0 | — | 2026-08-29 |
 | [SenuMirai/dsh-whale-qq](https://github.com/SenuMirai/dsh-whale-qq) | DSH 的 QQ 群聊插件：人设、记忆、主动搭话、语音、唱歌、表情包、日记 | JavaScript | 0 | MIT | 2026-11-09 |
 | [sftc-mcp/sftc-open-cli](https://github.com/sftc-mcp/sftc-open-cli) | 顺丰同城开放平台CLI工具 | JavaScript | 0 | — | 2026-11-11 |
+| [shallinta/dsh-session-gateway](https://github.com/shallinta/dsh-session-gateway) | 让外部 Agent 与 DSH 里已有的会话沟通 / Let external agents communicate with existing DSH sessions. | JavaScript | 0 | MIT | 2026-12-12 |
 | [shengmk/dsh-webwhale-bili](https://github.com/shengmk/dsh-webwhale-bili) | B站账号自运营工作台（DSH 嵌入页） | JavaScript | 0 | MIT | 2026-11-13 |
 | [shenhua725/dsh-qq-console-v2](https://github.com/shenhua725/dsh-qq-console-v2) | Turn mobile QQ into a remote control for DeepSeek Harness (DSH plugin) | JavaScript | 0 | MIT | 2026-11-14 |
 | [shifan3/dsh-feishu-bridge](https://github.com/shifan3/dsh-feishu-bridge) | Feishu/Lark bridge plugin for the DeepSeek Harness (DSH): long-connection → agent → reply | JavaScript | 0 | MIT | 2026-08-17 |
@@ -1762,6 +1772,8 @@ DSH 插件全量目录的「集成与分享」分册 / The "Integrations & Shari
 | [soffits/dsh-matrix-bot](https://github.com/soffits/dsh-matrix-bot) | Matrix bot for DeepSeek Harness: end-to-end encrypted, a private Space per person, one room per session. | JavaScript | 0 | MIT | 2026-11-22 |
 | [soffits/dsh-sealed-files](https://github.com/soffits/dsh-sealed-files) | End-to-end encrypted files and notes for DeepSeek Harness: encrypted in the browser, streamed with seeking, shared with your assistant. | JavaScript | 0 | MIT | 2026-11-22 |
 | [Solaris136/dsh-remote-go](https://github.com/Solaris136/dsh-remote-go) | 在本地 DSH 的整窗里通过 SSH 使用远端 DSH：侧边栏主机条切换、整窗接管、连接日志、重启/关闭远端、远端文件下载、只读主机列表；插件自带 Node + npx，数据留在远端 ~/.dsh。 \| DSH plugin: use a remote DSH over SSH in the local DSH window: host switcher, connect log, remote restart/stop, file downloads, read-only host list; plugin-managed Node + npx, data stays in the remote ~/.dsh. | TypeScript | 0 | MIT | 2026-11-19 |
+| [sollor525/dsh-session-memo](https://github.com/sollor525/dsh-session-memo) | DSH 插件：跨工作区会话备忘，按工作日通过飞书提醒 | JavaScript | 0 | MIT | 2026-12-12 |
+| [SongXihao-Alan/mesh-shared-agent](https://github.com/SongXihao-Alan/mesh-shared-agent) | 多地共享个人 Agent · Use one personal AI agent across paired computers, with shared memory, preferences and remote tasks. DeepSeek Harness plugin and desktop app. | JavaScript | 0 | Apache-2.0 | 2026-12-13 |
 | [songyang2026-yf/dshm-frpmini](https://github.com/songyang2026-yf/dshm-frpmini) | 纯 JS 的 frp 客户端插件：在 HarmonyOS 上为 DSH 控制台提供公网隧道（无需原生二进制） | JavaScript | 0 | MIT | 2026-12-08 |
 | [SongZijianlove/dsh-phone-drop](https://github.com/SongZijianlove/dsh-phone-drop) | 局域网手机直传：电脑屏幕出二维码，手机扫码拍照/扫描直接落进电脑文件夹，不经过任何隧道。DSH 插件。 | JavaScript | 0 | MIT | 2026-10-29 |
 | [sorchk/dsh-event-notice](https://github.com/sorchk/dsh-event-notice) | DSH 事件通知插件。当任务完成、任务中断、需要审批、需要回答问题时，把通知发到你配置的 Ntfy 、Gotify、或通用 Webhook 。 | JavaScript | 0 | MIT | 2026-11-12 |
@@ -1772,6 +1784,7 @@ DSH 插件全量目录的「集成与分享」分册 / The "Integrations & Shari
 | [sreetiears/dsh-feiyu-connector](https://github.com/sreetiears/dsh-feiyu-connector) | 小肥鱼 · B站连接器：DeepSeek Harness 插件（只读 B站工具 + 大肥鱼角色卡 + 定时主动开口） | JavaScript | 0 | — | 2026-11-05 |
 | [ssy-in/dsh-my-phone](https://github.com/ssy-in/dsh-my-phone) | 手机远程连DSH，手机扫码直连家里的 DeepSeek Harness。专门优化移动端 UI 界面与对话体验。零安装网页客户端、局域网 / 隧道双入口、自带多重消息提示与通知弹窗、桌面悬浮球，设备连接管理。 | JavaScript | 0 | MIT | 2026-12-03 |
 | [star620/dsh-codex-bridge](https://github.com/star620/dsh-codex-bridge) | 一个让 DeepSeek Harness 和 Codex CLI 直接互发消息的本地总线插件。两端都通过 MCP 工具收发，不再是"手写交接文档"，而是一个带序号、游标、已读状态的收件箱。 | JavaScript | 0 | GPL-3.0 | 2026-11-18 |
+| [starfans0125/Open-Agent-API](https://github.com/starfans0125/Open-Agent-API) | Turn agents into an API. Call an agent, not a model, with the official OpenAI, Claude or Gemini SDK. 把智能体变成 API。 | TypeScript | 0 | Apache-2.0 | 2026-12-12 |
 | [Stella-Mira/mira_bilibili](https://github.com/Stella-Mira/mira_bilibili) | DSH 哔哩哔哩插件：登录态/wbi 签名/私信/动态/评论/搜索/视频/直播弹幕 WS + 四桶预算与 412 全局暂停，34 个 bili_* 工具 | JavaScript | 0 | MIT | 2026-11-11 |
 | [Stella-Mira/mira_miloco](https://github.com/Stella-Mira/mira_miloco) | DSH 米家插件：接 Miloco 后端，设备/场景/摄像头/感知事件/身份库/规则/任务 + 25 个 miloco_* 工具 | JavaScript | 0 | MIT | 2026-11-11 |
 | [stellarie/dsh-session-bridge](https://github.com/stellarie/dsh-session-bridge) | MCP bridge for driving DeepSeek Harness sessions from Claude Code and other MCP clients | TypeScript | 0 | MIT | 2026-10-24 |
@@ -1849,6 +1862,7 @@ DSH 插件全量目录的「集成与分享」分册 / The "Integrations & Shari
 | [viethoang35/dsh-chat-bridge](https://github.com/viethoang35/dsh-chat-bridge) | Chat bridge that connects Telegram (WhatsApp, Zalo, Viber, ... ) to DeepSeek Harness via its headless CLI | JavaScript | 0 | MIT | 2026-09-12 |
 | [vinokok/dsh-external-access-guide](https://github.com/vinokok/dsh-external-access-guide) | 远程 VPS 上部署 DSH 并通过 HTTPS 安全开放外网访问 \| Deploy DSH on a remote VPS and expose it securely over HTTPS | — | 0 | — | 2026-08-24 |
 | [vINyLogY/dsh-bluebubbles](https://github.com/vINyLogY/dsh-bluebubbles) | Who needs openclaw? | JavaScript | 0 | MIT | 2026-09-27 |
+| [vntoshkv/dsh-telegram-bridge](https://github.com/vntoshkv/dsh-telegram-bridge) | Telegram bridge plugin for DeepSeek Harness | JavaScript | 0 | MIT | 2026-12-12 |
 | [w32394045-dotcom/dsh-github](https://github.com/w32394045-dotcom/dsh-github) | DeepSeek Harness 的 GitHub 接入插件：设置里登录账号，agent 用它真实干活（12 个工具 + 云计算与成本护栏）。token 不经过模型上下文。 | JavaScript | 0 | MIT | 2026-10-06 |
 | [WanchengWildMan/dsh-hcom](https://github.com/WanchengWildMan/dsh-hcom) | Local hcom messaging tools for DeepSeek Harness (DSH) | JavaScript | 0 | MIT | 2026-11-17 |
 | [Wang-BinNian/dsh-mail-channel](https://github.com/Wang-BinNian/dsh-mail-channel) | 给 DeepSeek Harness 的邮件通道：一句话完成配置，自动绑定焦点会话，到信唤醒、读即认领、发必回查。 | JavaScript | 0 | MIT | 2026-11-07 |
@@ -1862,6 +1876,8 @@ DSH 插件全量目录的「集成与分享」分册 / The "Integrations & Shari
 | [waynehamadi/dsh-datacircle](https://github.com/waynehamadi/dsh-datacircle) | DeepSeek Harness plugin: four tools on Datacircle's open API to find the best GTM APIs. No key. | TypeScript | 0 | MIT | 2026-11-29 |
 | [WEATER604/dsh-listen-together](https://github.com/WEATER604/dsh-listen-together) | ??????????:??? cookie ??,????????,??????????,????? DSH ??,??????????? | JavaScript | 0 | MIT | 2026-10-31 |
 | [Weaxs/dsh-knot](https://github.com/Weaxs/dsh-knot) | Connect DeepSeek Harness (dsh) directly with any ACP v1 agent, Hermes, OpenClaw, and remote dsh over SSH, Tailscale, or local transports — with a built-in Web UI and read-only MCP sharing. No cloud relay. | TypeScript | 0 | MIT | 2026-11-25 |
+| [weichuangxin420/dsh-codex-bridge](https://github.com/weichuangxin420/dsh-codex-bridge) | DeepSeek Harness Desktop plugin (VPS Codex) for remote SSH Codex sessions with local workspace tools and ORAC integration. | JavaScript | 0 | MIT | 2026-12-12 |
+| [weichuangxin420/dsh-orac](https://github.com/weichuangxin420/dsh-orac) | Run MiniMax Code, VPS Codex, Antigravity CLI, Claude Code CLI, Codex CLI &amp; custom ACP agents inside native DeepSeek Harness sessions. | JavaScript | 0 | MIT | 2026-12-12 |
 | [weizhida/dsh-voice-danmaku](https://github.com/weizhida/dsh-voice-danmaku) | 这是dsh的插件，语音发送弹幕。在玩游戏时通过语音输入在b站发弹幕，不切出游戏可以正常操作 | JavaScript | 0 | MIT | 2026-10-09 |
 | [WekyJay/Dsh-Microsoft-ToDo](https://github.com/WekyJay/Dsh-Microsoft-ToDo) | Microsoft To Do panel for DeepSeek Harness: lists, tasks, local groups, and My Day | JavaScript | 0 | MIT | 2026-11-11 |
 | [welay21312312321/dsh-design-feishu-docs](https://github.com/welay21312312321/dsh-design-feishu-docs) | Feishu/Lark document design &amp; layout skill for DeepSeek Harness (dsh) — management-readable, brand-consistent, evidence-traceable formatting for long-form docs. 飞书文档设计排版技能（DeepSeek Harness 技能插件）：管理层可扫描、品牌一致、证据可追溯的长文排版。 | Python | 0 | MIT | 2026-09-12 |
@@ -2037,6 +2053,7 @@ DSH 插件全量目录的「集成与分享」分册 / The "Integrations & Shari
 | [zxz-feng/dsh-telegram-bridge](https://github.com/zxz-feng/dsh-telegram-bridge) | DSH 插件：接管一个真实 Telegram 账号（用户态 MTProto）—— 分层人设、贴纸、防抖、轮询兜底、零 token 自检自愈 | JavaScript | 0 | MIT | 2026-11-04 |
 | [zyfgood/dsh-email-notify](https://github.com/zyfgood/dsh-email-notify) | DeepSeek Harness plugin: SMTP email send/receive (email_send + email_check) for agents - task reports, cron notifications, inbox summaries. Credentials via env refs. npm: @zyfgood/dsh-email-notify | TypeScript | 0 | MIT | 2026-11-05 |
 | [zyfgood/dsh-mobile](https://github.com/zyfgood/dsh-mobile) | DSH 手机端 Web UI 插件：同一局域网内用手机浏览全部会话、实时查看回复并继续对话，桌面端提供带二维码的入口 | JavaScript | 0 | MIT | 2026-10-22 |
+| [zyggood/dsh-acp-idea](https://github.com/zyggood/dsh-acp-idea) | Native JetBrains IntelliJ IDEA Agent Client Protocol (ACP) bridge plugin for DeepSeek Harness (dsh) | JavaScript | 0 | — | 2026-12-13 |
 | [ZylasZylasin/dsh-plugin-mailwatch](https://github.com/ZylasZylasin/dsh-plugin-mailwatch) | DSH 插件：监听 163 邮箱（支持多账号），新邮件到达提醒指定会话。｜ DSH plugin that watches a 163 mailbox (multi-account) and notifies a chosen session on new mail. | JavaScript | 0 | MIT | 2026-12-11 |
 | [ZylasZylasin/dsh-plugin-xianyu-watch](https://github.com/ZylasZylasin/dsh-plugin-xianyu-watch) | DSH 插件：盯闲鱼买家消息，出现新消息就推送到指定会话并唤醒 AI。协议直连，不依赖浏览器。｜ DSH plugin that watches Xianyu buyer messages and wakes an AI session. Direct protocol, no browser. | JavaScript | 0 | MIT | 2026-12-11 |
 | [zyw294/cloud189-mcp](https://github.com/zyw294/cloud189-mcp) | Tianyi Cloud (cloud.189.cn) MCP server + DSH plugin: list, search, download links, upload, mkdir, delete, recycle bin, quota. Zero runtime deps. | JavaScript | 0 | MIT | 2026-11-26 |

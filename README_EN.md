@@ -46,48 +46,48 @@ No extra plugin required — add the curated index directly to DSH's built-in Di
 ## 🗺️ Ecosystem at a glance
 
 <!-- dsh:panorama:start -->
-As of 2026-12-13 the catalog lists **34,662** verified repositories. Here is the shape of it:
+As of 2026-12-13 the catalog lists **34,890** verified repositories. Here is the shape of it:
 
 ```mermaid
 mindmap
-  root((DSH ecosystem 34662))
-    UI and experience · 8565
+  root((DSH ecosystem 34890))
+    UI and experience · 8633
       Usage and billing panels
       Sidebar workbenches
       Skins and desktop pets
       Notifications and input
-    Agents automation workflows · 5752
+    Agents automation workflows · 5802
       Session and context management
       Scheduled loops and event wakeups
       Approval budget and checkpoints
-    Developer tools · 5525
+    Developer tools · 5548
       Git and diff
       Model gateways and keys
       Debugging and diagnostics
-    Utilities and more · 3878
+    Utilities and more · 3896
       Files and encodings
       Format conversion
-    Knowledge and research · 2401
+    Knowledge and research · 2418
       Knowledge bases and cross-session memory
       Deep research
       Academia and math
-    Design media and vision · 2370
+    Design media and vision · 2386
       Image understanding and OCR
       Design canvas and UI restoration
       Speech synthesis and recognition
-    Integrations and sharing · 2033
+    Integrations and sharing · 2050
       Chat import and sharing
       Remote access
       IM and external integrations
-    Ecosystem and resources · 1868
+    Ecosystem and resources · 1875
       Plugin markets and registries
       Skill libraries and plugin managers
       Templates and scaffolds
-    Web and browser · 1152
+    Web and browser · 1160
       Browser bridge and page control
       Web search with citations
       Archiving and web forensics
-    Multi-agent orchestration · 1118
+    Multi-agent orchestration · 1122
       Subagents and orchestration boards
       Fleets and agent teams
       Role division and acceptance checks
@@ -343,9 +343,9 @@ Community popularity by stars, from the 2026-12-13 snapshot. Repositories riding
 | 45 | [WNLUO/dsh-mobile-plugin](https://github.com/WNLUO/dsh-mobile-plugin) | iOS/Android client that remotes your DSH over a relay tunnel or LAN pai… | 913 | MIT |
 | 46 | [zenstory-ai/oh-story-dsh](https://github.com/zenstory-ai/oh-story-dsh) | Novel-writing and short-drama production plugin powered by Oh Story and… | 892 | MIT |
 | 47 | [SAOS-3624/dsh-see-now](https://github.com/SAOS-3624/dsh-see-now) | See Now real-time vision plugin: lets the AI actually see your screen,… | 859 | Apache-2.0 |
-| 48 | [Nwflower/dsh-claude-style](https://github.com/Nwflower/dsh-claude-style) | Theme plugin that recreates the Claude Code Desktop look and interactio… | 835 | NOASSERTION |
-| 49 | [Han-1413141/dsh-cost-meter](https://github.com/Han-1413141/dsh-cost-meter) | Session cost meter: per-session and daily costs, budgets, provider bala… | 822 | MIT |
-| 50 | [dream-num/dsh-univer-office](https://github.com/dream-num/dsh-univer-office) | Real Office for DSH: the Univer runtime brings spreadsheets, docs, slid… | 800 | Apache-2.0 |
+| 48 | [aureth-labs/dsh-aurabot](https://github.com/aureth-labs/dsh-aurabot) | Aurabot (Big Fat Fish): moves the AI in DSH into QQ as a persona with m… | 853 | MIT |
+| 49 | [Nwflower/dsh-claude-style](https://github.com/Nwflower/dsh-claude-style) | Theme plugin that recreates the Claude Code Desktop look and interactio… | 835 | NOASSERTION |
+| 50 | [Han-1413141/dsh-cost-meter](https://github.com/Han-1413141/dsh-cost-meter) | Session cost meter: per-session and daily costs, budgets, provider bala… | 822 | MIT |
 <!-- dsh:leaderboard:end -->
 
 [See the full Star Top 200 →](./TOP200.md)
@@ -355,14 +355,14 @@ Community popularity by stars, from the 2026-12-13 snapshot. Repositories riding
 Screened recent projects, updated from time to time:
 
 | Project | Description | Created |
-| [YaoQC-Ai/dsh-temporal-memory](https://github.com/YaoQC-Ai/dsh-temporal-memory) | Five-layer local memory with event time and expiry; injects by time or concept and keeps corrections in history. | 2026-10-27 |
-| [1shero/dsh-pinocchio](https://github.com/1shero/dsh-pinocchio) | A Windows file desktop inside DSH, with multi-window preview, workspace overview, and optional AI extras. | 2026-12-09 |
-| [Swingland-coder/dsh-video-workbench](https://github.com/Swingland-coder/dsh-video-workbench) | Sidebar video projects: explain, edit, review, and demo modes run validate, TTS, frames, and export, and register bundled skills. | 2026-12-11 |
-| [Almost-Noob/dsh-wordx](https://github.com/Almost-Noob/dsh-wordx) | Creates, reads, and edits Word documents to spec, then checks text and geometry against Word-exported PDFs. | 2026-12-11 |
-| [dingchenhui0618-arch/dsh-layout-studio](https://github.com/dingchenhui0618-arch/dsh-layout-studio) | Sidebar vector layout desk with millimetre artboards and real type; exports PNG/SVG/PDF/AI that human and agent share. | 2026-12-11 |
-| [pgg-www/dsh-feishu-agent](https://github.com/pgg-www/dsh-feishu-agent) | Connects DSH to Feishu DMs and groups with quote-reply, human review, delayed delivery, and fine-grained grants. | 2026-12-11 |
-| [Qthinoyy/dsh-browser-control-edge](https://github.com/Qthinoyy/dsh-browser-control-edge) | Reads, clicks, fills, screenshots, and captures on your signed-in everyday Edge, without stealing the foreground window. | 2026-12-12 |
-| [L-Y-Zhing-01/dsh-writing-desk](https://github.com/L-Y-Zhing-01/dsh-writing-desk) | Local novel desk: collections of chapters, characters, and foreshadowing, with continue, polish, and review. | 2026-12-12 |
+| [16bh/dsh-pdf-study](https://github.com/16bh/dsh-pdf-study) | Sidebar PDF reader: import local files, resume, highlight, and ask about the selection or the current page. | 2026-12-11 |
+| [793788ppp-create/ai-group-chat-skill](https://github.com/793788ppp-create/ai-group-chat-skill) | Multiple models take turns on one topic, rebut each other, with API health checks, usage stats, and a budget fuse. | 2026-12-12 |
+| [pengivy-yan/dsh-mail](https://github.com/pengivy-yan/dsh-mail) | Sidebar mail workspace: multi-account IMAP, Gmail/Outlook web login, plaintext send, and sandboxed reading. | 2026-12-12 |
+| [vntoshkv/dsh-telegram-bridge](https://github.com/vntoshkv/dsh-telegram-bridge) | A Telegram bot long-polls inside the Harness process: chats share the session, approvals and questions return via buttons. | 2026-12-09 |
+| [8mbdpw7d9m-maker/beadvoxel-workbench](https://github.com/8mbdpw7d9m-maker/beadvoxel-workbench) | Turns character art into assemblable 3D fuse-bead plans: voxelize, interlocking parts, build order, and A3 sheets. | 2026-12-12 |
+| [9527ttt/dsh-selfwake](https://github.com/9527ttt/dsh-selfwake) | Alarms for a session: wake it with a suggestion, let it schedule the next hop, gated by hours and count. | 2026-12-13 |
+| [anthony1x6000/dsh-telemetry-shield](https://github.com/anthony1x6000/dsh-telemetry-shield) | Intercepts OTLP export and masks session-log environment fields; after a host upgrade, prompts a telemetry re-check. | 2026-12-12 |
+| [timbrerere/dsh-headless-browser](https://github.com/timbrerere/dsh-headless-browser) | A private headless Chromium for the agent: navigate, click, type, screenshot, evaluate; tabs belong to the session. | 2026-12-12 |
 
 ## 📣 Author showcase
 
@@ -393,7 +393,7 @@ Self-submitted recommendations from plugin authors, following the [contributing 
 - **Market data (npm feed):** [awesome-dsh-plugin-feed](https://www.npmjs.com/package/awesome-dsh-plugin-feed) publishes `market-catalog-v4.json` (schema 4 compact catalog with install status and mappings, the subscription, and editorial picks) and `packages.json` (the install-mapping source). It is projected by `scripts/safe-market-catalog.mjs`, packaged by `publish-npm-feed.mjs`, and mirrored through npmmirror. Schema 3 has been retired. See the [consumer specification](https://github.com/bruc3van/dsh-market-pro/blob/master/docs/market-json-spec.md).
 - **Chinese by default, bilingual:** native readability for the main audience, with a dedicated English entry point.
 
-As of 2026-12-13, the catalog lists **34,662** repositories across **42** primary languages; **31,897** declare a license and **34,255** are neither archived nor disabled (the catalog updates after each review merge — see [CATALOG.md](./CATALOG.md) for current numbers).
+As of 2026-12-13, the catalog lists **34,890** repositories across **43** primary languages; **32,108** declare a license and **34,483** are neither archived nor disabled (the catalog updates after each review merge — see [CATALOG.md](./CATALOG.md) for current numbers).
 
 ## ⚠️ Usage & safety
 

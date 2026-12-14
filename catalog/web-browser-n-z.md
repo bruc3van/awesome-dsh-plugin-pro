@@ -4,9 +4,9 @@ DSH 插件全量目录的「网页与浏览器（N–Z）」分册 / The "Web & 
 
 [← 目录总览 / Catalog index](../CATALOG.md) · [中文首页](../README.md) · [English home](../README_EN.md) · [Star Top 200](../TOP200.md) · [JSON data](../data/repositories.json)
 
-- 本册收录 / Entries in this volume: **509**
+- 本册收录 / Entries in this volume: **512**
 - 快照日期 / Snapshot date: **2026-12-13 UTC**
-- 最近人工复核 / Last review merge: **2026-12-13**
+- 最近人工复核 / Last review merge: **2026-12-14**
 
 | Project | Description | Language | Stars | License | Updated |
 | --- | --- | --- | ---: | --- | --- |
@@ -302,6 +302,7 @@ DSH 插件全量目录的「网页与浏览器（N–Z）」分册 / The "Web & 
 | [RailgunHamster/dsh-web-search](https://github.com/RailgunHamster/dsh-web-search) | A DeepSeek Harness plugin for selecting and routing web search providers. | JavaScript | 0 | — | 2026-10-18 |
 | [rangrongg/SearchSieve](https://github.com/rangrongg/SearchSieve) | DeepSeek Harness 插件：逐页判断搜索结果的语义相关度，智能过滤无关噪音，量化信息覆盖度，让每一次AI检索都透明可信。 | TypeScript | 0 | MIT | 2026-12-03 |
 | [referiw/dsh-plugin-tieba](https://github.com/referiw/dsh-plugin-tieba) | 只读百度贴吧的 DeepSeek Harness 插件：全量翻页、动态抽样、楼中楼、按楼层取图 | JavaScript | 0 | MIT | 2026-11-07 |
+| [regrevia/dsh-regrevia](https://github.com/regrevia/dsh-regrevia) | Four DSH plugins that make an agent see and act: read any page or video, drive the Chrome you are signed in to, hot-reload without restarting, keep one tab. One install. | — | 0 | MIT | 2026-12-12 |
 | [rjn32s/dsh-whois-plugin](https://github.com/rjn32s/dsh-whois-plugin) | RDAP-backed whois tool plugin for DeepSeek Harness (dsh) — look up domain registration data as a model tool | JavaScript | 0 | MIT | 2026-08-22 |
 | [rm-Vstar/web-search-tinyfish](https://github.com/rm-Vstar/web-search-tinyfish) | A TinyFish web searching plugin for Deepseek Harness | TypeScript | 0 | MIT | 2026-08-28 |
 | [Robin-soulmate/dsh-browser-bridge](https://github.com/Robin-soulmate/dsh-browser-bridge) | DSH 浏览器操控：本机 WebSocket 桥 + Chromium 扩展，让智能体在你自己的浏览器里读页面、点按钮、填表单、截图。全程只走 127.0.0.1。 | JavaScript | 0 | MIT | 2026-11-28 |
@@ -381,6 +382,7 @@ DSH 插件全量目录的「网页与浏览器（N–Z）」分册 / The "Web & 
 | [TianYi666666/dsh-ego-browser](https://github.com/TianYi666666/dsh-ego-browser) | DeepSeek Harness plugin: drive the ego lite browser from your agent (run ego-browser scripts, open pages, read snapshots) in the profile you are already signed in to. | JavaScript | 0 | MIT | 2026-11-26 |
 | [TianzeLuo/dsh-web-search-keyless](https://github.com/TianzeLuo/dsh-web-search-keyless) | DSH 插件：给 ctx.web 换上一个不需要密钥、也不消耗模型回合的搜索 provider | JavaScript | 0 | MIT | 2026-10-01 |
 | [tietoumiao/dsh-scrapling](https://github.com/tietoumiao/dsh-scrapling) | DeepSeek Harness plugin exposing Scrapling as 4 model-facing scraping tools (fetch / extract / batch / site). MIT licensed, external contributions not accepted. | JavaScript | 0 | MIT | 2026-11-19 |
+| [timbrerere/dsh-headless-browser](https://github.com/timbrerere/dsh-headless-browser) | A private headless Chromium the DeepSeek Harness agent can drive: navigate, click, type, eval, screenshot, with a per-conversation default. | JavaScript | 0 | MIT | 2026-12-12 |
 | [TixAn9/DSHdesktop-restart-bottom](https://github.com/TixAn9/DSHdesktop-restart-bottom) | 给桌面DSH写的重启插件 | JavaScript | 0 | — | 2026-09-30 |
 | [TokensAPI/tokens_DshWebSearch_code](https://github.com/TokensAPI/tokens_DshWebSearch_code) | Zero-config web search plugin for DeepSeek Harness with automatic provider fallback. | JavaScript | 0 | MIT | 2026-11-26 |
 | [treasure-liu/dsh-zhihu-reader](https://github.com/treasure-liu/dsh-zhihu-reader) | 知乎搜索 + 专栏全文读取 + 独立登录（DeepSeek Harness 插件） | JavaScript | 0 | MIT | 2026-11-05 |
@@ -421,6 +423,7 @@ DSH 插件全量目录的「网页与浏览器（N–Z）」分册 / The "Web & 
 | [weixshaw/dsh-rss](https://github.com/weixshaw/dsh-rss) | DSH（DeepSeek Harness）RSS 阅读器插件：分组订阅、FreshRSS 账号同步、图片本地代理、BYOK AI 摘要/翻译/问答、播客与全文抓取 | JavaScript | 0 | MIT | 2026-10-06 |
 | [wgl2zj/dsh-websearch-zai-codingplan](https://github.com/wgl2zj/dsh-websearch-zai-codingplan) | 将智谱 GLM Coding Plan 的联网搜索 MCP 接入 DSH，让原生 web_search 走智谱搜索，支持设置页手动配置 API Key \| DSH plugin: route web_search through Zhipu GLM Coding Plan web-search MCP, with a manual API key | JavaScript | 0 | MIT | 2026-11-11 |
 | [Where227-arch/dsh-booth-search](https://github.com/Where227-arch/dsh-booth-search) | DSH plugin: search BOOTH for VRChat avatar assets, with a dedicated BOOTH page beside the conversation | JavaScript | 0 | MIT | 2026-10-26 |
+| [while-xiaohan/dsh-douyin-autopilot](https://github.com/while-xiaohan/dsh-douyin-autopilot) | Douyin autopilot for DeepSeek Harness: auto-scrolls the recommendation feed, picks a video, comments and occasionally mentions you. | Python | 0 | — | 2026-12-12 |
 | [williamjinq/dsh-global-launcher](https://github.com/williamjinq/dsh-global-launcher) | A global hotkey that opens a small prompt bar from anywhere on your Mac and starts a DeepSeek Harness session with what you type. | Swift | 0 | MIT | 2026-11-10 |
 | [windf1y/little-window](https://github.com/windf1y/little-window) | 简单的 DeepSeek Harness 浏览器插件，通过 CDP 连接本地 Chrome，支持页面操作、截图、Cookie 管理和网络请求查看 | JavaScript | 0 | — | 2026-12-08 |
 | [wjh-ux/dsh-mcp-tavily](https://github.com/wjh-ux/dsh-mcp-tavily) | Tavily web search for DeepSeek Harness (dsh): wires the Tavily remote MCP server into the harness as a plugin bundle | JavaScript | 0 | MIT | 2026-10-12 |

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-13",
+  "updated_at": "2026-12-14",
   "entries": {
     "daha1216/dsh-adult-tension": {
       "reason": "Agent Skill（原生 SKILL）：`skill/adult-tension/` 含 SKILL.md + references + 运行时，安装方式是把该目录复制进 ~/.dsh/skills/，没有 cordis 插件或 dsh bundle 清单",
@@ -709,6 +709,50 @@
     "2073493463-crypto/dsh-splash-animation-setup": {
       "reason": "第三方开屏插件 dsh-splash-animation 的安装指南与 PowerShell 脚本，明确不含插件代码；属文档/安装器，不是 DSH 插件。",
       "date": "2026-12-13"
+    },
+    "ad-vertly/adextract-mcp-server": {
+      "reason": "hosted MCP server; DSH setup is --patch of @deepseek-ai/dsh-mcp-client, no plugin add target",
+      "date": "2026-12-14"
+    },
+    "aksuredapple/dsh-paseo-provider": {
+      "reason": "Paseo provider (paseo plugin install), not a DSH plugin add target",
+      "date": "2026-12-14"
+    },
+    "aliez656/pre-optimization-audit": {
+      "reason": "agent skill (SKILL.md); clone into ~/.agents/skills, no plugin add target",
+      "date": "2026-12-14"
+    },
+    "altermoe/fluent2-design-skills": {
+      "reason": "skill pack (install.sh/--dsh into .dsh/skills); no plugin add target",
+      "date": "2026-12-14"
+    },
+    "amazing-fish/dsh-plugins": {
+      "reason": "historical plugin/patch ledger; remaining plugins retired, no current add target",
+      "date": "2026-12-14"
+    },
+    "aorucshiea/dsh-omnipotent-preset": {
+      "reason": "agent preset copied into ~/.dsh/.agent-presets, not a plugin add target",
+      "date": "2026-12-14"
+    },
+    "api4ward/claudeworkspacedsh": {
+      "reason": "Claude Code workspace/scaffold for developing DSH plugins, not an installable plugin",
+      "date": "2026-12-14"
+    },
+    "artemiroshnichenko/dsh-plugins": {
+      "reason": "repo gone (GitHub 404)",
+      "date": "2026-12-14"
+    },
+    "asukahimi/dsh-computer-use": {
+      "reason": "Windows MCP server drop-in; copy files into mcp/, no dsh plugin add target",
+      "date": "2026-12-14"
+    },
+    "axetroy/dsh-plugin-skills": {
+      "reason": "agent skill guide (npx skills add / clone into skills dir), no plugin add target",
+      "date": "2026-12-14"
+    },
+    "ayst-z/dsh-history-migration": {
+      "reason": "skill plus Node scripts for importing chat history; no dsh plugin add target",
+      "date": "2026-12-14"
     }
   }
 }

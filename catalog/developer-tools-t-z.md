@@ -4,9 +4,9 @@ DSH 插件全量目录的「开发者工具（T–Z）」分册 / The "Developer
 
 [← 目录总览 / Catalog index](../CATALOG.md) · [中文首页](../README.md) · [English home](../README_EN.md) · [Star Top 200](../TOP200.md) · [JSON data](../data/repositories.json)
 
-- 本册收录 / Entries in this volume: **1352**
+- 本册收录 / Entries in this volume: **1356**
 - 快照日期 / Snapshot date: **2026-12-13 UTC**
-- 最近人工复核 / Last review merge: **2026-12-13**
+- 最近人工复核 / Last review merge: **2026-12-14**
 
 | Project | Description | Language | Stars | License | Updated |
 | --- | --- | --- | ---: | --- | --- |
@@ -333,6 +333,7 @@ DSH 插件全量目录的「开发者工具（T–Z）」分册 / The "Developer
 | [TheSeeker1993/dsh-chatgpt-multi-account](https://github.com/TheSeeker1993/dsh-chatgpt-multi-account) | Independent development copy of the ChatGPT Multi-account plugin for DeepSeek Harness (upstream: GitFlic). | JavaScript | 1 | MIT | 2026-12-09 |
 | [TheStreamCode/dsh-muse-code](https://github.com/TheStreamCode/dsh-muse-code) | Muse Code subscription provider and device-code login for DeepSeek Harness | JavaScript | 1 | MIT | 2026-11-15 |
 | [Thomas-zz/dsh-worktree-desk](https://github.com/Thomas-zz/dsh-worktree-desk) | DSH（DeepSeek Harness）插件「工作树」：总览本机所有仓库的 Git 工作树、就地看差异和本地分支，并关联 Codex / ZCode / DSH 会话 | JavaScript | 1 | MIT | 2026-11-27 |
+| [ThreeBody6666/dsh-codex-app-provider](https://github.com/ThreeBody6666/dsh-codex-app-provider) | Persistent Codex App Server LLM provider for DeepSeek Harness: one long-lived codex app-server, one Codex thread per DSH session, transcript kept in Codex own rollout files. | JavaScript | 1 | MIT | 2026-12-12 |
 | [tianjiqx/dsh-agentobs](https://github.com/tianjiqx/dsh-agentobs) | dsh 可观测解决方案 | HTML | 1 | — | 2026-10-28 |
 | [tianjiqx/dsh-runtime-observability](https://github.com/tianjiqx/dsh-runtime-observability) | DeepSeek Harness 运行时可观测性插件。基于 OpenTelemetry 采集事件循环、内存、CPU、工作负载与子代理生命周期指标；支持断路器、ELU 降级联动及可选 Pyroscope 连续 Profiling。 Runtime metrics, continuous profiling &amp; telemetry resilience plugin for DSH. Collects event loop, memory, CPU, workload &amp; subagent lifecycle metrics; circuit breaker, ELU gating, optional Pyroscope profiling. | TypeScript | 1 | — | 2026-09-05 |
 | [TianYa-DAO/dsh-opencode-go-pool](https://github.com/TianYa-DAO/dsh-opencode-go-pool) | DeepSeek Harness plugin: pool several OpenCode Go subscriptions behind one provider route, serve each request with the healthiest key, and fail over when a quota window is spent. | JavaScript | 1 | MIT | 2026-10-22 |
@@ -538,6 +539,7 @@ DSH 插件全量目录的「开发者工具（T–Z）」分册 / The "Developer
 | [zhuzichen362/dsh-call-shrink](https://github.com/zhuzichen362/dsh-call-shrink) | dsh | JavaScript | 1 | MIT | 2026-08-30 |
 | [zimodzh/dsh-plugin-effort-declare](https://github.com/zimodzh/dsh-plugin-effort-declare) | 为手工 OpenAI 兼容模型补上推理档位声明的 DSH 插件 / DSH plugin to declare reasoning efforts on hand-added OpenAI-compatible models. | TypeScript | 1 | MIT | 2026-09-18 |
 | [ZiOstudio/dsh-budget-handoff](https://github.com/ZiOstudio/dsh-budget-handoff) | Session budget brake for DeepSeek Harness — meters every call against the official price table, halts the run when the budget runs out, and leaves a resumable handoff snapshot. · DSH 会话预算刹车 | TypeScript | 1 | MIT | 2026-10-22 |
+| [ziyingzhishang/dsh-workspaces](https://github.com/ziyingzhishang/dsh-workspaces) | One session, many writable roots — a multi-root workspace plugin for DeepSeek Harness. | JavaScript | 1 | MIT | 2026-12-13 |
 | [zjuatri/dsh-terminal-plugin](https://github.com/zjuatri/dsh-terminal-plugin) | VS Code–style PTY terminal panel for the DeepSeek Harness Web UI, with tabs, reconnectable sessions, and xterm.js. | JavaScript | 1 | MIT | 2026-09-12 |
 | [zlun-yan/dsh-python-manager](https://github.com/zlun-yan/dsh-python-manager) | 为每个工作区和技能绑定一个 Miniconda 环境，并可在侧边栏页面创建或删除 conda 环境、安装或卸载 pip 包。 \| Binds one Miniconda environment to each workspace and skill, and creates or deletes conda environments or installs and removes pip packages from a sidebar page. | JavaScript | 1 | MIT | 2026-11-23 |
 | [zman406986/dsh-Qwen-400-developer-role-fix](https://github.com/zman406986/dsh-Qwen-400-developer-role-fix) | Fixes the 400 'developer' role error on Qwen models. | JavaScript | 1 | MIT | 2026-11-19 |
@@ -976,6 +978,7 @@ DSH 插件全量目录的「开发者工具（T–Z）」分册 / The "Developer
 | [wyxwyxwxy/dsh-quick-provider](https://github.com/wyxwyxwxy/dsh-quick-provider) | 为 DeepSeek Harness 一键接入第三方模型：内置 28 家主流提供商的接口地址与模型清单，只需填 API Key 并选择模型。Quick-connect third-party models to DeepSeek Harness. | JavaScript | 0 | MIT | 2026-11-25 |
 | [Wz2-z/dsh-codespaces-kit](https://github.com/Wz2-z/dsh-codespaces-kit) | DeepSeek Harness (dsh) on GitHub Codespaces: deployment guide + Codespaces quota panel plugin | JavaScript | 0 | MIT | 2026-10-08 |
 | [wzciczw/dsh-worktree-toggle](https://github.com/wzciczw/dsh-worktree-toggle) | One-click git worktree launcher for DeepSeek Harness: start a session in a fresh worktree, with automatic cleanup of idle worktrees. | JavaScript | 0 | MIT | 2026-11-02 |
+| [wzqfwanj/dsh-session-model](https://github.com/wzqfwanj/dsh-session-model) | DSH 插件：会话级模型切换 + 模型工具（Session model bar plugin for DeepSeek Harness） | JavaScript | 0 | MIT | 2026-12-12 |
 | [wzs39/dsh-workbuddy-hardened](https://github.com/wzs39/dsh-workbuddy-hardened) | dsh-connect-workbuddy 5.13.1 加固分叉：版本同步、身份串中和、封号不连锁、6004 单模型限流同账号换模型重试。四个补丁可逐行审计，47 项行为验证 | JavaScript | 0 | MIT | 2026-10-29 |
 | [wzvx/dsh-aliyun-ops](https://github.com/wzvx/dsh-aliyun-ops) | Natural-language Alibaba Cloud ops for DSH, manage your Aliyun resources with an agent. | JavaScript | 0 | MIT | 2026-12-09 |
 | [wzw4429-crypto/dsh-github-sync](https://github.com/wzw4429-crypto/dsh-github-sync) | GitHub repository sync plugin for DeepSeek Harness (dsh): bidirectional git sync with pre-push checks, Actions/CI monitoring, repo add/remove/rename, local file browsing. | JavaScript | 0 | MIT | 2026-10-14 |
@@ -1198,6 +1201,7 @@ DSH 插件全量目录的「开发者工具（T–Z）」分册 / The "Developer
 | [yu234567/dsh-llamacpp-studio](https://github.com/yu234567/dsh-llamacpp-studio) | 给dsh添加了一个llamacpp的启动ui界面，Graphical llama.cpp launcher and full parameter workbench plugin for DeepSeek Harness | JavaScript | 0 | MIT | 2026-10-21 |
 | [Yuanhang2024/dsh-localinfer](https://github.com/Yuanhang2024/dsh-localinfer) | Local model inference, engine setup, and multi-node deployment for DeepSeek Harness | JavaScript | 0 | MIT | 2026-12-12 |
 | [yuanstarstar/dsh-deepseek-recharge](https://github.com/yuanstarstar/dsh-deepseek-recharge) | DSH 插件：在设置面板/聊天里直接给 DeepSeek API 账户充值，复用 DSH 登录态，微信/支付宝扫码，自动查单到账。 | JavaScript | 0 | NOASSERTION | 2026-11-20 |
+| [YuanweiWu911/dsh-remote-model](https://github.com/YuanweiWu911/dsh-remote-model) | Remote vLLM (Anthropic-compatible) model provider with an in-UI server manager: SSH password tunnels or direct HTTP | JavaScript | 0 | MIT | 2026-12-12 |
 | [yuanzephyr920-oss/dsh-github-prior-art](https://github.com/yuanzephyr920-oss/dsh-github-prior-art) | Standing rule + skill for DeepSeek Harness: search GitHub for prior art before building from scratch. 造东西前先查 GitHub，三行写清候选 / 决定 / 理由。 | JavaScript | 0 | MIT | 2026-11-24 |
 | [Yuanzhou79/dsh-pspilot](https://github.com/Yuanzhou79/dsh-pspilot) | PowerShell console for DeepSeek Harness: live runs with a timeline and per-chunk arrivals, Agent activity, and a persistent PowerShell 5.1 PTY. | JavaScript | 0 | MIT | 2026-12-03 |
 | [yue0110-max/tia-openness-skill](https://github.com/yue0110-max/tia-openness-skill) | DSH skill: 通过西门子 TIA Portal Openness API 读写博途工程 (V15-V20, S7-1200/1500) | C# | 0 | — | 2026-11-23 |

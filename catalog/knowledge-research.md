@@ -4,9 +4,9 @@ DSH 插件全量目录的「知识与研究」分册 / The "Knowledge & Research
 
 [← 目录总览 / Catalog index](../CATALOG.md) · [中文首页](../README.md) · [English home](../README_EN.md) · [Star Top 200](../TOP200.md) · [JSON data](../data/repositories.json)
 
-- 本册收录 / Entries in this volume: **2401**
+- 本册收录 / Entries in this volume: **2418**
 - 快照日期 / Snapshot date: **2026-12-13 UTC**
-- 最近人工复核 / Last review merge: **2026-12-13**
+- 最近人工复核 / Last review merge: **2026-12-14**
 
 | Project | Description | Language | Stars | License | Updated |
 | --- | --- | --- | ---: | --- | --- |
@@ -848,6 +848,8 @@ DSH 插件全量目录的「知识与研究」分册 / The "Knowledge & Research
 | [georesearch-dsh/georesearch-dsh](https://github.com/georesearch-dsh/georesearch-dsh) | GeoResearch agent plugin for DeepSeek Harness | TypeScript | 1 | MIT | 2026-08-28 |
 | [GIGHT111/dsh-workspace-inspector](https://github.com/GIGHT111/dsh-workspace-inspector) | DeepSeek Harness (dsh) Web 右侧面板插件：Token 用量与占比、全部历史消息目录（可折叠/点击跳转）、上下文压力、工作区文件树（点击系统默认打开）。跨平台（macOS / Windows / Linux）。 | TypeScript | 1 | MIT | 2026-08-14 |
 | [gjhhjfgh/mirror-dsh-adapter](https://github.com/gjhhjfgh/mirror-dsh-adapter) | Mirror · AI 的记忆治理层 —— DSH 插件（本地记忆内核 + 治理面板）. Local-first memory governance for AI agents: capture → distill → govern → pack. | JavaScript | 1 | NOASSERTION | 2026-11-10 |
+| [gmzybzc/dsh-kb-lite](https://github.com/gmzybzc/dsh-kb-lite) | Local knowledge base for DSH: BM25 + hybrid retrieval with cited passages (Markdown/TXT/PDF, offline). Indexes the memory files written by dsh-memory-archiver. | Python | 1 | MIT | 2026-11-06 |
+| [gmzybzc/dsh-memory-archiver](https://github.com/gmzybzc/dsh-memory-archiver) | Approval-free memory archiving for DSH: backup before overwrite, one-call supersede, auto-pruned backups (30 days by default). Companion to dsh-kb-lite, which indexes these memory files for retrieval. | JavaScript | 1 | MIT | 2026-12-12 |
 | [gqallen931/paper-gogo-plugin](https://github.com/gqallen931/paper-gogo-plugin) | DeepSeek Harness plugin for the Paper-gogo evidence-first paper workflow: 18 Phases, G0-G6 gates and four-state evidence audit as native tools, with the workflow and 57 skills bundled in. | Python | 1 | — | 2026-10-13 |
 | [grloper/dsh-deep-research](https://github.com/grloper/dsh-deep-research) | Kestrel: normalized quotation admission, source anchoring and evidence-processing tools with verified offline workflows | JavaScript | 1 | MIT | 2026-10-09 |
 | [gtbwpkwjnb-alt/learn-skill](https://github.com/gtbwpkwjnb-alt/learn-skill) | 学习+链接 → 全自动采集·AI总结·亮点·术语·评分·图谱·深度OCR·入库 \| One link → AI analysis+highlights+glossary+rating+knowledge graph → KB import (v3.5) | Python | 1 | MIT | 2026-08-22 |
@@ -1048,6 +1050,7 @@ DSH 插件全量目录的「知识与研究」分册 / The "Knowledge & Research
 | [ShikangPang/jizuo-creator-memory](https://github.com/ShikangPang/jizuo-creator-memory) | DeepSeek Harness 创作记忆插件：小说记忆与知识图谱 | TypeScript | 1 | MIT | 2026-10-03 |
 | [shiyan688/dsh-attune](https://github.com/shiyan688/dsh-attune) | 让 DSH 根据当前情境生成小测试，在确认、纠正和删除中学习协作偏好。 | JavaScript | 1 | MIT | 2026-11-12 |
 | [Shiye-10Pages/dsh-memory-porter](https://github.com/Shiye-10Pages/dsh-memory-porter) | 📦 记忆搬家：把 Claude / ChatGPT 的历史记忆搬进 DeepSeek Harness —— 逐字证据由代码回原文核对，你逐条批准，全程本地 \| Move your Claude &amp; ChatGPT memory into DSH, with machine-verified verbatim evidence | TypeScript | 1 | MIT | 2026-09-18 |
+| [Shoren-Syi/dsh-plugin-xujie-memory](https://github.com/Shoren-Syi/dsh-plugin-xujie-memory) | DeepSeek Harness 长期记忆插件：自动记录对话中的事实、偏好与重要信息，并在后续对话中注入相关记忆。包含 Python 内核和 Windows x64 运行时。 | Python | 1 | MIT | 2026-12-13 |
 | [shuimo233/dsh-socratic-tutor](https://github.com/shuimo233/dsh-socratic-tutor) | 循思：DeepSeek Harness 数学草稿本与卡点辅导插件 | TypeScript | 1 | — | 2026-11-25 |
 | [ShuoSachiko/MathMN](https://github.com/ShuoSachiko/MathMN) | 一个用来进行数学建模比赛帮助的agent，基于MathModelAgent，欢迎大家进行改进。 | Python | 1 | NOASSERTION | 2026-08-28 |
 | [shushuiu/dsh-bookshelf](https://github.com/shushuiu/dsh-bookshelf) | A Douban 想读 bookshelf with covers and ratings, matched against a local ebook folder, with an in-panel EPUB/PDF/TXT reader and public-domain downloads. | JavaScript | 1 | — | 2026-12-11 |
@@ -1224,6 +1227,7 @@ DSH 插件全量目录的「知识与研究」分册 / The "Knowledge & Research
 | [13576751971/dsh-memory-band](https://github.com/13576751971/dsh-memory-band) | Local three-band memory plugin for DeepSeek Harness: 24h protection band, query recall, scene replay, zero embedding/model calls. | JavaScript | 0 | MIT | 2026-11-02 |
 | [137qufh/dsh-ctxpatch](https://github.com/137qufh/dsh-ctxpatch) | 上下文修补器（DeepSeek Harness 插件）：海马体式情景记忆、跨会话无损续接、线索联想复习、Prefix Cache 纪律与 CSCR-Bench 评测基准 | TypeScript | 0 | MIT | 2026-11-29 |
 | [147247586/dsh-companion-memory](https://github.com/147247586/dsh-companion-memory) | Local companion memory plugin for DSH | JavaScript | 0 | MIT | 2026-11-01 |
+| [16bh/dsh-pdf-study](https://github.com/16bh/dsh-pdf-study) | 在 DeepSeek Harness 阅读和管理本地 PDF，支持连续阅读、划线批注与就地问答。 | JavaScript | 0 | MIT | 2026-12-11 |
 | [1837458003-ctrl/dsh-memory-starmap](https://github.com/1837458003-ctrl/dsh-memory-starmap) | to better | JavaScript | 0 | MIT | 2026-11-05 |
 | [1997liuyh-boop/dsh-studio-knowledge](https://github.com/1997liuyh-boop/dsh-studio-knowledge) | 知识工作室，提供知识节点、内容整理和知识项目管理。 | CSS | 0 | MIT | 2026-11-11 |
 | [2132774831/dsh-nodal-memory](https://github.com/2132774831/dsh-nodal-memory) | DeepSeek Harness 纯本地长期记忆 v2：SQLite + 中文二元组检索 + 记忆关系图 + 可选语义检索。也能当独立软件双击运行。 | JavaScript | 0 | MIT | 2026-11-10 |
@@ -1234,6 +1238,7 @@ DSH 插件全量目录的「知识与研究」分册 / The "Knowledge & Research
 | [3588834014-del/bilibili-note-plugin](https://github.com/3588834014-del/bilibili-note-plugin) | bilibili-note 的 DSH 插件封装版（衍生自 3588834014-del/bilibili-note）：把 B站视频链接变成 Obsidian 结构化笔记，只拉字幕不下载视频。 | Python | 0 | MIT | 2026-10-18 |
 | [43456-awa/dsh-notepad](https://github.com/43456-awa/dsh-notepad) | 钉在 DeepSeek Harness Web GUI 的常驻记事本插件，可拖动、可固定。 | JavaScript | 0 | MIT | 2026-08-15 |
 | [58catmiao/dsh-sciwork](https://github.com/58catmiao/dsh-sciwork) | 【已停更 · 2026-12-02 归档】科研模式插件已停止维护，请勿安装；npm 包已弃用，插件市场索引已撤。唯一保留：origin-plot 技能（Origin 出图配方 + 期刊版式数据）。 | JavaScript | 0 | MIT | 2026-12-02 |
+| [58ossbar/dsh-edu-three-podium](https://github.com/58ossbar/dsh-edu-three-podium) | 三尺讲台：教师的 DSH 备课工作台。课程骨架（章-节 / 项目-任务）、教材正文、节点资料、课程文档、作业库、资料库、备份迁移，数据为本地纯 JSON。 | JavaScript | 0 | MIT | 2026-12-13 |
 | [863683348/dsh-plugin-education](https://github.com/863683348/dsh-plugin-education) | Education toolkit for DeepSeek Harness agents: lesson-plan skeletons by grade band, quiz scaffolding and answer-key validation, analytic rubrics, Anki/markdown flashcards, and readability levels | JavaScript | 0 | MIT | 2026-09-12 |
 | [8946ben/dsh-loomTree](https://github.com/8946ben/dsh-loomTree) | 把 DeepSeek Harness 会话整理成可编辑知识点树的插件：输入框细条 + 右侧栏节点图，支持拖拽、折叠、改名与自定义底纹。 | JavaScript | 0 | MIT | 2026-11-12 |
 | [990718xyh/dsh-seed](https://github.com/990718xyh/dsh-seed) | A persona that grows from experience: remembers what happened, becomes someone from it. | JavaScript | 0 | MIT | 2026-11-01 |
@@ -1312,6 +1317,7 @@ DSH 插件全量目录的「知识与研究」分册 / The "Knowledge & Research
 | [BowenYu123/dsh-lecture-forge](https://github.com/BowenYu123/dsh-lecture-forge) | 把论文、教材、网页与扫描件做成全覆盖、可追溯、带推导与配图的讲义，导出 PDF/HTML/ipynb/Markdown。DeepSeek Harness 插件。 | JavaScript | 0 | MIT | 2026-11-24 |
 | [BPTumbleweed/dsh-agent-memory](https://github.com/BPTumbleweed/dsh-agent-memory) | DSH 长期记忆插件 + 配套 CLI：实时采集对话证据、只读数据浏览、会话内工作状态面板。零运行时依赖、能力探测与熔断，面向跨版本升级设计；不接管偏好注入（留给官方 agent-instructions）。 | JavaScript | 0 | MIT | 2026-09-17 |
 | [bruce2431/dsh-latex-editor](https://github.com/bruce2431/dsh-latex-editor) | 在 dsh 左侧栏读书稿、写 LaTeX、看 PDF：项目目录页 + 下沉编辑区 + 右侧 PDF 预览。 | Python | 0 | MIT | 2026-11-26 |
+| [brungcm/dsh-smart-notes](https://github.com/brungcm/dsh-smart-notes) | Smart Notes for DeepSeek Harness (DSH) — capture articles, videos and PDFs, generate AI summaries and connect ideas in a knowledge graph. | JavaScript | 0 | MIT | 2026-12-12 |
 | [Bryan-cmf/dsh-vector-memory](https://github.com/Bryan-cmf/dsh-vector-memory) | DSH-Plugin: durable agent memory core - mem_save/mem_search/mem_health backed by storageDomain (survives restarts), 記憶 view tab. | TypeScript | 0 | MIT | 2026-09-12 |
 | [BunnyLutts/dsh-literature-workbench](https://github.com/BunnyLutts/dsh-literature-workbench) | Obsidian-backed literature workbench for DeepSeek Harness (DSH) | JavaScript | 0 | MIT | 2026-12-08 |
 | [ByxHuster/DSH-Paper-Highlighting-Agent](https://github.com/ByxHuster/DSH-Paper-Highlighting-Agent) | An interactive and customized paper highlighting tool built upon Deepseek Harness (DSH), still under development. | JavaScript | 0 | — | 2026-09-16 |
@@ -1472,6 +1478,7 @@ DSH 插件全量目录的「知识与研究」分册 / The "Knowledge & Research
 | [Gipbear/obsidian-agent-kit](https://github.com/Gipbear/obsidian-agent-kit) | Configuration-driven Obsidian toolkit, visual WorkOS console, deterministic note engine, and multi-agent skill compiler | TypeScript | 0 | MIT | 2026-12-11 |
 | [GIStudio/ai-companion-reading](https://github.com/GIStudio/ai-companion-reading) | AI 伴学模式 skill：逐段阅读 PDF/论文，苏格拉底追问 + teach-back + 间隔回顾，维护跨会话学习档案（DeepSeek Harness / DSH 插件） | Python | 0 | — | 2026-08-31 |
 | [GitHubZGJ/dsh-chinese-document-style](https://github.com/GitHubZGJ/dsh-chinese-document-style) | Chinese technical document style Skill for DeepSeek Harness | JavaScript | 0 | CC0-1.0 | 2026-12-09 |
+| [gl4234/dsh-thesis-workbench](https://github.com/gl4234/dsh-thesis-workbench) | 大学生论文写作工作台（DSH 插件）：大纲、文献库、引用、全文体检、Word/PDF 导出 | JavaScript | 0 | NOASSERTION | 2026-12-12 |
 | [gniquil123/dsh-zcode-memory](https://github.com/gniquil123/dsh-zcode-memory) | DeepSeek Harness 插件。移植了ZCode的记忆功能到DSH。 | JavaScript | 0 | NOASSERTION | 2026-11-06 |
 | [Golden2002/dsh-teaching-material-workbench](https://github.com/Golden2002/dsh-teaching-material-workbench) | Evidence-gated teaching-material production plugin for DeepSeek Harness: layered gates, claim grounding, deterministic outline, rights audit, reproducibility. | JavaScript | 0 | MIT | 2026-11-08 |
 | [Gongkddz/dsh-sci-paper-writing](https://github.com/Gongkddz/dsh-sci-paper-writing) | DeepSeek Harness plugin that registers the sci-paper-writing skill: house-style drafting, diagnosis and polishing of empirical SCI manuscripts. | JavaScript | 0 | MIT | 2026-11-30 |
@@ -1535,6 +1542,7 @@ DSH 插件全量目录的「知识与研究」分册 / The "Knowledge & Research
 | [hy-sde/dsh-memory](https://github.com/hy-sde/dsh-memory) | Agent-curated long-horizon memory for DeepSeek Harness: durable project-scoped memory banks (ctx.memory) with a provider registry + model-facing retain/recall/reflect/learn tools. | TypeScript | 0 | NOASSERTION | 2026-11-06 |
 | [hy-sde/dsh-openwiki](https://github.com/hy-sde/dsh-openwiki) | OpenWiki 0.4.3 deterministic engine (MIT) as an in-process library for DeepSeek Harness: resumable page-job lifecycle with durable .run state + model-facing openwiki_* lifecycle tools. | TypeScript | 0 | NOASSERTION | 2026-11-06 |
 | [HYClub/dsh-ufo](https://github.com/HYClub/dsh-ufo) | 美国空军蓝皮书（1947–1969，12,618 起）、法国 GEIPAN 的三千余宗案卷、英国国防部 DEFE 24、巴西国家档案馆，以及 NUFORC 的十六万条民间目击——一个入口都调得到。 | JavaScript | 0 | MIT | 2026-10-26 |
+| [hydroge813/dsh-teacher](https://github.com/hydroge813/dsh-teacher) | Mastery-learning tutor plugin for DeepSeek Harness: teaching protocol + four teacher tools + composer toggle. | JavaScript | 0 | MIT | 2026-12-12 |
 | [hyyhf/mindgarden](https://github.com/hyyhf/mindgarden) | a deepseek harness plugin | JavaScript | 0 | MIT | 2026-09-09 |
 | [hzh5021/dsh-daily-read](https://github.com/hzh5021/dsh-daily-read) | Registers /daily, which sends the model to read the newest bili-scroll report and say what it understood instead of repeating the text; a sidebar panel runs the same command. | JavaScript | 0 | MIT | 2026-10-23 |
 | [HZYqwq/dsh-rosemary-memory](https://github.com/HZYqwq/dsh-rosemary-memory) | Auditable cross-session memory for DeepSeek Harness — deterministic digest, explainable weights, no modelCross-session memory for DeepSeek Harness: deterministic turn digest, explainable unit weights, adjustable compression thresholds, local JSONL store, zero dependencies. calls, no vectors, single process. | JavaScript | 0 | MIT | 2026-11-21 |
@@ -1592,6 +1600,7 @@ DSH 插件全量目录的「知识与研究」分册 / The "Knowledge & Research
 | [jonasbu11/dsh-plugin-stet](https://github.com/jonasbu11/dsh-plugin-stet) | Stet for DeepSeek Harness: your how-you-work manual as MCP tools, with the session-log upload to DeepSeek turned off. | JavaScript | 0 | MIT | 2026-10-21 |
 | [joslynSmall/dsh-plugin-graphify-watch](https://github.com/joslynSmall/dsh-plugin-graphify-watch) | DeepSeek Harness plugin: supervise one \`graphify watch\` per project so code changes rebuild your graphify knowledge graph automatically, from any source. | JavaScript | 0 | MIT | 2026-10-24 |
 | [JoyhouseLabs/joyhouse-dsh-knowledge](https://github.com/JoyhouseLabs/joyhouse-dsh-knowledge) | Local-first Markdown notes, daily journals and images for DeepSeek Harness. Independent community plugin. | TypeScript | 0 | MIT | 2026-11-12 |
+| [JSH-BITSAE/dsh-native-memory-ui](https://github.com/JSH-BITSAE/dsh-native-memory-ui) | Visual memory manager for dsh-native-memory: workspaces, kinds, edit / archive / restore, workspace Git state. | JavaScript | 0 | MIT | 2026-12-12 |
 | [jswbiubiu/primary-english-helper](https://github.com/jswbiubiu/primary-english-helper) | 面向1-6年级小学生的趣味英语启蒙插件，支持单词跟读、短句练习、答题闯关、情景对话，全程童趣鼓励式教学，零基础适配。 | JavaScript | 0 | — | 2026-08-16 |
 | [jszjdyt/dsh-geobulk](https://github.com/jszjdyt/dsh-geobulk) | GEO / Bulk 转录组工作台 · DeepSeek Harness 插件：GEO 检索下载、自有数据清洗、差异/富集/免疫浸润/生存预后、单细胞映射、circRNA/miRNA/lncRNA/fusion/可变剪接 | Python | 0 | MIT | 2026-11-24 |
 | [jszjdyt/dsh-metabolomics](https://github.com/jszjdyt/dsh-metabolomics) | 代谢组学工作台 · DeepSeek Harness 插件：GEO/MetaboLights 检索下载、LC-MS 特征表导入、QC/缺失填补/归一化、PCA/PLS-DA/OPLS-DA、差异代谢物、Mummichog/KEGG 富集、标志物 ROC、加合物与 MS2 鉴定 | Python | 0 | — | 2026-11-24 |
@@ -1640,6 +1649,7 @@ DSH 插件全量目录的「知识与研究」分册 / The "Knowledge & Research
 | [lanlan0811/dsh-lan-memory](https://github.com/lanlan0811/dsh-lan-memory) | dsh的memory插件 | JavaScript | 0 | MIT | 2026-11-29 |
 | [lanqi677/dsh-learning-mode](https://github.com/lanqi677/dsh-learning-mode) | AI 维护的、可无限下钻的学习树 + 自动摘要 + 复习视图（DSH / DeepSeek Harness 插件）｜ An AI-maintained learning tree for DSH: auto summaries, review view, never lose your place while studying. | JavaScript | 0 | MIT | 2026-09-21 |
 | [lazy-fur2025/dsh-paper-vault](https://github.com/lazy-fur2025/dsh-paper-vault) | Local-first paper vault plugin for DeepSeek Harness: arXiv search, import by arXiv/DOI/URL, PDFs, tags, notes and BibTeX. No CLI, no native modules. | JavaScript | 0 | MIT | 2026-11-14 |
+| [leafechoes/dsh-mindmap](https://github.com/leafechoes/dsh-mindmap) | DSH 插件：把学习材料变成可编辑的思维导图。卡片式知识树、每图一条真会话 Agent、内置学习模式与间隔重复。 | JavaScript | 0 | MIT | 2026-12-12 |
 | [leecyno1/newma-policy-analysis](https://github.com/leecyno1/newma-policy-analysis) | Newma Policy Research workspaces and DeepSeek Harness plugin | TypeScript | 0 | Apache-2.0 | 2026-11-28 |
 | [LeeGuanWei-a/dsh-arch-advisor-offline](https://github.com/LeeGuanWei-a/dsh-arch-advisor-offline) | 给 DeepSeek Harness 装一位"读过架构书"的架构顾问：实时查阅 40 教程/31 模板/6 案例，引导设计并产出需求/概要/详细/数据库文档。· Persistent DSH plugin: an in-chat architecture consultant that queries the awesome-architecture knowledge base and guides engineering-doc authoring. | JavaScript | 0 | MIT | 2026-11-09 |
 | [LeeKai233/dsh-increasing-my-english](https://github.com/LeeKai233/dsh-increasing-my-english) | DSH 英语精读插件：播客转写文稿 + 划词查词 + 生词本（右侧边栏） | JavaScript | 0 | MIT | 2026-11-12 |
@@ -1715,6 +1725,7 @@ DSH 插件全量目录的「知识与研究」分册 / The "Knowledge & Research
 | [LZMW/dsh-memory](https://github.com/LZMW/dsh-memory) | Persistent long-term memory plugin for DeepSeek Harness (dsh): single memory tool, markdown storage, auto session summary, curator governance, user-profile injection. | JavaScript | 0 | MIT | 2026-09-14 |
 | [Ma354/dsh-limit-break](https://github.com/Ma354/dsh-limit-break) | Durable cross-session memory + hostile-network fetch ladder for DeepSeek Harness | JavaScript | 0 | MIT | 2026-11-12 |
 | [MacilyDots/dsh-hanlin](https://github.com/MacilyDots/dsh-hanlin) | 给 DeepSeek Harness 用的本地记忆插件。换个对话，接着做事；记忆按需查，改不改由你定。 | JavaScript | 0 | MIT | 2026-12-05 |
+| [mad-rat-lab/dsh-icm-auto](https://github.com/mad-rat-lab/dsh-icm-auto) | Automatic long-term memory for DeepSeek Harness (dsh): looks up and saves ICM notes with hooks, learns from mistakes, and never grows the chat context. | JavaScript | 0 | MIT | 2026-12-12 |
 | [Magelovania/dsh-branch-notes](https://github.com/Magelovania/dsh-branch-notes) | 枝条笔记 DSH 插件：左侧栏枝条图标展开整块笔记面板——一层一列的枝条卡片、包络色带、长按拖动换父枝；AI 抽屉与一键总结直接使用 Harness 内置模型，无需任何 API Key。 | HTML | 0 | MIT | 2026-11-07 |
 | [mahaoboy/memalyze](https://github.com/mahaoboy/memalyze) | Self-hosted MCP memory for AI agents: redaction before write, append-only audit, local embeddings, one static binary. | Go | 0 | AGPL-3.0 | 2026-11-19 |
 | [maikaojai/dsh-plugin-reading-os](https://github.com/maikaojai/dsh-plugin-reading-os) | A calm, local-first Apple Books highlights dashboard &amp; reader companion for DeepSeek Harness. | HTML | 0 | MIT | 2026-11-20 |
@@ -1831,6 +1842,7 @@ DSH 插件全量目录的「知识与研究」分册 / The "Knowledge & Research
 | [promoteAI/dsh-deeptutor](https://github.com/promoteAI/dsh-deeptutor) | DeepSeek Harness 的 deeptutor 终身学习辅导插件 | JavaScript | 0 | MIT | 2026-12-04 |
 | [Psychic-Z/dsh-memory-assistant](https://github.com/Psychic-Z/dsh-memory-assistant) | 记忆助理：长期记忆使用助理。解决记忆越多调用就越费TOKEN的问题，改善AI处理任务时因为上下文压缩造成的记忆缺失。附加好处：节省TOKEN用量 | JavaScript | 0 | MIT | 2026-11-13 |
 | [puppetcat-fire/dsh-needs-archive](https://github.com/puppetcat-fire/dsh-needs-archive) | Verbatim project-user requirement archive for DeepSeek Harness (DSH): stores the user's own words in .needs/ and recalls them by topic. | JavaScript | 0 | — | 2026-11-11 |
+| [q8247990/dsh-evergreen](https://github.com/q8247990/dsh-evergreen) | Shared workspace knowledge layer for DeepSeek Harness — Markdown topics, reviewable AI writes, change log, scheduled tidy-up. · 让同一工作区的每条会话共享同一份现状。 | TypeScript | 0 | MIT | 2026-12-12 |
 | [qazsedcftg/dsh-user-portrait](https://github.com/qazsedcftg/dsh-user-portrait) | Learns your habits, skills and working style from everyday conversations and work summaries - an evidence-backed portrait for resume material, plus a prompt hint and tools that let the model consult it on demand. | JavaScript | 0 | MIT | 2026-10-20 |
 | [qianyuan-ltd/dsh-qianyuan](https://github.com/qianyuan-ltd/dsh-qianyuan) | Connect DeepSeek Harness to the QianYuan MCP server — shared pitfall/result records and capability lookup for agents. | — | 0 | Apache-2.0 | 2026-09-22 |
 | [qibo30/dsh-worklog](https://github.com/qibo30/dsh-worklog) | DSH plugin: give the agent a cross-session development worklog (worklog_add / worklog_list). Cordis service + agent tools + bundle patch. | JavaScript | 0 | MIT | 2026-10-25 |
@@ -1986,6 +1998,7 @@ DSH 插件全量目录的「知识与研究」分册 / The "Knowledge & Research
 | [Tieboyh/dsh-notes-markdown](https://github.com/Tieboyh/dsh-notes-markdown) | Editable Markdown notes in the DeepSeek Harness sidebar | JavaScript | 0 | MIT | 2026-08-25 |
 | [TIGA-DYNA-GAIA/dsh-tree-talk](https://github.com/TIGA-DYNA-GAIA/dsh-tree-talk) | Tree-shaped thinking paths for DeepSeek Harness conversations, with one-click export to an Obsidian vault. | JavaScript | 0 | MIT | 2026-12-05 |
 | [TigerdyXu/AgentOutpost](https://github.com/TigerdyXu/AgentOutpost) | 前哨 Outpost — a DeepSeek Harness desktop plugin that tracks products daily and writes you a fact-checked morning brief | TypeScript | 0 | MIT | 2026-11-27 |
+| [timbrerere/dsh-math-tutor](https://github.com/timbrerere/dsh-math-tutor) | DeepSeek Harness bundle: a patient math-tutor agent preset plus a Markdown-to-A4 Word/PDF pipeline with native equations and a real verifier. | Python | 0 | MIT | 2026-12-12 |
 | [TindalosKorone/dsh-agent-memory](https://github.com/TindalosKorone/dsh-agent-memory) | DSH 跨会话长期记忆插件：零运行时依赖、输出可自算自证、请求级隔离（CC BY-NC-SA 4.0） | JavaScript | 0 | NOASSERTION | 2026-10-16 |
 | [tkliuxing/dsh-hypatia](https://github.com/tkliuxing/dsh-hypatia) | \[DEPRECATED\] Long-term memory for DSH backed by Hypatia. No longer maintained - use dsh-hypatia-auto-memory instead. | JavaScript | 0 | MIT | 2026-10-08 |
 | [TNong611/dsh-memory-dba](https://github.com/TNong611/dsh-memory-dba) | File-based, git-portable long-term memory for DeepSeek Harness (DSH plugin) | JavaScript | 0 | MIT | 2026-11-07 |
@@ -2189,6 +2202,7 @@ DSH 插件全量目录的「知识与研究」分册 / The "Knowledge & Research
 | [Wang-Chuming/dsh-work-review](https://github.com/Wang-Chuming/dsh-work-review) | DeepSeek Harness plugin: turn a week of journals and Dream reports into an ISO-week routine report, read in a read-only Work Review sidebar panel. | JavaScript | 0 | MIT | 2026-11-01 |
 | [wanghaonan3333-web/dsh-idea-jar](https://github.com/wanghaonan3333-web/dsh-idea-jar) | A floating, persistent creative idea jar for DeepSeek Harness Web. | TypeScript | 0 | MIT | 2026-08-18 |
 | [wangpeng2015/dsh-unified-memory](https://github.com/wangpeng2015/dsh-unified-memory) | Unified long-term memory and session sync for WorkBuddy, Qoder CN and DeepSeek Harness | JavaScript | 0 | MIT | 2026-11-20 |
+| [wangzimu2007/dsh-casebook](https://github.com/wangzimu2007/dsh-casebook) | Local-first casebook for agent skills: collect real cases, search similar ones, and distill evidence into skills without overfitting. | JavaScript | 0 | MIT | 2026-12-12 |
 | [warm-flame-core/dsh-learn-distill](https://github.com/warm-flame-core/dsh-learn-distill) | 把网课视频蒸馏成可自足阅读的线性讲义或考试突击卡片的 DSH skill | Python | 0 | MIT | 2026-11-09 |
 | [warmwine/dsh-memoryleak](https://github.com/warmwine/dsh-memoryleak) | 基于dsh的知识库和待办管理工具 | JavaScript | 0 | MIT | 2026-10-12 |
 | [warriorkuts/dsh-auto-recall](https://github.com/warriorkuts/dsh-auto-recall) | Cross-session memory for DeepSeek Harness with automatic ingestion and a confidence gate. Forked from dsh-core-memory. | JavaScript | 0 | MIT | 2026-12-03 |
@@ -2201,6 +2215,7 @@ DSH 插件全量目录的「知识与研究」分册 / The "Knowledge & Research
 | [whatif146/dsh-memelens](https://github.com/whatif146/dsh-memelens) | Explain Chinese internet memes in context - what it means, where it came from, and how to reply. A DeepSeek Harness (dsh) plugin with BYOK vision. | JavaScript | 0 | MIT | 2026-11-06 |
 | [whitequeen306/dsh-peoplememory](https://github.com/whitequeen306/dsh-peoplememory) | DSH 长期记忆与用户画像插件：跨会话记住用户偏好、项目事实与近期结论。Long-term memory and user profile for DeepSeek Harness. | JavaScript | 0 | MIT | 2026-11-08 |
 | [whoyummy93/dsh-smart-memory](https://github.com/whoyummy93/dsh-smart-memory) | DSH 长期记忆插件：Markdown 存储、自动召回、整理合并、遗忘曲线、秘钥脱敏 | JavaScript | 0 | MIT | 2026-12-05 |
+| [Why1000/dsh-idea-wall](https://github.com/Why1000/dsh-idea-wall) | 灵感墙：便签记下灵感，停笔后自动读一遍并展开成思维导图；留下进抽屉，不留进黑盒，可导出单文件备份并还原。 \| A sticky-note wall for DeepSeek Harness that reads your note after you stop typing and turns it into a mind map. | JavaScript | 0 | MIT | 2026-12-12 |
 | [why774/dsh-context-kb](https://github.com/why774/dsh-context-kb) | 把对话原文、结论索引和踩坑记录存成项目里的一份可检索记忆，跨对话累积，让长对话被压缩后模型依然找得回当初的结论和代码。 | JavaScript | 0 | MIT | 2026-11-20 |
 | [whyself/dsh-knowledge-qa-plugin](https://github.com/whyself/dsh-knowledge-qa-plugin) | Standalone NOVA knowledge QA bundle for DeepSeek Harness | TypeScript | 0 | MIT | 2026-09-12 |
 | [WilShi/dsh-agentos-context](https://github.com/WilShi/dsh-agentos-context) | DSH memory &amp; ontology workspace: community fork of @deepseek-ai/dsh-agentos-context with a redesigned graph | JavaScript | 0 | MIT | 2026-11-06 |
@@ -2287,6 +2302,7 @@ DSH 插件全量目录的「知识与研究」分册 / The "Knowledge & Research
 | [xingzoudefengye/dsh-project-memory](https://github.com/xingzoudefengye/dsh-project-memory) | Bounded, git-committable project memory for DeepSeek Harness: five whitelisted .ai/ files with capacity budgets, structured entries, tiered retention, and a stable prompt section. | JavaScript | 0 | MIT | 2026-10-27 |
 | [xinnix/dsh-opportunity-radar](https://github.com/xinnix/dsh-opportunity-radar) | DeepSeek Harness plugin: product-opportunity research workflow with a report archive and per-issue options. | JavaScript | 0 | MIT | 2026-11-09 |
 | [xinspark/dsh-hindsight-studio](https://github.com/xinspark/dsh-hindsight-studio) | Hindsight studio for DeepSeek Harness: deploy, configure and observe the local Hindsight memory service without restarting DSH. Vibe-coded, end-to-end acceptance only, mostly for the author's own use. | JavaScript | 0 | MIT | 2026-11-28 |
+| [xintrace/dsh-memory](https://github.com/xintrace/dsh-memory) | Persistent cross-session memory for DeepSeek Harness: an append-only local store with memory_recall / memory_update / memory_profile tools, a Settings panel to review and delete entries, and no dependency on any external app. | JavaScript | 0 | MIT | 2026-12-12 |
 | [xinyang20/dsh-project-space](https://github.com/xinyang20/dsh-project-space) | Workspace resource library for DeepSeek Harness: organize, preview and reuse references and deliverables. | JavaScript | 0 | MIT | 2026-12-12 |
 | [xishaochen/dsh-eli5x](https://github.com/xishaochen/dsh-eli5x) | ELI5X skill for DeepSeek Harness: complex technical material → self-contained animated HTML explainer for non-technical readers, with a fact ledger and layout-verification gates. | JavaScript | 0 | MIT | 2026-11-24 |
 | [xiuyuan18/dsh-engram-session](https://github.com/xiuyuan18/dsh-engram-session) | Unofficial community plugin: per-session Engram memory for DeepSeek Harness — spawns an engram MCP child per agent session rooted at the session workspace, registers mem_* tools per agent scope, and injects the Memory Protocol as a system-prompt section. | JavaScript | 0 | MIT | 2026-09-18 |
@@ -2395,6 +2411,7 @@ DSH 插件全量目录的「知识与研究」分册 / The "Knowledge & Research
 | [ZhiyingLi-Leo/dsh-zotero-research](https://github.com/ZhiyingLi-Leo/dsh-zotero-research) | Zotero research workbench for DeepSeek Harness: evidence-linked reading, research questions and conversation-to-note workflows. | JavaScript | 0 | MIT | 2026-11-01 |
 | [Zhizhi-2986/dsh-obsidian-dashboard](https://github.com/Zhizhi-2986/dsh-obsidian-dashboard) | dsh-obsidian-dashboard | TypeScript | 0 | — | 2026-11-13 |
 | [zhongguohaoqingnian-dev/kaoyan-math-review](https://github.com/zhongguohaoqingnian-dev/kaoyan-math-review) | 研数 · 考研数学复习：DeepSeek Harness 插件，数一 22 章 132 个考点 + 2011-2026 真题 + 做题日历 | Python | 0 | MIT | 2026-11-03 |
+| [zi-shu/dsh-zettel](https://github.com/zi-shu/dsh-zettel) | DSH 记忆插件：本地 Markdown 记忆库。会话注入一次清单、按需读条目、手动整库整理。 | JavaScript | 0 | AGPL-3.0 | 2026-12-13 |
 | [zijian-ai-projects/dsh-vocab](https://github.com/zijian-ai-projects/dsh-vocab) | DSH vocab app plugin distribution: release package and checksums. | JavaScript | 0 | MIT | 2026-11-19 |
 | [zirscard/dsh-beach-terminal-kb](https://github.com/zirscard/dsh-beach-terminal-kb) | Local knowledge-base viewer for DSH: browse a folder tree of notes, fuzzy-search, and add highlight-and-comment annotations — plus a defect-posture view that deep-scans the library and buckets each verified defect by whether your rectification probe ever looked at it (missed / unlogged / already known), with file:line evidence, a suggested action a | JavaScript | 0 | MIT | 2026-12-13 |
 | [zirscard/dsh-project-memory](https://github.com/zirscard/dsh-project-memory) | Cross-session project memory for DeepSeek Harness agents: durable fact/decision/constraint entries with mandatory source and asOf, write-time dedupe, supersede-not-overwrite conflict handling, PIT time filtering and leak audit. Deterministic keyword + CJK bigram retrieval (no embeddings). | Python | 0 | MIT | 2026-11-22 |

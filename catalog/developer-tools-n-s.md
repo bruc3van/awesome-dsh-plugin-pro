@@ -4,9 +4,9 @@ DSH 插件全量目录的「开发者工具（N–S）」分册 / The "Developer
 
 [← 目录总览 / Catalog index](../CATALOG.md) · [中文首页](../README.md) · [English home](../README_EN.md) · [Star Top 200](../TOP200.md) · [JSON data](../data/repositories.json)
 
-- 本册收录 / Entries in this volume: **983**
+- 本册收录 / Entries in this volume: **985**
 - 快照日期 / Snapshot date: **2026-12-13 UTC**
-- 最近人工复核 / Last review merge: **2026-12-13**
+- 最近人工复核 / Last review merge: **2026-12-14**
 
 | Project | Description | Language | Stars | License | Updated |
 | --- | --- | --- | ---: | --- | --- |
@@ -492,6 +492,7 @@ DSH 插件全量目录的「开发者工具（N–S）」分册 / The "Developer
 | [Sombrer0-1/dsh-git-dashboard](https://github.com/Sombrer0-1/dsh-git-dashboard) | DeepSeek Harness的仓外只读 Git 工作区看板。显示分支与变更摘要，可展开查看文件列表、分支比较，并对小改动做 unified diff 预览。 | JavaScript | 1 | MIT | 2026-08-19 |
 | [songrui111/dsh-agent-bench](https://github.com/songrui111/dsh-agent-bench) | Regression benchmark for DSH agents: run fixed cases in isolated sandboxes and diff two runs. | JavaScript | 1 | MIT | 2026-10-26 |
 | [songrui111/dsh-fine-tune](https://github.com/songrui111/dsh-fine-tune) | DSH plugin: local LoRA/QLoRA fine-tuning with a Web panel — dataset → train → evaluate, GPU or SSH backend. DeepSeek Harness 本地微调插件：数据集→训练→评测，支持本机与远程 GPU。 | JavaScript | 1 | MIT | 2026-11-13 |
+| [Sonnet360/dsh-gigachat-provider](https://github.com/Sonnet360/dsh-gigachat-provider) | GigaChat (Sber) provider for DeepSeek Harness: local OpenAI-compatible gateway with automatic OAuth token refresh. ?????? ?????? ??? ?????????? LLM ? ??????? DSH. | JavaScript | 1 | MIT | 2026-12-12 |
 | [soyorinhhh/dsh-cookie-doctor](https://github.com/soyorinhhh/dsh-cookie-doctor) | DSH 桌面版「Web authentication failed」崩溃治理插件：清理堆积的 dsh-auth-* cookie 并阻止复发 | JavaScript | 1 | MIT | 2026-11-10 |
 | [spdw666/dsh-credit-hub](https://github.com/spdw666/dsh-credit-hub) | DSH 原生多平台账号、模型路由、错峰签到、事件通知与额度预测插件 | JavaScript | 1 | MIT | 2026-11-12 |
 | [sperictao/dsh-client-connection-authz](https://github.com/sperictao/dsh-client-connection-authz) | Auth-capable replacement for DeepSeek Harness client connection | TypeScript | 1 | MIT | 2026-09-22 |
@@ -746,6 +747,7 @@ DSH 插件全量目录的「开发者工具（N–S）」分册 / The "Developer
 | [relaxyabc/dsh-GitPanel](https://github.com/relaxyabc/dsh-GitPanel) | 一个类似 intellij-idea 中 Git 插件UI 的  dsh git 插件 | JavaScript | 0 | MIT | 2026-11-05 |
 | [Relvato/dsh-plugin-relvato](https://github.com/Relvato/dsh-plugin-relvato) | Relvato website monitoring for DeepSeek Harness: a dsh bundle that adds Relvato's hosted MCP server (52 tools). | — | 0 | MIT | 2026-10-24 |
 | [renat3u/dsh-upgrade-skill](https://github.com/renat3u/dsh-upgrade-skill) | dsh 插件升级适配skill | — | 0 | MIT | 2026-08-30 |
+| [Renzishi/dsh-ssh-tunnel-manager](https://github.com/Renzishi/dsh-ssh-tunnel-manager) | SSH tunnel manager: tunnel lifecycle follows DSH — auto-connects when DSH starts, disconnects when it shuts down | JavaScript | 0 | GPL-2.0 | 2026-12-12 |
 | [Reseezhang/ue-log-reader](https://github.com/Reseezhang/ue-log-reader) | DeepSeek Harness 插件：UE 日志速读卡 — 模型调用 uelog 工具扫描 Saved/Logs，流式解析+聚合去重后渲染速读卡片，一键复制缺陷单摘要 | JavaScript | 0 | MIT | 2026-09-02 |
 | [residenthiago2011/DSH-Save-KV-Cache](https://github.com/residenthiago2011/DSH-Save-KV-Cache) | Save and load KV cache slots on a llama.cpp server from within DeepSeek Harness (DSH). | JavaScript | 0 | MIT | 2026-11-11 |
 | [return054/dsh-deliver-check](https://github.com/return054/dsh-deliver-check) | Deliver pre-flight gate for DeepSeek Harness: scans AI code changes for debug leftovers, TODO markers, not-implemented throws, credentials and placeholders. Exit code verdict, model cannot overrule. Paywalled cloud rule pack via Alipay 402. | JavaScript | 0 | — | 2026-11-05 |
