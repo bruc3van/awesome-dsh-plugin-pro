@@ -4,9 +4,9 @@ DSH 插件全量目录的「网页与浏览器（A–M）」分册 / The "Web & 
 
 [← 目录总览 / Catalog index](../CATALOG.md) · [中文首页](../README.md) · [English home](../README_EN.md) · [Star Top 200](../TOP200.md) · [JSON data](../data/repositories.json)
 
-- 本册收录 / Entries in this volume: **648**
+- 本册收录 / Entries in this volume: **650**
 - 快照日期 / Snapshot date: **2026-12-14 UTC**
-- 最近人工复核 / Last review merge: **2026-12-14**
+- 最近人工复核 / Last review merge: **2026-12-15**
 
 | Project | Description | Language | Stars | License | Updated |
 | --- | --- | --- | ---: | --- | --- |
@@ -177,6 +177,7 @@ DSH 插件全量目录的「网页与浏览器（A–M）」分册 / The "Web & 
 | [fan56/dsh-web-search-tavily](https://github.com/fan56/dsh-web-search-tavily) | Tavily web search provider plugin for DeepSeek Harness (dsh) | JavaScript | 2 | MIT | 2026-11-10 |
 | [fastcrw/dsh-crw](https://github.com/fastcrw/dsh-crw) | fastCRW-backed web_search and web_fetch providers for DeepSeek Harness (ctx.web) | TypeScript | 2 | MIT | 2026-09-24 |
 | [fno2010/dsh-web-search-ext](https://github.com/fno2010/dsh-web-search-ext) | Multi-backend web_search provider for DeepSeek Harness (DSH): Exa + Firecrawl with automatic failover, key-free capable | JavaScript | 2 | MIT | 2026-10-21 |
+| [foxsave1015/bilibili-toolkit](https://github.com/foxsave1015/bilibili-toolkit) | Bilibili skills for agents: bounded reads (video, danmaku, comments, search, transcript), QR login, writes behind an explicit --yes (comment, reply, like, coin, favourite, dynamic), live room and danmaku. 5 skills, 250 offline tests. Experimental: real account risk. | Python | 2 | MIT | 2026-12-13 |
 | [genesis-agents/dsh-plugins](https://github.com/genesis-agents/dsh-plugins) | Plugins for DeepSeek Harness: a source library that reads 72 feeds and publishes podcasts, digests and reports, plus web search over Serper, Tavily and Brave | JavaScript | 2 | MIT | 2026-09-18 |
 | [goodboys155/dsh-github-radar](https://github.com/goodboys155/dsh-github-radar) | Right-sidebar GitHub trending panel for DeepSeek Harness | JavaScript | 2 | MIT | 2026-11-11 |
 | [guanhaisen/dsh-agent-browser](https://github.com/guanhaisen/dsh-agent-browser) | DSH plugin that lets the model drive the right-Sidebar browser: read pages, click, type, navigate, switch phone/tablet/desktop viewport sizes, and screenshot. Desktop only; never touches app.asar. | JavaScript | 2 | MIT | 2026-11-06 |
@@ -494,6 +495,7 @@ DSH 插件全量目录的「网页与浏览器（A–M）」分册 / The "Web & 
 | [glider9999/dsh-plugin-take](https://github.com/glider9999/dsh-plugin-take) | Search and read all of take.hk inside DeepSeek Harness — 1400+ AI-film news items, daily briefings, topic archives. Read-only DSH plugin. | JavaScript | 0 | MIT | 2026-11-06 |
 | [Gnatnaituy/dsh-sidebar-browser](https://github.com/Gnatnaituy/dsh-sidebar-browser) | A browser in DSH's right sidebar: loopback-proxied pages, element picking into \[DOMn\] references, tabs and device preview. | JavaScript | 0 | MIT | 2026-10-06 |
 | [gongstudent/dsh-devin-search-next](https://github.com/gongstudent/dsh-devin-search-next) | DeepSeek Harness 插件：Devin 登录 + Devin 版 web_search / code_search。零运行时依赖、零 @deepseek-ai import、无版本闸门，DSH 升级不再整行消失。 | JavaScript | 0 | MIT | 2026-11-02 |
+| [gpboyer2/dsh-x-media-download](https://github.com/gpboyer2/dsh-x-media-download) | DSH 插件：X（推特）账号媒体下载 —— 设置页填账号链接 + 下载目录即可，后台枚举 /all（转推取原帖）与本人 /media、串行下载、写回页面 ✓ 记录 | JavaScript | 0 | MIT | 2026-12-13 |
 | [guanyihan-pixel/dsh-daily-brief](https://github.com/guanyihan-pixel/dsh-daily-brief) | 每日要闻：每天自动更新的国内 + 国际要闻，在 DSH 里一句话读完。 | JavaScript | 0 | MIT | 2026-12-04 |
 | [guol9180/dsh-tech-pulse](https://github.com/guol9180/dsh-tech-pulse) | Tech pulse — DeepSeek Harness sidebar panel: first-hand tech news (Hacker News, RSS, AI labs, GitHub activity) with AI digest and on-demand Chinese translation | JavaScript | 0 | MIT | 2026-11-09 |
 | [h-k-c/bing-web-search](https://github.com/h-k-c/bing-web-search) | DeepSeek Harness 网页搜索插件：有 Tavily key 走 Tavily，没有自动退回免费无 key 的 Bing，搜索永远可用（零配置起步） | JavaScript | 0 | MIT | 2026-09-12 |

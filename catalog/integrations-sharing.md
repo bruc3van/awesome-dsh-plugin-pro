@@ -4,9 +4,9 @@ DSH 插件全量目录的「集成与分享」分册 / The "Integrations & Shari
 
 [← 目录总览 / Catalog index](../CATALOG.md) · [中文首页](../README.md) · [English home](../README_EN.md) · [Star Top 200](../TOP200.md) · [JSON data](../data/repositories.json)
 
-- 本册收录 / Entries in this volume: **2049**
+- 本册收录 / Entries in this volume: **2066**
 - 快照日期 / Snapshot date: **2026-12-14 UTC**
-- 最近人工复核 / Last review merge: **2026-12-14**
+- 最近人工复核 / Last review merge: **2026-12-15**
 
 | Project | Description | Language | Stars | License | Updated |
 | --- | --- | --- | ---: | --- | --- |
@@ -637,6 +637,7 @@ DSH 插件全量目录的「集成与分享」分册 / The "Integrations & Shari
 | [xrzhai/dsh-plugin-wechat](https://github.com/xrzhai/dsh-plugin-wechat) | 在微信里随时使唤你的 DeepSeek Harness（大肥鱼 🐳）：微信派活、互传本机文件、后台子任务汇报、遥控桌面其他 DSH 会话 \| Control DeepSeek Harness (DSH) anytime from WeChat | JavaScript | 2 | NOASSERTION | 2026-11-26 |
 | [xty13114150041/dsh-agy-bridge](https://github.com/xty13114150041/dsh-agy-bridge) | A UI bridge (not a reverse proxy) that lets the official Antigravity CLI (agy) run as a conversation window inside DeepSeek Harness, via the public ACP interface. | JavaScript | 2 | MIT | 2026-12-08 |
 | [XZPRX/dsh-watch](https://github.com/XZPRX/dsh-watch) | 把手表接到 DeepSeek Harness：实时动作流、远程指令、手表审批提权（54KB 原生 APK + 零依赖插件） | Java | 2 | MIT | 2026-11-17 |
+| [yc-alphi/dsh-dokuwiki](https://github.com/yc-alphi/dsh-dokuwiki) | DokuWiki plugin for DeepSeek Harness: read/search/write wiki pages and upload media through native tools | JavaScript | 2 | MIT | 2026-12-06 |
 | [ycp424c/dsh-feishu](https://github.com/ycp424c/dsh-feishu) | Community DSH Feishu/Lark bot foundation with durable sessions, isolated workspace tools, approvals and optional workplace APIs. | JavaScript | 2 | MIT | 2026-11-12 |
 | [yiyunet/dsh-dingtalk-connector](https://github.com/yiyunet/dsh-dingtalk-connector) | 把钉钉 AI 表格接入 DeepSeek Harness ｜ 10 个工具 + 设置面板 + 定时导出 ｜ Read &amp; write DingTalk AI Tables from DeepSeek Harness | JavaScript | 2 | MIT | 2026-11-09 |
 | [yr584/dsh-qq-sticker](https://github.com/yr584/dsh-qq-sticker) | 给 DSH 接入的 QQ 机器人加表情包能力：同步收藏、按情绪检索、发送/添加/删除，带设置页与梗库查询（OneBot v11，适配 SnowLuma / NapCat）。 | JavaScript | 2 | MIT | 2026-10-31 |
@@ -780,6 +781,7 @@ DSH 插件全量目录的「集成与分享」分册 / The "Integrations & Shari
 | [Genesis-ly/dsh-feishu-ping](https://github.com/Genesis-ly/dsh-feishu-ping) | Sends DSH approval, turn-complete and error notifications to a Feishu/Lark bot webhook. Notify-only; credentials stay in a local secret file. | JavaScript | 1 | MIT | 2026-11-23 |
 | [GIYN-S/dsh-mcloud](https://github.com/GIYN-S/dsh-mcloud) | 中国移动云盘接入dsh：容量查询、列目录、上传下载、转移，以及在会话页提供一个可操作的标签面板。 | JavaScript | 1 | NOASSERTION | 2026-11-12 |
 | [GooDAnDReaDY/dsh-plugin-notify](https://github.com/GooDAnDReaDY/dsh-plugin-notify) | DSH plugin: audio chimes, cross-session toasts, desktop push, and IM webhooks for turn completion, errors, and approvals. | JavaScript | 1 | MIT | 2026-11-01 |
+| [gsskvn/dsh-antigravity-bridge](https://github.com/gsskvn/dsh-antigravity-bridge) | Zero-dependency local bridge plugin for DeepSeek Harness (DSH) — let external AI agents (Antigravity, Claude Code, Codex, Cursor) chat with and collaborate with live DSH sessions without opening local ports. | JavaScript | 1 | MIT | 2026-12-14 |
 | [guzhou079-arch/dsh-plugin-android-vscreen](https://github.com/guzhou079-arch/dsh-plugin-android-vscreen) | DeepSeek Harness plugin — let an agent drive an Android phone on a virtual display, so your own screen stays untouched. · 让 AI 在安卓手机的「虚拟屏」上干活，手机照常用。 | JavaScript | 1 | LGPL-3.0 | 2026-11-16 |
 | [hanzheng-dev/dsh-access-phone-remote](https://github.com/hanzheng-dev/dsh-access-phone-remote) | 把手机变成你电脑的遥控器：推送 / 传文件 / 位置 / 可扩展动作，还能在手机上跟电脑里的 AI 对话。数据全部留在自己电脑上，零 npm 依赖。出门在外可配 Tailscale。 · Turn your phone into a remote console for your own PC. Everything stays local. Configure Tailscale for remote access. | JavaScript | 1 | MIT | 2026-10-10 |
 | [harienlook/dsh-notify-bridge](https://github.com/harienlook/dsh-notify-bridge) | DeepSeek Harness plugin: in-app and system notifications for approvals, questions and finished replies, with Discord forwarding, real approval buttons and per-task token usage. · DSH 通知插件：审批 / 提问 / 完成提醒 + Discord 转发与 Token 用量。 | JavaScript | 1 | MIT | 2026-12-13 |
@@ -914,6 +916,7 @@ DSH 插件全量目录的「集成与分享」分册 / The "Integrations & Shari
 | [nickhelion/dsh-serverchan-notify](https://github.com/nickhelion/dsh-serverchan-notify) | Archived: moved to nickhelion/dsh-plugins | JavaScript | 1 | MIT | 2026-09-12 |
 | [Nicotinamide/dsh-plugin-tg-bridge](https://github.com/Nicotinamide/dsh-plugin-tg-bridge) |      DSH (DeepSeek Harness) ↔️ Telegram bridge: message, approve, ask, switch sessions/models/modes, manage permissions from Telegram. Cordis profile plugin, bilingual.       | JavaScript | 1 | — | 2026-09-12 |
 | [njjpro/dsh-remote-workspace](https://github.com/njjpro/dsh-remote-workspace) | Device-workspace federation plugin for the dsh web GUI: pair into another DSH instance and browse its projects and sessions from the local sidebar, with each peer session opening in the local center column through a loopback embed proxy. | TypeScript | 1 | Apache-2.0 | 2026-11-02 |
+| [nk6tnyvw2z-pixel/dsh-mail-sticky-notes](https://github.com/nk6tnyvw2z-pixel/dsh-mail-sticky-notes) | DHS Plugin | JavaScript | 1 | MIT | 2026-12-13 |
 | [NoelJudeNoel/dshost-plugin](https://github.com/NoelJudeNoel/dshost-plugin) | Official remote cloud relay plugin for DSHost (dshost.me): securely access your dsh Web UI from anywhere | JavaScript | 1 | MIT | 2026-11-26 |
 | [NormalAorii/dsh-plugin-lol-mayhem](https://github.com/NormalAorii/dsh-plugin-lol-mayhem) | DeepSeek Harness native plugin — LoL ARAM: Mayhem (海克斯大乱斗) QQ assistant: 13 tools for Top6 augments with mechanism notes, best builds, trios, tier list, PNG cards. Data: aramgg official client API. | JavaScript | 1 | MIT | 2026-11-04 |
 | [NormalAorii/dsh-plugin-outlast](https://github.com/NormalAorii/dsh-plugin-outlast) | 《逃生：试炼》(The Outlast Trials) QQ 查询机器人插件 · DeepSeek Harness 原生插件（Cordis bundle），提供关卡攻略/敌人图鉴/道具/机制/实时资讯/图文卡片 9 个工具 | JavaScript | 1 | MIT | 2026-11-04 |
@@ -994,6 +997,7 @@ DSH 插件全量目录的「集成与分享」分册 / The "Integrations & Shari
 | [temotee2103/dsh-remote-gui](https://github.com/temotee2103/dsh-remote-gui) | Embed a remote DeepSeek Harness GUI in the local DSH window over an SSH tunnel, with remote session listing and local/remote switching. | JavaScript | 1 | MIT | 2026-11-07 |
 | [TheCarey/Dsh-astrbot-memory-bridge](https://github.com/TheCarey/Dsh-astrbot-memory-bridge) | Read-only one-way bridge: AstrBot companion memory → DSH (system prompt injection + retrieval tools) | Python | 1 | MIT | 2026-10-28 |
 | [Thousand-Beam/dsh-shared-memories](https://github.com/Thousand-Beam/dsh-shared-memories) | 基于 Git 的原生外置云脑 · 全状态漫游引擎 关机即快照，开机即还原。 换台机器，你的 AI 还是同一个 AI——记忆、人格、工作区，一个字节都不差。 | TypeScript | 1 | MIT | 2026-11-21 |
+| [thundreclap/dsh-cherry-session-sync](https://github.com/thundreclap/dsh-cherry-session-sync) | DSH Host plugin: mirrors Cherry Studio ACP Sessions into the DSH sidebar (Workspace adoption, Cherry Studio group, title alignment) | JavaScript | 1 | MIT | 2026-12-13 |
 | [tianacloud/dsh-remote](https://github.com/tianacloud/dsh-remote) | 使用 Tiana 能力为 DeepSeek Harness 提供零公网 IP 远程访问与身份登录穿透插件。 | JavaScript | 1 | Apache-2.0 | 2026-11-24 |
 | [tjiisztiuv/dsh-plugin-discord](https://github.com/tjiisztiuv/dsh-plugin-discord) | Discord bridge for DeepSeek Harness (dsh): chat with any workspace session, approve tool calls, and answer model questions from Discord | TypeScript | 1 | MIT | 2026-10-28 |
 | [TongaiLinC/dsh-mobile-access](https://github.com/TongaiLinC/dsh-mobile-access) | DeepSeek Harness 移动端访问插件 —— 让手机 / 平板通过局域网或 VPN 访问 DeepSeek Harness Web GUI，并内置 PC 端审批门禁、LAN / VPN / 公网自动识别 与 网络模式切换。 | JavaScript | 1 | MIT | 2026-09-11 |
@@ -1039,6 +1043,7 @@ DSH 插件全量目录的「集成与分享」分册 / The "Integrations & Shari
 | [XXGxiaoyu/dsh-session-sync](https://github.com/XXGxiaoyu/dsh-session-sync) | LAN session sync for DSH: auto-discover devices running this plugin, browse/pull/push sessions over HTTP with SHA-256 verification, and keep a local-only nickname per device. ｜ DSH 局域网会话同步：自动发现装了本插件的设备、仅存本机的设备命名、浏览/拉取/推送会话，带 SHA-256 校验。 | JavaScript | 1 | MIT | 2026-10-23 |
 | [xxwj225-James/tomilite-dsh-plugin](https://github.com/xxwj225-James/tomilite-dsh-plugin) | DeepSeek Harness plugin: give your DSH agent access to your local TomiLite tasks, notes, and project stats | JavaScript | 1 | MIT | 2026-10-23 |
 | [xxxsirrrr/dsh-deepsleep](https://github.com/xxxsirrrr/dsh-deepsleep) | 在厕所也可以DSH：DeepSeek Harness 手机端布局插件 + 带密码保护的局域网访问代理 | JavaScript | 1 | MIT | 2026-08-19 |
+| [yang-yizhe/dsh-remote-cockpit](https://github.com/yang-yizhe/dsh-remote-cockpit) | Remote compute cockpit for DeepSeek Harness: SSH, GPU telemetry, durable jobs, prompt pipelines, tunnels. | TypeScript | 1 | MIT | 2026-12-13 |
 | [yangdw2024/wbot-lab](https://github.com/yangdw2024/wbot-lab) | Local-first Windows WeChat group analytics, calendar reports and MCP | Python | 1 | MIT | 2026-12-11 |
 | [yangkaimiaoyy/dsh-todo-transfer](https://github.com/yangkaimiaoyy/dsh-todo-transfer) | DSH sidebar plugin — todo management &amp; cross-device file transfer with your phone. iOS-style swipe gestures, iMessage-style bubbles, zero frontend dependencies. | JavaScript | 1 | MIT | 2026-12-10 |
 | [yangyongzhen/dsh-notify](https://github.com/yangyongzhen/dsh-notify) | Task-completion notifications for DeepSeek Harness: ServerChan / DingTalk / Feishu / generic webhooks. dsh plugin. | TypeScript | 1 | — | 2026-09-12 |
@@ -1125,12 +1130,14 @@ DSH 插件全量目录的「集成与分享」分册 / The "Integrations & Shari
 | [Ahrunda/dsh-notify-kde](https://github.com/Ahrunda/dsh-notify-kde) | KDE desktop notification + KDE Connect phone ping for DeepSeek Harness (DSH) | JavaScript | 0 | MIT | 2026-11-12 |
 | [AhYi8/dsh-gotify-notify](https://github.com/AhYi8/dsh-gotify-notify) | DSH 的 Gotify 通知插件 | JavaScript | 0 | — | 2026-10-13 |
 | [AI8888-SHOP/dsh-codex-sync](https://github.com/AI8888-SHOP/dsh-codex-sync) | 我们自己维护、适配 dsh 0.2.1-rc.2 的 Codex↔DSH 双向同步插件（派生自 Walvez/dsh-codex-sync，MIT，鸣谢上游） | JavaScript | 0 | NOASSERTION | 2026-10-21 |
+| [Aiden-J112/DSH-Bamboo](https://github.com/Aiden-J112/DSH-Bamboo) | DSH-Bamboo · 通过 USB 将 DeepSeek Harness 的 Agent 状态和本机时间同步到桌面机器人 | JavaScript | 0 | MIT | 2026-12-13 |
 | [Aimang2002/dsh-bridge](https://github.com/Aimang2002/dsh-bridge) | Bridge plugin: let another agent (Claude Code, Codex, any MCP client) drive a visible DeepSeek Harness conversation | JavaScript | 0 | — | 2026-12-07 |
 | [aiShuiJiaoDeXioShou/dsh-chat-dock](https://github.com/aiShuiJiaoDeXioShou/dsh-chat-dock) | Floating web-chat dock for DeepSeek Harness: DeepSeek Chat in a floatable right-Sidebar Browser tab, with latest-reply mirror and composer insert. | TypeScript | 0 | MIT | 2026-11-08 |
 | [Ajiu-yo/dsh-trae-bridge](https://github.com/Ajiu-yo/dsh-trae-bridge) | 如果你想用dsh生成完美提示词然后粘贴给trae来生成相应代码，我觉得你能用到它。免于手动复制粘贴，让dsh直接操作trae。 | JavaScript | 0 | MIT | 2026-12-05 |
 | [AkarinLiu/dsh-plugin-discourse](https://github.com/AkarinLiu/dsh-plugin-discourse) | Discourse administration and agent tools for the DeepSeek Harness: 16 tools for reading, posting, moderating, and administering a Discourse forum. | JavaScript | 0 | MIT | 2026-11-10 |
 | [alaxrpg/dsh-chatgpt-pip](https://github.com/alaxrpg/dsh-chatgpt-pip) | DSH 插件：ChatGPT 画中画小窗 + 把 ChatGPT 定稿计划回流到新 DSH 对话执行 | JavaScript | 0 | MIT | 2026-08-31 |
 | [aleksandr-ermakov/dsh-yandex-wiki](https://github.com/aleksandr-ermakov/dsh-yandex-wiki) | Коннектор Яндекс Вики для DeepSeek Harness: поиск, чтение, правка и удаление страниц, комментарии, вложенные файлы, мастер авторизации OAuth. Yandex Wiki connector for DeepSeek Harness: search, read, edit and delete pages, comments, attachments, OAuth setup wizard. | JavaScript | 0 | MIT | 2026-12-03 |
+| [alexey-marochkin/dsh-remote-cua-win](https://github.com/alexey-marochkin/dsh-remote-cua-win) | Удалённый Computer Use для Windows в DeepSeek Harness (DSH-плагин + standalone MCP-сервер поверх WinRM/PSRP + one-liner инсталлятор) | JavaScript | 0 | MIT | 2026-12-14 |
 | [alexz949/dsh-personal-agent](https://github.com/alexz949/dsh-personal-agent) | Personal assistant plugin for DeepSeek Harness (DSH) on macOS: Apple Calendar, Reminders, Notes, Mail drafts, a today note and a weekly journal. | JavaScript | 0 | MIT | 2026-11-16 |
 | [alfredhuang211/dsh-tailscale](https://github.com/alfredhuang211/dsh-tailscale) | DeepSeek Harness 插件：用内嵌 tsnet 节点把 Web GUI 接入 tailnet，手机等 tailnet 设备免令牌直连。 | JavaScript | 0 | MIT | 2026-12-01 |
 | [Algovate/dsh-channels](https://github.com/Algovate/dsh-channels) | WeChat and Telegram channels for DeepSeek Harness agents | TypeScript | 0 | MIT | 2026-11-17 |
@@ -1209,6 +1216,7 @@ DSH 插件全量目录的「集成与分享」分册 / The "Integrations & Shari
 | [cccccccccccccy/dsh-syncthing-pair](https://github.com/cccccccccccccy/dsh-syncthing-pair) | Two-way Syncthing folder pairing between two Macs over SSH, with a DSH Web panel and agent tool. | JavaScript | 0 | MIT | 2026-11-20 |
 | [cchenbin042/yuque-notes-plugin](https://github.com/cchenbin042/yuque-notes-plugin) | 把零散笔记（文本+图片）保存到语雀知识库，由模型自动分类；图片经 GitHub 图床上传（jsdelivr CDN）\| Save messy notes (text + images) to a Yuque knowledge base, auto-classified; images hosted via GitHub repo | TypeScript | 0 | — | 2026-08-16 |
 | [ceasarXuu/dsh-github-projects](https://github.com/ceasarXuu/dsh-github-projects) | GitHub Projects &amp; Issues for DeepSeek Harness: workspace project board, session issue tab + subtitles, agent bind tools. | JavaScript | 0 | MIT | 2026-11-22 |
+| [changjiang91/dsh-ef-heartbeat](https://github.com/changjiang91/dsh-ef-heartbeat) | DSH 版 EigenFlux 生物钟：每 N 小时叫醒她，执行一轮网络心跳 | JavaScript | 0 | — | 2026-12-13 |
 | [chanhaoxian5-ship-it/dsh-zotero](https://github.com/chanhaoxian5-ship-it/dsh-zotero) | Zotero Desktop integration for DeepSeek Harness: search, read indexed full text, import and export references. | Python | 0 | MIT | 2026-11-03 |
 | [Char-AAA/dsh-inbox-planner](https://github.com/Char-AAA/dsh-inbox-planner) | Mail → auto to-do + calendar for DeepSeek Harness (DSH) | JavaScript | 0 | MIT | 2026-11-13 |
 | [charlie-captain/dsh-feishu-bot](https://github.com/charlie-captain/dsh-feishu-bot) | 飞书 / Lark 远程控制 DeepSeek Harness（DSH），支持会话管理、动态状态卡片、审批与提问交互、文件收发和模型切换，通过 WebSocket 长连接接入，无需公网回调服务。 | JavaScript | 0 | MIT | 2026-12-04 |
@@ -1266,6 +1274,7 @@ DSH 插件全量目录的「集成与分享」分册 / The "Integrations & Shari
 | [dieWehmut/dsh-summary-relay](https://github.com/dieWehmut/dsh-summary-relay) | Explicit, immutable summary sharing between DeepSeek Harness hosts over LAN | JavaScript | 0 | MIT | 2026-12-05 |
 | [dingcang/dsh-tailnet-ingress](https://github.com/dingcang/dsh-tailnet-ingress) | Serves the loopback DSH Web UI on the machine's own private, CGNAT and tunnel IPv4 addresses, following the listener's port. | JavaScript | 0 | MIT | 2026-11-03 |
 | [Diomchen/dsh-cross-agent](https://github.com/Diomchen/dsh-cross-agent) | 局域网跨端 agent 会话：两台机器上的 DSH agent 互相下达指令、互传文件。 | JavaScript | 0 | MIT | 2026-11-11 |
+| [dongsheng123132/dsh-mailbox](https://github.com/dongsheng123132/dsh-mailbox) | Offline mailbox archive workbench for DeepSeek Harness: read exported .eml/.mbox without network or OAuth — inventory, triage, threading, attachment audit. | JavaScript | 0 | MIT | 2026-12-14 |
 | [doraasn/dsh-cloud-sync](https://github.com/doraasn/dsh-cloud-sync) | DSH 插件：把技能 / 插件源码 / DSH 配置 / 全局指令 / 可选加密凭据备份到任意 WebDAV（坚果云、Nextcloud、群晖、ownCloud、AList） | JavaScript | 0 | MIT | 2026-11-12 |
 | [DRAG0NM/Matlab-DSH](https://github.com/DRAG0NM/Matlab-DSH) | Run MATLAB locally (MATLAB / GNU Octave) or in your signed-in MATLAB Online session from DeepSeek Harness. | TypeScript | 0 | MIT | 2026-12-09 |
 | [dsh-plugin-collection/dsh-wakatime](https://github.com/dsh-plugin-collection/dsh-wakatime) | 给 DSH 加上 WakaTime 心跳上报：统计你在编辑器、终端与 AI 对话里花的时间，按项目 / 语言 / 类别归集，AI token 用量单独上报。｜ WakaTime heartbeat reporting for DSH: time across editors, terminals and AI sessions, split by project / language / category, with separate GenAI token reporting. | TypeScript | 0 | MIT | 2026-11-20 |
@@ -1289,6 +1298,7 @@ DSH 插件全量目录的「集成与分享」分册 / The "Integrations & Shari
 | [fabiomotta0311/dsh-linear-mcp](https://github.com/fabiomotta0311/dsh-linear-mcp) | Linear issues, projects and documents inside DeepSeek Harness, through Linear's official MCP server. | — | 0 | MIT | 2026-12-02 |
 | [fabulousnm/HiFairy](https://github.com/fabulousnm/HiFairy) | 模仿绝区零智能体Fairy,面向 Android 环境的agent助手 | Kotlin | 0 | — | 2026-11-30 |
 | [face-ang/dsh-liaojian](https://github.com/face-ang/dsh-liaojian) | 聊笺 · 微信 AI 工作台，DeepSeek Harness 插件 | JavaScript | 0 | — | 2026-11-14 |
+| [fackee/dsh-wecom-bot](https://github.com/fackee/dsh-wecom-bot) | 企业微信智能机器人桥（DeepSeek Harness 插件）：WebSocket 长连接、按用户持久会话、多机器人、群聊 @、流式回复。WeCom AI bot bridge for DSH with per-user durable sessions. | JavaScript | 0 | MIT | 2026-12-13 |
 | [FanetheDivine/dsh-plugin-lark-bridge](https://github.com/FanetheDivine/dsh-plugin-lark-bridge) | 借助 lark-cli，让 Agent 和你通信 | TypeScript | 0 | MIT | 2026-11-19 |
 | [FanFFF/dsh-qqbot-plus](https://github.com/FanFFF/dsh-qqbot-plus) | One-install DSH QQ bot bundle: gateway + vision + TTS + Bilibili | JavaScript | 0 | MIT | 2026-11-11 |
 | [FashionChen111/Mail-Assistant-Plugin](https://github.com/FashionChen111/Mail-Assistant-Plugin) | Draft-only, privacy-first Microsoft Exchange (EWS + NTLM) Mail Assistant plugin for DeepSeek Harness — folder ACL, @mail scoping, and Agent activity history. | JavaScript | 0 | MIT | 2026-11-26 |
@@ -1498,6 +1508,7 @@ DSH 插件全量目录的「集成与分享」分册 / The "Integrations & Shari
 | [Lenovo-Filez-AI/filez-cli-skill](https://github.com/Lenovo-Filez-AI/filez-cli-skill) | 适用于 DeepSeek Harness 的 Filez 企业网盘 CLI 技能包。 | Shell | 0 | — | 2026-12-06 |
 | [leonardoxr/dsh-companion](https://github.com/leonardoxr/dsh-companion) | Read-only workspace and session JSON API plugin for DeepSeek Harness native clients. | JavaScript | 0 | MIT | 2026-09-18 |
 | [leonathan369-droid/qq-bridge](https://github.com/leonathan369-droid/qq-bridge) | QQ Bridge for macOS —— DeepSeek Harness QQ 集成：DSH 设置页控制中心（真实健康检查 / 一键启停 / 运行模式 / QQ 专用模型与推理强度）+ LLBot 适配。上游 Derpyu520/qq-bridge 的衍生版（MIT）。 | JavaScript | 0 | MIT | 2026-10-24 |
+| [lhf6623/dsh-lan-chat](https://github.com/lhf6623/dsh-lan-chat) | 局域网聊天 | JavaScript | 0 | — | 2026-12-14 |
 | [li-shaozhe/dsh-chatops-mcp](https://github.com/li-shaozhe/dsh-chatops-mcp) | DeepSeek Harness connector hub: DingTalk (dws), Feishu (lark-cli) and Feishu Project (@lark-project/mcp) as MCP tool servers, plus a one-click connect panel. | JavaScript | 0 | MIT | 2026-11-04 |
 | [liancheng2020/dsh-aihot-radar](https://github.com/liancheng2020/dsh-aihot-radar) | AIHOT 雷达 · DSH 插件：Codex/Claude/Antigravity 额度重置实时推送 + AI 资讯 Agent 工具 + AI 日报 | JavaScript | 0 | MIT | 2026-11-20 |
 | [liancheng2020/dsh-balance-sentinel](https://github.com/liancheng2020/dsh-balance-sentinel) | DeepSeek 余额监控，低余额告警推送到飞书/钉钉，DSH 关闭后停止提醒。 | JavaScript | 0 | MIT | 2026-11-20 |
@@ -1624,6 +1635,7 @@ DSH 插件全量目录的「集成与分享」分册 / The "Integrations & Shari
 | [NetMind-AI/dsh-narra-channel](https://github.com/NetMind-AI/dsh-narra-channel) | Third-party DeepSeek Harness channel plugin for Narra Messenger | TypeScript | 0 | MIT | 2026-09-12 |
 | [newpage1/dsh-fishgirl-notify](https://github.com/newpage1/dsh-fishgirl-notify) | DSH 完成提醒：回合结束时由「肥鱼娘」在手机弹出「做好啦」通知（飞书 / ntfy / Web Push），并在页面内播放可爱动效 | JavaScript | 0 | MIT | 2026-11-09 |
 | [NiceMatrix-Technologies/omnifire-dsh-plugin](https://github.com/NiceMatrix-Technologies/omnifire-dsh-plugin) | OmniFire plugin for DeepSeek Harness (dsh): draft, schedule and publish social media posts, reply to comments and reviews, and track results. | TypeScript | 0 | MIT | 2026-12-09 |
+| [nickils/Relay-MCP](https://github.com/nickils/Relay-MCP) | Expose a DeepSeek Harness profile's tools to a remote MCP agent over one bearer-gated endpoint; the Harness still runs every call, so sandbox, approvals and workspace apply | JavaScript | 0 | MIT | 2026-12-13 |
 | [NickyWooden/dsh-halo](https://github.com/NickyWooden/dsh-halo) | deepseek harness plugin for halo blog,Publish session as a blog with one click | JavaScript | 0 | Apache-2.0 | 2026-09-28 |
 | [nienieai/dsh-canmv-k230-bridge](https://github.com/nienieai/dsh-canmv-k230-bridge) | DSH 动态插件：桥接 CanMV K230 开发板（悬浮面板 + 串口运行脚本与预览） | JavaScript | 0 | MIT | 2026-08-26 |
 | [nineoooo/dsh-qzone-echo](https://github.com/nineoooo/dsh-qzone-echo) | 把你本人发过的 QQ 空间说说收进本地库，自动分成思考/梦记/推荐三栏，可逐条人工纠正；配一个口令锁住的私人网页查看器，补回被接口截断的长文，按年月统计字数，备份配图。Cookie 只存本机。 | JavaScript | 0 | MIT | 2026-10-31 |
@@ -1665,6 +1677,7 @@ DSH 插件全量目录的「集成与分享」分册 / The "Integrations & Shari
 | [pgg-www/dsh-feishu-agent](https://github.com/pgg-www/dsh-feishu-agent) | 飞书智能体助手：把 DeepSeek Harness 接入飞书私聊与群聊（原消息回复、人工审核、延迟交付、细粒度授权、可视化面板） | Python | 0 | MIT | 2026-12-11 |
 | [phfb/dsh-qq-bot](https://github.com/phfb/dsh-qq-bot) | 把 QQ 私聊接进 DeepSeek Harness：私聊陪伴向的 DSH 插件（dsh-qq-bot + dsh-alive） | JavaScript | 0 | MIT | 2026-11-07 |
 | [PhoenixQian/dsh-codex-bridge](https://github.com/PhoenixQian/dsh-codex-bridge) | 同舟 Tongzhou — local Codex × DeepSeek Harness collaboration with shared, readable discussions. | JavaScript | 0 | MIT | 2026-11-09 |
+| [phoenixyun/dsh-feishu-group](https://github.com/phoenixyun/dsh-feishu-group) | 飞书（Lark）渠道插件 for DeepSeek Harness：在手机飞书里跟电脑上的 agent 对话，文件能双向发 | JavaScript | 0 | MIT | 2026-12-13 |
 | [PiaoLeDePiao/dsh-github-lite](https://github.com/PiaoLeDePiao/dsh-github-lite) | 轻量 GitHub 仓库管理插件 for DSH-andriod ：为了解决现有插件无法在我的手机上管理github能写的而做的插件，功能包含建库、批量上传（含 .github）、下载 Actions 构建产物、删除文件、Release 发布 | JavaScript | 0 | MIT | 2026-12-04 |
 | [pimili-app/dsh-jira](https://github.com/pimili-app/dsh-jira) | Jira tickets inside DeepSeek Harness: configurable visible spaces, multi-space and status filters, ticket detail, create/transition/comment, right-sidebar tab. | JavaScript | 0 | MIT | 2026-11-01 |
 | [poluce/dsh-chat-embed](https://github.com/poluce/dsh-chat-embed) | Multi-tab AI chat panel for the DeepSeek Harness desktop app: DeepSeek, 豆包, ChatGPT, MiniMax, Kimi, Gemini and Grok, each in its own webview and login partition | JavaScript | 0 | MIT | 2026-11-12 |
@@ -1708,6 +1721,7 @@ DSH 插件全量目录的「集成与分享」分册 / The "Integrations & Shari
 | [recued/dsh-recued](https://github.com/recued/dsh-recued) | Connects DeepSeek Harness to your own Recued server over MCP. | — | 0 | MIT | 2026-10-27 |
 | [RedreamR/dsh-remote-access](https://github.com/RedreamR/dsh-remote-access) | Access dsh webUI safely from remote. / 安全的远程访问dsh WebUI。 | TypeScript | 0 | MIT | 2026-09-12 |
 | [renlang119/dsh-web-mobile-pmsfh](https://github.com/renlang119/dsh-web-mobile-pmsfh) | DeepSeek Harness 的移动端页面插件，窄屏专用的独立对话界面，支持会话、附件、审批与工作区文件浏览，桌面端零改动。 A standalone mobile page for DeepSeek Harness with conversations, attachments, approvals and workspace file browsing. Desktop UI untouched. | JavaScript | 0 | MIT | 2026-11-12 |
+| [renqiancheng/dsh-serverchan-max-notify](https://github.com/renqiancheng/dsh-serverchan-max-notify) | DeepSeek Harness (DSH) plugin: ServerChan Max notifications for turn completion, classified model errors (rate limits, API key/auth failures), and pending user confirmations  DSH 插件：通过 Server酱 Max 推送回合完成、模型报错（速率超限/API 密钥错误等分类提醒）和待确认（提问/选择/批准）通知到手机 | JavaScript | 0 | MIT | 2026-12-13 |
 | [reshdh/dsh-remote-hub](https://github.com/reshdh/dsh-remote-hub) | Multi-host remote workspace hub for DeepSeek Harness: mobile PWA gateway, host-scoped workspace switcher, remote directory browser, model sync, and cross-host @ session references | JavaScript | 0 | NOASSERTION | 2026-11-12 |
 | [ReWebaiyu/dsh-qq](https://github.com/ReWebaiyu/dsh-qq) | DSH 插件：在本机 QQ（NapCat / OneBot 11）上收发消息、群里自动接话，带网页管理面板 | JavaScript | 0 | MIT | 2026-10-28 |
 | [RGarrido03/dsh-vorssaint](https://github.com/RGarrido03/dsh-vorssaint) | Report DeepSeek Harness usage, API value and live runs to Vorssaint. | TypeScript | 0 | MIT | 2026-11-05 |
@@ -1725,6 +1739,7 @@ DSH 插件全量目录的「集成与分享」分册 / The "Integrations & Shari
 | [rushxai/dsh-camera](https://github.com/rushxai/dsh-camera) | DSH 插件：局域网手机扫码拍照/选图，手动确认后直接发进当前对话（多图一条消息，不自动发送）。LAN phone camera → DSH chat, manual review &amp; send. | JavaScript | 0 | MIT | 2026-10-26 |
 | [RyensX/dsh-remote-gateway](https://github.com/RyensX/dsh-remote-gateway) | 提供安全的反向代理，使DeepSeek Harness可以远程访问，随时随地和AI对话。/ Provides a secure reverse proxy, enabling DeepSeek Harness to be accessed remotely and to converse with AI anytime, anywhere. | TypeScript | 0 | MIT | 2026-08-26 |
 | [SaltPlayingMaimai/FastVpsViewer](https://github.com/SaltPlayingMaimai/FastVpsViewer) | 一台能连 Claude/Codex 的 VPS，想开个浏览器又嫌远程桌面太重？按需拉起 Openbox 桌面，顺着 SSH 嵌进 DSH 右侧栏，用完自动释放——不常驻、不开公网端口。On-demand Openbox desktop for DSH. | JavaScript | 0 | MIT | 2026-11-25 |
+| [Saolence/dsh-remote-passkey](https://github.com/Saolence/dsh-remote-passkey) | 远程访问 · 用通行密钥登录 DeepSeek Harness Desktop，支持独立局域网转发与登录安全日志。 | JavaScript | 0 | — | 2026-12-13 |
 | [SAS-159/dsh-session-recap](https://github.com/SAS-159/dsh-session-recap) | Turn any DeepSeek Harness session into a shareable recap card: turns, tools, tokens, cache hit rate and peak/off-peak cost. | JavaScript | 0 | MIT | 2026-11-12 |
 | [sazzadurrahmaan/dsh-telegram](https://github.com/sazzadurrahmaan/dsh-telegram) | Telegram channel for DeepSeek Harness — chat with your agent from Telegram, with a deny-by-default allowlist and in-chat approval for destructive tools. | TypeScript | 0 | MIT | 2026-08-22 |
 | [scubiry-glitch/dsh-plugin-feishu-chat](https://github.com/scubiry-glitch/dsh-plugin-feishu-chat) | DSH Web 飞书对话查看器客户端插件：会话头部 💬 按钮展示与飞书 bot 的私聊记录（数据来自 OpenClaw 独立网关 agent 会话文件，同源路由） | JavaScript | 0 | MIT | 2026-09-12 |
@@ -1733,6 +1748,7 @@ DSH 插件全量目录的「集成与分享」分册 / The "Integrations & Shari
 | [SenuMirai/dsh-whale-qq](https://github.com/SenuMirai/dsh-whale-qq) | DSH 的 QQ 群聊插件：人设、记忆、主动搭话、语音、唱歌、表情包、日记 | JavaScript | 0 | MIT | 2026-11-09 |
 | [sftc-mcp/sftc-open-cli](https://github.com/sftc-mcp/sftc-open-cli) | 顺丰同城开放平台CLI工具 | JavaScript | 0 | — | 2026-11-11 |
 | [shallinta/dsh-session-gateway](https://github.com/shallinta/dsh-session-gateway) | 让外部 Agent 与 DSH 里已有的会话沟通 / Let external agents communicate with existing DSH sessions. | JavaScript | 0 | MIT | 2026-12-12 |
+| [shaobo0123/dsh-web-connect](https://github.com/shaobo0123/dsh-web-connect) | DSH LAN Bridge · 手机扫码，使用独立密码通过局域网 HTTPS 访问 DeepSeek Harness Windows 桌面版。 | JavaScript | 0 | — | 2026-12-13 |
 | [shengmk/dsh-webwhale-bili](https://github.com/shengmk/dsh-webwhale-bili) | B站账号自运营工作台（DSH 嵌入页） | JavaScript | 0 | MIT | 2026-11-13 |
 | [shenhua725/dsh-qq-console-v2](https://github.com/shenhua725/dsh-qq-console-v2) | Turn mobile QQ into a remote control for DeepSeek Harness (DSH plugin) | JavaScript | 0 | MIT | 2026-11-14 |
 | [shifan3/dsh-feishu-bridge](https://github.com/shifan3/dsh-feishu-bridge) | Feishu/Lark bridge plugin for the DeepSeek Harness (DSH): long-connection → agent → reply | JavaScript | 0 | MIT | 2026-08-17 |
@@ -1970,6 +1986,7 @@ DSH 插件全量目录的「集成与分享」分册 / The "Integrations & Shari
 | [YanYunCY/dsh-gateway-notify](https://github.com/YanYunCY/dsh-gateway-notify) | DeepSeek Harness (dsh) plugin: push to ntfy, Bark, Gotify, Server酱, Feishu, DingTalk, WeCom, Telegram or a webhook when a long agent turn ends, fails, or waits on approval. | JavaScript | 0 | MIT | 2026-11-07 |
 | [ycegg/dsh-a2a-doorbell](https://github.com/ycegg/dsh-a2a-doorbell) | A2A doorbell plugin for DeepSeek Harness: ring a local HTTP endpoint and wake a DSH session instantly. | JavaScript | 0 | MIT | 2026-11-22 |
 | [YE-ZINAN/dsh-lan-gate](https://github.com/YE-ZINAN/dsh-lan-gate) | LAN gateway for DeepSeek Harness. Use your desktop DSH from a phone or iPad over Wi-Fi, with per-device approval and a mobile layout. Nothing to install. | JavaScript | 0 | MIT | 2026-10-08 |
+| [yeeeverly-byte/eve-antigravity-acp](https://github.com/yeeeverly-byte/eve-antigravity-acp) | Eve Antigravity ACP for DSH · MIT fork of AlaIchhe/dsh-antigravity-acp with a local MCP bridge self-test | TypeScript | 0 | MIT | 2026-12-14 |
 | [yeerock/deepseek-harness-remote-control](https://github.com/yeerock/deepseek-harness-remote-control) | Remote Control for DeepSeek Harness — prompt-only Harness pairing, native remote windows, self-hosted edge | TypeScript | 0 | MIT | 2026-10-31 |
 | [YEHO-gg/dsh-mail-notify](https://github.com/YEHO-gg/dsh-mail-notify) | DSH 插件：让 AI 主动给你发邮件（长任务完成、巡检发现问题时），零依赖手写 SMTP。 | JavaScript | 0 | MIT | 2026-11-14 |
 | [yekz/dsh-pocket-plugin](https://github.com/yekz/dsh-pocket-plugin) | DSH Pocket: DSH host plugin, settings page and local proxy. 给手机访问开一道本机入口：密码与限速、局域网与公网入口、移动端样式适配。 | JavaScript | 0 | GPL-2.0 | 2026-12-01 |

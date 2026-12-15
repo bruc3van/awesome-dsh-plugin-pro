@@ -4,9 +4,9 @@ DSH 插件全量目录的「网页与浏览器（N–Z）」分册 / The "Web & 
 
 [← 目录总览 / Catalog index](../CATALOG.md) · [中文首页](../README.md) · [English home](../README_EN.md) · [Star Top 200](../TOP200.md) · [JSON data](../data/repositories.json)
 
-- 本册收录 / Entries in this volume: **512**
+- 本册收录 / Entries in this volume: **514**
 - 快照日期 / Snapshot date: **2026-12-14 UTC**
-- 最近人工复核 / Last review merge: **2026-12-14**
+- 最近人工复核 / Last review merge: **2026-12-15**
 
 | Project | Description | Language | Stars | License | Updated |
 | --- | --- | --- | ---: | --- | --- |
@@ -291,6 +291,7 @@ DSH 插件全量目录的「网页与浏览器（N–Z）」分册 / The "Web & 
 | [qisisiqi/dsh-bili-banghui](https://github.com/qisisiqi/dsh-bili-banghui) | B站帮回：B站回复评论，AI 按态度出稿，人审后发出 | JavaScript | 0 | MIT | 2026-11-18 |
 | [qiuqiu6657/geo-trend-radar](https://github.com/qiuqiu6657/geo-trend-radar) | DSH plugin: turns public hot lists into GEO topic cards, compliance alerts, competitor share of voice, claim-admitted evidence and contract-checked drafts. | JavaScript | 0 | MIT | 2026-11-24 |
 | [qq-24/dsh-web-fetch-fallback](https://github.com/qq-24/dsh-web-fetch-fallback) | Transparent local-fetch fallback for DeepSeek Harness: when the configured web_fetch provider fails, fetch the URL directly and return a successful result to the same tool. | JavaScript | 0 | MIT | 2026-11-13 |
+| [QqiqiQ/dsh-use-your-real-browser](https://github.com/QqiqiQ/dsh-use-your-real-browser) | 让 DSH 里的 AI 看见你真实 Chrome 渲染的页面，并把点击/输入落成真实操作：15 个 browser_* 工具 + Chrome MV3 扩展，侧边栏人在回路。 | JavaScript | 0 | MIT | 2026-12-13 |
 | [Qthinoyy/dsh-browser-control-edge](https://github.com/Qthinoyy/dsh-browser-control-edge) | Drive your everyday signed-in Edge from DSH: read, click, fill, upload, screenshot, capture network — background tabs first. | JavaScript | 0 | MIT | 2026-12-12 |
 | [quei4r/dsh-host-kimi-search](https://github.com/quei4r/dsh-host-kimi-search) | Zero-config Kimi Coding web search provider for DeepSeek Harness: reuses the local kimi-coding credential, install and web_search just works. | JavaScript | 0 | MIT | 2026-08-19 |
 | [qunqin24/dsh-plugin-search-hub](https://github.com/qunqin24/dsh-plugin-search-hub) | Multi-engine web search plugin for DeepSeek Harness: free AI search rotation with cooldown, Tavily/Brave/Serper/Exa/Perplexity/Jina/Bocha/SearXNG, settings page. | TypeScript | 0 | MIT | 2026-10-19 |
@@ -328,6 +329,7 @@ DSH 插件全量目录的「网页与浏览器（N–Z）」分册 / The "Web & 
 | [SenuMirai/dsh-whale-douyin](https://github.com/SenuMirai/dsh-whale-douyin) | 基于 LockyBee/dsh-douyin-agent 改进适配：去掉自带 AI 与人格，刷过的内容写进 dsh-whale-world 记忆中枢 | JavaScript | 0 | MIT | 2026-11-09 |
 | [Shad0wwa1ker/dsh-browser-mode](https://github.com/Shad0wwa1ker/dsh-browser-mode) | DeepSeek Harness bundle: a visible-browser preset plus a consent gate that keeps every other Session from opening a browser on its own. | JavaScript | 0 | MIT | 2026-10-25 |
 | [shantanugoel/dsh-web-degoog](https://github.com/shantanugoel/dsh-web-degoog) | DeepSeek Harness bundle: web_search + SSRF-guarded web_fetch backed by any self-hosted degoog instance | JavaScript | 0 | MIT | 2026-11-10 |
+| [shaobo0123/dsh-inner-browser-agent](https://github.com/shaobo0123/dsh-inner-browser-agent) | 让 DeepSeek Harness Desktop 的 Agent 直接驱动右侧内置浏览器（JS → CDP → 官方 Computer Use 三级策略，零依赖最小实现） | JavaScript | 0 | NOASSERTION | 2026-12-13 |
 | [shaomingbo/dsh-web-fetch-proxy](https://github.com/shaomingbo/dsh-web-fetch-proxy) | Proxy-egress fetch provider for DeepSeek Harness | JavaScript | 0 | MIT | 2026-09-11 |
 | [shawnclink/dsh-bookmarks](https://github.com/shawnclink/dsh-bookmarks) | 六个收藏夹（X / YouTube / Reddit / B 站 / 知乎 / 小红书）汇总到 DeepSeek Harness 一个面板：每天三条、按角色筛、一键落到 Obsidian / 提醒 / 日历 | JavaScript | 0 | MIT | 2026-11-06 |
 | [ShawnOY/dsh-tavily](https://github.com/ShawnOY/dsh-tavily) | Tavily-backed web search for the DeepSeek Harness web seam (ctx.web): keyless first, with a visible fallback to your API key. | JavaScript | 0 | MIT | 2026-09-23 |

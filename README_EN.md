@@ -46,48 +46,48 @@ No extra plugin required — add the curated index directly to DSH's built-in Di
 ## 🗺️ Ecosystem at a glance
 
 <!-- dsh:panorama:start -->
-As of 2026-12-14 the catalog lists **34,833** verified repositories. Here is the shape of it:
+As of 2026-12-14 the catalog lists **35,078** verified repositories. Here is the shape of it:
 
 ```mermaid
 mindmap
-  root((DSH ecosystem 34833))
-    UI and experience · 8618
+  root((DSH ecosystem 35078))
+    UI and experience · 8692
       Usage and billing panels
       Sidebar workbenches
       Skins and desktop pets
       Notifications and input
-    Agents automation workflows · 5790
+    Agents automation workflows · 5838
       Session and context management
       Scheduled loops and event wakeups
       Approval budget and checkpoints
-    Developer tools · 5530
+    Developer tools · 5564
       Git and diff
       Model gateways and keys
       Debugging and diagnostics
-    Utilities and more · 3893
+    Utilities and more · 3915
       Files and encodings
       Format conversion
-    Knowledge and research · 2414
+    Knowledge and research · 2430
       Knowledge bases and cross-session memory
       Deep research
       Academia and math
-    Design media and vision · 2383
+    Design media and vision · 2396
       Image understanding and OCR
       Design canvas and UI restoration
       Speech synthesis and recognition
-    Integrations and sharing · 2049
+    Integrations and sharing · 2066
       Chat import and sharing
       Remote access
       IM and external integrations
-    Ecosystem and resources · 1875
+    Ecosystem and resources · 1886
       Plugin markets and registries
       Skill libraries and plugin managers
       Templates and scaffolds
-    Web and browser · 1160
+    Web and browser · 1164
       Browser bridge and page control
       Web search with citations
       Archiving and web forensics
-    Multi-agent orchestration · 1121
+    Multi-agent orchestration · 1127
       Subagents and orchestration boards
       Fleets and agent teams
       Role division and acceptance checks
@@ -355,14 +355,14 @@ Community popularity by stars, from the 2026-12-14 snapshot. Repositories riding
 Screened recent projects, updated from time to time:
 
 | Project | Description | Created |
-| [16bh/dsh-pdf-study](https://github.com/16bh/dsh-pdf-study) | Sidebar PDF reader: import local files, resume, highlight, and ask about the selection or the current page. | 2026-12-11 |
-| [793788ppp-create/ai-group-chat-skill](https://github.com/793788ppp-create/ai-group-chat-skill) | Multiple models take turns on one topic, rebut each other, with API health checks, usage stats, and a budget fuse. | 2026-12-12 |
-| [pengivy-yan/dsh-mail](https://github.com/pengivy-yan/dsh-mail) | Sidebar mail workspace: multi-account IMAP, Gmail/Outlook web login, plaintext send, and sandboxed reading. | 2026-12-12 |
-| [vntoshkv/dsh-telegram-bridge](https://github.com/vntoshkv/dsh-telegram-bridge) | A Telegram bot long-polls inside the Harness process: chats share the session, approvals and questions return via buttons. | 2026-12-09 |
-| [8mbdpw7d9m-maker/beadvoxel-workbench](https://github.com/8mbdpw7d9m-maker/beadvoxel-workbench) | Turns character art into assemblable 3D fuse-bead plans: voxelize, interlocking parts, build order, and A3 sheets. | 2026-12-12 |
-| [9527ttt/dsh-selfwake](https://github.com/9527ttt/dsh-selfwake) | Alarms for a session: wake it with a suggestion, let it schedule the next hop, gated by hours and count. | 2026-12-13 |
-| [anthony1x6000/dsh-telemetry-shield](https://github.com/anthony1x6000/dsh-telemetry-shield) | Intercepts OTLP export and masks session-log environment fields; after a host upgrade, prompts a telemetry re-check. | 2026-12-12 |
-| [timbrerere/dsh-headless-browser](https://github.com/timbrerere/dsh-headless-browser) | A private headless Chromium for the agent: navigate, click, type, screenshot, evaluate; tabs belong to the session. | 2026-12-12 |
+| [Xintao-H/dsh-lumatide](https://github.com/Xintao-H/dsh-lumatide) | Typing ripples and a bottom aurora theme, plus a session board, a desktop pet, and per-model reasoning-effort memory. | 2026-11-26 |
+| [savormundane/miliastra-wonderland-plugin](https://github.com/savormundane/miliastra-wonderland-plugin) | Genshin Miliastra Wonderland creator tools: inspect node ports, format Lua, compile graphs, review GIL, and make UI assets. | 2026-11-15 |
+| [shkzhang/dsh-latex-workshop](https://github.com/shkzhang/dsh-latex-workshop) | Multi-file LaTeX workbench: live preview, 3-way SyncTeX, bilingual math translation, and paper-level diffs. | 2026-12-14 |
+| [HCY-PNG-png/dsh-auto-cad](https://github.com/HCY-PNG-png/dsh-auto-cad) | Drive AutoCAD over COM: read, draw, plot, BOM, and national-standard title blocks. | 2026-12-08 |
+| [Tianyichi123/redline](https://github.com/Tianyichi123/redline) | Draw red circles on a running app, hand the visual notes to the agent, then compare or rewind. | 2026-12-13 |
+| [foxsave1015/bilibili-toolkit](https://github.com/foxsave1015/bilibili-toolkit) | Bounded Bilibili reads, QR login, and confirmed comments, likes, and coins for the session. | 2026-12-12 |
+| [AkeFun/dsh-handoff-note](https://github.com/AkeFun/dsh-handoff-note) | Structured sticky notes stay in the system prompt; when context fills, they replace the model summary for a window swap. | 2026-12-13 |
+| [gsskvn/dsh-antigravity-bridge](https://github.com/gsskvn/dsh-antigravity-bridge) | Bridge Antigravity, Claude Code, Codex, and Cursor into the live DSH session. | 2026-12-13 |
 
 ## 📣 Author showcase
 
@@ -393,7 +393,7 @@ Self-submitted recommendations from plugin authors, following the [contributing 
 - **Market data (npm feed):** [awesome-dsh-plugin-feed](https://www.npmjs.com/package/awesome-dsh-plugin-feed) publishes `market-catalog-v4.json` (schema 4 compact catalog with install status and mappings, the subscription, and editorial picks) and `packages.json` (the install-mapping source). It is projected by `scripts/safe-market-catalog.mjs`, packaged by `publish-npm-feed.mjs`, and mirrored through npmmirror. Schema 3 has been retired. See the [consumer specification](https://github.com/bruc3van/dsh-market-pro/blob/master/docs/market-json-spec.md).
 - **Chinese by default, bilingual:** native readability for the main audience, with a dedicated English entry point.
 
-As of 2026-12-14, the catalog lists **34,833** repositories across **42** primary languages; **32,054** declare a license and **34,419** are neither archived nor disabled (the catalog updates after each review merge — see [CATALOG.md](./CATALOG.md) for current numbers).
+As of 2026-12-14, the catalog lists **35,078** repositories across **43** primary languages; **32,275** declare a license and **34,663** are neither archived nor disabled (the catalog updates after each review merge — see [CATALOG.md](./CATALOG.md) for current numbers).
 
 ## ⚠️ Usage & safety
 

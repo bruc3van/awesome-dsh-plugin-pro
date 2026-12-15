@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-14",
+  "updated_at": "2026-12-15",
   "title_zh": "编辑精选",
   "title_en": "Editor's Picks",
   "entries": [
@@ -817,8 +817,8 @@
       "description": "动态同步模型目录，自动监测账户余额并保持可用模型信息更新"
     },
     {
-      "full_name": "zhiyuanvision-lang/InkMap",
-      "description": "双向编辑 Markdown 思维导图和 Mermaid 流程图，并可在多种客户端中使用"
+      "full_name": "HCY-PNG-png/dsh-auto-cad",
+      "description": "用 COM 驱动 AutoCAD：读图、绘图、出图、BOM 与国标图框，把图纸任务交给会话内工具"
     },
     {
       "full_name": "Applepinea/dsh-qq-access",
@@ -1009,8 +1009,8 @@
       "description": "每个会话都能记住要点、管理技能、审查自己的工作，还能合并重复技能、清理闲置技能。"
     },
     {
-      "full_name": "zhiyuanvision-lang/ClaimDiff",
-      "description": "核对 AI 声称改动与真实 git diff：可点击逐项导读与漏改预警"
+      "full_name": "CN751/dsh-repo-memory",
+      "description": "为仓库建本地符号索引：大纲、检索、读函数体、追引用，并可导出 AGENTS.md"
     },
     {
       "full_name": "Awenforever/dsh-multiview",

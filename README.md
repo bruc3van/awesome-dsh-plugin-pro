@@ -46,48 +46,48 @@
 ## 🗺️ 生态全景
 
 <!-- dsh:panorama:start -->
-截至 2026-12-14 共收录 **34833** 个经核实的仓库。它们长这样：
+截至 2026-12-14 共收录 **35078** 个经核实的仓库。它们长这样：
 
 ```mermaid
 mindmap
-  root((DSH 插件生态 34833))
-    界面与体验 · 8618
+  root((DSH 插件生态 35078))
+    界面与体验 · 8692
       用量与计费面板
       侧边栏工作台
       皮肤与桌面宠物
       通知与输入增强
-    Agent 自动化与工作流 · 5790
+    Agent 自动化与工作流 · 5838
       会话与上下文管理
       定时循环与事件唤醒
       审批、预算与检查点
-    开发者工具 · 5530
+    开发者工具 · 5564
       Git 与 diff
       模型网关与密钥
       调试与诊断
-    实用工具与其他 · 3893
+    实用工具与其他 · 3915
       文件与编码
       格式转换
-    知识与研究 · 2414
+    知识与研究 · 2430
       知识库与跨会话记忆
       深度研究
       学术与数学
-    设计媒体与视觉 · 2383
+    设计媒体与视觉 · 2396
       图片理解与 OCR
       设计画布与 UI 还原
       语音合成与识别
-    集成与分享 · 2049
+    集成与分享 · 2066
       会话导入与分享
       远程访问
       IM 与外部集成
-    生态与资源 · 1875
+    生态与资源 · 1886
       插件市场与注册表
       技能库与插件管家
       开发模板与脚手架
-    网页与浏览器 · 1160
+    网页与浏览器 · 1164
       浏览器桥接与页面操作
       网页搜索与引用
       归档与网页取证
-    多 Agent 编排协作 · 1121
+    多 Agent 编排协作 · 1127
       子代理与编排看板
       舰队与团队协作
       角色分工与任务验收
@@ -355,14 +355,14 @@ mindmap
 近期筛选收录的新项目，不定期更新：
 
 | 项目 | 简介 | 创建日期 |
-| [16bh/dsh-pdf-study](https://github.com/16bh/dsh-pdf-study) | 在侧栏阅读台导入本地 PDF，支持续读、划线批注，并就地针对选文或本页问答。 | 2026-12-11 |
-| [793788ppp-create/ai-group-chat-skill](https://github.com/793788ppp-create/ai-group-chat-skill) | 让多个模型在同一话题轮流发言、互相反驳，并检测 API、统计用量与预算熔断。 | 2026-12-12 |
-| [pengivy-yan/dsh-mail](https://github.com/pengivy-yan/dsh-mail) | 侧栏邮件工作区：多账户 IMAP 收件、Gmail/Outlook 网页登录、纯文本发信与沙箱阅读。 | 2026-12-12 |
-| [vntoshkv/dsh-telegram-bridge](https://github.com/vntoshkv/dsh-telegram-bridge) | Telegram 机器人跑在 Harness 进程内长轮询：聊天即同一会话，审批与提问用按钮回传。 | 2026-12-09 |
-| [8mbdpw7d9m-maker/beadvoxel-workbench](https://github.com/8mbdpw7d9m-maker/beadvoxel-workbench) | 把角色原画做成可装配立体拼豆图纸：体素建模、互锁拆件、拼接顺序与 A3 总图。 | 2026-12-12 |
-| [9527ttt/dsh-selfwake](https://github.com/9527ttt/dsh-selfwake) | 给指定会话装闹钟：到点唤醒并带建议，会话可自行安排下一跳，受时段与次数闸门约束。 | 2026-12-13 |
-| [anthony1x6000/dsh-telemetry-shield](https://github.com/anthony1x6000/dsh-telemetry-shield) | 拦截 OTLP 上报并掩码会话日志环境字段，宿主升级后弹出遥测复查提示。 | 2026-12-12 |
-| [timbrerere/dsh-headless-browser](https://github.com/timbrerere/dsh-headless-browser) | 给 Agent 一台隔离的无头 Chromium：打开、点击、输入、截图、求值，标签页按会话归属。 | 2026-12-12 |
+| [Xintao-H/dsh-lumatide](https://github.com/Xintao-H/dsh-lumatide) | 打字涟漪与底部极光主题，附会话活动看板、桌宠和按模型记忆的推理档位。 | 2026-11-26 |
+| [savormundane/miliastra-wonderland-plugin](https://github.com/savormundane/miliastra-wonderland-plugin) | 原神千星奇域创作者插件：查节点端口、排 Lua、编译节点图、审 GIL 与做界面素材。 | 2026-11-15 |
+| [shkzhang/dsh-latex-workshop](https://github.com/shkzhang/dsh-latex-workshop) | 多文件 LaTeX 工作台：实时预览、三向 SyncTeX、双语公式翻译与论文级对比。 | 2026-12-14 |
+| [HCY-PNG-png/dsh-auto-cad](https://github.com/HCY-PNG-png/dsh-auto-cad) | 用 COM 驱动 AutoCAD：读图绘图出图、BOM 与国标图框。 | 2026-12-08 |
+| [Tianyichi123/redline](https://github.com/Tianyichi123/redline) | 在运行中的应用上画红圈标问题，把视觉批注交给 Agent 并对照回放。 | 2026-12-13 |
+| [foxsave1015/bilibili-toolkit](https://github.com/foxsave1015/bilibili-toolkit) | 给会话加上 B 站有界读取、扫码登录，以及需确认的评论点赞投币。 | 2026-12-12 |
+| [AkeFun/dsh-handoff-note](https://github.com/AkeFun/dsh-handoff-note) | 结构化便签常驻系统提示，上下文满时用便签装配换窗替代模型摘要。 | 2026-12-13 |
+| [gsskvn/dsh-antigravity-bridge](https://github.com/gsskvn/dsh-antigravity-bridge) | 把 Antigravity、Claude Code、Codex、Cursor 接到当前 DSH 会话协作。 | 2026-12-13 |
 
 ## 📣 作者自荐
 
@@ -393,7 +393,7 @@ mindmap
 - **市场数据（npm feed）：** [awesome-dsh-plugin-feed](https://www.npmjs.com/package/awesome-dsh-plugin-feed) 发布 `market-catalog-v4.json`（schema 4 紧凑目录：含安装状态与映射、官方订阅及编辑精选）和 `packages.json`（安装映射源）；由 `scripts/safe-market-catalog.mjs` 投影、`publish-npm-feed.mjs` 打包，国内经 npmmirror 镜像分发。schema 3 已下线。字段见下游的[消费协议](https://github.com/bruc3van/dsh-market-pro/blob/master/docs/market-json-spec.md)。
 - **中文默认，中英双语：** 普通用户可以直接理解，英文读者也有独立入口。
 
-截至 2026-12-14，全量目录收录 **34833** 个仓库、**42** 种主要语言；其中 **32054** 个声明了许可证，**34419** 个未归档且未禁用（目录随审核合并更新，最新统计以 [CATALOG.md](./CATALOG.md) 为准）。
+截至 2026-12-14，全量目录收录 **35078** 个仓库、**43** 种主要语言；其中 **32275** 个声明了许可证，**34663** 个未归档且未禁用（目录随审核合并更新，最新统计以 [CATALOG.md](./CATALOG.md) 为准）。
 
 ## ⚠️ 使用与安全
 

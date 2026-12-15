@@ -4,9 +4,9 @@ DSH 插件全量目录的「开发者工具（N–S）」分册 / The "Developer
 
 [← 目录总览 / Catalog index](../CATALOG.md) · [中文首页](../README.md) · [English home](../README_EN.md) · [Star Top 200](../TOP200.md) · [JSON data](../data/repositories.json)
 
-- 本册收录 / Entries in this volume: **981**
+- 本册收录 / Entries in this volume: **986**
 - 快照日期 / Snapshot date: **2026-12-14 UTC**
-- 最近人工复核 / Last review merge: **2026-12-14**
+- 最近人工复核 / Last review merge: **2026-12-15**
 
 | Project | Description | Language | Stars | License | Updated |
 | --- | --- | --- | ---: | --- | --- |
@@ -436,6 +436,7 @@ DSH 插件全量目录的「开发者工具（N–S）」分册 / The "Developer
 | [saigonyangan/dsh-plugin-x6-core](https://github.com/saigonyangan/dsh-plugin-x6-core) | X6 dsh plugin dsh-plugin-x6-core | TypeScript | 1 | MIT | 2026-12-01 |
 | [SailingLoong/loongport-dsh](https://github.com/SailingLoong/loongport-dsh) | LoongPort npm setup CLI for DeepSeek Harness (dsh) OpenAI-compatible routes | TypeScript | 1 | MIT | 2026-09-12 |
 | [sakikoTGW/dsh-plugin-tailor](https://github.com/sakikoTGW/dsh-plugin-tailor) | Make a repository look and read like it is ready to ship: 8-dimension / 44-check audit, 3 README layout engines, a 12-file deterministic brand kit with WCAG contrast QA, bilingual drafts, and pre-release verification. DSH plugin + CLI. | JavaScript | 1 | MIT | 2026-11-07 |
+| [SamyiHu/serialkit](https://github.com/SamyiHu/serialkit) | Serial console, MCP server &amp; DSH plugin for AI agents to talk to UART devices — backed by a native Rust daemon. | JavaScript | 1 | MIT | 2026-12-13 |
 | [sandersyao/dsh-credentials-mysql](https://github.com/sandersyao/dsh-credentials-mysql) | DeepSeek Harness 基于 MySQL 的后端凭证库插件 (ctx.credentials) | TypeScript | 1 | MIT | 2026-09-10 |
 | [sanmumu-325/dsh-doubao-client](https://github.com/sanmumu-325/dsh-doubao-client) | Expose the models of a locally running Doubao desktop client as a DeepSeek Harness provider: all twelve catalog models in ordinary chat mode, real image input through the client's own upload channel, subscription quota query, a local character-based usage ledger, and strict-JSON tool emulation. Unof | JavaScript | 1 | MIT | 2026-11-19 |
 | [scientificmaniac/dsh-vm-control](https://github.com/scientificmaniac/dsh-vm-control) | DeepSeek Harness 的 VMware 虚拟机管理插件：电源、快照、实时占用、网络配置与 VMX 参数，一处管完。 | JavaScript | 1 | MIT | 2026-11-16 |
@@ -657,6 +658,7 @@ DSH 插件全量目录的「开发者工具（N–S）」分册 / The "Developer
 | [pimili-app/dsh-maestro-progress](https://github.com/pimili-app/dsh-maestro-progress) | Maestro UI test runs inside DeepSeek Harness: live flow and step progress, composed scenarios, target devices, run logs, screenshots and a right-sidebar tab. | JavaScript | 0 | MIT | 2026-10-31 |
 | [PineappleTwilight/dsh-plugin-opencode-useragent](https://github.com/PineappleTwilight/dsh-plugin-opencode-useragent) | Patches opencode to not make the provider always fail | JavaScript | 0 | — | 2026-08-17 |
 | [pipipigu/dsh-ssh-control](https://github.com/pipipigu/dsh-ssh-control) | Unified, non-intrusive SSH control center for DeepSeek Harness (DSH) | TypeScript | 0 | Apache-2.0 | 2026-09-02 |
+| [PlainfoldTools/dsh-mcpp](https://github.com/PlainfoldTools/dsh-mcpp) | MCP++ 聚合网关的 dsh 插件版：对外 drop-in HTTP 网关（同端口、同 config.yaml）+ dsh 原生 mcp__* 工具面 + 侧栏管理页 + preset 作用域工具面 | JavaScript | 0 | MIT | 2026-12-14 |
 | [PluieM/dsh-request-injector](https://github.com/PluieM/dsh-request-injector) | A DSH (DeepSeek Harness) plugin that injects custom HTTP headers into downstream model requests, matched by provider / model / host. Header values may contain \`${variable}\` placeholders, evaluated only when the request is actually sent. | JavaScript | 0 | MIT | 2026-11-10 |
 | [po-et/dsh-har-triage](https://github.com/po-et/dsh-har-triage) | Offline HAR diagnostics with minimal evidence for DeepSeek Harness | JavaScript | 0 | MIT | 2026-10-28 |
 | [po-et/dsh-http-probe](https://github.com/po-et/dsh-http-probe) | DeepSeek Harness plugin: http_probe tool — check status, latency and headers of any HTTP endpoint. | JavaScript | 0 | MIT | 2026-10-22 |
@@ -876,6 +878,8 @@ DSH 插件全量目录的「开发者工具（N–S）」分册 / The "Developer
 | [simons-jiang/dsh-data-window](https://github.com/simons-jiang/dsh-data-window) | A database window for DeepSeek Harness: reads the workspace's own Spring/Nacos config, browses instances, databases, tables and columns, and runs read-only SQL in one workbench per database. | JavaScript | 0 | MIT | 2026-12-04 |
 | [simpleobj/dsh-web-login](https://github.com/simpleobj/dsh-web-login) | 轻量版 DSH Web 登录插件：用账号密码替代启动 token 链接，单实例单用户，scrypt 加密存储，无额外依赖。 | JavaScript | 0 | MIT | 2026-11-17 |
 | [singei8/DSH-TOKEN-feiyong](https://github.com/singei8/DSH-TOKEN-feiyong) | DSH（DeepSeek Harness）动态 Cordis 计费插件：按官方价目表逐笔计算 token 花费（缓存命中 / 未命中 / 输出），高峰低谷分时计价，含账户余额、单次与本对话统计，数据本地持久化。 | JavaScript | 0 | MIT | 2026-09-20 |
+| [sinogate-hq/dsh-plugin-shenkongdu](https://github.com/sinogate-hq/dsh-plugin-shenkongdu) | 深空渡（Shenkongdu）DeepSeek Harness 插件：一键接入全系国产旗舰模型（DeepSeek V4.1 / Qwen4-Max / GLM-5.4 / Kimi-K3.1-Pro）+ Seedream 生图与多模型对比工具 | JavaScript | 0 | MIT | 2026-12-13 |
+| [sinogate-hq/dsh-plugin-sinogate](https://github.com/sinogate-hq/dsh-plugin-sinogate) | SinoGate (sinogate.ai) plugin for DeepSeek Harness: one-click provider for China's frontier LLMs with Stripe USD billing + Seedream image gen &amp; model comparison tools | JavaScript | 0 | — | 2026-12-13 |
 | [sinyookkkk/godogen-dsh](https://github.com/sinyookkkk/godogen-dsh) | Godogen engine-guide and asset-gen skills for DeepSeek Harness | Python | 0 | NOASSERTION | 2026-11-28 |
 | [Siom126/dsh-plugin-storage-inspector](https://github.com/Siom126/dsh-plugin-storage-inspector) | DeepSeek Harness local storage analyzer &amp; read-only cross-project dependency governance plugin | JavaScript | 0 | MIT | 2026-11-08 |
 | [SiriusWJ/dsh-kimi-code-oauth](https://github.com/SiriusWJ/dsh-kimi-code-oauth) | DeepSeek Harness plugin for Kimi Code subscription OAuth | JavaScript | 0 | NOASSERTION | 2026-09-29 |
@@ -980,6 +984,7 @@ DSH 插件全量目录的「开发者工具（N–S）」分册 / The "Developer
 | [super-ding/dsh-influxdb](https://github.com/super-ding/dsh-influxdb) | DeepSeek Harness 的 InfluxDB 2.x 插件：6 个智能体工具加一个侧边面板，可执行 Flux 查询、查看 schema 与 bucket、管理连接、写入 line protocol。 | JavaScript | 0 | MIT | 2026-11-10 |
 | [SuperPaiGu/dsh-mcp-panel](https://github.com/SuperPaiGu/dsh-mcp-panel) | DSH MCP 管理面板：在设置-插件中查看并启停已安装的 MCP 服务器 | JavaScript | 0 | — | 2026-08-21 |
 | [superslash-rico/dsh-plugin-slashx-gateway](https://github.com/superslash-rico/dsh-plugin-slashx-gateway) | DeepSeek Harness host bundle for SlashX request, response, rich media, async callbacks, and complete token metering | JavaScript | 0 | MIT | 2026-09-12 |
+| [supertiny99/dsh-project-radar](https://github.com/supertiny99/dsh-project-radar) | DSH 项目雷达：发现并索引散落在磁盘各处的 git 仓库，按活跃 / 待处理 / 休眠 / 无远程分诊，快速检索与打开 | JavaScript | 0 | MIT | 2026-12-13 |
 | [supery0ung/dsh-recovery-center](https://github.com/supery0ung/dsh-recovery-center) | Local plugin recovery points and an independent emergency recovery UI for DeepSeek Harness. English / 中文. | JavaScript | 0 | MIT | 2026-09-05 |
 | [Surenkh/dsh-visual-sandbox](https://github.com/Surenkh/dsh-visual-sandbox) | Annotatable UI preview for DeepSeek Harness: four responsive frames, element-level Edit UI, and exact surgical targets sent to the agent. | JavaScript | 0 | MIT | 2026-11-06 |
 | [Suxeca/dsh-plugin-repo-auditor](https://github.com/Suxeca/dsh-plugin-repo-auditor) | DSH native plugin: audit GitHub repos for fake stars, stargazer bot farms and hollow codebases using CMU StarScout heuristics, plus static supply-chain and sensitive-permission inspection. | — | 0 | MIT | 2026-10-14 |
