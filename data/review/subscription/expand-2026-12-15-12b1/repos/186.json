@@ -1,0 +1,58 @@
+{
+  "full_name": "GameGeek-Saikel/dsh-superagent-remote",
+  "originalPosition": 186,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 186,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-15T12:12:27.700Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "c49d0fdb0149f2eadfc902aec6b7c5dda43eaf5c0b2bbe33b3c311c4a2611a79",
+      "url": "https://github.com/GameGeek-Saikel/dsh-superagent-remote/blob/c35708a2b2c7fb047222fdb6b70f9c5958841590/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    },
+    {
+      "path": "README.zh-CN.md",
+      "sha256": "697d799a16f9ff79ade1b083966cc2c2bd4454e71655ab9bee89cf772714502c",
+      "url": "https://github.com/GameGeek-Saikel/dsh-superagent-remote/blob/c35708a2b2c7fb047222fdb6b70f9c5958841590/README.zh-CN.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@gamegeek-saikel/dsh-superagent-remote",
+      "version": "0.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/GameGeek-Saikel/dsh-superagent-remote",
+        "commit": "c35708a2b2c7fb047222fdb6b70f9c5958841590"
+      },
+      "manifestSha256": "070f891da6ec07f3e49b054504d8f593654ad04527678948119bf756a4891399",
+      "manifestUrl": "https://github.com/GameGeek-Saikel/dsh-superagent-remote/blob/c35708a2b2c7fb047222fdb6b70f9c5958841590/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/GameGeek-Saikel/dsh-superagent-remote",
+    "commit": "c35708a2b2c7fb047222fdb6b70f9c5958841590",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "manual_install_review",
+  "finishedAt": "2026-12-15T12:12:32.928Z"
+}

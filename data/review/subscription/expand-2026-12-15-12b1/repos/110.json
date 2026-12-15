@@ -1,0 +1,50 @@
+{
+  "full_name": "Fengdan123-123/film-showcase",
+  "originalPosition": 110,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 110,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-15T12:11:57.494Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "701d35c8c8d9d243c6aaea921eab11e55c761a64918d74740982d748d429d554",
+      "url": "https://github.com/Fengdan123-123/film-showcase/blob/f32056bc6294045e968b28315da6760e0ba79f72/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@local/film-showcase",
+      "version": "0.2.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Fengdan123-123/film-showcase",
+        "commit": "f32056bc6294045e968b28315da6760e0ba79f72"
+      },
+      "manifestSha256": "dbbc64bf1c3eb65edfe271e60270cb2f6b0c9ce0c97c62e378c5d4a38e13a0f5",
+      "manifestUrl": "https://github.com/Fengdan123-123/film-showcase/blob/f32056bc6294045e968b28315da6760e0ba79f72/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Fengdan123-123/film-showcase",
+    "commit": "f32056bc6294045e968b28315da6760e0ba79f72",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-15T12:11:59.238Z"
+}

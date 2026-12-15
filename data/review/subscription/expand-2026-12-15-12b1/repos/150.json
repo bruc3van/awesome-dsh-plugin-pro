@@ -1,0 +1,50 @@
+{
+  "full_name": "Frost-rA9/dsh-theme-everforest",
+  "originalPosition": 150,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 150,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-15T12:12:13.063Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "912e0df088b6b3debfaa261877e562fd71098fb197b2a064c46bc0f932afe230",
+      "url": "https://github.com/Frost-rA9/dsh-theme-everforest/blob/d319b52cc99f4c0e6c77803386d656797c89e9e5/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@local/dsh-theme-everforest",
+      "version": "1.0.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Frost-rA9/dsh-theme-everforest",
+        "commit": "d319b52cc99f4c0e6c77803386d656797c89e9e5"
+      },
+      "manifestSha256": "6a8f31f836bae0df68b5b37f9b51a1fb130fe8c3ef257510fe610551ce8ee732",
+      "manifestUrl": "https://github.com/Frost-rA9/dsh-theme-everforest/blob/d319b52cc99f4c0e6c77803386d656797c89e9e5/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Frost-rA9/dsh-theme-everforest",
+    "commit": "d319b52cc99f4c0e6c77803386d656797c89e9e5",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-15T12:12:14.790Z"
+}

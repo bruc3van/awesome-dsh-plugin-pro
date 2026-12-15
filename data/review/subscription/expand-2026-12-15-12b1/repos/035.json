@@ -1,0 +1,78 @@
+{
+  "full_name": "Enoseboy/dsh-float-balance",
+  "originalPosition": 35,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 35,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-15T12:11:31.289Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "388bd6f0b38de8bf02f53abf9d455c3466c9bca82f255c1050501439d732e548",
+      "url": "https://github.com/Enoseboy/dsh-float-balance/blob/4928cd8fd27517d369d88cadfc394ca588e5e270/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "https://github.com/Enoseboy/dsh-float-balance",
+          "command": "dsh plugin add https://github.com/Enoseboy/dsh-float-balance",
+          "profile": "default"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-float-balance",
+      "version": "0.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Enoseboy/dsh-float-balance",
+        "commit": "4928cd8fd27517d369d88cadfc394ca588e5e270"
+      },
+      "manifestSha256": "125913e294ea5bbdac2eb26b5e790499120bf8f002f359542c4520a970b62d35",
+      "manifestUrl": "https://github.com/Enoseboy/dsh-float-balance/blob/4928cd8fd27517d369d88cadfc394ca588e5e270/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-float-balance",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1796657279,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Enoseboy/dsh-float-balance",
+              "commit": "4928cd8fd27517d369d88cadfc394ca588e5e270"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "https://github.com/Enoseboy/dsh-float-balance",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Enoseboy/dsh-float-balance",
+    "commit": "4928cd8fd27517d369d88cadfc394ca588e5e270",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-15T12:11:33.044Z"
+}

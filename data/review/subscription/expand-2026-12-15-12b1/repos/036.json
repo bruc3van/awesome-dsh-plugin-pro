@@ -1,0 +1,50 @@
+{
+  "full_name": "EpocheRan/ModelManager",
+  "originalPosition": 36,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 36,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-15T12:11:31.601Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "4d79b8d84232dc9847f81afe9cc6d2b18904651e3b39cfc9856173ba23791c99",
+      "url": "https://github.com/EpocheRan/ModelManager/blob/6e885fd02532729437107e072e737fa2c824ece2/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@local/model-manager",
+      "version": "1.5.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/EpocheRan/ModelManager",
+        "commit": "6e885fd02532729437107e072e737fa2c824ece2"
+      },
+      "manifestSha256": "f9ce838e4d36d759adf6f538217b08092c34177b5d97a9e50bc0f8f6e88b0f68",
+      "manifestUrl": "https://github.com/EpocheRan/ModelManager/blob/6e885fd02532729437107e072e737fa2c824ece2/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/EpocheRan/ModelManager",
+    "commit": "6e885fd02532729437107e072e737fa2c824ece2",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-15T12:11:34.003Z"
+}

@@ -1,0 +1,66 @@
+{
+  "full_name": "Favio8/dsh-plugin-task-notify",
+  "originalPosition": 105,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 105,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-15T12:11:56.103Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "10e2907df7888c01eab598ae302fd873b3c0a0310583da354080c269dfe12a8b",
+      "url": "https://github.com/Favio8/dsh-plugin-task-notify/blob/ecfdf22cd9d0768cf16a076d7b4a82d2385f3891/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-plugin-task-notify",
+      "version": "0.10.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Favio8/dsh-plugin-task-notify",
+        "commit": "ecfdf22cd9d0768cf16a076d7b4a82d2385f3891"
+      },
+      "manifestSha256": "6953425942764549f090c9d1855892366862eee7de0b5ec08e801f217cbfe687",
+      "manifestUrl": "https://github.com/Favio8/dsh-plugin-task-notify/blob/ecfdf22cd9d0768cf16a076d7b4a82d2385f3891/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-plugin-task-notify",
+        "versions": [
+          {
+            "version": "0.10.0",
+            "publishTimestamp": 1792297975,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Favio8/dsh-plugin-task-notify",
+              "commit": "ecfdf22cd9d0768cf16a076d7b4a82d2385f3891"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Favio8/dsh-plugin-task-notify",
+    "commit": "ecfdf22cd9d0768cf16a076d7b4a82d2385f3891",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-15T12:11:57.821Z"
+}

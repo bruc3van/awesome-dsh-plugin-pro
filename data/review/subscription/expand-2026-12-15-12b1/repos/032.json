@@ -1,0 +1,69 @@
+{
+  "full_name": "EnhydraLutristus/dsh-chat-math",
+  "originalPosition": 32,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 32,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-15T12:11:30.514Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "e17114e5fa37dca4be417b068650c3b76743622649d6decdc263dcacc740f7ec",
+      "url": "https://github.com/EnhydraLutristus/dsh-chat-math/blob/7c9efd1cbab4b54bb1f8cca5b9b9cfba8a6cf170/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-chat-math",
+      "version": "0.1.5",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/EnhydraLutristus/dsh-chat-math",
+        "commit": "7c9efd1cbab4b54bb1f8cca5b9b9cfba8a6cf170"
+      },
+      "manifestSha256": "212c53eb6dd2c169f9a2a96e027c1b20d4835d395157dbdb9517950db5646862",
+      "manifestUrl": "https://github.com/EnhydraLutristus/dsh-chat-math/blob/7c9efd1cbab4b54bb1f8cca5b9b9cfba8a6cf170/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": "^0.2.0-rc.2",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-chat-math",
+        "versions": [
+          {
+            "version": "0.1.5",
+            "publishTimestamp": 1794726258,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/EnhydraLutristus/dsh-chat-math",
+              "commit": "7c9efd1cbab4b54bb1f8cca5b9b9cfba8a6cf170"
+            },
+            "engines": {
+              "dsh": "^0.2.0-rc.2"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/EnhydraLutristus/dsh-chat-math",
+    "commit": "7c9efd1cbab4b54bb1f8cca5b9b9cfba8a6cf170",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-15T12:11:32.239Z"
+}

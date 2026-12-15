@@ -1,0 +1,51 @@
+{
+  "full_name": "Fivezy2005/dsh-ever-autoupdater",
+  "originalPosition": 124,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 124,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-15T12:12:02.530Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "a9ef4042caf080e606a02fafce836b1803500badccbfcb00fa899aed8c12b270",
+      "url": "https://github.com/Fivezy2005/dsh-ever-autoupdater/blob/2ddc9affed32bb7c87206b93acacc8fbd65d6b05/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-ever-autoupdater",
+      "version": "0.1.1",
+      "path": "plugin/dsh-ever-autoupdater",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Fivezy2005/dsh-ever-autoupdater",
+        "commit": "2ddc9affed32bb7c87206b93acacc8fbd65d6b05",
+        "path": "plugin/dsh-ever-autoupdater"
+      },
+      "manifestSha256": "74212db738431b771435c2d5db597e78d127e70e4ca9cdc869a79760a8dc31a5",
+      "manifestUrl": "https://github.com/Fivezy2005/dsh-ever-autoupdater/blob/2ddc9affed32bb7c87206b93acacc8fbd65d6b05/plugin/dsh-ever-autoupdater/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Fivezy2005/dsh-ever-autoupdater",
+    "commit": "2ddc9affed32bb7c87206b93acacc8fbd65d6b05",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "manual_install_review",
+  "finishedAt": "2026-12-15T12:12:04.340Z"
+}

@@ -1,0 +1,66 @@
+{
+  "full_name": "Fengoffer/dsh-desktop-notify",
+  "originalPosition": 111,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 111,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-15T12:11:57.823Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "5aacb4c5b1d40ffd928bd80e2b1d64bae68cf164e602482e9f498ad355b37d31",
+      "url": "https://github.com/Fengoffer/dsh-desktop-notify/blob/b795fac63a2f345bf47aad425b2bd7279be1eb03/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-desktop-notify",
+      "version": "1.0.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Fengoffer/dsh-desktop-notify",
+        "commit": "b795fac63a2f345bf47aad425b2bd7279be1eb03"
+      },
+      "manifestSha256": "2686bb959ea238dcb70f14a08f854132d2dfcf14aa85ea34ddb4f9feed701777",
+      "manifestUrl": "https://github.com/Fengoffer/dsh-desktop-notify/blob/b795fac63a2f345bf47aad425b2bd7279be1eb03/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-desktop-notify",
+        "versions": [
+          {
+            "version": "1.0.0",
+            "publishTimestamp": 1794744690,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Fengoffer/dsh-desktop-notify",
+              "commit": "b795fac63a2f345bf47aad425b2bd7279be1eb03"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Fengoffer/dsh-desktop-notify",
+    "commit": "b795fac63a2f345bf47aad425b2bd7279be1eb03",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-15T12:11:59.412Z"
+}

@@ -1,0 +1,66 @@
+{
+  "full_name": "GIN0076/cross-session-memory",
+  "originalPosition": 174,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 174,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-15T12:12:23.122Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "9c081c7ffc03b8fb732f125bfdc6d43eef1a567bdc3eed6c08666147f64e2d1f",
+      "url": "https://github.com/GIN0076/cross-session-memory/blob/9a6f1545a079cc70d7bf4bcf936a6a8176e18580/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.zh-CN.md",
+      "sha256": "1eb91c079ceabd11e6c4a41374d630b3a663332837f545c128fa99ee9fb5f6f0",
+      "url": "https://github.com/GIN0076/cross-session-memory/blob/9a6f1545a079cc70d7bf4bcf936a6a8176e18580/README.zh-CN.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "plugin/README.md",
+      "sha256": "3ee0b0a5aef2317c1d7d57b80f9d3b11345559871a3bca5109dbc32432add96c",
+      "url": "https://github.com/GIN0076/cross-session-memory/blob/9a6f1545a079cc70d7bf4bcf936a6a8176e18580/plugin/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@local/dsh-memory",
+      "version": "0.5.2",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/GIN0076/cross-session-memory",
+        "commit": "9a6f1545a079cc70d7bf4bcf936a6a8176e18580"
+      },
+      "manifestSha256": "b33c15a3e96db6a483af49cf3b950dbf80f2ba40cdbf39787e3aec540f0772e6",
+      "manifestUrl": "https://github.com/GIN0076/cross-session-memory/blob/9a6f1545a079cc70d7bf4bcf936a6a8176e18580/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/GIN0076/cross-session-memory",
+    "commit": "9a6f1545a079cc70d7bf4bcf936a6a8176e18580",
+    "releaseTags": 8,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "manual_install_review",
+  "finishedAt": "2026-12-15T12:12:25.618Z"
+}

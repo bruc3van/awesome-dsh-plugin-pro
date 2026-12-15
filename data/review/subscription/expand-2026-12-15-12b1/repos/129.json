@@ -1,0 +1,58 @@
+{
+  "full_name": "FlowerSea111222/dsh-send-mode-toggle",
+  "originalPosition": 129,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 129,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-15T12:12:04.341Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "1bb9bd12d44cd7f77863338b8974317e720e0777c7bcc529c0a658f8943c94f3",
+      "url": "https://github.com/FlowerSea111222/dsh-send-mode-toggle/blob/6eeb385c4a3fe02eba44b444b6bed49aa5456243/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.en.md",
+      "sha256": "bd23854de82cb1312567fd7f9ef9561d272324ea47b3c8cf618b6361c8938596",
+      "url": "https://github.com/FlowerSea111222/dsh-send-mode-toggle/blob/6eeb385c4a3fe02eba44b444b6bed49aa5456243/README.en.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@local/dsh-send-mode-toggle",
+      "version": "1.0.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/FlowerSea111222/dsh-send-mode-toggle",
+        "commit": "6eeb385c4a3fe02eba44b444b6bed49aa5456243"
+      },
+      "manifestSha256": "c09168915bbf78a9bed65be73b1065e77bff4cd1a47c94ad4a7cdf9bdf272bb4",
+      "manifestUrl": "https://github.com/FlowerSea111222/dsh-send-mode-toggle/blob/6eeb385c4a3fe02eba44b444b6bed49aa5456243/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/FlowerSea111222/dsh-send-mode-toggle",
+    "commit": "6eeb385c4a3fe02eba44b444b6bed49aa5456243",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-15T12:12:06.433Z"
+}

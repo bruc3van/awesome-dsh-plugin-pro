@@ -1,0 +1,69 @@
+{
+  "full_name": "Gao-Leonhard-Euler/dsh-lmfdb",
+  "originalPosition": 189,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 189,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-15T12:12:29.702Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "7c2304b26bc403d08175ba931e4bb484ff99af708ea94333d3e029f832caa90a",
+      "url": "https://github.com/Gao-Leonhard-Euler/dsh-lmfdb/blob/82eb6e225e3489d286e5bcda94556307280f3f13/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-lmfdb-tools",
+      "version": "1.0.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Gao-Leonhard-Euler/dsh-lmfdb",
+        "commit": "82eb6e225e3489d286e5bcda94556307280f3f13"
+      },
+      "manifestSha256": "016ec051b1370bf142661a8897b9c3ccc449317a902add2edfabdb19242cd385",
+      "manifestUrl": "https://github.com/Gao-Leonhard-Euler/dsh-lmfdb/blob/82eb6e225e3489d286e5bcda94556307280f3f13/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.0.1-rc.1",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-lmfdb-tools",
+        "versions": [
+          {
+            "version": "1.0.0",
+            "publishTimestamp": 1794547948,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Gao-Leonhard-Euler/dsh-lmfdb",
+              "commit": "82eb6e225e3489d286e5bcda94556307280f3f13"
+            },
+            "engines": {
+              "dsh": ">=0.0.1-rc.1"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Gao-Leonhard-Euler/dsh-lmfdb",
+    "commit": "82eb6e225e3489d286e5bcda94556307280f3f13",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-15T12:12:31.658Z"
+}

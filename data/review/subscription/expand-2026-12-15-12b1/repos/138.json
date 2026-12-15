@@ -1,0 +1,81 @@
+{
+  "full_name": "FoxandWhale/dsh-sticky-memory",
+  "originalPosition": 138,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 138,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-15T12:12:08.177Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "7a658a605a88914cdc589fe600a42bdc254b4162d3c4fa1e214731912a36b22c",
+      "url": "https://github.com/FoxandWhale/dsh-sticky-memory/blob/2c5e7732d3eddb223677afc125eaf9c0c2388fc9/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "https://github.com/FoxandWhale/dsh-sticky-memory",
+          "command": "dsh plugin --profile <你的 profile> add github:FoxandWhale/dsh-sticky-memory",
+          "profile": "default"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-sticky-memory",
+      "version": "1.0.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/FoxandWhale/dsh-sticky-memory",
+        "commit": "2c5e7732d3eddb223677afc125eaf9c0c2388fc9"
+      },
+      "manifestSha256": "aeed97978233c5f2d06abeafe027c8b9084904d0c2fc5dacdceed37ce8429220",
+      "manifestUrl": "https://github.com/FoxandWhale/dsh-sticky-memory/blob/2c5e7732d3eddb223677afc125eaf9c0c2388fc9/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.1-rc.5",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-sticky-memory",
+        "versions": [
+          {
+            "version": "1.0.0",
+            "publishTimestamp": 1796567432,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/FoxandWhale/dsh-sticky-memory",
+              "commit": "2c5e7732d3eddb223677afc125eaf9c0c2388fc9"
+            },
+            "engines": {
+              "dsh": ">=0.2.1-rc.5"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "https://github.com/FoxandWhale/dsh-sticky-memory",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/FoxandWhale/dsh-sticky-memory",
+    "commit": "2c5e7732d3eddb223677afc125eaf9c0c2388fc9",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-15T12:12:10.027Z"
+}

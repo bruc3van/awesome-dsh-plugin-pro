@@ -1,0 +1,50 @@
+{
+  "full_name": "Fishberg2026/dsh-balance",
+  "originalPosition": 121,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 121,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-15T12:12:01.220Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "71db223205c7faa549c6fe19de2e0e817e2944b2aed94d92271f40a8de08721f",
+      "url": "https://github.com/Fishberg2026/dsh-balance/blob/e177e1841d937d9e2a413abd057393faf83d3b8f/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-balance-pill",
+      "version": "0.7.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Fishberg2026/dsh-balance",
+        "commit": "e177e1841d937d9e2a413abd057393faf83d3b8f"
+      },
+      "manifestSha256": "54aa61754bb05877977a7bf6edcb3ee7c1e1d6fa69f7eeaf39167dee98f25b87",
+      "manifestUrl": "https://github.com/Fishberg2026/dsh-balance/blob/e177e1841d937d9e2a413abd057393faf83d3b8f/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Fishberg2026/dsh-balance",
+    "commit": "e177e1841d937d9e2a413abd057393faf83d3b8f",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-15T12:12:03.037Z"
+}

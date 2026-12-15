@@ -1,0 +1,66 @@
+{
+  "full_name": "Blazinghands/paopaoHands",
+  "originalPosition": 9,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 9,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-15T12:11:20.717Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "aca29e3c04715102d5dfd03097a4d23723c275bfc4602b7c5358a59151b21d48",
+      "url": "https://github.com/Blazinghands/paopaoHands/blob/612c4fa5013fc99f4fe5b999bd77ea618063851d/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.en.md",
+      "sha256": "b39f75f8e6e94a9ae81a26b8892423a75b66b703ff39946b75595da9d99af5de",
+      "url": "https://github.com/Blazinghands/paopaoHands/blob/612c4fa5013fc99f4fe5b999bd77ea618063851d/README.en.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "packages/mcp/README.md",
+      "sha256": "770825a701dc7c0435c89b1a0c9de1fed0a85c3c2e176c9bd7477592b3cbfccf",
+      "url": "https://github.com/Blazinghands/paopaoHands/blob/612c4fa5013fc99f4fe5b999bd77ea618063851d/packages/mcp/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "packages/dsh-plugin/README.md",
+      "sha256": "a2e3b41c961291b42bf0b0459cd633dddb4ddceeebc5fe33d3ad71391180ccc1",
+      "url": "https://github.com/Blazinghands/paopaoHands/blob/612c4fa5013fc99f4fe5b999bd77ea618063851d/packages/dsh-plugin/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Blazinghands/paopaoHands",
+    "commit": "612c4fa5013fc99f4fe5b999bd77ea618063851d",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "rootManifest": {
+    "name": "paopao-hands",
+    "version": "0.1.0",
+    "dsh": null,
+    "engines": {
+      "node": ">=22.5.0"
+    }
+  },
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-15T12:11:26.445Z"
+}

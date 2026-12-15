@@ -1,0 +1,50 @@
+{
+  "full_name": "Galaxy-2001/dsh-xiangqi",
+  "originalPosition": 184,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 184,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-15T12:12:26.826Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "9fc6f33401de3673e899792d8e246666e3cac5a899078f400ad4edbbf80d432e",
+      "url": "https://github.com/Galaxy-2001/dsh-xiangqi/blob/58c301714d367d53de6a00ceccdbb0d490c38459/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-xiangqi",
+      "version": "0.1.1",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Galaxy-2001/dsh-xiangqi",
+        "commit": "58c301714d367d53de6a00ceccdbb0d490c38459"
+      },
+      "manifestSha256": "fe23d23ccb3ff11459e8d91cbc0d367f4e4152929ba0c538d6011b7079a3a793",
+      "manifestUrl": "https://github.com/Galaxy-2001/dsh-xiangqi/blob/58c301714d367d53de6a00ceccdbb0d490c38459/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Galaxy-2001/dsh-xiangqi",
+    "commit": "58c301714d367d53de6a00ceccdbb0d490c38459",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "manual_install_review",
+  "finishedAt": "2026-12-15T12:12:28.598Z"
+}

@@ -1,0 +1,50 @@
+{
+  "full_name": "Eule-Lawrence/dsh-work-log",
+  "originalPosition": 56,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 56,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-15T12:11:39.576Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "413ccd2dee2c9691c642e0a3764085001f9f82b049ee50eddd30ed921e00e38b",
+      "url": "https://github.com/Eule-Lawrence/dsh-work-log/blob/27ab14f0bdb9a092a69d57e712abefc6063fcf6e/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-work-log",
+      "version": "0.2.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Eule-Lawrence/dsh-work-log",
+        "commit": "27ab14f0bdb9a092a69d57e712abefc6063fcf6e"
+      },
+      "manifestSha256": "78c92ed8c39d9fd3569f67bedeb120d492b363741501ec7da7f83e873bda32d5",
+      "manifestUrl": "https://github.com/Eule-Lawrence/dsh-work-log/blob/27ab14f0bdb9a092a69d57e712abefc6063fcf6e/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Eule-Lawrence/dsh-work-log",
+    "commit": "27ab14f0bdb9a092a69d57e712abefc6063fcf6e",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "manual_install_review",
+  "finishedAt": "2026-12-15T12:11:41.275Z"
+}

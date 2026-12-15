@@ -1,0 +1,66 @@
+{
+  "full_name": "Fudanyrd/dsh-merge-conflicts",
+  "originalPosition": 155,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 155,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-15T12:12:14.977Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "5953659b23c697f97aa7a69615979fcaf4d101f54804730b3916cf900263b069",
+      "url": "https://github.com/Fudanyrd/dsh-merge-conflicts/blob/fa3556a2de5fe961bcfba79784236024a7be4fb8/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-merge-conflicts",
+      "version": "0.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Fudanyrd/dsh-merge-conflicts",
+        "commit": "fa3556a2de5fe961bcfba79784236024a7be4fb8"
+      },
+      "manifestSha256": "3ee5da0564c9058975b8355f82a49024807b9be36ca6769739d0af58a62662ef",
+      "manifestUrl": "https://github.com/Fudanyrd/dsh-merge-conflicts/blob/fa3556a2de5fe961bcfba79784236024a7be4fb8/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-merge-conflicts",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1794886819,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Fudanyrd/dsh-merge-conflicts",
+              "commit": "fa3556a2de5fe961bcfba79784236024a7be4fb8"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Fudanyrd/dsh-merge-conflicts",
+    "commit": "fa3556a2de5fe961bcfba79784236024a7be4fb8",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-15T12:12:16.819Z"
+}

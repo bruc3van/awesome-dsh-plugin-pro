@@ -1,0 +1,278 @@
+{
+  "full_name": "Geekhyt/dsh-card-studio",
+  "originalPosition": 197,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 197,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-15T12:12:32.929Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "1a6d3aa0c880119fffb56793acd870c315c55baf393a26c336971b363dfa4511",
+      "url": "https://github.com/Geekhyt/dsh-card-studio/blob/4a46b547ca8a435efbd40dc16790cec284a3a5d4/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "dsh-card-studio",
+          "command": "dsh plugin --profile desktop add dsh-card-studio",
+          "profile": "desktop"
+        },
+        {
+          "install": "dsh-card-studio",
+          "command": "dsh plugin --profile web add dsh-card-studio",
+          "profile": "web"
+        },
+        {
+          "install": "dsh-card-studio@latest",
+          "command": "dsh plugin --profile desktop add dsh-card-studio@latest",
+          "profile": "desktop"
+        }
+      ]
+    },
+    {
+      "path": "README.en.md",
+      "sha256": "e5e06cd26fb8a4182b4214febba0162dea0595e89af2cf489550bac9190aac0c",
+      "url": "https://github.com/Geekhyt/dsh-card-studio/blob/4a46b547ca8a435efbd40dc16790cec284a3a5d4/README.en.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "dsh-card-studio",
+          "command": "dsh plugin --profile desktop add dsh-card-studio",
+          "profile": "desktop"
+        },
+        {
+          "install": "dsh-card-studio",
+          "command": "dsh plugin --profile web add dsh-card-studio",
+          "profile": "web"
+        },
+        {
+          "install": "dsh-card-studio@latest",
+          "command": "dsh plugin --profile desktop add dsh-card-studio@latest",
+          "profile": "desktop"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-card-studio",
+      "version": "0.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Geekhyt/dsh-card-studio",
+        "commit": "4a46b547ca8a435efbd40dc16790cec284a3a5d4"
+      },
+      "manifestSha256": "7d471427a32af6843efcc7f4af2452d5c21d20cd3543201429497aa69b34ba3c",
+      "manifestUrl": "https://github.com/Geekhyt/dsh-card-studio/blob/4a46b547ca8a435efbd40dc16790cec284a3a5d4/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.2-0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-card-studio",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1797091635,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Geekhyt/dsh-card-studio",
+              "commit": "4a46b547ca8a435efbd40dc16790cec284a3a5d4"
+            },
+            "engines": {
+              "dsh": ">=0.2.2-0"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "target": "dsh-card-studio",
+      "origin": "npm",
+      "name": "dsh-card-studio",
+      "status": "eligible_metadata",
+      "plugin": {
+        "name": "dsh-card-studio",
+        "title": {
+          "en": "Card Studio",
+          "zh-cn": "方寸卡片",
+          "zh-tw": "方寸卡片",
+          "zh": "方寸卡片"
+        },
+        "description": {
+          "en": "Standalone local card studio for DeepSeek Harness — a clean visual container that turns your text and notes into share-ready editorial cards with 48 themes, 7 templates, 8 open-source font pairings, custom footnotes and avatars, auto-pagination, scannable QR codes, and watermark-free 3x export.",
+          "zh-cn": "DeepSeek Harness 本地卡片排版工作室，提供纯粹好看的内容容器，把你的文字与笔记变成高清排版分享卡片。支持 48 套背景主题、7 种版式与 8 组字体搭配、自定义脚注与头像、自动分页、二维码与无水印 3× 导出。",
+          "zh-tw": "DeepSeek Harness 本機卡片排版工作室，提供純粹好看的內容容器，把你的文字與筆記變成可分享的高清排版卡片。支援 48 套背景主題、7 種版式與 8 組字體搭配、自訂腳註與頭像、自動分頁、二維碼與無浮水印 3× 匯出。",
+          "zh": "DeepSeek Harness 本地卡片排版工作室，提供纯粹好看的内容容器，把你的文字与笔记变成高清排版分享卡片。支持 48 套背景主题、7 种版式与 8 组字体搭配、自定义脚注与头像、自动分页、二维码与无水印 3× 导出。"
+        },
+        "author": "Geekhyt",
+        "homepage": "https://github.com/Geekhyt/dsh-card-studio#readme",
+        "repository": {
+          "url": "https://github.com/Geekhyt/dsh-card-studio"
+        },
+        "metadata": {
+          "keywords": [
+            "deepseek",
+            "deepseek-harness",
+            "dsh",
+            "dsh-plugin",
+            "cordis",
+            "card-studio",
+            "card-generator",
+            "editorial-cards",
+            "share-card",
+            "social-card",
+            "markdown",
+            "typography",
+            "qrcode"
+          ]
+        },
+        "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzNiIgaGVpZ2h0PSIzNiIgdmlld0JveD0iMCAwIDM2IDM2IiBmaWxsPSJub25lIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImRzaC1jYXJkLXN0dWRpby1iYWNrIiB4MT0iMTIiIHkxPSI2LjUiIHgyPSIyOC41IiB5Mj0iMjYuNSIgZ3JhZGllbnRVbml0cz0idXNlclNwYWNlT25Vc2UiPjxzdG9wIHN0b3AtY29sb3I9IiM3QUMyRkYiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiMzRjY4RTIiLz48L2xpbmVhckdyYWRpZW50PjxsaW5lYXJHcmFkaWVudCBpZD0iZHNoLWNhcmQtc3R1ZGlvLWZyb250IiB4MT0iNy41IiB5MT0iOS41IiB4Mj0iMjUiIHkyPSIyOS41IiBncmFkaWVudFVuaXRzPSJ1c2VyU3BhY2VPblVzZSI+PHN0b3Agc3RvcC1jb2xvcj0iIzY3QzdGRSIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iIzRBNjVFOCIvPjwvbGluZWFyR3JhZGllbnQ+PC9kZWZzPjxyZWN0IHg9IjEyIiB5PSI2LjUiIHdpZHRoPSIxNi41IiBoZWlnaHQ9IjIwIiByeD0iMy4yIiBmaWxsPSJ1cmwoI2RzaC1jYXJkLXN0dWRpby1iYWNrKSIgZmlsbC1vcGFjaXR5PSIwLjQ4Ii8+PHJlY3QgeD0iNy41IiB5PSI5LjUiIHdpZHRoPSIxNy41IiBoZWlnaHQ9IjIwIiByeD0iMy4yIiBmaWxsPSJ1cmwoI2RzaC1jYXJkLXN0dWRpby1mcm9udCkiIGZpbGwtb3BhY2l0eT0iMC45NCIvPjxyZWN0IHg9IjEwLjc1IiB5PSIxMy4yNSIgd2lkdGg9IjQuNSIgaGVpZ2h0PSIyIiByeD0iMSIgZmlsbD0iI0Q2RUVGRiIgZmlsbC1vcGFjaXR5PSIwLjk1Ii8+PHJlY3QgeD0iMTAuNzUiIHk9IjE3LjUiIHdpZHRoPSIxMSIgaGVpZ2h0PSIyIiByeD0iMSIgZmlsbD0iI0ZGRkZGRiIvPjxyZWN0IHg9IjEwLjc1IiB5PSIyMS4yNSIgd2lkdGg9IjgiIGhlaWdodD0iMiIgcng9IjEiIGZpbGw9IiNGRkZGRkYiIGZpbGwtb3BhY2l0eT0iMC45Ii8+PHJlY3QgeD0iMTAuNzUiIHk9IjI1IiB3aWR0aD0iNS41IiBoZWlnaHQ9IjEuNSIgcng9IjAuNzUiIGZpbGw9IiNGRkZGRkYiIGZpbGwtb3BhY2l0eT0iMC42NSIvPjwvc3ZnPg==",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1797088954,
+            "source": {
+              "type": "npm"
+            },
+            "engines": {
+              "dsh": ">=0.2.2-0"
+            }
+          }
+        ]
+      },
+      "registrySha256": "a6596a7ca70d04b6927df95529745b538a1d13a85bc9d541d4d0b68bf44b7856",
+      "evidence": [
+        {
+          "name": "dsh-card-studio",
+          "version": "0.1.0",
+          "tarball": "https://registry.npmjs.org/dsh-card-studio/-/dsh-card-studio-0.1.0.tgz",
+          "integrity": "sha512-w/P+WQa3Xwjjrwv9cI2l18UZBtmDRynOlLuLx0vDfmY1TtfH546u6S4xAhjPpwB7fQQVde7MrxsdrPFl/jaurQ=="
+        }
+      ],
+      "diagnostics": [
+        {
+          "name": "dsh-card-studio",
+          "code": "icon_optimized",
+          "status": "info",
+          "reason": "内嵌 SVG 图标精简或转为不超过 72px 的 WebP",
+          "inputSha256": "4be7cee843b4b4abcb852a19ebf53529d724a030615825d5bdf4c3358890504e",
+          "outputSha256": "b9700c4915c8878850609e0aaeafbc61f6167f9f258b362169128b876c43db69",
+          "inputBytes": 1143,
+          "outputBytes": 1069
+        }
+      ],
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true
+    },
+    {
+      "target": "dsh-card-studio@latest",
+      "origin": "npm",
+      "name": "dsh-card-studio",
+      "status": "eligible_metadata",
+      "plugin": {
+        "name": "dsh-card-studio",
+        "title": {
+          "en": "Card Studio",
+          "zh-cn": "方寸卡片",
+          "zh-tw": "方寸卡片",
+          "zh": "方寸卡片"
+        },
+        "description": {
+          "en": "Standalone local card studio for DeepSeek Harness — a clean visual container that turns your text and notes into share-ready editorial cards with 48 themes, 7 templates, 8 open-source font pairings, custom footnotes and avatars, auto-pagination, scannable QR codes, and watermark-free 3x export.",
+          "zh-cn": "DeepSeek Harness 本地卡片排版工作室，提供纯粹好看的内容容器，把你的文字与笔记变成高清排版分享卡片。支持 48 套背景主题、7 种版式与 8 组字体搭配、自定义脚注与头像、自动分页、二维码与无水印 3× 导出。",
+          "zh-tw": "DeepSeek Harness 本機卡片排版工作室，提供純粹好看的內容容器，把你的文字與筆記變成可分享的高清排版卡片。支援 48 套背景主題、7 種版式與 8 組字體搭配、自訂腳註與頭像、自動分頁、二維碼與無浮水印 3× 匯出。",
+          "zh": "DeepSeek Harness 本地卡片排版工作室，提供纯粹好看的内容容器，把你的文字与笔记变成高清排版分享卡片。支持 48 套背景主题、7 种版式与 8 组字体搭配、自定义脚注与头像、自动分页、二维码与无水印 3× 导出。"
+        },
+        "author": "Geekhyt",
+        "homepage": "https://github.com/Geekhyt/dsh-card-studio#readme",
+        "repository": {
+          "url": "https://github.com/Geekhyt/dsh-card-studio"
+        },
+        "metadata": {
+          "keywords": [
+            "deepseek",
+            "deepseek-harness",
+            "dsh",
+            "dsh-plugin",
+            "cordis",
+            "card-studio",
+            "card-generator",
+            "editorial-cards",
+            "share-card",
+            "social-card",
+            "markdown",
+            "typography",
+            "qrcode"
+          ]
+        },
+        "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzNiIgaGVpZ2h0PSIzNiIgdmlld0JveD0iMCAwIDM2IDM2IiBmaWxsPSJub25lIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImRzaC1jYXJkLXN0dWRpby1iYWNrIiB4MT0iMTIiIHkxPSI2LjUiIHgyPSIyOC41IiB5Mj0iMjYuNSIgZ3JhZGllbnRVbml0cz0idXNlclNwYWNlT25Vc2UiPjxzdG9wIHN0b3AtY29sb3I9IiM3QUMyRkYiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiMzRjY4RTIiLz48L2xpbmVhckdyYWRpZW50PjxsaW5lYXJHcmFkaWVudCBpZD0iZHNoLWNhcmQtc3R1ZGlvLWZyb250IiB4MT0iNy41IiB5MT0iOS41IiB4Mj0iMjUiIHkyPSIyOS41IiBncmFkaWVudFVuaXRzPSJ1c2VyU3BhY2VPblVzZSI+PHN0b3Agc3RvcC1jb2xvcj0iIzY3QzdGRSIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iIzRBNjVFOCIvPjwvbGluZWFyR3JhZGllbnQ+PC9kZWZzPjxyZWN0IHg9IjEyIiB5PSI2LjUiIHdpZHRoPSIxNi41IiBoZWlnaHQ9IjIwIiByeD0iMy4yIiBmaWxsPSJ1cmwoI2RzaC1jYXJkLXN0dWRpby1iYWNrKSIgZmlsbC1vcGFjaXR5PSIwLjQ4Ii8+PHJlY3QgeD0iNy41IiB5PSI5LjUiIHdpZHRoPSIxNy41IiBoZWlnaHQ9IjIwIiByeD0iMy4yIiBmaWxsPSJ1cmwoI2RzaC1jYXJkLXN0dWRpby1mcm9udCkiIGZpbGwtb3BhY2l0eT0iMC45NCIvPjxyZWN0IHg9IjEwLjc1IiB5PSIxMy4yNSIgd2lkdGg9IjQuNSIgaGVpZ2h0PSIyIiByeD0iMSIgZmlsbD0iI0Q2RUVGRiIgZmlsbC1vcGFjaXR5PSIwLjk1Ii8+PHJlY3QgeD0iMTAuNzUiIHk9IjE3LjUiIHdpZHRoPSIxMSIgaGVpZ2h0PSIyIiByeD0iMSIgZmlsbD0iI0ZGRkZGRiIvPjxyZWN0IHg9IjEwLjc1IiB5PSIyMS4yNSIgd2lkdGg9IjgiIGhlaWdodD0iMiIgcng9IjEiIGZpbGw9IiNGRkZGRkYiIGZpbGwtb3BhY2l0eT0iMC45Ii8+PHJlY3QgeD0iMTAuNzUiIHk9IjI1IiB3aWR0aD0iNS41IiBoZWlnaHQ9IjEuNSIgcng9IjAuNzUiIGZpbGw9IiNGRkZGRkYiIGZpbGwtb3BhY2l0eT0iMC42NSIvPjwvc3ZnPg==",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1797088954,
+            "source": {
+              "type": "npm"
+            },
+            "engines": {
+              "dsh": ">=0.2.2-0"
+            }
+          }
+        ]
+      },
+      "registrySha256": "a6596a7ca70d04b6927df95529745b538a1d13a85bc9d541d4d0b68bf44b7856",
+      "evidence": [
+        {
+          "name": "dsh-card-studio",
+          "version": "0.1.0",
+          "tarball": "https://registry.npmjs.org/dsh-card-studio/-/dsh-card-studio-0.1.0.tgz",
+          "integrity": "sha512-w/P+WQa3Xwjjrwv9cI2l18UZBtmDRynOlLuLx0vDfmY1TtfH546u6S4xAhjPpwB7fQQVde7MrxsdrPFl/jaurQ=="
+        }
+      ],
+      "diagnostics": [
+        {
+          "name": "dsh-card-studio",
+          "code": "icon_optimized",
+          "status": "info",
+          "reason": "内嵌 SVG 图标精简或转为不超过 72px 的 WebP",
+          "inputSha256": "4be7cee843b4b4abcb852a19ebf53529d724a030615825d5bdf4c3358890504e",
+          "outputSha256": "b9700c4915c8878850609e0aaeafbc61f6167f9f258b362169128b876c43db69",
+          "inputBytes": 1143,
+          "outputBytes": 1069
+        }
+      ],
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "dsh-card-studio",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    },
+    {
+      "code": "documented_target_not_mapped",
+      "target": "dsh-card-studio@latest",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Geekhyt/dsh-card-studio",
+    "commit": "4a46b547ca8a435efbd40dc16790cec284a3a5d4",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-15T12:12:35.381Z"
+}

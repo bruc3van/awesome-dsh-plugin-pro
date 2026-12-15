@@ -1,0 +1,50 @@
+{
+  "full_name": "Furfice/dsh-yuyudiary",
+  "originalPosition": 162,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 162,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-15T12:12:18.496Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "fc6b862a4fc5e749e4636a2a398df757db28bfea2b651aeef791dc54d4dbffb1",
+      "url": "https://github.com/Furfice/dsh-yuyudiary/blob/3889122b2a98bb98b4f19175ae3be92c2f32b896/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-yuyudiary",
+      "version": "1.13.4",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Furfice/dsh-yuyudiary",
+        "commit": "3889122b2a98bb98b4f19175ae3be92c2f32b896"
+      },
+      "manifestSha256": "242916dc19968f6a4853e909277fb75fb19c1179683e75f112fb7a21f63eb0d8",
+      "manifestUrl": "https://github.com/Furfice/dsh-yuyudiary/blob/3889122b2a98bb98b4f19175ae3be92c2f32b896/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Furfice/dsh-yuyudiary",
+    "commit": "3889122b2a98bb98b4f19175ae3be92c2f32b896",
+    "releaseTags": 2,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-15T12:12:20.340Z"
+}

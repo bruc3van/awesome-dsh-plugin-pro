@@ -1,0 +1,66 @@
+{
+  "full_name": "Erdoschn/dsh-lantai",
+  "originalPosition": 39,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 39,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-15T12:11:32.547Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "faef2f4e3de14aa59de7f0078646d6299c6bb78fd22adeec48088d27df078894",
+      "url": "https://github.com/Erdoschn/dsh-lantai/blob/f60029fe25780ec6ce6da2861c633c7fdabfe91d/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-lantai",
+      "version": "0.2.1",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Erdoschn/dsh-lantai",
+        "commit": "f60029fe25780ec6ce6da2861c633c7fdabfe91d"
+      },
+      "manifestSha256": "c7f3508a8418cf8118f2ff3d5dd8c730b8516fb532d4ffdc0eb4b52e0dc13fa3",
+      "manifestUrl": "https://github.com/Erdoschn/dsh-lantai/blob/f60029fe25780ec6ce6da2861c633c7fdabfe91d/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-lantai",
+        "versions": [
+          {
+            "version": "0.2.1",
+            "publishTimestamp": 1792512598,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Erdoschn/dsh-lantai",
+              "commit": "f60029fe25780ec6ce6da2861c633c7fdabfe91d"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Erdoschn/dsh-lantai",
+    "commit": "f60029fe25780ec6ce6da2861c633c7fdabfe91d",
+    "releaseTags": 4,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-15T12:11:34.345Z"
+}

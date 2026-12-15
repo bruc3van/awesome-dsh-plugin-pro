@@ -1,0 +1,157 @@
+{
+  "full_name": "Frey-Good/dsh-readaloud",
+  "originalPosition": 146,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 146,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-15T12:12:11.097Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "fe3813a277af338e85525a38e4cd546fd5f1f76e25ee84fdd09ad62c4f8006a2",
+      "url": "https://github.com/Frey-Good/dsh-readaloud/blob/8cf9ea13a72830513a506efea10a0343929244fb/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "git+https://github.com/Frey-Good/dsh-readaloud.git",
+          "command": "dsh plugin --profile desktop add git+https://github.com/Frey-Good/dsh-readaloud.git",
+          "profile": "desktop"
+        },
+        {
+          "install": "dsh-readaloud-plus",
+          "command": "dsh plugin --profile desktop add dsh-readaloud-plus",
+          "profile": "desktop"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-readaloud-plus",
+      "version": "1.6.1",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Frey-Good/dsh-readaloud",
+        "commit": "8cf9ea13a72830513a506efea10a0343929244fb"
+      },
+      "manifestSha256": "4c887a1a7b9b1f57ff4fe1a9eaa1c7d3e115286bffb2d8bb14c67032ddcbedee",
+      "manifestUrl": "https://github.com/Frey-Good/dsh-readaloud/blob/8cf9ea13a72830513a506efea10a0343929244fb/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-readaloud-plus",
+        "versions": [
+          {
+            "version": "1.6.1",
+            "publishTimestamp": 1797056901,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Frey-Good/dsh-readaloud",
+              "commit": "8cf9ea13a72830513a506efea10a0343929244fb"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "target": "dsh-readaloud-plus",
+      "origin": "npm",
+      "name": "dsh-readaloud-plus",
+      "status": "eligible_metadata",
+      "plugin": {
+        "name": "dsh-readaloud-plus",
+        "title": {
+          "en": "Read replies aloud",
+          "zh": "朗读回答"
+        },
+        "description": {
+          "en": "Reads DSH's replies out loud with a natural voice. Every finished answer gets a 🔊 in its action row, after copy / thumbs / branch: click to read, click again to stop. The small arrow beside it (newest answer only) opens the settings panel.\n\nTop to bottom: auto-read (off by default; when on, each new answer is spoken as soon as it settles) → engine → voice → preview → speed (0.5× to 2.5× in 0.1 steps, retiming the sentence already playing) → more settings (highlight the paragraph being read, read code blocks, read tables, all off by default, plus two prompt rows — add an engine, debug a silent engine; their button opens a new session with the prompt already in the composer). Every setting is remembered.\n\nHighlighting the paragraph being read: when on, the whole paragraph being spoken is marked (a list counts as one paragraph, a code block is marked whole) and the page never scrolls itself. Click the highlight to pause; click it again to carry on from that sentence, without re-synthesizing audio that already exists. The mark goes away when the reply finishes or you stop.\n\nWhere the voices come from: by default Microsoft Edge's online read-aloud voices (Xiaoxiao, Yunxi…), free, no sign-up, works right after install (needs a network connection). The engine row can switch to DeepSeek's official TTS (metered, uses DEEPSEEK_API_KEY), fully offline sherpa-onnx Kokoro (bring your own model directory), Windows SAPI voices, macOS system `say`, or any OpenAI-compatible endpoint configured in ~/.dsh/readaloud.json. The README compares engines, cost and setup.\n\nCode blocks and tables are skipped unless enabled; links and inline markers are stripped. Long answers are cut into sentences so the first one starts while the rest is still being synthesized. Only the reply text is sent, and only to the engine you selected — offline engines never leave the machine — and nothing is sent while you are not reading. No model requests are added. Turn the plugin off and the control disappears; the audio cache in the system temp folder can be deleted at any time.",
+          "zh": "让 DSH 用自然人声把每条回答念出来。每条已完成的回答，操作栏里（复制、赞、踩、分支之后）多一个 🔊：点一下念，再点停止；它右边的小箭头（只在最新那条回答上出现）打开设置面板。\n\n面板从上到下：自动朗读（默认关，打开后每条新回答写完自动念）→ 引擎 → 音色 → 试听 → 语速（0.5× 到 2.5×，每格 0.1，拖动对正在念的那一句立刻生效）→ 更多设置（高亮正在念的段落、读代码块、读表格，默认都关；另有「添加模型」「没声音时排查」两行提示词，点「开新会话设置」会开一个新会话并把提示词填进输入框）。设置都会被记住。\n\n高亮正在念的段落：打开后念到哪一段就把那一整段标出来（列表整块算一段，代码块也整块标），页面不会自动滚动；点高亮的地方暂停，再点一下从那句继续，已经合成好的音频不会重做。念完或停止时标记消失。\n\n声音来源：默认用微软 Edge 的在线朗读语音（晓晓、云希…），免费、不用注册、装完就能用（要联网）；也可以在面板里切到 DeepSeek 官方 TTS（按字符计费，用 DEEPSEEK_API_KEY）、完全离线的 sherpa-onnx Kokoro（需要一份本地模型目录）、Windows 系统 SAPI 语音、macOS 系统 say 语音，或在 ~/.dsh/readaloud.json 里接任意 OpenAI 兼容的 TTS 服务。README 里有各引擎的费用与准备对照表。\n\n代码块、表格默认不念（可在更多设置里打开），链接和行内标记会被清掉；长回答按句子切片，第一句合成好就出声，后面边播边合成。朗读时只有正文发往当前选中的引擎，选离线引擎时不出本机；不朗读时不发送任何内容，插件也不新增任何模型请求。关掉插件后入口消失；系统临时目录里的音频缓存可以随时删除。"
+        },
+        "author": "Frey-Good",
+        "homepage": "https://github.com/Frey-Good/dsh-readaloud#readme",
+        "repository": {
+          "url": "https://github.com/Frey-Good/dsh-readaloud"
+        },
+        "metadata": {
+          "keywords": [
+            "deepseek",
+            "harness",
+            "dsh",
+            "dsh-plugin",
+            "tts",
+            "text-to-speech",
+            "read-aloud",
+            "accessibility",
+            "edge-tts",
+            "kokoro"
+          ]
+        },
+        "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgdmlld0JveD0iMCAwIDY0IDY0IiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IlJlYWQgcmVwbGllcyBhbG91ZCI+PGRlZnM+PGxpbmVhckdyYWRpZW50IGlkPSJyZWFkYWxvdWQtYmciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAiIHN0b3AtY29sb3I9IiM0RDZCRkUiIC8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjN0M1Q0ZGIiAvPjwvbGluZWFyR3JhZGllbnQ+PC9kZWZzPjxyZWN0IHg9IjIiIHk9IjIiIHdpZHRoPSI2MCIgaGVpZ2h0PSI2MCIgcng9IjE2IiBmaWxsPSJ1cmwoI3JlYWRhbG91ZC1iZykiIC8+PHBhdGggZD0iTTIyIDM5IDMyIDMxLjVWMjJMMjIgMjkuNUgxNnY5eiIgZmlsbD0iI0ZGRkZGRiIgb3BhY2l0eT0iMC45NSIgLz48cGF0aCBkPSJNMjIgMzkgMTYgMzl2LTloNnoiIGZpbGw9IiNGRkZGRkYiIG9wYWNpdHk9IjAuNzUiIC8+PHBhdGggZD0iTTM4IDI2LjVhOCA4IDAgMCAxIDAgMTEiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI0ZGRkZGRiIgc3Ryb2tlLXdpZHRoPSIzLjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgb3BhY2l0eT0iMC45NSIgLz48cGF0aCBkPSJNNDQgMjEuNWExNSAxNSAwIDAgMSAwIDIxIiBmaWxsPSJub25lIiBzdHJva2U9IiNGRkZGRkYiIHN0cm9rZS13aWR0aD0iMy4yIiBzdHJva2UtbGluZWNhcD0icm91bmQiIG9wYWNpdHk9IjAuNyIgLz48L3N2Zz4=",
+        "versions": [
+          {
+            "version": "1.6.0",
+            "publishTimestamp": 1796794573,
+            "source": {
+              "type": "npm"
+            }
+          }
+        ]
+      },
+      "registrySha256": "eae2e3f00e9eeba817a3fb4389aacfe8aef8b24daab38158fa493d0180d988d7",
+      "evidence": [
+        {
+          "name": "dsh-readaloud-plus",
+          "version": "1.6.0",
+          "tarball": "https://registry.npmjs.org/dsh-readaloud-plus/-/dsh-readaloud-plus-1.6.0.tgz",
+          "integrity": "sha512-s6IPVPp8w1HavmzZ5ml28ynhqtsrsctMety1GnI0rWgNKlPeQzD13t/XfT8JrDoC8Lfgw+ajxGQ8S36z+CP7Bw=="
+        }
+      ],
+      "diagnostics": [
+        {
+          "name": "dsh-readaloud-plus",
+          "code": "icon_optimized",
+          "status": "info",
+          "reason": "内嵌 SVG 图标精简或转为不超过 72px 的 WebP",
+          "inputSha256": "7937e09c269d11812388ad57091d0eca12459eb475e886f18f6108bf87b23031",
+          "outputSha256": "4d346b83db4cf3342186b1c78fabebd354fc7e691d48f8eb6d727348d5a29c5b",
+          "inputBytes": 807,
+          "outputBytes": 761
+        }
+      ],
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "git+https://github.com/Frey-Good/dsh-readaloud.git",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    },
+    {
+      "code": "documented_target_not_mapped",
+      "target": "dsh-readaloud-plus",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Frey-Good/dsh-readaloud",
+    "commit": "8cf9ea13a72830513a506efea10a0343929244fb",
+    "releaseTags": 5,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-15T12:12:13.062Z"
+}

@@ -1,0 +1,50 @@
+{
+  "full_name": "EricZhouziRui/dsh-session-purge",
+  "originalPosition": 45,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 45,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-15T12:11:34.757Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "027bb9e2eb768d8997bcf1aa36fb9afc65d66b7e1e95955def60a9bfdd9d99f6",
+      "url": "https://github.com/EricZhouziRui/dsh-session-purge/blob/4d0e997dd32486c26acc579a669c8ca2c8c704d4/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@local/session-purge",
+      "version": "0.1.3",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/EricZhouziRui/dsh-session-purge",
+        "commit": "4d0e997dd32486c26acc579a669c8ca2c8c704d4"
+      },
+      "manifestSha256": "d544b9b3bdfd3e61a4a7fb6aae78da4915ed2019ea6f3f03fb492d9e7d2a0a7e",
+      "manifestUrl": "https://github.com/EricZhouziRui/dsh-session-purge/blob/4d0e997dd32486c26acc579a669c8ca2c8c704d4/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/EricZhouziRui/dsh-session-purge",
+    "commit": "4d0e997dd32486c26acc579a669c8ca2c8c704d4",
+    "releaseTags": 2,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-15T12:11:36.528Z"
+}

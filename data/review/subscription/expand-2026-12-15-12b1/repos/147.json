@@ -1,0 +1,50 @@
+{
+  "full_name": "FrogFlaying/dsh-deskresume",
+  "originalPosition": 147,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 147,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-15T12:12:11.391Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "c57172b6cdefeb532a43a4deed3f6476b240945d097fe020639ea02cc14e2b4e",
+      "url": "https://github.com/FrogFlaying/dsh-deskresume/blob/60d0996e68d4216c7b3155620aadde0d29067125/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-deskresume",
+      "version": "0.2.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/FrogFlaying/dsh-deskresume",
+        "commit": "60d0996e68d4216c7b3155620aadde0d29067125"
+      },
+      "manifestSha256": "b8350a274950d60e6996776c614ee02ba15dbad9d414b2eb054a5d98f1ea6a05",
+      "manifestUrl": "https://github.com/FrogFlaying/dsh-deskresume/blob/60d0996e68d4216c7b3155620aadde0d29067125/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/FrogFlaying/dsh-deskresume",
+    "commit": "60d0996e68d4216c7b3155620aadde0d29067125",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "manual_install_review",
+  "finishedAt": "2026-12-15T12:12:13.275Z"
+}

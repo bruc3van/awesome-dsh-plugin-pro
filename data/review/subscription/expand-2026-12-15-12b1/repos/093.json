@@ -1,0 +1,173 @@
+{
+  "full_name": "FallenWings27/saving-your-ass",
+  "originalPosition": 93,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 93,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-15T12:11:51.907Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "d346195907dc2106ceaddde6ef40078112bec641b2331fc097cfd02c33026f77",
+      "url": "https://github.com/FallenWings27/saving-your-ass/blob/ede25f6884c51c329a7631ace1b4e40490e7b59d/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "saving-your-ass",
+          "command": "dsh plugin --profile web add saving-your-ass",
+          "profile": "web"
+        },
+        {
+          "install": "saving-your-ass",
+          "command": "dsh plugin --profile tui add saving-your-ass",
+          "profile": "tui"
+        }
+      ]
+    },
+    {
+      "path": "README.zh-CN.md",
+      "sha256": "3f53f5e8e38d5cdeda01a38b8d7a8de3fae9e5f1efc24454554f40bfd3298516",
+      "url": "https://github.com/FallenWings27/saving-your-ass/blob/ede25f6884c51c329a7631ace1b4e40490e7b59d/README.zh-CN.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "saving-your-ass",
+          "command": "dsh plugin --profile web add saving-your-ass",
+          "profile": "web"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "saving-your-ass",
+      "version": "0.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/FallenWings27/saving-your-ass",
+        "commit": "ede25f6884c51c329a7631ace1b4e40490e7b59d"
+      },
+      "manifestSha256": "5f1164eb95c079206f7a89a264de5a926737fbc306ffb97be59ab368ed8b996a",
+      "manifestUrl": "https://github.com/FallenWings27/saving-your-ass/blob/ede25f6884c51c329a7631ace1b4e40490e7b59d/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.0-rc.1",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "saving-your-ass",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1795790194,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/FallenWings27/saving-your-ass",
+              "commit": "ede25f6884c51c329a7631ace1b4e40490e7b59d"
+            },
+            "engines": {
+              "dsh": ">=0.2.0-rc.1"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "target": "saving-your-ass",
+      "origin": "npm",
+      "name": "saving-your-ass",
+      "status": "eligible_metadata",
+      "plugin": {
+        "name": "saving-your-ass",
+        "title": {
+          "en": "Saving Your Ass",
+          "zh": "Saving Your Ass"
+        },
+        "description": {
+          "en": "Guards tool calls against destructive commands, credential leaks and high-risk operations, with observe, balanced and strict modes.",
+          "zh": "以观察、均衡、严格三档拦截破坏性命令、凭据泄露与高危操作，守护每一次工具调用。"
+        },
+        "author": "FallenWings27",
+        "homepage": "https://github.com/FallenWings27/saving-your-ass#readme",
+        "repository": {
+          "url": "https://github.com/FallenWings27/saving-your-ass"
+        },
+        "metadata": {
+          "keywords": [
+            "saving-your-ass",
+            "mirai-engine",
+            "deepseek-harness",
+            "dsh",
+            "dsh-plugin",
+            "guardian",
+            "agent-safety",
+            "full-access",
+            "soft-delete",
+            "vault",
+            "data-protection"
+          ]
+        },
+        "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCIgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IlNhdmluZyBZb3VyIEFzcyDnm77niYzmmJ/moIfkuI7nvLDnu7Plm77moIciPjxkZWZzPjxsaW5lYXJHcmFkaWVudCBpZD0ic3lhLWJnIiB4MT0iMCIgeTE9IjAiIHgyPSIxIiB5Mj0iMSI+PHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjMTUxNjFjIi8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjMWUxYzJlIi8+PC9saW5lYXJHcmFkaWVudD48bGluZWFyR3JhZGllbnQgaWQ9InN5YS1ib3JkZXIiIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAiIHN0b3AtY29sb3I9IiM2YTVjZmYiLz48c3RvcCBvZmZzZXQ9IjAuNTIiIHN0b3AtY29sb3I9IiNiMDVjZmYiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiMyZmM2YzAiLz48L2xpbmVhckdyYWRpZW50PjxsaW5lYXJHcmFkaWVudCBpZD0ic3lhLXN0YXIiIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAiIHN0b3AtY29sb3I9IiNmZjdhNTkiLz48c3RvcCBvZmZzZXQ9IjAuNTUiIHN0b3AtY29sb3I9IiNiMDVjZmYiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiM2YTVjZmYiLz48L2xpbmVhckdyYWRpZW50PjxsaW5lYXJHcmFkaWVudCBpZD0ic3lhLXJlaW4iIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIwIj48c3RvcCBvZmZzZXQ9IjAiIHN0b3AtY29sb3I9IiM2YTVjZmYiLz48c3RvcCBvZmZzZXQ9IjAuNSIgc3RvcC1jb2xvcj0iIzJmYzZjMCIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iIzZlZTdhOCIvPjwvbGluZWFyR3JhZGllbnQ+PC9kZWZzPjxwYXRoIGQ9Ik0zMiA0IDU0IDEydjE3YzAgMTMuOC05LjYgMjQuNC0yMiAzMC4yQzE5LjYgNTMuNCAxMCA0Mi44IDEwIDI5VjEyWiIgZmlsbD0idXJsKCNzeWEtYmcpIiBzdHJva2U9InVybCgjc3lhLWJvcmRlcikiIHN0cm9rZS13aWR0aD0iMi42IiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHBhdGggZD0iTTMyIDcuMiA1MC44IDE0djE1YzAgMTEuOC04LjEgMjAuOS0xOC44IDI2LjFDMjEuMyA0OS45IDEzLjIgNDAuOCAxMy4yIDI5VjE0WiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmZmZmIiBzdHJva2Utb3BhY2l0eT0iMC4xIiBzdHJva2Utd2lkdGg9IjEiLz48cGF0aCBkPSJNMTguNSAzOS41YzQuNSA1LjYgOS4xIDguNCAxMy41IDguNHM5LTIuOCAxMy41LTguNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ1cmwoI3N5YS1yZWluKSIgc3Ryb2tlLXdpZHRoPSIyLjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxwYXRoIGQ9Ik0yMy41IDQzLjVjMy4yIDIuNCA2IDMuNSA4LjUgMy41czUuMy0xLjEgOC41LTMuNSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMmZjNmMwIiBzdHJva2Utb3BhY2l0eT0iMC41NSIgc3Ryb2tlLXdpZHRoPSIxLjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxwYXRoIGQ9Ik0zMiAxMy41IDM0LjggMjMuMiA0NC41IDI2IDM0LjggMjguOCAzMiAzOC41IDI5LjIgMjguOCAxOS41IDI2IDI5LjIgMjMuMloiIGZpbGw9InVybCgjc3lhLXN0YXIpIi8+PGNpcmNsZSBjeD0iMzIiIGN5PSIyNiIgcj0iMi4xIiBmaWxsPSIjZjdmNWYxIi8+PGNpcmNsZSBjeD0iMzIiIGN5PSI0OCIgcj0iMi4zIiBmaWxsPSIjMmZjNmMwIi8+PC9zdmc+",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1795791325,
+            "source": {
+              "type": "npm"
+            },
+            "engines": {
+              "dsh": ">=0.2.0-rc.1"
+            }
+          }
+        ]
+      },
+      "registrySha256": "260d25528ef632d480a0cad80237a399e8cd802f6c2c9eb0dbc61afeee36d273",
+      "evidence": [
+        {
+          "name": "saving-your-ass",
+          "version": "0.1.0",
+          "tarball": "https://registry.npmjs.org/saving-your-ass/-/saving-your-ass-0.1.0.tgz",
+          "integrity": "sha512-HfO9hJvXXIbNSDnhceHyc2zFkO41LRbrnWvgucE4kyhuPnL+31WBnmNXn6flyQceS76uAaAOUXXVC8Fy9bGkGg=="
+        }
+      ],
+      "diagnostics": [
+        {
+          "name": "saving-your-ass",
+          "code": "icon_optimized",
+          "status": "info",
+          "reason": "内嵌 SVG 图标精简或转为不超过 72px 的 WebP",
+          "inputSha256": "a557526c392b49b65da9137f0b151a73a3de5d3c39fd8b2fb3454d42cf86ae27",
+          "outputSha256": "8fe64eaedb7d54bdff9a2105685a413d65dba21081d52302649142f63301a753",
+          "inputBytes": 1871,
+          "outputBytes": 1725
+        }
+      ],
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "saving-your-ass",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/FallenWings27/saving-your-ass",
+    "commit": "ede25f6884c51c329a7631ace1b4e40490e7b59d",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-15T12:11:53.998Z"
+}

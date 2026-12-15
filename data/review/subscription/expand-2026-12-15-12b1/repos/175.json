@@ -1,0 +1,40 @@
+{
+  "full_name": "GIStudio/ai-companion-reading",
+  "originalPosition": 175,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 175,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-15T12:12:23.746Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "3ac7c424a2db1bf7737663fa55b84eb38fc2fc91cd0b37dbdbd74003cd8fc95f",
+      "url": "https://github.com/GIStudio/ai-companion-reading/blob/94d55d3dabf6fe4d49b3197675933bf2af1ab377/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/GIStudio/ai-companion-reading",
+    "commit": "94d55d3dabf6fe4d49b3197675933bf2af1ab377",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "rootManifest": {
+    "name": null,
+    "version": null,
+    "dsh": null,
+    "engines": null
+  },
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-15T12:12:25.480Z"
+}

@@ -1,0 +1,50 @@
+{
+  "full_name": "Fatelikeshit/dsh-ja-study",
+  "originalPosition": 103,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 103,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-15T12:11:55.572Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "664b0f6b3f25193344ca65d001b9508ace267b519f8f73f8a0b6bea43a7465ea",
+      "url": "https://github.com/Fatelikeshit/dsh-ja-study/blob/4bfebc6e7309cee467329b21343c982a2d3320c0/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-ja-study",
+      "version": "0.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Fatelikeshit/dsh-ja-study",
+        "commit": "4bfebc6e7309cee467329b21343c982a2d3320c0"
+      },
+      "manifestSha256": "4273d66c8ec649365ddab765d75b3edf772b8b28db0a831058f96e373a823ee3",
+      "manifestUrl": "https://github.com/Fatelikeshit/dsh-ja-study/blob/4bfebc6e7309cee467329b21343c982a2d3320c0/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Fatelikeshit/dsh-ja-study",
+    "commit": "4bfebc6e7309cee467329b21343c982a2d3320c0",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "manual_install_review",
+  "finishedAt": "2026-12-15T12:11:57.352Z"
+}

@@ -1,0 +1,157 @@
+{
+  "full_name": "GZONGSI/dailyscreen-dsh-plugin",
+  "originalPosition": 181,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 181,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-15T12:12:26.118Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "b546b0659df37815fb67c94ee1d3168ea39fdec77fbc09dfb9e8f0527492a5e9",
+      "url": "https://github.com/GZONGSI/dailyscreen-dsh-plugin/blob/97c46b4a27a653eb97faee36bf3a24287ebaceb5/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "https://github.com/GZONGSI/dailyscreen-dsh-plugin#v0.9.93",
+          "command": "dsh plugin --profile desktop add \"github:GZONGSI/dailyscreen-dsh-plugin#v0.9.93\"",
+          "profile": "desktop"
+        },
+        {
+          "install": "https://github.com/GZONGSI/dailyscreen-dsh-plugin#v0.9.93",
+          "command": "dsh plugin --profile web add \"github:GZONGSI/dailyscreen-dsh-plugin#v0.9.93\"",
+          "profile": "web"
+        }
+      ]
+    },
+    {
+      "path": "resources/page-assistant/README.md",
+      "sha256": "1128bbad4fb20e00d941711fd01d262c13e3259533f58565a536f768c76bc715",
+      "url": "https://github.com/GZONGSI/dailyscreen-dsh-plugin/blob/97c46b4a27a653eb97faee36bf3a24287ebaceb5/resources/page-assistant/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "docs/research-retirement/README.md",
+      "sha256": "326e84805e6c9beee00c26fe5daf08e00550125fda822eebdf323612ef4a00f2",
+      "url": "https://github.com/GZONGSI/dailyscreen-dsh-plugin/blob/97c46b4a27a653eb97faee36bf3a24287ebaceb5/docs/research-retirement/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dailyscreen-plugin",
+      "version": "0.9.0-core.93",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/GZONGSI/dailyscreen-dsh-plugin",
+        "commit": "97c46b4a27a653eb97faee36bf3a24287ebaceb5"
+      },
+      "manifestSha256": "612fb545992bfaa44c93ae3a27d05c708fbd823a28bd4090bfc73b102819423c",
+      "manifestUrl": "https://github.com/GZONGSI/dailyscreen-dsh-plugin/blob/97c46b4a27a653eb97faee36bf3a24287ebaceb5/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dailyscreen-plugin",
+        "versions": [
+          {
+            "version": "0.9.0-core.93",
+            "publishTimestamp": 1797147189,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/GZONGSI/dailyscreen-dsh-plugin",
+              "commit": "97c46b4a27a653eb97faee36bf3a24287ebaceb5"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "target": "https://github.com/GZONGSI/dailyscreen-dsh-plugin#v0.9.93",
+      "origin": "git_target",
+      "name": "dailyscreen-plugin",
+      "status": "eligible_metadata",
+      "plugin": {
+        "name": "dailyscreen-plugin",
+        "title": {
+          "en": "DailyScreen",
+          "zh": "DailyScreen"
+        },
+        "description": {
+          "en": "Workbench panel plus an isolated Python domain Core: shows readiness and proves one verifiable round trip.",
+          "zh": "工作台面板与隔离的 Python 领域 Core：显示运行准备状态，并完成一次可核对的实际调用。"
+        },
+        "repository": {
+          "url": "https://github.com/GZONGSI/dailyscreen-dsh-plugin"
+        },
+        "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJjdXJyZW50Q29sb3IiIHN0cm9rZS13aWR0aD0iMS42IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPjxyZWN0IHg9IjMiIHk9IjMiIHdpZHRoPSIxOCIgaGVpZ2h0PSIxOCIgcng9IjQiIC8+PHBhdGggZD0iTTcgMTUuNWwzLTMuNSAyLjUgMiA0LTUiIC8+PGNpcmNsZSBjeD0iNyIgY3k9IjE1LjUiIHI9IjAuOSIgZmlsbD0iY3VycmVudENvbG9yIiAvPjxjaXJjbGUgY3g9IjE2LjUiIGN5PSI5IiByPSIwLjkiIGZpbGw9ImN1cnJlbnRDb2xvciIgLz48L3N2Zz4=",
+        "versions": [
+          {
+            "version": "0.9.0-core.93",
+            "publishTimestamp": 1797147189,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/GZONGSI/dailyscreen-dsh-plugin",
+              "commit": "97c46b4a27a653eb97faee36bf3a24287ebaceb5"
+            }
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "path": "",
+          "commit": "97c46b4a27a653eb97faee36bf3a24287ebaceb5",
+          "name": "dailyscreen-plugin",
+          "version": "0.9.0-core.93",
+          "url": "https://github.com/GZONGSI/dailyscreen-dsh-plugin",
+          "manifestSha256": "612fb545992bfaa44c93ae3a27d05c708fbd823a28bd4090bfc73b102819423c",
+          "publishTimestamp": 1797147189
+        }
+      ]
+    },
+    {
+      "target": "https://github.com/GZONGSI/dailyscreen-dsh-plugin#v0.9.93",
+      "origin": "git_target",
+      "path": "",
+      "commit": "97c46b4a27a653eb97faee36bf3a24287ebaceb5",
+      "name": "dailyscreen-plugin",
+      "version": "0.9.0-core.93",
+      "code": "icon_optimized",
+      "status": "invalid_manifest",
+      "reason": "内嵌 SVG 图标精简或转为不超过 72px 的 WebP",
+      "inputSha256": "adfb0ee86d262e4cd0a937a213b74e3ede0772fef892b6f494ed658123523809",
+      "outputSha256": "f6a7e79bbb5f4cf180a64db85ac425b381e9b3fe8ff0eff4635a77388c747903",
+      "inputBytes": 376,
+      "outputBytes": 362
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "https://github.com/GZONGSI/dailyscreen-dsh-plugin#v0.9.93",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/GZONGSI/dailyscreen-dsh-plugin",
+    "commit": "97c46b4a27a653eb97faee36bf3a24287ebaceb5",
+    "releaseTags": 3,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-15T12:12:31.034Z"
+}

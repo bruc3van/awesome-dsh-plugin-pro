@@ -1,0 +1,78 @@
+{
+  "full_name": "G33s3Fr13s/dsh-weread-free-library",
+  "originalPosition": 170,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 170,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-15T12:12:21.896Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "ba92dda7039d5bc02b17c90af680c7014c510770f20881e890401e3304c9d483",
+      "url": "https://github.com/G33s3Fr13s/dsh-weread-free-library/blob/64b309d4b26dd38557a11be894f3fa97dee9400e/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "https://github.com/G33s3Fr13s/dsh-weread-free-library",
+          "command": "dsh plugin --profile desktop add github:G33s3Fr13s/dsh-weread-free-library",
+          "profile": "desktop"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-weread-free-library",
+      "version": "1.0.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/G33s3Fr13s/dsh-weread-free-library",
+        "commit": "64b309d4b26dd38557a11be894f3fa97dee9400e"
+      },
+      "manifestSha256": "3b613200381f6258a1c059791e59f7578461f2c2658942a891c801a8e7e9859b",
+      "manifestUrl": "https://github.com/G33s3Fr13s/dsh-weread-free-library/blob/64b309d4b26dd38557a11be894f3fa97dee9400e/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-weread-free-library",
+        "versions": [
+          {
+            "version": "1.0.0",
+            "publishTimestamp": 1795689405,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/G33s3Fr13s/dsh-weread-free-library",
+              "commit": "64b309d4b26dd38557a11be894f3fa97dee9400e"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "https://github.com/G33s3Fr13s/dsh-weread-free-library",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/G33s3Fr13s/dsh-weread-free-library",
+    "commit": "64b309d4b26dd38557a11be894f3fa97dee9400e",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-15T12:12:23.745Z"
+}

@@ -1,0 +1,66 @@
+{
+  "full_name": "GGBound-1229/dsh-session-reaper",
+  "originalPosition": 171,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 171,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-15T12:12:22.122Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "04e1e98a15dc6678567fcd3c54fbc60518851b05d07e516e539178d6a7d6cdbb",
+      "url": "https://github.com/GGBound-1229/dsh-session-reaper/blob/11047f371a980d356d0b1deaa32b720590f0e5e7/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-session-reaper",
+      "version": "0.3.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/GGBound-1229/dsh-session-reaper",
+        "commit": "11047f371a980d356d0b1deaa32b720590f0e5e7"
+      },
+      "manifestSha256": "7d233d5e364882c8c4c23ed99d57229b47df0e3477ab8f8ab3708b24e297e7ff",
+      "manifestUrl": "https://github.com/GGBound-1229/dsh-session-reaper/blob/11047f371a980d356d0b1deaa32b720590f0e5e7/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-session-reaper",
+        "versions": [
+          {
+            "version": "0.3.0",
+            "publishTimestamp": 1795181090,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/GGBound-1229/dsh-session-reaper",
+              "commit": "11047f371a980d356d0b1deaa32b720590f0e5e7"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/GGBound-1229/dsh-session-reaper",
+    "commit": "11047f371a980d356d0b1deaa32b720590f0e5e7",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-15T12:12:23.935Z"
+}

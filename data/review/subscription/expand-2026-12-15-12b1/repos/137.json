@@ -1,0 +1,50 @@
+{
+  "full_name": "Foru-hue/dsh-model-reorder",
+  "originalPosition": 137,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 137,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-15T12:12:08.123Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "c9c66058f37f71b1e13759dd32d81e017c1d3ec1915aff1a5b92aaa8e5f0193f",
+      "url": "https://github.com/Foru-hue/dsh-model-reorder/blob/a341cafc8efe5bdf654121fdecf32681fccb1762/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-model-reorder",
+      "version": "1.0.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Foru-hue/dsh-model-reorder",
+        "commit": "a341cafc8efe5bdf654121fdecf32681fccb1762"
+      },
+      "manifestSha256": "c5ca4b4e33a1c1fcd6e95b829e177161c03a2e84b7917fbe3d357c4182deea2d",
+      "manifestUrl": "https://github.com/Foru-hue/dsh-model-reorder/blob/a341cafc8efe5bdf654121fdecf32681fccb1762/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Foru-hue/dsh-model-reorder",
+    "commit": "a341cafc8efe5bdf654121fdecf32681fccb1762",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-15T12:12:09.821Z"
+}

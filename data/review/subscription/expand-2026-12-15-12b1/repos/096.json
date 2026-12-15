@@ -1,0 +1,66 @@
+{
+  "full_name": "FanetheDivine/dsh-plugin-lark-bridge",
+  "originalPosition": 96,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 96,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-15T12:11:52.656Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "ec687be775b925bc887f52ad3fdf01737f77d1965ba665bf03ecc5cd76099587",
+      "url": "https://github.com/FanetheDivine/dsh-plugin-lark-bridge/blob/835e975c5da6b85878c4bf65decbe4eb1e100ac8/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-plugin-lark-bridge",
+      "version": "0.4.24",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/FanetheDivine/dsh-plugin-lark-bridge",
+        "commit": "835e975c5da6b85878c4bf65decbe4eb1e100ac8"
+      },
+      "manifestSha256": "20223c2d6e247a1e5350a3190016c8e280e16ff7a574da1943182783763547cd",
+      "manifestUrl": "https://github.com/FanetheDivine/dsh-plugin-lark-bridge/blob/835e975c5da6b85878c4bf65decbe4eb1e100ac8/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-plugin-lark-bridge",
+        "versions": [
+          {
+            "version": "0.4.24",
+            "publishTimestamp": 1797331906,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/FanetheDivine/dsh-plugin-lark-bridge",
+              "commit": "835e975c5da6b85878c4bf65decbe4eb1e100ac8"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/FanetheDivine/dsh-plugin-lark-bridge",
+    "commit": "835e975c5da6b85878c4bf65decbe4eb1e100ac8",
+    "releaseTags": 34,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-15T12:11:54.380Z"
+}

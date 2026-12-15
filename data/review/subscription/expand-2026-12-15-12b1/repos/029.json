@@ -1,0 +1,50 @@
+{
+  "full_name": "EmotionG/dsh-prompt-optimizer",
+  "originalPosition": 29,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 29,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-15T12:11:29.285Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "755de881cfacde87a633596bb24bc5d59a363d8fa9a8c343c35ae92e95417c79",
+      "url": "https://github.com/EmotionG/dsh-prompt-optimizer/blob/2cddce07cdab0a47b7a092f28b65d7e6f9d31771/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-prompt-optimizer",
+      "version": "0.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/EmotionG/dsh-prompt-optimizer",
+        "commit": "2cddce07cdab0a47b7a092f28b65d7e6f9d31771"
+      },
+      "manifestSha256": "18f8f007d14444dd098df16b81d644a1a4df227c725ab83540b7c3eb02f19a61",
+      "manifestUrl": "https://github.com/EmotionG/dsh-prompt-optimizer/blob/2cddce07cdab0a47b7a092f28b65d7e6f9d31771/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/EmotionG/dsh-prompt-optimizer",
+    "commit": "2cddce07cdab0a47b7a092f28b65d7e6f9d31771",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "manual_install_review",
+  "finishedAt": "2026-12-15T12:11:31.288Z"
+}

@@ -1,0 +1,50 @@
+{
+  "full_name": "GJY-cmd/dsh-cn-dict",
+  "originalPosition": 176,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 176,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-15T12:12:23.937Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "04e280f1fdfe2be816dd24d8d8bfd4d971b8849e966ca83c188f70ffa37b9748",
+      "url": "https://github.com/GJY-cmd/dsh-cn-dict/blob/41d5fc29556d6b15b37f401529695f7991cbfcda/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@GJY-cmd/dsh-cn-dict",
+      "version": "0.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/GJY-cmd/dsh-cn-dict",
+        "commit": "41d5fc29556d6b15b37f401529695f7991cbfcda"
+      },
+      "manifestSha256": "60755c90982c186d08c70f52fcd64e0b455e6554fd63493a9ee16c9bc96768f4",
+      "manifestUrl": "https://github.com/GJY-cmd/dsh-cn-dict/blob/41d5fc29556d6b15b37f401529695f7991cbfcda/package.json",
+      "status": "invalid_manifest",
+      "reason": "$.plugins[0].name must be a valid npm package name"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/GJY-cmd/dsh-cn-dict",
+    "commit": "41d5fc29556d6b15b37f401529695f7991cbfcda",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-15T12:12:26.215Z"
+}

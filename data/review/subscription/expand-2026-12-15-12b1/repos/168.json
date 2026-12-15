@@ -1,0 +1,66 @@
+{
+  "full_name": "G-TY/dsh-delete",
+  "originalPosition": 168,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 168,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-15T12:12:20.685Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "f2950f8e49dca0970d02906324c6aeaf58130c149d7458c4fe66d81ed5fb068f",
+      "url": "https://github.com/G-TY/dsh-delete/blob/0a5fb40dac37e999dd38f71c09339d9aa1321f7f/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-delete",
+      "version": "0.4.2",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/G-TY/dsh-delete",
+        "commit": "0a5fb40dac37e999dd38f71c09339d9aa1321f7f"
+      },
+      "manifestSha256": "75ccb05506e525de2dff8421370e9a35f71ec067702cf061b5541b9b6178dbdc",
+      "manifestUrl": "https://github.com/G-TY/dsh-delete/blob/0a5fb40dac37e999dd38f71c09339d9aa1321f7f/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-delete",
+        "versions": [
+          {
+            "version": "0.4.2",
+            "publishTimestamp": 1797277751,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/G-TY/dsh-delete",
+              "commit": "0a5fb40dac37e999dd38f71c09339d9aa1321f7f"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/G-TY/dsh-delete",
+    "commit": "0a5fb40dac37e999dd38f71c09339d9aa1321f7f",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-15T12:12:22.471Z"
+}

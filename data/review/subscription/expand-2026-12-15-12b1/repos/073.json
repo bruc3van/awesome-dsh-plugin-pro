@@ -1,0 +1,87 @@
+{
+  "full_name": "FDE-fast/dsh-voice-recite",
+  "originalPosition": 73,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 73,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-15T12:11:45.162Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "a249bbd181862125d774d400172b1fb91add4d880b3df0b4be8525175ef3ec87",
+      "url": "https://github.com/FDE-fast/dsh-voice-recite/blob/d5472cfbebbd4d6173fe4707c6b379c834d7dfc3/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "dsh-voice-recite",
+          "command": "dsh plugin --profile <profile> add dsh-voice-recite",
+          "profile": "default"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-voice-recite",
+      "version": "1.0.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/FDE-fast/dsh-voice-recite",
+        "commit": "d5472cfbebbd4d6173fe4707c6b379c834d7dfc3"
+      },
+      "manifestSha256": "ed01d90879cec365b9a5cf7dfff057e4b84a7ced78d1c32a0112b9a5ebad8e87",
+      "manifestUrl": "https://github.com/FDE-fast/dsh-voice-recite/blob/d5472cfbebbd4d6173fe4707c6b379c834d7dfc3/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.1-rc.5",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-voice-recite",
+        "versions": [
+          {
+            "version": "1.0.0",
+            "publishTimestamp": 1795433143,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/FDE-fast/dsh-voice-recite",
+              "commit": "d5472cfbebbd4d6173fe4707c6b379c834d7dfc3"
+            },
+            "engines": {
+              "dsh": ">=0.2.1-rc.5"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "target": "dsh-voice-recite",
+      "origin": "npm",
+      "status": "source_not_found",
+      "reason": "npm registry 404"
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "dsh-voice-recite",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/FDE-fast/dsh-voice-recite",
+    "commit": "d5472cfbebbd4d6173fe4707c6b379c834d7dfc3",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-15T12:11:46.979Z"
+}

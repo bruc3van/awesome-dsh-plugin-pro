@@ -1,0 +1,114 @@
+{
+  "full_name": "ElementBen555/context-hub",
+  "originalPosition": 13,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 13,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-15T12:11:23.240Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "cd57b3f7ccee305e3a79a46946d5a159261bda9d311c33648eaa5146dd97fdb5",
+      "url": "https://github.com/ElementBen555/context-hub/blob/fad234e2a1837dd47d006b92c8e89cdd46f3a65c/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "docs/i18n/en/README.md",
+      "sha256": "90029595df49719d9e9640468f5d849e0357ccd635782af727e3c85c8987ed49",
+      "url": "https://github.com/ElementBen555/context-hub/blob/fad234e2a1837dd47d006b92c8e89cdd46f3a65c/docs/i18n/en/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "docs/i18n/ja/README.md",
+      "sha256": "252ad4a563d7ed341d733413ed123742e8e2b9b14b3c1cb45aa9f7c865ee59ec",
+      "url": "https://github.com/ElementBen555/context-hub/blob/fad234e2a1837dd47d006b92c8e89cdd46f3a65c/docs/i18n/ja/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "docs/i18n/ko/README.md",
+      "sha256": "a76e52fca60eb492cc14145916b7bfee9ca7a9de1930be52b0c5a0a603ad5344",
+      "url": "https://github.com/ElementBen555/context-hub/blob/fad234e2a1837dd47d006b92c8e89cdd46f3a65c/docs/i18n/ko/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "docs/i18n/de/README.md",
+      "sha256": "a0cc3c9bd6be5aa072aec9b0e236ff39fb16527e6e2841820a22589426c89624",
+      "url": "https://github.com/ElementBen555/context-hub/blob/fad234e2a1837dd47d006b92c8e89cdd46f3a65c/docs/i18n/de/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "docs/i18n/fr/README.md",
+      "sha256": "51ddfa3a1dee945c86835f6562b92dd354c1725886722990736759c5c2077ef2",
+      "url": "https://github.com/ElementBen555/context-hub/blob/fad234e2a1837dd47d006b92c8e89cdd46f3a65c/docs/i18n/fr/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "docs/i18n/es/README.md",
+      "sha256": "78d8872a24fb64911c7fe637c5e2752b35a947e4906027592fc23a9c24777e1a",
+      "url": "https://github.com/ElementBen555/context-hub/blob/fad234e2a1837dd47d006b92c8e89cdd46f3a65c/docs/i18n/es/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-context-hub",
+      "version": "1.9.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/ElementBen555/context-hub",
+        "commit": "fad234e2a1837dd47d006b92c8e89cdd46f3a65c"
+      },
+      "manifestSha256": "fad63f561d5c2fc627eb998ad1c3b728e50b0cc294fe2f959755bfe015a33403",
+      "manifestUrl": "https://github.com/ElementBen555/context-hub/blob/fad234e2a1837dd47d006b92c8e89cdd46f3a65c/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-context-hub",
+        "versions": [
+          {
+            "version": "1.9.0",
+            "publishTimestamp": 1795764614,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/ElementBen555/context-hub",
+              "commit": "fad234e2a1837dd47d006b92c8e89cdd46f3a65c"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/ElementBen555/context-hub",
+    "commit": "fad234e2a1837dd47d006b92c8e89cdd46f3a65c",
+    "releaseTags": 28,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-15T12:11:27.522Z"
+}

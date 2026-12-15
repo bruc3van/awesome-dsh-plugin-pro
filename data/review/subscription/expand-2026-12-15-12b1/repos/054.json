@@ -1,0 +1,206 @@
+{
+  "full_name": "Ethereal-Space-one/long-task-runbook",
+  "originalPosition": 54,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 54,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-15T12:11:38.578Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "5c9c60a432e98cf9237dfb956959e5678226b0ee4f03ab6126d76493bbefb920",
+      "url": "https://github.com/Ethereal-Space-one/long-task-runbook/blob/b83d97780848bef343c2f14d28e5031d2224ce8b/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "https://github.com/Ethereal-Space-one/long-task-runbook#v0.4.0",
+          "command": "dsh plugin --profile web add github:Ethereal-Space-one/long-task-runbook#v0.4.0",
+          "profile": "web"
+        },
+        {
+          "install": "long-task-runbook-dsh@0.4.0",
+          "command": "dsh plugin --profile web add long-task-runbook-dsh@0.4.0",
+          "profile": "web"
+        }
+      ]
+    },
+    {
+      "path": "dsh/README.md",
+      "sha256": "2a53526bbbfc058d8909697cb1cef18c50d5d69aa658302cf0b9a38867cb2345",
+      "url": "https://github.com/Ethereal-Space-one/long-task-runbook/blob/b83d97780848bef343c2f14d28e5031d2224ce8b/dsh/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "https://github.com/Ethereal-Space-one/long-task-runbook#v0.4.0",
+          "command": "dsh plugin --profile web add github:Ethereal-Space-one/long-task-runbook#v0.4.0",
+          "profile": "web"
+        },
+        {
+          "install": "long-task-runbook-dsh@0.4.0",
+          "command": "dsh plugin --profile web add long-task-runbook-dsh@0.4.0",
+          "profile": "web"
+        }
+      ]
+    },
+    {
+      "path": "evals/README.md",
+      "sha256": "75b4ef6a9710ab638e8073ff954cf6f99da112d805d3dff17ae77d9a991d843c",
+      "url": "https://github.com/Ethereal-Space-one/long-task-runbook/blob/b83d97780848bef343c2f14d28e5031d2224ce8b/evals/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "long-task-runbook-dsh",
+      "version": "0.4.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Ethereal-Space-one/long-task-runbook",
+        "commit": "b83d97780848bef343c2f14d28e5031d2224ce8b"
+      },
+      "manifestSha256": "2743094816ea6bbc6eee316df0bc2fd5f98b47993871f4aff1b5680794d75bfd",
+      "manifestUrl": "https://github.com/Ethereal-Space-one/long-task-runbook/blob/b83d97780848bef343c2f14d28e5031d2224ce8b/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "long-task-runbook-dsh",
+        "versions": [
+          {
+            "version": "0.4.0",
+            "publishTimestamp": 1796622303,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Ethereal-Space-one/long-task-runbook",
+              "commit": "b83d97780848bef343c2f14d28e5031d2224ce8b"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "target": "https://github.com/Ethereal-Space-one/long-task-runbook#v0.4.0",
+      "origin": "git_target",
+      "name": "long-task-runbook-dsh",
+      "status": "eligible_metadata",
+      "plugin": {
+        "name": "long-task-runbook-dsh",
+        "title": "long-task-runbook-dsh",
+        "description": "Long Task Runbook for DeepSeek Harness: evidence-based handoffs and interrupted-task recovery.",
+        "homepage": "https://github.com/Ethereal-Space-one/long-task-runbook#readme",
+        "repository": {
+          "url": "https://github.com/Ethereal-Space-one/long-task-runbook"
+        },
+        "metadata": {
+          "keywords": [
+            "deepseek-harness",
+            "dsh",
+            "dsh-plugin",
+            "agent-skills",
+            "handoff"
+          ]
+        },
+        "versions": [
+          {
+            "version": "0.4.0",
+            "publishTimestamp": 1796029940,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Ethereal-Space-one/long-task-runbook",
+              "commit": "045cc64c8b5434b2f95e7a1cc9979d20c701ce2d"
+            }
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "path": "",
+          "commit": "045cc64c8b5434b2f95e7a1cc9979d20c701ce2d",
+          "name": "long-task-runbook-dsh",
+          "version": "0.4.0",
+          "url": "https://github.com/Ethereal-Space-one/long-task-runbook",
+          "manifestSha256": "2743094816ea6bbc6eee316df0bc2fd5f98b47993871f4aff1b5680794d75bfd",
+          "publishTimestamp": 1796029940
+        }
+      ]
+    },
+    {
+      "target": "long-task-runbook-dsh@0.4.0",
+      "origin": "npm",
+      "name": "long-task-runbook-dsh",
+      "status": "eligible_metadata",
+      "plugin": {
+        "name": "long-task-runbook-dsh",
+        "title": "long-task-runbook-dsh",
+        "description": "Long Task Runbook for DeepSeek Harness: evidence-based handoffs and interrupted-task recovery.",
+        "homepage": "https://github.com/Ethereal-Space-one/long-task-runbook#readme",
+        "repository": {
+          "url": "https://github.com/Ethereal-Space-one/long-task-runbook"
+        },
+        "metadata": {
+          "keywords": [
+            "deepseek-harness",
+            "dsh",
+            "dsh-plugin",
+            "agent-skills",
+            "handoff"
+          ]
+        },
+        "versions": [
+          {
+            "version": "0.4.0",
+            "publishTimestamp": 1796031888,
+            "source": {
+              "type": "npm"
+            }
+          }
+        ]
+      },
+      "registrySha256": "2e7cb14d6a2152dd7406c4ac58b603cf957c06298b0c429102b0804d39455846",
+      "evidence": [
+        {
+          "name": "long-task-runbook-dsh",
+          "version": "0.4.0",
+          "tarball": "https://registry.npmjs.org/long-task-runbook-dsh/-/long-task-runbook-dsh-0.4.0.tgz",
+          "integrity": "sha512-uER/dDMwqQ3AMo5GUbAzn5HgbRLpZkriEylzS7NtItqeBJ8refiyXH30Pun202w5nTTXtEWp4Ko1YwNRsUf0Xw=="
+        }
+      ],
+      "diagnostics": [],
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "https://github.com/Ethereal-Space-one/long-task-runbook#v0.4.0",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    },
+    {
+      "code": "documented_target_not_mapped",
+      "target": "long-task-runbook-dsh@0.4.0",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Ethereal-Space-one/long-task-runbook",
+    "commit": "b83d97780848bef343c2f14d28e5031d2224ce8b",
+    "releaseTags": 5,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-15T12:11:42.590Z"
+}

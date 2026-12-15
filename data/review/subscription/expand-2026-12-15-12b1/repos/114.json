@@ -1,0 +1,66 @@
+{
+  "full_name": "Ffwjl010831/dsh-plugin-kassel-boot",
+  "originalPosition": 114,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 114,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-15T12:11:58.380Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "3b7dbdeabd4eb25329c815e233eb7c5826bafb43dfa68a9717c16f01b5b523ae",
+      "url": "https://github.com/Ffwjl010831/dsh-plugin-kassel-boot/blob/c94adb480a18750c33912a75a0827e516e992676/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-kassel-boot",
+      "version": "0.1.1",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Ffwjl010831/dsh-plugin-kassel-boot",
+        "commit": "c94adb480a18750c33912a75a0827e516e992676"
+      },
+      "manifestSha256": "d4df9a38217d764ccd18821cb21ecccf00c16a10649e3f98c70f7ecde31227e7",
+      "manifestUrl": "https://github.com/Ffwjl010831/dsh-plugin-kassel-boot/blob/c94adb480a18750c33912a75a0827e516e992676/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-kassel-boot",
+        "versions": [
+          {
+            "version": "0.1.1",
+            "publishTimestamp": 1793586385,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Ffwjl010831/dsh-plugin-kassel-boot",
+              "commit": "c94adb480a18750c33912a75a0827e516e992676"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Ffwjl010831/dsh-plugin-kassel-boot",
+    "commit": "c94adb480a18750c33912a75a0827e516e992676",
+    "releaseTags": 2,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-15T12:12:00.281Z"
+}

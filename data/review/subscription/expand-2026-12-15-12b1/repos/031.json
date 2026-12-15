@@ -1,0 +1,66 @@
+{
+  "full_name": "Endermy/dsh-vim-nav",
+  "originalPosition": 31,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 31,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-15T12:11:30.009Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "37715b7260b4db27f23676b3eb982bda379e6d52b79208751ffdca61cd215ad8",
+      "url": "https://github.com/Endermy/dsh-vim-nav/blob/3be3db483cbfdc42188a3173c537ca8063773827/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@local/dsh-vim-nav",
+      "version": "1.5.1",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Endermy/dsh-vim-nav",
+        "commit": "3be3db483cbfdc42188a3173c537ca8063773827"
+      },
+      "manifestSha256": "88b2f400ab0b23ffb88d7b1df47d2ba22fffa0b5af76677a2c709af9b5758cea",
+      "manifestUrl": "https://github.com/Endermy/dsh-vim-nav/blob/3be3db483cbfdc42188a3173c537ca8063773827/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "@local/dsh-vim-nav",
+        "versions": [
+          {
+            "version": "1.5.1",
+            "publishTimestamp": 1795544715,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Endermy/dsh-vim-nav",
+              "commit": "3be3db483cbfdc42188a3173c537ca8063773827"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Endermy/dsh-vim-nav",
+    "commit": "3be3db483cbfdc42188a3173c537ca8063773827",
+    "releaseTags": 12,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-15T12:11:31.831Z"
+}

@@ -1,0 +1,215 @@
+{
+  "full_name": "Ersith/akasha-book-v2",
+  "originalPosition": 46,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 46,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-15T12:11:36.071Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "9220052a9eb4eb13d072cc24158c60df8d882db1d0e9b632cfc48cf60f8226e9",
+      "url": "https://github.com/Ersith/akasha-book-v2/blob/371e93a98b3da9adadcdd25d896fd81545300521/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@akasha-book/gate",
+      "version": "1.4.5",
+      "path": "plugins/akasha-gate",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Ersith/akasha-book-v2",
+        "commit": "371e93a98b3da9adadcdd25d896fd81545300521",
+        "path": "plugins/akasha-gate"
+      },
+      "manifestSha256": "e3ffd24c574b363d7553f7427cd7e9b7c22d4f9709605a8607e8324fcb4bc184",
+      "manifestUrl": "https://github.com/Ersith/akasha-book-v2/blob/371e93a98b3da9adadcdd25d896fd81545300521/plugins/akasha-gate/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": "^0.2.0-rc.2",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "@akasha-book/gate",
+        "versions": [
+          {
+            "version": "1.4.5",
+            "publishTimestamp": 1792974374,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Ersith/akasha-book-v2",
+              "commit": "371e93a98b3da9adadcdd25d896fd81545300521",
+              "path": "plugins/akasha-gate"
+            },
+            "engines": {
+              "dsh": "^0.2.0-rc.2"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "@akasha-book/hooks",
+      "version": "1.2.11",
+      "path": "plugins/akasha-hooks",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Ersith/akasha-book-v2",
+        "commit": "371e93a98b3da9adadcdd25d896fd81545300521",
+        "path": "plugins/akasha-hooks"
+      },
+      "manifestSha256": "8b6aade620522021a2d4defd721d08fe9423705d10b92e87563c7eb8c5997905",
+      "manifestUrl": "https://github.com/Ersith/akasha-book-v2/blob/371e93a98b3da9adadcdd25d896fd81545300521/plugins/akasha-hooks/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": "^0.2.0-rc.2",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "@akasha-book/hooks",
+        "versions": [
+          {
+            "version": "1.2.11",
+            "publishTimestamp": 1792974374,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Ersith/akasha-book-v2",
+              "commit": "371e93a98b3da9adadcdd25d896fd81545300521",
+              "path": "plugins/akasha-hooks"
+            },
+            "engines": {
+              "dsh": "^0.2.0-rc.2"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "@akasha-book/session",
+      "version": "0.3.8",
+      "path": "plugins/akasha-session",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Ersith/akasha-book-v2",
+        "commit": "371e93a98b3da9adadcdd25d896fd81545300521",
+        "path": "plugins/akasha-session"
+      },
+      "manifestSha256": "80c26b2185c4b9ea6d2acee48fe103c447e231a726591868cb01972a79aea149",
+      "manifestUrl": "https://github.com/Ersith/akasha-book-v2/blob/371e93a98b3da9adadcdd25d896fd81545300521/plugins/akasha-session/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": "^0.2.0-rc.2",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "@akasha-book/session",
+        "versions": [
+          {
+            "version": "0.3.8",
+            "publishTimestamp": 1792974374,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Ersith/akasha-book-v2",
+              "commit": "371e93a98b3da9adadcdd25d896fd81545300521",
+              "path": "plugins/akasha-session"
+            },
+            "engines": {
+              "dsh": "^0.2.0-rc.2"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "@akasha-book/sleep",
+      "version": "1.10.33",
+      "path": "plugins/akasha-sleep",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Ersith/akasha-book-v2",
+        "commit": "371e93a98b3da9adadcdd25d896fd81545300521",
+        "path": "plugins/akasha-sleep"
+      },
+      "manifestSha256": "5543dede25c619fdd46b8aed41bf4eeba7dbc863dcf94ee2777ac311bce77f39",
+      "manifestUrl": "https://github.com/Ersith/akasha-book-v2/blob/371e93a98b3da9adadcdd25d896fd81545300521/plugins/akasha-sleep/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": "^0.2.0-rc.2",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "@akasha-book/sleep",
+        "versions": [
+          {
+            "version": "1.10.33",
+            "publishTimestamp": 1792974374,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Ersith/akasha-book-v2",
+              "commit": "371e93a98b3da9adadcdd25d896fd81545300521",
+              "path": "plugins/akasha-sleep"
+            },
+            "engines": {
+              "dsh": "^0.2.0-rc.2"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "@akasha-book/mcp",
+      "version": "1.1.7",
+      "path": "plugins/mcp-akasha",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Ersith/akasha-book-v2",
+        "commit": "371e93a98b3da9adadcdd25d896fd81545300521",
+        "path": "plugins/mcp-akasha"
+      },
+      "manifestSha256": "3cf8de2ce7eeb9c3ed289d02c5807a21c1ab169bbdb6d9d0eadf6ead115fe172",
+      "manifestUrl": "https://github.com/Ersith/akasha-book-v2/blob/371e93a98b3da9adadcdd25d896fd81545300521/plugins/mcp-akasha/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": "^0.2.0-rc.2",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "@akasha-book/mcp",
+        "versions": [
+          {
+            "version": "1.1.7",
+            "publishTimestamp": 1792974374,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Ersith/akasha-book-v2",
+              "commit": "371e93a98b3da9adadcdd25d896fd81545300521",
+              "path": "plugins/mcp-akasha"
+            },
+            "engines": {
+              "dsh": "^0.2.0-rc.2"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Ersith/akasha-book-v2",
+    "commit": "371e93a98b3da9adadcdd25d896fd81545300521",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-15T12:11:39.661Z"
+}

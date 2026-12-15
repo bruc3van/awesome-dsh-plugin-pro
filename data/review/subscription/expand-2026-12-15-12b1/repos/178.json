@@ -1,0 +1,95 @@
+{
+  "full_name": "GUODnuli/dsh-heic-preview",
+  "originalPosition": 178,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 178,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-15T12:12:24.565Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "cddf35592ea233323598ec41f2b1a16aa391cdeabd1ff800ccb41b505ef8f9fb",
+      "url": "https://github.com/GUODnuli/dsh-heic-preview/blob/fbe9b982777ce7f8edcd2f4d0838d7ed9516d5ae/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "https://github.com/GUODnuli/dsh-heic-preview",
+          "command": "dsh plugin --profile desktop add github:GUODnuli/dsh-heic-preview",
+          "profile": "desktop"
+        }
+      ]
+    },
+    {
+      "path": "README.en.md",
+      "sha256": "04f9417ce3036bbdfd3a4bfe2726d1eb13dfdff3643aa97264680b9e4d4600f3",
+      "url": "https://github.com/GUODnuli/dsh-heic-preview/blob/fbe9b982777ce7f8edcd2f4d0838d7ed9516d5ae/README.en.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "https://github.com/GUODnuli/dsh-heic-preview",
+          "command": "dsh plugin --profile desktop add github:GUODnuli/dsh-heic-preview",
+          "profile": "desktop"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-heic-preview",
+      "version": "0.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/GUODnuli/dsh-heic-preview",
+        "commit": "fbe9b982777ce7f8edcd2f4d0838d7ed9516d5ae"
+      },
+      "manifestSha256": "498cb7412cbd927af8dc0ffadd57739f28e94975b2aeec54231dfed9d07bc033",
+      "manifestUrl": "https://github.com/GUODnuli/dsh-heic-preview/blob/fbe9b982777ce7f8edcd2f4d0838d7ed9516d5ae/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.1-rc.1 <0.3.0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-heic-preview",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1796636887,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/GUODnuli/dsh-heic-preview",
+              "commit": "fbe9b982777ce7f8edcd2f4d0838d7ed9516d5ae"
+            },
+            "engines": {
+              "dsh": ">=0.2.1-rc.1 <0.3.0"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "https://github.com/GUODnuli/dsh-heic-preview",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/GUODnuli/dsh-heic-preview",
+    "commit": "fbe9b982777ce7f8edcd2f4d0838d7ed9516d5ae",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-15T12:12:26.825Z"
+}

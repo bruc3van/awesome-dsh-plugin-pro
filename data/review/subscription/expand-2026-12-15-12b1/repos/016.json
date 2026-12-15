@@ -1,0 +1,69 @@
+{
+  "full_name": "ElioFanyu/dsh-compaction-control",
+  "originalPosition": 16,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 16,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-15T12:11:24.453Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "95db8cd2d1133b22a9a713ae90c3cb9152c94e7db3b2a8016c242e4b49703da9",
+      "url": "https://github.com/ElioFanyu/dsh-compaction-control/blob/8b6755270e887bdad5fab0f11efb5dbe79018179/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@local/dsh-compaction-control",
+      "version": "1.3.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/ElioFanyu/dsh-compaction-control",
+        "commit": "8b6755270e887bdad5fab0f11efb5dbe79018179"
+      },
+      "manifestSha256": "69a8754961999512ba9194385ac64d79f651429ca39f6b5b5207b0577b6fa6d8",
+      "manifestUrl": "https://github.com/ElioFanyu/dsh-compaction-control/blob/8b6755270e887bdad5fab0f11efb5dbe79018179/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.2-rc.2 <0.4.0-0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "@local/dsh-compaction-control",
+        "versions": [
+          {
+            "version": "1.3.0",
+            "publishTimestamp": 1797144578,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/ElioFanyu/dsh-compaction-control",
+              "commit": "8b6755270e887bdad5fab0f11efb5dbe79018179"
+            },
+            "engines": {
+              "dsh": ">=0.2.2-rc.2 <0.4.0-0"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/ElioFanyu/dsh-compaction-control",
+    "commit": "8b6755270e887bdad5fab0f11efb5dbe79018179",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-15T12:11:26.351Z"
+}

@@ -1,0 +1,50 @@
+{
+  "full_name": "FeC3-pearlite/bearing-notes",
+  "originalPosition": 107,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 107,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-15T12:11:56.230Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "ce078592783c2ed13c29355fb45ab37db3aeea01f86b7ee0a6f56ff10299ac74",
+      "url": "https://github.com/FeC3-pearlite/bearing-notes/blob/a6df6b09a97cad70032c49eacccf5c18a5c4a038/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@local/bearing-notes",
+      "version": "1.0.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/FeC3-pearlite/bearing-notes",
+        "commit": "a6df6b09a97cad70032c49eacccf5c18a5c4a038"
+      },
+      "manifestSha256": "ae67030614eb46fc1a5edad4c04ff380926ce394fccc767b5b7fc8c34def739a",
+      "manifestUrl": "https://github.com/FeC3-pearlite/bearing-notes/blob/a6df6b09a97cad70032c49eacccf5c18a5c4a038/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/FeC3-pearlite/bearing-notes",
+    "commit": "a6df6b09a97cad70032c49eacccf5c18a5c4a038",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-15T12:11:57.966Z"
+}

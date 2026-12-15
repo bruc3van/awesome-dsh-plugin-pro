@@ -1,0 +1,48 @@
+{
+  "full_name": "FrankZhangIronly/xsh-bridge-mcp",
+  "originalPosition": 140,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 140,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-15T12:12:09.134Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "93118166b005e8e833e6025f15bf99900044a628a54878908c05b7477effe128",
+      "url": "https://github.com/FrankZhangIronly/xsh-bridge-mcp/blob/3492e73ccabfd5a97d839223f05513348eb9a2b5/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.zh-CN.md",
+      "sha256": "0785a97e82c65a31edd07971c2ee6a50ad596a887b0a7bda96ae526f5ab6f2e9",
+      "url": "https://github.com/FrankZhangIronly/xsh-bridge-mcp/blob/3492e73ccabfd5a97d839223f05513348eb9a2b5/README.zh-CN.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/FrankZhangIronly/xsh-bridge-mcp",
+    "commit": "3492e73ccabfd5a97d839223f05513348eb9a2b5",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "rootManifest": {
+    "name": null,
+    "version": null,
+    "dsh": null,
+    "engines": null
+  },
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-15T12:12:11.008Z"
+}

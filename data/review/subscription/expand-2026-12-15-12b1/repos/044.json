@@ -1,0 +1,69 @@
+{
+  "full_name": "EricZhou0815/dsh-chrome-dictation",
+  "originalPosition": 44,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 44,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-15T12:11:34.450Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "d71d4eacd5d572f907bd7a467dfa19ab2b1bcc758bde56e1711db589e72fcaeb",
+      "url": "https://github.com/EricZhou0815/dsh-chrome-dictation/blob/41c5b561ee51e40a2f34d83ee963cc87f60a1e84/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-chrome-dictation",
+      "version": "1.0.2",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/EricZhou0815/dsh-chrome-dictation",
+        "commit": "41c5b561ee51e40a2f34d83ee963cc87f60a1e84"
+      },
+      "manifestSha256": "d935b7050aa755c793b29c45cc79261bd644fd9852e3d87b920ef909ba6435ab",
+      "manifestUrl": "https://github.com/EricZhou0815/dsh-chrome-dictation/blob/41c5b561ee51e40a2f34d83ee963cc87f60a1e84/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": "^0.2.3-alpha.2",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": false,
+      "plugin": {
+        "name": "dsh-chrome-dictation",
+        "versions": [
+          {
+            "version": "1.0.2",
+            "publishTimestamp": 1795665300,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/EricZhou0815/dsh-chrome-dictation",
+              "commit": "41c5b561ee51e40a2f34d83ee963cc87f60a1e84"
+            },
+            "engines": {
+              "dsh": "^0.2.3-alpha.2"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/EricZhou0815/dsh-chrome-dictation",
+    "commit": "41c5b561ee51e40a2f34d83ee963cc87f60a1e84",
+    "releaseTags": 3,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-15T12:11:36.536Z"
+}

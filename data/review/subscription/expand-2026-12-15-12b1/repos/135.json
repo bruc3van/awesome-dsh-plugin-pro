@@ -1,0 +1,77 @@
+{
+  "full_name": "ForceMind/dsh-atelier",
+  "originalPosition": 135,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 135,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-15T12:12:07.015Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "f83c5b71d823bdc164764b74a275658a5e8c46b59e65b5a7ec26ac07ee125d1e",
+      "url": "https://github.com/ForceMind/dsh-atelier/blob/2709ee5c28c3436fea1caf6c0dae48cb55709752/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "experiments/mini-saturn/README.md",
+      "sha256": "946722dba5e4b2c0f96a88a278492c3ac8146cde62bb9dc3515969f40be06493",
+      "url": "https://github.com/ForceMind/dsh-atelier/blob/2709ee5c28c3436fea1caf6c0dae48cb55709752/experiments/mini-saturn/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-atelier-plugin",
+      "version": "1.7.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/ForceMind/dsh-atelier",
+        "commit": "2709ee5c28c3436fea1caf6c0dae48cb55709752"
+      },
+      "manifestSha256": "5e72ce958fc6d09f47eabee4ee7bffabbc51e742e4282e41aef4b5429dd02d8e",
+      "manifestUrl": "https://github.com/ForceMind/dsh-atelier/blob/2709ee5c28c3436fea1caf6c0dae48cb55709752/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.1-rc.5 <0.3.0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-atelier-plugin",
+        "versions": [
+          {
+            "version": "1.7.0",
+            "publishTimestamp": 1793880589,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/ForceMind/dsh-atelier",
+              "commit": "2709ee5c28c3436fea1caf6c0dae48cb55709752"
+            },
+            "engines": {
+              "dsh": ">=0.2.1-rc.5 <0.3.0"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/ForceMind/dsh-atelier",
+    "commit": "2709ee5c28c3436fea1caf6c0dae48cb55709752",
+    "releaseTags": 4,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-15T12:12:09.072Z"
+}

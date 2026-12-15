@@ -1,0 +1,68 @@
+{
+  "full_name": "Elysia-laoda/dsh-repair-plugins",
+  "originalPosition": 25,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 25,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-15T12:11:28.163Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "b1626a2cab535917cea339326f261f7dcd8060de73676aaa43b02447b4cef12c",
+      "url": "https://github.com/Elysia-laoda/dsh-repair-plugins/blob/9d456c17c90ab970773fa40bf7522f6a50bbcd8e/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-ask-guard",
+      "version": "0.1.0",
+      "path": "packages/dsh-ask-guard",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Elysia-laoda/dsh-repair-plugins",
+        "commit": "9d456c17c90ab970773fa40bf7522f6a50bbcd8e",
+        "path": "packages/dsh-ask-guard"
+      },
+      "manifestSha256": "c9ce5ec448a4e7c43e88faef070b061256b1e1cc6a8bb84b13e26928c6442614",
+      "manifestUrl": "https://github.com/Elysia-laoda/dsh-repair-plugins/blob/9d456c17c90ab970773fa40bf7522f6a50bbcd8e/packages/dsh-ask-guard/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-ask-guard",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1797087631,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Elysia-laoda/dsh-repair-plugins",
+              "commit": "9d456c17c90ab970773fa40bf7522f6a50bbcd8e",
+              "path": "packages/dsh-ask-guard"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Elysia-laoda/dsh-repair-plugins",
+    "commit": "9d456c17c90ab970773fa40bf7522f6a50bbcd8e",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-15T12:11:30.513Z"
+}

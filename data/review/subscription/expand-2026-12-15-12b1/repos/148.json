@@ -1,0 +1,50 @@
+{
+  "full_name": "FrogFlaying/dsh-desktop-organizer",
+  "originalPosition": 148,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 148,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-15T12:12:11.635Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "0ce8d693c995017e4c2d6f37049993959871940ea738d391cd5d1dc7280ce9e6",
+      "url": "https://github.com/FrogFlaying/dsh-desktop-organizer/blob/b98d31bd8ff408a17398d9ef7c0c4c85c4a7df17/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-desktop-organizer",
+      "version": "0.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/FrogFlaying/dsh-desktop-organizer",
+        "commit": "b98d31bd8ff408a17398d9ef7c0c4c85c4a7df17"
+      },
+      "manifestSha256": "e57183da72b275d52c4707df0a0279996f9f6988185fb2c85e9d2127b68a8f93",
+      "manifestUrl": "https://github.com/FrogFlaying/dsh-desktop-organizer/blob/b98d31bd8ff408a17398d9ef7c0c4c85c4a7df17/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/FrogFlaying/dsh-desktop-organizer",
+    "commit": "b98d31bd8ff408a17398d9ef7c0c4c85c4a7df17",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "manual_install_review",
+  "finishedAt": "2026-12-15T12:12:13.559Z"
+}

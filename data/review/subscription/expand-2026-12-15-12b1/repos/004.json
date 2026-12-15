@@ -1,0 +1,51 @@
+{
+  "full_name": "torfqy/dsh-paper-mode",
+  "originalPosition": 4,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 4,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-15T12:11:18.620Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "fa8ff83df2ba35bab8d7454027c4097b0b6d32b5ab8f33c9481ca92ae6bd66c4",
+      "url": "https://github.com/torfqy/dsh-paper-mode/blob/1f8e6175ff44062ecfef930fcbdf53d1181307a1/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@local/dsh-paper-mode",
+      "version": "0.1.2",
+      "path": "paper-mode",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/torfqy/dsh-paper-mode",
+        "commit": "1f8e6175ff44062ecfef930fcbdf53d1181307a1",
+        "path": "paper-mode"
+      },
+      "manifestSha256": "9ade4b2c0d766e1a1594b3bbf26757f1e7ffa09caa3ae12a37e9080f161336e7",
+      "manifestUrl": "https://github.com/torfqy/dsh-paper-mode/blob/1f8e6175ff44062ecfef930fcbdf53d1181307a1/paper-mode/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/torfqy/dsh-paper-mode",
+    "commit": "1f8e6175ff44062ecfef930fcbdf53d1181307a1",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "manual_install_review",
+  "finishedAt": "2026-12-15T12:11:21.789Z"
+}

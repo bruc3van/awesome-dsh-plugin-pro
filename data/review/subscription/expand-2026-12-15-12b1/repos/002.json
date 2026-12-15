@@ -1,0 +1,40 @@
+{
+  "full_name": "jonah791/dsh-sec-tools",
+  "originalPosition": 2,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 2,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-15T12:11:18.614Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "07386195f05d989412397319d764a931ce49c7d42b881d344ee4b0b71aaf3dcc",
+      "url": "https://github.com/jonah791/dsh-sec-tools/blob/0ea456dece7bce7b350455cb3fb73013f3bbaf85/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/jonah791/dsh-sec-tools",
+    "commit": "0ea456dece7bce7b350455cb3fb73013f3bbaf85",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "rootManifest": {
+    "name": "dsh-sec-tools",
+    "version": "0.1.1",
+    "dsh": null,
+    "engines": null
+  },
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-15T12:11:20.605Z"
+}

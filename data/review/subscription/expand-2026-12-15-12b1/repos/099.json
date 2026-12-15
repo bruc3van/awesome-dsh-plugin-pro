@@ -1,0 +1,74 @@
+{
+  "full_name": "Farewish/dsh-viewtune",
+  "originalPosition": 99,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 99,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-15T12:11:53.998Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "c333a3273cb18d843500647f14c23c175c254473a97c9243cdf8db0a1256fcb3",
+      "url": "https://github.com/Farewish/dsh-viewtune/blob/ff611d3023a5805bcad6755832e48de7aef956e5/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    },
+    {
+      "path": "README.en.md",
+      "sha256": "36ba3fcb98c7b3845f4766bbd14750b046410dc670f005dd2a8008b9ca97fe0e",
+      "url": "https://github.com/Farewish/dsh-viewtune/blob/ff611d3023a5805bcad6755832e48de7aef956e5/README.en.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-viewtune",
+      "version": "0.6.2",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Farewish/dsh-viewtune",
+        "commit": "ff611d3023a5805bcad6755832e48de7aef956e5"
+      },
+      "manifestSha256": "1194e82c25b5ccead9c9376d2ea72fd36225755c4bedcb4a1867094d53e1db36",
+      "manifestUrl": "https://github.com/Farewish/dsh-viewtune/blob/ff611d3023a5805bcad6755832e48de7aef956e5/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-viewtune",
+        "versions": [
+          {
+            "version": "0.6.2",
+            "publishTimestamp": 1795002993,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Farewish/dsh-viewtune",
+              "commit": "ff611d3023a5805bcad6755832e48de7aef956e5"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Farewish/dsh-viewtune",
+    "commit": "ff611d3023a5805bcad6755832e48de7aef956e5",
+    "releaseTags": 12,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-15T12:11:56.230Z"
+}

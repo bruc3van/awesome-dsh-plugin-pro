@@ -1,0 +1,133 @@
+{
+  "full_name": "FL1213/dsh-go-money-meter",
+  "originalPosition": 81,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 81,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-15T12:11:47.915Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "0b64c365df247841b7e50079fde4ee257040de64ebf675a9541103499aa504a7",
+      "url": "https://github.com/FL1213/dsh-go-money-meter/blob/b2d9ff84aec36d6b57e929eb6aca64ee72e0dd3e/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "dsh-go-money-meter",
+          "command": "dsh plugin --profile web add dsh-go-money-meter",
+          "profile": "web"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-go-money-meter",
+      "version": "0.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/FL1213/dsh-go-money-meter",
+        "commit": "b2d9ff84aec36d6b57e929eb6aca64ee72e0dd3e"
+      },
+      "manifestSha256": "96128f04d8445ec9def9cbc40acbc9824183c4600a780211194d63fa2656061b",
+      "manifestUrl": "https://github.com/FL1213/dsh-go-money-meter/blob/b2d9ff84aec36d6b57e929eb6aca64ee72e0dd3e/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.1-rc.2 <0.3.0-0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-go-money-meter",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1795436779,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/FL1213/dsh-go-money-meter",
+              "commit": "b2d9ff84aec36d6b57e929eb6aca64ee72e0dd3e"
+            },
+            "engines": {
+              "dsh": ">=0.2.1-rc.2 <0.3.0-0"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "target": "dsh-go-money-meter",
+      "origin": "npm",
+      "name": "dsh-go-money-meter",
+      "status": "eligible_metadata",
+      "plugin": {
+        "name": "dsh-go-money-meter",
+        "title": "dsh-go-money-meter",
+        "description": "DeepSeek balance, current token prices and estimated spend for the dsh-go app — money only, no token statistics.",
+        "author": "FL1213",
+        "homepage": "https://github.com/FL1213/dsh-go-money-meter",
+        "repository": {
+          "url": "https://github.com/FL1213/dsh-go-money-meter"
+        },
+        "metadata": {
+          "keywords": [
+            "dsh-plugin",
+            "dsh-bundle",
+            "dsh-go",
+            "deepseek-harness",
+            "deepseek",
+            "balance",
+            "pricing",
+            "cost"
+          ]
+        },
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1795436933,
+            "source": {
+              "type": "npm"
+            },
+            "engines": {
+              "dsh": ">=0.2.1-rc.2 <0.3.0-0"
+            }
+          }
+        ]
+      },
+      "registrySha256": "023ab7d9eed877b83e51b132bdeae98287d7d2eecd36d4452d5e4ec78d8eace3",
+      "evidence": [
+        {
+          "name": "dsh-go-money-meter",
+          "version": "0.1.0",
+          "tarball": "https://registry.npmjs.org/dsh-go-money-meter/-/dsh-go-money-meter-0.1.0.tgz",
+          "integrity": "sha512-yqOemX2yeZlEIYTOWXHzWJNNH59CJozPHphvAML+N3jgjFr0ZIhCtQqQqJqwWFitS4cX1BOrXFOTM7zu7N4Fzw=="
+        }
+      ],
+      "diagnostics": [],
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "dsh-go-money-meter",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/FL1213/dsh-go-money-meter",
+    "commit": "b2d9ff84aec36d6b57e929eb6aca64ee72e0dd3e",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-15T12:11:49.678Z"
+}

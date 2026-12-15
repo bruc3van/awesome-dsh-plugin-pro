@@ -1,0 +1,78 @@
+{
+  "full_name": "ExTetragon/dsh-illuminating-skin",
+  "originalPosition": 63,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 63,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-15T12:11:42.430Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "789861ee4bae29e538025be365252ad20584572af0f8fdacde38c629c1c1b457",
+      "url": "https://github.com/ExTetragon/dsh-illuminating-skin/blob/6b1935e9be20037882200830ba732784f2299418/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "https://github.com/ExTetragon/dsh-illuminating-skin",
+          "command": "dsh plugin --profile desktop add github:ExTetragon/dsh-illuminating-skin",
+          "profile": "desktop"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-illuminating-skin",
+      "version": "0.5.8",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/ExTetragon/dsh-illuminating-skin",
+        "commit": "6b1935e9be20037882200830ba732784f2299418"
+      },
+      "manifestSha256": "990a7c93e7b08ede5685206f7e6d2a79e8a2be437f87353ac4a3f31dd923f1c5",
+      "manifestUrl": "https://github.com/ExTetragon/dsh-illuminating-skin/blob/6b1935e9be20037882200830ba732784f2299418/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-illuminating-skin",
+        "versions": [
+          {
+            "version": "0.5.8",
+            "publishTimestamp": 1796202533,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/ExTetragon/dsh-illuminating-skin",
+              "commit": "6b1935e9be20037882200830ba732784f2299418"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "https://github.com/ExTetragon/dsh-illuminating-skin",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/ExTetragon/dsh-illuminating-skin",
+    "commit": "6b1935e9be20037882200830ba732784f2299418",
+    "releaseTags": 25,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-15T12:11:44.078Z"
+}

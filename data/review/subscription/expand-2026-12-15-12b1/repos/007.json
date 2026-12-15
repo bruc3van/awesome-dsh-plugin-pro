@@ -1,0 +1,107 @@
+{
+  "full_name": "18706/personal-plugins",
+  "originalPosition": 7,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 7,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-15T12:11:20.580Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "921d2497591e811569c0e9569e47c0b2561d8aa386e45bf3ff543dc65b868269",
+      "url": "https://github.com/18706/personal-plugins/blob/81c4969109b9e6dbbcaa55db2efb424e97164041/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.zh.md",
+      "sha256": "768f709960977fe0fd8ae725539c3fd5f1636891fd8ea8aad51d02b75e568781",
+      "url": "https://github.com/18706/personal-plugins/blob/81c4969109b9e6dbbcaa55db2efb424e97164041/README.zh.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "plugins/grill/README.md",
+      "sha256": "a84fc95971687e953b0326edb8f1ec9854b22f50f1c93ae50557051cf87395e9",
+      "url": "https://github.com/18706/personal-plugins/blob/81c4969109b9e6dbbcaa55db2efb424e97164041/plugins/grill/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "plugins/handoff/README.md",
+      "sha256": "7930d28ad849169623f6c94ddc08172347415b2da8adbc13b8904efd16eef7f2",
+      "url": "https://github.com/18706/personal-plugins/blob/81c4969109b9e6dbbcaa55db2efb424e97164041/plugins/handoff/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "plugins/grill/README.zh.md",
+      "sha256": "0c10bfa6f99fa1512bce081b33fb5a716c0627354294f7ff25aecaeea273baba",
+      "url": "https://github.com/18706/personal-plugins/blob/81c4969109b9e6dbbcaa55db2efb424e97164041/plugins/grill/README.zh.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "plugins/handoff/README.zh.md",
+      "sha256": "d5bf22b3b4d959848443845cebdc20a015676600ef45178753d29e2341207b2a",
+      "url": "https://github.com/18706/personal-plugins/blob/81c4969109b9e6dbbcaa55db2efb424e97164041/plugins/handoff/README.zh.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-plugin-grill",
+      "version": "0.1.1",
+      "path": "plugins/grill",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/18706/personal-plugins",
+        "commit": "81c4969109b9e6dbbcaa55db2efb424e97164041",
+        "path": "plugins/grill"
+      },
+      "manifestSha256": "8a742a5bd80b5efbb14f0dbf3df43b5997d03bebe4310cd177404d6255cb9d19",
+      "manifestUrl": "https://github.com/18706/personal-plugins/blob/81c4969109b9e6dbbcaa55db2efb424e97164041/plugins/grill/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-plugin-handoff",
+      "version": "0.1.0",
+      "path": "plugins/handoff",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/18706/personal-plugins",
+        "commit": "81c4969109b9e6dbbcaa55db2efb424e97164041",
+        "path": "plugins/handoff"
+      },
+      "manifestSha256": "93f76497152c8846256f3590448a4b37670fe913426cbe00a1c6ae4f251998ba",
+      "manifestUrl": "https://github.com/18706/personal-plugins/blob/81c4969109b9e6dbbcaa55db2efb424e97164041/plugins/handoff/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/18706/personal-plugins",
+    "commit": "81c4969109b9e6dbbcaa55db2efb424e97164041",
+    "releaseTags": 3,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-15T12:11:25.862Z"
+}

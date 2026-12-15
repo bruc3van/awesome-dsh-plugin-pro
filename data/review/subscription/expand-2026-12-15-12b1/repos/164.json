@@ -1,0 +1,69 @@
+{
+  "full_name": "FuriousKinght/dsh-restart-button",
+  "originalPosition": 164,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 164,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-15T12:12:18.843Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "2acff0cfb6226ef307f9cd7d6355bbc2e567a9caf583b004bc2b3c89d0290f23",
+      "url": "https://github.com/FuriousKinght/dsh-restart-button/blob/2400af48f8e89836572cae4179f552993f684d50/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-fk-restart-button",
+      "version": "1.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/FuriousKinght/dsh-restart-button",
+        "commit": "2400af48f8e89836572cae4179f552993f684d50"
+      },
+      "manifestSha256": "a9c7a448982ad2ec13ae9fe134b6bf60058821d0d938006010b81736e5b222fb",
+      "manifestUrl": "https://github.com/FuriousKinght/dsh-restart-button/blob/2400af48f8e89836572cae4179f552993f684d50/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": "^0.2.0-rc.2",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-fk-restart-button",
+        "versions": [
+          {
+            "version": "1.1.0",
+            "publishTimestamp": 1793235987,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/FuriousKinght/dsh-restart-button",
+              "commit": "2400af48f8e89836572cae4179f552993f684d50"
+            },
+            "engines": {
+              "dsh": "^0.2.0-rc.2"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/FuriousKinght/dsh-restart-button",
+    "commit": "2400af48f8e89836572cae4179f552993f684d50",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-15T12:12:20.685Z"
+}

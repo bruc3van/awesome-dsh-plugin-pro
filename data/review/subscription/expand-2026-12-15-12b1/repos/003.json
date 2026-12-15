@@ -1,0 +1,68 @@
+{
+  "full_name": "lvsun080403/local-voice-oneclick",
+  "originalPosition": 3,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 3,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-15T12:11:18.617Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "8ed2fee8af6ba819dd1a9e0b3e8e355ebe7e0f97ba860cca9ab12e79751dad8c",
+      "url": "https://github.com/lvsun080403/local-voice-oneclick/blob/bc09242ee5f5c18a8b194fc428a77972b5bd8463/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-voice-bridge",
+      "version": "0.1.0",
+      "path": "plugin",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/lvsun080403/local-voice-oneclick",
+        "commit": "bc09242ee5f5c18a8b194fc428a77972b5bd8463",
+        "path": "plugin"
+      },
+      "manifestSha256": "645e890763f08791353c000a42bddf5665e549909311ede8a23fe015fb373e7e",
+      "manifestUrl": "https://github.com/lvsun080403/local-voice-oneclick/blob/bc09242ee5f5c18a8b194fc428a77972b5bd8463/plugin/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-voice-bridge",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1792811374,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/lvsun080403/local-voice-oneclick",
+              "commit": "bc09242ee5f5c18a8b194fc428a77972b5bd8463",
+              "path": "plugin"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/lvsun080403/local-voice-oneclick",
+    "commit": "bc09242ee5f5c18a8b194fc428a77972b5bd8463",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-15T12:11:20.715Z"
+}

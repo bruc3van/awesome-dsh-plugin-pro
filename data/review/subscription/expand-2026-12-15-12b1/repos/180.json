@@ -1,0 +1,66 @@
+{
+  "full_name": "GYINT/infoseek",
+  "originalPosition": 180,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 180,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-15T12:12:25.618Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "468bf2860ea0582f6078ffda4caa01706bbfaded3b03fe15f991f58eb0821245",
+      "url": "https://github.com/GYINT/infoseek/blob/912eddf4478f6458a0ace391624fbed0d6af2470/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "infoseek",
+      "version": "2.6.5",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/GYINT/infoseek",
+        "commit": "912eddf4478f6458a0ace391624fbed0d6af2470"
+      },
+      "manifestSha256": "2457394050b20d3071f3fbf3a5527f6ca0c133799dc21d3645aa6e8704746f69",
+      "manifestUrl": "https://github.com/GYINT/infoseek/blob/912eddf4478f6458a0ace391624fbed0d6af2470/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "infoseek",
+        "versions": [
+          {
+            "version": "2.6.5",
+            "publishTimestamp": 1796141136,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/GYINT/infoseek",
+              "commit": "912eddf4478f6458a0ace391624fbed0d6af2470"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/GYINT/infoseek",
+    "commit": "912eddf4478f6458a0ace391624fbed0d6af2470",
+    "releaseTags": 3,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-15T12:12:27.447Z"
+}

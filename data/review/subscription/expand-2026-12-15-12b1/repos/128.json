@@ -1,0 +1,95 @@
+{
+  "full_name": "FlowRiver1/dsh-float-panel",
+  "originalPosition": 128,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 128,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-15T12:12:03.827Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "dd62162dbefef02ec08b857d29aa624145bb134391eac01330741b6e8167da43",
+      "url": "https://github.com/FlowRiver1/dsh-float-panel/blob/ffa010fcdbe01ace075941f5a053defd0ba0bd50/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "https://github.com/FlowRiver1/dsh-float-panel",
+          "command": "dsh plugin --profile web add github:FlowRiver1/dsh-float-panel",
+          "profile": "web"
+        }
+      ]
+    },
+    {
+      "path": "README.en.md",
+      "sha256": "54c2ee29eb59fe7becec2f2e9c63fc8c5a4ee9b6a24e0ce4e3441ba75caa1943",
+      "url": "https://github.com/FlowRiver1/dsh-float-panel/blob/ffa010fcdbe01ace075941f5a053defd0ba0bd50/README.en.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "https://github.com/FlowRiver1/dsh-float-panel",
+          "command": "dsh plugin --profile web add github:FlowRiver1/dsh-float-panel",
+          "profile": "web"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-float-panel",
+      "version": "1.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/FlowRiver1/dsh-float-panel",
+        "commit": "ffa010fcdbe01ace075941f5a053defd0ba0bd50"
+      },
+      "manifestSha256": "20fc09a43bd76eacb8e2a15fb72d39cf8ced696225340df000b69e668a34d0d2",
+      "manifestUrl": "https://github.com/FlowRiver1/dsh-float-panel/blob/ffa010fcdbe01ace075941f5a053defd0ba0bd50/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.0-rc.2 <0.3.0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-float-panel",
+        "versions": [
+          {
+            "version": "1.1.0",
+            "publishTimestamp": 1795515083,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/FlowRiver1/dsh-float-panel",
+              "commit": "ffa010fcdbe01ace075941f5a053defd0ba0bd50"
+            },
+            "engines": {
+              "dsh": ">=0.2.0-rc.2 <0.3.0"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "https://github.com/FlowRiver1/dsh-float-panel",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/FlowRiver1/dsh-float-panel",
+    "commit": "ffa010fcdbe01ace075941f5a053defd0ba0bd50",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-15T12:12:05.846Z"
+}

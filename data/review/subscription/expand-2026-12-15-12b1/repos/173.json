@@ -1,0 +1,87 @@
+{
+  "full_name": "GGbond553/dsh-better-UI-Motion",
+  "originalPosition": 173,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 173,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-15T12:12:22.782Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "c710961c9fd94571340fbe27048c3159288a7f4514788f3f3ccff972b1bc3d52",
+      "url": "https://github.com/GGbond553/dsh-better-UI-Motion/blob/1f5720132c1cd8eaceef3edb1f9240c33caf3e57/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "https://github.com/GGbond553/dsh-better-UI-Motion/releases/download/v1.2.4/dsh-better-ui-motion-1.2.4.tgz",
+          "command": "dsh plugin --profile desktop add https://github.com/GGbond553/dsh-better-UI-Motion/releases/download/v1.2.4/dsh-better-ui-motion-1.2.4.tgz",
+          "profile": "desktop"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-better-ui-motion",
+      "version": "1.2.4",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/GGbond553/dsh-better-UI-Motion",
+        "commit": "1f5720132c1cd8eaceef3edb1f9240c33caf3e57"
+      },
+      "manifestSha256": "a9a9bacd369a88bac783f809081f54315f12b585e7ea482acd36cb2aeefdd477",
+      "manifestUrl": "https://github.com/GGbond553/dsh-better-UI-Motion/blob/1f5720132c1cd8eaceef3edb1f9240c33caf3e57/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": "^0.3.0-rc.1",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": false,
+      "plugin": {
+        "name": "dsh-better-ui-motion",
+        "versions": [
+          {
+            "version": "1.2.4",
+            "publishTimestamp": 1797262963,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/GGbond553/dsh-better-UI-Motion",
+              "commit": "1f5720132c1cd8eaceef3edb1f9240c33caf3e57"
+            },
+            "engines": {
+              "dsh": "^0.3.0-rc.1"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "target": "https://github.com/GGbond553/dsh-better-UI-Motion/releases/download/v1.2.4/dsh-better-ui-motion-1.2.4.tgz",
+      "status": "unsupported_source",
+      "code": "unsupported_tarball",
+      "reason": "format-1 不支持直接 tarball 来源；需提供 npm 包或可核实的 Git 来源"
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "https://github.com/GGbond553/dsh-better-UI-Motion/releases/download/v1.2.4/dsh-better-ui-motion-1.2.4.tgz",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/GGbond553/dsh-better-UI-Motion",
+    "commit": "1f5720132c1cd8eaceef3edb1f9240c33caf3e57",
+    "releaseTags": 5,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-15T12:12:24.564Z"
+}

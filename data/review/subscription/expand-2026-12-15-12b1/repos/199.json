@@ -1,0 +1,338 @@
+{
+  "full_name": "Genesi599/dsh-plugins",
+  "originalPosition": 199,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 199,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-15T12:12:33.411Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "d863d897ea7704d4affacd6740af89d72823c7efa0021f8ba71d1adf0a27fde4",
+      "url": "https://github.com/Genesi599/dsh-plugins/blob/0f6d6b5ed2b4358b16ad1a6eb69a8a10fb46a027/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-hub-branch",
+      "version": "0.1.5",
+      "path": "plugins/branch",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Genesi599/dsh-plugins",
+        "commit": "0f6d6b5ed2b4358b16ad1a6eb69a8a10fb46a027",
+        "path": "plugins/branch"
+      },
+      "manifestSha256": "588d0157bd0c0d527262f6f9be7a53fec5dec9d5e7aef462f7a88d46bc35ec84",
+      "manifestUrl": "https://github.com/Genesi599/dsh-plugins/blob/0f6d6b5ed2b4358b16ad1a6eb69a8a10fb46a027/plugins/branch/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-hub-branch",
+        "versions": [
+          {
+            "version": "0.1.5",
+            "publishTimestamp": 1796717876,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Genesi599/dsh-plugins",
+              "commit": "0f6d6b5ed2b4358b16ad1a6eb69a8a10fb46a027",
+              "path": "plugins/branch"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-hub-curator",
+      "version": "0.1.5",
+      "path": "plugins/curator",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Genesi599/dsh-plugins",
+        "commit": "0f6d6b5ed2b4358b16ad1a6eb69a8a10fb46a027",
+        "path": "plugins/curator"
+      },
+      "manifestSha256": "e572e2122cdb76134c837a8cad5c7b8235fd72431421dd2f02fe74853ad7b5c3",
+      "manifestUrl": "https://github.com/Genesi599/dsh-plugins/blob/0f6d6b5ed2b4358b16ad1a6eb69a8a10fb46a027/plugins/curator/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-hub-curator",
+        "versions": [
+          {
+            "version": "0.1.5",
+            "publishTimestamp": 1796717876,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Genesi599/dsh-plugins",
+              "commit": "0f6d6b5ed2b4358b16ad1a6eb69a8a10fb46a027",
+              "path": "plugins/curator"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-hub-callout",
+      "version": "0.1.5",
+      "path": "plugins/hub-callout",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Genesi599/dsh-plugins",
+        "commit": "0f6d6b5ed2b4358b16ad1a6eb69a8a10fb46a027",
+        "path": "plugins/hub-callout"
+      },
+      "manifestSha256": "fe044cdf649b1a62d3e2e0470b3e0613807b21a7561b862efb53e79e23e02a99",
+      "manifestUrl": "https://github.com/Genesi599/dsh-plugins/blob/0f6d6b5ed2b4358b16ad1a6eb69a8a10fb46a027/plugins/hub-callout/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-hub-callout",
+        "versions": [
+          {
+            "version": "0.1.5",
+            "publishTimestamp": 1796717876,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Genesi599/dsh-plugins",
+              "commit": "0f6d6b5ed2b4358b16ad1a6eb69a8a10fb46a027",
+              "path": "plugins/hub-callout"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-hub-desktop-ui",
+      "version": "0.2.31",
+      "path": "plugins/hub-desktop-ui",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Genesi599/dsh-plugins",
+        "commit": "0f6d6b5ed2b4358b16ad1a6eb69a8a10fb46a027",
+        "path": "plugins/hub-desktop-ui"
+      },
+      "manifestSha256": "995cce9071f9db459521cb0b59fe00f49003d1084b7db11b9a46011ace028326",
+      "manifestUrl": "https://github.com/Genesi599/dsh-plugins/blob/0f6d6b5ed2b4358b16ad1a6eb69a8a10fb46a027/plugins/hub-desktop-ui/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.1-rc.1",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-hub-desktop-ui",
+        "versions": [
+          {
+            "version": "0.2.31",
+            "publishTimestamp": 1796717876,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Genesi599/dsh-plugins",
+              "commit": "0f6d6b5ed2b4358b16ad1a6eb69a8a10fb46a027",
+              "path": "plugins/hub-desktop-ui"
+            },
+            "engines": {
+              "dsh": ">=0.2.1-rc.1"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-hub-suite",
+      "version": "0.1.4",
+      "path": "plugins/hub-suite",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Genesi599/dsh-plugins",
+        "commit": "0f6d6b5ed2b4358b16ad1a6eb69a8a10fb46a027",
+        "path": "plugins/hub-suite"
+      },
+      "manifestSha256": "25ce1d8b5b5b4720d81d0ae3a9e505a320615674fb128100f4a94728ad3bae3b",
+      "manifestUrl": "https://github.com/Genesi599/dsh-plugins/blob/0f6d6b5ed2b4358b16ad1a6eb69a8a10fb46a027/plugins/hub-suite/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-hub-suite",
+        "versions": [
+          {
+            "version": "0.1.4",
+            "publishTimestamp": 1796717876,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Genesi599/dsh-plugins",
+              "commit": "0f6d6b5ed2b4358b16ad1a6eb69a8a10fb46a027",
+              "path": "plugins/hub-suite"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-project-room",
+      "version": "0.2.16",
+      "path": "plugins/project-room",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Genesi599/dsh-plugins",
+        "commit": "0f6d6b5ed2b4358b16ad1a6eb69a8a10fb46a027",
+        "path": "plugins/project-room"
+      },
+      "manifestSha256": "c7df822d3f3236d6ae0a5f3ed24ae9298e800a1446f9772a35f1909cc48fbc3f",
+      "manifestUrl": "https://github.com/Genesi599/dsh-plugins/blob/0f6d6b5ed2b4358b16ad1a6eb69a8a10fb46a027/plugins/project-room/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.1-rc.1",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-project-room",
+        "versions": [
+          {
+            "version": "0.2.16",
+            "publishTimestamp": 1796717876,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Genesi599/dsh-plugins",
+              "commit": "0f6d6b5ed2b4358b16ad1a6eb69a8a10fb46a027",
+              "path": "plugins/project-room"
+            },
+            "engines": {
+              "dsh": ">=0.2.1-rc.1"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-hub-quota-panel",
+      "version": "0.1.5",
+      "path": "plugins/quota-panel",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Genesi599/dsh-plugins",
+        "commit": "0f6d6b5ed2b4358b16ad1a6eb69a8a10fb46a027",
+        "path": "plugins/quota-panel"
+      },
+      "manifestSha256": "680e1fde71c7c716118fa14947ee45b8ceaffe99c88065847e1fcc4ab490c6a6",
+      "manifestUrl": "https://github.com/Genesi599/dsh-plugins/blob/0f6d6b5ed2b4358b16ad1a6eb69a8a10fb46a027/plugins/quota-panel/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-hub-quota-panel",
+        "versions": [
+          {
+            "version": "0.1.5",
+            "publishTimestamp": 1796717876,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Genesi599/dsh-plugins",
+              "commit": "0f6d6b5ed2b4358b16ad1a6eb69a8a10fb46a027",
+              "path": "plugins/quota-panel"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-hub-reminders",
+      "version": "0.1.12",
+      "path": "plugins/reminders",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Genesi599/dsh-plugins",
+        "commit": "0f6d6b5ed2b4358b16ad1a6eb69a8a10fb46a027",
+        "path": "plugins/reminders"
+      },
+      "manifestSha256": "c7901c524f4e1171243e6f6335fd117b7d1d335fc5bd44aeb56a3e1632a23eae",
+      "manifestUrl": "https://github.com/Genesi599/dsh-plugins/blob/0f6d6b5ed2b4358b16ad1a6eb69a8a10fb46a027/plugins/reminders/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-hub-reminders",
+        "versions": [
+          {
+            "version": "0.1.12",
+            "publishTimestamp": 1796717876,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Genesi599/dsh-plugins",
+              "commit": "0f6d6b5ed2b4358b16ad1a6eb69a8a10fb46a027",
+              "path": "plugins/reminders"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-hub-tool-policy",
+      "version": "0.1.5",
+      "path": "plugins/tool-policy",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Genesi599/dsh-plugins",
+        "commit": "0f6d6b5ed2b4358b16ad1a6eb69a8a10fb46a027",
+        "path": "plugins/tool-policy"
+      },
+      "manifestSha256": "e30e66919bcc3c2fbe0f84de85eb44d18100f9cfe7bb6201f79d0f6d0ecf81ee",
+      "manifestUrl": "https://github.com/Genesi599/dsh-plugins/blob/0f6d6b5ed2b4358b16ad1a6eb69a8a10fb46a027/plugins/tool-policy/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-hub-tool-policy",
+        "versions": [
+          {
+            "version": "0.1.5",
+            "publishTimestamp": 1796717876,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Genesi599/dsh-plugins",
+              "commit": "0f6d6b5ed2b4358b16ad1a6eb69a8a10fb46a027",
+              "path": "plugins/tool-policy"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Genesi599/dsh-plugins",
+    "commit": "0f6d6b5ed2b4358b16ad1a6eb69a8a10fb46a027",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-15T12:12:37.749Z"
+}

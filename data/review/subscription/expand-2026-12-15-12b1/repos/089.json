@@ -1,0 +1,66 @@
+{
+  "full_name": "FXXR205/dsh-page-refresh",
+  "originalPosition": 89,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 89,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-15T12:11:50.400Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "ae314cd334abcbb2d62be5b269ca3e2b1cb775ec558e0c6811daa10ca4b8fbe6",
+      "url": "https://github.com/FXXR205/dsh-page-refresh/blob/663d0db8d96e779cb244db20f648383818b70228/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-page-refresh",
+      "version": "1.0.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/FXXR205/dsh-page-refresh",
+        "commit": "663d0db8d96e779cb244db20f648383818b70228"
+      },
+      "manifestSha256": "e31b9293430b9c970dd1d7c8d0d4ca85607c92edda2f0efeaa244003ca9804ee",
+      "manifestUrl": "https://github.com/FXXR205/dsh-page-refresh/blob/663d0db8d96e779cb244db20f648383818b70228/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-page-refresh",
+        "versions": [
+          {
+            "version": "1.0.0",
+            "publishTimestamp": 1796795505,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/FXXR205/dsh-page-refresh",
+              "commit": "663d0db8d96e779cb244db20f648383818b70228"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/FXXR205/dsh-page-refresh",
+    "commit": "663d0db8d96e779cb244db20f648383818b70228",
+    "releaseTags": 4,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-15T12:11:52.304Z"
+}

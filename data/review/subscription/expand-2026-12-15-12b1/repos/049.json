@@ -1,0 +1,78 @@
+{
+  "full_name": "Ethan-lamlam/dsh-meeting",
+  "originalPosition": 49,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 49,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-15T12:11:36.529Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "358f355ead53697447537bbe68eaf3081e889bc1aece6f37547792052036a347",
+      "url": "https://github.com/Ethan-lamlam/dsh-meeting/blob/b07d4566b96e8d655f85ad1b1bb78050d0ec6710/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "https://github.com/Ethan-lamlam/dsh-meeting",
+          "command": "dsh plugin --profile desktop add github:Ethan-lamlam/dsh-meeting",
+          "profile": "desktop"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-meeting-local",
+      "version": "0.2.1",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Ethan-lamlam/dsh-meeting",
+        "commit": "b07d4566b96e8d655f85ad1b1bb78050d0ec6710"
+      },
+      "manifestSha256": "db148769cee16eedd25f7c19dbdeb7583d360669c693dabb6d17541bed75b3d0",
+      "manifestUrl": "https://github.com/Ethan-lamlam/dsh-meeting/blob/b07d4566b96e8d655f85ad1b1bb78050d0ec6710/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-meeting-local",
+        "versions": [
+          {
+            "version": "0.2.1",
+            "publishTimestamp": 1795970885,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Ethan-lamlam/dsh-meeting",
+              "commit": "b07d4566b96e8d655f85ad1b1bb78050d0ec6710"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "https://github.com/Ethan-lamlam/dsh-meeting",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Ethan-lamlam/dsh-meeting",
+    "commit": "b07d4566b96e8d655f85ad1b1bb78050d0ec6710",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-15T12:11:38.214Z"
+}

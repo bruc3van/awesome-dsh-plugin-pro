@@ -1,0 +1,130 @@
+{
+  "full_name": "Fred-wizard/dsh-session-assistant",
+  "originalPosition": 143,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 143,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-15T12:12:10.027Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "2e9b370ae8bd70e34ab7fc93eae7a5855b58f95e7a9f271fba58703c7bc11220",
+      "url": "https://github.com/Fred-wizard/dsh-session-assistant/blob/bee4b94ccbfc8ba5b9c4f024ccad3ccd978ce6be/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "https://github.com/Fred-wizard/dsh-session-assistant#v1.0.19",
+          "command": "dsh plugin --profile desktop add \"github:Fred-wizard/dsh-session-assistant#v1.0.19\"",
+          "profile": "desktop"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-codex-sidebar",
+      "version": "1.0.19",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Fred-wizard/dsh-session-assistant",
+        "commit": "bee4b94ccbfc8ba5b9c4f024ccad3ccd978ce6be"
+      },
+      "manifestSha256": "8e384ec98ba4f75a80410597fc162da0b03c55eca60dea338ba77e0a8275d927",
+      "manifestUrl": "https://github.com/Fred-wizard/dsh-session-assistant/blob/bee4b94ccbfc8ba5b9c4f024ccad3ccd978ce6be/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-codex-sidebar",
+        "versions": [
+          {
+            "version": "1.0.19",
+            "publishTimestamp": 1797305625,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Fred-wizard/dsh-session-assistant",
+              "commit": "bee4b94ccbfc8ba5b9c4f024ccad3ccd978ce6be"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "target": "https://github.com/Fred-wizard/dsh-session-assistant#v1.0.19",
+      "origin": "git_target",
+      "name": "dsh-codex-sidebar",
+      "status": "eligible_metadata",
+      "plugin": {
+        "name": "dsh-codex-sidebar",
+        "title": {
+          "en": "DSH Session Assistant",
+          "zh": "DSH 会话助手"
+        },
+        "description": {
+          "en": "Pin and open recent sessions in DSH, and import local Codex conversations and memories.",
+          "zh": "在 DSH 中置顶和打开最近会话，并导入本机 Codex 的会话和记忆。"
+        },
+        "homepage": "https://github.com/Fred-wizard/dsh-session-assistant",
+        "repository": {
+          "url": "https://github.com/Fred-wizard/dsh-session-assistant"
+        },
+        "metadata": {
+          "keywords": [
+            "dsh-plugin",
+            "deepseek-harness",
+            "codex",
+            "sidebar",
+            "migration"
+          ]
+        },
+        "versions": [
+          {
+            "version": "1.0.19",
+            "publishTimestamp": 1797305625,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Fred-wizard/dsh-session-assistant",
+              "commit": "bee4b94ccbfc8ba5b9c4f024ccad3ccd978ce6be"
+            }
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "path": "",
+          "commit": "bee4b94ccbfc8ba5b9c4f024ccad3ccd978ce6be",
+          "name": "dsh-codex-sidebar",
+          "version": "1.0.19",
+          "url": "https://github.com/Fred-wizard/dsh-session-assistant",
+          "manifestSha256": "8e384ec98ba4f75a80410597fc162da0b03c55eca60dea338ba77e0a8275d927",
+          "publishTimestamp": 1797305625
+        }
+      ]
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "https://github.com/Fred-wizard/dsh-session-assistant#v1.0.19",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Fred-wizard/dsh-session-assistant",
+    "commit": "bee4b94ccbfc8ba5b9c4f024ccad3ccd978ce6be",
+    "releaseTags": 20,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-15T12:12:14.384Z"
+}

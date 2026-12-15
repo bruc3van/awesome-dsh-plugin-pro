@@ -1,0 +1,67 @@
+{
+  "full_name": "ACTlost/dsh-plugins",
+  "originalPosition": 8,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 8,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-15T12:11:20.606Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "9677cca7382d08a22d4d03ba48052f824f66e15e54d4ef05c4d2a109531f5ce8",
+      "url": "https://github.com/ACTlost/dsh-plugins/blob/a5ac252c4fb18588a9a5445904959e12a4182eec/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@local/dsh-plugin-uninstaller",
+      "version": "1.0.0",
+      "path": "packages/dsh-plugin-uninstaller",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/ACTlost/dsh-plugins",
+        "commit": "a5ac252c4fb18588a9a5445904959e12a4182eec",
+        "path": "packages/dsh-plugin-uninstaller"
+      },
+      "manifestSha256": "c16cad88932bf7a04ba4e3476abaa08c0964f97f45b341a72876d32520bab0e0",
+      "manifestUrl": "https://github.com/ACTlost/dsh-plugins/blob/a5ac252c4fb18588a9a5445904959e12a4182eec/packages/dsh-plugin-uninstaller/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "@local/dsh-token-dashboard",
+      "version": "1.0.0",
+      "path": "packages/dsh-token-dashboard",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/ACTlost/dsh-plugins",
+        "commit": "a5ac252c4fb18588a9a5445904959e12a4182eec",
+        "path": "packages/dsh-token-dashboard"
+      },
+      "manifestSha256": "7d0a5dbf4079c4b11dd0c88a7455554f999021f2bb1adb2545b3cefe3f4bbd25",
+      "manifestUrl": "https://github.com/ACTlost/dsh-plugins/blob/a5ac252c4fb18588a9a5445904959e12a4182eec/packages/dsh-token-dashboard/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/ACTlost/dsh-plugins",
+    "commit": "a5ac252c4fb18588a9a5445904959e12a4182eec",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "manual_install_review",
+  "finishedAt": "2026-12-15T12:11:22.711Z"
+}

@@ -1,0 +1,50 @@
+{
+  "full_name": "Felix-fyz/dsh-session-import-native",
+  "originalPosition": 109,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 109,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-15T12:11:57.353Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "7e3d463daec52f80d689f17515b713426f978083be156063f8835fa72937f3e4",
+      "url": "https://github.com/Felix-fyz/dsh-session-import-native/blob/62ce6a04b9e22a46ec1cad2dc0dd885b5159f4be/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@local/dsh-session-import-native",
+      "version": "0.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Felix-fyz/dsh-session-import-native",
+        "commit": "62ce6a04b9e22a46ec1cad2dc0dd885b5159f4be"
+      },
+      "manifestSha256": "2e0b5311aac0851272c11b902504fca58bee38d746ee53bfc077fb035170ad54",
+      "manifestUrl": "https://github.com/Felix-fyz/dsh-session-import-native/blob/62ce6a04b9e22a46ec1cad2dc0dd885b5159f4be/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Felix-fyz/dsh-session-import-native",
+    "commit": "62ce6a04b9e22a46ec1cad2dc0dd885b5159f4be",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-15T12:11:59.151Z"
+}

@@ -1,0 +1,195 @@
+{
+  "full_name": "EquentR/dsh_plugins",
+  "originalPosition": 37,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 37,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-15T12:11:31.831Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "7ed42be3e7455112971760e9ed8850d5394069e68d9e9df904ffaa70cf82c229",
+      "url": "https://github.com/EquentR/dsh_plugins/blob/240971c4a1a3bf8632d647675925af7a2f81fbec/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    },
+    {
+      "path": "git-graph/README.md",
+      "sha256": "494d270f6942ae7ec29f66790e2bb9a645343336eb4de6b77ca2f394971ab0d6",
+      "url": "https://github.com/EquentR/dsh_plugins/blob/240971c4a1a3bf8632d647675925af7a2f81fbec/git-graph/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    },
+    {
+      "path": "delete-session/README.md",
+      "sha256": "5cc85100c857e49f1be15a2c1997d583ead3d19e51365564d2dc68bcfa3f4b5b",
+      "url": "https://github.com/EquentR/dsh_plugins/blob/240971c4a1a3bf8632d647675925af7a2f81fbec/delete-session/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    },
+    {
+      "path": "mentor/README.md",
+      "sha256": "7001954378daf03fdaa86bdd5da20b0489863c26e6b64ba0f281c23fa0d5a401",
+      "url": "https://github.com/EquentR/dsh_plugins/blob/240971c4a1a3bf8632d647675925af7a2f81fbec/mentor/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "network-proxy/README.md",
+      "sha256": "bfbe4854cf83bf5b5695ca7c4d123c6d2ea0ee9b1dbef0931d3ee79997942f31",
+      "url": "https://github.com/EquentR/dsh_plugins/blob/240971c4a1a3bf8632d647675925af7a2f81fbec/network-proxy/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    },
+    {
+      "path": "auth-gateway/README.md",
+      "sha256": "e6185d6f1103184b688dcd8190af30d4db8cffa7d5dc678f8c6b7b6b188d735d",
+      "url": "https://github.com/EquentR/dsh_plugins/blob/240971c4a1a3bf8632d647675925af7a2f81fbec/auth-gateway/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "obedient-preset/README.md",
+      "sha256": "cff5180b4c71c28ce2a5f23c1d0e694247876c6ad53c62d1b1587c979760f4e1",
+      "url": "https://github.com/EquentR/dsh_plugins/blob/240971c4a1a3bf8632d647675925af7a2f81fbec/obedient-preset/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@dsh-plugins/auth-gateway",
+      "version": "0.1.0",
+      "path": "auth-gateway",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/EquentR/dsh_plugins",
+        "commit": "240971c4a1a3bf8632d647675925af7a2f81fbec",
+        "path": "auth-gateway"
+      },
+      "manifestSha256": "a6926b57312209f471cc49ff29f3314cded69a304c615fbdd571f113b0b0aa49",
+      "manifestUrl": "https://github.com/EquentR/dsh_plugins/blob/240971c4a1a3bf8632d647675925af7a2f81fbec/auth-gateway/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "@dsh-plugins/delete-session",
+      "version": "0.1.0",
+      "path": "delete-session",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/EquentR/dsh_plugins",
+        "commit": "240971c4a1a3bf8632d647675925af7a2f81fbec",
+        "path": "delete-session"
+      },
+      "manifestSha256": "f81570f21ce8faee67922a2db98fc622f4d13995d902840403dec7799097f4e7",
+      "manifestUrl": "https://github.com/EquentR/dsh_plugins/blob/240971c4a1a3bf8632d647675925af7a2f81fbec/delete-session/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "@dsh-plugins/git-graph",
+      "version": "0.1.0",
+      "path": "git-graph",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/EquentR/dsh_plugins",
+        "commit": "240971c4a1a3bf8632d647675925af7a2f81fbec",
+        "path": "git-graph"
+      },
+      "manifestSha256": "1be5f7a375362b163a02397ef0b2e1c824e6d99ecfd597b9b39d8b2a542385a4",
+      "manifestUrl": "https://github.com/EquentR/dsh_plugins/blob/240971c4a1a3bf8632d647675925af7a2f81fbec/git-graph/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "@dsh-plugins/mail-workbench",
+      "version": "0.1.0",
+      "path": "mail-workbench",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/EquentR/dsh_plugins",
+        "commit": "240971c4a1a3bf8632d647675925af7a2f81fbec",
+        "path": "mail-workbench"
+      },
+      "manifestSha256": "4118b218f1a5a167a3fd4c9bb5c69904540cdf212f0691b07edb11a4d9910b8f",
+      "manifestUrl": "https://github.com/EquentR/dsh_plugins/blob/240971c4a1a3bf8632d647675925af7a2f81fbec/mail-workbench/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "@dsh-plugins/mentor",
+      "version": "0.1.0",
+      "path": "mentor",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/EquentR/dsh_plugins",
+        "commit": "240971c4a1a3bf8632d647675925af7a2f81fbec",
+        "path": "mentor"
+      },
+      "manifestSha256": "8347388d87ba044d177bc916855a00dd3e9d7238e1c0a2a827d7b45183875f9e",
+      "manifestUrl": "https://github.com/EquentR/dsh_plugins/blob/240971c4a1a3bf8632d647675925af7a2f81fbec/mentor/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "@dsh-plugins/network-proxy",
+      "version": "0.1.0",
+      "path": "network-proxy",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/EquentR/dsh_plugins",
+        "commit": "240971c4a1a3bf8632d647675925af7a2f81fbec",
+        "path": "network-proxy"
+      },
+      "manifestSha256": "ded30aaba5a578181b0829689b2cc78d85b5cb0d2f3df71d66f8685b50849984",
+      "manifestUrl": "https://github.com/EquentR/dsh_plugins/blob/240971c4a1a3bf8632d647675925af7a2f81fbec/network-proxy/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "@dsh-plugins/obedient-preset",
+      "version": "0.1.0",
+      "path": "obedient-preset",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/EquentR/dsh_plugins",
+        "commit": "240971c4a1a3bf8632d647675925af7a2f81fbec",
+        "path": "obedient-preset"
+      },
+      "manifestSha256": "51d7ea6a91b6c6486ba9d83f617a15e251be0e6cdbf7c8df61a7967ef42ac8f3",
+      "manifestUrl": "https://github.com/EquentR/dsh_plugins/blob/240971c4a1a3bf8632d647675925af7a2f81fbec/obedient-preset/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/EquentR/dsh_plugins",
+    "commit": "240971c4a1a3bf8632d647675925af7a2f81fbec",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "manual_install_review",
+  "finishedAt": "2026-12-15T12:11:38.577Z"
+}

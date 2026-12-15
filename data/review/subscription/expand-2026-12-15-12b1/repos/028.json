@@ -1,0 +1,161 @@
+{
+  "full_name": "Emma-covus/dsh-tian-tang-zhi-yan",
+  "originalPosition": 28,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 28,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-15T12:11:29.169Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "e12ab6f913e46188a9da5acc2cee2476a66568df6ceada9ce31949f6d1f85046",
+      "url": "https://github.com/Emma-covus/dsh-tian-tang-zhi-yan/blob/7618531dfad64304070b52179333285b369528a3/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "dsh-tian-tang-zhi-yan",
+          "command": "dsh plugin --profile <profile> add dsh-tian-tang-zhi-yan",
+          "profile": "default"
+        },
+        {
+          "install": "https://github.com/Emma-covus/dsh-tian-tang-zhi-yan",
+          "command": "dsh plugin --profile <profile> add github:Emma-covus/dsh-tian-tang-zhi-yan",
+          "profile": "default"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-tian-tang-zhi-yan",
+      "version": "0.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Emma-covus/dsh-tian-tang-zhi-yan",
+        "commit": "7618531dfad64304070b52179333285b369528a3"
+      },
+      "manifestSha256": "3e203c06c449280e3c37faa543c0b8433aa86e842bfd8d94b8180d2676dc46d2",
+      "manifestUrl": "https://github.com/Emma-covus/dsh-tian-tang-zhi-yan/blob/7618531dfad64304070b52179333285b369528a3/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.0 <0.3.0 || >=0.2.2-0 <0.3.0-0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-tian-tang-zhi-yan",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1795922433,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Emma-covus/dsh-tian-tang-zhi-yan",
+              "commit": "7618531dfad64304070b52179333285b369528a3"
+            },
+            "engines": {
+              "dsh": ">=0.2.0 <0.3.0 || >=0.2.2-0 <0.3.0-0"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "target": "dsh-tian-tang-zhi-yan",
+      "origin": "npm",
+      "name": "dsh-tian-tang-zhi-yan",
+      "status": "eligible_metadata",
+      "plugin": {
+        "name": "dsh-tian-tang-zhi-yan",
+        "title": {
+          "en": "Eye of Heaven",
+          "zh": "天堂之眼"
+        },
+        "description": {
+          "en": "Watch videos, draw images, and turn a novel or script into a black-and-white manga: storyboard, lettering, screentone, and finished pages.",
+          "zh": "看图、看视频、出图，并把小说或剧本编成日式黑白漫画：分镜、台词、网点、成页一次做完。"
+        },
+        "author": "Emma-covus",
+        "homepage": "https://github.com/Emma-covus/dsh-tian-tang-zhi-yan#readme",
+        "repository": {
+          "url": "https://github.com/Emma-covus/dsh-tian-tang-zhi-yan"
+        },
+        "metadata": {
+          "keywords": [
+            "dsh-plugin",
+            "deepseek-harness",
+            "manga",
+            "storyboard",
+            "comic",
+            "image-generation",
+            "comfyui",
+            "vision"
+          ]
+        },
+        "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJFeWUgb2YgSGVhdmVuIj48ZGVmcz48cGF0dGVybiBpZD0idG9uZSIgd2lkdGg9IjUiIGhlaWdodD0iNSIgcGF0dGVyblVuaXRzPSJ1c2VyU3BhY2VPblVzZSIgcGF0dGVyblRyYW5zZm9ybT0icm90YXRlKDQ1KSI+PGNpcmNsZSBjeD0iMi41IiBjeT0iMi41IiByPSIxLjUiIGZpbGw9IiMwYjBiMGYiLz48L3BhdHRlcm4+PGNsaXBQYXRoIGlkPSJleWVDbGlwIj48cGF0aCBkPSJNNiAzMmM4LTExIDE3LTE2IDI2LTE2czE4IDUgMjYgMTZjLTggMTEtMTcgMTYtMjYgMTZTMTQgNDMgNiAzMloiLz48L2NsaXBQYXRoPjxyYWRpYWxHcmFkaWVudCBpZD0iZ2F6ZSIgY3g9IjUwJSIgY3k9IjQ1JSIgcj0iNjAlIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjZmZmZmZmIi8+PHN0b3Agb2Zmc2V0PSIxMDAlIiBzdG9wLWNvbG9yPSIjYzljYmQ2Ii8+PC9yYWRpYWxHcmFkaWVudD48L2RlZnM+PHJlY3Qgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiByeD0iMTQiIGZpbGw9IiMxMDEwMTQiLz48ZyBvcGFjaXR5PSIwLjU1IiBzdHJva2U9IiMzYTNhNDYiIHN0cm9rZS13aWR0aD0iMSI+PHBhdGggZD0iTTIgOCAxMiAyTTIgMjAgMjAgMk0yIDMyIDMyIDJNMiA0NCA0NCAyTTIgNTYgNTYgMk0xMCA2MiA2MiAxME0yMiA2MiA2MiAyMk0zNCA2MiA2MiAzNE00NiA2MiA2MiA0NiIvPjwvZz48cGF0aCBkPSJNNiAzMmM4LTExIDE3LTE2IDI2LTE2czE4IDUgMjYgMTZjLTggMTEtMTcgMTYtMjYgMTZTMTQgNDMgNiAzMloiIGZpbGw9InVybCgjZ2F6ZSkiLz48ZyBjbGlwLXBhdGg9InVybCgjZXllQ2xpcCkiPjxyZWN0IHg9IjYiIHk9IjE2IiB3aWR0aD0iNTIiIGhlaWdodD0iMzIiIGZpbGw9InVybCgjdG9uZSkiIG9wYWNpdHk9IjAuNSIvPjxjaXJjbGUgY3g9IjMyIiBjeT0iMzIiIHI9IjkuNSIgZmlsbD0iIzBiMGIwZiIvPjxjaXJjbGUgY3g9IjMyIiBjeT0iMzIiIHI9IjkuNSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmZmZmIiBzdHJva2Utd2lkdGg9IjEuMiIvPjxjaXJjbGUgY3g9IjMyIiBjeT0iMzIiIHI9IjMuNCIgZmlsbD0iI2ZmZmZmZiIvPjxjaXJjbGUgY3g9IjM1LjQiIGN5PSIyOC40IiByPSIxLjYiIGZpbGw9IiNmZmZmZmYiIG9wYWNpdHk9IjAuOSIvPjxwYXRoIGQ9Ik02IDMyYzgtMTEgMTctMTYgMjYtMTZzMTggNSAyNiAxNiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMGIwYjBmIiBzdHJva2Utd2lkdGg9IjIuNCIvPjxwYXRoIGQ9Ik02IDMyYzggMTEgMTcgMTYgMjYgMTZzMTgtNSAyNi0xNiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMGIwYjBmIiBzdHJva2Utd2lkdGg9IjIuNCIvPjwvZz48cGF0aCBkPSJNNCAzMSAxNiAyNk00IDMzIDE2IDM4TTYwIDMxIDQ4IDI2TTYwIDMzIDQ4IDM4IiBzdHJva2U9IiNmZmZmZmYiIHN0cm9rZS13aWR0aD0iMS42IiBzdHJva2UtbGluZWNhcD0icm91bmQiIG9wYWNpdHk9IjAuODUiLz48L3N2Zz4=",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1795933289,
+            "source": {
+              "type": "npm"
+            },
+            "engines": {
+              "dsh": ">=0.2.0 <0.3.0 || >=0.2.2-0 <0.3.0-0"
+            }
+          }
+        ]
+      },
+      "registrySha256": "6b19cec935f6788a739751ae762e52230c104b25677a5916700d682a49491e66",
+      "evidence": [
+        {
+          "name": "dsh-tian-tang-zhi-yan",
+          "version": "0.1.0",
+          "tarball": "https://registry.npmjs.org/dsh-tian-tang-zhi-yan/-/dsh-tian-tang-zhi-yan-0.1.0.tgz",
+          "integrity": "sha512-vQCdkm4Vz2iha7k7MhJRLf5aPG7DR5nP7JohIHD22Na2EJ34V7UbLwcEp21yeAPwpWP192RdQGcB7daJUWpP1g=="
+        }
+      ],
+      "diagnostics": [
+        {
+          "name": "dsh-tian-tang-zhi-yan",
+          "code": "icon_optimized",
+          "status": "info",
+          "reason": "内嵌 SVG 图标精简或转为不超过 72px 的 WebP",
+          "inputSha256": "f41b5d6784592e5c9e881f5f2ca90decdc605a295f19ea8a4feb0aaf626bb15f",
+          "outputSha256": "2f59b58be028d81ad43d096e8c0c46fd7ad66ffdea714d23ca9448a61ca65b72",
+          "inputBytes": 1646,
+          "outputBytes": 1517
+        }
+      ],
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "dsh-tian-tang-zhi-yan",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    },
+    {
+      "code": "documented_target_not_mapped",
+      "target": "https://github.com/Emma-covus/dsh-tian-tang-zhi-yan",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Emma-covus/dsh-tian-tang-zhi-yan",
+    "commit": "7618531dfad64304070b52179333285b369528a3",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-15T12:11:31.201Z"
+}

@@ -1,0 +1,66 @@
+{
+  "full_name": "FallenWings27/dsh-provider-card-release",
+  "originalPosition": 92,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 92,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-15T12:11:51.757Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "c4349a5440c2913902ff769cf17e57372b87a8e531e58a13487bd295cd8e1036",
+      "url": "https://github.com/FallenWings27/dsh-provider-card-release/blob/38c17d200bf112dc8229b920e92fbc9b1406ba4d/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@mirai27/dsh-provider-card",
+      "version": "2.2.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/FallenWings27/dsh-provider-card-release",
+        "commit": "38c17d200bf112dc8229b920e92fbc9b1406ba4d"
+      },
+      "manifestSha256": "c1a66a2d5e3419e65f9212c770dd0e9ed9056a724de150712c359a4f5b063d02",
+      "manifestUrl": "https://github.com/FallenWings27/dsh-provider-card-release/blob/38c17d200bf112dc8229b920e92fbc9b1406ba4d/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "@mirai27/dsh-provider-card",
+        "versions": [
+          {
+            "version": "2.2.0",
+            "publishTimestamp": 1796490773,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/FallenWings27/dsh-provider-card-release",
+              "commit": "38c17d200bf112dc8229b920e92fbc9b1406ba4d"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/FallenWings27/dsh-provider-card-release",
+    "commit": "38c17d200bf112dc8229b920e92fbc9b1406ba4d",
+    "releaseTags": 4,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-15T12:11:54.508Z"
+}

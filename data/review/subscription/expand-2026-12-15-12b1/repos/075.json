@@ -1,0 +1,160 @@
+{
+  "full_name": "FF-KTA-RW/dsh-subagent-model-scope",
+  "originalPosition": 75,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 75,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-15T12:11:46.011Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "7752e225ce0fe49a1a0d775cfb314ce8055db0926043eb2b8a8db6c8da1cc56c",
+      "url": "https://github.com/FF-KTA-RW/dsh-subagent-model-scope/blob/a58d878fe5308c690c589576f019f5d10334e930/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "dsh-subagent-model-scope",
+          "command": "dsh plugin --profile <profile> add dsh-subagent-model-scope",
+          "profile": "default"
+        }
+      ]
+    },
+    {
+      "path": "README.en.md",
+      "sha256": "20a1d81cb60bac60e253dc6c07c71d40ce433f922934ad9cf799cedd724cfde2",
+      "url": "https://github.com/FF-KTA-RW/dsh-subagent-model-scope/blob/a58d878fe5308c690c589576f019f5d10334e930/README.en.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "dsh-subagent-model-scope",
+          "command": "dsh plugin --profile <profile> add dsh-subagent-model-scope",
+          "profile": "default"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-subagent-model-scope",
+      "version": "0.2.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/FF-KTA-RW/dsh-subagent-model-scope",
+        "commit": "a58d878fe5308c690c589576f019f5d10334e930"
+      },
+      "manifestSha256": "3d4119e5582b19143bd5ca5616e6b023ce215dd9d148e9c727bd12a2d87f4067",
+      "manifestUrl": "https://github.com/FF-KTA-RW/dsh-subagent-model-scope/blob/a58d878fe5308c690c589576f019f5d10334e930/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.3.0-rc.2 <0.4.0-0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": false,
+      "plugin": {
+        "name": "dsh-subagent-model-scope",
+        "versions": [
+          {
+            "version": "0.2.0",
+            "publishTimestamp": 1797259173,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/FF-KTA-RW/dsh-subagent-model-scope",
+              "commit": "a58d878fe5308c690c589576f019f5d10334e930"
+            },
+            "engines": {
+              "dsh": ">=0.3.0-rc.2 <0.4.0-0"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "target": "dsh-subagent-model-scope",
+      "origin": "npm",
+      "name": "dsh-subagent-model-scope",
+      "status": "eligible_metadata",
+      "plugin": {
+        "name": "dsh-subagent-model-scope",
+        "title": "dsh-subagent-model-scope",
+        "description": "Per-workspace and per-session allow-lists for DSH subagent model selection, applied immediately to existing sessions.",
+        "homepage": "https://github.com/FF-KTA-RW/dsh-subagent-model-scope#readme",
+        "repository": {
+          "url": "https://github.com/FF-KTA-RW/dsh-subagent-model-scope"
+        },
+        "metadata": {
+          "keywords": [
+            "deepseek-harness",
+            "dsh",
+            "dsh-plugin",
+            "subagent",
+            "model-selection",
+            "allow-list"
+          ]
+        },
+        "versions": [
+          {
+            "version": "0.2.0",
+            "publishTimestamp": 1797262186,
+            "source": {
+              "type": "npm"
+            },
+            "engines": {
+              "dsh": ">=0.3.0-rc.2 <0.4.0-0"
+            }
+          },
+          {
+            "version": "0.1.1",
+            "publishTimestamp": 1795925873,
+            "source": {
+              "type": "npm"
+            },
+            "engines": {
+              "dsh": ">=0.2.2-rc.5 <0.3.0-0"
+            }
+          }
+        ]
+      },
+      "registrySha256": "fe645696cfc3b2e1497143aab4e30e97934ea428d829d4ded6da2b1468f90ec1",
+      "evidence": [
+        {
+          "name": "dsh-subagent-model-scope",
+          "version": "0.2.0",
+          "tarball": "https://registry.npmjs.org/dsh-subagent-model-scope/-/dsh-subagent-model-scope-0.2.0.tgz",
+          "integrity": "sha512-R4+ZtY7dMYjMewUDL72zHUrGldDOY/vkRDwc3alnxXwaL0PRg1rho7JW8q7a7a97t8DyAeC01kTQ5PqjnJU8UA=="
+        },
+        {
+          "name": "dsh-subagent-model-scope",
+          "version": "0.1.1",
+          "tarball": "https://registry.npmjs.org/dsh-subagent-model-scope/-/dsh-subagent-model-scope-0.1.1.tgz",
+          "integrity": "sha512-+02CuPle00C4fBzvJ07af5dsX20CJhP/l1LCD90h7mGqwvwSfvASyhyYsj0aLJUIqccZJsCtfg0/7TQMIDaSCQ=="
+        }
+      ],
+      "diagnostics": [],
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "dsh-subagent-model-scope",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/FF-KTA-RW/dsh-subagent-model-scope",
+    "commit": "a58d878fe5308c690c589576f019f5d10334e930",
+    "releaseTags": 2,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-15T12:11:48.203Z"
+}

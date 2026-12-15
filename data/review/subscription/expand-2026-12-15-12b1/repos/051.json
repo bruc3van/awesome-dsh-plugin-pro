@@ -1,0 +1,40 @@
+{
+  "full_name": "EthanWang-FYI/dsh-opencode-go-model-updater",
+  "originalPosition": 51,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 51,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-15T12:11:38.215Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "429f341a5a0a29320a93a202b61a7460a11e04fcae6c35a67b20129b9627c97b",
+      "url": "https://github.com/EthanWang-FYI/dsh-opencode-go-model-updater/blob/7c91f9b429e7037740179fd49ed848936beecc70/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/EthanWang-FYI/dsh-opencode-go-model-updater",
+    "commit": "7c91f9b429e7037740179fd49ed848936beecc70",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "rootManifest": {
+    "name": null,
+    "version": null,
+    "dsh": null,
+    "engines": null
+  },
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-15T12:11:39.575Z"
+}

@@ -1,0 +1,78 @@
+{
+  "full_name": "FOCUSSS8/dsh-usage-balance",
+  "originalPosition": 83,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 83,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-15T12:11:48.763Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "d0f1d901b57c8ae8058f84a2a93fc600e34c99eaaa23ce9934db985fffacd485",
+      "url": "https://github.com/FOCUSSS8/dsh-usage-balance/blob/fb7b9f8a653e280f92ce6c80698c66001df714f1/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "https://github.com/FOCUSSS8/dsh-usage-balance",
+          "command": "dsh plugin --profile web add github:FOCUSSS8/dsh-usage-balance",
+          "profile": "web"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-plugin-usage-balance",
+      "version": "1.1.1",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/FOCUSSS8/dsh-usage-balance",
+        "commit": "fb7b9f8a653e280f92ce6c80698c66001df714f1"
+      },
+      "manifestSha256": "d778e2afc3a57a118dbfb87503519b1a92429591dd39f7061a8b97a0a75385a6",
+      "manifestUrl": "https://github.com/FOCUSSS8/dsh-usage-balance/blob/fb7b9f8a653e280f92ce6c80698c66001df714f1/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-plugin-usage-balance",
+        "versions": [
+          {
+            "version": "1.1.1",
+            "publishTimestamp": 1796629339,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/FOCUSSS8/dsh-usage-balance",
+              "commit": "fb7b9f8a653e280f92ce6c80698c66001df714f1"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "https://github.com/FOCUSSS8/dsh-usage-balance",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/FOCUSSS8/dsh-usage-balance",
+    "commit": "fb7b9f8a653e280f92ce6c80698c66001df714f1",
+    "releaseTags": 3,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-15T12:11:50.399Z"
+}

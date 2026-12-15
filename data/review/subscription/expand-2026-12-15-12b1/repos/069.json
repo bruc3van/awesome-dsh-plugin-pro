@@ -1,0 +1,58 @@
+{
+  "full_name": "Ezerruier/dsh-mri-workbench",
+  "originalPosition": 69,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 69,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-15T12:11:44.079Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "9765c95673ffa6604c2c5086790f028c16394048b1b342acab399b7cad614d2e",
+      "url": "https://github.com/Ezerruier/dsh-mri-workbench/blob/ce8c0b351f46e3ebd4470d72ab195369a23e1937/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "matlab/MRI_Workbench/README.md",
+      "sha256": "9a1191521b3dd36b14a96d180577b0f0dbbb9a1d5085b32157379dcee488b8cb",
+      "url": "https://github.com/Ezerruier/dsh-mri-workbench/blob/ce8c0b351f46e3ebd4470d72ab195369a23e1937/matlab/MRI_Workbench/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-mri-workbench",
+      "version": "0.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Ezerruier/dsh-mri-workbench",
+        "commit": "ce8c0b351f46e3ebd4470d72ab195369a23e1937"
+      },
+      "manifestSha256": "09f51a027f1034caec0adfd3b3ddb7cf70abf15302b826d6285e322026b9d2f0",
+      "manifestUrl": "https://github.com/Ezerruier/dsh-mri-workbench/blob/ce8c0b351f46e3ebd4470d72ab195369a23e1937/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Ezerruier/dsh-mri-workbench",
+    "commit": "ce8c0b351f46e3ebd4470d72ab195369a23e1937",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-15T12:11:46.182Z"
+}

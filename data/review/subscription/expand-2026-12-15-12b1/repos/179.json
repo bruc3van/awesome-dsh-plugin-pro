@@ -1,0 +1,74 @@
+{
+  "full_name": "GV-megumi/dsh-known-issues",
+  "originalPosition": 179,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 179,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-15T12:12:25.481Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "bb38cd4ee09b43702d07cb6a001547deb011481e628e8603c73e7d3d5e968c4f",
+      "url": "https://github.com/GV-megumi/dsh-known-issues/blob/63f82250238f7222a96bb393797fab9c89f5af16/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.zh-CN.md",
+      "sha256": "8e81d5ad34183f915109ddd29eda0d5520c4eaaea7514b0beaa3a3c159f7d44c",
+      "url": "https://github.com/GV-megumi/dsh-known-issues/blob/63f82250238f7222a96bb393797fab9c89f5af16/README.zh-CN.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-known-issues",
+      "version": "0.3.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/GV-megumi/dsh-known-issues",
+        "commit": "63f82250238f7222a96bb393797fab9c89f5af16"
+      },
+      "manifestSha256": "7e4e2a3fbea0c7f92bd9bbe8b593e01283cb19161858e237b27e3466e5e6f19d",
+      "manifestUrl": "https://github.com/GV-megumi/dsh-known-issues/blob/63f82250238f7222a96bb393797fab9c89f5af16/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-known-issues",
+        "versions": [
+          {
+            "version": "0.3.0",
+            "publishTimestamp": 1796085273,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/GV-megumi/dsh-known-issues",
+              "commit": "63f82250238f7222a96bb393797fab9c89f5af16"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/GV-megumi/dsh-known-issues",
+    "commit": "63f82250238f7222a96bb393797fab9c89f5af16",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-15T12:12:27.700Z"
+}

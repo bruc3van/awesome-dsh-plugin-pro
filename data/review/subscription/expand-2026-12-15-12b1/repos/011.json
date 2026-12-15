@@ -1,0 +1,77 @@
+{
+  "full_name": "Drifter-yh/dsh-session-bridge",
+  "originalPosition": 11,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 11,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-15T12:11:21.789Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "09c820d39bef4dd97768b3be512259016aecb15d44543b1859f2a3a3da445e0e",
+      "url": "https://github.com/Drifter-yh/dsh-session-bridge/blob/36a10df158af582d0170841926425804e3a2a20d/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.zh-CN.md",
+      "sha256": "54268c76aed879e0b3d931347bca4d27d7129e3d11535fd79596d26938dfee40",
+      "url": "https://github.com/Drifter-yh/dsh-session-bridge/blob/36a10df158af582d0170841926425804e3a2a20d/README.zh-CN.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-session-bridge",
+      "version": "1.0.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Drifter-yh/dsh-session-bridge",
+        "commit": "36a10df158af582d0170841926425804e3a2a20d"
+      },
+      "manifestSha256": "b8ad95318c3d77505fef855565994557d03bd964ad00e97272caabf1466954b5",
+      "manifestUrl": "https://github.com/Drifter-yh/dsh-session-bridge/blob/36a10df158af582d0170841926425804e3a2a20d/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": "^0.3.0-rc.1",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": false,
+      "plugin": {
+        "name": "dsh-session-bridge",
+        "versions": [
+          {
+            "version": "1.0.0",
+            "publishTimestamp": 1797178755,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Drifter-yh/dsh-session-bridge",
+              "commit": "36a10df158af582d0170841926425804e3a2a20d"
+            },
+            "engines": {
+              "dsh": "^0.3.0-rc.1"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Drifter-yh/dsh-session-bridge",
+    "commit": "36a10df158af582d0170841926425804e3a2a20d",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-15T12:11:23.808Z"
+}

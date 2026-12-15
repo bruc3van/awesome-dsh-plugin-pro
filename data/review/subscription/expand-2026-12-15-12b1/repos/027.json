@@ -1,0 +1,69 @@
+{
+  "full_name": "Emilelu/dsh-lean-seed",
+  "originalPosition": 27,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 27,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-15T12:11:28.455Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "f488c1f57c12e7d6b57c2897a848e82da08b32611cdeee45098eb604b1204393",
+      "url": "https://github.com/Emilelu/dsh-lean-seed/blob/337c48bbc8291a85e9280232ab0597c05dc9610d/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-lean-seed",
+      "version": "0.3.3",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Emilelu/dsh-lean-seed",
+        "commit": "337c48bbc8291a85e9280232ab0597c05dc9610d"
+      },
+      "manifestSha256": "bfce5602a02d27cd972b6347144b71e9ffc9ff63da187ba018e3035f27493d19",
+      "manifestUrl": "https://github.com/Emilelu/dsh-lean-seed/blob/337c48bbc8291a85e9280232ab0597c05dc9610d/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.2-rc.1",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-lean-seed",
+        "versions": [
+          {
+            "version": "0.3.3",
+            "publishTimestamp": 1795959152,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Emilelu/dsh-lean-seed",
+              "commit": "337c48bbc8291a85e9280232ab0597c05dc9610d"
+            },
+            "engines": {
+              "dsh": ">=0.2.2-rc.1"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Emilelu/dsh-lean-seed",
+    "commit": "337c48bbc8291a85e9280232ab0597c05dc9610d",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-15T12:11:30.008Z"
+}

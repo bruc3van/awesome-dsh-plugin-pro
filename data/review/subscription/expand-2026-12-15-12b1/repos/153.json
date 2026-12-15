@@ -1,0 +1,344 @@
+{
+  "full_name": "FuLuTang/dsh-task-discovery",
+  "originalPosition": 153,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 153,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-15T12:12:14.391Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "f68d5f1c4de26fc212bc50f697f0565157cbf6d1ff125fc4b701f7256de23ed0",
+      "url": "https://github.com/FuLuTang/dsh-task-discovery/blob/326b28678199c6bd10ec9fc81f89093e2d566ad7/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "https://github.com/FuLuTang/dsh-task-discovery#v0.2.0",
+          "command": "dsh plugin --profile web add github:FuLuTang/dsh-task-discovery#v0.2.0",
+          "profile": "web"
+        }
+      ]
+    },
+    {
+      "path": "README.zh.md",
+      "sha256": "2833536f1c9926a2577948a8d9570ee02bc2cd1902dc251bbdba044c8453f1cb",
+      "url": "https://github.com/FuLuTang/dsh-task-discovery/blob/326b28678199c6bd10ec9fc81f89093e2d566ad7/README.zh.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "https://github.com/FuLuTang/dsh-task-discovery#v0.2.0",
+          "command": "dsh plugin --profile web add github:FuLuTang/dsh-task-discovery#v0.2.0",
+          "profile": "web"
+        }
+      ]
+    },
+    {
+      "path": "README.de.md",
+      "sha256": "e200d6ce7dfffe4a17f57aec7120b1af7842caaf697e0bafcf3806bfe4e920e6",
+      "url": "https://github.com/FuLuTang/dsh-task-discovery/blob/326b28678199c6bd10ec9fc81f89093e2d566ad7/README.de.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "https://github.com/FuLuTang/dsh-task-discovery#v0.1.0",
+          "command": "dsh plugin --profile web add github:FuLuTang/dsh-task-discovery#v0.1.0",
+          "profile": "web"
+        }
+      ]
+    },
+    {
+      "path": "README.es.md",
+      "sha256": "7a12eab5593228fd9ec585f9f9a65d45b18e958e06a851f203d72e9b01965b76",
+      "url": "https://github.com/FuLuTang/dsh-task-discovery/blob/326b28678199c6bd10ec9fc81f89093e2d566ad7/README.es.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "https://github.com/FuLuTang/dsh-task-discovery#v0.1.0",
+          "command": "dsh plugin --profile web add github:FuLuTang/dsh-task-discovery#v0.1.0",
+          "profile": "web"
+        }
+      ]
+    },
+    {
+      "path": "README.fr.md",
+      "sha256": "65ab65f17e5925f47a6de7ef1e00829c61d11ee349110f747648baba63ed6a5d",
+      "url": "https://github.com/FuLuTang/dsh-task-discovery/blob/326b28678199c6bd10ec9fc81f89093e2d566ad7/README.fr.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "https://github.com/FuLuTang/dsh-task-discovery#v0.1.0",
+          "command": "dsh plugin --profile web add github:FuLuTang/dsh-task-discovery#v0.1.0",
+          "profile": "web"
+        }
+      ]
+    },
+    {
+      "path": "README.ja.md",
+      "sha256": "dbfceb18efe62220f25b4d24b3d571bce514aa26fc1ab0940175aa9d1f85414e",
+      "url": "https://github.com/FuLuTang/dsh-task-discovery/blob/326b28678199c6bd10ec9fc81f89093e2d566ad7/README.ja.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "https://github.com/FuLuTang/dsh-task-discovery#v0.1.0",
+          "command": "dsh plugin --profile web add github:FuLuTang/dsh-task-discovery#v0.1.0",
+          "profile": "web"
+        }
+      ]
+    },
+    {
+      "path": "README.pt.md",
+      "sha256": "56ae7a9b6c2c7bd3f278db229efe3172c783df3c7a2515c7ff45559cfbd34622",
+      "url": "https://github.com/FuLuTang/dsh-task-discovery/blob/326b28678199c6bd10ec9fc81f89093e2d566ad7/README.pt.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "https://github.com/FuLuTang/dsh-task-discovery#v0.1.0",
+          "command": "dsh plugin --profile web add github:FuLuTang/dsh-task-discovery#v0.1.0",
+          "profile": "web"
+        }
+      ]
+    },
+    {
+      "path": "README.ru.md",
+      "sha256": "e096438ba18d46e48e8ad02197c174aa7dec47f5246e0e4b806e8e9505c0e4f6",
+      "url": "https://github.com/FuLuTang/dsh-task-discovery/blob/326b28678199c6bd10ec9fc81f89093e2d566ad7/README.ru.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "https://github.com/FuLuTang/dsh-task-discovery#v0.1.0",
+          "command": "dsh plugin --profile web add github:FuLuTang/dsh-task-discovery#v0.1.0",
+          "profile": "web"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-task-discovery",
+      "version": "0.2.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/FuLuTang/dsh-task-discovery",
+        "commit": "326b28678199c6bd10ec9fc81f89093e2d566ad7"
+      },
+      "manifestSha256": "c8ae89cb516594e1f1e197e776294f9e79ebdca318964874a3e45f5e4d4aa564",
+      "manifestUrl": "https://github.com/FuLuTang/dsh-task-discovery/blob/326b28678199c6bd10ec9fc81f89093e2d566ad7/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": "^0.2.3-alpha.3 || ^0.3.0-rc.2",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": false,
+      "plugin": {
+        "name": "dsh-task-discovery",
+        "versions": [
+          {
+            "version": "0.2.0",
+            "publishTimestamp": 1797333024,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/FuLuTang/dsh-task-discovery",
+              "commit": "326b28678199c6bd10ec9fc81f89093e2d566ad7"
+            },
+            "engines": {
+              "dsh": "^0.2.3-alpha.3 || ^0.3.0-rc.2"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "target": "https://github.com/FuLuTang/dsh-task-discovery#v0.2.0",
+      "origin": "git_target",
+      "name": "dsh-task-discovery",
+      "status": "eligible_metadata",
+      "plugin": {
+        "name": "dsh-task-discovery",
+        "title": {
+          "en": "Task Discovery & Suggestions",
+          "de": "Aufgabensuche & Vorschläge",
+          "es": "Búsqueda de tareas y sugerencias",
+          "fr": "Découverte de tâches & suggestions",
+          "ja": "タスクの発見と提案",
+          "pt": "Descoberta de tarefas e sugestões",
+          "ru": "Поиск задач и подсказки",
+          "zh": "任务发现&推荐"
+        },
+        "description": {
+          "en": "Suggests up to three next steps above the composer, from channels (mail, GitHub…) and unfinished chats. Pick two models and click Create main conversation and start. Agents run unattended, read quiet chats and call models within a daily limit. To stop, turn off Enable Task Discovery & Suggestions.",
+          "de": "Schlägt über dem Eingabefeld bis zu drei nächste Schritte vor, aus Kanälen (E-Mail, GitHub …) und unerledigten Gesprächen. Wählen Sie zwei Modelle und klicken Sie auf „Hauptgespräch erstellen und starten“. Danach arbeiten die Agenten ohne Aufsicht, lesen ruhige Gespräche und rufen Modelle innerhalb eines Tageslimits auf. Zum Stoppen schalten Sie „Aufgabensuche & Vorschläge aktivieren“ aus.",
+          "es": "Sugiere hasta tres próximos pasos encima del cuadro de redacción, a partir de canales (correo, GitHub…) y conversaciones sin terminar. Elige dos modelos y pulsa «Crear la conversación principal y empezar». Después, los agentes trabajan sin supervisión, leen las conversaciones tranquilas y llaman a modelos dentro de un límite diario. Para detenerlo, desactiva «Activar Búsqueda de tareas y sugerencias».",
+          "fr": "Propose jusqu’à trois prochaines étapes au-dessus de la zone de saisie, à partir des canaux (mail, GitHub…) et des conversations inachevées. Choisissez deux modèles, puis cliquez sur « Créer la conversation principale et démarrer ». Les agents tournent sans surveillance, lisent les conversations calmes et appellent les modèles dans une limite quotidienne. Pour arrêter, désactivez « Activer la découverte de tâches & suggestions ».",
+          "ja": "入力欄の上に、次にすべきことを最大3つ提案します。チャンネル（メールやGitHubなど）と未完了の会話から候補を探します。2つのモデルを選び、「メインの会話を作成して開始」をクリックしてください。エージェントは見守りなしで動き、静かな会話を読み、1日の上限内でモデルを呼び出します。停止するには、設定で「タスクの発見と提案」を無効にしてください。",
+          "pt": "Sugere até três próximos passos acima do campo de mensagem, a partir de canais (e-mail, GitHub…) e de conversas não concluídas. Escolha dois modelos e clique em Criar conversa principal e começar. Os agentes rodam sem supervisão, leem conversas paradas e chamam modelos dentro de um limite diário. Para parar, desative Ativar descoberta de tarefas e sugestões.",
+          "ru": "Предлагает до трёх следующих шагов над полем ввода — из каналов (почта, GitHub…) и незавершённых разговоров. Выберите две модели и нажмите «Создать основной разговор и запустить». Затем агенты работают без присмотра, читают тихие разговоры и вызывают модели в пределах дневного лимита. Чтобы остановить плагин, выключите «Включить поиск задач и подсказки».",
+          "zh": "在输入框上方推荐最多三件接下来可做的事，来自渠道（邮件、GitHub、命令行等）和没收尾的对话。选好两个模型后点「创建主对话并开始」。之后 Agent 会无人值守地运行、读取已静默的对话，并在每日上限内调用模型。要停止，关闭「启用任务发现&推荐」。"
+        },
+        "author": "FuLuTang",
+        "homepage": "https://github.com/FuLuTang/dsh-task-discovery#readme",
+        "repository": {
+          "url": "https://github.com/FuLuTang/dsh-task-discovery"
+        },
+        "metadata": {
+          "keywords": [
+            "dsh",
+            "deepseek-harness",
+            "dsh-plugin",
+            "task-discovery",
+            "suggestions",
+            "proactive",
+            "agent"
+          ]
+        },
+        "icon": "data:image/webp;base64,UklGRhoDAABXRUJQVlA4WAoAAAAQAAAAIwAAIwAAQUxQSFMBAAARgLNt2/HmW5JiNaduumubk9vJtrW5+Qc1J0623e3batua3OY43uLDm2KPCAZu2zaSenuf4U8w/06JgREoNTKQ8FAyggIaKXExRGWLFazqGgHXrEJB83wBQ+4+oGtrLX55bRCe90TElzBA8o0qMD//QB5mWBQSUesAVd5snvUbDVxi4XlHNePtHmcBLM0DrpkUu3/yMkaiT5+LvoT5CQ2EAlbToFRNp5GPDmAb6gAanefl0Vw0gEo5kddR4NslJxeJkm+MkE6+zQNqltc49vC+pujKgeHlO85hHomEbyO4lkJVAep4WH1BvdHlIBCN6Cl0agjfyBZ06Ahmp0OpmuRvdi1SFq1w1+B5cXfqB5GuZToDEOwaBskgmYJY165cAQh1LZJcOB+SFNGuZQIQ6loL21nZybbC845qxtuduEUI2c0EXDMpdgtclimTybJ+s2v/TQYAVlA4IKABAACwCQCdASokACQAPpVCmUklpCIhJy2wsBKJbACxH+jAKQu/SnOnAbbfxTf1J7AHoAdIB6AHlqexV+5npOkzOD0GF7ijGfcoBlS1cL6aPeXOaG4kOhp4AAD9H3OQWtHg7vBlN9nqjB5w2taLp2K0bv7s5sbX/O5lxk1HM53Bt2EQPgdZrBG8sHYfufNR7u0y/f8WxUeeBaos+9rF/nHqRMRYxRKIxWc36RkxNXCl3qEf8nZeNMDMDibR3PfhMD9QcsP/+GZgyEqhrpMcAahNgKZbOLbFZ+yRxu5fvidRNLzecVwNI6i1H5RdKIPmzdjOpyZIcSPiX/4QgZuLztj7vZfCsekRYO2/RhKBAk4+3mHLJRyMB2i9JIrPhlcJ9+npnyhKsGMbsYff5zTh+x/tdRPCzt5h6Tr9Rn2d+leTgo9llfYe0GO09I1wM7LkDoZ1fud0nEbiVqj3MZYl8J99kWgIh2RpyoD6HbnsWaUl+s/6f8D2RJhlZ3Pe+PzYmx2x8CFxnngtV+ivbQ1veTWhPf4G5CZWJFAC5f+mYSnUVg6AAA==",
+        "versions": [
+          {
+            "version": "0.2.0",
+            "publishTimestamp": 1797325624,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/FuLuTang/dsh-task-discovery",
+              "commit": "df28c26b2e8bbc55b6236dac3aa454ee7cc473ae"
+            },
+            "engines": {
+              "dsh": "^0.2.3-alpha.3 || ^0.3.0-rc.2"
+            }
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "path": "",
+          "commit": "df28c26b2e8bbc55b6236dac3aa454ee7cc473ae",
+          "name": "dsh-task-discovery",
+          "version": "0.2.0",
+          "url": "https://github.com/FuLuTang/dsh-task-discovery",
+          "manifestSha256": "c8ae89cb516594e1f1e197e776294f9e79ebdca318964874a3e45f5e4d4aa564",
+          "publishTimestamp": 1797325624
+        }
+      ]
+    },
+    {
+      "target": "https://github.com/FuLuTang/dsh-task-discovery#v0.2.0",
+      "origin": "git_target",
+      "path": "",
+      "commit": "df28c26b2e8bbc55b6236dac3aa454ee7cc473ae",
+      "name": "dsh-task-discovery",
+      "version": "0.2.0",
+      "code": "icon_optimized",
+      "status": "invalid_manifest",
+      "reason": "内嵌 SVG 图标精简或转为不超过 72px 的 WebP",
+      "inputSha256": "e078a6bcff4260877157fa8d2c1a60ce048a4bdf128bd7a443e3c1f0d3d22d03",
+      "outputSha256": "1a2485bd5677e6c05cd81255cf9ad88fbd98cd1283d10770c4ad4f367366d44e",
+      "inputBytes": 3308,
+      "outputBytes": 802
+    },
+    {
+      "target": "https://github.com/FuLuTang/dsh-task-discovery#v0.1.0",
+      "origin": "git_target",
+      "name": "dsh-task-discovery",
+      "status": "eligible_metadata",
+      "plugin": {
+        "name": "dsh-task-discovery",
+        "title": {
+          "en": "Task Discovery & Suggestions",
+          "zh": "任务发现&推荐"
+        },
+        "description": {
+          "en": "Suggests up to three next steps above the composer, from channels (mail, GitHub…) and unfinished chats. Pick two models and click Create main conversation and start. Agents run unattended, read quiet chats and call models within a daily limit. To stop, turn off Enable Task Discovery & Suggestions.",
+          "zh": "在输入框上方推荐最多三件接下来可做的事，来自渠道（邮件、GitHub、命令行等）和没收尾的对话。选好两个模型后点「创建主对话并开始」。之后 Agent 会无人值守地运行、读取已静默的对话，并在每日上限内调用模型。要停止，关闭「启用任务发现&推荐」。"
+        },
+        "author": "FuLuTang",
+        "homepage": "https://github.com/FuLuTang/dsh-task-discovery#readme",
+        "repository": {
+          "url": "https://github.com/FuLuTang/dsh-task-discovery"
+        },
+        "metadata": {
+          "keywords": [
+            "dsh",
+            "deepseek-harness",
+            "dsh-plugin",
+            "task-discovery",
+            "suggestions",
+            "proactive",
+            "agent"
+          ]
+        },
+        "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzNiIgaGVpZ2h0PSIzNiIgdmlld0JveD0iMCAwIDM2IDM2IiBmaWxsPSJub25lIj48cmVjdCB4PSI3IiB5PSIxMCIgd2lkdGg9IjE3IiBoZWlnaHQ9IjQuNSIgcng9IjIuMjUiIGZpbGw9IiMzRjdCRDgiLz48cmVjdCB4PSI3IiB5PSIxNyIgd2lkdGg9IjE0IiBoZWlnaHQ9IjQuNSIgcng9IjIuMjUiIGZpbGw9IiM2RDlBRTIiLz48cmVjdCB4PSI3IiB5PSIyNCIgd2lkdGg9IjExIiBoZWlnaHQ9IjQuNSIgcng9IjIuMjUiIGZpbGw9IiM5Q0JCRUMiLz48cGF0aCBkPSJNMjYuNSA2LjVjLjM1IDIuMyAxLjIgMy4xNSAzLjUgMy41LTIuMy4zNS0zLjE1IDEuMi0zLjUgMy41LS4zNS0yLjMtMS4yLTMuMTUtMy41LTMuNSAyLjMtLjM1IDMuMTUtMS4yIDMuNS0zLjVaIiBmaWxsPSIjRTlBOTNCIi8+PC9zdmc+",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1796443308,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/FuLuTang/dsh-task-discovery",
+              "commit": "f8b9b282d6ecb808bbc19c395386832f44b17081"
+            },
+            "engines": {
+              "dsh": "^0.2.3-alpha.3"
+            }
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "path": "",
+          "commit": "f8b9b282d6ecb808bbc19c395386832f44b17081",
+          "name": "dsh-task-discovery",
+          "version": "0.1.0",
+          "url": "https://github.com/FuLuTang/dsh-task-discovery",
+          "manifestSha256": "363b0e760ea0a0e134b041691080a8bccbfa38539cb387857d40401da2897d34",
+          "publishTimestamp": 1796443308
+        }
+      ]
+    },
+    {
+      "target": "https://github.com/FuLuTang/dsh-task-discovery#v0.1.0",
+      "origin": "git_target",
+      "path": "",
+      "commit": "f8b9b282d6ecb808bbc19c395386832f44b17081",
+      "name": "dsh-task-discovery",
+      "version": "0.1.0",
+      "code": "icon_optimized",
+      "status": "invalid_manifest",
+      "reason": "内嵌 SVG 图标精简或转为不超过 72px 的 WebP",
+      "inputSha256": "06ecb9b23ef48f2170d46dc5254bcd25c68f62d5b286930e87bc244d515c2ff2",
+      "outputSha256": "b1b4a723f57f3d2594b2e6f27fd352b885eddbb0f0aa8d8b254c63e4b446d14e",
+      "inputBytes": 458,
+      "outputBytes": 444
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "https://github.com/FuLuTang/dsh-task-discovery#v0.2.0",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    },
+    {
+      "code": "documented_target_not_mapped",
+      "target": "https://github.com/FuLuTang/dsh-task-discovery#v0.1.0",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/FuLuTang/dsh-task-discovery",
+    "commit": "326b28678199c6bd10ec9fc81f89093e2d566ad7",
+    "releaseTags": 2,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-15T12:12:26.760Z"
+}

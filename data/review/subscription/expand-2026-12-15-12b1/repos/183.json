@@ -1,0 +1,336 @@
+{
+  "full_name": "GakkiLov3/dsh-tokeneconomizer",
+  "originalPosition": 183,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 183,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-15T12:12:26.761Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "2dc175e16164f6a5311dcff591c70b179eac564b9a51ca56aed26177b3af3f95",
+      "url": "https://github.com/GakkiLov3/dsh-tokeneconomizer/blob/0034abfe932d96ce1755f2326f13c9b63ba7151a/README.md",
+      "ambiguous": true,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "dsh-te",
+          "command": "dsh plugin --profile <profile> add dsh-te",
+          "profile": "default"
+        },
+        {
+          "install": "dsh-te-cost",
+          "command": "dsh plugin --profile <profile> add dsh-te-cost",
+          "profile": "default"
+        }
+      ]
+    },
+    {
+      "path": "README.zh-CN.md",
+      "sha256": "17e87b1a779b33fef24104e2aa8ba6296ae739ab717cd6817695925a8ba6422c",
+      "url": "https://github.com/GakkiLov3/dsh-tokeneconomizer/blob/0034abfe932d96ce1755f2326f13c9b63ba7151a/README.zh-CN.md",
+      "ambiguous": true,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "dsh-te",
+          "command": "dsh plugin --profile <profile> add dsh-te",
+          "profile": "default"
+        },
+        {
+          "install": "dsh-te-cost",
+          "command": "dsh plugin --profile <profile> add dsh-te-cost",
+          "profile": "default"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-te",
+      "version": "0.4.2",
+      "path": "packages/bundle",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/GakkiLov3/dsh-tokeneconomizer",
+        "commit": "0034abfe932d96ce1755f2326f13c9b63ba7151a",
+        "path": "packages/bundle"
+      },
+      "manifestSha256": "33e50746bb9aee1e3629a168f6f92636a267e8a667d1182306db3308b8d1d693",
+      "manifestUrl": "https://github.com/GakkiLov3/dsh-tokeneconomizer/blob/0034abfe932d96ce1755f2326f13c9b63ba7151a/packages/bundle/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.2-rc.3 <0.3.0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-te",
+        "versions": [
+          {
+            "version": "0.4.2",
+            "publishTimestamp": 1795581204,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/GakkiLov3/dsh-tokeneconomizer",
+              "commit": "0034abfe932d96ce1755f2326f13c9b63ba7151a",
+              "path": "packages/bundle"
+            },
+            "engines": {
+              "dsh": ">=0.2.2-rc.3 <0.3.0"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-te-cost",
+      "version": "0.4.2",
+      "path": "packages/cost",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/GakkiLov3/dsh-tokeneconomizer",
+        "commit": "0034abfe932d96ce1755f2326f13c9b63ba7151a",
+        "path": "packages/cost"
+      },
+      "manifestSha256": "b368088a0aff23ee5a8c53d6222b24a4d4494c23a95c6ba5ca37673e572e27af",
+      "manifestUrl": "https://github.com/GakkiLov3/dsh-tokeneconomizer/blob/0034abfe932d96ce1755f2326f13c9b63ba7151a/packages/cost/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.2-rc.3 <0.3.0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-te-cost",
+        "versions": [
+          {
+            "version": "0.4.2",
+            "publishTimestamp": 1795581204,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/GakkiLov3/dsh-tokeneconomizer",
+              "commit": "0034abfe932d96ce1755f2326f13c9b63ba7151a",
+              "path": "packages/cost"
+            },
+            "engines": {
+              "dsh": ">=0.2.2-rc.3 <0.3.0"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-te-facts",
+      "version": "0.4.2",
+      "path": "packages/facts",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/GakkiLov3/dsh-tokeneconomizer",
+        "commit": "0034abfe932d96ce1755f2326f13c9b63ba7151a",
+        "path": "packages/facts"
+      },
+      "manifestSha256": "3ee65d5042c7f31fb084f00946096d1e4e7ea44a2b3a90cf829e8340286092da",
+      "manifestUrl": "https://github.com/GakkiLov3/dsh-tokeneconomizer/blob/0034abfe932d96ce1755f2326f13c9b63ba7151a/packages/facts/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.2-rc.3 <0.3.0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-te-facts",
+        "versions": [
+          {
+            "version": "0.4.2",
+            "publishTimestamp": 1795581204,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/GakkiLov3/dsh-tokeneconomizer",
+              "commit": "0034abfe932d96ce1755f2326f13c9b63ba7151a",
+              "path": "packages/facts"
+            },
+            "engines": {
+              "dsh": ">=0.2.2-rc.3 <0.3.0"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-te-prune",
+      "version": "0.4.2",
+      "path": "packages/prune",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/GakkiLov3/dsh-tokeneconomizer",
+        "commit": "0034abfe932d96ce1755f2326f13c9b63ba7151a",
+        "path": "packages/prune"
+      },
+      "manifestSha256": "1ca6a46f529512bf001f29e34a64fa8db60180723ce8fa9eb0b6f3048766121e",
+      "manifestUrl": "https://github.com/GakkiLov3/dsh-tokeneconomizer/blob/0034abfe932d96ce1755f2326f13c9b63ba7151a/packages/prune/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.2-rc.3 <0.3.0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-te-prune",
+        "versions": [
+          {
+            "version": "0.4.2",
+            "publishTimestamp": 1795581204,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/GakkiLov3/dsh-tokeneconomizer",
+              "commit": "0034abfe932d96ce1755f2326f13c9b63ba7151a",
+              "path": "packages/prune"
+            },
+            "engines": {
+              "dsh": ">=0.2.2-rc.3 <0.3.0"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "target": "dsh-te",
+      "origin": "npm",
+      "name": "dsh-te",
+      "status": "eligible_metadata",
+      "plugin": {
+        "name": "dsh-te",
+        "title": "dsh-te",
+        "description": "Installs the cost, facts and prune components and adds a /te overview. · 一次装齐成本记账、仓库事实与工具隐藏三个组件，并提供 /te 总览。",
+        "homepage": "https://github.com/SonettoGu14/dsh-tokeneconomizer/tree/master/packages/bundle#readme",
+        "repository": {
+          "url": "https://github.com/SonettoGu14/dsh-tokeneconomizer",
+          "directory": "packages/bundle"
+        },
+        "metadata": {
+          "keywords": [
+            "dsh",
+            "dsh-plugin",
+            "deepseek",
+            "deepseek-harness",
+            "cordis",
+            "plugin",
+            "插件",
+            "token",
+            "cost",
+            "cache",
+            "context",
+            "token-economizer",
+            "成本",
+            "缓存"
+          ]
+        },
+        "versions": [
+          {
+            "version": "0.4.2",
+            "publishTimestamp": 1795580661,
+            "source": {
+              "type": "npm"
+            },
+            "engines": {
+              "dsh": ">=0.2.2-rc.3 <0.3.0"
+            }
+          }
+        ]
+      },
+      "registrySha256": "495696da1b0a56b7776409d63dc9c0406eb387ac4d364d4cea38d6aa46703c0b",
+      "evidence": [
+        {
+          "name": "dsh-te",
+          "version": "0.4.2",
+          "tarball": "https://registry.npmjs.org/dsh-te/-/dsh-te-0.4.2.tgz",
+          "integrity": "sha512-pTJ4zLsfVa+YiRsGbXh92+4/ZtNftYzIzNBPiYGJpQX9cPV2HuzDdb/RBualVmFGujGtyFwXnkMn8l99s9zoNQ=="
+        }
+      ],
+      "diagnostics": [],
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true
+    },
+    {
+      "target": "dsh-te-cost",
+      "origin": "npm",
+      "name": "dsh-te-cost",
+      "status": "eligible_metadata",
+      "plugin": {
+        "name": "dsh-te-cost",
+        "title": "dsh-te-cost",
+        "description": "Cache-weighted equivalent-token accounting for DSH sessions, with /te-cost. · 按缓存加权折算等效 token 的 DSH 会话记账，命令 /te-cost。",
+        "homepage": "https://github.com/SonettoGu14/dsh-tokeneconomizer/tree/master/packages/cost#readme",
+        "repository": {
+          "url": "https://github.com/SonettoGu14/dsh-tokeneconomizer",
+          "directory": "packages/cost"
+        },
+        "metadata": {
+          "keywords": [
+            "dsh",
+            "dsh-plugin",
+            "deepseek",
+            "deepseek-harness",
+            "cordis",
+            "plugin",
+            "插件",
+            "token",
+            "cost",
+            "usage",
+            "cache",
+            "billing",
+            "成本",
+            "缓存"
+          ]
+        },
+        "versions": [
+          {
+            "version": "0.4.2",
+            "publishTimestamp": 1795580833,
+            "source": {
+              "type": "npm"
+            },
+            "engines": {
+              "dsh": ">=0.2.2-rc.3 <0.3.0"
+            }
+          }
+        ]
+      },
+      "registrySha256": "4c5fac0b8252fedd1bb7705019537dccdb4349c6e5f33db3820c933d2234de8e",
+      "evidence": [
+        {
+          "name": "dsh-te-cost",
+          "version": "0.4.2",
+          "tarball": "https://registry.npmjs.org/dsh-te-cost/-/dsh-te-cost-0.4.2.tgz",
+          "integrity": "sha512-o9bKY02yWlDi2E8643ZZwT9aCiV5TNjdzIcItDBippD8m4DdvwhwpuVcDbWj0iKgdoB7L2kJ8vdNr87+bJ6zCg=="
+        }
+      ],
+      "diagnostics": [],
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "dsh-te",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    },
+    {
+      "code": "documented_target_not_mapped",
+      "target": "dsh-te-cost",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/GakkiLov3/dsh-tokeneconomizer",
+    "commit": "0034abfe932d96ce1755f2326f13c9b63ba7151a",
+    "releaseTags": 8,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-15T12:12:31.344Z"
+}

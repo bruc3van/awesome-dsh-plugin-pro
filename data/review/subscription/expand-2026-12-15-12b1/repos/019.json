@@ -1,0 +1,74 @@
+{
+  "full_name": "Elon241/dsh-team-default-on",
+  "originalPosition": 19,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 19,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-15T12:11:26.153Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "1bd109ebfed283c032cf2429e6c0eb6cb089cd09a7c6188edf6931b9b6dc0916",
+      "url": "https://github.com/Elon241/dsh-team-default-on/blob/8a2cc928654968fe407692162abd6a1323795465/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.en.md",
+      "sha256": "f4b5e50d31c541234900b6533654068bf24223d20c6162105760aa31b3aa451e",
+      "url": "https://github.com/Elon241/dsh-team-default-on/blob/8a2cc928654968fe407692162abd6a1323795465/README.en.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-team-default-on",
+      "version": "1.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Elon241/dsh-team-default-on",
+        "commit": "8a2cc928654968fe407692162abd6a1323795465"
+      },
+      "manifestSha256": "7cde0256048697f6d15ea776068a51a7111ab220fdc387f6244649465fc5b5ae",
+      "manifestUrl": "https://github.com/Elon241/dsh-team-default-on/blob/8a2cc928654968fe407692162abd6a1323795465/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-team-default-on",
+        "versions": [
+          {
+            "version": "1.1.0",
+            "publishTimestamp": 1796279110,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Elon241/dsh-team-default-on",
+              "commit": "8a2cc928654968fe407692162abd6a1323795465"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Elon241/dsh-team-default-on",
+    "commit": "8a2cc928654968fe407692162abd6a1323795465",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-15T12:11:28.162Z"
+}

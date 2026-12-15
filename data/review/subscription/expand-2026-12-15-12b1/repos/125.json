@@ -1,0 +1,58 @@
+{
+  "full_name": "FlameTinary/dsh-phone-remote",
+  "originalPosition": 125,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 125,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-15T12:12:02.702Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "867ab09413fdf506e385fa4e4e57df7cb4a60a78f8184fc87f5dfef6f6563138",
+      "url": "https://github.com/FlameTinary/dsh-phone-remote/blob/1db5e665620131cff13b901065bb34df0fb4e224/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.en.md",
+      "sha256": "9b6eda5dd593ca57ed6ea112c02eae0fbbe57c5236c3e544d11c31aaa4142422",
+      "url": "https://github.com/FlameTinary/dsh-phone-remote/blob/1db5e665620131cff13b901065bb34df0fb4e224/README.en.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@flametinary/dsh-phone-remote",
+      "version": "0.4.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/FlameTinary/dsh-phone-remote",
+        "commit": "1db5e665620131cff13b901065bb34df0fb4e224"
+      },
+      "manifestSha256": "da714514607a18099853c65bc91e7ddbac4402de1603ad9454a37b4cbea1e501",
+      "manifestUrl": "https://github.com/FlameTinary/dsh-phone-remote/blob/1db5e665620131cff13b901065bb34df0fb4e224/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/FlameTinary/dsh-phone-remote",
+    "commit": "1db5e665620131cff13b901065bb34df0fb4e224",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-15T12:12:05.030Z"
+}

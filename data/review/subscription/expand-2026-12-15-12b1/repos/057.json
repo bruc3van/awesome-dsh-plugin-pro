@@ -1,0 +1,60 @@
+{
+  "full_name": "EvenLRs/dsh-messaging",
+  "originalPosition": 57,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 57,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-15T12:11:39.664Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-messaging",
+      "version": "0.3.7",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/EvenLRs/dsh-messaging",
+        "commit": "a6e27d7735a8ae1c79ad6f240ce3e982dc964271"
+      },
+      "manifestSha256": "2e8700b6613d9ae916826c3b4ea22b482d2fe75928c104f9e5ac2afc57ed3560",
+      "manifestUrl": "https://github.com/EvenLRs/dsh-messaging/blob/a6e27d7735a8ae1c79ad6f240ce3e982dc964271/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": "^0.2.0-rc.1 || ^0.2.2-rc.3",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-messaging",
+        "versions": [
+          {
+            "version": "0.3.7",
+            "publishTimestamp": 1795571898,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/EvenLRs/dsh-messaging",
+              "commit": "a6e27d7735a8ae1c79ad6f240ce3e982dc964271"
+            },
+            "engines": {
+              "dsh": "^0.2.0-rc.1 || ^0.2.2-rc.3"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/EvenLRs/dsh-messaging",
+    "commit": "a6e27d7735a8ae1c79ad6f240ce3e982dc964271",
+    "releaseTags": 9,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-15T12:11:41.259Z"
+}

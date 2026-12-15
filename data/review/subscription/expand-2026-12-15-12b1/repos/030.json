@@ -1,0 +1,58 @@
+{
+  "full_name": "EndermanZhr/Blue-Archive",
+  "originalPosition": 30,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 30,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-15T12:11:29.404Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "c20b034a59a3a4d42e70b633564d03bed530d5959bedce125baccde93df11339",
+      "url": "https://github.com/EndermanZhr/Blue-Archive/blob/b9a45e0c56f2d51b820884a490eff7530480fb4f/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "assets/README.md",
+      "sha256": "9a30a3756626228f46dfa49b364cd121dffc9f85d66880064b80d4cedc1167f9",
+      "url": "https://github.com/EndermanZhr/Blue-Archive/blob/b9a45e0c56f2d51b820884a490eff7530480fb4f/assets/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@local/blue-archive-skin",
+      "version": "1.0.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/EndermanZhr/Blue-Archive",
+        "commit": "b9a45e0c56f2d51b820884a490eff7530480fb4f"
+      },
+      "manifestSha256": "b150cdcd134cce5a4f39420e50f3f05ff11ef85d1bfedc867597a97282aa8a35",
+      "manifestUrl": "https://github.com/EndermanZhr/Blue-Archive/blob/b9a45e0c56f2d51b820884a490eff7530480fb4f/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/EndermanZhr/Blue-Archive",
+    "commit": "b9a45e0c56f2d51b820884a490eff7530480fb4f",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-15T12:11:31.600Z"
+}
