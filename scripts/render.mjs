@@ -793,8 +793,8 @@ export async function updateReadmePages(state) {
 
   const updated = [];
   for (const page of pages) {
-    let content = await readFile(page.path, 'utf8');
-    const before = content;
+    const before = await readFile(page.path, 'utf8');
+    let content = before.replace(/\r\n/g, '\n');
     content = replaceRegion(content, PANORAMA_START, PANORAMA_END, page.panorama, `${page.label} panorama`, warnings);
     content = replaceRegion(content, LEADERBOARD_START, LEADERBOARD_END, page.leaderboard, `${page.label} leaderboard`, warnings);
     if (page.datePattern.test(content)) content = content.replace(page.datePattern, page.dateReplacement);

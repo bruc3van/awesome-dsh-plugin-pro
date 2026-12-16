@@ -195,7 +195,7 @@ async function readShowcaseMarkdown(file) {
 }
 
 function parseShowcaseSection(markdown, file, header) {
-  const lines = markdown.split('\n');
+  const lines = markdown.split(/\r?\n/);
   const headerIndex = lines.indexOf(header);
   if (headerIndex === -1) {
     errors.push(`${file}: author-showcase section "${header}" is missing`);
