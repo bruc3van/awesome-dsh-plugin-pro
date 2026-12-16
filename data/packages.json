@@ -346971,14 +346971,15 @@
       "packages": [
         {
           "profile": "veriscope-demo",
-          "install": "https://github.com/wjt-dev/dsh-plugin-veriscope",
-          "source": "github:wjt-dev/dsh-plugin-veriscope",
-          "command": "dsh plugin --profile veriscope-demo add github:wjt-dev/dsh-plugin-veriscope"
+          "source": "npm:dsh-plugin-veriscope",
+          "command": "dsh plugin --profile veriscope-demo add dsh-plugin-veriscope",
+          "install": "dsh-plugin-veriscope"
         }
       ],
       "status": "readme-verified",
-      "verified_date": "2026-11-21",
-      "verified_via": "README@main"
+      "verified_date": "2026-12-16",
+      "verified_via": "README@main",
+      "verified_by": "review"
     },
     "hu-p/hp-dsh-agent": {
       "packages": [

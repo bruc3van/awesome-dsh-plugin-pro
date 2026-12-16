@@ -93,6 +93,8 @@ export const README_GITHUB_ALIASES = {
   'heykarld/dsh-show-me-how-much': ['kam74515-boop/dsh-show-me-how-much'],
   'pref2rence/dsh-antigravity': ['preference-cmd/dsh-antigravity'],
   'terry-code-lab/dsh-mermaid-web': ['terrywangcode/dsh-mermaid-web'],
+  'wjt-dev/dsh-plugin-veriscope': ['4444wjt/dsh-plugin-veriscope'],
+  'yunado/dsh-local-qol': ['Yunado/dsh-qwen-local-qol'],
 };
 
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
