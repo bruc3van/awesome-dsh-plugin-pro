@@ -347373,6 +347373,320 @@
       "verified_date": "2026-12-16",
       "verified_via": "manifest@bce681601931",
       "note": "官方 dshRange 下未声明 engines.dsh 视为不受限；身份由仓库/包名/README 对应关系核实，不是实机兼容验收。"
+    },
+    "dmsobtl/dsh-agent-eval": {
+      "packages": [],
+      "status": "readme-verified",
+      "verified_date": "2026-12-16",
+      "verified_via": "review",
+      "verified_by": "review",
+      "install_mode": "manual",
+      "manual_instructions": "clone 仓库后执行 npm install && npm run build；在目标 profile 的 package.json dependencies 中加入 \"dsh-agent-eval\": \"link:<本机 checkout 路径>\"，运行该 profile 的 pnpm install；再按 README「配置」节把对应 insert 行追加到 profile 的 cordis.patch.yml，最后重启 profile。"
+    },
+    "dmsobtl/dsh-cost-optimizer": {
+      "packages": [],
+      "status": "readme-verified",
+      "verified_date": "2026-12-16",
+      "verified_via": "review",
+      "verified_by": "review",
+      "install_mode": "manual",
+      "manual_instructions": "clone 仓库后执行 npm install && npm run build；在目标 profile 的 package.json dependencies 中加入 \"dsh-cost-optimizer\": \"link:<本机 checkout 路径>\"，运行该 profile 的 pnpm install；再按 README「配置」节把对应 insert 行追加到 profile 的 cordis.patch.yml，最后重启 profile。"
+    },
+    "dmsobtl/dsh-replay-studio": {
+      "packages": [],
+      "status": "readme-verified",
+      "verified_date": "2026-12-16",
+      "verified_via": "review",
+      "verified_by": "review",
+      "install_mode": "manual",
+      "manual_instructions": "clone 仓库后执行 npm install && npm run build；在目标 profile 的 package.json dependencies 中加入 \"dsh-replay-studio\": \"link:<本机 checkout 路径>\"，运行该 profile 的 pnpm install；再按 README「配置」节把对应 insert 行追加到 profile 的 cordis.patch.yml，最后重启 profile。"
+    },
+    "dmsobtl/dsh-skill-evolve": {
+      "packages": [],
+      "status": "readme-verified",
+      "verified_date": "2026-12-16",
+      "verified_via": "review",
+      "verified_by": "review",
+      "install_mode": "manual",
+      "manual_instructions": "clone 仓库后执行 npm install && npm run build；在目标 profile 的 package.json dependencies 中加入 \"dsh-skill-evolve\": \"link:<本机 checkout 路径>\"，运行该 profile 的 pnpm install；再按 README「配置」节把对应 insert 行追加到 profile 的 cordis.patch.yml，最后重启 profile。"
+    },
+    "dmsobtl/dsh-tool-code-review": {
+      "packages": [],
+      "status": "readme-verified",
+      "verified_date": "2026-12-16",
+      "verified_via": "review",
+      "verified_by": "review",
+      "install_mode": "manual",
+      "manual_instructions": "clone 仓库后执行 npm install && npm run build；在目标 profile 的 package.json dependencies 中加入 \"dsh-tool-code-review\": \"link:<本机 checkout 路径>\"，运行该 profile 的 pnpm install；再按 README「配置」节把对应 insert 行追加到 profile 的 cordis.patch.yml，最后重启 profile。"
+    },
+    "doggyhu/dsh-sidebar-pin": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:DoggyHU/dsh-sidebar-pin",
+          "command": "dsh plugin --profile web add github:DoggyHU/dsh-sidebar-pin",
+          "install": "https://github.com/DoggyHU/dsh-sidebar-pin"
+        }
+      ],
+      "status": "readme-verified",
+      "verified_date": "2026-12-16",
+      "verified_via": "review",
+      "verified_by": "review"
+    },
+    "dogwind221/dw-liveworkbench": {
+      "packages": [],
+      "status": "readme-verified",
+      "verified_date": "2026-12-16",
+      "verified_via": "review",
+      "verified_by": "review",
+      "install_mode": "manual",
+      "manual_instructions": "clone 仓库后按 README 第六节接入：在目标 profile 的 cordis.patch.yml 增加 live-workbench 行，name 指向本机 checkout 中 plugin/dsh-live-workbench/dist/plugin.js 的 file:/// URL；如需源码热重载，再按同一节配置 hmr base/root。刷新网页后出现左下角入口，卸载时删除该行或设 disabled: true。"
+    },
+    "dongsheng123132/waitread": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:dongsheng123132/waitread#path:/adapters/dsh-waitread-tips",
+          "command": "dsh plugin --profile web add github:dongsheng123132/waitread#path:/adapters/dsh-waitread-tips",
+          "install": "https://github.com/dongsheng123132/waitread#path:/adapters/dsh-waitread-tips"
+        }
+      ],
+      "status": "readme-verified",
+      "verified_date": "2026-12-16",
+      "verified_via": "review",
+      "verified_by": "review"
+    },
+    "donk3major/dsh-plugins": {
+      "packages": [
+        {
+          "profile": "desktop",
+          "source": "github:donk3major/dsh-plugins#path:/dsh-hakimi-bridge",
+          "command": "dsh plugin --profile desktop add github:donk3major/dsh-plugins#path:/dsh-hakimi-bridge",
+          "install": "https://github.com/donk3major/dsh-plugins#path:/dsh-hakimi-bridge"
+        },
+        {
+          "profile": "desktop",
+          "source": "github:donk3major/dsh-plugins#path:/dsh-screenshot-tool",
+          "command": "dsh plugin --profile desktop add github:donk3major/dsh-plugins#path:/dsh-screenshot-tool",
+          "install": "https://github.com/donk3major/dsh-plugins#path:/dsh-screenshot-tool"
+        }
+      ],
+      "status": "readme-verified",
+      "verified_date": "2026-12-16",
+      "verified_via": "review",
+      "verified_by": "review"
+    },
+    "dreamperday/dsh-team-toolkit": {
+      "packages": [
+        {
+          "profile": "desktop",
+          "source": "github:DreamPerday/dsh-team-toolkit#path:/packages/team-compact",
+          "command": "dsh plugin --profile desktop add github:DreamPerday/dsh-team-toolkit#path:/packages/team-compact",
+          "install": "https://github.com/DreamPerday/dsh-team-toolkit#path:/packages/team-compact"
+        },
+        {
+          "profile": "desktop",
+          "source": "github:DreamPerday/dsh-team-toolkit#path:/packages/team-ext",
+          "command": "dsh plugin --profile desktop add github:DreamPerday/dsh-team-toolkit#path:/packages/team-ext",
+          "install": "https://github.com/DreamPerday/dsh-team-toolkit#path:/packages/team-ext"
+        },
+        {
+          "profile": "desktop",
+          "source": "github:DreamPerday/dsh-team-toolkit#path:/packages/team-panel",
+          "command": "dsh plugin --profile desktop add github:DreamPerday/dsh-team-toolkit#path:/packages/team-panel",
+          "install": "https://github.com/DreamPerday/dsh-team-toolkit#path:/packages/team-panel"
+        },
+        {
+          "profile": "desktop",
+          "source": "github:DreamPerday/dsh-team-toolkit#path:/packages/team-effort",
+          "command": "dsh plugin --profile desktop add github:DreamPerday/dsh-team-toolkit#path:/packages/team-effort",
+          "install": "https://github.com/DreamPerday/dsh-team-toolkit#path:/packages/team-effort"
+        }
+      ],
+      "status": "readme-verified",
+      "verified_date": "2026-12-16",
+      "verified_via": "review",
+      "verified_by": "review"
+    },
+    "dungsil/dsh-plugins": {
+      "packages": [],
+      "status": "readme-verified",
+      "verified_date": "2026-12-16",
+      "verified_via": "review",
+      "verified_by": "review",
+      "install_mode": "manual",
+      "manual_instructions": "在 DSH Web 的 Plugins → Discover 中添加索引 https://raw.githubusercontent.com/dungsil/dsh-plugins/main/market/index.json ，再从发现页搜索并安装单个插件。"
+    },
+    "eastyy/dsh-git": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:eastyy/dsh-git#path:/packages/html-editor",
+          "command": "dsh plugin --profile web add github:eastyy/dsh-git#path:/packages/html-editor",
+          "install": "https://github.com/eastyy/dsh-git#path:/packages/html-editor"
+        },
+        {
+          "profile": "web",
+          "source": "github:eastyy/dsh-git#path:/packages/version-bubble",
+          "command": "dsh plugin --profile web add github:eastyy/dsh-git#path:/packages/version-bubble",
+          "install": "https://github.com/eastyy/dsh-git#path:/packages/version-bubble"
+        }
+      ],
+      "status": "readme-verified",
+      "verified_date": "2026-12-16",
+      "verified_via": "review",
+      "verified_by": "review"
+    },
+    "ebi233/dsh-feed-node": {
+      "packages": [],
+      "status": "readme-verified",
+      "verified_date": "2026-12-16",
+      "verified_via": "review",
+      "verified_by": "review",
+      "install_mode": "manual",
+      "manual_instructions": "先按 README 在本机 clone 仓库、npm install 并 npm start 启动取数节点；云端 agent 再按 README 配置反向隧道。随后在运行 agent 的 profile 中执行 dsh plugin --profile cloud add link:<服务器上仓库路径>/plugin，并按场景设置 FEED_NODE_URL。memory-long 与 memory-scoped 是独立插件目录，可按同样方式分别 link 安装。"
+    },
+    "eeyzs1/dsh-plugins": {
+      "packages": [
+        {
+          "profile": "desktop",
+          "source": "github:eeyzs1/dsh-plugins#path:/packages/attach-files",
+          "command": "dsh plugin --profile desktop add github:eeyzs1/dsh-plugins#path:/packages/attach-files",
+          "install": "https://github.com/eeyzs1/dsh-plugins#path:/packages/attach-files"
+        },
+        {
+          "profile": "desktop",
+          "source": "github:eeyzs1/dsh-plugins#path:/packages/browser-use",
+          "command": "dsh plugin --profile desktop add github:eeyzs1/dsh-plugins#path:/packages/browser-use",
+          "install": "https://github.com/eeyzs1/dsh-plugins#path:/packages/browser-use"
+        },
+        {
+          "profile": "desktop",
+          "source": "github:eeyzs1/dsh-plugins#path:/packages/chime",
+          "command": "dsh plugin --profile desktop add github:eeyzs1/dsh-plugins#path:/packages/chime",
+          "install": "https://github.com/eeyzs1/dsh-plugins#path:/packages/chime"
+        },
+        {
+          "profile": "desktop",
+          "source": "github:eeyzs1/dsh-plugins#path:/packages/image-gen",
+          "command": "dsh plugin --profile desktop add github:eeyzs1/dsh-plugins#path:/packages/image-gen",
+          "install": "https://github.com/eeyzs1/dsh-plugins#path:/packages/image-gen"
+        },
+        {
+          "profile": "desktop",
+          "source": "github:eeyzs1/dsh-plugins#path:/packages/llm-transport-recovery",
+          "command": "dsh plugin --profile desktop add github:eeyzs1/dsh-plugins#path:/packages/llm-transport-recovery",
+          "install": "https://github.com/eeyzs1/dsh-plugins#path:/packages/llm-transport-recovery"
+        }
+      ],
+      "status": "readme-verified",
+      "verified_date": "2026-12-16",
+      "verified_via": "review",
+      "verified_by": "review"
+    },
+    "eilyeee/dsh-browser-stride": {
+      "packages": [],
+      "status": "readme-verified",
+      "verified_date": "2026-12-16",
+      "verified_via": "review",
+      "verified_by": "review",
+      "install_mode": "manual",
+      "manual_instructions": "按 README 使用 Release 包，或在完整 checkout 中执行 pnpm install --frozen-lockfile、pnpm run build，再运行 scripts/install.sh（Windows 用 scripts/install.ps1）；随后启动 Host、加载 Chrome 扩展并完成配对。Host 与扩展必须由同一 checkout/版本构建。"
+    },
+    "elegy17/git-ssh-plugin": {
+      "packages": [],
+      "status": "readme-verified",
+      "verified_date": "2026-12-16",
+      "verified_via": "review",
+      "verified_by": "review",
+      "install_mode": "manual",
+      "manual_instructions": "把仓库中 local-git-ssh 放到 ~/.dsh/dsh-go/plugins/，把 skills/git-ssh 放到 ~/.dsh/skills/，然后执行 dsh plugin --profile web add \"$HOME/.dsh/dsh-go/plugins/local-git-ssh\"；在 App「引擎」页重启引擎。"
+    },
+    "elliotmasheal/dsh-provider-enhance": {
+      "packages": [],
+      "status": "readme-verified",
+      "verified_date": "2026-12-16",
+      "verified_via": "review",
+      "verified_by": "review",
+      "install_mode": "manual",
+      "manual_instructions": "clone 仓库后执行 node scripts/install.mjs --profile desktop；安装器会同时链接 packages/adapter 与 packages/ui、更新 profile manifest 并运行 pnpm install。先用 --dry-run 检查，安装后重启 DSH Desktop。"
+    },
+    "elysianapostle/mcm-pilot-suite": {
+      "packages": [],
+      "status": "readme-verified",
+      "verified_date": "2026-12-16",
+      "verified_via": "review",
+      "verified_by": "review",
+      "install_mode": "manual",
+      "manual_instructions": "clone 仓库后先运行 node tools/doctor.mjs，再执行 tools/install.ps1（Windows）或 tools/install.sh（macOS/Linux），完成后运行 node tools/doctor.mjs --full；按输出修复 Python、科学计算包、字体和工作区配置，最后重启 DSH。"
+    },
+    "end876/dsh-mcl": {
+      "packages": [],
+      "status": "readme-verified",
+      "verified_date": "2026-12-16",
+      "verified_via": "review",
+      "verified_by": "review",
+      "install_mode": "manual",
+      "manual_instructions": "先把仓库 clone 到 ~/mc-launcher（或设置 MCL_HOME 指向实际位置），再将仓库内 dsh-plugin 作为插件安装到 DSH；插件运行时依赖该 checkout 中的零依赖 Minecraft 启动器。"
+    },
+    "equentr/dsh_plugins": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:EquentR/dsh_plugins#path:/auth-gateway",
+          "command": "dsh plugin --profile web add github:EquentR/dsh_plugins#path:/auth-gateway",
+          "install": "https://github.com/EquentR/dsh_plugins#path:/auth-gateway"
+        },
+        {
+          "profile": "web",
+          "source": "github:EquentR/dsh_plugins#path:/delete-session",
+          "command": "dsh plugin --profile web add github:EquentR/dsh_plugins#path:/delete-session",
+          "install": "https://github.com/EquentR/dsh_plugins#path:/delete-session"
+        },
+        {
+          "profile": "web",
+          "source": "github:EquentR/dsh_plugins#path:/git-graph",
+          "command": "dsh plugin --profile web add github:EquentR/dsh_plugins#path:/git-graph",
+          "install": "https://github.com/EquentR/dsh_plugins#path:/git-graph"
+        },
+        {
+          "profile": "web",
+          "source": "github:EquentR/dsh_plugins#path:/mail-workbench",
+          "command": "dsh plugin --profile web add github:EquentR/dsh_plugins#path:/mail-workbench",
+          "install": "https://github.com/EquentR/dsh_plugins#path:/mail-workbench"
+        },
+        {
+          "profile": "web",
+          "source": "github:EquentR/dsh_plugins#path:/mentor",
+          "command": "dsh plugin --profile web add github:EquentR/dsh_plugins#path:/mentor",
+          "install": "https://github.com/EquentR/dsh_plugins#path:/mentor"
+        },
+        {
+          "profile": "web",
+          "source": "github:EquentR/dsh_plugins#path:/network-proxy",
+          "command": "dsh plugin --profile web add github:EquentR/dsh_plugins#path:/network-proxy",
+          "install": "https://github.com/EquentR/dsh_plugins#path:/network-proxy"
+        },
+        {
+          "profile": "web",
+          "source": "github:EquentR/dsh_plugins#path:/obedient-preset",
+          "command": "dsh plugin --profile web add github:EquentR/dsh_plugins#path:/obedient-preset",
+          "install": "https://github.com/EquentR/dsh_plugins#path:/obedient-preset"
+        }
+      ],
+      "status": "readme-verified",
+      "verified_date": "2026-12-16",
+      "verified_via": "review",
+      "verified_by": "review"
+    },
+    "ethan-decoy/questbranch-dsh": {
+      "packages": [],
+      "status": "readme-verified",
+      "verified_date": "2026-12-16",
+      "verified_via": "review",
+      "verified_by": "review",
+      "install_mode": "manual",
+      "manual_instructions": "从 Releases 下载同版本的 dsh-plugin-questbranch-0.1.0-dev.3.tgz 与 .sha256，先核对 SHA-256；退出 DSH 后用自带 CLI 执行 dsh plugin --profile desktop add <下载后的 tgz 路径>，再重启 DSH。试用建议使用 README 示例中的隔离 profile。"
     }
   }
 }

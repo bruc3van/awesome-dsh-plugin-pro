@@ -793,6 +793,34 @@
     "x3304/dsh-plugin-doctor": {
       "reason": "这是离线插件合规检查 CLI / GitHub Action，用于检查其他插件发布产物；本身不是可安装的 DSH 插件。",
       "date": "2026-12-16"
+    },
+    "dongsheng123132/dsh-aigc-family": {
+      "reason": "这是七个包的开发汇总仓；README 的 npm 安装目标均指向已拆出的独立仓库（如 dsh-song、dsh-t2i），本仓不是这些 npm 包的 registry repository，且仓内副本版本滞后。",
+      "date": "2026-12-16"
+    },
+    "dsh-agent-roster/agent-teams": {
+      "reason": "Agent Roster 角色/队伍归档：通过 roster 索引拉取并由 dsh-agent-teams 消费，本身不是可安装的 DSH 插件。",
+      "date": "2026-12-16"
+    },
+    "dsh-agent-roster/metagpt-company": {
+      "reason": "Agent Roster 角色/队伍归档：通过 roster 索引拉取并由 dsh-agent-teams 消费，本身不是可安装的 DSH 插件。",
+      "date": "2026-12-16"
+    },
+    "dsh-agent-roster/openmanus": {
+      "reason": "Agent Roster 角色/队伍归档：通过 roster 索引拉取并由 dsh-agent-teams 消费，本身不是可安装的 DSH 插件。",
+      "date": "2026-12-16"
+    },
+    "dshmarketplace/dsh-plugin-validator": {
+      "reason": "这是用 Docker 在隔离 profile 中验证其他插件安装结果的批量检查工具；本身不是可装入 DSH 的插件。",
+      "date": "2026-12-16"
+    },
+    "esyion/dsh-plugin-react": {
+      "reason": "这是生成 DSH React 插件工程的脚手架 CLI（pnpm dlx/npm exec），template 包名仍是占位符；本身不是成品插件。",
+      "date": "2026-12-16"
+    },
+    "ethanwang-fyi/dsh-opencode-go-model-updater": {
+      "reason": "这是让 DSH Agent clone 后遵循 SKILL.md 执行的 OpenCode Go 模型列表更新流程；仓库无 dsh bundle 或插件 manifest。",
+      "date": "2026-12-16"
     }
   }
 }
