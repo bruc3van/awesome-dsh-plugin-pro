@@ -25016,7 +25016,6 @@
     "fHall833/flameox": "Not a DSH plugin — a same-day repost of morluto/flameox (an already-excluded generic tool) under a throwaway account; repost-network copy.",
     "filippoc3708/dsh-noema": "Not a DSH plugin — a same-day repost of ZSeven-W/dsh-noema under a throwaway account; repost-network copy.",
     "FilippoSmirnov88486/opencode2dsh": "Repost/clone of FishBottle7/opencode2dsh",
-    "finogeeks/finsafe": "Not a DSH plugin — a standalone process-level sandbox / desktop security product (finshield installer with Windows/macOS/Linux releases); DSH appears only in its agent compatibility test matrix, no DSH plugin install path.",
     "Fioraen/My-code-warehouse": "Not a DSH plugin — a personal code dump.",
     "Flan246/dsh-lit-search-mcp": "Not a DSH plugin — a generic academic-literature MCP server for any MCP host (claude mcp add / npx); no DSH install path in this repo.",
     "Flan246/dsh-plugin-litmus": "Not a DSH plugin — a standalone acceptance-testing CLI (dsh-litmus) for DSH plugin developers.",
