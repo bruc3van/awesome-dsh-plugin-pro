@@ -1,0 +1,69 @@
+{
+  "full_name": "GxyFly/dsh-session-delete-menu",
+  "originalPosition": 49,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 49,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-16T07:27:33.379Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "cebd3b9944a1ea0d88f53562903a4054ba859a089add0665fb6528b90e430151",
+      "url": "https://github.com/GxyFly/dsh-session-delete-menu/blob/831295ed98b13b54716ece83d4be6666ed8734d1/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-session-delete-menu",
+      "version": "0.1.1",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/GxyFly/dsh-session-delete-menu",
+        "commit": "831295ed98b13b54716ece83d4be6666ed8734d1"
+      },
+      "manifestSha256": "41f5159f2259c14a5757b1e0b75b4cb720de515f4d28284bda976b7997eec834",
+      "manifestUrl": "https://github.com/GxyFly/dsh-session-delete-menu/blob/831295ed98b13b54716ece83d4be6666ed8734d1/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": "0.3.0-rc.1",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": false,
+      "plugin": {
+        "name": "dsh-session-delete-menu",
+        "versions": [
+          {
+            "version": "0.1.1",
+            "publishTimestamp": 1797215288,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/GxyFly/dsh-session-delete-menu",
+              "commit": "831295ed98b13b54716ece83d4be6666ed8734d1"
+            },
+            "engines": {
+              "dsh": "0.3.0-rc.1"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/GxyFly/dsh-session-delete-menu",
+    "commit": "831295ed98b13b54716ece83d4be6666ed8734d1",
+    "releaseTags": 2,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-16T07:27:34.697Z"
+}

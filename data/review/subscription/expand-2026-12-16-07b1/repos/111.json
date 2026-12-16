@@ -1,0 +1,69 @@
+{
+  "full_name": "HarcoChen/dsh-ArkStronghold",
+  "originalPosition": 111,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 111,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-16T07:27:49.767Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "0b7d8bf276305f657a3e40d1a86242d3b1407dce8aa20217c7218599472f8f42",
+      "url": "https://github.com/HarcoChen/dsh-ArkStronghold/blob/cd92f7bee1ece413717b8e8f2c9d7834b8d0e62f/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-ark-stronghold",
+      "version": "0.1.2",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/HarcoChen/dsh-ArkStronghold",
+        "commit": "cd92f7bee1ece413717b8e8f2c9d7834b8d0e62f"
+      },
+      "manifestSha256": "bdf65efadd15ad4f1625aa7227a9fa6d08b538440acca9cf01cae686f494bafd",
+      "manifestUrl": "https://github.com/HarcoChen/dsh-ArkStronghold/blob/cd92f7bee1ece413717b8e8f2c9d7834b8d0e62f/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": "^0.2.0-rc.2",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-ark-stronghold",
+        "versions": [
+          {
+            "version": "0.1.2",
+            "publishTimestamp": 1793348922,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/HarcoChen/dsh-ArkStronghold",
+              "commit": "cd92f7bee1ece413717b8e8f2c9d7834b8d0e62f"
+            },
+            "engines": {
+              "dsh": "^0.2.0-rc.2"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/HarcoChen/dsh-ArkStronghold",
+    "commit": "cd92f7bee1ece413717b8e8f2c9d7834b8d0e62f",
+    "releaseTags": 2,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-16T07:27:51.312Z"
+}

@@ -1,0 +1,50 @@
+{
+  "full_name": "GoetheDady/dsh-no-project-sessions",
+  "originalPosition": 29,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 29,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-16T07:27:27.782Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "d0a4d5e78dc2388c623a2b8ec7eac78cd28cb152b7043b9c8da7058cbc7349f7",
+      "url": "https://github.com/GoetheDady/dsh-no-project-sessions/blob/6ce452a136308d0fc66bd7e9f6c4667d8b7d82b4/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-no-project-sessions",
+      "version": "0.2.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/GoetheDady/dsh-no-project-sessions",
+        "commit": "6ce452a136308d0fc66bd7e9f6c4667d8b7d82b4"
+      },
+      "manifestSha256": "3c3c3a8bff070bc6f95ed07658bb22f1792ebe30cf3e9fedd74ca5e3b28e8f76",
+      "manifestUrl": "https://github.com/GoetheDady/dsh-no-project-sessions/blob/6ce452a136308d0fc66bd7e9f6c4667d8b7d82b4/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/GoetheDady/dsh-no-project-sessions",
+    "commit": "6ce452a136308d0fc66bd7e9f6c4667d8b7d82b4",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-16T07:27:29.243Z"
+}

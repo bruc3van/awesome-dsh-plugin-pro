@@ -1,0 +1,40 @@
+{
+  "full_name": "HalcyonAzure/dsh-plugin-index",
+  "originalPosition": 94,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 94,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-16T07:27:45.579Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "a51a404b6a2d637ad8975ad35dc45602f3dce03421bfc0535b09d1ae05a792d1",
+      "url": "https://github.com/HalcyonAzure/dsh-plugin-index/blob/e849eb1d61c9613743fde7d089d78998acbfd931/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/HalcyonAzure/dsh-plugin-index",
+    "commit": "e849eb1d61c9613743fde7d089d78998acbfd931",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "rootManifest": {
+    "name": null,
+    "version": null,
+    "dsh": null,
+    "engines": null
+  },
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-16T07:27:46.738Z"
+}

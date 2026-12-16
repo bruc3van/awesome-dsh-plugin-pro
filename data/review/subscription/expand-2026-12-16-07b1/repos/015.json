@@ -1,0 +1,66 @@
+{
+  "full_name": "GitHubZGJ/dsh-chinese-document-style",
+  "originalPosition": 15,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 15,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-16T07:27:24.068Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "3aa815cd732a077655318ed78d52130f50e0f016466d05648b3ef28b78fa98e0",
+      "url": "https://github.com/GitHubZGJ/dsh-chinese-document-style/blob/80e15a13779594dbf0d9a6f5a6a6b66da732ecb1/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@local/dsh-chinese-document-style",
+      "version": "1.0.2",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/GitHubZGJ/dsh-chinese-document-style",
+        "commit": "80e15a13779594dbf0d9a6f5a6a6b66da732ecb1"
+      },
+      "manifestSha256": "51ff0100222bd8358bec645cc2608b5109a2dc0c89199069a237d37fac7199f6",
+      "manifestUrl": "https://github.com/GitHubZGJ/dsh-chinese-document-style/blob/80e15a13779594dbf0d9a6f5a6a6b66da732ecb1/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "@local/dsh-chinese-document-style",
+        "versions": [
+          {
+            "version": "1.0.2",
+            "publishTimestamp": 1796974248,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/GitHubZGJ/dsh-chinese-document-style",
+              "commit": "80e15a13779594dbf0d9a6f5a6a6b66da732ecb1"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/GitHubZGJ/dsh-chinese-document-style",
+    "commit": "80e15a13779594dbf0d9a6f5a6a6b66da732ecb1",
+    "releaseTags": 3,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-16T07:27:25.453Z"
+}

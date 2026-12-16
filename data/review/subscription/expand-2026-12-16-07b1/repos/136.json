@@ -1,0 +1,69 @@
+{
+  "full_name": "Heqianhong1114/dsh-work-cards",
+  "originalPosition": 136,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 136,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-16T07:27:56.747Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "e580ccb00174b5a03ae9db1e9342afcedec6f7c6c1673fb6ae2602984e472bb4",
+      "url": "https://github.com/Heqianhong1114/dsh-work-cards/blob/c1c95d12fdc87cc9dc06f50fcf31858d5796b280/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-work-cards",
+      "version": "1.0.1",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Heqianhong1114/dsh-work-cards",
+        "commit": "c1c95d12fdc87cc9dc06f50fcf31858d5796b280"
+      },
+      "manifestSha256": "5a00e2c52f01796d0754592d889aeb488705730aace97ae10c020b116aef8f70",
+      "manifestUrl": "https://github.com/Heqianhong1114/dsh-work-cards/blob/c1c95d12fdc87cc9dc06f50fcf31858d5796b280/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.2-rc.5",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-work-cards",
+        "versions": [
+          {
+            "version": "1.0.1",
+            "publishTimestamp": 1795783224,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Heqianhong1114/dsh-work-cards",
+              "commit": "c1c95d12fdc87cc9dc06f50fcf31858d5796b280"
+            },
+            "engines": {
+              "dsh": ">=0.2.2-rc.5"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Heqianhong1114/dsh-work-cards",
+    "commit": "c1c95d12fdc87cc9dc06f50fcf31858d5796b280",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-16T07:27:58.117Z"
+}

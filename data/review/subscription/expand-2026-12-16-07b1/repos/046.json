@@ -1,0 +1,66 @@
+{
+  "full_name": "Guga0620/dsh-pet-bellylaugh",
+  "originalPosition": 46,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 46,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-16T07:27:32.755Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "0cca069939cef61f9244e0f17fd294696950899f479a37b3c50acb1ed6849c26",
+      "url": "https://github.com/Guga0620/dsh-pet-bellylaugh/blob/5ece6713d055ff9c0aca04f53a479e944fe127e8/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-pet-bellylaugh",
+      "version": "0.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Guga0620/dsh-pet-bellylaugh",
+        "commit": "5ece6713d055ff9c0aca04f53a479e944fe127e8"
+      },
+      "manifestSha256": "1ddd2ea88a6e49558fa3d4d6dea8308a0c445e088512cc096a90cd20eb42d9c7",
+      "manifestUrl": "https://github.com/Guga0620/dsh-pet-bellylaugh/blob/5ece6713d055ff9c0aca04f53a479e944fe127e8/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-pet-bellylaugh",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1792334706,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Guga0620/dsh-pet-bellylaugh",
+              "commit": "5ece6713d055ff9c0aca04f53a479e944fe127e8"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Guga0620/dsh-pet-bellylaugh",
+    "commit": "5ece6713d055ff9c0aca04f53a479e944fe127e8",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-16T07:27:34.325Z"
+}

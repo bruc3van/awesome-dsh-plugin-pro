@@ -1,0 +1,50 @@
+{
+  "full_name": "Horizonepn/dsh-energy-patent",
+  "originalPosition": 172,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 172,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-16T07:28:05.764Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "fd5ff4142e461399034292a45f119051ea3ecff9f2e7b2199c05c72833d1a3be",
+      "url": "https://github.com/Horizonepn/dsh-energy-patent/blob/7d8d514236baa9901bff5eba62f966105e697e1f/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@local/energy-patent",
+      "version": "0.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Horizonepn/dsh-energy-patent",
+        "commit": "7d8d514236baa9901bff5eba62f966105e697e1f"
+      },
+      "manifestSha256": "9fb4c714f04de15e9bd35765368d8a1e8b0ef76c2894ecb68aa2072207e35baf",
+      "manifestUrl": "https://github.com/Horizonepn/dsh-energy-patent/blob/7d8d514236baa9901bff5eba62f966105e697e1f/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Horizonepn/dsh-energy-patent",
+    "commit": "7d8d514236baa9901bff5eba62f966105e697e1f",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-16T07:28:07.391Z"
+}

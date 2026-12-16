@@ -1,0 +1,50 @@
+{
+  "full_name": "HH12-web/dsh-tool-set-session-title",
+  "originalPosition": 63,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 63,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-16T07:27:37.779Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "5a694c4db383e904b93699275ab6cb3aec7758eb6a75a8de6f81ba04cc249882",
+      "url": "https://github.com/HH12-web/dsh-tool-set-session-title/blob/d8c7c3b7a5a59d7007275295da38377c977afe8c/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-tool-set-session-title",
+      "version": "0.1.4",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/HH12-web/dsh-tool-set-session-title",
+        "commit": "d8c7c3b7a5a59d7007275295da38377c977afe8c"
+      },
+      "manifestSha256": "95223650fbe2c1d9a153ca91811d151b5ba4bd1549e075a7f5201cce74f6d38f",
+      "manifestUrl": "https://github.com/HH12-web/dsh-tool-set-session-title/blob/d8c7c3b7a5a59d7007275295da38377c977afe8c/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/HH12-web/dsh-tool-set-session-title",
+    "commit": "d8c7c3b7a5a59d7007275295da38377c977afe8c",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-16T07:27:39.194Z"
+}

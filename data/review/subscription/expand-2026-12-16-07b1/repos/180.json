@@ -1,0 +1,74 @@
+{
+  "full_name": "HtO404/screenshotpro",
+  "originalPosition": 180,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 180,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-16T07:28:07.607Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "0feb0c8c1de903a8ade3b8def1375037707aedc94389356906f83fe768968aab",
+      "url": "https://github.com/HtO404/screenshotpro/blob/07727bf2b34f50b6a32df389977a79b96050c81a/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.zh-CN.md",
+      "sha256": "4e0225790258c938964ab0ee3b36b5492be2da3e808a9c050e7d22cb779e428c",
+      "url": "https://github.com/HtO404/screenshotpro/blob/07727bf2b34f50b6a32df389977a79b96050c81a/README.zh-CN.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "screenshotpro",
+      "version": "1.0.1",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/HtO404/screenshotpro",
+        "commit": "07727bf2b34f50b6a32df389977a79b96050c81a"
+      },
+      "manifestSha256": "b0d4cb1c6c2873fd28302f93c71e06f2829dff6e4932bce1afe20d6ecd2b2160",
+      "manifestUrl": "https://github.com/HtO404/screenshotpro/blob/07727bf2b34f50b6a32df389977a79b96050c81a/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "screenshotpro",
+        "versions": [
+          {
+            "version": "1.0.1",
+            "publishTimestamp": 1793603123,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/HtO404/screenshotpro",
+              "commit": "07727bf2b34f50b6a32df389977a79b96050c81a"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/HtO404/screenshotpro",
+    "commit": "07727bf2b34f50b6a32df389977a79b96050c81a",
+    "releaseTags": 2,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-16T07:28:09.400Z"
+}

@@ -1,0 +1,59 @@
+{
+  "full_name": "Harrypotttttttter/agent-skills-showcase",
+  "originalPosition": 114,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 114,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-16T07:27:50.645Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "13ea8fdf8a73f52668244a3a6e55e451e7146d691fe3e45a644aea2c7529d276",
+      "url": "https://github.com/Harrypotttttttter/agent-skills-showcase/blob/8799f892dedec36d805f3966297d93d67e964253/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "@Harrypotttttttter/agent-skills-showcase",
+          "command": "npx -y @deepseek-ai/dsh plugin add @Harrypotttttttter/agent-skills-showcase",
+          "profile": "default"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "target": "@Harrypotttttttter/agent-skills-showcase",
+      "status": "unsupported_source",
+      "code": "unsupported_target",
+      "reason": "不是受支持的 npm 精确版本、标签或 HTTPS Git 来源"
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "@Harrypotttttttter/agent-skills-showcase",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Harrypotttttttter/agent-skills-showcase",
+    "commit": "8799f892dedec36d805f3966297d93d67e964253",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "rootManifest": {
+    "name": null,
+    "version": null,
+    "dsh": null,
+    "engines": null
+  },
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-16T07:27:52.009Z"
+}

@@ -1,0 +1,66 @@
+{
+  "full_name": "Haki0x/dsh-plugin-safe-upgrade",
+  "originalPosition": 88,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 88,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-16T07:27:44.034Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "1b55e4fde04fd2a0745d0617ab3cc25302b0534618584fdc1af768eff0ce71d9",
+      "url": "https://github.com/Haki0x/dsh-plugin-safe-upgrade/blob/eff5c4f8eafb600e906bfc8a3a8a3431672053fd/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-plugin-safe-upgrade",
+      "version": "0.4.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Haki0x/dsh-plugin-safe-upgrade",
+        "commit": "eff5c4f8eafb600e906bfc8a3a8a3431672053fd"
+      },
+      "manifestSha256": "7d4a6e10032c663a0f6060ab6cae44b6ac77e0bc383be7cad2a624ae25f7ffe7",
+      "manifestUrl": "https://github.com/Haki0x/dsh-plugin-safe-upgrade/blob/eff5c4f8eafb600e906bfc8a3a8a3431672053fd/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-plugin-safe-upgrade",
+        "versions": [
+          {
+            "version": "0.4.0",
+            "publishTimestamp": 1790708082,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Haki0x/dsh-plugin-safe-upgrade",
+              "commit": "eff5c4f8eafb600e906bfc8a3a8a3431672053fd"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Haki0x/dsh-plugin-safe-upgrade",
+    "commit": "eff5c4f8eafb600e906bfc8a3a8a3431672053fd",
+    "releaseTags": 4,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-16T07:27:45.578Z"
+}

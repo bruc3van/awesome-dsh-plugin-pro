@@ -1,0 +1,77 @@
+{
+  "full_name": "Hermannmayer/dsh-worktree-bar",
+  "originalPosition": 139,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 139,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-16T07:27:57.238Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "81ceee680bfac37ca19be01961b60f47bc36ee8078b3a8c14f0dab41c4acf0dd",
+      "url": "https://github.com/Hermannmayer/dsh-worktree-bar/blob/7cca697266e465580b67615663470bab6356bfc1/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.zh.md",
+      "sha256": "3952b93bf8261a840783f41389fe78c8785495d2ddb7ba4983d13561dacf24c3",
+      "url": "https://github.com/Hermannmayer/dsh-worktree-bar/blob/7cca697266e465580b67615663470bab6356bfc1/README.zh.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-worktree-bar",
+      "version": "0.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Hermannmayer/dsh-worktree-bar",
+        "commit": "7cca697266e465580b67615663470bab6356bfc1"
+      },
+      "manifestSha256": "46799cf2e1a29ea62b530ab9642be2e7be3ed886bfb32456bf8805b15632c877",
+      "manifestUrl": "https://github.com/Hermannmayer/dsh-worktree-bar/blob/7cca697266e465580b67615663470bab6356bfc1/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.1.7-rc.1 <0.2.0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": false,
+      "plugin": {
+        "name": "dsh-worktree-bar",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1790352230,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Hermannmayer/dsh-worktree-bar",
+              "commit": "7cca697266e465580b67615663470bab6356bfc1"
+            },
+            "engines": {
+              "dsh": ">=0.1.7-rc.1 <0.2.0"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Hermannmayer/dsh-worktree-bar",
+    "commit": "7cca697266e465580b67615663470bab6356bfc1",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-16T07:27:59.021Z"
+}

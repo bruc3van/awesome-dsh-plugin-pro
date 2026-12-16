@@ -1,0 +1,74 @@
+{
+  "full_name": "Huangzihengcmd/dsh-wechat-assistant",
+  "originalPosition": 188,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 188,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-16T07:28:09.653Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "3ba38326480f9a297395b095b0b4e17bbded2f1186f1e20c87de6ba93734f89c",
+      "url": "https://github.com/Huangzihengcmd/dsh-wechat-assistant/blob/664321a255eddf135a605532db27526561e779d1/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    },
+    {
+      "path": "README.zh.md",
+      "sha256": "3ba38326480f9a297395b095b0b4e17bbded2f1186f1e20c87de6ba93734f89c",
+      "url": "https://github.com/Huangzihengcmd/dsh-wechat-assistant/blob/664321a255eddf135a605532db27526561e779d1/README.zh.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-wechat-assistant",
+      "version": "1.0.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Huangzihengcmd/dsh-wechat-assistant",
+        "commit": "664321a255eddf135a605532db27526561e779d1"
+      },
+      "manifestSha256": "bc04c43196083a086227005f212b2b81604dd82f7092ae14550a26cd3615555a",
+      "manifestUrl": "https://github.com/Huangzihengcmd/dsh-wechat-assistant/blob/664321a255eddf135a605532db27526561e779d1/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-wechat-assistant",
+        "versions": [
+          {
+            "version": "1.0.0",
+            "publishTimestamp": 1794446321,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Huangzihengcmd/dsh-wechat-assistant",
+              "commit": "664321a255eddf135a605532db27526561e779d1"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Huangzihengcmd/dsh-wechat-assistant",
+    "commit": "664321a255eddf135a605532db27526561e779d1",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-16T07:28:11.092Z"
+}

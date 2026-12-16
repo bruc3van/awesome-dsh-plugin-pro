@@ -1,0 +1,66 @@
+{
+  "full_name": "HTRP1486/dsh-one-click-polish",
+  "originalPosition": 74,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 74,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-16T07:27:40.847Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "93c47bcaa9de964454b5cea95129d364c4373d693ccce47f26d3fd06dd9d7abb",
+      "url": "https://github.com/HTRP1486/dsh-one-click-polish/blob/b9afbf24843cbe2645dfed70ce380a913bc3f46d/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-one-click-polish",
+      "version": "1.10.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/HTRP1486/dsh-one-click-polish",
+        "commit": "b9afbf24843cbe2645dfed70ce380a913bc3f46d"
+      },
+      "manifestSha256": "c23b3e14a4fdaf0f767ad15fa227fe162882f702063bd22d84f8285100d1f780",
+      "manifestUrl": "https://github.com/HTRP1486/dsh-one-click-polish/blob/b9afbf24843cbe2645dfed70ce380a913bc3f46d/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-one-click-polish",
+        "versions": [
+          {
+            "version": "1.10.0",
+            "publishTimestamp": 1793541880,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/HTRP1486/dsh-one-click-polish",
+              "commit": "b9afbf24843cbe2645dfed70ce380a913bc3f46d"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/HTRP1486/dsh-one-click-polish",
+    "commit": "b9afbf24843cbe2645dfed70ce380a913bc3f46d",
+    "releaseTags": 16,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-16T07:27:42.364Z"
+}

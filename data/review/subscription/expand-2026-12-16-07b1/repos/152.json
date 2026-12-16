@@ -1,0 +1,50 @@
+{
+  "full_name": "HitMargin/dsh-bell-notify",
+  "originalPosition": 152,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 152,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-16T07:28:00.599Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "e9ec01e4ea30f1fbd2a48cb2ab35c1209458745527493ff5be5ae4b9ca0c2ff2",
+      "url": "https://github.com/HitMargin/dsh-bell-notify/blob/0b222af49a8f5d5ea48d6550c455531adaaaf00a/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-bell-notify",
+      "version": "0.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/HitMargin/dsh-bell-notify",
+        "commit": "0b222af49a8f5d5ea48d6550c455531adaaaf00a"
+      },
+      "manifestSha256": "2f0429fd27ef73ffd43b5057a266d7a20f3c2ba43f5e1d17dc88337493a83adb",
+      "manifestUrl": "https://github.com/HitMargin/dsh-bell-notify/blob/0b222af49a8f5d5ea48d6550c455531adaaaf00a/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/HitMargin/dsh-bell-notify",
+    "commit": "0b222af49a8f5d5ea48d6550c455531adaaaf00a",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-16T07:28:02.069Z"
+}

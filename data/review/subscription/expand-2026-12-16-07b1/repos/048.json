@@ -1,0 +1,154 @@
+{
+  "full_name": "GuyeQiuchen/dsh-mode-router",
+  "originalPosition": 48,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 48,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-16T07:27:33.365Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "2c6abd1e81e650fe2779d91da7f9222839383265becba360663f0220ffeea997",
+      "url": "https://github.com/GuyeQiuchen/dsh-mode-router/blob/dcab15d521ac39e62af380fd8ec5614f11fbcbb3/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "https://github.com/GuyeQiuchen/dsh-mode-router",
+          "command": "npx @deepseek-ai/dsh plugin --profile web add github:GuyeQiuchen/dsh-mode-router",
+          "profile": "web"
+        },
+        {
+          "install": "dsh-mode-router",
+          "command": "npx @deepseek-ai/dsh plugin --profile web add dsh-mode-router",
+          "profile": "web"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-mode-router",
+      "version": "0.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/GuyeQiuchen/dsh-mode-router",
+        "commit": "dcab15d521ac39e62af380fd8ec5614f11fbcbb3"
+      },
+      "manifestSha256": "4cb929a196c7a775a7e723c9a5854ee618255301f4e4634f56a63b71774cc6b8",
+      "manifestUrl": "https://github.com/GuyeQiuchen/dsh-mode-router/blob/dcab15d521ac39e62af380fd8ec5614f11fbcbb3/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-mode-router",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1796284831,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/GuyeQiuchen/dsh-mode-router",
+              "commit": "dcab15d521ac39e62af380fd8ec5614f11fbcbb3"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "target": "dsh-mode-router",
+      "origin": "npm",
+      "name": "dsh-mode-router",
+      "status": "eligible_metadata",
+      "plugin": {
+        "name": "dsh-mode-router",
+        "title": {
+          "en": "Chat/Work Router",
+          "zh": "聊/干 分流器"
+        },
+        "description": {
+          "en": "Classifies each incoming message as chat or work and injects the matching answer protocol. /chat, /work and /auto override the guess.",
+          "zh": "每条消息先判「闲聊」还是「派活」：闲聊就按人话回（不分点、不加粗），派活就先结果后证据。支持 /chat /work /auto 手动切换。"
+        },
+        "author": "GuyeQiuchen",
+        "homepage": "https://github.com/GuyeQiuchen/dsh-mode-router#readme",
+        "repository": {
+          "url": "https://github.com/GuyeQiuchen/dsh-mode-router"
+        },
+        "metadata": {
+          "keywords": [
+            "dsh",
+            "dsh-plugin",
+            "cordis",
+            "agent",
+            "prompt",
+            "mode-router",
+            "chatbot"
+          ]
+        },
+        "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgd2lkdGg9IjI0IiBoZWlnaHQ9IjI0IiBmaWxsPSJub25lIiBzdHJva2U9ImN1cnJlbnRDb2xvciIgc3Ryb2tlLXdpZHRoPSIxLjYiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI+PHBhdGggZD0iTTExIDRINS41QTIuNSAyLjUgMCAwIDAgMyA2LjV2NUEyLjUgMi41IDAgMCAwIDUuNSAxNEg3djNsMy4yLTNIMTEiLz48cGF0aCBkPSJNMTMgMTBoNS41QTIuNSAyLjUgMCAwIDEgMjEgMTIuNXY1YTIuNSAyLjUgMCAwIDEtMi41IDIuNUgxN3YtM2gtLjJMMTMgMjAiLz48cGF0aCBkPSJNNiA3LjVoMi41TTYgMTBoNCIvPjxjaXJjbGUgY3g9IjE3IiBjeT0iMTUiIHI9IjIiLz48cGF0aCBkPSJNMTcgMTEuNXYxTTE3IDE3LjV2MU0yMC41IDE1aC0xTTE0LjUgMTVoLTEiLz48L3N2Zz4=",
+        "versions": [
+          {
+            "version": "0.2.0",
+            "publishTimestamp": 1796284347,
+            "source": {
+              "type": "npm"
+            }
+          }
+        ]
+      },
+      "registrySha256": "16f165a57b7ca30fe1816a6e8d0df5a2b2ced9fac6cd07d0bf792c4f97058925",
+      "evidence": [
+        {
+          "name": "dsh-mode-router",
+          "version": "0.2.0",
+          "tarball": "https://registry.npmjs.org/dsh-mode-router/-/dsh-mode-router-0.2.0.tgz",
+          "integrity": "sha512-lqQGYC0yuPwQv3Fwm3Nwfh5gmBiQr7ZEkyp2T8aWZh9R/Z0+z2XImuF8fp8NuBoWT1FczmWQUbnUNzoeL2mz0A=="
+        }
+      ],
+      "diagnostics": [
+        {
+          "name": "dsh-mode-router",
+          "code": "icon_optimized",
+          "status": "info",
+          "reason": "内嵌 SVG 图标精简或转为不超过 72px 的 WebP",
+          "inputSha256": "9b21639c6a3b52cb75ab49d3b9def12c36ecf86d9f030b6b0f574dc5d8a10095",
+          "outputSha256": "aa04e9ec7d17a53a30677982d4527a4c37005221d750e1f4bbd1fdef6597fa90",
+          "inputBytes": 481,
+          "outputBytes": 464
+        }
+      ],
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "https://github.com/GuyeQiuchen/dsh-mode-router",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    },
+    {
+      "code": "documented_target_not_mapped",
+      "target": "dsh-mode-router",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/GuyeQiuchen/dsh-mode-router",
+    "commit": "dcab15d521ac39e62af380fd8ec5614f11fbcbb3",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-16T07:27:35.081Z"
+}

@@ -1,0 +1,77 @@
+{
+  "full_name": "HugePaint/dsh-balance-chip",
+  "originalPosition": 190,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 190,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-16T07:28:10.389Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "91c635e6ddd650a472e6150ea77851ac9bc1b96867bbb5f1e833f231ed827f17",
+      "url": "https://github.com/HugePaint/dsh-balance-chip/blob/4464f512326fb415d8dfab2befac2763190ec92f/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.zh.md",
+      "sha256": "cbe02bc7371b89ecd6010764e4b5db46ff30ee625a0fcaea30f8f1c61c89db53",
+      "url": "https://github.com/HugePaint/dsh-balance-chip/blob/4464f512326fb415d8dfab2befac2763190ec92f/README.zh.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-balance-chip",
+      "version": "1.2.1",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/HugePaint/dsh-balance-chip",
+        "commit": "4464f512326fb415d8dfab2befac2763190ec92f"
+      },
+      "manifestSha256": "b75ca47315304f73772a000e60aa1023441b9d9239593d1e41b23f7be7ba355e",
+      "manifestUrl": "https://github.com/HugePaint/dsh-balance-chip/blob/4464f512326fb415d8dfab2befac2763190ec92f/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-balance-chip",
+        "versions": [
+          {
+            "version": "1.2.1",
+            "publishTimestamp": 1796191851,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/HugePaint/dsh-balance-chip",
+              "commit": "4464f512326fb415d8dfab2befac2763190ec92f"
+            },
+            "engines": {
+              "dsh": ">=0.2.0"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/HugePaint/dsh-balance-chip",
+    "commit": "4464f512326fb415d8dfab2befac2763190ec92f",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-16T07:28:12.020Z"
+}

@@ -1,0 +1,74 @@
+{
+  "full_name": "Ghoscro/dsh-ace",
+  "originalPosition": 6,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 6,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-16T07:27:20.873Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "4112116744455b4e808fcff117cf634c0f489d1589319f0c06306c352ea7ffbb",
+      "url": "https://github.com/Ghoscro/dsh-ace/blob/f3c27f1971dcb00afadc000025669eee8c9a76be/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.zh-CN.md",
+      "sha256": "a6d1254ae61751342db7d45ca1cc4883b509db54f8c332eb3ebb086414fbeaea",
+      "url": "https://github.com/Ghoscro/dsh-ace/blob/f3c27f1971dcb00afadc000025669eee8c9a76be/README.zh-CN.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@ghoscro/dsh-ace",
+      "version": "0.5.24",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Ghoscro/dsh-ace",
+        "commit": "f3c27f1971dcb00afadc000025669eee8c9a76be"
+      },
+      "manifestSha256": "f7d480831b38d6cacc95ad80196cc0e7b79121a38ef30c4b129bbed0f7c1953c",
+      "manifestUrl": "https://github.com/Ghoscro/dsh-ace/blob/f3c27f1971dcb00afadc000025669eee8c9a76be/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "@ghoscro/dsh-ace",
+        "versions": [
+          {
+            "version": "0.5.24",
+            "publishTimestamp": 1792489943,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Ghoscro/dsh-ace",
+              "commit": "f3c27f1971dcb00afadc000025669eee8c9a76be"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Ghoscro/dsh-ace",
+    "commit": "f3c27f1971dcb00afadc000025669eee8c9a76be",
+    "releaseTags": 8,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-16T07:27:23.003Z"
+}

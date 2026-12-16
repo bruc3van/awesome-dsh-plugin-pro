@@ -1,0 +1,50 @@
+{
+  "full_name": "HitMargin/dsh-sticky-wall",
+  "originalPosition": 154,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 154,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-16T07:28:01.098Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "62abfffab55f4db93802c053e5e9c4a4cd1b0255bf99c062b89e602fbd1bdb4e",
+      "url": "https://github.com/HitMargin/dsh-sticky-wall/blob/fdbbb89ebfcf9dff2c4621a754bfb3c62c8e6486/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@local/dsh-sticky-wall",
+      "version": "1.0.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/HitMargin/dsh-sticky-wall",
+        "commit": "fdbbb89ebfcf9dff2c4621a754bfb3c62c8e6486"
+      },
+      "manifestSha256": "cca567aa8669c177eacd6b1542a0e9c2c1167ebce69c4273a70b2c7514ee2c03",
+      "manifestUrl": "https://github.com/HitMargin/dsh-sticky-wall/blob/fdbbb89ebfcf9dff2c4621a754bfb3c62c8e6486/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/HitMargin/dsh-sticky-wall",
+    "commit": "fdbbb89ebfcf9dff2c4621a754bfb3c62c8e6486",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-16T07:28:02.676Z"
+}

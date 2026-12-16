@@ -1,0 +1,78 @@
+{
+  "full_name": "Granit1846/cluster-memory",
+  "originalPosition": 37,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 37,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-16T07:27:29.946Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "76571075cd1547ef5dfd57ec3dbde9c4c4f4b5a7a47dd44fcad166971a711be8",
+      "url": "https://github.com/Granit1846/cluster-memory/blob/509a2ae36ce331a52e61b73d8a66912a40e74949/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "https://github.com/Granit1846/cluster-memory",
+          "command": "dsh plugin --profile <name> add github:Granit1846/cluster-memory",
+          "profile": "default"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "cluster-memory",
+      "version": "1.2.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Granit1846/cluster-memory",
+        "commit": "509a2ae36ce331a52e61b73d8a66912a40e74949"
+      },
+      "manifestSha256": "0f52458748bf381fb42302ac8f7e571b1988701ee3c40e86c4dd1e363250cd54",
+      "manifestUrl": "https://github.com/Granit1846/cluster-memory/blob/509a2ae36ce331a52e61b73d8a66912a40e74949/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "cluster-memory",
+        "versions": [
+          {
+            "version": "1.2.0",
+            "publishTimestamp": 1795316604,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Granit1846/cluster-memory",
+              "commit": "509a2ae36ce331a52e61b73d8a66912a40e74949"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "https://github.com/Granit1846/cluster-memory",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Granit1846/cluster-memory",
+    "commit": "509a2ae36ce331a52e61b73d8a66912a40e74949",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-16T07:27:31.385Z"
+}

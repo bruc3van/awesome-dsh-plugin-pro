@@ -1,0 +1,66 @@
+{
+  "full_name": "HiddenPuppy/dsh-pptx-annotate",
+  "originalPosition": 150,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 150,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-16T07:27:59.858Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "53e3c6420079e8c858501b202b322966c24f6e8d330208f9cdb68bec8addddda",
+      "url": "https://github.com/HiddenPuppy/dsh-pptx-annotate/blob/edc02751e6cc8df5a3daeb8e7bfbad99dc3465c5/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-pptx-annotate",
+      "version": "0.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/HiddenPuppy/dsh-pptx-annotate",
+        "commit": "edc02751e6cc8df5a3daeb8e7bfbad99dc3465c5"
+      },
+      "manifestSha256": "78b4e4daed3bdcbdff823522c6afab84ec754fdbfb70738a6fc75ec62ef98481",
+      "manifestUrl": "https://github.com/HiddenPuppy/dsh-pptx-annotate/blob/edc02751e6cc8df5a3daeb8e7bfbad99dc3465c5/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-pptx-annotate",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1793611670,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/HiddenPuppy/dsh-pptx-annotate",
+              "commit": "edc02751e6cc8df5a3daeb8e7bfbad99dc3465c5"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/HiddenPuppy/dsh-pptx-annotate",
+    "commit": "edc02751e6cc8df5a3daeb8e7bfbad99dc3465c5",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-16T07:28:01.482Z"
+}

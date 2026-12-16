@@ -1,0 +1,69 @@
+{
+  "full_name": "Grawl/dsh-user-links",
+  "originalPosition": 39,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 39,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-16T07:27:30.952Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "c20aa6fb2424839faa608683ad31820999eca226f51366a917e7795ec2c30ced",
+      "url": "https://github.com/Grawl/dsh-user-links/blob/4b8c3631f03147328e6a98e11d7091121feebbca/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-user-links",
+      "version": "0.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Grawl/dsh-user-links",
+        "commit": "4b8c3631f03147328e6a98e11d7091121feebbca"
+      },
+      "manifestSha256": "313837db0e4b8e0b1ecb6b0e6422fcb0c625264c2576d56913796d58b6f66939",
+      "manifestUrl": "https://github.com/Grawl/dsh-user-links/blob/4b8c3631f03147328e6a98e11d7091121feebbca/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.2-rc.2 <0.3.0-0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-user-links",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1794573519,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Grawl/dsh-user-links",
+              "commit": "4b8c3631f03147328e6a98e11d7091121feebbca"
+            },
+            "engines": {
+              "dsh": ">=0.2.2-rc.2 <0.3.0-0"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Grawl/dsh-user-links",
+    "commit": "4b8c3631f03147328e6a98e11d7091121feebbca",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-16T07:27:32.515Z"
+}

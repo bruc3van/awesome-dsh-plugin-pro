@@ -1,0 +1,78 @@
+{
+  "full_name": "HandsYe/dsh-off-work-countdown",
+  "originalPosition": 103,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 103,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-16T07:27:48.039Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "33cf3da47cff17993bd2ef4a594d976f99298d9093bcca42b9a6f938fabd10dc",
+      "url": "https://github.com/HandsYe/dsh-off-work-countdown/blob/c5b84c2b51274fc73030db481a465d5a25b0dbe0/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "https://github.com/HandsYe/dsh-off-work-countdown",
+          "command": "dsh plugin add https://github.com/HandsYe/dsh-off-work-countdown",
+          "profile": "default"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@handsye/off-work-countdown",
+      "version": "1.1.4",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/HandsYe/dsh-off-work-countdown",
+        "commit": "c5b84c2b51274fc73030db481a465d5a25b0dbe0"
+      },
+      "manifestSha256": "2f45fedc71a15cb0d33823c1f5ec61430b257f4ae9cf9543905208ecbdbf557b",
+      "manifestUrl": "https://github.com/HandsYe/dsh-off-work-countdown/blob/c5b84c2b51274fc73030db481a465d5a25b0dbe0/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "@handsye/off-work-countdown",
+        "versions": [
+          {
+            "version": "1.1.4",
+            "publishTimestamp": 1795742674,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/HandsYe/dsh-off-work-countdown",
+              "commit": "c5b84c2b51274fc73030db481a465d5a25b0dbe0"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "https://github.com/HandsYe/dsh-off-work-countdown",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/HandsYe/dsh-off-work-countdown",
+    "commit": "c5b84c2b51274fc73030db481a465d5a25b0dbe0",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-16T07:27:49.341Z"
+}

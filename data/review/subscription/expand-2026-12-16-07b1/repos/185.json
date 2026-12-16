@@ -1,0 +1,69 @@
+{
+  "full_name": "HuanLinOTO/dsh-plugin-redteam",
+  "originalPosition": 185,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 185,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-16T07:28:09.066Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "f9695a7e6bbf345ce464f25fdb8f53cb2f1892cbbf9003a4cd38f672433f404d",
+      "url": "https://github.com/HuanLinOTO/dsh-plugin-redteam/blob/1da8e98267fa9640e15ae098d9dbdf9ecfffb277/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@huanlin/dsh-plugin-redteam",
+      "version": "0.1.1",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/HuanLinOTO/dsh-plugin-redteam",
+        "commit": "1da8e98267fa9640e15ae098d9dbdf9ecfffb277"
+      },
+      "manifestSha256": "efb69fdd2a7c2a02aed4811e1010ed29ede5cd5db453fc9bba5510993d4aa14b",
+      "manifestUrl": "https://github.com/HuanLinOTO/dsh-plugin-redteam/blob/1da8e98267fa9640e15ae098d9dbdf9ecfffb277/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": "^0.3.0-alpha.1",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": false,
+      "plugin": {
+        "name": "@huanlin/dsh-plugin-redteam",
+        "versions": [
+          {
+            "version": "0.1.1",
+            "publishTimestamp": 1797142716,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/HuanLinOTO/dsh-plugin-redteam",
+              "commit": "1da8e98267fa9640e15ae098d9dbdf9ecfffb277"
+            },
+            "engines": {
+              "dsh": "^0.3.0-alpha.1"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/HuanLinOTO/dsh-plugin-redteam",
+    "commit": "1da8e98267fa9640e15ae098d9dbdf9ecfffb277",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-16T07:28:10.449Z"
+}

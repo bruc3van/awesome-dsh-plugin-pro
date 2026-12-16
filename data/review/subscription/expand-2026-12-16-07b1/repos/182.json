@@ -1,0 +1,74 @@
+{
+  "full_name": "HuaimaoCy/dsh-memory-vault",
+  "originalPosition": 182,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 182,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-16T07:28:07.955Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "80925cc8690e29e52f46d0630360e3a0a1493440ce007516af6e97004260711c",
+      "url": "https://github.com/HuaimaoCy/dsh-memory-vault/blob/bc6a36f2ad1154a5c5ce18282bea68564794dec7/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    },
+    {
+      "path": "README.zh.md",
+      "sha256": "adf4927bdea2a22e12cc457dac06cde15590ecf8f316b57792c61961e76281a2",
+      "url": "https://github.com/HuaimaoCy/dsh-memory-vault/blob/bc6a36f2ad1154a5c5ce18282bea68564794dec7/README.zh.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-memory-vault",
+      "version": "0.2.1",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/HuaimaoCy/dsh-memory-vault",
+        "commit": "bc6a36f2ad1154a5c5ce18282bea68564794dec7"
+      },
+      "manifestSha256": "8392ed73709b7b303f52c5d1a6fabd4abb4c0d427d254d07e2695f68c3655d56",
+      "manifestUrl": "https://github.com/HuaimaoCy/dsh-memory-vault/blob/bc6a36f2ad1154a5c5ce18282bea68564794dec7/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-memory-vault",
+        "versions": [
+          {
+            "version": "0.2.1",
+            "publishTimestamp": 1790434336,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/HuaimaoCy/dsh-memory-vault",
+              "commit": "bc6a36f2ad1154a5c5ce18282bea68564794dec7"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/HuaimaoCy/dsh-memory-vault",
+    "commit": "bc6a36f2ad1154a5c5ce18282bea68564794dec7",
+    "releaseTags": 6,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-16T07:28:09.653Z"
+}

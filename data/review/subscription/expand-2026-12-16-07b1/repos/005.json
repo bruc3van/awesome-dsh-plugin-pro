@@ -1,0 +1,66 @@
+{
+  "full_name": "Ghill-0131/dsh-journal",
+  "originalPosition": 5,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 5,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-16T07:27:20.868Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "3291aa5b03144af8d85443f1298fe977862dd6ef1fb19e3d0044365e554f0185",
+      "url": "https://github.com/Ghill-0131/dsh-journal/blob/081f4f250f5e926984612d39b497c60b2984e0ab/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-journal",
+      "version": "0.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Ghill-0131/dsh-journal",
+        "commit": "081f4f250f5e926984612d39b497c60b2984e0ab"
+      },
+      "manifestSha256": "7fbac944fca02804e4fdf27038ef68a5f6b63559383529dfcc833a999c365633",
+      "manifestUrl": "https://github.com/Ghill-0131/dsh-journal/blob/081f4f250f5e926984612d39b497c60b2984e0ab/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-journal",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1793801421,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Ghill-0131/dsh-journal",
+              "commit": "081f4f250f5e926984612d39b497c60b2984e0ab"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Ghill-0131/dsh-journal",
+    "commit": "081f4f250f5e926984612d39b497c60b2984e0ab",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-16T07:27:22.607Z"
+}

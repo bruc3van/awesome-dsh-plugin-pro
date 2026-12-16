@@ -1,0 +1,147 @@
+{
+  "full_name": "Gongkddz/dsh-sci-paper-writing",
+  "originalPosition": 32,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 32,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-16T07:27:28.323Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "90bc850ced158ef7dc0d6bc3c797d124cd5392143dc514358b76ef4380878390",
+      "url": "https://github.com/Gongkddz/dsh-sci-paper-writing/blob/8c9d7f7481189565e55665c2acacff82ccc61a22/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "https://github.com/Gongkddz/dsh-sci-paper-writing#v1.0.0",
+          "command": "dsh plugin add github:Gongkddz/dsh-sci-paper-writing#v1.0.0",
+          "profile": "default"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-sci-paper-writing",
+      "version": "1.0.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Gongkddz/dsh-sci-paper-writing",
+        "commit": "8c9d7f7481189565e55665c2acacff82ccc61a22"
+      },
+      "manifestSha256": "769c1fb6bd85e80c00cdca28a9a2d81408b4665cae5813bb7a288020e516a910",
+      "manifestUrl": "https://github.com/Gongkddz/dsh-sci-paper-writing/blob/8c9d7f7481189565e55665c2acacff82ccc61a22/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-sci-paper-writing",
+        "versions": [
+          {
+            "version": "1.0.0",
+            "publishTimestamp": 1796046850,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Gongkddz/dsh-sci-paper-writing",
+              "commit": "8c9d7f7481189565e55665c2acacff82ccc61a22"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "target": "https://github.com/Gongkddz/dsh-sci-paper-writing#v1.0.0",
+      "origin": "git_target",
+      "name": "dsh-sci-paper-writing",
+      "status": "eligible_metadata",
+      "plugin": {
+        "name": "dsh-sci-paper-writing",
+        "title": {
+          "en": "SCI paper writing",
+          "zh": "SCI 论文写作"
+        },
+        "description": {
+          "en": "Adds the sci-paper-writing skill to every session. The skill drafts, diagnoses and polishes empirical SCI manuscripts under one fixed author house style, and ships nine reference files it reads on demand: the house-style rules, quality gates, rhetorical architecture, section logic, figures and tables, citations and limitations, cohesion, Q1 case patterns, and a wording phrasebank. Invoke it by describing a manuscript task, or call it by name.",
+          "zh": "为每个会话提供 sci-paper-writing 技能。技能按一套固定的作者房屋风格起草、诊断与润色实证类 SCI 手稿，并随包提供九个按需加载的参考文件：房屋风格规则、质量闸门、修辞架构、章节逻辑、图表、引用与局限、衔接、Q1 案例模式、措辞句式库。直接描述手稿任务即可触发，也可按名称调用。"
+        },
+        "repository": {
+          "url": "https://github.com/Gongkddz/dsh-sci-paper-writing"
+        },
+        "metadata": {
+          "keywords": [
+            "dsh",
+            "dsh-plugin",
+            "deepseek-harness",
+            "skill",
+            "sci",
+            "paper",
+            "academic-writing"
+          ]
+        },
+        "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzNiIgaGVpZ2h0PSIzNiIgdmlld0JveD0iMCAwIDM2IDM2IiBmaWxsPSJub25lIj48cGF0aCBkPSJNMTIuNSA2LjVoOC4ybDQuOCA0Ljh2MTcuMmExLjIgMS4yIDAgMCAxLTEuMiAxLjJIMTIuNWExLjIgMS4yIDAgMCAxLTEuMi0xLjJWNy43YTEuMiAxLjIgMCAwIDEgMS4yLTEuMloiIHN0cm9rZT0iIzJjNGE3MiIgc3Ryb2tlLXdpZHRoPSIxLjYiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cGF0aCBkPSJNMjAuNCA2LjZ2NC45aDQuOSIgc3Ryb2tlPSIjMmM0YTcyIiBzdHJva2Utd2lkdGg9IjEuNiIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxwYXRoIGQ9Ik0xNC40IDE2LjJoNy44TTE0LjQgMTkuOWg3LjhNMTQuNCAyMy42aDQuOSIgc3Ryb2tlPSIjMmM0YTcyIiBzdHJva2Utd2lkdGg9IjEuNSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBvcGFjaXR5PSIwLjcyIi8+PGNpcmNsZSBjeD0iMjEuNiIgY3k9IjI2LjciIHI9IjEuNyIgZmlsbD0iI2MwNWEzYyIvPjwvc3ZnPg==",
+        "versions": [
+          {
+            "version": "1.0.0",
+            "publishTimestamp": 1796046850,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Gongkddz/dsh-sci-paper-writing",
+              "commit": "8c9d7f7481189565e55665c2acacff82ccc61a22"
+            }
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "path": "",
+          "commit": "8c9d7f7481189565e55665c2acacff82ccc61a22",
+          "name": "dsh-sci-paper-writing",
+          "version": "1.0.0",
+          "url": "https://github.com/Gongkddz/dsh-sci-paper-writing",
+          "manifestSha256": "769c1fb6bd85e80c00cdca28a9a2d81408b4665cae5813bb7a288020e516a910",
+          "publishTimestamp": 1796046850
+        }
+      ]
+    },
+    {
+      "target": "https://github.com/Gongkddz/dsh-sci-paper-writing#v1.0.0",
+      "origin": "git_target",
+      "path": "",
+      "commit": "8c9d7f7481189565e55665c2acacff82ccc61a22",
+      "name": "dsh-sci-paper-writing",
+      "version": "1.0.0",
+      "code": "icon_optimized",
+      "status": "invalid_manifest",
+      "reason": "内嵌 SVG 图标精简或转为不超过 72px 的 WebP",
+      "inputSha256": "cff04246b95efcba771bf5c212ac5b3e6854ff64bff1b69c976ae75da6361ebd",
+      "outputSha256": "767bc731ac3cc31b9ecfb354e82a68c6d4257788be7e54087c23be296bb070c4",
+      "inputBytes": 558,
+      "outputBytes": 544
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "https://github.com/Gongkddz/dsh-sci-paper-writing#v1.0.0",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Gongkddz/dsh-sci-paper-writing",
+    "commit": "8c9d7f7481189565e55665c2acacff82ccc61a22",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-16T07:27:31.539Z"
+}

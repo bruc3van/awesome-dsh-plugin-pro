@@ -1,0 +1,69 @@
+{
+  "full_name": "HuanLinOTO/dsh-plugin-export-session",
+  "originalPosition": 184,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 184,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-16T07:28:09.035Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "6a8c9bf3af19e6ab05099959a3306de8dfc7a479cfe4a345fb0c21e7887e3b06",
+      "url": "https://github.com/HuanLinOTO/dsh-plugin-export-session/blob/150c629c164db457fdb5e054b52475bbc7e2976e/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@huanlin/dsh-plugin-export-session",
+      "version": "0.1.1",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/HuanLinOTO/dsh-plugin-export-session",
+        "commit": "150c629c164db457fdb5e054b52475bbc7e2976e"
+      },
+      "manifestSha256": "1301d2c45f6b03312394db2401f6b5529ae726c1e78d6b3057a34e6527aa9619",
+      "manifestUrl": "https://github.com/HuanLinOTO/dsh-plugin-export-session/blob/150c629c164db457fdb5e054b52475bbc7e2976e/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": "^0.3.0-alpha.1",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": false,
+      "plugin": {
+        "name": "@huanlin/dsh-plugin-export-session",
+        "versions": [
+          {
+            "version": "0.1.1",
+            "publishTimestamp": 1797143121,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/HuanLinOTO/dsh-plugin-export-session",
+              "commit": "150c629c164db457fdb5e054b52475bbc7e2976e"
+            },
+            "engines": {
+              "dsh": "^0.3.0-alpha.1"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/HuanLinOTO/dsh-plugin-export-session",
+    "commit": "150c629c164db457fdb5e054b52475bbc7e2976e",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-16T07:28:10.388Z"
+}

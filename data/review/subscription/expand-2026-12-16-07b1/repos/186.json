@@ -1,0 +1,69 @@
+{
+  "full_name": "HuanLinOTO/dsh-plugin-tools-manager",
+  "originalPosition": 186,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 186,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-16T07:28:09.400Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "5a02b46f1e601dea42deda9eed00c39acd10cbe774c3482445c3cb0c1a352498",
+      "url": "https://github.com/HuanLinOTO/dsh-plugin-tools-manager/blob/38c5edd56db84057b60bec4c5c248ed9748175ca/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@huanlin/dsh-plugin-tools-manager",
+      "version": "0.4.3",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/HuanLinOTO/dsh-plugin-tools-manager",
+        "commit": "38c5edd56db84057b60bec4c5c248ed9748175ca"
+      },
+      "manifestSha256": "c51d8820be1e3e8cdaee90b048f957b8df5529c9e6217cd701b73aa41aab5956",
+      "manifestUrl": "https://github.com/HuanLinOTO/dsh-plugin-tools-manager/blob/38c5edd56db84057b60bec4c5c248ed9748175ca/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": "^0.3.0-alpha.1",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": false,
+      "plugin": {
+        "name": "@huanlin/dsh-plugin-tools-manager",
+        "versions": [
+          {
+            "version": "0.4.3",
+            "publishTimestamp": 1797143168,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/HuanLinOTO/dsh-plugin-tools-manager",
+              "commit": "38c5edd56db84057b60bec4c5c248ed9748175ca"
+            },
+            "engines": {
+              "dsh": "^0.3.0-alpha.1"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/HuanLinOTO/dsh-plugin-tools-manager",
+    "commit": "38c5edd56db84057b60bec4c5c248ed9748175ca",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-16T07:28:10.847Z"
+}

@@ -1,0 +1,215 @@
+{
+  "full_name": "GuanYunMao/dsh-plugins",
+  "originalPosition": 44,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 44,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-16T07:27:32.351Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "7b525622063e5573f9635eb91dcadc7f5ada4c853ee75398a0457f6c97b7dc5a",
+      "url": "https://github.com/GuanYunMao/dsh-plugins/blob/49854563cc5ccddc505a241d2811c7d14a227ef6/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-backup-button",
+      "version": "0.1.2",
+      "path": "packages/dsh-backup-button",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/GuanYunMao/dsh-plugins",
+        "commit": "49854563cc5ccddc505a241d2811c7d14a227ef6",
+        "path": "packages/dsh-backup-button"
+      },
+      "manifestSha256": "3d061c307435ca9932d5806326ec1aba646ceec70cb4eaa30794a5a6e7a405ba",
+      "manifestUrl": "https://github.com/GuanYunMao/dsh-plugins/blob/49854563cc5ccddc505a241d2811c7d14a227ef6/packages/dsh-backup-button/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-backup-button",
+        "versions": [
+          {
+            "version": "0.1.2",
+            "publishTimestamp": 1792922690,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/GuanYunMao/dsh-plugins",
+              "commit": "49854563cc5ccddc505a241d2811c7d14a227ef6",
+              "path": "packages/dsh-backup-button"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "@local/dsh-file-policy",
+      "version": "0.1.0",
+      "path": "packages/dsh-file-policy",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/GuanYunMao/dsh-plugins",
+        "commit": "49854563cc5ccddc505a241d2811c7d14a227ef6",
+        "path": "packages/dsh-file-policy"
+      },
+      "manifestSha256": "461e7f64b1e2d9f0a20a5a9af92c9d3a365edbfbbf1d0e1bd37c1a4b4b5ec2c9",
+      "manifestUrl": "https://github.com/GuanYunMao/dsh-plugins/blob/49854563cc5ccddc505a241d2811c7d14a227ef6/packages/dsh-file-policy/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-harness-monitor",
+      "version": "0.4.0",
+      "path": "packages/dsh-harness-monitor",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/GuanYunMao/dsh-plugins",
+        "commit": "49854563cc5ccddc505a241d2811c7d14a227ef6",
+        "path": "packages/dsh-harness-monitor"
+      },
+      "manifestSha256": "5d38e495f107510353d6896f001c5d0608a340433465cb8368d15a8e315f4020",
+      "manifestUrl": "https://github.com/GuanYunMao/dsh-plugins/blob/49854563cc5ccddc505a241d2811c7d14a227ef6/packages/dsh-harness-monitor/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-harness-monitor",
+        "versions": [
+          {
+            "version": "0.4.0",
+            "publishTimestamp": 1792922690,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/GuanYunMao/dsh-plugins",
+              "commit": "49854563cc5ccddc505a241d2811c7d14a227ef6",
+              "path": "packages/dsh-harness-monitor"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-huoren-voice",
+      "version": "0.4.0",
+      "path": "packages/dsh-huoren-voice",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/GuanYunMao/dsh-plugins",
+        "commit": "49854563cc5ccddc505a241d2811c7d14a227ef6",
+        "path": "packages/dsh-huoren-voice"
+      },
+      "manifestSha256": "a6b50aca36d9f8900c72382f0865c0b804f52c9c7c5d944306de20eaf629bc60",
+      "manifestUrl": "https://github.com/GuanYunMao/dsh-plugins/blob/49854563cc5ccddc505a241d2811c7d14a227ef6/packages/dsh-huoren-voice/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-kb",
+      "version": "0.12.0",
+      "path": "packages/dsh-kb",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/GuanYunMao/dsh-plugins",
+        "commit": "49854563cc5ccddc505a241d2811c7d14a227ef6",
+        "path": "packages/dsh-kb"
+      },
+      "manifestSha256": "e6b44aa741432a4b1b481bf86b3a93a9546c230198302456dd9ff6bc8a7f84dc",
+      "manifestUrl": "https://github.com/GuanYunMao/dsh-plugins/blob/49854563cc5ccddc505a241d2811c7d14a227ef6/packages/dsh-kb/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-kb",
+        "versions": [
+          {
+            "version": "0.12.0",
+            "publishTimestamp": 1792922690,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/GuanYunMao/dsh-plugins",
+              "commit": "49854563cc5ccddc505a241d2811c7d14a227ef6",
+              "path": "packages/dsh-kb"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-tree-panel",
+      "version": "0.1.0",
+      "path": "packages/dsh-tree-panel",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/GuanYunMao/dsh-plugins",
+        "commit": "49854563cc5ccddc505a241d2811c7d14a227ef6",
+        "path": "packages/dsh-tree-panel"
+      },
+      "manifestSha256": "eb115cfdf12db8fb84d4567a2bb76240e17b79040714012ccce1b79193e10de1",
+      "manifestUrl": "https://github.com/GuanYunMao/dsh-plugins/blob/49854563cc5ccddc505a241d2811c7d14a227ef6/packages/dsh-tree-panel/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-tree-panel",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1792922690,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/GuanYunMao/dsh-plugins",
+              "commit": "49854563cc5ccddc505a241d2811c7d14a227ef6",
+              "path": "packages/dsh-tree-panel"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "@local/dsh-workspace-map",
+      "version": "0.2.0",
+      "path": "packages/dsh-workspace-map",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/GuanYunMao/dsh-plugins",
+        "commit": "49854563cc5ccddc505a241d2811c7d14a227ef6",
+        "path": "packages/dsh-workspace-map"
+      },
+      "manifestSha256": "d1d927ff729a0d4e9abb367469197fda38220e4f3a294028300b72997482349a",
+      "manifestUrl": "https://github.com/GuanYunMao/dsh-plugins/blob/49854563cc5ccddc505a241d2811c7d14a227ef6/packages/dsh-workspace-map/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/GuanYunMao/dsh-plugins",
+    "commit": "49854563cc5ccddc505a241d2811c7d14a227ef6",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-16T07:27:35.348Z"
+}

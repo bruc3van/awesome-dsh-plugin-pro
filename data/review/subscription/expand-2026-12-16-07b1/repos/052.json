@@ -1,0 +1,68 @@
+{
+  "full_name": "Gzy2233/dsh-godot-blackjack",
+  "originalPosition": 52,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 52,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-16T07:27:34.530Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "ef1a25319fb13669a0acd473b622d1203963535db08c2bd62751556b674c6b17",
+      "url": "https://github.com/Gzy2233/dsh-godot-blackjack/blob/2e3a8e832b122f77462977dc1b64970276b2f3ee/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-godot-blackjack",
+      "version": "1.0.0",
+      "path": "plugin",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Gzy2233/dsh-godot-blackjack",
+        "commit": "2e3a8e832b122f77462977dc1b64970276b2f3ee",
+        "path": "plugin"
+      },
+      "manifestSha256": "7ac85463456162079dfbc5bb84bc38b90722210bdcc32ef577c38a10ee980342",
+      "manifestUrl": "https://github.com/Gzy2233/dsh-godot-blackjack/blob/2e3a8e832b122f77462977dc1b64970276b2f3ee/plugin/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-godot-blackjack",
+        "versions": [
+          {
+            "version": "1.0.0",
+            "publishTimestamp": 1790852297,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Gzy2233/dsh-godot-blackjack",
+              "commit": "2e3a8e832b122f77462977dc1b64970276b2f3ee",
+              "path": "plugin"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Gzy2233/dsh-godot-blackjack",
+    "commit": "2e3a8e832b122f77462977dc1b64970276b2f3ee",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-16T07:27:36.272Z"
+}

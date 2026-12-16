@@ -1,0 +1,66 @@
+{
+  "full_name": "Hrauroras/dsh-plugin-ostan-nanami-san",
+  "originalPosition": 178,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 178,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-16T07:28:07.547Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "c301768a69797b957430a31a54eb8c75702124eb3a5bc036a55fd61bb8ebc93c",
+      "url": "https://github.com/Hrauroras/dsh-plugin-ostan-nanami-san/blob/0f1984b6c62253fda9a958295f9f64ee12eb84bd/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-plugin-ostan-nanami-san",
+      "version": "0.6.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Hrauroras/dsh-plugin-ostan-nanami-san",
+        "commit": "0f1984b6c62253fda9a958295f9f64ee12eb84bd"
+      },
+      "manifestSha256": "634ab4f1401be8fd4b192e7e5f079ea1bfed3c011367e5f76a3c4eede305685a",
+      "manifestUrl": "https://github.com/Hrauroras/dsh-plugin-ostan-nanami-san/blob/0f1984b6c62253fda9a958295f9f64ee12eb84bd/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-plugin-ostan-nanami-san",
+        "versions": [
+          {
+            "version": "0.6.0",
+            "publishTimestamp": 1790711372,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Hrauroras/dsh-plugin-ostan-nanami-san",
+              "commit": "0f1984b6c62253fda9a958295f9f64ee12eb84bd"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Hrauroras/dsh-plugin-ostan-nanami-san",
+    "commit": "0f1984b6c62253fda9a958295f9f64ee12eb84bd",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-16T07:28:09.034Z"
+}

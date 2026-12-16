@@ -1,0 +1,69 @@
+{
+  "full_name": "HArry2006-1/dsh-interview-dojo",
+  "originalPosition": 61,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 61,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-16T07:27:37.161Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "8c6159f8210143af2b768e2ed00a8d909ff331b7c37762de3377517955558f53",
+      "url": "https://github.com/HArry2006-1/dsh-interview-dojo/blob/4b05d975db1068e92c9cf545182d50949f752ffc/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-interview-dojo",
+      "version": "0.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/HArry2006-1/dsh-interview-dojo",
+        "commit": "4b05d975db1068e92c9cf545182d50949f752ffc"
+      },
+      "manifestSha256": "7cf72710641f1d44e7284c0d646a078a8074738d75710717b1920c88184e49ca",
+      "manifestUrl": "https://github.com/HArry2006-1/dsh-interview-dojo/blob/4b05d975db1068e92c9cf545182d50949f752ffc/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.2-0 <0.3.0-0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-interview-dojo",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1795195686,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/HArry2006-1/dsh-interview-dojo",
+              "commit": "4b05d975db1068e92c9cf545182d50949f752ffc"
+            },
+            "engines": {
+              "dsh": ">=0.2.2-0 <0.3.0-0"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/HArry2006-1/dsh-interview-dojo",
+    "commit": "4b05d975db1068e92c9cf545182d50949f752ffc",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-16T07:27:38.586Z"
+}

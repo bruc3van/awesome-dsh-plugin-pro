@@ -1,0 +1,69 @@
+{
+  "full_name": "HuanLinOTO/dsh-plugin-deepseek-voice-input",
+  "originalPosition": 183,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 183,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-16T07:28:08.967Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "80a147b5b4fdc033a3a09855dab665e052592fe07f1cbce4d54fd117ce0fa50c",
+      "url": "https://github.com/HuanLinOTO/dsh-plugin-deepseek-voice-input/blob/cba5f15fb50a5f8435d9f576a6bd2f46e271b570/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@huanlin/dsh-plugin-deepseek-voice-input",
+      "version": "0.1.1",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/HuanLinOTO/dsh-plugin-deepseek-voice-input",
+        "commit": "cba5f15fb50a5f8435d9f576a6bd2f46e271b570"
+      },
+      "manifestSha256": "1f6b0e22d6240b299e506598ca271381f16bc0eba9d935a9ff0bc2d4d9f79138",
+      "manifestUrl": "https://github.com/HuanLinOTO/dsh-plugin-deepseek-voice-input/blob/cba5f15fb50a5f8435d9f576a6bd2f46e271b570/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": "^0.3.0-alpha.1",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": false,
+      "plugin": {
+        "name": "@huanlin/dsh-plugin-deepseek-voice-input",
+        "versions": [
+          {
+            "version": "0.1.1",
+            "publishTimestamp": 1797143116,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/HuanLinOTO/dsh-plugin-deepseek-voice-input",
+              "commit": "cba5f15fb50a5f8435d9f576a6bd2f46e271b570"
+            },
+            "engines": {
+              "dsh": "^0.3.0-alpha.1"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/HuanLinOTO/dsh-plugin-deepseek-voice-input",
+    "commit": "cba5f15fb50a5f8435d9f576a6bd2f46e271b570",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-16T07:28:10.356Z"
+}
