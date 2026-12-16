@@ -821,6 +821,38 @@
     "ethanwang-fyi/dsh-opencode-go-model-updater": {
       "reason": "这是让 DSH Agent clone 后遵循 SKILL.md 执行的 OpenCode Go 模型列表更新流程；仓库无 dsh bundle 或插件 manifest。",
       "date": "2026-12-16"
+    },
+    "lh1314-china/dsh-shiori-bridge": {
+      "reason": "上游 README 已无安装章节或任何插件安装路径；仅有 package.json 与 npm registry 归属证据，按本轮复核规则不足以保留安装映射。",
+      "date": "2026-12-16"
+    },
+    "xiaopalu-max/dsh-local-font-studio": {
+      "reason": "upstream-no-install-path: README 当前没有任何插件安装路径",
+      "date": "2026-12-16"
+    },
+    "samuel-shao/dsh-config-autostart": {
+      "reason": "上游 README 与 README.en 没有任何插件安装路径；npm 包也未发布。",
+      "date": "2026-12-16"
+    },
+    "lh1314-china/dsh-powang": {
+      "reason": "上游 README 已移除全部插件安装路径；npm 包存在但没有上游安装文档支撑。",
+      "date": "2026-12-16"
+    },
+    "xiaobaga281/dsh-goal-iteration": {
+      "reason": "上游 README 没有任何插件安装路径，只有安装后的配置与测试说明。",
+      "date": "2026-12-16"
+    },
+    "jyxxxyxxx/dsh-workbuddy-bili-bridge": {
+      "reason": "该 fork 的 README 仍要求安装原上游 npm 包 dsh-connect-workbuddy，未提供 fork 自身的 npm、GitHub、Release 或本地安装路径。",
+      "date": "2026-12-16"
+    },
+    "laurence8023/dsh-ig5-badge-hider": {
+      "reason": "上游 README 与中文 README 均未提供获取或安装入口；不得仅凭同名 npm 包推断安装映射。",
+      "date": "2026-12-16"
+    },
+    "lh1314-china/dsh-shiori-mc": {
+      "reason": "上游 README（90 行）无任何安装说明：全文仅功能、安全、记忆流与限制章节，没有 dsh plugin/npm/github 任何安装路径。npm 包 dsh-shiori-mc 虽存在且 repository 指向本仓库，但上游未记录即不符合收录口径；若上游补回安装文档可重新评估。",
+      "date": "2026-12-16"
     }
   }
 }

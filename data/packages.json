@@ -3612,17 +3612,13 @@
       "verified_via": "README@main"
     },
     "duskriver/dsh-opencode-go": {
-      "packages": [
-        {
-          "profile": "web",
-          "install": "dsh-opencode-go",
-          "source": "npm:dsh-opencode-go",
-          "command": "dsh plugin --profile web add dsh-opencode-go"
-        }
-      ],
+      "packages": [],
       "status": "readme-verified",
-      "verified_date": "2026-10-20",
-      "verified_via": "README@main"
+      "verified_date": "2026-12-16",
+      "verified_via": "README@main",
+      "verified_by": "review",
+      "install_mode": "manual",
+      "manual_instructions": "从仓库根目录下载 dsh-opencode-go-0.7.1.tgz；如已安装旧版先在插件页移除（API Key 与配置会保留），再在 DSH 的 插件 → 添加插件 中填入该 .tgz 的本地完整绝对路径并启用，或执行 dsh plugin --profile web add ./dsh-opencode-go-0.7.1.tgz（headless 用户替换 profile 与路径）。安装后彻底重启客户端或 dsh web。"
     },
     "dviridescent/dafy-whale-theme": {
       "packages": [
@@ -3684,14 +3680,15 @@
       "packages": [
         {
           "profile": "web",
-          "install": "@edge-sky/dsh-oauth-adapter",
           "source": "npm:@edge-sky/dsh-oauth-adapter",
-          "command": "dsh plugin --profile web add @edge-sky/dsh-oauth-adapter"
+          "command": "dsh plugin --profile web add @edge-sky/dsh-oauth-adapter",
+          "install": "@edge-sky/dsh-oauth-adapter"
         }
       ],
       "status": "readme-verified",
-      "verified_date": "2026-09-26",
-      "verified_via": "README@main"
+      "verified_date": "2026-12-16",
+      "verified_via": "README@HEAD + npm registry",
+      "verified_by": "review"
     },
     "edgetype/dsh-better-deepseek": {
       "packages": [
@@ -3999,20 +3996,16 @@
       "packages": [
         {
           "profile": "web",
-          "install": "dsh-pentester",
           "source": "npm:dsh-pentester",
-          "command": "dsh plugin --profile web add dsh-pentester"
-        },
-        {
-          "profile": "web",
-          "install": "https://github.com/fb0sh/dsh-pentester",
-          "source": "github:fb0sh/dsh-pentester",
-          "command": "dsh plugin --profile web add github:fb0sh/dsh-pentester"
+          "command": "dsh plugin --profile web add dsh-pentester",
+          "install": "dsh-pentester"
         }
       ],
       "status": "readme-verified",
-      "verified_date": "2026-09-26",
-      "verified_via": "README@main"
+      "verified_date": "2026-12-16",
+      "verified_via": "README@main",
+      "verified_by": "review",
+      "note": "README 仅记录 npm 安装（profile 占位 <name>，按规则取 web），github 目标不再记录，予以删除；registry repository 与本仓库一致。"
     },
     "featherhunter/dsh-chinese-skill-patch": {
       "packages": [
@@ -7933,20 +7926,15 @@
       "packages": [
         {
           "profile": "web",
-          "install": "https://github.com/Meredith2328/dsh-sticky-note",
           "source": "github:Meredith2328/dsh-sticky-note",
-          "command": "dsh plugin --profile web add github:Meredith2328/dsh-sticky-note"
-        },
-        {
-          "profile": "default",
-          "install": "dsh-sticky-note",
-          "source": "npm:dsh-sticky-note",
-          "command": "dsh plugin ... add dsh-sticky-note"
+          "command": "dsh plugin --profile web add github:Meredith2328/dsh-sticky-note",
+          "install": "https://github.com/Meredith2328/dsh-sticky-note"
         }
       ],
       "status": "readme-verified",
-      "verified_date": "2026-09-26",
-      "verified_via": "README@main"
+      "verified_date": "2026-12-16",
+      "verified_via": "README@main + npm registry",
+      "verified_by": "review"
     },
     "meto-ventus/dsh-deepseek-usage": {
       "packages": [
@@ -9647,20 +9635,22 @@
       "packages": [
         {
           "profile": "web",
-          "install": "https://github.com/PerryLink/dsh-github",
-          "source": "github:PerryLink/dsh-github",
-          "command": "dsh plugin --profile web add github:PerryLink/dsh-github"
+          "source": "github:PerryLink/dsh-github-bot",
+          "command": "dsh plugin --profile web add github:PerryLink/dsh-github-bot",
+          "install": "https://github.com/PerryLink/dsh-github-bot"
         },
         {
           "profile": "web",
-          "install": "@perrylink/dsh-github",
-          "source": "npm:@perrylink/dsh-github",
-          "command": "dsh plugin --profile web add @perrylink/dsh-github"
+          "source": "npm:dsh-github-bot",
+          "command": "dsh plugin --profile web add dsh-github-bot",
+          "install": "dsh-github-bot"
         }
       ],
       "status": "readme-verified",
-      "verified_date": "2026-10-20",
-      "verified_via": "README@main"
+      "verified_date": "2026-12-16",
+      "verified_via": "README@main + migrated repo + npm registry",
+      "verified_by": "review",
+      "note": "原仓库明确归档并迁移到同 owner 的 PerryLink/dsh-github-bot；旧 npm @perrylink/dsh-github 已弃用"
     },
     "perrylink/dsh-industry-research": {
       "packages": [
@@ -9877,14 +9867,16 @@
       "packages": [
         {
           "profile": "web",
-          "install": "https://github.com/PerryLink/dsh-skill-pack-security",
-          "source": "github:PerryLink/dsh-skill-pack-security",
-          "command": "dsh plugin --profile web add github:PerryLink/dsh-skill-pack-security"
+          "source": "npm:dsh-security-pack",
+          "command": "dsh plugin --profile web add dsh-security-pack",
+          "install": "dsh-security-pack"
         }
       ],
       "status": "readme-verified",
-      "verified_date": "2026-10-20",
-      "verified_via": "README@main"
+      "verified_date": "2026-12-16",
+      "verified_via": "README@main + npm registry",
+      "verified_by": "review",
+      "note": "原仓库已归档；该 npm 目标是同 owner 明确迁移后的替代包。"
     },
     "perrylink/dsh-talk": {
       "packages": [
@@ -23711,14 +23703,14 @@
       "packages": [
         {
           "profile": "desktop",
-          "install": "https://github.com/Xiaxin1235/WhaleMaid/releases/download/v1.6.8/dsh-whalemaid-full-1.6.8.tgz",
-          "source": "url:https://github.com/Xiaxin1235/WhaleMaid/releases/download/v1.6.8/dsh-whalemaid-full-1.6.8.tgz",
-          "command": "dsh plugin --profile desktop add 'https://github.com/Xiaxin1235/WhaleMaid/releases/download/v1.6.8/dsh-whalemaid-full-1.6.8.tgz'"
+          "source": "url:https://github.com/Xiaxin1235/WhaleMaid/releases/download/v1.7.0/dsh-whalemaid-full-1.7.0.tgz",
+          "command": "dsh plugin --profile desktop add 'https://github.com/Xiaxin1235/WhaleMaid/releases/download/v1.7.0/dsh-whalemaid-full-1.7.0.tgz'",
+          "install": "https://github.com/Xiaxin1235/WhaleMaid/releases/download/v1.7.0/dsh-whalemaid-full-1.7.0.tgz"
         }
       ],
       "status": "readme-verified",
-      "verified_date": "2026-11-21",
-      "verified_via": "review",
+      "verified_date": "2026-12-16",
+      "verified_via": "README@master + release asset HEAD",
       "verified_by": "review",
       "note": "WhaleMaid 完整版（自带 Coopanion，勿再单独装）。"
     },
@@ -25476,15 +25468,16 @@
     "k-w7/dsh-memory-layer": {
       "packages": [
         {
-          "profile": "web",
+          "profile": "desktop",
           "source": "npm:dsh-memory-layer",
           "install": "dsh-memory-layer",
-          "command": "dsh plugin --profile web add dsh-memory-layer"
+          "command": "dsh plugin --profile desktop add dsh-memory-layer"
         }
       ],
       "status": "readme-verified",
-      "verified_date": "2026-11-17",
-      "verified_via": "README + npm registry"
+      "verified_date": "2026-12-16",
+      "verified_via": "README@HEAD + npm registry repository match",
+      "verified_by": "review"
     },
     "laoqianwocao/dsh-sound-player": {
       "packages": [
@@ -26668,18 +26661,13 @@
       "verified_by": "review"
     },
     "byronleeeee/dsh-legal-dashboard": {
-      "packages": [
-        {
-          "profile": "web",
-          "source": "github:ByronLeeeee/dsh-legal-dashboard",
-          "command": "dsh plugin --profile web add \"github:ByronLeeeee/dsh-legal-dashboard\"",
-          "install": "https://github.com/ByronLeeeee/dsh-legal-dashboard"
-        }
-      ],
+      "packages": [],
       "status": "readme-verified",
-      "verified_date": "2026-11-18",
-      "verified_via": "review",
-      "verified_by": "review"
+      "verified_date": "2026-12-16",
+      "verified_via": "README@main",
+      "verified_by": "review",
+      "install_mode": "manual",
+      "manual_instructions": "按上游 README：仓库本身即 DSH bundle。git clone 本仓库后，在 DSH Desktop 的「插件」页把该目录作为本地插件/bundle 添加（或让 agent 用 plugin_manager install_bundle 指向该目录）；替换已安装 bundle 后需重启应用。"
     },
     "crazy222123/dsh-self-evolve": {
       "packages": [],
@@ -26737,44 +26725,46 @@
       "packages": [
         {
           "profile": "web",
-          "install": "https://github.com/Shaw529/dsh-token-saver/releases/download/v0.1.0/dsh-token-saver-0.1.0.tgz",
           "source": "url:https://github.com/Shaw529/dsh-token-saver/releases/download/v0.1.0/dsh-token-saver-0.1.0.tgz",
-          "command": "dsh plugin --profile web install https://github.com/Shaw529/dsh-token-saver/releases/download/v0.1.0/dsh-token-saver-0.1.0.tgz"
+          "command": "dsh plugin --profile web add https://github.com/Shaw529/dsh-token-saver/releases/download/v0.1.0/dsh-token-saver-0.1.0.tgz",
+          "install": "https://github.com/Shaw529/dsh-token-saver/releases/download/v0.1.0/dsh-token-saver-0.1.0.tgz"
         }
       ],
       "status": "readme-verified",
-      "verified_date": "2026-11-21",
-      "verified_via": "review",
+      "verified_date": "2026-12-16",
+      "verified_via": "README@master + npm registry + URL HEAD",
       "verified_by": "review",
-      "note": "README 安装表：GitHub Release tarball 行（动词为 install；npm 名待发布）；prose 内联可见。"
+      "note": "npm publish 在上游 README 中明确标记未完成；采用已发布 GitHub Release tarball"
     },
     "theflowyears/dsh-arknights-theme": {
       "packages": [
         {
-          "profile": "default",
-          "source": "url:https://github.com/Theflowyears/dsh-arknights-theme/releases/download/v1.1.8/dsh-arknights-theme-1.1.8.tgz",
-          "command": "dsh plugin add https://github.com/Theflowyears/dsh-arknights-theme/releases/download/v1.1.8/dsh-arknights-theme-1.1.8.tgz",
-          "install": "https://github.com/Theflowyears/dsh-arknights-theme/releases/download/v1.1.8/dsh-arknights-theme-1.1.8.tgz"
+          "profile": "web",
+          "source": "url:https://github.com/Theflowyears/dsh-arknights-theme/releases/download/v2.0.0/dsh-arknights-theme-2.0.0.tgz",
+          "command": "dsh plugin --profile web add https://github.com/Theflowyears/dsh-arknights-theme/releases/download/v2.0.0/dsh-arknights-theme-2.0.0.tgz",
+          "install": "https://github.com/Theflowyears/dsh-arknights-theme/releases/download/v2.0.0/dsh-arknights-theme-2.0.0.tgz"
         }
       ],
       "status": "readme-verified",
-      "verified_date": "2026-11-21",
-      "verified_via": "review",
-      "verified_by": "review"
+      "verified_date": "2026-12-16",
+      "verified_via": "README@main",
+      "verified_by": "review",
+      "note": "README 推荐预构建包从 v1.1.8 升至 v2.0.0；命令未带 profile，README 要求重启 dsh web，取 web。"
     },
     "yueyuexys/dsh-think-ultra": {
       "packages": [
         {
-          "profile": "web",
-          "source": "url:https://github.com/YUEYUEXYS/dsh-think-ultra/tarball/main",
-          "command": "dsh plugin --profile web add https://github.com/YUEYUEXYS/dsh-think-ultra/tarball/main",
-          "install": "https://github.com/YUEYUEXYS/dsh-think-ultra/tarball/main"
+          "profile": "desktop",
+          "source": "github:YUEYUEXYS/dsh-think-ultra",
+          "command": "dsh plugin --profile desktop add github:YUEYUEXYS/dsh-think-ultra",
+          "install": "https://github.com/YUEYUEXYS/dsh-think-ultra"
         }
       ],
       "status": "readme-verified",
-      "verified_date": "2026-11-21",
-      "verified_via": "review",
-      "verified_by": "review"
+      "verified_date": "2026-12-16",
+      "verified_via": "README@main",
+      "verified_by": "review",
+      "note": "README 记录 `github:YUEYUEXYS/dsh-think-ultra#v0.15.0`（desktop profile），按裸仓库策略剥离 tag 钉；原 tarball/main URL 目标不再记录。"
     },
     "zzhzz/dsh-ask-peer": {
       "packages": [],
@@ -27764,20 +27754,14 @@
       "packages": [
         {
           "profile": "web",
-          "source": "npm:dsh-token-panel",
-          "command": "dsh plugin --profile web add dsh-token-panel",
-          "install": "dsh-token-panel"
-        },
-        {
-          "profile": "web",
           "source": "github:juhe291/dsh-token-panel",
           "command": "dsh plugin --profile web add github:juhe291/dsh-token-panel",
           "install": "https://github.com/juhe291/dsh-token-panel"
         }
       ],
       "status": "readme-verified",
-      "verified_date": "2026-11-18",
-      "verified_via": "review",
+      "verified_date": "2026-12-16",
+      "verified_via": "README@master",
       "verified_by": "review"
     },
     "khorsheed/dsh-ankh-guard": {
@@ -39485,13 +39469,25 @@
         {
           "profile": "web",
           "source": "npm:dsh-llm-discovery",
-          "command": "dsh plugin --profile web add dsh-llm-discovery",
-          "install": "dsh-llm-discovery"
+          "install": "dsh-llm-discovery",
+          "command": "dsh plugin --profile web add dsh-llm-discovery dsh-client-ui-settings-discovery dsh-llm-dynamic-provider"
+        },
+        {
+          "profile": "web",
+          "source": "npm:dsh-client-ui-settings-discovery",
+          "install": "dsh-client-ui-settings-discovery",
+          "command": "dsh plugin --profile web add dsh-llm-discovery dsh-client-ui-settings-discovery dsh-llm-dynamic-provider"
+        },
+        {
+          "profile": "web",
+          "source": "npm:dsh-llm-dynamic-provider",
+          "install": "dsh-llm-dynamic-provider",
+          "command": "dsh plugin --profile web add dsh-llm-discovery dsh-client-ui-settings-discovery dsh-llm-dynamic-provider"
         }
       ],
       "status": "readme-verified",
-      "verified_date": "2026-11-18",
-      "verified_via": "review",
+      "verified_date": "2026-12-16",
+      "verified_via": "README@HEAD + npm registry repository directories",
       "verified_by": "review"
     },
     "dpkg-s/ai-memory-template": {
@@ -43696,24 +43692,13 @@
       "verified_by": "ci-auto"
     },
     "woniuniuniu/dsh-media-desk": {
-      "packages": [
-        {
-          "profile": "desktop",
-          "source": "npm:dsh-media-desk",
-          "command": "dsh plugin --profile desktop add dsh-media-desk",
-          "install": "dsh-media-desk"
-        },
-        {
-          "profile": "web",
-          "source": "npm:dsh-media-desk",
-          "command": "dsh plugin --profile web add dsh-media-desk",
-          "install": "dsh-media-desk"
-        }
-      ],
+      "packages": [],
       "status": "readme-verified",
-      "verified_date": "2026-11-20",
+      "verified_date": "2026-12-16",
       "verified_via": "README@main",
-      "verified_by": "ci-auto"
+      "verified_by": "review",
+      "install_mode": "manual",
+      "manual_instructions": "按上游 README：在 DSH 插件页启用自定义插件索引，切到「发现」，添加索引 https://raw.githubusercontent.com/woniuniuniu/dsh-media-desk/main/index.json，选择「自媒体工作台」并确认版本 2.9.0 后安装；也可以下载 dsh-media-desk-2.9.0.tgz 后在下载目录执行对应 desktop 或 web 的 file: 本地安装命令。"
     },
     "lipu-jpg/openwrite": {
       "packages": [
@@ -44741,16 +44726,16 @@
       "packages": [
         {
           "profile": "web",
-          "source": "url:https://github.com/tiwe0/GeoChat/releases/download/dsh-plugin-v0.1.5/dsh-geochat-plugin-0.1.5.tgz",
-          "command": "dsh plugin --profile web add https://github.com/tiwe0/GeoChat/releases/download/dsh-plugin-v0.1.5/dsh-geochat-plugin-0.1.5.tgz",
-          "install": "https://github.com/tiwe0/GeoChat/releases/download/dsh-plugin-v0.1.5/dsh-geochat-plugin-0.1.5.tgz"
+          "source": "url:https://github.com/tiwe0/GeoChat/releases/download/dsh-plugin-v0.1.6/dsh-geochat-plugin-0.1.6.tgz",
+          "command": "dsh plugin --profile web add https://github.com/tiwe0/GeoChat/releases/download/dsh-plugin-v0.1.6/dsh-geochat-plugin-0.1.6.tgz",
+          "install": "https://github.com/tiwe0/GeoChat/releases/download/dsh-plugin-v0.1.6/dsh-geochat-plugin-0.1.6.tgz"
         }
       ],
       "status": "readme-verified",
-      "verified_date": "2026-11-21",
-      "verified_via": "review",
+      "verified_date": "2026-12-16",
+      "verified_via": "README@master + plugins/deepseek-harness/README.md + URL HEAD",
       "verified_by": "review",
-      "note": "插件安装文档在子页 plugins/deepseek-harness/README.md（v0.1.5 release-tgz 逐字在案）；reverify 只读根 README——已知局限，无需改映射。"
+      "note": "插件安装文档在固定子页 plugins/deepseek-harness/README.md"
     },
     "lingfengqaq/webnovel-writer": {
       "packages": [],
@@ -46940,14 +46925,15 @@
       "packages": [
         {
           "profile": "web",
-          "install": "https://github.com/XJungit/omdp#path:dsh-connector",
-          "source": "github:XJungit/omdp#path:dsh-connector",
-          "command": "dsh plugin --profile web add github:XJungit/omdp#path:dsh-connector"
+          "source": "github:XJungit/omdp#path:dsh-archived-sessions",
+          "command": "dsh plugin --profile web add github:XJungit/omdp#path:dsh-archived-sessions",
+          "install": "https://github.com/XJungit/omdp#path:dsh-archived-sessions"
         }
       ],
       "status": "readme-verified",
-      "verified_date": "2026-11-21",
-      "verified_via": "README@master"
+      "verified_date": "2026-12-16",
+      "verified_via": "README@HEAD + GitHub path + npm registry",
+      "verified_by": "review"
     },
     "sundusk/dsh-waterball-pet": {
       "packages": [
@@ -61268,17 +61254,13 @@
       "verified_via": "README@main"
     },
     "liqiming-whu/dsh-environment-context": {
-      "packages": [
-        {
-          "profile": "web",
-          "install": "https://github.com/liqiming-whu/dsh-environment-context",
-          "source": "github:liqiming-whu/dsh-environment-context",
-          "command": "dsh plugin --profile web add --allow-build=dsh-environment-context github:liqiming-whu/dsh-environment-context --trust-lockfile"
-        }
-      ],
+      "packages": [],
       "status": "readme-verified",
-      "verified_date": "2026-11-21",
-      "verified_via": "README@main"
+      "verified_date": "2026-12-16",
+      "verified_via": "README@HEAD release-file install + npm registry 404",
+      "verified_by": "review",
+      "manual_instructions": "打开 liqiming-whu/dsh-environment-context 的 Releases，选择与当前 DSH 宿主兼容的 dsh-environment-context-0.8.1.tgz 并下载。在下载目录执行 dsh plugin --profile desktop add ./dsh-environment-context-0.8.1.tgz；安装后按 README 重启 Desktop。",
+      "install_mode": "manual"
     },
     "hann428/dsh-hann-usage-dashboard": {
       "packages": [
@@ -96792,14 +96774,16 @@
       "packages": [
         {
           "profile": "web",
-          "install": "https://github.com/simplifyOurLife/dsh-spring-boot-launcher",
-          "source": "github:simplifyOurLife/dsh-spring-boot-launcher",
-          "command": "dsh plugin --profile web add github:simplifyOurLife/dsh-spring-boot-launcher"
+          "source": "npm:dsh-spring-boot-launcher",
+          "command": "dsh plugin --profile web add dsh-spring-boot-launcher",
+          "install": "dsh-spring-boot-launcher"
         }
       ],
       "status": "readme-verified",
-      "verified_date": "2026-11-21",
-      "verified_via": "README@main"
+      "verified_date": "2026-12-16",
+      "verified_via": "README@main",
+      "verified_by": "review",
+      "note": "README 推荐 npm 安装（桌面版按 npm 包名在市场安装，Web 用 CLI），registry repository 指向本仓库；github 仅作备用来源提及。"
     },
     "ztyss/dsh-draft-fold": {
       "packages": [
@@ -113168,15 +113152,17 @@
     "gu143312/dsh-training-lens": {
       "packages": [
         {
-          "profile": "desktop",
-          "install": "https://github.com/GU143312/dsh-training-lens",
-          "source": "github:GU143312/dsh-training-lens",
-          "command": "dsh plugin --profile desktop add github:GU143312/dsh-training-lens"
+          "profile": "web",
+          "source": "npm:dsh-training-lens",
+          "command": "dsh plugin --profile web add dsh-training-lens",
+          "install": "dsh-training-lens"
         }
       ],
       "status": "readme-verified",
-      "verified_date": "2026-11-21",
-      "verified_via": "README@main"
+      "verified_date": "2026-12-16",
+      "verified_via": "README@main + npm registry",
+      "verified_by": "review",
+      "note": "README 对 Desktop 要求通过桌面端 Plugins 界面按包名添加；这里仅记录明确给出的 web CLI 命令，npm 版本钉按仓库策略去除。"
     },
     "xbbkok/dsh-taisho-ink": {
       "packages": [
@@ -114821,14 +114807,16 @@
       "packages": [
         {
           "profile": "desktop",
-          "install": "https://github.com/habaneraa/dsh-desktop-host-switcher",
-          "source": "github:habaneraa/dsh-desktop-host-switcher",
-          "command": "dsh plugin --profile desktop add github:habaneraa/dsh-desktop-host-switcher"
+          "source": "npm:@habaneraa/dsh-desktop-host-switcher",
+          "command": "dsh plugin --profile desktop add @habaneraa/dsh-desktop-host-switcher",
+          "install": "@habaneraa/dsh-desktop-host-switcher"
         }
       ],
       "status": "readme-verified",
-      "verified_date": "2026-11-21",
-      "verified_via": "README@main"
+      "verified_date": "2026-12-16",
+      "verified_via": "README@main",
+      "verified_by": "review",
+      "note": "README 用 PowerShell 变量写法 `& $cli plugin --profile desktop add '@habaneraa/dsh-desktop-host-switcher'`，提取器未能解析；npm registry repository 与本仓库一致。原 github 目标不再被 README 记录。"
     },
     "439436269-ctrl/dsh-makerworld": {
       "packages": [
@@ -116371,14 +116359,14 @@
       "packages": [
         {
           "profile": "web",
-          "source": "npm:dsh-plugin-private-soul",
-          "install": "dsh-plugin-private-soul",
-          "command": "npx --yes --package=@deepseek-ai/dsh@0.2.3-alpha.2 --package=pnpm@11.28.5 dsh plugin --profile web add dsh-plugin-private-soul"
+          "source": "github:ousiqwq/dsh-soul-desk",
+          "command": "dsh plugin --profile web add github:ousiqwq/dsh-soul-desk",
+          "install": "https://github.com/ousiqwq/dsh-soul-desk"
         }
       ],
       "status": "readme-verified",
-      "verified_date": "2026-12-02",
-      "verified_via": "README.md + npm package ownership",
+      "verified_date": "2026-12-16",
+      "verified_via": "README@HEAD",
       "verified_by": "review"
     },
     "wooxi/dsh-session-delete": {
@@ -121706,17 +121694,13 @@
       "verified_via": "README@master"
     },
     "wiiwings1988/dsh-agent-bridge": {
-      "packages": [
-        {
-          "profile": "desktop",
-          "install": "https://github.com/wiiwings1988/dsh-agent-bridge",
-          "source": "github:wiiwings1988/dsh-agent-bridge",
-          "command": "dsh plugin --profile desktop add github:wiiwings1988/dsh-agent-bridge"
-        }
-      ],
+      "packages": [],
       "status": "readme-verified",
-      "verified_date": "2026-11-21",
-      "verified_via": "README@main"
+      "verified_date": "2026-12-16",
+      "verified_via": "README@main",
+      "verified_by": "review",
+      "install_mode": "manual",
+      "manual_instructions": "按上游 README：git clone 本仓库，安装依赖并用 tsdown 编译出 lib/index.js 与 lib/client.js，然后执行 `dsh plugin --profile <profile> add link:<仓库目录>`；同一 profile 只启用一个完整桥，启用后在 dsh.profile.bundles 确认 dsh-agent-bridge 并完全重启 DSH。"
     },
     "chenbocheng2568-dot/dsh-threebody-boot": {
       "packages": [
@@ -124586,17 +124570,13 @@
       "verified_via": "README@main"
     },
     "myqy91615-web/dsh-conversation-folders": {
-      "packages": [
-        {
-          "profile": "desktop",
-          "install": "https://github.com/myqy91615-web/dsh-conversation-folders",
-          "source": "github:myqy91615-web/dsh-conversation-folders",
-          "command": "dsh plugin --profile desktop add github:myqy91615-web/dsh-conversation-folders"
-        }
-      ],
+      "packages": [],
       "status": "readme-verified",
-      "verified_date": "2026-11-21",
-      "verified_via": "README@main"
+      "verified_date": "2026-12-16",
+      "verified_via": "README@main + package.json",
+      "verified_by": "review",
+      "install_mode": "manual",
+      "manual_instructions": "克隆或下载仓库源码；在 DSH 中通过 plugin_manager 的 install_bundle 安装仓库根目录（该目录包含 package.json、cordis.patch.yml 和 lib/）。升级安装后，宿主侧 lib/ 改动需要重启 DSH，client.js 改动刷新页面即可。"
     },
     "ningzhenpeng/dsh-plugin-preflight": {
       "packages": [
@@ -132342,15 +132322,21 @@
     "jx70/dsh-cloudmusic-player": {
       "packages": [
         {
+          "profile": "web",
+          "source": "github:jx70/dsh-cloudmusic-player",
+          "command": "dsh plugin --profile web add github:jx70/dsh-cloudmusic-player",
+          "install": "https://github.com/jx70/dsh-cloudmusic-player"
+        },
+        {
           "profile": "desktop",
-          "source": "npm:dsh-cloudmusic-player",
-          "install": "dsh-cloudmusic-player",
-          "command": "dsh plugin --profile desktop add dsh-cloudmusic-player"
+          "source": "github:jx70/dsh-cloudmusic-player",
+          "command": "dsh plugin --profile desktop add github:jx70/dsh-cloudmusic-player",
+          "install": "https://github.com/jx70/dsh-cloudmusic-player"
         }
       ],
       "status": "readme-verified",
-      "verified_date": "2026-12-02",
-      "verified_via": "README.md + npm package ownership",
+      "verified_date": "2026-12-16",
+      "verified_via": "README@HEAD",
       "verified_by": "review"
     },
     "metapeka/dsh-modern-web-guidance": {
@@ -134166,18 +134152,13 @@
       "verified_via": "README@master"
     },
     "perrylink/dsh-locator": {
-      "packages": [
-        {
-          "profile": "web",
-          "source": "npm:dsh-locator",
-          "install": "dsh-locator",
-          "command": "dsh plugin --profile web add dsh-locator"
-        }
-      ],
+      "packages": [],
       "status": "readme-verified",
-      "verified_date": "2026-12-02",
-      "verified_via": "README.md + npm package ownership",
-      "verified_by": "review"
+      "verified_date": "2026-12-16",
+      "verified_via": "README@main + docs/install.md",
+      "verified_by": "review",
+      "install_mode": "manual",
+      "manual_instructions": "按上游安装文档：先执行 curl -L -o dsh-locator-0.24.5.tgz https://github.com/PerryLink/dsh-locator/releases/download/v0.24.5/dsh-locator-0.24.5.tgz，再执行 dsh plugin --profile web add ./dsh-locator-0.24.5.tgz；离线安装时同时下载 sha256sums.txt 并核对哈希。"
     },
     "dubai1210/dsh-session-delete": {
       "packages": [
@@ -134543,17 +134524,13 @@
       "verified_via": "README@main"
     },
     "paanggaasam/dsh-persona-memory": {
-      "packages": [
-        {
-          "profile": "default",
-          "install": "https://github.com/PaangGaaSam/dsh-persona-memory",
-          "source": "github:PaangGaaSam/dsh-persona-memory",
-          "command": "dsh plugin add github:PaangGaaSam/dsh-persona-memory"
-        }
-      ],
+      "packages": [],
       "status": "readme-verified",
-      "verified_date": "2026-11-21",
-      "verified_via": "README@main"
+      "verified_date": "2026-12-16",
+      "verified_via": "README@HEAD",
+      "verified_by": "review",
+      "install_mode": "manual",
+      "manual_instructions": "按上游 README：获取仓库源码后，在 DeepSeek Harness 的 Plugins → Add plugin 中指向该源码目录安装；`@deepseek-ai/dsh-tools` 是宿主提供的 peer dependency，不需要单独安装。"
     },
     "hocete/dsh-skill-card": {
       "packages": [
@@ -134806,14 +134783,15 @@
       "packages": [
         {
           "profile": "web",
-          "install": "https://github.com/pfmiles/dsh-gsd",
-          "source": "github:pfmiles/dsh-gsd",
-          "command": "dsh plugin --profile web add github:pfmiles/dsh-gsd"
+          "source": "npm:dsh-gsd",
+          "command": "dsh plugin --profile web add dsh-gsd",
+          "install": "dsh-gsd"
         }
       ],
       "status": "readme-verified",
-      "verified_date": "2026-11-21",
-      "verified_via": "README@main"
+      "verified_date": "2026-12-16",
+      "verified_via": "README@main + npm registry",
+      "verified_by": "review"
     },
     "trammels51/dsh-pause-button": {
       "packages": [
@@ -136892,14 +136870,15 @@
       "packages": [
         {
           "profile": "web",
-          "install": "https://github.com/xiaobaga281/dsh-effort-mosaic",
-          "source": "github:xiaobaga281/dsh-effort-mosaic",
-          "command": "dsh plugin --profile web add \"github:xiaobaga281/dsh-effort-mosaic\""
+          "source": "npm:dsh-effort-mosaic",
+          "command": "dsh plugin --profile web add dsh-effort-mosaic",
+          "install": "dsh-effort-mosaic"
         }
       ],
       "status": "readme-verified",
-      "verified_date": "2026-11-21",
-      "verified_via": "README@main"
+      "verified_date": "2026-12-16",
+      "verified_via": "README@main + npm registry",
+      "verified_by": "review"
     },
     "donglin027/dsh-session-cleanup": {
       "packages": [
@@ -141137,14 +141116,22 @@
       "packages": [
         {
           "profile": "desktop",
-          "install": "https://github.com/yugyq/dsh-composer-quill",
-          "source": "github:yugyq/dsh-composer-quill",
-          "command": "dsh plugin --profile desktop add github:yugyq/dsh-composer-quill"
+          "source": "npm:dsh-composer-quill",
+          "command": "dsh plugin --profile desktop add dsh-composer-quill",
+          "install": "dsh-composer-quill"
+        },
+        {
+          "profile": "web",
+          "source": "npm:dsh-composer-quill",
+          "command": "dsh plugin --profile web add dsh-composer-quill",
+          "install": "dsh-composer-quill"
         }
       ],
       "status": "readme-verified",
-      "verified_date": "2026-11-21",
-      "verified_via": "README@main"
+      "verified_date": "2026-12-16",
+      "verified_via": "README@main",
+      "verified_by": "review",
+      "note": "README 同时记录 desktop 与 web 两个 profile 的 npm 安装；registry repository 指向本仓库。github 目标不再被记录。"
     },
     "songrui111/paper-review-revision": {
       "packages": [
@@ -141889,20 +141876,6 @@
       "status": "readme-verified",
       "verified_date": "2026-11-21",
       "verified_via": "README@main"
-    },
-    "lh1314-china/dsh-shiori-bridge": {
-      "packages": [
-        {
-          "profile": "desktop",
-          "source": "npm:dsh-shiori-bridge",
-          "install": "dsh-shiori-bridge",
-          "command": "dsh plugin --profile desktop add dsh-shiori-bridge"
-        }
-      ],
-      "status": "readme-verified",
-      "verified_date": "2026-12-02",
-      "verified_via": "README.md + npm package ownership",
-      "verified_by": "review"
     },
     "kakukevin28/dsh-question-pin": {
       "packages": [
@@ -143338,15 +143311,15 @@
     "maque2333/dsh-ui-topbar-compact": {
       "packages": [
         {
-          "profile": "web",
-          "install": "dsh-ui-topbar-compact",
-          "source": "npm:dsh-ui-topbar-compact",
-          "command": "dsh plugin --profile web add dsh-ui-topbar-compact"
+          "profile": "desktop",
+          "source": "github:maque2333/dsh-ui-topbar-compact",
+          "command": "dsh plugin --profile desktop add github:maque2333/dsh-ui-topbar-compact",
+          "install": "https://github.com/maque2333/dsh-ui-topbar-compact"
         }
       ],
       "status": "readme-verified",
-      "verified_date": "2026-11-21",
-      "verified_via": "review",
+      "verified_date": "2026-12-16",
+      "verified_via": "README@HEAD",
       "verified_by": "review"
     },
     "yummyxl/dsh-eyecare": {
@@ -151808,18 +151781,13 @@
       "verified_by": "review"
     },
     "ddtcorex/maestro-reviewer": {
-      "packages": [
-        {
-          "profile": "web",
-          "install": "@ddtcorex/maestro-reviewer",
-          "source": "npm:@ddtcorex/maestro-reviewer",
-          "command": "dsh plugin --profile web add @ddtcorex/maestro-reviewer"
-        }
-      ],
+      "packages": [],
       "status": "readme-verified",
-      "verified_date": "2026-11-21",
-      "verified_via": "review",
-      "verified_by": "review"
+      "verified_date": "2026-12-16",
+      "verified_via": "README@master + docs/ci-reviewer-setup.md",
+      "verified_by": "review",
+      "install_mode": "manual",
+      "manual_instructions": "按上游文档部署 GitLab CI 评审系统：准备 reviewer project、config project 和 source project；把 templates/reviewer-project.gitlab-ci.yml 放到 config project，把 templates/source-project.gitlab-ci.yml 的 bridge job 放入各 source project；reviewer project 使用已发布的 ddtcorex/maestro-reviewer Docker 镜像并配置 GitLab token、模型提供方和密钥。普通用户不需要单独把 npm 包装进交互式 DSH profile。"
     },
     "henryhwong/dsh-ui-turn-rail": {
       "packages": [
@@ -158588,14 +158556,14 @@
       "packages": [
         {
           "profile": "web",
-          "install": "@techs/dsh-decision",
           "source": "npm:@techs/dsh-decision",
-          "command": "dsh plugin --profile web add @techs/dsh-decision @techs/dsh-decision-jev"
+          "command": "dsh plugin --profile web add @techs/dsh-decision",
+          "install": "@techs/dsh-decision"
         }
       ],
       "status": "readme-verified",
-      "verified_date": "2026-11-21",
-      "verified_via": "review",
+      "verified_date": "2026-12-16",
+      "verified_via": "README@main + npm registry",
       "verified_by": "review"
     },
     "snylonue/dsh-direnv": {
@@ -164641,20 +164609,6 @@
       "verified_via": "review",
       "verified_by": "review"
     },
-    "nonefire/drender": {
-      "packages": [
-        {
-          "profile": "web",
-          "install": "@tita-agent/dsh-drender-plugin",
-          "source": "npm:@tita-agent/dsh-drender-plugin",
-          "command": "dsh plugin --profile web add @tita-agent/dsh-drender-plugin"
-        }
-      ],
-      "status": "readme-verified",
-      "verified_date": "2026-11-21",
-      "verified_via": "review",
-      "verified_by": "review"
-    },
     "daimingxing/dsh-codegraph-project": {
       "packages": [
         {
@@ -167093,18 +167047,13 @@
       "verified_by": "review"
     },
     "limooning/dsh-api-hub": {
-      "packages": [
-        {
-          "profile": "desktop",
-          "install": "dsh-api-hub",
-          "source": "npm:dsh-api-hub",
-          "command": "dsh plugin --profile desktop add dsh-api-hub"
-        }
-      ],
+      "packages": [],
       "status": "readme-verified",
-      "verified_date": "2026-11-21",
-      "verified_via": "review",
-      "verified_by": "review"
+      "verified_date": "2026-12-16",
+      "verified_via": "README@main + GitHub Releases API",
+      "verified_by": "review",
+      "install_mode": "manual",
+      "manual_instructions": "从 https://github.com/Limooning/DSH-API-Hub/releases/tag/v0.11.10 下载 dsh-api-hub-0.11.10.tgz；CLI 用户执行 dsh plugin --profile desktop add <插件包完整路径>。Windows 用户也可下载同 Release 的 API-Hub-0.11.10-Setup.exe，双击后选择已安装的 DeepSeek Harness.exe 并按安装器提示完成。"
     },
     "yokoswy/dsh-calibration-tier": {
       "packages": [
@@ -168079,18 +168028,13 @@
       "verified_by": "review"
     },
     "hulibuld/dsh-lifecard": {
-      "packages": [
-        {
-          "profile": "desktop",
-          "install": "dsh-lifecard",
-          "source": "npm:dsh-lifecard",
-          "command": "dsh plugin --profile desktop add dsh-lifecard"
-        }
-      ],
+      "packages": [],
       "status": "readme-verified",
-      "verified_date": "2026-11-21",
-      "verified_via": "review",
-      "verified_by": "review"
+      "verified_date": "2026-12-16",
+      "verified_via": "README@HEAD local-directory install + npm registry ownership check",
+      "verified_by": "review",
+      "manual_instructions": "克隆或下载 hulibuld/dsh-lifecard。确认仓库内 plugin/ 目录存在后，在 DSH CLI 执行 dsh plugin --profile desktop add /path/to/LifeCard/plugin，把 /path/to/LifeCard 替换为实际本地仓库路径；随后按 README 重启 Desktop 并检查 LifeCard 设置。",
+      "install_mode": "manual"
     },
     "superchipper/dsh-dungeon-master": {
       "packages": [
@@ -169886,21 +169830,16 @@
       "packages": [
         {
           "profile": "web",
-          "install": "@megapandas/dsh-stock-research",
           "source": "npm:@megapandas/dsh-stock-research",
-          "command": "dsh plugin --profile web add @megapandas/dsh-stock-research@next"
-        },
-        {
-          "profile": "web",
-          "source": "npm:@megapandas/dsh-stock-research@next",
-          "install": "@megapandas/dsh-stock-research@next",
-          "command": "dsh plugin --profile web add @megapandas/dsh-stock-research@next"
+          "command": "dsh plugin --profile web add @megapandas/dsh-stock-research",
+          "install": "@megapandas/dsh-stock-research"
         }
       ],
       "status": "readme-verified",
-      "verified_date": "2026-11-21",
-      "verified_via": "review",
-      "verified_by": "review"
+      "verified_date": "2026-12-16",
+      "verified_via": "README@main + npm registry",
+      "verified_by": "review",
+      "note": "删除从未发布的 @next 重复目标；README 的 @latest 按策略归一为无版本钉"
     },
     "chenxu233/dsh-workspace-mesh": {
       "packages": [
@@ -171385,14 +171324,14 @@
       "packages": [
         {
           "profile": "web",
-          "install": "dsh-plugin-file-bridge",
-          "source": "npm:dsh-plugin-file-bridge",
-          "command": "dsh plugin --profile web add dsh-plugin-file-bridge"
+          "source": "github:ousiqwq/dsh-file-bridge",
+          "install": "https://github.com/ousiqwq/dsh-file-bridge",
+          "command": "dsh plugin --profile web add github:ousiqwq/dsh-file-bridge"
         }
       ],
       "status": "readme-verified",
-      "verified_date": "2026-11-21",
-      "verified_via": "review",
+      "verified_date": "2026-12-16",
+      "verified_via": "README@HEAD exact github target",
       "verified_by": "review"
     },
     "synswarm/dsh-recorder-card": {
@@ -182334,14 +182273,14 @@
       "packages": [
         {
           "profile": "web",
-          "install": "https://github.com/whh110112/human-writing-skills/releases/download/dsh-v0.3.1/dsh-advanced-human-writing.tgz",
-          "source": "url:https://github.com/whh110112/human-writing-skills/releases/download/dsh-v0.3.1/dsh-advanced-human-writing.tgz",
-          "command": "dsh plugin --profile web add https://github.com/whh110112/human-writing-skills/releases/download/dsh-v0.3.1/dsh-advanced-human-writing.tgz"
+          "source": "url:https://github.com/whh110112/human-writing-skills/releases/download/dsh-v0.4.0/dsh-advanced-human-writing.tgz",
+          "command": "dsh plugin --profile web add https://github.com/whh110112/human-writing-skills/releases/download/dsh-v0.4.0/dsh-advanced-human-writing.tgz",
+          "install": "https://github.com/whh110112/human-writing-skills/releases/download/dsh-v0.4.0/dsh-advanced-human-writing.tgz"
         }
       ],
       "status": "readme-verified",
-      "verified_date": "2026-11-21",
-      "verified_via": "review",
+      "verified_date": "2026-12-16",
+      "verified_via": "README@HEAD + release asset HEAD",
       "verified_by": "review"
     },
     "tannnnhauser/pivot-web-search": {
@@ -194977,14 +194916,14 @@
       "packages": [
         {
           "profile": "web",
-          "install": "https://github.com/bailong-Hakuryu/dsh-security-assurance/releases/download/v0.1.0-rc.17/dsh-security-assurance-0.1.0-rc.17.tgz",
-          "source": "url:https://github.com/bailong-Hakuryu/dsh-security-assurance/releases/download/v0.1.0-rc.17/dsh-security-assurance-0.1.0-rc.17.tgz",
-          "command": "dsh plugin --profile web add https://github.com/bailong-Hakuryu/dsh-security-assurance/releases/download/v0.1.0-rc.17/dsh-security-assurance-0.1.0-rc.17.tgz"
+          "source": "url:https://github.com/bailong-Hakuryu/dsh-security-assurance/releases/download/v0.1.0-rc.18/dsh-security-assurance-0.1.0-rc.18.tgz",
+          "install": "https://github.com/bailong-Hakuryu/dsh-security-assurance/releases/download/v0.1.0-rc.18/dsh-security-assurance-0.1.0-rc.18.tgz",
+          "command": "dsh plugin --profile web add https://github.com/bailong-Hakuryu/dsh-security-assurance/releases/download/v0.1.0-rc.18/dsh-security-assurance-0.1.0-rc.18.tgz"
         }
       ],
       "status": "readme-verified",
-      "verified_date": "2026-11-21",
-      "verified_via": "review",
+      "verified_date": "2026-12-16",
+      "verified_via": "README@HEAD + release asset HTTP 200",
       "verified_by": "review"
     },
     "xdongho/dsh-wechat-mobile-skin": {
@@ -196233,20 +196172,6 @@
           "install": "https://github.com/lodfather/dsh-workspace-alias",
           "source": "url:https://github.com/lodfather/dsh-workspace-alias",
           "command": "dsh plugin --profile web add https://github.com/lodfather/dsh-workspace-alias"
-        }
-      ],
-      "status": "readme-verified",
-      "verified_date": "2026-11-21",
-      "verified_via": "review",
-      "verified_by": "review"
-    },
-    "catcatchcatast/dsh-remote-hosts": {
-      "packages": [
-        {
-          "profile": "web",
-          "install": "https://github.com/catcatchcatast/dsh-remote-hosts/releases/download/v0.1.5-rc.2-preview.1/dsh-remote-hosts-0.1.5-rc.2.tgz",
-          "source": "url:https://github.com/catcatchcatast/dsh-remote-hosts/releases/download/v0.1.5-rc.2-preview.1/dsh-remote-hosts-0.1.5-rc.2.tgz",
-          "command": "dsh plugin --profile web add \"https://github.com/catcatchcatast/dsh-remote-hosts/releases/download/v0.1.5-rc.2-preview.1/dsh-remote-hosts-0.1.5-rc.2.tgz\""
         }
       ],
       "status": "readme-verified",
@@ -198668,18 +198593,13 @@
       "manual_instructions": "README 文档化 npm 名 @pandarayc/dsh-skill-tier，registry 404（corpus sweep 2026-11-21 核验）；发布后可恢复 npm 映射。"
     },
     "missher12/missher-dsh-reasoning-effort": {
-      "packages": [
-        {
-          "profile": "web",
-          "install": "https://github.com/Missher12/Missher-DSH-Reasoning-Effort/releases/download/v1.0.12/missher-dsh-reasoning-effort-1.0.12.tgz",
-          "source": "url:https://github.com/Missher12/Missher-DSH-Reasoning-Effort/releases/download/v1.0.12/missher-dsh-reasoning-effort-1.0.12.tgz",
-          "command": "dsh plugin --profile web add https://github.com/Missher12/Missher-DSH-Reasoning-Effort/releases/download/v1.0.12/missher-dsh-reasoning-effort-1.0.12.tgz"
-        }
-      ],
+      "packages": [],
       "status": "readme-verified",
-      "verified_date": "2026-11-21",
-      "verified_via": "review",
-      "verified_by": "review"
+      "verified_date": "2026-12-16",
+      "verified_via": ".github/README.md@main + URL HEAD",
+      "verified_by": "review",
+      "install_mode": "manual",
+      "manual_instructions": "从 https://github.com/Missher12/Missher-DSH-Reasoning-Effort/releases/download/v1.0.16/missher-dsh-reasoning-effort-1.0.16.tgz 下载插件包；在 DSH“插件 → 添加插件”中选择下载的 .tgz 文件，安装并启用；按宿主提示重新加载或正常重启。"
     },
     "merkurevsergei/dsh-notion-oauth-ui": {
       "packages": [],
@@ -199180,18 +199100,13 @@
       "verified_by": "review"
     },
     "zhuoxiaoshuai/dsh-database": {
-      "packages": [
-        {
-          "profile": "web",
-          "install": "https://github.com/zhuoxiaoshuai/dsh-database/releases/download/v0.1.0-alpha.12.15/dsh-database.tgz",
-          "source": "url:https://github.com/zhuoxiaoshuai/dsh-database/releases/download/v0.1.0-alpha.12.15/dsh-database.tgz",
-          "command": "dsh plugin --profile web add https://github.com/zhuoxiaoshuai/dsh-database/releases/download/v0.1.0-alpha.12.15/dsh-database.tgz"
-        }
-      ],
+      "packages": [],
       "status": "readme-verified",
-      "verified_date": "2026-11-21",
-      "verified_via": "review",
-      "verified_by": "review"
+      "verified_date": "2026-12-16",
+      "verified_via": "README@HEAD + GitHub release API/HTTP 404 evidence",
+      "verified_by": "review",
+      "manual_instructions": "克隆 zhuoxiaoshuai/dsh-database，在仓库根目录使用 Node.js 24 或更高版本执行 npm ci，再执行 npm pack。按 npm pack 输出的文件名运行 dsh plugin --profile web add ./dsh-db-suite-<version>.tgz；安装后重启 dsh web。README 中的 latest/download/dsh-db-suite.tgz 当前返回 404，不要直接使用。",
+      "install_mode": "manual"
     },
     "bauerelizabeth07139/mdsm": {
       "packages": [
@@ -199290,18 +199205,13 @@
       "manual_instructions": "README 安装命令含 shell 语法、非逐字可粘贴形式；转人工安装说明。"
     },
     "lyjsyyds/dsh-quick-reload": {
-      "packages": [
-        {
-          "profile": "desktop",
-          "install": "https://github.com/lyjsyyds/dsh-quick-reload/releases/download/v0.1.1/dsh-quick-reload-lyjs-0.1.1.tgz",
-          "source": "url:https://github.com/lyjsyyds/dsh-quick-reload/releases/download/v0.1.1/dsh-quick-reload-lyjs-0.1.1.tgz",
-          "command": "dsh plugin --profile desktop add https://github.com/lyjsyyds/dsh-quick-reload/releases/download/v0.1.1/dsh-quick-reload-lyjs-0.1.1.tgz"
-        }
-      ],
+      "packages": [],
       "status": "readme-verified",
-      "verified_date": "2026-11-21",
-      "verified_via": "review",
-      "verified_by": "review"
+      "verified_date": "2026-12-16",
+      "verified_via": "README@HEAD + GitHub release API/HTTP 404 evidence",
+      "verified_by": "review",
+      "manual_instructions": "克隆或下载 lyjsyyds/dsh-quick-reload。按 README 在 Desktop 使用本地 checkout：dsh plugin --profile desktop add link:<absolute path>，将 <absolute path> 替换为仓库根目录的实际绝对路径。README 中 v0.2.0 release 链接当前 404，不要按该链接安装。",
+      "install_mode": "manual"
     },
     "lucky01222/dsh-workbench-theme": {
       "packages": [
@@ -200882,18 +200792,13 @@
       "manual_instructions": "README 安装命令含 shell 语法、非逐字可粘贴形式；转人工安装说明。"
     },
     "amadeus2027/dsh-sketch-reference": {
-      "packages": [
-        {
-          "profile": "web",
-          "install": "https://github.com/Amadeus2027/dsh-sketch-reference/releases/download/v0.7.0/dsh-sketch-reference-0.7.0.tgz",
-          "source": "url:https://github.com/Amadeus2027/dsh-sketch-reference/releases/download/v0.7.0/dsh-sketch-reference-0.7.0.tgz",
-          "command": "dsh plugin --profile web add https://github.com/Amadeus2027/dsh-sketch-reference/releases/download/v0.7.0/dsh-sketch-reference-0.7.0.tgz"
-        }
-      ],
+      "packages": [],
       "status": "readme-verified",
-      "verified_date": "2026-11-21",
-      "verified_via": "review",
-      "verified_by": "review"
+      "verified_date": "2026-12-16",
+      "verified_via": "README@main",
+      "verified_by": "review",
+      "install_mode": "manual",
+      "manual_instructions": "按上游 README：从 GitHub Releases（v0.7.1）下载 .tgz 与 SHA256SUMS.txt 并核验，退出 DSH 后在安装包所在目录执行 `dsh plugin --profile web add \"<绝对路径>/dsh-sketch-reference-0.7.1.tgz\"`；也可解压源码 ZIP 后以目录直接安装（需先 pnpm install --frozen-lockfile 并构建）。升级前保存草图并导出备份。"
     },
     "alfredhuang211/dsh-codex-session": {
       "packages": [
@@ -202784,15 +202689,16 @@
       "packages": [
         {
           "profile": "web",
-          "install": "https://github.com/mengge237/dsh-composer-ease",
-          "source": "url:https://github.com/mengge237/dsh-composer-ease",
-          "command": "dsh plugin --profile web add https://github.com/mengge237/dsh-composer-ease"
+          "source": "github:mengge237/dsh-composer-ease",
+          "command": "dsh plugin --profile web add github:mengge237/dsh-composer-ease",
+          "install": "https://github.com/mengge237/dsh-composer-ease"
         }
       ],
       "status": "readme-verified",
-      "verified_date": "2026-11-21",
-      "verified_via": "review",
-      "verified_by": "review"
+      "verified_date": "2026-12-16",
+      "verified_via": "README@master",
+      "verified_by": "review",
+      "note": "README 记录 `github:mengge237/dsh-composer-ease#main`，按裸仓库策略剥离分支钉 #main；同时把原来不规范的 url: 形态归一为 github:。"
     },
     "qualixar/dsh-superlocalmemory": {
       "packages": [],
@@ -203681,14 +203587,14 @@
       "packages": [
         {
           "profile": "web",
-          "install": "https://github.com/li-bruce/VibeLens/releases/download/v0.15.0/dsh-vibelens-0.15.0.tgz",
-          "source": "url:https://github.com/li-bruce/VibeLens/releases/download/v0.15.0/dsh-vibelens-0.15.0.tgz",
-          "command": "dsh plugin --profile web add https://github.com/li-bruce/VibeLens/releases/download/v0.15.0/dsh-vibelens-0.15.0.tgz"
+          "source": "url:https://github.com/li-bruce/VibeLens/releases/download/v0.16.0/dsh-vibelens-0.16.0.tgz",
+          "command": "dsh plugin --profile web add https://github.com/li-bruce/VibeLens/releases/download/v0.16.0/dsh-vibelens-0.16.0.tgz",
+          "install": "https://github.com/li-bruce/VibeLens/releases/download/v0.16.0/dsh-vibelens-0.16.0.tgz"
         }
       ],
       "status": "readme-verified",
-      "verified_date": "2026-11-21",
-      "verified_via": "review",
+      "verified_date": "2026-12-16",
+      "verified_via": "README@main + URL HEAD",
       "verified_by": "review"
     },
     "zimzaza4/dsh-recent-sessions": {
@@ -208438,18 +208344,13 @@
       "manual_instructions": "README 文档化的 github 目标 ymh0000123/dsh-theme-endfield 非本仓库（跨仓引用）。"
     },
     "yonking305/arc-vista": {
-      "packages": [
-        {
-          "profile": "web",
-          "install": "https://github.com/yonking305/arc-vista.git",
-          "source": "url:https://github.com/yonking305/arc-vista.git",
-          "command": "dsh plugin --profile web add https://github.com/yonking305/arc-vista.git"
-        }
-      ],
+      "packages": [],
       "status": "readme-verified",
-      "verified_date": "2026-11-21",
-      "verified_via": "review",
-      "verified_by": "review"
+      "verified_date": "2026-12-16",
+      "verified_via": "README@main + plugin/README.md",
+      "verified_by": "review",
+      "install_mode": "manual",
+      "manual_instructions": "克隆仓库后，可执行 dsh plugin --profile web add /absolute/path/to/arc-vista/plugin。桌面端稳定做法是先执行 cd plugin && npm pack --pack-destination ../.build，再在 DSH 的 Plugins / Add plugin 中选择生成的 .build/dsh-arcvista-1.0.4.tgz。首次进入插件生态圈时，子插件会按页面提示从平台静态目录下载并安装。"
     },
     "zsx-114514/dsh-pptx-anim": {
       "packages": [],
@@ -209161,15 +209062,16 @@
       "packages": [
         {
           "profile": "web",
-          "install": "https://github.com/tataCrayon/dsh-rampart/releases/download/v0.3.1/dsh-rampart.tgz",
-          "source": "url:https://github.com/tataCrayon/dsh-rampart/releases/download/v0.3.1/dsh-rampart.tgz",
-          "command": "dsh plugin --profile web add https://github.com/tataCrayon/dsh-rampart/releases/download/v0.3.1/dsh-rampart.tgz"
+          "source": "npm:dsh-rampart",
+          "command": "dsh plugin --profile web add dsh-rampart",
+          "install": "dsh-rampart"
         }
       ],
       "status": "readme-verified",
-      "verified_date": "2026-11-21",
-      "verified_via": "review",
-      "verified_by": "review"
+      "verified_date": "2026-12-16",
+      "verified_via": "README@master + npm registry",
+      "verified_by": "review",
+      "note": "README 将 npm 作为正式装法；Release tarball 是辅助核验渠道，未重复记录"
     },
     "hualqin/dsh-sidebar-annotate": {
       "packages": [],
@@ -209541,15 +209443,15 @@
     "striver8/dsh-context-effort": {
       "packages": [
         {
-          "profile": "default",
-          "install": "https://github.com/striver8/dsh-context-effort/releases/download/v0.1.1/dsh-context-effort-0.1.1.tgz",
-          "source": "url:https://github.com/striver8/dsh-context-effort/releases/download/v0.1.1/dsh-context-effort-0.1.1.tgz",
-          "command": "dsh plugin add https://github.com/striver8/dsh-context-effort/releases/download/v0.1.1/dsh-context-effort-0.1.1.tgz"
+          "profile": "web",
+          "source": "url:https://github.com/striver8/dsh-context-effort/releases/download/v0.1.2/dsh-context-effort-0.1.2.tgz",
+          "install": "https://github.com/striver8/dsh-context-effort/releases/download/v0.1.2/dsh-context-effort-0.1.2.tgz",
+          "command": "dsh plugin --profile web add https://github.com/striver8/dsh-context-effort/releases/download/v0.1.2/dsh-context-effort-0.1.2.tgz"
         }
       ],
       "status": "readme-verified",
-      "verified_date": "2026-11-21",
-      "verified_via": "review",
+      "verified_date": "2026-12-16",
+      "verified_via": "README@HEAD + npm registry 404 + release asset HTTP 200",
       "verified_by": "review"
     },
     "tianlingby/dsh-task-ping": {
@@ -211011,18 +210913,13 @@
       "manual_instructions": "README 安装命令含 shell 语法、非逐字可粘贴形式；转人工安装说明。"
     },
     "tao1020/dsh-global-pins": {
-      "packages": [
-        {
-          "profile": "default",
-          "install": "https://github.com/tao1020/dsh-global-pins/releases/download/v1.0.6/local-global-pins-1.0.6.tgz",
-          "source": "url:https://github.com/tao1020/dsh-global-pins/releases/download/v1.0.6/local-global-pins-1.0.6.tgz",
-          "command": "dsh plugin add https://github.com/tao1020/dsh-global-pins/releases/download/v1.0.6/local-global-pins-1.0.6.tgz"
-        }
-      ],
+      "packages": [],
       "status": "readme-verified",
-      "verified_date": "2026-11-21",
-      "verified_via": "review",
-      "verified_by": "review"
+      "verified_date": "2026-12-16",
+      "verified_via": "README@HEAD + release page",
+      "verified_by": "review",
+      "install_mode": "manual",
+      "manual_instructions": "按上游 README：打开 https://github.com/tao1020/dsh-global-pins/releases/latest，复制当前已发布版本的 .tgz 资产地址，在 DSH 中添加该地址安装；安装或升级后完全退出并重新启动 DSH。"
     },
     "oobitoooo/dsh-xiumi": {
       "packages": [
@@ -211640,18 +211537,13 @@
       "manual_instructions": "README 文档化 npm 名 dsh-guardrail，registry 404（corpus sweep 2026-11-21 核验）；发布后可恢复 npm 映射。"
     },
     "dsh-plugins-cn/dsh-remote-deck": {
-      "packages": [
-        {
-          "profile": "default",
-          "install": "git+https://github.com/dsh-plugins-cn/dsh-remote-deck.git",
-          "source": "url:git+https://github.com/dsh-plugins-cn/dsh-remote-deck.git",
-          "command": "dsh plugin add git+https://github.com/dsh-plugins-cn/dsh-remote-deck.git"
-        }
-      ],
+      "packages": [],
       "status": "readme-verified",
-      "verified_date": "2026-11-21",
-      "verified_via": "review",
-      "verified_by": "review"
+      "verified_date": "2026-12-16",
+      "verified_via": "README@main + npm registry",
+      "verified_by": "review",
+      "install_mode": "manual",
+      "manual_instructions": "优先在 DSH 侧栏 Plugins → Discover 中搜索 dsh-remote-deck 并安装，安装后重启 DSH 或按 Ctrl+R。若手动指定 Git 版本，先取得当前完整 40 位提交号，再执行 dsh plugin add \"git+https://github.com/dsh-plugins-cn/dsh-remote-deck.git#<完整提交号>\"；不要使用裸 npm 包名。"
     },
     "milestone-17/dsh-bao": {
       "packages": [],
@@ -211986,14 +211878,14 @@
       "packages": [
         {
           "profile": "web",
-          "install": "https://github.com/CorsenAI/deepseek-harness-connector/releases/download/v0.1.0/corsen-ai-dsh-browser-connector-0.1.0.tgz",
-          "source": "url:https://github.com/CorsenAI/deepseek-harness-connector/releases/download/v0.1.0/corsen-ai-dsh-browser-connector-0.1.0.tgz",
-          "command": "dsh plugin --profile web add https://github.com/CorsenAI/deepseek-harness-connector/releases/download/v0.1.0/corsen-ai-dsh-browser-connector-0.1.0.tgz"
+          "source": "url:https://github.com/CorsenAI/deepseek-harness-connector/releases/download/v0.1.1/corsen-ai-dsh-browser-connector-0.1.1.tgz",
+          "command": "dsh plugin --profile web add https://github.com/CorsenAI/deepseek-harness-connector/releases/download/v0.1.1/corsen-ai-dsh-browser-connector-0.1.1.tgz",
+          "install": "https://github.com/CorsenAI/deepseek-harness-connector/releases/download/v0.1.1/corsen-ai-dsh-browser-connector-0.1.1.tgz"
         }
       ],
       "status": "readme-verified",
-      "verified_date": "2026-11-21",
-      "verified_via": "review",
+      "verified_date": "2026-12-16",
+      "verified_via": "README@main + release asset probe",
       "verified_by": "review"
     },
     "sunsetrne/dsh-ops-linux": {
@@ -214723,14 +214615,14 @@
       "packages": [
         {
           "profile": "web",
-          "install": "https://github.com/zhounian6688-like/dsh-postman-desktop/releases/latest/download/dsh-postman-desktop-1.0.1.tgz",
-          "source": "url:https://github.com/zhounian6688-like/dsh-postman-desktop/releases/latest/download/dsh-postman-desktop-1.0.1.tgz",
-          "command": "dsh plugin --profile web add https://github.com/zhounian6688-like/dsh-postman-desktop/releases/latest/download/dsh-postman-desktop-1.0.1.tgz"
+          "source": "url:https://github.com/zhounian6688-like/dsh-postman-desktop/releases/latest/download/dsh-postman-desktop-1.1.0.tgz",
+          "command": "dsh plugin --profile web add https://github.com/zhounian6688-like/dsh-postman-desktop/releases/latest/download/dsh-postman-desktop-1.1.0.tgz",
+          "install": "https://github.com/zhounian6688-like/dsh-postman-desktop/releases/latest/download/dsh-postman-desktop-1.1.0.tgz"
         }
       ],
       "status": "readme-verified",
-      "verified_date": "2026-11-21",
-      "verified_via": "review",
+      "verified_date": "2026-12-16",
+      "verified_via": "README@main + release asset HEAD + npm registry",
       "verified_by": "review"
     },
     "masterltx/dsh-session-icon": {
@@ -215111,14 +215003,14 @@
       "packages": [
         {
           "profile": "web",
-          "install": "https://github.com/fxz729/dsh-paper-workbench/releases/download/v1.0.0/fxz729-dsh-paper-workbench-1.0.0.tgz",
-          "source": "url:https://github.com/fxz729/dsh-paper-workbench/releases/download/v1.0.0/fxz729-dsh-paper-workbench-1.0.0.tgz",
-          "command": "dsh plugin --profile web add https://github.com/fxz729/dsh-paper-workbench/releases/download/v1.0.0/fxz729-dsh-paper-workbench-1.0.0.tgz"
+          "source": "npm:@fxz729/dsh-paper-workbench",
+          "install": "@fxz729/dsh-paper-workbench",
+          "command": "dsh plugin --profile web add @fxz729/dsh-paper-workbench"
         }
       ],
       "status": "readme-verified",
-      "verified_date": "2026-11-21",
-      "verified_via": "review",
+      "verified_date": "2026-12-16",
+      "verified_via": "README@HEAD + npm registry repository match",
       "verified_by": "review"
     },
     "veillessrose/dsh-ai-fastvideo": {
@@ -215838,15 +215730,15 @@
     "595708049/dsh-warm-charcoal-theme": {
       "packages": [
         {
-          "profile": "default",
-          "install": "https://github.com/595708049/dsh-warm-charcoal-theme",
-          "source": "url:https://github.com/595708049/dsh-warm-charcoal-theme",
-          "command": "dsh plugin add https://github.com/595708049/dsh-warm-charcoal-theme"
+          "profile": "web",
+          "source": "github:595708049/dsh-warm-charcoal-theme",
+          "command": "dsh plugin --profile web add github:595708049/dsh-warm-charcoal-theme",
+          "install": "https://github.com/595708049/dsh-warm-charcoal-theme"
         }
       ],
       "status": "readme-verified",
-      "verified_date": "2026-11-21",
-      "verified_via": "review",
+      "verified_date": "2026-12-16",
+      "verified_via": "README@HEAD",
       "verified_by": "review"
     },
     "shudi729/dsh-vpn-assistant": {
@@ -215954,14 +215846,14 @@
       "packages": [
         {
           "profile": "desktop",
-          "install": "https://github.com/kun111-web/dsh-wuthering-waves-intro",
-          "source": "url:https://github.com/kun111-web/dsh-wuthering-waves-intro",
-          "command": "dsh plugin --profile desktop add 'https://github.com/kun111-web/dsh-wuthering-waves-intro'"
+          "source": "url:https://github.com/kun111-web/dsh-wuthering-waves-intro/releases/download/dsh-wuthering-waves-intro-v0.4.12/dsh-wuthering-waves-intro-0.4.12.tgz",
+          "command": "dsh plugin --profile desktop add 'https://github.com/kun111-web/dsh-wuthering-waves-intro/releases/download/dsh-wuthering-waves-intro-v0.4.12/dsh-wuthering-waves-intro-0.4.12.tgz'",
+          "install": "https://github.com/kun111-web/dsh-wuthering-waves-intro/releases/download/dsh-wuthering-waves-intro-v0.4.12/dsh-wuthering-waves-intro-0.4.12.tgz"
         }
       ],
       "status": "readme-verified",
-      "verified_date": "2026-11-21",
-      "verified_via": "review",
+      "verified_date": "2026-12-16",
+      "verified_via": "README@main + release asset HEAD",
       "verified_by": "review"
     },
     "leinian114514/dsh-memory": {
@@ -215977,15 +215869,16 @@
       "packages": [
         {
           "profile": "web",
-          "install": "https://github.com/triagmas/smart-dictation-dsh/releases/download/v1.0.2/smart-dictation-dsh-bundle-1.0.2.tgz",
-          "source": "url:https://github.com/triagmas/smart-dictation-dsh/releases/download/v1.0.2/smart-dictation-dsh-bundle-1.0.2.tgz",
-          "command": "dsh plugin --profile web add https://github.com/triagmas/smart-dictation-dsh/releases/download/v1.0.2/smart-dictation-dsh-bundle-1.0.2.tgz"
+          "source": "npm:@triagmas/dsh-smart-dictation",
+          "command": "dsh plugin --profile web add @triagmas/dsh-smart-dictation",
+          "install": "@triagmas/dsh-smart-dictation"
         }
       ],
       "status": "readme-verified",
-      "verified_date": "2026-11-21",
-      "verified_via": "review",
-      "verified_by": "review"
+      "verified_date": "2026-12-16",
+      "verified_via": "README@main + npm registry",
+      "verified_by": "review",
+      "note": "npm 是 README 首选路径；GitHub Release v1.0.3 tgz 只是 npm 不可用时的备用路径。"
     },
     "shudi729/dsh-enterprise-expert-workspace": {
       "packages": [],
@@ -216355,14 +216248,14 @@
       "packages": [
         {
           "profile": "web",
-          "install": "https://github.com/chanyuenpang/dsh-better-file-viewer/releases/download/v0.1.12/dsh-better-file-viewer-0.1.12.tgz",
-          "source": "url:https://github.com/chanyuenpang/dsh-better-file-viewer/releases/download/v0.1.12/dsh-better-file-viewer-0.1.12.tgz",
-          "command": "dsh plugin --profile web add https://github.com/chanyuenpang/dsh-better-file-viewer/releases/download/v0.1.12/dsh-better-file-viewer-0.1.12.tgz"
+          "source": "npm:dsh-better-file-viewer",
+          "command": "dsh plugin --profile web add dsh-better-file-viewer",
+          "install": "dsh-better-file-viewer"
         }
       ],
       "status": "readme-verified",
-      "verified_date": "2026-11-21",
-      "verified_via": "review",
+      "verified_date": "2026-12-16",
+      "verified_via": "README@HEAD + npm registry",
       "verified_by": "review"
     },
     "anon1009/dsh-ppt-studio": {
@@ -216442,16 +216335,17 @@
     "leoandjellyfish/dsh-super-agent-source-wechat": {
       "packages": [
         {
-          "profile": "desktop",
-          "install": "https://github.com/LeoAndJellyfish/dsh-super-agent-source-wechat/releases/download/v0.1.1/dsh-super-agent-source-wechat-0.1.1.tgz",
-          "source": "url:https://github.com/LeoAndJellyfish/dsh-super-agent-source-wechat/releases/download/v0.1.1/dsh-super-agent-source-wechat-0.1.1.tgz",
-          "command": "dsh plugin --profile desktop add \"https://github.com/LeoAndJellyfish/dsh-super-agent-source-wechat/releases/download/v0.1.1/dsh-super-agent-source-wechat-0.1.1.tgz\""
+          "profile": "web",
+          "source": "github:LeoAndJellyfish/dsh-super-agent-source-wechat",
+          "command": "dsh plugin --profile web add github:LeoAndJellyfish/dsh-super-agent-source-wechat",
+          "install": "https://github.com/LeoAndJellyfish/dsh-super-agent-source-wechat"
         }
       ],
       "status": "readme-verified",
-      "verified_date": "2026-11-21",
-      "verified_via": "review",
-      "verified_by": "review"
+      "verified_date": "2026-12-16",
+      "verified_via": "README@main + GitHub repository tree",
+      "verified_by": "review",
+      "note": "上游还要求先独立安装并启动 WeFlow HTTP API；该外部依赖不影响插件包本身的安装目标，但用户需另行完成。"
     },
     "zhangyuantong/dsh-session-scrub": {
       "packages": [],
@@ -216960,18 +216854,13 @@
       "verified_by": "review"
     },
     "zhishengplus/dsh-project-bookshelf": {
-      "packages": [
-        {
-          "profile": "web",
-          "install": "https://github.com/zhishengplus/dsh-project-bookshelf/releases/download/v1.1.5/dsh-project-bookshelf-1.1.5.tgz",
-          "source": "url:https://github.com/zhishengplus/dsh-project-bookshelf/releases/download/v1.1.5/dsh-project-bookshelf-1.1.5.tgz",
-          "command": "dsh plugin --profile web add https://github.com/zhishengplus/dsh-project-bookshelf/releases/download/v1.1.5/dsh-project-bookshelf-1.1.5.tgz"
-        }
-      ],
+      "packages": [],
       "status": "readme-verified",
-      "verified_date": "2026-11-21",
-      "verified_via": "review",
-      "verified_by": "review"
+      "verified_date": "2026-12-16",
+      "verified_via": "README@main",
+      "verified_by": "review",
+      "install_mode": "manual",
+      "manual_instructions": "按上游 README：在 DSH「插件 → 发现」搜索「项目书架」安装；或从 Releases 下载最新 .tgz，在「插件」中选择本地插件安装，CLI 用户执行 `dsh plugin --profile web add <安装包路径>`（Desktop 把 --profile 换成 desktop）。需要 DSH 0.3.0-rc.2 或同系列 0.3 版本。"
     },
     "myxuebi/dsh-auto-rec": {
       "packages": [],
@@ -218314,14 +218203,14 @@
       "packages": [
         {
           "profile": "web",
-          "install": "https://github.com/handy-git/dsh-workspace-active-top",
-          "source": "url:https://github.com/handy-git/dsh-workspace-active-top",
-          "command": "dsh plugin --profile web add https://github.com/handy-git/dsh-workspace-active-top"
+          "source": "npm:dsh-workspace-active-top",
+          "command": "dsh plugin --profile web add dsh-workspace-active-top",
+          "install": "dsh-workspace-active-top"
         }
       ],
       "status": "readme-verified",
-      "verified_date": "2026-11-21",
-      "verified_via": "review",
+      "verified_date": "2026-12-16",
+      "verified_via": "README@HEAD + npm registry",
       "verified_by": "review"
     },
     "ccflort/moodtone": {
@@ -257220,17 +257109,13 @@
       "manual_instructions": "在本机克隆仓库后，将根目录添加到 desktop profile。确认 dsh-capybara-theme 启用后刷新界面。"
     },
     "kapibalawang-max/dsh-cherry-theme": {
-      "packages": [
-        {
-          "profile": "desktop",
-          "install": "https://github.com/kapibalawang-max/dsh-cherry-theme",
-          "source": "github:kapibalawang-max/dsh-cherry-theme",
-          "command": "dsh plugin --profile desktop add github:kapibalawang-max/dsh-cherry-theme"
-        }
-      ],
+      "packages": [],
       "status": "readme-verified",
-      "verified_date": "2026-11-29",
-      "verified_via": "README@HEAD"
+      "verified_date": "2026-12-16",
+      "verified_via": "README@main",
+      "verified_by": "review",
+      "install_mode": "manual",
+      "manual_instructions": "克隆或下载仓库到本机稳定目录；在 desktop profile 的 package.json 的 dependencies 加入 \"dsh-cherry-theme\": \"link:<本目录绝对路径>\"，并在 bundles 列表加入 \"dsh-cherry-theme\"；保存后刷新窗口或重启 DSH Desktop。"
     },
     "kikokikothu/dsh-issue-tree": {
       "packages": [
@@ -259052,18 +258937,13 @@
       "verified_by": "ci-auto"
     },
     "yuguanghang516/dsh-peer-sync": {
-      "packages": [
-        {
-          "profile": "desktop",
-          "source": "npm:dsh-peer-sync",
-          "command": "dsh plugin --profile desktop add dsh-peer-sync",
-          "install": "dsh-peer-sync"
-        }
-      ],
+      "packages": [],
       "status": "readme-verified",
-      "verified_date": "2026-11-29",
-      "verified_via": "README@main",
-      "verified_by": "ci-auto"
+      "verified_date": "2026-12-16",
+      "verified_via": "README@HEAD paired release-file install",
+      "verified_by": "review",
+      "manual_instructions": "在 Windows DSH 与 Android DSH Go 两端从 yuguanghang516/dsh-peer-sync 的同一 GitHub Release 下载相同版本 dsh-peer-sync-<version>.tgz。Windows 完全退出 DSH 后运行 dsh plugin --profile desktop add \"file:C:/path/dsh-peer-sync-<version>.tgz\"；Android 在 DSH Go 本机引擎终端运行 dsh plugin --profile web add \"file:/sdcard/Download/dsh-peer-sync-<version>.tgz\"。替换实际路径和版本，随后重启两端本机引擎。",
+      "install_mode": "manual"
     },
     "yumenosayuri/dsh-github-sync": {
       "packages": [
@@ -265390,15 +265270,28 @@
     "miuiadmin/dsh-berrycode": {
       "packages": [
         {
+          "profile": "desktop",
+          "source": "url:https://github.com/miuiadmin/dsh-berrycode/releases/download/v3.0.0/dsh-berrycode-3.0.0.tgz",
+          "command": "dsh plugin --profile desktop add https://github.com/miuiadmin/dsh-berrycode/releases/download/v3.0.0/dsh-berrycode-3.0.0.tgz",
+          "install": "https://github.com/miuiadmin/dsh-berrycode/releases/download/v3.0.0/dsh-berrycode-3.0.0.tgz"
+        },
+        {
           "profile": "web",
-          "source": "github:miuiadmin/dsh-berrycode#path:/packages/dsh-host",
-          "install": "https://github.com/miuiadmin/dsh-berrycode#path:/packages/dsh-host",
-          "command": "dsh plugin --profile web add \"github:miuiadmin/dsh-berrycode#path:/packages/dsh-host\""
+          "source": "url:https://github.com/miuiadmin/dsh-berrycode/releases/download/v3.0.0/dsh-berrycode-3.0.0.tgz",
+          "command": "dsh plugin --profile web add https://github.com/miuiadmin/dsh-berrycode/releases/download/v3.0.0/dsh-berrycode-3.0.0.tgz",
+          "install": "https://github.com/miuiadmin/dsh-berrycode/releases/download/v3.0.0/dsh-berrycode-3.0.0.tgz"
+        },
+        {
+          "profile": "headless",
+          "source": "url:https://github.com/miuiadmin/dsh-berrycode/releases/download/v3.0.0/dsh-berrycode-3.0.0.tgz",
+          "command": "dsh plugin --profile headless add https://github.com/miuiadmin/dsh-berrycode/releases/download/v3.0.0/dsh-berrycode-3.0.0.tgz",
+          "install": "https://github.com/miuiadmin/dsh-berrycode/releases/download/v3.0.0/dsh-berrycode-3.0.0.tgz"
         }
       ],
       "status": "readme-verified",
-      "verified_date": "2026-12-02",
-      "verified_via": "README + Git commit"
+      "verified_date": "2026-12-16",
+      "verified_via": "README@HEAD + release asset HEAD",
+      "verified_by": "review"
     },
     "cliping2077/somnia": {
       "packages": [
@@ -271617,14 +271510,16 @@
       "packages": [
         {
           "profile": "web",
-          "install": "https://github.com/HeyKarlD/dsh-everything-oauth",
           "source": "github:HeyKarlD/dsh-everything-oauth",
-          "command": "dsh plugin --profile web add github:HeyKarlD/dsh-everything-oauth"
+          "command": "dsh plugin --profile web add github:HeyKarlD/dsh-everything-oauth",
+          "install": "https://github.com/HeyKarlD/dsh-everything-oauth"
         }
       ],
       "status": "readme-verified",
-      "verified_date": "2026-11-21",
-      "verified_via": "README@main"
+      "verified_date": "2026-12-16",
+      "verified_via": "README@main + GitHub 301 redirect",
+      "verified_by": "review",
+      "note": "原仓库 HeyKarlD/dsh-everything-oauth 仍存在（未重定向），但其 README 安装节明确改为 github:kam74515-boop/dsh-everything-oauth；两仓库页面均带 archived 标记迹象，迁移关系仅能依据 README 自述，建议主编目复核仓库归属。"
     },
     "heykarld/dsh-show-me-how-much": {
       "packages": [
@@ -271643,14 +271538,15 @@
       "packages": [
         {
           "profile": "web",
-          "install": "https://github.com/Pref2rence/dsh-antigravity",
           "source": "github:Pref2rence/dsh-antigravity",
-          "command": "dsh plugin --profile web add github:Pref2rence/dsh-antigravity"
+          "command": "dsh plugin --profile web add github:Pref2rence/dsh-antigravity",
+          "install": "https://github.com/Pref2rence/dsh-antigravity"
         }
       ],
       "status": "readme-verified",
-      "verified_date": "2026-11-21",
-      "verified_via": "README@main"
+      "verified_date": "2026-12-16",
+      "verified_via": "README@HEAD + GitHub 301 redirect + package.json",
+      "verified_by": "review"
     },
     "pref2rence/dsh-mermaid": {
       "packages": [
@@ -271669,14 +271565,15 @@
       "packages": [
         {
           "profile": "web",
-          "install": "https://github.com/terry-code-lab/dsh-mermaid-web",
           "source": "github:terry-code-lab/dsh-mermaid-web",
-          "command": "pnpm dsh plugin --profile web add github:terry-code-lab/dsh-mermaid-web"
+          "command": "dsh plugin --profile web add github:terry-code-lab/dsh-mermaid-web",
+          "install": "https://github.com/terry-code-lab/dsh-mermaid-web"
         }
       ],
       "status": "readme-verified",
-      "verified_date": "2026-11-21",
-      "verified_via": "README@main"
+      "verified_date": "2026-12-16",
+      "verified_via": "README@HEAD + GitHub 301 redirect + package.json",
+      "verified_by": "review"
     },
     "wyghs6/dsh-session-keeper": {
       "packages": [
@@ -271901,17 +271798,13 @@
       "verified_via": "README@main"
     },
     "buggist/dsh-ui-theme-azure": {
-      "packages": [
-        {
-          "profile": "desktop",
-          "install": "https://github.com/Buggist/dsh-ui-theme-azure",
-          "source": "github:Buggist/dsh-ui-theme-azure",
-          "command": "dsh plugin --profile desktop add github:Buggist/dsh-ui-theme-azure"
-        }
-      ],
+      "packages": [],
       "status": "readme-verified",
-      "verified_date": "2026-12-03",
-      "verified_via": "README@main"
+      "verified_date": "2026-12-16",
+      "verified_via": "README@HEAD",
+      "verified_by": "review",
+      "install_mode": "manual",
+      "manual_instructions": "按上游 README：从 Releases 下载 dsh-ui-theme-azure-<版本>.tgz，在 DSH「插件 → 添加插件」粘贴该 tgz 的本机完整路径并安装；首次安装后完全退出并重启 DSH。file-drag/session-delete 如需使用，再按同版本 patch.zip 说明处理桌面壳补丁。"
     },
     "chaot1de/dsh-code-explain": {
       "packages": [
@@ -271927,17 +271820,13 @@
       "verified_via": "README@main"
     },
     "chaserabbit/dsh-turn-tools": {
-      "packages": [
-        {
-          "profile": "web",
-          "install": "https://github.com/ChaseRabbit/dsh-turn-tools",
-          "source": "github:ChaseRabbit/dsh-turn-tools",
-          "command": "dsh plugin --profile web add github:ChaseRabbit/dsh-turn-tools"
-        }
-      ],
+      "packages": [],
       "status": "readme-verified",
-      "verified_date": "2026-12-03",
-      "verified_via": "README@main"
+      "verified_date": "2026-12-16",
+      "verified_via": "README@main + package.json",
+      "verified_by": "review",
+      "install_mode": "manual",
+      "manual_instructions": "按上游 README：先克隆 https://github.com/ChaseRabbit/dsh-turn-tools.git，然后在 DSH 的 Plugins → Add plugin 中选择克隆出的 dsh-turn-tools 目录；如果会话里可用 plugin_manager，也可以让助手对该目录执行 install_bundle。"
     },
     "cyberyui/dsh-workspace-isolate": {
       "packages": [
@@ -271981,15 +271870,16 @@
     "dawnfz/dsh-antigravity-preset": {
       "packages": [
         {
-          "profile": "desktop",
-          "install": "https://github.com/DawnFz/dsh-antigravity-preset",
-          "source": "github:DawnFz/dsh-antigravity-preset",
-          "command": "dsh plugin --profile desktop add github:DawnFz/dsh-antigravity-preset"
+          "profile": "web",
+          "source": "npm:dsh-antigravity-preset",
+          "command": "dsh plugin --profile web add dsh-antigravity-preset",
+          "install": "dsh-antigravity-preset"
         }
       ],
       "status": "readme-verified",
-      "verified_date": "2026-12-03",
-      "verified_via": "README@main"
+      "verified_date": "2026-12-16",
+      "verified_via": "README@main + npm registry",
+      "verified_by": "review"
     },
     "earmo/dsh-cursor-connect": {
       "packages": [
@@ -272057,17 +271947,13 @@
       "verified_via": "README@main"
     },
     "gafaizheung/dsh-acp-adapter": {
-      "packages": [
-        {
-          "profile": "web",
-          "install": "https://github.com/GafaiZheung/dsh-acp-adapter",
-          "source": "github:GafaiZheung/dsh-acp-adapter",
-          "command": "dsh plugin --profile web add github:GafaiZheung/dsh-acp-adapter"
-        }
-      ],
+      "packages": [],
       "status": "readme-verified",
-      "verified_date": "2026-12-03",
-      "verified_via": "README@main"
+      "verified_date": "2026-12-16",
+      "verified_via": "README@main",
+      "verified_by": "review",
+      "install_mode": "manual",
+      "manual_instructions": "克隆 https://github.com/GafaiZheung/dsh-acp-adapter.git 后进入目录，依次执行 pnpm install、pnpm run doctor、pnpm run setup -- install --profile desktop；按提示重启 DSH。后端 CLI（Codex、Claude Code、Antigravity 或 OpenCode）需按 docs/backend-setup.md 另行安装和登录。"
     },
     "gipbear/dsh-py-nav": {
       "packages": [
@@ -272137,28 +272023,17 @@
     "iwen-source/dsh-agent-behavior-analyst": {
       "packages": [
         {
-          "profile": "web",
-          "install": "https://github.com/Iwen-source/dsh-agent-behavior-analyst",
-          "source": "github:Iwen-source/dsh-agent-behavior-analyst",
-          "command": "dsh plugin --profile web add github:Iwen-source/dsh-agent-behavior-analyst"
-        }
-      ],
-      "status": "readme-verified",
-      "verified_date": "2026-12-03",
-      "verified_via": "README@main"
-    },
-    "jyxxxyxxx/dsh-workbuddy-bili-bridge": {
-      "packages": [
-        {
           "profile": "desktop",
-          "install": "https://github.com/JYXxXYXxX/dsh-workbuddy-bili-bridge",
-          "source": "github:JYXxXYXxX/dsh-workbuddy-bili-bridge",
-          "command": "dsh plugin --profile desktop add github:JYXxXYXxX/dsh-workbuddy-bili-bridge"
+          "source": "github:Iwen-source/dsh-agent-behavior-analyst",
+          "command": "dsh plugin --profile desktop add github:Iwen-source/dsh-agent-behavior-analyst",
+          "install": "https://github.com/Iwen-source/dsh-agent-behavior-analyst"
         }
       ],
       "status": "readme-verified",
-      "verified_date": "2026-12-03",
-      "verified_via": "README@main"
+      "verified_date": "2026-12-16",
+      "verified_via": "README@main + package.json",
+      "verified_by": "review",
+      "note": "上游建议钉 v0.5.12；按仓库策略 GitHub 目标剥离 tag，仅保留裸仓库"
     },
     "jackrainman/dsh-deadlines": {
       "packages": [
@@ -272216,40 +272091,33 @@
       "packages": [
         {
           "profile": "web",
-          "install": "https://github.com/KKKcrk126/dsh-dock-countdown",
-          "source": "github:KKKcrk126/dsh-dock-countdown",
-          "command": "dsh plugin --profile web add github:KKKcrk126/dsh-dock-countdown"
+          "source": "npm:dsh-dock-countdown",
+          "command": "dsh plugin --profile web add dsh-dock-countdown",
+          "install": "dsh-dock-countdown"
         }
       ],
       "status": "readme-verified",
-      "verified_date": "2026-12-03",
-      "verified_via": "README@main"
+      "verified_date": "2026-12-16",
+      "verified_via": "README@main + npm registry",
+      "verified_by": "review"
     },
     "kristenaha/dsh-prompt-review": {
-      "packages": [
-        {
-          "profile": "web",
-          "install": "https://github.com/Kristenaha/dsh-prompt-review",
-          "source": "github:Kristenaha/dsh-prompt-review",
-          "command": "dsh plugin --profile web add github:Kristenaha/dsh-prompt-review"
-        }
-      ],
+      "packages": [],
       "status": "readme-verified",
-      "verified_date": "2026-12-03",
-      "verified_via": "README@main"
+      "verified_date": "2026-12-16",
+      "verified_via": "README@HEAD",
+      "verified_by": "review",
+      "install_mode": "manual",
+      "manual_instructions": "按上游 README：等待维护者正式发布 Release 后，下载 dsh-prompt-review-v1.1.0.tgz 和 SHA256SUMS.txt，核对哈希并解压；在 DSH 插件页选择解压后的 package 目录，或用 `dsh plugin --profile desktop add <package 目录绝对路径>` 安装。不要使用只有维护者可见的 Draft Release 附件。"
     },
     "kyuseilee/dsh-infobridge": {
-      "packages": [
-        {
-          "profile": "web",
-          "install": "https://github.com/Kyuseilee/dsh-infobridge",
-          "source": "github:Kyuseilee/dsh-infobridge",
-          "command": "dsh plugin --profile web add github:Kyuseilee/dsh-infobridge"
-        }
-      ],
+      "packages": [],
       "status": "readme-verified",
-      "verified_date": "2026-12-03",
-      "verified_via": "README@main"
+      "verified_date": "2026-12-16",
+      "verified_via": "README@master",
+      "verified_by": "review",
+      "install_mode": "manual",
+      "manual_instructions": "按上游 README：git clone 本仓库后，在 DSH 的「插件 → 添加插件 → 本地目录」选择该目录并启用；或开发期由宿主 plugin_manager install_bundle 指向本目录。需要 Node.js >=22.5 与已配置模型提供方。"
     },
     "lxmh1982/dsh-personalization": {
       "packages": [
@@ -272316,19 +272184,6 @@
       "verified_date": "2026-12-03",
       "verified_via": "README + npm registry"
     },
-    "lh1314-china/dsh-shiori-mc": {
-      "packages": [
-        {
-          "profile": "desktop",
-          "install": "dsh-shiori-mc",
-          "source": "npm:dsh-shiori-mc",
-          "command": "dsh plugin --profile desktop add dsh-shiori-mc"
-        }
-      ],
-      "status": "readme-verified",
-      "verified_date": "2026-12-03",
-      "verified_via": "README + npm registry"
-    },
     "lh1314-china/dsh-whale-ears": {
       "packages": [
         {
@@ -272356,17 +272211,13 @@
       "verified_via": "README + npm registry"
     },
     "limtide/dsh-nighttide-release": {
-      "packages": [
-        {
-          "profile": "desktop",
-          "install": "https://github.com/Limtide/dsh-nighttide-release",
-          "source": "github:Limtide/dsh-nighttide-release",
-          "command": "dsh plugin --profile desktop add github:Limtide/dsh-nighttide-release"
-        }
-      ],
+      "packages": [],
       "status": "readme-verified",
-      "verified_date": "2026-12-03",
-      "verified_via": "README@main"
+      "verified_date": "2026-12-16",
+      "verified_via": "README@main",
+      "verified_by": "review",
+      "install_mode": "manual",
+      "manual_instructions": "按上游 README：克隆或下载仓库到本机，在 DSH 的「插件 → 添加插件」中选择包含 package.json 的仓库根目录；也可以在仓库根目录解析当前路径后执行 dsh plugin --profile desktop add \"$pluginPath\"。安装或更新后完全退出并重新打开 DSH。"
     },
     "luoyi13/dsh-session-shield": {
       "packages": [
@@ -272395,17 +272246,13 @@
       "verified_via": "README@main"
     },
     "mistripple/dsh-powertools": {
-      "packages": [
-        {
-          "profile": "desktop",
-          "install": "dsh-powertools",
-          "source": "npm:dsh-powertools",
-          "command": "dsh plugin --profile desktop add dsh-powertools"
-        }
-      ],
+      "packages": [],
       "status": "readme-verified",
-      "verified_date": "2026-12-03",
-      "verified_via": "README + npm registry"
+      "verified_date": "2026-12-16",
+      "verified_via": "README@main",
+      "verified_by": "review",
+      "install_mode": "manual",
+      "manual_instructions": "克隆源码后进入仓库目录，先执行 npm ci；Desktop 使用 dsh plugin --profile desktop add \"link:$PWD\"，Web profile 改用 dsh plugin --profile web add \"link:$PWD\"（Windows 需写完整盘符路径）。随后重启对应 DSH 进程。"
     },
     "moqlyjl/dsh-fish-memory-starmap": {
       "packages": [
@@ -272447,17 +272294,13 @@
       "verified_via": "README + npm registry"
     },
     "pikapiku09/dsh-keyshot": {
-      "packages": [
-        {
-          "profile": "web",
-          "install": "https://github.com/Pikapiku09/dsh-keyshot",
-          "source": "github:Pikapiku09/dsh-keyshot",
-          "command": "dsh plugin --profile web add github:Pikapiku09/dsh-keyshot"
-        }
-      ],
+      "packages": [],
       "status": "readme-verified",
-      "verified_date": "2026-12-03",
-      "verified_via": "README@main"
+      "verified_date": "2026-12-16",
+      "verified_via": "README@main + npm registry",
+      "verified_by": "review",
+      "install_mode": "manual",
+      "manual_instructions": "按上游 README：把插件目录放在稳定本地位置（例如 README 示例的 .dsh/local-plugins/dsh-keyshot），然后在 DSH 中用 plugin_manager 对该目录执行 install_bundle，或在插件管理界面选择该目录。"
     },
     "pretttyc/dsh-session-share": {
       "packages": [
@@ -272499,17 +272342,13 @@
       "verified_via": "README@main"
     },
     "rayzenchen/dsh-workspace-folder-manager": {
-      "packages": [
-        {
-          "profile": "desktop",
-          "install": "https://github.com/Rayzenchen/dsh-workspace-folder-manager",
-          "source": "github:Rayzenchen/dsh-workspace-folder-manager",
-          "command": "dsh plugin --profile desktop add github:Rayzenchen/dsh-workspace-folder-manager"
-        }
-      ],
+      "packages": [],
       "status": "readme-verified",
-      "verified_date": "2026-12-03",
-      "verified_via": "README@main"
+      "verified_date": "2026-12-16",
+      "verified_via": "README@HEAD local bundle install + npm registry 404",
+      "verified_by": "review",
+      "manual_instructions": "克隆或下载 Rayzenchen/dsh-workspace-folder-manager。若使用仓库内插件目录，在 DSH 插件安装界面选择该目录；或执行 dsh plugin add /path/to/dsh-workspace-folder-manager-plugin，将路径替换为实际本地目录。安装后重启对应 profile。",
+      "install_mode": "manual"
     },
     "regularsyr7/dsh-computer-control": {
       "packages": [
@@ -272525,69 +272364,46 @@
       "verified_via": "README + npm registry"
     },
     "regularsyr7/dsh-session-delete": {
-      "packages": [
-        {
-          "profile": "desktop",
-          "install": "@rainybox/dsh-session-delete",
-          "source": "npm:@rainybox/dsh-session-delete",
-          "command": "dsh plugin --profile desktop add @rainybox/dsh-session-delete"
-        }
-      ],
+      "packages": [],
       "status": "readme-verified",
-      "verified_date": "2026-12-03",
-      "verified_via": "README + npm registry"
+      "verified_date": "2026-12-16",
+      "verified_via": "README@HEAD + npm registry",
+      "verified_by": "review",
+      "install_mode": "manual",
+      "manual_instructions": "按上游 README 的源码方式：运行 `git clone https://github.com/RegularsYr7/dsh-session-delete.git`，进入 dsh-session-delete 目录后执行 `dsh plugin --profile desktop add link:$PWD`，然后重启 DSH。Windows 需把 $PWD 换成源码目录绝对路径。"
     },
     "regularsyr7/dsh-session-repair": {
       "packages": [
         {
           "profile": "desktop",
-          "install": "@rainybox/dsh-session-repair",
           "source": "npm:@rainybox/dsh-session-repair",
-          "command": "dsh plugin --profile desktop add @rainybox/dsh-session-repair"
+          "command": "dsh plugin --profile desktop add @rainybox/dsh-session-repair",
+          "install": "@rainybox/dsh-session-repair"
         }
       ],
       "status": "readme-verified",
-      "verified_date": "2026-12-03",
-      "verified_via": "README + npm registry"
-    },
-    "samuel-shao/dsh-config-autostart": {
-      "packages": [
-        {
-          "profile": "desktop",
-          "install": "https://github.com/Samuel-Shao/dsh-config-autostart",
-          "source": "github:Samuel-Shao/dsh-config-autostart",
-          "command": "dsh plugin --profile desktop add github:Samuel-Shao/dsh-config-autostart"
-        }
-      ],
-      "status": "readme-verified",
-      "verified_date": "2026-12-03",
-      "verified_via": "README@main"
+      "verified_date": "2026-12-16",
+      "verified_via": "README@main",
+      "verified_by": "review",
+      "note": "README Install 节明确 'Install from npm' 并给出包名 @rainybox/dsh-session-repair（写成 npm i 形式而非 dsh plugin add，提取器因此未识别）；registry repository 指向本仓库，归属核实。"
     },
     "sean-068/dsh-douyin-analyzer": {
-      "packages": [
-        {
-          "profile": "web",
-          "install": "https://github.com/Sean-068/dsh-douyin-analyzer",
-          "source": "github:Sean-068/dsh-douyin-analyzer",
-          "command": "dsh plugin --profile web add github:Sean-068/dsh-douyin-analyzer"
-        }
-      ],
+      "packages": [],
       "status": "readme-verified",
-      "verified_date": "2026-12-03",
-      "verified_via": "README@main"
+      "verified_date": "2026-12-16",
+      "verified_via": "README@HEAD",
+      "verified_by": "review",
+      "install_mode": "manual",
+      "manual_instructions": "按上游 README：先安装 Node.js、pnpm、ffmpeg 和 ffprobe；克隆源码后，在源码目录运行 `dsh plugin --profile web add .`，或先 npm pack 再把生成的 tgz 绝对路径传给同一命令。安装后重启对应 DSH profile。"
     },
     "shimizu233/dsh-better-gui": {
-      "packages": [
-        {
-          "profile": "desktop",
-          "install": "https://github.com/Shimizu233/DSH-Better-GUI",
-          "source": "github:Shimizu233/DSH-Better-GUI",
-          "command": "dsh plugin --profile desktop add github:Shimizu233/DSH-Better-GUI"
-        }
-      ],
+      "packages": [],
       "status": "readme-verified",
-      "verified_date": "2026-12-03",
-      "verified_via": "README@main"
+      "verified_date": "2026-12-16",
+      "verified_via": "README@main",
+      "verified_by": "review",
+      "install_mode": "manual",
+      "manual_instructions": "Windows x64 按上游 README：从 Releases 下载 dsh-better-gui-0.1.3-win32-x64.zip 和同名 .zip.sha256，核对后解压，再通过 DSH 插件管理器添加解压出的目录。其他系统先克隆源码，执行 npm ci 和 npm run build，再通过插件管理器添加仓库目录。"
     },
     "slaslin/dsh-usage-stats": {
       "packages": [
@@ -272632,14 +272448,16 @@
       "packages": [
         {
           "profile": "web",
-          "install": "https://github.com/SpaceHuang/OCR-CLI",
-          "source": "github:SpaceHuang/OCR-CLI",
-          "command": "dsh plugin --profile web add github:SpaceHuang/OCR-CLI"
+          "source": "npm:@ocrx/dsh",
+          "command": "dsh plugin --profile web add @ocrx/dsh",
+          "install": "@ocrx/dsh"
         }
       ],
       "status": "readme-verified",
-      "verified_date": "2026-12-03",
-      "verified_via": "README@main"
+      "verified_date": "2026-12-16",
+      "verified_via": "README@main + npm tarball package.json comparison",
+      "verified_by": "review",
+      "note": "registry repository/homepage 仍指向不可访问的 ocrx/OCR-CLI；但 npm tarball 内 package.json 与本仓库 plugins/ocrx-dsh/package.json 仅存在 npm pack 常规差异（devDependencies 移除、Unicode 转义与末尾换行），名称、版本、description、repository.directory、engines.dsh、dsh.bundle、optionalDependencies 与脚本逐项一致。结合本仓库 README 明确推荐 @ocrx/dsh，归属证据成立。"
     },
     "steven-qiang/dsh-fs-search-timeout": {
       "packages": [
@@ -272658,14 +272476,16 @@
       "packages": [
         {
           "profile": "web",
-          "install": "https://github.com/StriveCode/context-tracer",
-          "source": "github:StriveCode/context-tracer",
-          "command": "dsh plugin --profile web add github:StriveCode/context-tracer"
+          "source": "npm:dsh-plugin-context-tracer",
+          "command": "dsh plugin --profile web add dsh-plugin-context-tracer",
+          "install": "dsh-plugin-context-tracer"
         }
       ],
       "status": "readme-verified",
-      "verified_date": "2026-12-03",
-      "verified_via": "README@main"
+      "verified_date": "2026-12-16",
+      "verified_via": "README@main + npm registry",
+      "verified_by": "review",
+      "note": "README 写 @0.2.1 版本钉，按仓库 npm 目标策略去除。"
     },
     "syriver/mark1": {
       "packages": [
@@ -272694,17 +272514,13 @@
       "verified_via": "README@main"
     },
     "tangxuhe219/roadmap-kit": {
-      "packages": [
-        {
-          "profile": "web",
-          "install": "https://github.com/TangXuhe219/roadmap-kit",
-          "source": "github:TangXuhe219/roadmap-kit",
-          "command": "dsh plugin --profile web add github:TangXuhe219/roadmap-kit"
-        }
-      ],
+      "packages": [],
       "status": "readme-verified",
-      "verified_date": "2026-12-03",
-      "verified_via": "README@main"
+      "verified_date": "2026-12-16",
+      "verified_via": "docs/plugin.md@HEAD local checkout install + npm registry 404",
+      "verified_by": "review",
+      "manual_instructions": "克隆 TangXuhe219/roadmap-kit。按照 docs/plugin.md 的开发安装方式，在 DSH 插件管理器的 install_bundle 中填写该仓库根目录的绝对路径；本地目录安装会链接 checkout。安装后重启对应 profile。README 中的 npm 包 dsh-roadmap-kit 当前未发布，不要直接输入该包名。",
+      "install_mode": "manual"
     },
     "taplinedata/dsh-tapline": {
       "packages": [
@@ -272720,30 +272536,22 @@
       "verified_via": "README@main"
     },
     "tasohower/dsh-sign": {
-      "packages": [
-        {
-          "profile": "web",
-          "install": "https://github.com/TasoHower/dsh-sign",
-          "source": "github:TasoHower/dsh-sign",
-          "command": "dsh plugin --profile web add github:TasoHower/dsh-sign"
-        }
-      ],
+      "packages": [],
       "status": "readme-verified",
-      "verified_date": "2026-12-03",
-      "verified_via": "README@main"
+      "verified_date": "2026-12-16",
+      "verified_via": "README@main",
+      "verified_by": "review",
+      "install_mode": "manual",
+      "manual_instructions": "按上游 README：方式一，DSH「插件页 → 发现标签 → 添加索引源」，粘贴索引 URL https://cdn.jsdelivr.net/gh/TasoHower/dsh-sign@main/index.json ，在「发现」搜「密钥箱」或 Secrets 点安装；方式二，「插件页 → 添加插件 → 选择本地目录」选中克隆的仓库根目录，或让 agent 用 plugin_manager install_bundle 安装。"
     },
     "thousandcherry/dsh-svg-gen": {
-      "packages": [
-        {
-          "profile": "web",
-          "install": "https://github.com/Thousandcherry/dsh-svg-gen",
-          "source": "github:Thousandcherry/dsh-svg-gen",
-          "command": "dsh plugin --profile web add github:Thousandcherry/dsh-svg-gen"
-        }
-      ],
+      "packages": [],
       "status": "readme-verified",
-      "verified_date": "2026-12-03",
-      "verified_via": "README@main"
+      "verified_date": "2026-12-16",
+      "verified_via": "README@main",
+      "verified_by": "review",
+      "install_mode": "manual",
+      "manual_instructions": "按上游 README：克隆或下载仓库后，在 DSH 的「插件 / Plugins」里用「添加插件 / Add plugin」选择包含 package.json 的本仓库目录；也可以由 agent 把该目录作为 bundle 安装到当前 profile。"
     },
     "tong-yu-ha/dsh-quicklook": {
       "packages": [
@@ -272798,17 +272606,13 @@
       "verified_via": "README@main"
     },
     "umbrellazg-2/dsh-theme-deepsea": {
-      "packages": [
-        {
-          "profile": "desktop",
-          "install": "https://github.com/UmbrellaZG-2/DSH-theme-deepsea",
-          "source": "github:UmbrellaZG-2/DSH-theme-deepsea",
-          "command": "dsh plugin --profile desktop add github:UmbrellaZG-2/DSH-theme-deepsea"
-        }
-      ],
+      "packages": [],
       "status": "readme-verified",
-      "verified_date": "2026-12-03",
-      "verified_via": "README@main"
+      "verified_date": "2026-12-16",
+      "verified_via": "README@HEAD market-index or link: manual install",
+      "verified_by": "review",
+      "manual_instructions": "优先在 DSH Discover 中选择添加索引源，填入 https://raw.githubusercontent.com/UmbrellaZG-2/DSH-theme-deepsea/main/docs/index.json，然后在列表中安装 DeepSea。若索引不可用，按 README 在 profile 目录把 <repo>/theme 作为 link: 依赖安装，并在 dsh.profile.bundles 中启用 dsh-theme-deepsea。",
+      "install_mode": "manual"
     },
     "vicrack/dsh-effort-on-switch": {
       "packages": [
@@ -272824,17 +272628,13 @@
       "verified_via": "README + npm registry"
     },
     "witty-ming/dsh-pin-workspaces": {
-      "packages": [
-        {
-          "profile": "desktop",
-          "install": "dsh-pin-workspaces",
-          "source": "npm:dsh-pin-workspaces",
-          "command": "dsh plugin --profile desktop add dsh-pin-workspaces"
-        }
-      ],
+      "packages": [],
       "status": "readme-verified",
-      "verified_date": "2026-12-03",
-      "verified_via": "README + npm registry"
+      "verified_date": "2026-12-16",
+      "verified_via": "README@main",
+      "verified_by": "review",
+      "install_mode": "manual",
+      "manual_instructions": "克隆仓库后，在仓库父目录执行 dsh plugin --profile desktop add ./dsh-pin-workspaces，或在 DSH 应用内调用 plugin_manager 的 install_bundle 并指向克隆目录。开发/发布流程也可在仓库内执行 npm pack，再执行 dsh plugin --profile desktop add ./dsh-pin-workspaces-<版本>.tgz；宿主改动需重启 DSH。"
     },
     "witty-ming/dsh-restart-app": {
       "packages": [
@@ -272892,14 +272692,16 @@
       "packages": [
         {
           "profile": "web",
-          "install": "https://github.com/WuXiaoMuer/dsh-quick-reply",
-          "source": "github:WuXiaoMuer/dsh-quick-reply",
-          "command": "dsh plugin --profile web add github:WuXiaoMuer/dsh-quick-reply"
+          "source": "npm:@wuxiaomu/dsh-quick-reply",
+          "command": "dsh plugin --profile web add @wuxiaomu/dsh-quick-reply",
+          "install": "@wuxiaomu/dsh-quick-reply"
         }
       ],
       "status": "readme-verified",
-      "verified_date": "2026-12-03",
-      "verified_via": "README@main"
+      "verified_date": "2026-12-16",
+      "verified_via": "README@main",
+      "verified_by": "review",
+      "note": "README 明确记录 npm 安装，registry repository 指向本仓库。“point the Harness plugin manager at this repository directly”是散文直装说明，未给出仓库地址文本；本轮只保留可直接复核的 npm 目标。"
     },
     "xguai-s/dsh-regression-guard": {
       "packages": [
@@ -272983,14 +272785,28 @@
       "packages": [
         {
           "profile": "web",
-          "install": "https://github.com/artempas/dsh-plugins",
-          "source": "github:artempas/dsh-plugins",
-          "command": "dsh plugin --profile web add github:artempas/dsh-plugins"
+          "source": "github:artempas/dsh-plugins#path:/session-cost",
+          "command": "dsh plugin --profile web add github:artempas/dsh-plugins#path:/session-cost",
+          "install": "https://github.com/artempas/dsh-plugins#path:/session-cost"
+        },
+        {
+          "profile": "web",
+          "source": "github:artempas/dsh-plugins#path:/sound-notifier",
+          "command": "dsh plugin --profile web add github:artempas/dsh-plugins#path:/sound-notifier",
+          "install": "https://github.com/artempas/dsh-plugins#path:/sound-notifier"
+        },
+        {
+          "profile": "web",
+          "source": "github:artempas/dsh-plugins#path:/model-picker-meta",
+          "command": "dsh plugin --profile web add github:artempas/dsh-plugins#path:/model-picker-meta",
+          "install": "https://github.com/artempas/dsh-plugins#path:/model-picker-meta"
         }
       ],
       "status": "readme-verified",
-      "verified_date": "2026-12-03",
-      "verified_via": "README@main"
+      "verified_date": "2026-12-16",
+      "verified_via": "README@main + subpackage package.json",
+      "verified_by": "review",
+      "note": "上游使用 git+https 与 v1.0.0 钉版；按仓库策略归一为裸 GitHub 仓库并只保留 monorepo #path:"
     },
     "ashuai365/dsh-plugin-boss-radar": {
       "packages": [
@@ -273006,17 +272822,13 @@
       "verified_via": "README@main"
     },
     "asjlxgx/dsh-rinko-nai": {
-      "packages": [
-        {
-          "profile": "web",
-          "install": "https://github.com/asjlxgx/dsh-rinko-nai",
-          "source": "github:asjlxgx/dsh-rinko-nai",
-          "command": "dsh plugin --profile web add github:asjlxgx/dsh-rinko-nai"
-        }
-      ],
+      "packages": [],
       "status": "readme-verified",
-      "verified_date": "2026-12-03",
-      "verified_via": "README@main"
+      "verified_date": "2026-12-16",
+      "verified_via": "README@main",
+      "verified_by": "review",
+      "install_mode": "manual",
+      "manual_instructions": "按上游 README：把仓库目录放到 <DSH_HOME>/plugins/dsh-rinko-nai；在 <DSH_HOME>/profiles/web/package.json 的 dependencies 加 \"dsh-rinko-nai\": \"link:../../plugins/dsh-rinko-nai\"，并在 dsh.profile.bundles 加 \"dsh-rinko-nai\"；在 node_modules 建指向插件目录的 Junction 或运行 pnpm install；最后重启 DSH。"
     },
     "aturzone/dsh-bidi": {
       "packages": [
@@ -273110,17 +272922,13 @@
       "verified_via": "README + npm registry"
     },
     "bmixdev/dsh-code-editor": {
-      "packages": [
-        {
-          "profile": "web",
-          "install": "https://github.com/bmixdev/dsh-code-editor",
-          "source": "github:bmixdev/dsh-code-editor",
-          "command": "dsh plugin --profile web add github:bmixdev/dsh-code-editor"
-        }
-      ],
+      "packages": [],
       "status": "readme-verified",
-      "verified_date": "2026-12-03",
-      "verified_via": "README@main"
+      "verified_date": "2026-12-16",
+      "verified_via": "README@main + GitHub repository tree",
+      "verified_by": "review",
+      "install_mode": "manual",
+      "manual_instructions": "克隆或下载仓库后，在 DSH 会话中让 plugin_manager 执行 install_bundle，target 填仓库根目录的绝对路径；也可按 README 手工在 profile 的 package.json 中登记 @local/dsh-ide 的 link 依赖与 bundle。可选 Monaco 编辑器在 editor/ 目录，需按该目录单独接入。完成后按提示刷新或重启 DSH。"
     },
     "cc11235/dsh-plugins-updater": {
       "packages": [
@@ -273228,30 +273036,22 @@
       "verified_via": "README@main"
     },
     "cndoin/dsh-token-insight": {
-      "packages": [
-        {
-          "profile": "web",
-          "install": "https://github.com/cndoin/dsh-token-insight",
-          "source": "github:cndoin/dsh-token-insight",
-          "command": "dsh plugin --profile web add github:cndoin/dsh-token-insight"
-        }
-      ],
+      "packages": [],
       "status": "readme-verified",
-      "verified_date": "2026-12-03",
-      "verified_via": "README@main"
+      "verified_date": "2026-12-16",
+      "verified_via": "README@main",
+      "verified_by": "review",
+      "install_mode": "manual",
+      "manual_instructions": "执行 git clone https://github.com/cndoin/dsh-token-insight.git \"$HOME/.dsh/plugins/dsh-token-insight\"；再执行 dsh plugin --profile web add link:\"$HOME/.dsh/plugins/dsh-token-insight\" 和 dsh plugin --profile web install；最后重启 dsh web。若 pnpm 未创建根链接，按 README 为 profile 手工建立 junction/symlink 后重新执行 install。"
     },
     "culturedupright/litradar": {
-      "packages": [
-        {
-          "profile": "web",
-          "install": "https://github.com/culturedupright/litradar",
-          "source": "github:culturedupright/litradar",
-          "command": "dsh plugin --profile web add github:culturedupright/litradar"
-        }
-      ],
+      "packages": [],
       "status": "readme-verified",
-      "verified_date": "2026-12-03",
-      "verified_via": "README@main"
+      "verified_date": "2026-12-16",
+      "verified_via": "README@main + GitHub Releases API",
+      "verified_by": "review",
+      "install_mode": "manual",
+      "manual_instructions": "从 https://github.com/culturedupright/litradar/releases/download/v0.15.1/litradar-dsh-plugin-0.15.1.tgz 下载插件包；在 PowerShell 中进入下载目录后执行 dsh plugin add .\\litradar-dsh-plugin-0.15.1.tgz，或在 DSH 添加插件界面选择该文件。安装后完全退出并重开 DeepSeek Harness。"
     },
     "cutesillycat122-collab/dsh-marginalia-reader": {
       "packages": [
@@ -273360,15 +273160,17 @@
     "dongyuan21/dsh-durable": {
       "packages": [
         {
-          "profile": "web",
-          "install": "https://github.com/dongyuan21/dsh-durable",
-          "source": "github:dongyuan21/dsh-durable",
-          "command": "dsh plugin --profile web add github:dongyuan21/dsh-durable"
+          "profile": "durable-test",
+          "source": "url:https://raw.githubusercontent.com/dongyuan21/dsh-durable/main/downloads/dongyuan21-dsh-durable-0.1.2.tgz",
+          "command": "dsh plugin --profile durable-test add https://raw.githubusercontent.com/dongyuan21/dsh-durable/main/downloads/dongyuan21-dsh-durable-0.1.2.tgz",
+          "install": "https://raw.githubusercontent.com/dongyuan21/dsh-durable/main/downloads/dongyuan21-dsh-durable-0.1.2.tgz"
         }
       ],
       "status": "readme-verified",
-      "verified_date": "2026-12-03",
-      "verified_via": "README@main"
+      "verified_date": "2026-12-16",
+      "verified_via": "README@main + URL HEAD",
+      "verified_by": "review",
+      "note": "README 明确使用 durable-test 测试 profile"
     },
     "eljcf/docx-lab-plugin": {
       "packages": [
@@ -273397,17 +273199,13 @@
       "verified_via": "README + npm registry"
     },
     "fkyang/dsh-private-sync": {
-      "packages": [
-        {
-          "profile": "web",
-          "install": "https://github.com/fkYang/dsh-private-sync",
-          "source": "github:fkYang/dsh-private-sync",
-          "command": "dsh plugin --profile web add github:fkYang/dsh-private-sync"
-        }
-      ],
+      "packages": [],
       "status": "readme-verified",
-      "verified_date": "2026-12-03",
-      "verified_via": "README@main"
+      "verified_date": "2026-12-16",
+      "verified_via": "README@main",
+      "verified_by": "review",
+      "install_mode": "manual",
+      "manual_instructions": "克隆本源码仓库，或在 GitHub 页面选择 Code → Download ZIP 并解压；在 DSH 打开“插件 → 添加插件”，选择包含 package.json 和 cordis.patch.yml 的仓库根目录；启用后打开“设置 → 私有同步”，必要时刷新页面。"
     },
     "floatinghotpot/dsh-whale-link": {
       "packages": [
@@ -273569,14 +273367,16 @@
       "packages": [
         {
           "profile": "web",
-          "install": "https://github.com/jsshwqz/cua-hub",
-          "source": "github:jsshwqz/cua-hub",
-          "command": "dsh plugin --profile web add github:jsshwqz/cua-hub"
+          "source": "github:jsshwqz/cua-hub#path:/integrations/dsh-plugin",
+          "command": "dsh plugin --profile web add github:jsshwqz/cua-hub#path:/integrations/dsh-plugin",
+          "install": "https://github.com/jsshwqz/cua-hub#path:/integrations/dsh-plugin"
         }
       ],
       "status": "readme-verified",
-      "verified_date": "2026-12-03",
-      "verified_via": "README@main"
+      "verified_date": "2026-12-16",
+      "verified_via": "README@main",
+      "verified_by": "review",
+      "note": "README 记录的是 tree 页面 URL（https://github.com/jsshwqz/cua-hub/tree/main/integrations/dsh-plugin），按 monorepo 裸仓库 + #path: 策略归一；integrations/dsh-plugin 含 package.json（name dsh-plugin-cua-hub、engines.dsh）与 cordis.patch.yml。"
     },
     "jszhao001/dsh-model-request-monitor": {
       "packages": [
@@ -273608,14 +273408,22 @@
       "packages": [
         {
           "profile": "web",
-          "install": "https://github.com/konglong87/bot-mothership",
-          "source": "github:konglong87/bot-mothership",
-          "command": "dsh plugin --profile web add github:konglong87/bot-mothership"
+          "source": "github:konglong87/bot-mothership#path:/packages/dsh-plugin-mothership",
+          "command": "dsh plugin --profile web add github:konglong87/bot-mothership#path:/packages/dsh-plugin-mothership",
+          "install": "https://github.com/konglong87/bot-mothership#path:/packages/dsh-plugin-mothership"
+        },
+        {
+          "profile": "web",
+          "source": "github:konglong87/bot-mothership#path:/packages/dsh-plugin-mothership-admin",
+          "command": "dsh plugin --profile web add github:konglong87/bot-mothership#path:/packages/dsh-plugin-mothership-admin",
+          "install": "https://github.com/konglong87/bot-mothership#path:/packages/dsh-plugin-mothership-admin"
         }
       ],
       "status": "readme-verified",
-      "verified_date": "2026-12-03",
-      "verified_via": "README@main"
+      "verified_date": "2026-12-16",
+      "verified_via": "README@main",
+      "verified_by": "review",
+      "note": "README 精确记录两个 monorepo 子包路径安装；裸仓库目标不再适用（根目录非插件包）。两子包目录均含 package.json 与 cordis.patch.yml。"
     },
     "lefinite/dsh-contextbridge": {
       "packages": [
@@ -273670,17 +273478,13 @@
       "verified_via": "README + npm registry"
     },
     "mingmingde5106/agent-pulse": {
-      "packages": [
-        {
-          "profile": "web",
-          "install": "https://github.com/mingmingde5106/agent-pulse",
-          "source": "github:mingmingde5106/agent-pulse",
-          "command": "dsh plugin --profile web add github:mingmingde5106/agent-pulse"
-        }
-      ],
+      "packages": [],
       "status": "readme-verified",
-      "verified_date": "2026-12-03",
-      "verified_via": "README@main"
+      "verified_date": "2026-12-16",
+      "verified_via": "README@main",
+      "verified_by": "review",
+      "install_mode": "manual",
+      "manual_instructions": "克隆 https://github.com/mingmingde5106/agent-pulse.git 后进入目录，执行 npm install 和 npm run compile；确认已生成 out/collect.js，再执行 dsh plugin --profile web add <仓库根目录绝对路径>。桌面 Electron profile 需按 README 改用桌面端插件管理器。"
     },
     "mumu1001ai-jpg/aram-mayhem-assistant": {
       "packages": [
@@ -273777,14 +273581,16 @@
       "packages": [
         {
           "profile": "web",
-          "install": "https://github.com/pangh0928/dsh-turn-price",
-          "source": "github:pangh0928/dsh-turn-price",
-          "command": "dsh plugin --profile web add github:pangh0928/dsh-turn-price"
+          "source": "npm:cost-per-turn",
+          "command": "dsh plugin --profile web add cost-per-turn",
+          "install": "cost-per-turn"
         }
       ],
       "status": "readme-verified",
-      "verified_date": "2026-12-03",
-      "verified_via": "README@main"
+      "verified_date": "2026-12-16",
+      "verified_via": "README@main",
+      "verified_by": "review",
+      "note": "README 记录 npm 包名 cost-per-turn（命令未带 profile，按规则取 web；桌面端为 desktop）；registry repository 指向本仓库，归属核实。github 目标不再被记录。"
     },
     "pmmxd/dsh-session-create": {
       "packages": [
@@ -273930,17 +273736,13 @@
       "verified_via": "README@main"
     },
     "shanzhubibi/dairy-dsh-theme": {
-      "packages": [
-        {
-          "profile": "desktop",
-          "install": "https://github.com/shanzhubibi/Dairy-dsh-theme",
-          "source": "github:shanzhubibi/Dairy-dsh-theme",
-          "command": "dsh plugin --profile desktop add github:shanzhubibi/Dairy-dsh-theme"
-        }
-      ],
+      "packages": [],
       "status": "readme-verified",
-      "verified_date": "2026-12-03",
-      "verified_via": "README@main"
+      "verified_date": "2026-12-16",
+      "verified_via": "README@distribution/1.19.0-beta.2 + docs/INSTALL.md",
+      "verified_by": "review",
+      "install_mode": "manual",
+      "manual_instructions": "方式一：在 DSH 插件页启用自定义插件索引，添加 https://shanzhubibi.github.io/Dairy-dsh-theme/market/index.json，搜索 Dairy-DSH-Theme 后安装并启用。方式二：从 https://github.com/shanzhubibi/Dairy-dsh-theme/releases/tag/v1.19.0-beta.6 下载安装 ZIP 并核对 SHA256SUMS.txt，解压到长期保留目录，在 DSH“插件 → 添加插件”中选择包含 package.json 的解压目录。"
     },
     "shinpei710/dsh-ttse": {
       "packages": [
@@ -274156,32 +273958,6 @@
       "verified_date": "2026-12-03",
       "verified_via": "README@main"
     },
-    "xiaobaga281/dsh-goal-iteration": {
-      "packages": [
-        {
-          "profile": "any",
-          "install": "dsh-goal-iteration",
-          "source": "npm:dsh-goal-iteration",
-          "command": "dsh plugin --profile any add dsh-goal-iteration"
-        }
-      ],
-      "status": "readme-verified",
-      "verified_date": "2026-12-03",
-      "verified_via": "README + npm registry"
-    },
-    "xiaopalu-max/dsh-local-font-studio": {
-      "packages": [
-        {
-          "profile": "web",
-          "install": "https://github.com/xiaopalu-max/dsh-local-font-studio",
-          "source": "github:xiaopalu-max/dsh-local-font-studio",
-          "command": "dsh plugin --profile web add github:xiaopalu-max/dsh-local-font-studio"
-        }
-      ],
-      "status": "readme-verified",
-      "verified_date": "2026-12-03",
-      "verified_via": "README@main"
-    },
     "xinhang725-code/dsh-commandcode": {
       "packages": [
         {
@@ -274196,43 +273972,37 @@
       "verified_via": "README@main"
     },
     "xinyanggl/dsh-http-request-visual": {
-      "packages": [
-        {
-          "profile": "desktop",
-          "install": "https://github.com/xinyangGL/dsh-http-request-visual",
-          "source": "github:xinyangGL/dsh-http-request-visual",
-          "command": "dsh plugin --profile desktop add github:xinyangGL/dsh-http-request-visual"
-        }
-      ],
+      "packages": [],
       "status": "readme-verified",
-      "verified_date": "2026-12-03",
-      "verified_via": "README@main"
+      "verified_date": "2026-12-16",
+      "verified_via": "README@main",
+      "verified_by": "review",
+      "install_mode": "manual",
+      "manual_instructions": "按上游 README：方式一在 DSH 内置市场（dshmarket）搜索「接口台」或 dsh-http-request-visual 一键安装；方式二从 Releases 下载 dsh-http-request-visual-0.14.32.tgz 后执行 `dsh plugin --profile desktop add <安装包绝对路径>`；方式三 git clone 后 `dsh plugin --profile desktop add link:<仓库目录>`。装完重启。"
     },
     "xty13114150041/dsh-agy-bridge": {
-      "packages": [
-        {
-          "profile": "desktop",
-          "install": "https://github.com/xty13114150041/dsh-agy-bridge",
-          "source": "github:xty13114150041/dsh-agy-bridge",
-          "command": "dsh plugin --profile desktop add github:xty13114150041/dsh-agy-bridge"
-        }
-      ],
+      "packages": [],
       "status": "readme-verified",
-      "verified_date": "2026-12-03",
-      "verified_via": "README@main"
+      "verified_date": "2026-12-16",
+      "verified_via": "README@HEAD paused status + local directory + external CLI",
+      "verified_by": "review",
+      "manual_instructions": "上游当前标注“暂停使用”，在官方 Antigravity CLI 能正常登录并通过实测前不建议启用。若仍要测试：先安装官方 agy CLI，运行 agy --version，必要时用 agy 或 agy acp --login 登录；再克隆仓库，在 DSH 插件页选择本地 dsh-agy-bridge 目录，按提示刷新或重启。",
+      "install_mode": "manual"
     },
     "xuanxiaoyu394955924/dsh-brevity": {
       "packages": [
         {
-          "profile": "any",
-          "install": "https://github.com/xuanxiaoyu394955924/dsh-brevity",
-          "source": "github:xuanxiaoyu394955924/dsh-brevity",
-          "command": "dsh plugin --profile any add github:xuanxiaoyu394955924/dsh-brevity"
+          "profile": "web",
+          "source": "npm:dsh-brevity",
+          "command": "dsh plugin --profile web add dsh-brevity",
+          "install": "dsh-brevity"
         }
       ],
       "status": "readme-verified",
-      "verified_date": "2026-12-03",
-      "verified_via": "README@main"
+      "verified_date": "2026-12-16",
+      "verified_via": "README@main + npm registry + GitHub repository tree",
+      "verified_by": "review",
+      "note": "README 使用 install 而非 add；按项目命令规范归一化为 dsh plugin --profile web add dsh-brevity。"
     },
     "xuduanfeng/dsh-go-layout-guard": {
       "packages": [
@@ -274248,17 +274018,13 @@
       "verified_via": "README + npm registry"
     },
     "xuetianhao98/deepseek-harness-statistic": {
-      "packages": [
-        {
-          "profile": "desktop",
-          "install": "https://github.com/xuetianhao98/deepseek-harness-statistic",
-          "source": "github:xuetianhao98/deepseek-harness-statistic",
-          "command": "dsh plugin --profile desktop add github:xuetianhao98/deepseek-harness-statistic"
-        }
-      ],
+      "packages": [],
       "status": "readme-verified",
-      "verified_date": "2026-12-03",
-      "verified_via": "README@main"
+      "verified_date": "2026-12-16",
+      "verified_via": "README@HEAD",
+      "verified_by": "review",
+      "install_mode": "manual",
+      "manual_instructions": "按上游 README：在 DSH 的 Plugins → Add plugin 中选择该 package 目录，或使用 plugin manager 的 install_bundle 并传入该 package 目录的绝对路径。"
     },
     "yangdw2024/dsh-plugin-marginalia": {
       "packages": [
@@ -274315,15 +274081,16 @@
     "yzz521/dsh-workbench": {
       "packages": [
         {
-          "profile": "web",
-          "install": "https://github.com/yzz521/dsh-workbench",
-          "source": "github:yzz521/dsh-workbench",
-          "command": "dsh plugin --profile web add github:yzz521/dsh-workbench"
+          "profile": "desktop",
+          "source": "npm:dsh-den-workbench",
+          "command": "dsh plugin --profile desktop add dsh-den-workbench",
+          "install": "dsh-den-workbench"
         }
       ],
       "status": "readme-verified",
-      "verified_date": "2026-12-03",
-      "verified_via": "README@main"
+      "verified_date": "2026-12-16",
+      "verified_via": "README@main + npm registry",
+      "verified_by": "review"
     },
     "zealerft/dsh-worktree-manager": {
       "packages": [
@@ -274358,17 +274125,13 @@
       "verified_via": "README@main"
     },
     "zgsgs/dsh-voice-desk": {
-      "packages": [
-        {
-          "profile": "web",
-          "install": "@zgsgs/dsh-voice-desk",
-          "source": "npm:@zgsgs/dsh-voice-desk",
-          "command": "dsh plugin --profile web add @zgsgs/dsh-voice-desk"
-        }
-      ],
+      "packages": [],
       "status": "readme-verified",
-      "verified_date": "2026-12-03",
-      "verified_via": "README + npm registry"
+      "verified_date": "2026-12-16",
+      "verified_via": "README@HEAD + npm registry",
+      "verified_by": "review",
+      "install_mode": "manual",
+      "manual_instructions": "按上游 README：先运行 `npm install @zgsgs/dsh-voice-desk`，再把 `@zgsgs/dsh-voice-desk` 加入目标 profile 的 `dsh.profile.bundles`，然后启动该 profile。不要直接把 README 中的 `<repo-url-or-path>` 占位符当作可执行安装目标。"
     },
     "zxrqqzz/dsh-pwsh-optimizer": {
       "packages": [
@@ -279568,42 +279331,39 @@
       "packages": [
         {
           "profile": "desktop",
-          "install": "@jadense/dsh-science",
-          "source": "npm:@jadense/dsh-science",
-          "command": "dsh plugin --profile desktop add @jadense/dsh-science"
+          "source": "npm:@jadense/science",
+          "command": "dsh plugin --profile desktop add @jadense/science",
+          "install": "@jadense/science"
         }
       ],
       "status": "readme-verified",
-      "verified_date": "2026-12-03",
-      "verified_via": "README + npm registry"
+      "verified_date": "2026-12-16",
+      "verified_via": "README@main + npm registry",
+      "verified_by": "review",
+      "note": "v1.0.4 起 npm 包名由 @jadense/dsh-science 改为 @jadense/science；按策略去除 README 中的 @1.0.4 版本钉。"
     },
     "loftspire/dsh-extension-inventory": {
       "packages": [
         {
           "profile": "desktop",
-          "install": "git+https://github.com/loftspire/dsh-github-inventory.git",
-          "source": "url:git+https://github.com/loftspire/dsh-github-inventory.git",
-          "command": "dsh plugin --profile desktop add \"git+https://github.com/loftspire/dsh-github-inventory.git\""
+          "source": "github:loftspire/dsh-extension-inventory",
+          "command": "dsh plugin --profile desktop add github:loftspire/dsh-extension-inventory",
+          "install": "https://github.com/loftspire/dsh-extension-inventory"
         }
       ],
       "status": "readme-verified",
-      "verified_date": "2026-11-21",
-      "verified_via": "review",
+      "verified_date": "2026-12-16",
+      "verified_via": "README@main + GitHub repository tree",
       "verified_by": "review"
     },
     "officesdk/officesdk-plugin": {
-      "packages": [
-        {
-          "profile": "desktop",
-          "source": "npm:@officesdk/officesdk-plugin-dsh",
-          "command": "dsh plugin --profile desktop add @officesdk/officesdk-plugin-dsh",
-          "install": "@officesdk/officesdk-plugin-dsh"
-        }
-      ],
+      "packages": [],
       "status": "readme-verified",
-      "verified_date": "2026-11-26",
+      "verified_date": "2026-12-16",
       "verified_via": "README@main",
-      "verified_by": "ci-auto"
+      "verified_by": "review",
+      "install_mode": "manual",
+      "manual_instructions": "先打开一次 DSH、保存工作并完全退出；在 PowerShell 或终端执行 npx --yes @officesdk/officesdk-plugin@1.0.10 --host dsh；重新打开 DSH，在 Plugins 中确认 OfficeSDK 已启用。可加 --guide 只查看步骤，或加 --check 只检查版本、激活状态和兼容性。"
     },
     "pymodel/dsh-research-plugins": {
       "packages": [
@@ -280047,19 +279807,6 @@
       "verified_date": "2026-12-04",
       "verified_via": "README@HEAD"
     },
-    "laurence8023/dsh-ig5-badge-hider": {
-      "packages": [
-        {
-          "profile": "web",
-          "source": "npm:dsh-ig5-badge-hider",
-          "command": "dsh plugin --profile web add dsh-ig5-badge-hider",
-          "install": "dsh-ig5-badge-hider"
-        }
-      ],
-      "status": "readme-verified",
-      "verified_date": "2026-12-04",
-      "verified_via": "README@HEAD"
-    },
     "lawrsp/dsh-model-guard": {
       "packages": [
         {
@@ -280284,15 +280031,17 @@
     "ai-graveyard/dsh-skin-com": {
       "packages": [
         {
-          "profile": "web",
-          "source": "npm:dsh-skin-com",
-          "command": "dsh plugin --profile web add dsh-skin-com",
-          "install": "dsh-skin-com"
+          "profile": "desktop",
+          "source": "url:https://github.com/ai-graveyard/dsh-skin-com/releases/download/v0.2.0/dsh-skin-com-0.2.0.tgz",
+          "command": "dsh plugin --profile desktop add https://github.com/ai-graveyard/dsh-skin-com/releases/download/v0.2.0/dsh-skin-com-0.2.0.tgz",
+          "install": "https://github.com/ai-graveyard/dsh-skin-com/releases/download/v0.2.0/dsh-skin-com-0.2.0.tgz"
         }
       ],
       "status": "readme-verified",
-      "verified_date": "2026-12-04",
-      "verified_via": "README@HEAD"
+      "verified_date": "2026-12-16",
+      "verified_via": "README@main",
+      "verified_by": "review",
+      "note": "README 安装节改为 Release tarball 直连（desktop profile，Linux Web 用户换 --profile web）；npm 包 dsh-skin-com 仍存在且 repository 指向本仓库（directory plugin），但 README 不再记录 npm 安装。"
     },
     "endlessstary/dsh-whale-heart": {
       "packages": [
@@ -280330,18 +280079,13 @@
       "manual_instructions": "git clone 仓库后，在 DSH 插件面板「添加插件」选择 minicpm-cook/plugin 本地目录（或用 plugin_manager install_bundle 传绝对路径）；无 npm 发布，纯本地目录形态"
     },
     "robeson1010/dsh-wow-bridge": {
-      "packages": [
-        {
-          "profile": "web",
-          "source": "github:robeson1010/dsh-wow-bridge#path:/dsh-web",
-          "command": "dsh plugin --profile web add https://github.com/robeson1010/dsh-wow-bridge#path:/dsh-web",
-          "install": "https://github.com/robeson1010/dsh-wow-bridge#path:/dsh-web"
-        }
-      ],
+      "packages": [],
       "status": "readme-verified",
-      "verified_date": "2026-12-04",
-      "verified_via": "review",
-      "verified_by": "review"
+      "verified_date": "2026-12-16",
+      "verified_by": "review",
+      "install_mode": "manual",
+      "verified_via": "README@main + index.json + dsh-web/package.json",
+      "manual_instructions": "按上游 README：先打开仓库根 index.json，读取当前版本的 source.commit 与 source.path，再执行 dsh plugin --profile <你的 profile> add \"git+https://github.com/robeson1010/dsh-wow-bridge.git#<完整提交号>&path:/<source.path>\"；当前插件目录为 dsh-web。不要使用省略提交号或分支名的地址。"
     },
     "elegy17/dsh-root-bridge": {
       "packages": [],
@@ -282831,20 +282575,6 @@
       "verified_date": "2026-12-04",
       "verified_via": "README + npm registry"
     },
-    "lh1314-china/dsh-powang": {
-      "packages": [
-        {
-          "profile": "web",
-          "source": "npm:dsh-powang",
-          "install": "dsh-powang",
-          "command": "dsh plugin --profile web add dsh-powang"
-        }
-      ],
-      "status": "readme-verified",
-      "verified_date": "2026-12-04",
-      "verified_via": "README + npm registry",
-      "note": "官方 dshRange 下未声明 engines.dsh 视为不受限；身份由仓库/包名/README 对应关系核实，不是实机兼容验收。"
-    },
     "nioyastra/dsh-rewind-chat": {
       "packages": [
         {
@@ -284660,14 +284390,15 @@
       "packages": [
         {
           "profile": "web",
-          "install": "https://github.com/rushxai/dsh-camera",
           "source": "github:rushxai/dsh-camera",
-          "command": "dsh plugin --profile web add 'github:rushxai/dsh-camera'"
+          "command": "dsh plugin --profile web add github:rushxai/dsh-camera",
+          "install": "https://github.com/rushxai/dsh-camera"
         }
       ],
       "status": "readme-verified",
-      "verified_date": "2026-11-21",
-      "verified_via": "README@main"
+      "verified_date": "2026-12-16",
+      "verified_via": "README@HEAD + GitHub 301 redirect + package.json",
+      "verified_by": "review"
     },
     "ceruleancode/dsh-backup": {
       "packages": [
@@ -286845,15 +286576,15 @@
       "packages": [
         {
           "profile": "web",
-          "source": "github:lightrabbit/dsh-session-webhook",
-          "command": "dsh plugin --profile web add github:lightrabbit/dsh-session-webhook",
-          "install": "https://github.com/lightrabbit/dsh-session-webhook"
+          "source": "npm:dsh-session-webhook",
+          "command": "dsh plugin --profile web add dsh-session-webhook",
+          "install": "dsh-session-webhook"
         }
       ],
       "status": "readme-verified",
-      "verified_date": "2026-12-05",
-      "verified_via": "README@master",
-      "verified_by": "ci-auto"
+      "verified_date": "2026-12-16",
+      "verified_via": "README@master + npm registry",
+      "verified_by": "review"
     },
     "lihangmissu/dsh-bmad-orchestrator": {
       "packages": [
@@ -287368,32 +287099,6 @@
       "verified_date": "2026-12-05",
       "verified_via": "README + npm registry"
     },
-    "kaerf15/dsh-geek-ui": {
-      "packages": [
-        {
-          "profile": "web",
-          "source": "npm:dsh-geek-archive",
-          "install": "dsh-geek-archive",
-          "command": "dsh plugin --profile web add dsh-geek-archive"
-        },
-        {
-          "profile": "web",
-          "source": "npm:dsh-geek-header",
-          "install": "dsh-geek-header",
-          "command": "dsh plugin --profile web add dsh-geek-header"
-        },
-        {
-          "profile": "web",
-          "source": "npm:dsh-geek-sidebar",
-          "install": "dsh-geek-sidebar",
-          "command": "dsh plugin --profile web add dsh-geek-sidebar"
-        }
-      ],
-      "status": "readme-verified",
-      "verified_date": "2026-12-05",
-      "verified_via": "README + npm registry",
-      "note": "官方 dshRange 下未声明 engines.dsh 视为不受限；身份由仓库/包名/README 对应关系核实，不是实机兼容验收。"
-    },
     "provon/provon": {
       "packages": [
         {
@@ -287446,20 +287151,15 @@
       "packages": [
         {
           "profile": "web",
-          "source": "github:liangTc/dsh-become-human#path:/plugins/become-human",
-          "install": "https://github.com/liangTc/dsh-become-human#path:/plugins/become-human",
-          "command": "dsh plugin --profile web add \"github:liangTc/dsh-become-human#path:/plugins/become-human\""
-        },
-        {
-          "profile": "web",
-          "source": "github:liangTc/dsh-become-human#path:/plugins/become-human-web",
-          "install": "https://github.com/liangTc/dsh-become-human#path:/plugins/become-human-web",
-          "command": "dsh plugin --profile web add \"github:liangTc/dsh-become-human#path:/plugins/become-human-web\""
+          "source": "npm:dsh-become-human-web",
+          "install": "dsh-become-human-web",
+          "command": "dsh plugin --profile web add dsh-become-human-web"
         }
       ],
       "status": "readme-verified",
-      "verified_date": "2026-12-05",
-      "verified_via": "README + Git commit"
+      "verified_date": "2026-12-16",
+      "verified_via": "README@HEAD + npm registry repository directory match",
+      "verified_by": "review"
     },
     "lifan-builds/agent-autofill": {
       "packages": [
@@ -287520,57 +287220,58 @@
     "kangyishuai/dsh-plugins": {
       "packages": [
         {
-          "profile": "web",
+          "profile": "desktop",
           "source": "npm:@kangyishuai/dsh-advisor",
           "install": "@kangyishuai/dsh-advisor",
-          "command": "dsh plugin --profile web add \"@kangyishuai/dsh-advisor\""
+          "command": "dsh plugin --profile desktop add @kangyishuai/dsh-advisor"
         },
         {
-          "profile": "web",
+          "profile": "desktop",
           "source": "npm:@kangyishuai/dsh-artifacts",
           "install": "@kangyishuai/dsh-artifacts",
-          "command": "dsh plugin --profile web add \"@kangyishuai/dsh-artifacts\""
+          "command": "dsh plugin --profile desktop add @kangyishuai/dsh-artifacts"
         },
         {
-          "profile": "web",
+          "profile": "desktop",
           "source": "npm:@kangyishuai/dsh-btw",
           "install": "@kangyishuai/dsh-btw",
-          "command": "dsh plugin --profile web add \"@kangyishuai/dsh-btw\""
+          "command": "dsh plugin --profile desktop add @kangyishuai/dsh-btw"
         },
         {
-          "profile": "web",
+          "profile": "desktop",
           "source": "npm:@kangyishuai/dsh-casefile",
           "install": "@kangyishuai/dsh-casefile",
-          "command": "dsh plugin --profile web add \"@kangyishuai/dsh-casefile\""
+          "command": "dsh plugin --profile desktop add @kangyishuai/dsh-casefile"
         },
         {
-          "profile": "web",
+          "profile": "desktop",
           "source": "npm:@kangyishuai/dsh-next-step",
           "install": "@kangyishuai/dsh-next-step",
-          "command": "dsh plugin --profile web add \"@kangyishuai/dsh-next-step\""
+          "command": "dsh plugin --profile desktop add @kangyishuai/dsh-next-step"
         },
         {
-          "profile": "web",
+          "profile": "desktop",
           "source": "npm:@kangyishuai/dsh-projects",
           "install": "@kangyishuai/dsh-projects",
-          "command": "dsh plugin --profile web add \"@kangyishuai/dsh-projects\""
+          "command": "dsh plugin --profile desktop add @kangyishuai/dsh-projects"
         },
         {
-          "profile": "web",
+          "profile": "desktop",
           "source": "npm:@kangyishuai/dsh-session-delete",
           "install": "@kangyishuai/dsh-session-delete",
-          "command": "dsh plugin --profile web add \"@kangyishuai/dsh-session-delete\""
+          "command": "dsh plugin --profile desktop add @kangyishuai/dsh-session-delete"
         },
         {
-          "profile": "web",
+          "profile": "desktop",
           "source": "npm:@kangyishuai/dsh-session-rewind",
           "install": "@kangyishuai/dsh-session-rewind",
-          "command": "dsh plugin --profile web add \"@kangyishuai/dsh-session-rewind\""
+          "command": "dsh plugin --profile desktop add @kangyishuai/dsh-session-rewind"
         }
       ],
       "status": "readme-verified",
-      "verified_date": "2026-12-05",
-      "verified_via": "README + npm registry",
+      "verified_date": "2026-12-16",
+      "verified_via": "package READMEs@HEAD + npm registry repository directories",
+      "verified_by": "review",
       "note": "官方 dshRange 下未声明 engines.dsh 视为不受限；身份由仓库/包名/README 对应关系核实，不是实机兼容验收。"
     },
     "liushqaq/dsh-anywhere-hub": {
@@ -287642,17 +287343,13 @@
       "verified_via": "README + Git commit"
     },
     "liuyong0426/dsh-remote-control": {
-      "packages": [
-        {
-          "profile": "web",
-          "source": "github:liuyong0426/dsh-remote-control",
-          "install": "https://github.com/liuyong0426/dsh-remote-control",
-          "command": "dsh plugin --profile web add github:liuyong0426/dsh-remote-control"
-        }
-      ],
+      "packages": [],
       "status": "readme-verified",
-      "verified_date": "2026-12-05",
-      "verified_via": "README + Git commit"
+      "verified_date": "2026-12-16",
+      "verified_via": "README@main",
+      "verified_by": "review",
+      "install_mode": "manual",
+      "manual_instructions": "按上游 README：npm 包 @liuyong0426/dsh-remote-control 尚未发布（registry 确认 404），当前只能源码安装。git clone 本仓库，pnpm install --frozen-lockfile && pnpm build，然后在 DSH 桌面版「插件 → 添加插件」填仓库目录路径（link 方式），重启 DSH；桌面应用与 dsh web 各自 profile 需分别安装。"
     },
     "liuyue-feilengxue/dsh-session-artifact-folders": {
       "packages": [
@@ -288453,80 +288150,81 @@
         {
           "profile": "web",
           "source": "npm:@lukstei/dsh-client-favicon",
-          "install": "@lukstei/dsh-client-favicon",
-          "command": "dsh plugin --profile web add \"@lukstei/dsh-client-favicon\""
+          "command": "dsh plugin --profile web add @lukstei/dsh-client-favicon",
+          "install": "@lukstei/dsh-client-favicon"
+        },
+        {
+          "profile": "web",
+          "source": "npm:@lukstei/dsh-client-hint-quote",
+          "command": "dsh plugin --profile web add @lukstei/dsh-client-hint-quote",
+          "install": "@lukstei/dsh-client-hint-quote"
         },
         {
           "profile": "web",
           "source": "npm:@lukstei/dsh-client-kanban",
-          "install": "@lukstei/dsh-client-kanban",
-          "command": "dsh plugin --profile web add \"@lukstei/dsh-client-kanban\""
+          "command": "dsh plugin --profile web add @lukstei/dsh-client-kanban",
+          "install": "@lukstei/dsh-client-kanban"
         },
         {
           "profile": "web",
           "source": "npm:@lukstei/dsh-client-notify",
-          "install": "@lukstei/dsh-client-notify",
-          "command": "dsh plugin --profile web add \"@lukstei/dsh-client-notify\""
-        },
-        {
-          "profile": "web",
-          "source": "npm:@lukstei/dsh-client-pwa",
-          "install": "@lukstei/dsh-client-pwa",
-          "command": "dsh plugin --profile web add \"@lukstei/dsh-client-pwa\""
+          "command": "dsh plugin --profile web add @lukstei/dsh-client-notify",
+          "install": "@lukstei/dsh-client-notify"
         },
         {
           "profile": "web",
           "source": "npm:@lukstei/dsh-client-review-git",
-          "install": "@lukstei/dsh-client-review-git",
-          "command": "dsh plugin --profile web add \"@lukstei/dsh-client-review-git\""
+          "command": "dsh plugin --profile web add @lukstei/dsh-client-review-git",
+          "install": "@lukstei/dsh-client-review-git"
         },
         {
           "profile": "web",
-          "source": "npm:@lukstei/dsh-client-split-view",
-          "install": "@lukstei/dsh-client-split-view",
-          "command": "dsh plugin --profile web add \"@lukstei/dsh-client-split-view\""
-        },
-        {
-          "profile": "web",
-          "source": "npm:@lukstei/dsh-debug",
-          "install": "@lukstei/dsh-debug",
-          "command": "dsh plugin --profile web add \"@lukstei/dsh-debug\""
+          "source": "npm:@lukstei/dsh-client-session-tabs",
+          "command": "dsh plugin --profile web add @lukstei/dsh-client-session-tabs",
+          "install": "@lukstei/dsh-client-session-tabs"
         },
         {
           "profile": "web",
           "source": "npm:@lukstei/dsh-log",
-          "install": "@lukstei/dsh-log",
-          "command": "dsh plugin --profile web add \"@lukstei/dsh-log\""
+          "command": "dsh plugin --profile web add @lukstei/dsh-log",
+          "install": "@lukstei/dsh-log"
         },
         {
           "profile": "web",
           "source": "npm:@lukstei/dsh-schedule-script",
-          "install": "@lukstei/dsh-schedule-script",
-          "command": "dsh plugin --profile web add \"@lukstei/dsh-schedule-script\""
+          "command": "dsh plugin --profile web add @lukstei/dsh-schedule-script",
+          "install": "@lukstei/dsh-schedule-script"
         },
         {
           "profile": "web",
           "source": "npm:@lukstei/dsh-scratch-dir",
-          "install": "@lukstei/dsh-scratch-dir",
-          "command": "dsh plugin --profile web add \"@lukstei/dsh-scratch-dir\""
+          "command": "dsh plugin --profile web add @lukstei/dsh-scratch-dir",
+          "install": "@lukstei/dsh-scratch-dir"
         },
         {
           "profile": "web",
           "source": "npm:@lukstei/dsh-session-handoff",
-          "install": "@lukstei/dsh-session-handoff",
-          "command": "dsh plugin --profile web add \"@lukstei/dsh-session-handoff\""
+          "command": "dsh plugin --profile web add @lukstei/dsh-session-handoff",
+          "install": "@lukstei/dsh-session-handoff"
+        },
+        {
+          "profile": "web",
+          "source": "npm:@lukstei/dsh-sidecar",
+          "command": "dsh plugin --profile web add @lukstei/dsh-sidecar",
+          "install": "@lukstei/dsh-sidecar"
         },
         {
           "profile": "web",
           "source": "npm:@lukstei/dsh-yaml-workflow",
-          "install": "@lukstei/dsh-yaml-workflow",
-          "command": "dsh plugin --profile web add \"@lukstei/dsh-yaml-workflow\""
+          "command": "dsh plugin --profile web add @lukstei/dsh-yaml-workflow",
+          "install": "@lukstei/dsh-yaml-workflow"
         }
       ],
       "status": "readme-verified",
-      "verified_date": "2026-12-05",
-      "verified_via": "README + npm registry",
-      "note": "官方 dshRange 下未声明 engines.dsh 视为不受限；身份由仓库/包名/README 对应关系核实，不是实机兼容验收。"
+      "verified_date": "2026-12-16",
+      "verified_via": "README@HEAD + npm registry + GitHub tree",
+      "verified_by": "review",
+      "note": "按一条命令一个包拆分；starter set 的跨行反斜杠已归一为单行命令。"
     },
     "mayufeng2595/dsh-commit-plugin": {
       "packages": [
@@ -289525,14 +289223,14 @@
       "packages": [
         {
           "profile": "web",
-          "source": "github:littlemosquito123/reportgem-global-research#path:/dsh-plugin",
-          "command": "dsh plugin --profile web add github:littlemosquito123/reportgem-global-research#path:/dsh-plugin",
-          "install": "https://github.com/littlemosquito123/reportgem-global-research#path:/dsh-plugin"
+          "source": "npm:dsh-plugin-reportgem-global-research",
+          "install": "dsh-plugin-reportgem-global-research",
+          "command": "dsh plugin --profile web add dsh-plugin-reportgem-global-research"
         }
       ],
       "status": "readme-verified",
-      "verified_date": "2026-12-06",
-      "verified_via": "review",
+      "verified_date": "2026-12-16",
+      "verified_via": "dsh-plugin/README@HEAD + npm registry repository directory match",
       "verified_by": "review"
     },
     "eastnexus-dev/dsh-llamacpp-bridge": {
@@ -291993,17 +291691,13 @@
       "note": "官方 dshRange 下未声明 engines.dsh 视为不受限；身份由仓库/包名/README 对应关系核实，不是实机兼容验收。"
     },
     "rar-zip/mcu-docs-mcp": {
-      "packages": [
-        {
-          "profile": "web",
-          "source": "github:rar-zip/mcu-docs-mcp#path:/dsh-plugin",
-          "install": "https://github.com/rar-zip/mcu-docs-mcp#path:/dsh-plugin",
-          "command": "dsh plugin --profile web add \"github:rar-zip/mcu-docs-mcp#path:/dsh-plugin\""
-        }
-      ],
+      "packages": [],
       "status": "readme-verified",
-      "verified_date": "2026-12-06",
-      "verified_via": "README + Git commit"
+      "verified_date": "2026-12-16",
+      "verified_via": "README@main + dsh-plugin/README.md + GitHub Release v0.9.7",
+      "verified_by": "review",
+      "install_mode": "manual",
+      "manual_instructions": "按上游 Release 安装：打开 https://github.com/rar-zip/mcu-docs-mcp/releases/latest，下载 dsh-mcu-docs-<版本>.tgz；然后在 DSH 插件管理页选择该本地归档，或在归档所在目录执行 dsh plugin --profile <你的 profile> add ./dsh-mcu-docs-<版本>.tgz。README 中的 dsh plugin add dsh-mcu-docs 当前不可用，因为 npm 包返回 404。"
     },
     "stijnus/dsh-composer-snippets": {
       "packages": [
@@ -294472,62 +294166,61 @@
       "packages": [
         {
           "profile": "web",
-          "install": "dsh-starlite",
-          "source": "npm:dsh-starlite",
-          "command": "dsh plugin --profile web add dsh-starlite"
+          "source": "npm:starlite-desktop",
+          "command": "dsh plugin --profile web add starlite-desktop",
+          "install": "starlite-desktop"
         }
       ],
       "status": "readme-verified",
-      "verified_date": "2026-11-21",
-      "verified_via": "review",
+      "verified_date": "2026-12-16",
+      "verified_via": "README@main + npm registry + packages/dsh-plugin/package.json",
       "verified_by": "review"
     },
     "stijnus/dsh-workspace-studio": {
       "packages": [
         {
           "profile": "web",
-          "install": "dsh-move-to-workspace",
-          "source": "npm:dsh-move-to-workspace",
-          "command": "dsh plugin --profile web add dsh-move-to-workspace"
+          "source": "npm:dsh-workspace-studio",
+          "command": "dsh plugin --profile web add dsh-workspace-studio",
+          "install": "dsh-workspace-studio"
         }
       ],
       "status": "readme-verified",
-      "verified_date": "2026-10-26",
-      "verified_via": "README@main + npm registry (dsh-move-to-workspace@0.1.11)",
+      "verified_date": "2026-12-16",
+      "verified_via": "README@main + npm registry",
+      "verified_by": "review",
       "tasks": [
         "move conversation to workspace",
         "move session",
         "workspace picker",
         "移动会话",
         "移动到工作区"
-      ]
+      ],
+      "note": "包名已从 dsh-move-to-workspace 迁移为 dsh-workspace-studio；旧包仍可安装但已 deprecated。"
     },
     "iamwuzhanglin/dsh-session-recycler-cross": {
-      "packages": [
-        {
-          "profile": "web",
-          "install": "https://github.com/iamwuzhanglin/dsh-session-recycler-cross",
-          "source": "github:iamwuzhanglin/dsh-session-recycler-cross",
-          "command": "dsh plugin --profile web add github:iamwuzhanglin/dsh-session-recycler-cross"
-        }
-      ],
+      "packages": [],
       "status": "readme-verified",
-      "verified_date": "2026-11-21",
-      "verified_via": "README@main"
+      "verified_date": "2026-12-16",
+      "verified_via": "README@main + GitHub release API",
+      "verified_by": "review",
+      "install_mode": "manual",
+      "manual_instructions": "克隆仓库源码到本机稳定目录；在目标 profile 的 package.json 中登记 \"dsh-session-recycler\": \"link:<源码目录绝对路径>\"，并把 \"dsh-session-recycler\" 加入 dsh.profile.bundles；保存后重启 DSH。上游推荐的 zip/cmd 安装器在当前 README 没有下载地址，且 latest release 实际只有 .tgz 插件包，需等待上游澄清。"
     },
     "luorenyu/dsh-supertools": {
       "packages": [
         {
           "profile": "desktop",
-          "install": "@renyuluo/dsh-deepsearch",
-          "source": "npm:@renyuluo/dsh-deepsearch",
-          "command": "dsh plugin --profile desktop add @renyuluo/dsh-deepsearch"
+          "source": "url:https://github.com/luorenyu/dsh-supertools.git#v0.3.0",
+          "command": "dsh plugin --profile desktop add 'https://github.com/luorenyu/dsh-supertools.git#v0.3.0'",
+          "install": "https://github.com/luorenyu/dsh-supertools.git#v0.3.0"
         }
       ],
       "status": "readme-verified",
-      "verified_date": "2026-11-21",
-      "verified_via": "review",
-      "verified_by": "review"
+      "verified_date": "2026-12-16",
+      "verified_via": "README@main + USAGE.md",
+      "verified_by": "review",
+      "note": "上游 0.3.0 明确改用 GitHub tag；USAGE.md 同时声明不要使用 unscoped 包名，也不要声称 npm 可用于 0.3.0。"
     },
     "ttianyu2/dsh-skill-router": {
       "packages": [],
@@ -294654,15 +294347,15 @@
       "packages": [
         {
           "profile": "web",
-          "source": "npm:argo-search",
-          "command": "dsh plugin --profile web add argo-search",
-          "install": "argo-search"
+          "source": "github:taxueseek/argo#path:packages/dsh-plugin",
+          "command": "dsh plugin --profile web add github:taxueseek/argo#path:packages/dsh-plugin",
+          "install": "https://github.com/taxueseek/argo#path:packages/dsh-plugin"
         }
       ],
       "status": "readme-verified",
-      "verified_date": "2026-12-10",
-      "verified_via": "README@main",
-      "verified_by": "ci-auto"
+      "verified_date": "2026-12-16",
+      "verified_via": "README@HEAD + GitHub path",
+      "verified_by": "review"
     },
     "tinqiao-oss/engramory": {
       "packages": [
@@ -297506,44 +297199,45 @@
       "packages": [
         {
           "profile": "web",
-          "source": "github:MaxFantastic/dsh-plugins#path:/packages/dsh-codex-balance-ring",
-          "install": "https://github.com/MaxFantastic/dsh-plugins#path:/packages/dsh-codex-balance-ring",
-          "command": "dsh plugin --profile web add \"github:MaxFantastic/dsh-plugins#path:/packages/dsh-codex-balance-ring\""
+          "source": "url:https://github.com/MaxFantastic/dsh-plugins/releases/download/dsh-codex-balance-ring-v0.1.4/dsh-codex-balance-ring-0.1.4.tgz",
+          "command": "dsh plugin --profile web add https://github.com/MaxFantastic/dsh-plugins/releases/download/dsh-codex-balance-ring-v0.1.4/dsh-codex-balance-ring-0.1.4.tgz",
+          "install": "https://github.com/MaxFantastic/dsh-plugins/releases/download/dsh-codex-balance-ring-v0.1.4/dsh-codex-balance-ring-0.1.4.tgz"
         },
         {
           "profile": "web",
-          "source": "github:MaxFantastic/dsh-plugins#path:/packages/dsh-command-guard",
-          "install": "https://github.com/MaxFantastic/dsh-plugins#path:/packages/dsh-command-guard",
-          "command": "dsh plugin --profile web add \"github:MaxFantastic/dsh-plugins#path:/packages/dsh-command-guard\""
+          "source": "url:https://github.com/MaxFantastic/dsh-plugins/releases/download/dsh-dual-mode-v0.2.2/dsh-dual-mode-0.2.2.tgz",
+          "command": "dsh plugin --profile web add https://github.com/MaxFantastic/dsh-plugins/releases/download/dsh-dual-mode-v0.2.2/dsh-dual-mode-0.2.2.tgz",
+          "install": "https://github.com/MaxFantastic/dsh-plugins/releases/download/dsh-dual-mode-v0.2.2/dsh-dual-mode-0.2.2.tgz"
         },
         {
           "profile": "web",
-          "source": "github:MaxFantastic/dsh-plugins#path:/packages/dsh-dual-mode",
-          "install": "https://github.com/MaxFantastic/dsh-plugins#path:/packages/dsh-dual-mode",
-          "command": "dsh plugin --profile web add \"github:MaxFantastic/dsh-plugins#path:/packages/dsh-dual-mode\""
+          "source": "url:https://github.com/MaxFantastic/dsh-plugins/releases/download/dsh-command-guard-v0.1.1/dsh-command-guard-0.1.1.tgz",
+          "command": "dsh plugin --profile web add https://github.com/MaxFantastic/dsh-plugins/releases/download/dsh-command-guard-v0.1.1/dsh-command-guard-0.1.1.tgz",
+          "install": "https://github.com/MaxFantastic/dsh-plugins/releases/download/dsh-command-guard-v0.1.1/dsh-command-guard-0.1.1.tgz"
         },
         {
           "profile": "web",
-          "source": "github:MaxFantastic/dsh-plugins#path:/packages/dsh-eye-care",
-          "install": "https://github.com/MaxFantastic/dsh-plugins#path:/packages/dsh-eye-care",
-          "command": "dsh plugin --profile web add \"github:MaxFantastic/dsh-plugins#path:/packages/dsh-eye-care\""
+          "source": "url:https://github.com/MaxFantastic/dsh-plugins/releases/download/dsh-project-memory-v0.1.1/dsh-project-memory-0.1.1.tgz",
+          "command": "dsh plugin --profile web add https://github.com/MaxFantastic/dsh-plugins/releases/download/dsh-project-memory-v0.1.1/dsh-project-memory-0.1.1.tgz",
+          "install": "https://github.com/MaxFantastic/dsh-plugins/releases/download/dsh-project-memory-v0.1.1/dsh-project-memory-0.1.1.tgz"
         },
         {
           "profile": "web",
-          "source": "github:MaxFantastic/dsh-plugins#path:/packages/dsh-project-memory",
-          "install": "https://github.com/MaxFantastic/dsh-plugins#path:/packages/dsh-project-memory",
-          "command": "dsh plugin --profile web add \"github:MaxFantastic/dsh-plugins#path:/packages/dsh-project-memory\""
+          "source": "url:https://github.com/MaxFantastic/dsh-plugins/releases/download/dsh-turn-notify-v0.1.1/dsh-turn-notify-0.1.1.tgz",
+          "command": "dsh plugin --profile web add https://github.com/MaxFantastic/dsh-plugins/releases/download/dsh-turn-notify-v0.1.1/dsh-turn-notify-0.1.1.tgz",
+          "install": "https://github.com/MaxFantastic/dsh-plugins/releases/download/dsh-turn-notify-v0.1.1/dsh-turn-notify-0.1.1.tgz"
         },
         {
           "profile": "web",
-          "source": "github:MaxFantastic/dsh-plugins#path:/packages/dsh-turn-notify",
-          "install": "https://github.com/MaxFantastic/dsh-plugins#path:/packages/dsh-turn-notify",
-          "command": "dsh plugin --profile web add \"github:MaxFantastic/dsh-plugins#path:/packages/dsh-turn-notify\""
+          "source": "url:https://github.com/MaxFantastic/dsh-plugins/releases/download/dsh-eye-care-v0.1.1/dsh-eye-care-0.1.1.tgz",
+          "command": "dsh plugin --profile web add https://github.com/MaxFantastic/dsh-plugins/releases/download/dsh-eye-care-v0.1.1/dsh-eye-care-0.1.1.tgz",
+          "install": "https://github.com/MaxFantastic/dsh-plugins/releases/download/dsh-eye-care-v0.1.1/dsh-eye-care-0.1.1.tgz"
         }
       ],
       "status": "readme-verified",
-      "verified_date": "2026-12-10",
-      "verified_via": "README + Git commit"
+      "verified_date": "2026-12-16",
+      "verified_via": "README@main + release asset probes + GitHub repository tree",
+      "verified_by": "review"
     },
     "oak-liuhj/dsh-session-rollover": {
       "packages": [
@@ -297862,15 +297556,17 @@
     "zhioffical/dsh-context-roller": {
       "packages": [
         {
-          "profile": "web",
+          "profile": "desktop",
           "source": "github:ZhiOffical/dsh-context-roller",
-          "install": "https://github.com/ZhiOffical/dsh-context-roller",
-          "command": "dsh plugin --profile web add github:ZhiOffical/dsh-context-roller"
+          "command": "dsh plugin --profile desktop add github:ZhiOffical/dsh-context-roller",
+          "install": "https://github.com/ZhiOffical/dsh-context-roller"
         }
       ],
       "status": "readme-verified",
-      "verified_date": "2026-12-10",
-      "verified_via": "README + Git commit"
+      "verified_date": "2026-12-16",
+      "verified_via": "README@main + npm registry + package.json",
+      "verified_by": "review",
+      "note": "npm 包尚不存在；采用 README 明确给出的仓库安装路径，profile 按 desktop 修正"
     },
     "bauerelizabeth07139/dsh-pet-dafeiyu": {
       "packages": [
@@ -298215,15 +297911,16 @@
       "packages": [
         {
           "profile": "web",
-          "source": "github:geluoruixilan444-jpg/dsh-skilldex",
-          "install": "https://github.com/geluoruixilan444-jpg/dsh-skilldex",
-          "command": "dsh plugin --profile web add github:geluoruixilan444-jpg/dsh-skilldex"
+          "source": "npm:dsh-skilldex",
+          "command": "dsh plugin --profile web add dsh-skilldex",
+          "install": "dsh-skilldex"
         }
       ],
       "status": "readme-verified",
-      "verified_date": "2026-12-10",
-      "verified_via": "README + Git commit",
-      "note": "官方 dshRange 下未声明 engines.dsh 视为不受限；身份由仓库/包名/README 对应关系核实，不是实机兼容验收。"
+      "verified_date": "2026-12-16",
+      "verified_via": "README@main + npm registry",
+      "verified_by": "review",
+      "note": "README 使用 <profile> 占位；插件 client.platform=web，按 web 记录"
     },
     "gengwg/dsh-message-links": {
       "packages": [
@@ -298695,34 +298392,6 @@
       "verified_via": "README@review",
       "verified_by": "ai-review"
     },
-    "508729728qq/deskmate-bridge": {
-      "packages": [
-        {
-          "profile": "web",
-          "source": "npm:deskmate-bridge",
-          "command": "dsh plugin --profile web add deskmate-bridge",
-          "install": "deskmate-bridge"
-        }
-      ],
-      "status": "readme-verified",
-      "verified_date": "2026-12-11",
-      "verified_via": "README@review",
-      "verified_by": "ai-review"
-    },
-    "709814397-web/dsh-inline-ask": {
-      "packages": [
-        {
-          "profile": "web",
-          "source": "npm:dsh-inline-ask",
-          "command": "dsh plugin --profile web add dsh-inline-ask",
-          "install": "dsh-inline-ask"
-        }
-      ],
-      "status": "readme-verified",
-      "verified_date": "2026-12-11",
-      "verified_via": "README@review",
-      "verified_by": "ai-review"
-    },
     "a-0lie9-z/dsh-skill-hub": {
       "packages": [
         {
@@ -298862,18 +298531,13 @@
       "verified_by": "ai-review"
     },
     "fts-x/dsh-user-directive": {
-      "packages": [
-        {
-          "profile": "web",
-          "source": "npm:dsh-user-directive",
-          "command": "dsh plugin --profile web add dsh-user-directive",
-          "install": "dsh-user-directive"
-        }
-      ],
+      "packages": [],
       "status": "readme-verified",
-      "verified_date": "2026-12-11",
-      "verified_via": "README@review",
-      "verified_by": "ai-review"
+      "verified_date": "2026-12-16",
+      "verified_via": "README@main + npm registry",
+      "verified_by": "review",
+      "install_mode": "manual",
+      "manual_instructions": "按上游 README：下载 https://github.com/FTS-X/DSH-user-directive/archive/refs/heads/main.zip 并解压，或克隆仓库；然后在插件管理页 Plugins → Add plugin 中选择解压或克隆出的 DSH-user-directive 目录。安装后刷新页面。"
     },
     "goshawkgggg/dsh-fork": {
       "packages": [
@@ -298918,18 +298582,13 @@
       "verified_by": "ai-review"
     },
     "jirboy/dsh-work-supervisor": {
-      "packages": [
-        {
-          "profile": "web",
-          "source": "npm:dsh-work-supervisor",
-          "command": "dsh plugin --profile web add dsh-work-supervisor",
-          "install": "dsh-work-supervisor"
-        }
-      ],
+      "packages": [],
       "status": "readme-verified",
-      "verified_date": "2026-12-11",
-      "verified_via": "README@review",
-      "verified_by": "ai-review"
+      "verified_date": "2026-12-16",
+      "verified_via": "README@main + GitHub Releases API",
+      "verified_by": "review",
+      "install_mode": "manual",
+      "manual_instructions": "从 https://github.com/JIRBOY/dsh-work-supervisor/releases/download/v1.1.0/dsh-work-supervisor-1.1.0.tgz 下载 tarball；在 DSH“插件 → 添加插件”中粘贴该 .tgz 的绝对路径，或执行 dsh plugin --profile web add <该 tgz 的绝对路径>。安装依赖 @deepseek-ai/schemastery 时会联网。"
     },
     "jamesh-04/real-working-memory": {
       "packages": [
@@ -298966,18 +298625,13 @@
       "verified_by": "ai-review"
     },
     "lee2277-t/dsh-ocr-light": {
-      "packages": [
-        {
-          "profile": "desktop",
-          "source": "github:Lee2277-t/dsh-ocr-light",
-          "command": "dsh plugin --profile desktop add github:Lee2277-t/dsh-ocr-light",
-          "install": "https://github.com/Lee2277-t/dsh-ocr-light"
-        }
-      ],
+      "packages": [],
       "status": "readme-verified",
-      "verified_date": "2026-12-11",
-      "verified_via": "README@review",
-      "verified_by": "ai-review"
+      "verified_date": "2026-12-16",
+      "verified_via": "README@main",
+      "verified_by": "review",
+      "install_mode": "manual",
+      "manual_instructions": "按上游 README：npm 包 dsh-ocr-light 当前在 registry 不存在（404），README 首选安装路径不可用。可用 README 记录的手工方式：git clone 后 pnpm install，按 README「手工装」一节把插件以 link 挂入 desktop profile（在 profile 目录执行 pnpm install 并登记 bundle），重启 DSH。"
     },
     "lee2277-t/dsh-tool-gate": {
       "packages": [
@@ -299246,18 +298900,13 @@
       "verified_by": "ai-review"
     },
     "usenameisvery/dsh-permanent-session-delete": {
-      "packages": [
-        {
-          "profile": "web",
-          "source": "npm:dsh-permanent-session-delete",
-          "command": "dsh plugin --profile web add dsh-permanent-session-delete",
-          "install": "dsh-permanent-session-delete"
-        }
-      ],
+      "packages": [],
       "status": "readme-verified",
-      "verified_date": "2026-12-11",
-      "verified_via": "README@review",
-      "verified_by": "ai-review"
+      "verified_date": "2026-12-16",
+      "verified_via": "README@main",
+      "verified_by": "review",
+      "install_mode": "manual",
+      "manual_instructions": "克隆或下载仓库到本机后，打开 DSH 的 插件 → 添加插件，选择该仓库目录安装；如果界面没有自动加载新 bundle，重启 DSH。README 推荐的 npm 包当前在 registry 不存在，不能按包名安装。"
     },
     "w5u7/dsh-pet-eye": {
       "packages": [
@@ -299297,15 +298946,15 @@
       "packages": [
         {
           "profile": "web",
-          "source": "github:Xiaokang-one/dsh-flow-skin",
-          "command": "dsh plugin --profile web add github:Xiaokang-one/dsh-flow-skin",
-          "install": "https://github.com/Xiaokang-one/dsh-flow-skin"
+          "source": "npm:dsh-flow-skin",
+          "command": "dsh plugin --profile web add dsh-flow-skin",
+          "install": "dsh-flow-skin"
         }
       ],
       "status": "readme-verified",
-      "verified_date": "2026-12-11",
-      "verified_via": "README@review",
-      "verified_by": "ai-review"
+      "verified_date": "2026-12-16",
+      "verified_via": "README@main + npm registry",
+      "verified_by": "review"
     },
     "yuanhongsheng/dsh-settle-ledger": {
       "packages": [
@@ -299336,18 +298985,13 @@
       "verified_by": "ai-review"
     },
     "zhishulo/dsh-comfyui-art": {
-      "packages": [
-        {
-          "profile": "desktop",
-          "source": "npm:dsh-comfyui-art",
-          "command": "dsh plugin --profile desktop add dsh-comfyui-art",
-          "install": "dsh-comfyui-art"
-        }
-      ],
+      "packages": [],
       "status": "readme-verified",
-      "verified_date": "2026-12-11",
-      "verified_via": "README@review",
-      "verified_by": "ai-review"
+      "verified_date": "2026-12-16",
+      "verified_via": "README@main + npm registry",
+      "verified_by": "review",
+      "install_mode": "manual",
+      "manual_instructions": "克隆或下载仓库后，在 DSH 桌面端打开“设置 → 插件 → 添加插件”，选择仓库目录；本地调试可执行 dsh plugin --profile desktop add link:C:\\path\\to\\dsh-comfyui-art。上游 npm 命令标注为“发布到 npm 之后”才可用，当前不能使用。还需按 README 准备本地 ComfyUI 服务。"
     },
     "a903067276-rgb/dsh-auto-archive": {
       "packages": [
@@ -299591,21 +299235,16 @@
       "packages": [
         {
           "profile": "web",
-          "source": "npm:dsh-yg-workbench-puls",
-          "command": "dsh plugin --profile web add dsh-yg-workbench-puls",
-          "install": "dsh-yg-workbench-puls"
-        },
-        {
-          "profile": "desktop",
-          "source": "npm:dsh-yg-workbench-puls",
-          "command": "dsh plugin --profile desktop add dsh-yg-workbench-puls",
-          "install": "dsh-yg-workbench-puls"
+          "source": "github:dshlead3518/dsh-yg-workbench-puls",
+          "command": "dsh plugin --profile web add github:dshlead3518/dsh-yg-workbench-puls",
+          "install": "https://github.com/dshlead3518/dsh-yg-workbench-puls"
         }
       ],
       "status": "readme-verified",
-      "verified_date": "2026-12-11",
-      "verified_via": "README@review",
-      "verified_by": "ai-review"
+      "verified_date": "2026-12-16",
+      "verified_via": "README@main + package.json",
+      "verified_by": "review",
+      "note": "README 只给 GitHub 仓库安装提示；npm 包不存在，按项目 GitHub 裸地址策略记录"
     },
     "duduk233/mindmap-prompt": {
       "packages": [
@@ -299686,16 +299325,17 @@
     "forwardzz/dsh-clear-command": {
       "packages": [
         {
-          "profile": "web",
-          "source": "npm:dsh-clear-command",
-          "command": "dsh plugin --profile web add dsh-clear-command",
-          "install": "dsh-clear-command"
+          "profile": "tui",
+          "source": "github:forwardzz/dsh-clear-command",
+          "command": "dsh plugin --profile tui add github:forwardzz/dsh-clear-command",
+          "install": "https://github.com/forwardzz/dsh-clear-command"
         }
       ],
       "status": "readme-verified",
-      "verified_date": "2026-12-11",
-      "verified_via": "README@review",
-      "verified_by": "ai-review"
+      "verified_date": "2026-12-16",
+      "verified_via": "README@main",
+      "verified_by": "review",
+      "note": "npm 包 dsh-clear-command 在 registry 404，npm 目标不可用；README 明确记录 github 直连（tui profile，桌面版由 Electron 独占只能走 GUI）。"
     },
     "gosutry/dsh-message-amend": {
       "packages": [
@@ -299782,18 +299422,13 @@
       "verified_by": "ai-review"
     },
     "maratizna/dsh-expenses": {
-      "packages": [
-        {
-          "profile": "web",
-          "source": "npm:dsh-expenses-analytics",
-          "command": "dsh plugin --profile web add dsh-expenses-analytics",
-          "install": "dsh-expenses-analytics"
-        }
-      ],
+      "packages": [],
       "status": "readme-verified",
-      "verified_date": "2026-12-11",
-      "verified_via": "README@review",
-      "verified_by": "ai-review"
+      "verified_date": "2026-12-16",
+      "verified_via": "README@HEAD + npm registry",
+      "verified_by": "review",
+      "install_mode": "manual",
+      "manual_instructions": "按上游 README 的本地路径方式：先克隆或下载 maratizna/dsh-expenses 源码，然后运行 `dsh plugin --profile desktop add /path/to/dsh-expenses`，将路径替换为实际源码目录绝对路径。README 中的 npm 命令当前不可用，因为 dsh-expenses-analytics 在 npm registry 返回 404。"
     },
     "maxadrom/dsh-plugin-gigaam-stt": {
       "packages": [
@@ -299967,15 +299602,15 @@
       "packages": [
         {
           "profile": "web",
-          "source": "npm:dsh-skill-lister",
-          "command": "dsh plugin --profile web add dsh-skill-lister",
-          "install": "dsh-skill-lister"
+          "source": "github:qianziananfeng-lab/dsh-skill-lister",
+          "command": "dsh plugin --profile web add github:qianziananfeng-lab/dsh-skill-lister",
+          "install": "https://github.com/qianziananfeng-lab/dsh-skill-lister"
         }
       ],
       "status": "readme-verified",
-      "verified_date": "2026-12-11",
-      "verified_via": "README@review",
-      "verified_by": "ai-review"
+      "verified_date": "2026-12-16",
+      "verified_via": "README@main + GitHub repository tree",
+      "verified_by": "review"
     },
     "qiaoxingchong/dsh-skills-panel": {
       "packages": [
@@ -300202,18 +299837,13 @@
       "verified_by": "ai-review"
     },
     "oceanbase/powercontext": {
-      "packages": [
-        {
-          "profile": "web",
-          "source": "github:oceanbase/powercontext#path:/integrations/dsh/plugins/powercontext",
-          "command": "dsh plugin --profile web add github:oceanbase/powercontext#path:/integrations/dsh/plugins/powercontext",
-          "install": "https://github.com/oceanbase/powercontext#path:/integrations/dsh/plugins/powercontext"
-        }
-      ],
+      "packages": [],
       "status": "readme-verified",
-      "verified_date": "2026-12-11",
-      "verified_via": "review",
-      "verified_by": "review"
+      "verified_date": "2026-12-16",
+      "verified_via": "README@HEAD + npm registry 404 + integration manifest",
+      "verified_by": "review",
+      "manual_instructions": "先按 PowerContext README 安装 CLI/Server，例如 uv tool install --force \"powercontext[cli,server] @ git+https://github.com/oceanbase/powercontext.git@master\"。然后执行 powercontext setup dsh（或按文档指定 dsh web/desktop），让 CLI 安装 integrations/dsh/plugins/powercontext 并写入连接配置；重启 DSH 后用 /pc doctor 检查。npm 包 powercontext-dsh 当前 404，不要直接在插件页输入该包名。",
+      "install_mode": "manual"
     },
     "agentrq/agentrq": {
       "packages": [
@@ -300239,38 +299869,22 @@
       "manual_instructions": "Clone https://github.com/xiaods/k8e and from a checkout run `dsh plugin --profile web add ./plugins/deepseek-harness/packages/dsh-k8e-sandbox-bundle`. npm @k8e-sandbox/dsh-k8e-sandbox-bundle exists but packument omits repository, so no npm mapping. Do not add github #path: — package.json still uses workspace:* siblings."
     },
     "jingxuanc/causal-memory": {
-      "packages": [
-        {
-          "profile": "web",
-          "source": "github:jingxuanc/causal-memory#path:/dsh-plugin",
-          "command": "dsh plugin --profile web add github:jingxuanc/causal-memory#path:/dsh-plugin",
-          "install": "https://github.com/jingxuanc/causal-memory#path:/dsh-plugin"
-        }
-      ],
+      "packages": [],
       "status": "readme-verified",
-      "verified_date": "2026-12-11",
-      "verified_via": "review",
-      "verified_by": "review"
+      "verified_date": "2026-12-16",
+      "verified_via": "README@main + dsh-plugin/README.md",
+      "verified_by": "review",
+      "install_mode": "manual",
+      "manual_instructions": "按上游 README 与 dsh-plugin/README：先安装 causal-memory 二进制（推荐 `pip install causal-memory`，或从 GitHub Releases 下载预编译包放到 PATH）；再 git clone 本仓库，在仓库目录执行 `dsh plugin --profile web add \"$PWD/dsh-plugin\"`（link 方式安装），重启 dsh web。"
     },
     "ralirael/dsh-life-planner": {
-      "packages": [
-        {
-          "profile": "web",
-          "source": "github:ralirael/dsh-life-planner#path:/plugin",
-          "command": "dsh plugin --profile web add github:ralirael/dsh-life-planner#path:/plugin",
-          "install": "https://github.com/ralirael/dsh-life-planner#path:/plugin"
-        },
-        {
-          "profile": "web",
-          "source": "github:ralirael/dsh-life-planner#path:/study-preset",
-          "command": "dsh plugin --profile web add github:ralirael/dsh-life-planner#path:/study-preset",
-          "install": "https://github.com/ralirael/dsh-life-planner#path:/study-preset"
-        }
-      ],
+      "packages": [],
       "status": "readme-verified",
-      "verified_date": "2026-12-11",
-      "verified_via": "review",
-      "verified_by": "review"
+      "verified_date": "2026-12-16",
+      "verified_via": "README@main",
+      "verified_by": "review",
+      "install_mode": "manual",
+      "manual_instructions": "从 https://github.com/Ralirael/dsh-life-planner/releases/latest 下载 DSH 用的 dsh-life-planner 发布包（不要选 ChatGPT Desktop 包）并解压；在 DSH → 设置 → 插件 → 从本地安装中先安装 plugin 目录，再安装 study-preset 目录；两个 bundle 都装完后重启 DSH。"
     },
     "bowen-tagsys/dsh-research-kit": {
       "packages": [],
@@ -300282,32 +299896,22 @@
       "manual_instructions": "Clone https://github.com/Bowen-tagsys/dsh-research-kit and run `bash install.sh` (or `bash install.sh --full`). The script writes rules/skills and registers in-house plugins via symlink into the desktop profile; DSH 0.2.x rejects `dsh plugin --profile desktop add`. In-house packages dsh-export-page and dsh-ui-uplift are private and unpublished (npm 404)."
     },
     "lnice/agent-gui-team": {
-      "packages": [
-        {
-          "profile": "web",
-          "source": "github:lnice/agent-gui-team#path:/agent-gui-team",
-          "command": "dsh plugin --profile web add github:lnice/agent-gui-team#path:/agent-gui-team",
-          "install": "https://github.com/lnice/agent-gui-team#path:/agent-gui-team"
-        }
-      ],
+      "packages": [],
       "status": "readme-verified",
-      "verified_date": "2026-12-11",
-      "verified_via": "review",
-      "verified_by": "review"
+      "verified_date": "2026-12-16",
+      "verified_via": "README@main + agent-gui-team/README.md",
+      "verified_by": "review",
+      "install_mode": "manual",
+      "manual_instructions": "克隆 https://github.com/lnice/agent-gui-team.git；开发使用时执行 dsh plugin --profile desktop add link:<仓库克隆目录>/agent-gui-team，需要复制式安装时把 link: 改成 file:；随后在 cordis.patch.yml 配置 GUI、Bot 名单和默认人设，并重启或重载对应 profile。"
     },
     "zuomeizuoyang/legado-reader": {
-      "packages": [
-        {
-          "profile": "web",
-          "source": "github:zuomeizuoyang/legado-reader#path:/dsh-plugin",
-          "command": "dsh plugin --profile web add github:zuomeizuoyang/legado-reader#path:/dsh-plugin",
-          "install": "https://github.com/zuomeizuoyang/legado-reader#path:/dsh-plugin"
-        }
-      ],
+      "packages": [],
       "status": "readme-verified",
-      "verified_date": "2026-12-11",
-      "verified_via": "review",
-      "verified_by": "review"
+      "verified_date": "2026-12-16",
+      "verified_via": "README@main + dsh-plugin/README.md",
+      "verified_by": "review",
+      "install_mode": "manual",
+      "manual_instructions": "按上游 README：先 git clone https://github.com/zuomeizuoyang/legado-reader.git，进入仓库后在 dsh-plugin 目录执行 npm install；再用 DSH 插件管理入口选择该 dsh-plugin 目录，或按你的 profile 执行 dsh plugin --profile <你的 profile> add link:/绝对路径/legado-reader/dsh-plugin。上游说明该插件尚未在真实 DSH 环境完整验证。"
     },
     "wquguru/dsh-interview-coach": {
       "packages": [
@@ -302937,13 +302541,15 @@
         {
           "profile": "web",
           "source": "github:panjingyang7-cmd/jd-agent#path:/jd-agent",
-          "install": "https://github.com/panjingyang7-cmd/jd-agent#path:/jd-agent",
-          "command": "dsh plugin --profile web add \"github:panjingyang7-cmd/jd-agent#path:/jd-agent\""
+          "command": "dsh plugin --profile web add github:panjingyang7-cmd/jd-agent#path:/jd-agent",
+          "install": "https://github.com/panjingyang7-cmd/jd-agent#path:/jd-agent"
         }
       ],
       "status": "readme-verified",
-      "verified_date": "2026-12-11",
-      "verified_via": "README + Git commit"
+      "verified_date": "2026-12-16",
+      "verified_via": "jd-agent/README.md@main",
+      "verified_by": "review",
+      "note": "安装文档在 jd-agent/README.md 子页（主 README 77 行明确指向），记录 `git+https://github.com/panjingyang7-cmd/jd-agent.git#v1.8.0&path:/jd-agent`，按策略剥离 tag 钉、归一为裸仓库 + #path:。jd-agent/ 含 package.json（name dsh-plugin-jd-agent、repository directory 指该子路径）与 cordis.patch.yml。提取器未跟进子目录 README，属覆盖缺口。"
     },
     "sunlaoshi-123/novel-craft-dsh": {
       "packages": [
@@ -304124,13 +303730,14 @@
         {
           "profile": "web",
           "source": "npm:@westwall/dsh-friendly-expression",
-          "install": "@westwall/dsh-friendly-expression",
-          "command": "dsh plugin --profile web add \"@westwall/dsh-friendly-expression\""
+          "command": "dsh plugin --profile web add @westwall/dsh-friendly-expression",
+          "install": "@westwall/dsh-friendly-expression"
         }
       ],
       "status": "readme-verified",
-      "verified_date": "2026-12-11",
-      "verified_via": "README + npm registry"
+      "verified_date": "2026-12-16",
+      "verified_via": "README@HEAD + package README + npm registry",
+      "verified_by": "review"
     },
     "williamchen520/dsh-coding-tool": {
       "packages": [
@@ -304494,18 +304101,13 @@
       "verified_by": "review"
     },
     "dafeiyu1342/lianxi": {
-      "packages": [
-        {
-          "profile": "web",
-          "source": "github:dafeiyu1342/lianxi#path:/panel",
-          "command": "dsh plugin --profile web add github:dafeiyu1342/lianxi#path:/panel",
-          "install": "https://github.com/dafeiyu1342/lianxi#path:/panel"
-        }
-      ],
+      "packages": [],
       "status": "readme-verified",
-      "verified_date": "2026-12-11",
-      "verified_via": "review",
-      "verified_by": "review"
+      "verified_date": "2026-12-16",
+      "verified_via": "README@main + docs/INSTALL.md",
+      "verified_by": "review",
+      "install_mode": "manual",
+      "manual_instructions": "克隆 https://github.com/dafeiyu1342/lianxi.git 并确认 Node.js 不低于 22.13；在 DSH Plugin Manager 选择安装本地 bundle 目录，指向仓库内的 panel/ 目录，或让 agent 调用 plugin_manager 的 install_bundle 并传入 panel/ 绝对路径。该本地目录安装是链接，不要删除或移动仓库；安装后重启 DSH。"
     },
     "fangfang19/dsh-weisheng-scrm": {
       "packages": [
@@ -304553,14 +304155,14 @@
       "packages": [
         {
           "profile": "web",
-          "install": "smart-compaction",
-          "source": "npm:smart-compaction",
-          "command": "npx @deepseek-ai/dsh plugin --profile web add smart-compaction"
+          "source": "npm:cognitex",
+          "command": "dsh plugin --profile web add cognitex",
+          "install": "cognitex"
         }
       ],
       "status": "readme-verified",
-      "verified_date": "2026-11-21",
-      "verified_via": "review",
+      "verified_date": "2026-12-16",
+      "verified_via": "README@HEAD + npm registry",
       "verified_by": "review"
     },
     "stgmt/dsh-tokenplan-plugin": {
@@ -306868,18 +306470,13 @@
       "manual_instructions": "Download the zip from https://github.com/KXL946/dsh-multi-model-council/releases/latest, unzip to a stable directory (e.g. ~/.dsh/local-plugins/多模型协同插件), then DSH → Plugins → Add plugin → that directory. Refresh the page (Ctrl+R)."
     },
     "comeonzhj/dsh-recording-suite": {
-      "packages": [
-        {
-          "profile": "desktop",
-          "source": "github:comeonzhj/dsh-recording-suite#path:/plugin",
-          "command": "dsh plugin --profile desktop add github:comeonzhj/dsh-recording-suite#path:/plugin",
-          "install": "https://github.com/comeonzhj/dsh-recording-suite#path:/plugin"
-        }
-      ],
+      "packages": [],
       "status": "readme-verified",
-      "verified_date": "2026-12-12",
-      "verified_via": "review",
-      "verified_by": "review"
+      "verified_date": "2026-12-16",
+      "verified_via": "README@HEAD",
+      "verified_by": "review",
+      "install_mode": "manual",
+      "manual_instructions": "按上游 README：先克隆 https://github.com/comeonzhj/dsh-recording-suite.git，然后在 DSH 会话中执行 plugin_manager install_bundle，target 使用 dsh-recording-suite/plugin 的绝对路径；安装后刷新 DSH Web 页面。"
     },
     "czlovelyq/plugscan": {
       "packages": [],
@@ -306891,44 +306488,22 @@
       "manual_instructions": "git clone https://github.com/czlovelyq/plugscan.git then dsh plugin --profile desktop add <clone>/dsh-plugin (Python 3.9+ on PATH). The Host bundle is private @local/plugscan-dsh and needs the repo root beside dsh-plugin/ for the CLI."
     },
     "maopk/dsh-termux-kit": {
-      "packages": [
-        {
-          "profile": "web",
-          "source": "github:maopk/dsh-termux-kit#path:/plugins/dsh-filepanel-local",
-          "command": "dsh plugin --profile web add github:maopk/dsh-termux-kit#path:/plugins/dsh-filepanel-local",
-          "install": "https://github.com/maopk/dsh-termux-kit#path:/plugins/dsh-filepanel-local"
-        },
-        {
-          "profile": "web",
-          "source": "github:maopk/dsh-termux-kit#path:/plugins/dsh-mobile-local",
-          "command": "dsh plugin --profile web add github:maopk/dsh-termux-kit#path:/plugins/dsh-mobile-local",
-          "install": "https://github.com/maopk/dsh-termux-kit#path:/plugins/dsh-mobile-local"
-        },
-        {
-          "profile": "web",
-          "source": "github:maopk/dsh-termux-kit#path:/plugins/dsh-selflook-local",
-          "command": "dsh plugin --profile web add github:maopk/dsh-termux-kit#path:/plugins/dsh-selflook-local",
-          "install": "https://github.com/maopk/dsh-termux-kit#path:/plugins/dsh-selflook-local"
-        }
-      ],
+      "packages": [],
       "status": "readme-verified",
-      "verified_date": "2026-12-12",
-      "verified_via": "review",
-      "verified_by": "review"
+      "verified_date": "2026-12-16",
+      "verified_via": "README@master",
+      "verified_by": "review",
+      "install_mode": "manual",
+      "manual_instructions": "按上游 README：本仓库是 Android Termux 运维套件，不提供 dsh plugin add 安装命令。在 Termux 中 git clone 仓库后依次执行 bash tools/install-tools、bash tools/install-widgets，并按 README 配置 termux.properties、构建 Console/Bridge 两个 APK（需自备 android.jar）。plugins/ 下三个页面插件（dsh-mobile-local、dsh-selflook-local、dsh-filepanel-local）随套件工具体系使用，上游未给出独立安装命令。"
     },
     "mermergi/tts-server-for-dsh": {
-      "packages": [
-        {
-          "profile": "web",
-          "source": "github:mermergi/tts-server-for-dsh#path:/ttsrv-engine",
-          "command": "dsh plugin --profile web add github:mermergi/tts-server-for-dsh#path:/ttsrv-engine",
-          "install": "https://github.com/mermergi/tts-server-for-dsh#path:/ttsrv-engine"
-        }
-      ],
+      "packages": [],
       "status": "readme-verified",
-      "verified_date": "2026-12-12",
-      "verified_via": "review",
-      "verified_by": "review"
+      "verified_date": "2026-12-16",
+      "verified_via": "README@HEAD local directory + experimental voice setup",
+      "verified_by": "review",
+      "manual_instructions": "克隆或下载 mermergi/tts-server-for-dsh，把仓库中的 ttsrv-engine/ 目录放入 DSH 插件目录，或在插件管理器中选择该本地目录安装。重启 DSH，启用实验性语音朗读后再次重启，再按插件页面配置 TTS Server 引擎。",
+      "install_mode": "manual"
     },
     "metabolism-tools/workspace-metabolism": {
       "packages": [],
@@ -306949,18 +306524,13 @@
       "manual_instructions": "Requires dsh 0.1.7-rc.1+ and Node 22/24. Start dsh web once so the profile exists, then: curl -fsSLO https://github.com/psychiiii/dsh-three-window/releases/latest/download/dsh-three-window.sh && sh dsh-three-window.sh (choose 1 to install). Restart dsh web. @psychiiii/dsh-three-window is not on npm."
     },
     "renpengfei1027/dsh-web-notify": {
-      "packages": [
-        {
-          "profile": "web",
-          "source": "github:renpengfei1027/dsh-web-notify#path:/harness-notifier",
-          "command": "dsh plugin --profile web add github:renpengfei1027/dsh-web-notify#path:/harness-notifier",
-          "install": "https://github.com/renpengfei1027/dsh-web-notify#path:/harness-notifier"
-        }
-      ],
+      "packages": [],
       "status": "readme-verified",
-      "verified_date": "2026-12-12",
-      "verified_via": "review",
-      "verified_by": "review"
+      "verified_date": "2026-12-16",
+      "verified_via": "README@master + harness-notifier/package.json",
+      "verified_by": "review",
+      "install_mode": "manual",
+      "manual_instructions": "克隆 https://github.com/renpengfei1027/dsh-web-notify.git 并进入仓库；执行 dsh plugin --profile web add link:\"$PWD/harness-notifier\"（Windows PowerShell 同样把 link: 指向 harness-notifier 子目录）；然后重启 dsh web。注意 link: 必须指向插件子目录，不是仓库根目录。"
     },
     "sch246/dsh-warm-minimal": {
       "packages": [],
@@ -306972,38 +306542,22 @@
       "manual_instructions": "Clone the repo. The installable bundle is packages/dsh-warm-minimal. Set DSH_CHECKOUT, DSH_HOME and DSH_PROFILE, then node scripts/workspace.mjs setup --install (Host-revision-locked; also applies a Host patch). Not a paste-safe github/npm add."
     },
     "sdq2006/dsh-teamo-effect": {
-      "packages": [
-        {
-          "profile": "desktop",
-          "source": "github:sdq2006/dsh-teamo-effect#path:/dsh-teamo-effort",
-          "command": "dsh plugin --profile desktop add github:sdq2006/dsh-teamo-effect#path:/dsh-teamo-effort",
-          "install": "https://github.com/sdq2006/dsh-teamo-effect#path:/dsh-teamo-effort"
-        }
-      ],
+      "packages": [],
       "status": "readme-verified",
-      "verified_date": "2026-12-12",
-      "verified_via": "review",
-      "verified_by": "review"
+      "verified_date": "2026-12-16",
+      "verified_via": "README@main",
+      "verified_by": "review",
+      "install_mode": "manual",
+      "manual_instructions": "克隆仓库后进入 dsh-teamo-effort 子目录，在该目录执行 dsh plugin --profile desktop add .；安装后按需要重启或重载 DSH。卸载命令为 dsh plugin --profile desktop remove dsh-teamo-effort。"
     },
     "shiyangjian6-code/dsh-new-chat": {
-      "packages": [
-        {
-          "profile": "desktop",
-          "source": "github:shiyangjian6-code/dsh-new-chat#path:/bundle",
-          "command": "dsh plugin --profile desktop add github:shiyangjian6-code/dsh-new-chat#path:/bundle",
-          "install": "https://github.com/shiyangjian6-code/dsh-new-chat#path:/bundle"
-        },
-        {
-          "profile": "desktop",
-          "source": "github:shiyangjian6-code/dsh-new-chat#path:/restart-bundle",
-          "command": "dsh plugin --profile desktop add github:shiyangjian6-code/dsh-new-chat#path:/restart-bundle",
-          "install": "https://github.com/shiyangjian6-code/dsh-new-chat#path:/restart-bundle"
-        }
-      ],
+      "packages": [],
       "status": "readme-verified",
-      "verified_date": "2026-12-12",
-      "verified_via": "review",
-      "verified_by": "review"
+      "verified_date": "2026-12-16",
+      "verified_via": "README@main",
+      "verified_by": "review",
+      "install_mode": "manual",
+      "manual_instructions": "按上游 README：git clone 本仓库后，在 DSH「设置 → 插件 → 安装本地目录」依次选择仓库下的 bundle/ 与 restart-bundle/ 两个目录（或让 Harness agent 代为安装）；bundle/ 与 restart-bundle/ 均含 package.json。"
     },
     "sskkde/dsh-oh-my-agent": {
       "packages": [],
@@ -307015,18 +306569,13 @@
       "manual_instructions": "No README on main. Clone https://github.com/sskkde/dsh-oh-my-agent, run bash scripts/build.sh (lib/ is not committed), then dsh plugin --profile web add <clone-path>. Package is private @dsh-external/dsh-oh-my-agent, not on npm."
     },
     "stellardx/detailedinfogen-ai-ready": {
-      "packages": [
-        {
-          "profile": "web",
-          "source": "github:stellardx/detailedinfogen-ai-ready#path:/InfoGen_Data/Plug-ins/DSH",
-          "command": "dsh plugin --profile web add github:stellardx/detailedinfogen-ai-ready#path:/InfoGen_Data/Plug-ins/DSH",
-          "install": "https://github.com/stellardx/detailedinfogen-ai-ready#path:/InfoGen_Data/Plug-ins/DSH"
-        }
-      ],
+      "packages": [],
       "status": "readme-verified",
-      "verified_date": "2026-12-12",
-      "verified_via": "review",
-      "verified_by": "review"
+      "verified_date": "2026-12-16",
+      "verified_via": "InfoGen_Data/Plug-ins/DSH/README@HEAD manual install",
+      "verified_by": "review",
+      "manual_instructions": "先按 InfoGen_Data/Plug-ins/MCP/README 安装 InfoGen 与 MCP 前置组件。然后复制 InfoGen_Data/Plug-ins/DSH 到 DSH plugins 目录，或在插件页手动添加该本地目录；也可在 MCP 目录运行 node build.js 后安装生成的 .tgz。完成后重启或重载 DSH。",
+      "install_mode": "manual"
     },
     "xlennart/dsh-auto-review-jev": {
       "packages": [
@@ -312326,14 +311875,16 @@
       "packages": [
         {
           "profile": "web",
-          "source": "github:ADkun/dsh-adg-compact#path:package",
-          "install": "https://github.com/ADkun/dsh-adg-compact#path:package",
-          "command": "dsh plugin --profile web add \"github:ADkun/dsh-adg-compact#path:package\""
+          "source": "npm:dsh-adg-compact",
+          "command": "dsh plugin --profile web add dsh-adg-compact",
+          "install": "dsh-adg-compact"
         }
       ],
       "status": "readme-verified",
-      "verified_date": "2026-12-12",
-      "verified_via": "README + Git commit"
+      "verified_date": "2026-12-16",
+      "verified_via": "README@main + npm registry",
+      "verified_by": "review",
+      "note": "README 同时给出 github:ADkun/dsh-adg-compact#path:plugin；npm 目标经 registry 归属核验，按单目标记录。"
     },
     "xixifu018/lyricdisplay": {
       "packages": [
@@ -312352,22 +311903,22 @@
     "xzh123456-cmd/dsh-hina-plugins": {
       "packages": [
         {
-          "profile": "web",
-          "source": "github:xzh123456-cmd/dsh-hina-plugins#path:/packages/dsh-hina-pet",
-          "install": "https://github.com/xzh123456-cmd/dsh-hina-plugins#path:/packages/dsh-hina-pet",
-          "command": "dsh plugin --profile web add \"github:xzh123456-cmd/dsh-hina-plugins#path:/packages/dsh-hina-pet\""
+          "profile": "desktop",
+          "source": "url:https://github.com/xzh123456-cmd/dsh-hina-plugins/releases/latest/download/dsh-hina-theme.tgz",
+          "command": "dsh plugin --profile desktop add https://github.com/xzh123456-cmd/dsh-hina-plugins/releases/latest/download/dsh-hina-theme.tgz",
+          "install": "https://github.com/xzh123456-cmd/dsh-hina-plugins/releases/latest/download/dsh-hina-theme.tgz"
         },
         {
-          "profile": "web",
-          "source": "github:xzh123456-cmd/dsh-hina-plugins#path:/packages/dsh-hina-theme",
-          "install": "https://github.com/xzh123456-cmd/dsh-hina-plugins#path:/packages/dsh-hina-theme",
-          "command": "dsh plugin --profile web add \"github:xzh123456-cmd/dsh-hina-plugins#path:/packages/dsh-hina-theme\""
+          "profile": "desktop",
+          "source": "url:https://github.com/xzh123456-cmd/dsh-hina-plugins/releases/latest/download/dsh-hina-pet.tgz",
+          "command": "dsh plugin --profile desktop add https://github.com/xzh123456-cmd/dsh-hina-plugins/releases/latest/download/dsh-hina-pet.tgz",
+          "install": "https://github.com/xzh123456-cmd/dsh-hina-plugins/releases/latest/download/dsh-hina-pet.tgz"
         }
       ],
       "status": "readme-verified",
-      "verified_date": "2026-12-12",
-      "verified_via": "README + Git commit",
-      "note": "官方 dshRange 下未声明 engines.dsh 视为不受限；身份由仓库/包名/README 对应关系核实，不是实机兼容验收。"
+      "verified_date": "2026-12-16",
+      "verified_via": "README@main + release asset HEAD",
+      "verified_by": "review"
     },
     "xu-jin-cs/dsh-skills": {
       "packages": [
@@ -314244,14 +313795,16 @@
       "packages": [
         {
           "profile": "web",
-          "install": "https://github.com/Axezjh/miaochuan-dsh-plugin",
-          "source": "github:Axezjh/miaochuan-dsh-plugin",
-          "command": "dsh plugin --profile web add github:Axezjh/miaochuan-dsh-plugin"
+          "source": "npm:miaochuan-dsh-plugin",
+          "command": "dsh plugin --profile web add miaochuan-dsh-plugin",
+          "install": "miaochuan-dsh-plugin"
         }
       ],
       "status": "readme-verified",
-      "verified_date": "2026-12-03",
-      "verified_via": "README@main"
+      "verified_date": "2026-12-16",
+      "verified_via": "README@main",
+      "verified_by": "review",
+      "note": "npm registry repository 指向 axezhangjh-tech/miaochuan-dsh-plugin，该地址 301 重定向回 Axezjh/miaochuan-dsh-plugin，属同仓库账号迁移，归属核实。README 同时记录 github:axezhangjh-tech/miaochuan-dsh-plugin（重定向后等价于本仓库）。"
     },
     "ftshare-lab/superkline": {
       "packages": [
@@ -314268,18 +313821,13 @@
       "verified_by": "ci-auto"
     },
     "lean-duong/dsh-model-per-mode": {
-      "packages": [
-        {
-          "profile": "web",
-          "source": "github:Lean-Duong/dsh-model-per-mode",
-          "command": "dsh plugin --profile web add github:Lean-Duong/dsh-model-per-mode",
-          "install": "https://github.com/Lean-Duong/dsh-model-per-mode"
-        }
-      ],
+      "packages": [],
       "status": "readme-verified",
-      "verified_date": "2026-12-11",
-      "verified_via": "README@review",
-      "verified_by": "ai-review"
+      "verified_date": "2026-12-16",
+      "verified_by": "review",
+      "install_mode": "manual",
+      "verified_via": "README@main + AGENTS.md + index.json",
+      "manual_instructions": "按上游 README 与 AGENTS.md：不要使用 main、HEAD 或 tag。先打开仓库根 index.json，读取 versions[0].source.commit 的 40 位提交号，再执行 dsh plugin --profile <你的 profile> add \"git+https://github.com/Lean-Duong/dsh-model-per-mode.git#<完整提交号>\"；安装后按 README 重启宿主。"
     },
     "yumo-233/dsh-kube-script": {
       "packages": [
@@ -314299,20 +313847,20 @@
       "packages": [
         {
           "profile": "web",
-          "source": "url:https://github.com/dshanpi/dsh-lynx-releases/releases/download/v0.1.2/dsh-lynx-0.1.2.tgz",
-          "command": "dsh plugin --profile web add https://github.com/dshanpi/dsh-lynx-releases/releases/download/v0.1.2/dsh-lynx-0.1.2.tgz",
-          "install": "https://github.com/dshanpi/dsh-lynx-releases/releases/download/v0.1.2/dsh-lynx-0.1.2.tgz"
+          "source": "url:https://github.com/dshanpi/dsh-lynx-releases/releases/download/v0.1.3/dsh-lynx-0.1.3.tgz",
+          "command": "dsh plugin --profile web add https://github.com/dshanpi/dsh-lynx-releases/releases/download/v0.1.3/dsh-lynx-0.1.3.tgz",
+          "install": "https://github.com/dshanpi/dsh-lynx-releases/releases/download/v0.1.3/dsh-lynx-0.1.3.tgz"
         },
         {
           "profile": "desktop",
-          "source": "url:https://github.com/dshanpi/dsh-lynx-releases/releases/download/v0.1.2/dsh-lynx-0.1.2.tgz",
-          "command": "dsh plugin --profile desktop add https://github.com/dshanpi/dsh-lynx-releases/releases/download/v0.1.2/dsh-lynx-0.1.2.tgz",
-          "install": "https://github.com/dshanpi/dsh-lynx-releases/releases/download/v0.1.2/dsh-lynx-0.1.2.tgz"
+          "source": "url:https://github.com/dshanpi/dsh-lynx-releases/releases/download/v0.1.3/dsh-lynx-0.1.3.tgz",
+          "command": "dsh plugin --profile desktop add https://github.com/dshanpi/dsh-lynx-releases/releases/download/v0.1.3/dsh-lynx-0.1.3.tgz",
+          "install": "https://github.com/dshanpi/dsh-lynx-releases/releases/download/v0.1.3/dsh-lynx-0.1.3.tgz"
         }
       ],
       "status": "readme-verified",
-      "verified_date": "2026-12-13",
-      "verified_via": "review",
+      "verified_date": "2026-12-16",
+      "verified_via": "README@main + release asset HEAD",
       "verified_by": "review"
     },
     "fgcgdroid/dsh-forge": {
@@ -314337,15 +313885,16 @@
       "packages": [
         {
           "profile": "web",
-          "source": "url:https://raw.githubusercontent.com/SearSuite/searsuite-agent-plugins/main/packages/deepseek-harness/release/dsh-plugin-searsuite-0.0.2.tgz",
-          "command": "dsh plugin --profile web add https://raw.githubusercontent.com/SearSuite/searsuite-agent-plugins/main/packages/deepseek-harness/release/dsh-plugin-searsuite-0.0.2.tgz",
-          "install": "https://raw.githubusercontent.com/SearSuite/searsuite-agent-plugins/main/packages/deepseek-harness/release/dsh-plugin-searsuite-0.0.2.tgz"
+          "source": "url:https://raw.githubusercontent.com/SearSuite/searsuite-agent-plugins/main/packages/deepseek-harness/release/dsh-plugin-searsuite-0.0.3.tgz",
+          "command": "dsh plugin --profile web add https://raw.githubusercontent.com/SearSuite/searsuite-agent-plugins/main/packages/deepseek-harness/release/dsh-plugin-searsuite-0.0.3.tgz",
+          "install": "https://raw.githubusercontent.com/SearSuite/searsuite-agent-plugins/main/packages/deepseek-harness/release/dsh-plugin-searsuite-0.0.3.tgz"
         }
       ],
       "status": "readme-verified",
-      "verified_date": "2026-12-13",
-      "verified_via": "review",
-      "verified_by": "review"
+      "verified_date": "2026-12-16",
+      "verified_via": "README@main",
+      "verified_by": "review",
+      "note": "README 记录的 tarball 从 0.0.2 升至 0.0.3；raw URL 经探测 200 存在。README 以会话消息形式引导安装，URL 本身可直接 add。"
     },
     "suanlv/dsh-local-compute-pool": {
       "packages": [],
@@ -319819,13 +319368,14 @@
         {
           "profile": "web",
           "source": "npm:@agentearth.ai/dsh-plugin",
-          "install": "@agentearth.ai/dsh-plugin",
-          "command": "dsh plugin --profile web add \"@agentearth.ai/dsh-plugin\""
+          "command": "dsh plugin --profile web add @agentearth.ai/dsh-plugin",
+          "install": "@agentearth.ai/dsh-plugin"
         }
       ],
       "status": "readme-verified",
-      "verified_date": "2026-12-13",
-      "verified_via": "README + npm registry"
+      "verified_date": "2026-12-16",
+      "verified_via": "README@HEAD + npm registry",
+      "verified_by": "review"
     },
     "angry3d/dsh-plugins": {
       "packages": [
@@ -321860,14 +321410,15 @@
       "packages": [
         {
           "profile": "desktop",
-          "install": "https://github.com/xintrace/dsh-skill-manager",
           "source": "github:xintrace/dsh-skill-manager",
-          "command": "dsh plugin --profile desktop add github:xintrace/dsh-skill-manager"
+          "command": "dsh plugin --profile desktop add github:xintrace/dsh-skill-manager",
+          "install": "https://github.com/xintrace/dsh-skill-manager"
         }
       ],
       "status": "readme-verified",
-      "verified_date": "2026-11-21",
-      "verified_via": "README@main"
+      "verified_date": "2026-12-16",
+      "verified_via": "README@HEAD + GitHub 301 redirect + package.json",
+      "verified_by": "review"
     },
     "sonnet360/dsh-chat-cleanup": {
       "packages": [
@@ -328387,16 +327938,16 @@
     "daphne999/dsh-market-census": {
       "packages": [
         {
-          "profile": "web",
+          "profile": "desktop",
           "source": "github:Daphne999/dsh-market-census",
-          "install": "https://github.com/Daphne999/dsh-market-census",
-          "command": "dsh plugin --profile web add github:Daphne999/dsh-market-census"
+          "command": "dsh plugin --profile desktop add github:Daphne999/dsh-market-census",
+          "install": "https://github.com/Daphne999/dsh-market-census"
         }
       ],
       "status": "readme-verified",
-      "verified_date": "2026-12-14",
-      "verified_via": "README + Git commit",
-      "note": "官方 dshRange 下未声明 engines.dsh 视为不受限；身份由仓库/包名/README 对应关系核实，不是实机兼容验收。"
+      "verified_date": "2026-12-16",
+      "verified_via": "README@HEAD",
+      "verified_by": "review"
     },
     "daphne999/dsh-media-kit": {
       "packages": [
@@ -328429,16 +327980,17 @@
     "daphne999/dsh-promo-card": {
       "packages": [
         {
-          "profile": "web",
+          "profile": "desktop",
           "source": "github:Daphne999/dsh-promo-card",
-          "install": "https://github.com/Daphne999/dsh-promo-card",
-          "command": "dsh plugin --profile web add github:Daphne999/dsh-promo-card"
+          "command": "dsh plugin --profile desktop add github:Daphne999/dsh-promo-card",
+          "install": "https://github.com/Daphne999/dsh-promo-card"
         }
       ],
       "status": "readme-verified",
-      "verified_date": "2026-12-14",
-      "verified_via": "README + Git commit",
-      "note": "官方 dshRange 下未声明 engines.dsh 视为不受限；身份由仓库/包名/README 对应关系核实，不是实机兼容验收。"
+      "verified_date": "2026-12-16",
+      "verified_via": "README@main",
+      "verified_by": "review",
+      "note": "README 以 URL 形式记录同一裸仓库安装，profile 为 desktop（原条目误为 web）；提取器未把 https://github.com/owner/repo 直写形式识别为 github: 目标，属提取器覆盖缺口。"
     },
     "daphne999/dsh-prompt-reverse": {
       "packages": [
@@ -329458,29 +329010,25 @@
     "viboanko/dsh-tz-switch": {
       "packages": [
         {
-          "profile": "default",
-          "install": "https://github.com/ViboAnko/dsh-tz-switch",
+          "profile": "web",
           "source": "github:ViboAnko/dsh-tz-switch",
-          "command": "dsh plugin --profile default add github:ViboAnko/dsh-tz-switch"
+          "command": "dsh plugin --profile web add github:ViboAnko/dsh-tz-switch",
+          "install": "https://github.com/ViboAnko/dsh-tz-switch"
         }
       ],
       "status": "readme-verified",
-      "verified_date": "2026-11-21",
-      "verified_via": "review",
+      "verified_date": "2026-12-16",
+      "verified_via": "README@HEAD + GitHub 301 redirect + package.json",
       "verified_by": "review"
     },
     "plainfoldtools/dsh-soul-presets": {
-      "packages": [
-        {
-          "profile": "web",
-          "install": "https://github.com/PlainfoldTools/dsh-soul-presets",
-          "source": "github:PlainfoldTools/dsh-soul-presets",
-          "command": "dsh plugin --profile web add \"github:PlainfoldTools/dsh-soul-presets\""
-        }
-      ],
+      "packages": [],
       "status": "readme-verified",
-      "verified_date": "2026-11-21",
-      "verified_via": "README@main"
+      "verified_date": "2026-12-16",
+      "verified_via": "README/docs@HEAD multi-step postinstall + npm registry 404",
+      "verified_by": "review",
+      "manual_instructions": "先按上游 README 安装 github:Joe-zhouman/dsh-soul-presets，再在目标 profile 目录依次执行 postinstall 中的三次 node node_modules/dsh-soul-presets/postinstall.mjs ... 命令，分别复制 presets、复制 agents/souls 并修补 settings。三步完成后重启 DSH。",
+      "install_mode": "manual"
     },
     "d0ublechess/dsh-todo-progress-guard": {
       "packages": [
@@ -329576,14 +329124,20 @@
       "packages": [
         {
           "profile": "desktop",
-          "install": "git+https://github.com/zhaoyanbo1/dsh-screenshot-macos.git",
-          "source": "url:git+https://github.com/zhaoyanbo1/dsh-screenshot-macos.git",
-          "command": "dsh plugin --profile desktop add git+https://github.com/zhaoyanbo1/dsh-screenshot-macos.git"
+          "source": "github:zhaoyanbo1/dsh-screenshot",
+          "command": "dsh plugin --profile desktop add github:zhaoyanbo1/dsh-screenshot",
+          "install": "https://github.com/zhaoyanbo1/dsh-screenshot"
+        },
+        {
+          "profile": "web",
+          "source": "github:zhaoyanbo1/dsh-screenshot",
+          "command": "dsh plugin --profile web add github:zhaoyanbo1/dsh-screenshot",
+          "install": "https://github.com/zhaoyanbo1/dsh-screenshot"
         }
       ],
       "status": "readme-verified",
-      "verified_date": "2026-11-21",
-      "verified_via": "review",
+      "verified_date": "2026-12-16",
+      "verified_via": "README@main + GitHub repository tree",
       "verified_by": "review"
     },
     "youth314/ra2yr-agent": {
@@ -336753,16 +336307,17 @@
     "awa1231/collab-pair": {
       "packages": [
         {
-          "profile": "default",
-          "source": "npm:dsh-collab-pair",
-          "command": "dsh plugin add dsh-collab-pair",
-          "install": "dsh-collab-pair"
+          "profile": "web",
+          "source": "npm:collab-pair",
+          "command": "dsh plugin --profile web add collab-pair",
+          "install": "collab-pair"
         }
       ],
       "status": "readme-verified",
-      "verified_date": "2026-12-02",
-      "verified_via": "README@main",
-      "verified_by": "ci-auto"
+      "verified_date": "2026-12-16",
+      "verified_via": "README@main + npm registry",
+      "verified_by": "review",
+      "note": "上游包名已从 dsh-collab-pair 迁移为 collab-pair；README 未区分 profile，按 web 记录"
     },
     "qian0318/dsh-qq-notice": {
       "packages": [
@@ -336833,14 +336388,15 @@
       "packages": [
         {
           "profile": "desktop",
-          "install": "https://github.com/NyachiQWQ/dsh-typewriter-blip",
-          "source": "github:NyachiQWQ/dsh-typewriter-blip",
-          "command": "dsh plugin --profile desktop add github:NyachiQWQ/dsh-typewriter-blip"
+          "source": "npm:dsh-typewriter-blip",
+          "command": "dsh plugin --profile desktop add dsh-typewriter-blip",
+          "install": "dsh-typewriter-blip"
         }
       ],
       "status": "readme-verified",
-      "verified_date": "2026-11-21",
-      "verified_via": "README@main"
+      "verified_date": "2026-12-16",
+      "verified_via": "README@main + npm registry",
+      "verified_by": "review"
     },
     "kanghelyu/dsh-deepseek-flow": {
       "packages": [
@@ -343130,20 +342686,20 @@
       "packages": [
         {
           "profile": "desktop",
-          "source": "github:hu-p/lesoon-dsh-agent#path:/packages/dsh-watchdog",
-          "command": "dsh plugin --profile desktop add github:hu-p/lesoon-dsh-agent#path:/packages/dsh-watchdog",
-          "install": "https://github.com/hu-p/lesoon-dsh-agent#path:/packages/dsh-watchdog"
+          "source": "github:hu-p/hp-dsh-agent#path:/packages/dsh-watchdog",
+          "command": "dsh plugin --profile desktop add github:hu-p/hp-dsh-agent#path:/packages/dsh-watchdog",
+          "install": "https://github.com/hu-p/hp-dsh-agent#path:/packages/dsh-watchdog"
         },
         {
           "profile": "desktop",
-          "source": "github:hu-p/lesoon-dsh-agent#path:/packages/dsh-knowledge-base",
-          "command": "dsh plugin --profile desktop add github:hu-p/lesoon-dsh-agent#path:/packages/dsh-knowledge-base",
-          "install": "https://github.com/hu-p/lesoon-dsh-agent#path:/packages/dsh-knowledge-base"
+          "source": "github:hu-p/hp-dsh-agent#path:/packages/dsh-knowledge-base",
+          "command": "dsh plugin --profile desktop add github:hu-p/hp-dsh-agent#path:/packages/dsh-knowledge-base",
+          "install": "https://github.com/hu-p/hp-dsh-agent#path:/packages/dsh-knowledge-base"
         }
       ],
       "status": "readme-verified",
       "verified_date": "2026-12-16",
-      "verified_via": "review",
+      "verified_via": "README@HEAD + GitHub paths",
       "verified_by": "review"
     },
     "kiive357q/dsh-power-suite": {

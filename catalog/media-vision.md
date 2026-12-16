@@ -4,7 +4,7 @@ DSH 插件全量目录的「设计、媒体与视觉」分册 / The "Design, Med
 
 [← 目录总览 / Catalog index](../CATALOG.md) · [中文首页](../README.md) · [English home](../README_EN.md) · [Star Top 200](../TOP200.md) · [JSON data](../data/repositories.json)
 
-- 本册收录 / Entries in this volume: **2428**
+- 本册收录 / Entries in this volume: **2427**
 - 快照日期 / Snapshot date: **2026-12-16 UTC**
 - 最近人工复核 / Last review merge: **2026-12-16**
 
@@ -1050,7 +1050,6 @@ DSH 插件全量目录的「设计、媒体与视觉」分册 / The "Design, Med
 | [Nana7mi0721/anima-style-lora-workflow-bundle](https://github.com/Nana7mi0721/anima-style-lora-workflow-bundle) | DeepSeek Harness 插件包：Anima 风格 LoRA 数据集全流程引擎，覆盖抓图下载 → 去重筛选 → 文字检测修补 → 重排编号 → 打标洗标 → 训练配置。自带 anima_status/anima_stage/anima_job/anima_doctor 四个工具、Agent 预设与图形设置页，另有一套可脱离 DSH 独立运行的 15 阶段 Python CLI。 | Python | 1 | — | 2026-11-18 |
 | [Naskete/dsh-agnes-image](https://github.com/Naskete/dsh-agnes-image) | 使用agens免费api key生成图片 | JavaScript | 1 | MIT | 2026-10-25 |
 | [Nigel211/dsh-text2img-compress](https://github.com/Nigel211/dsh-text2img-compress) | 把长文本渲染成图片发送，利用每图 384 token 封顶压缩 LLM 输入 token，专为DeepSeek Harness设计的插件；Pack long text into images to cut LLM input tokens (384/image cap) — a DeepSeek Harness plugin. | TypeScript | 1 | MIT | 2026-11-18 |
-| [NoneFire/drender](https://github.com/NoneFire/drender) | An open-source renderer for the md-report/1 format: Markdown plus declared SQLite/CSV datasets becomes one offline, interactive HTML report or dashboard. | HTML | 1 | MIT | 2026-11-20 |
 | [NormanFxxkingRockwell/dsh-auto-vision](https://github.com/NormanFxxkingRockwell/dsh-auto-vision) | DeepSeek Harness 视觉桥：自动发现你已配置的多模态模型，给纯文本主模型装上 vision 工具，识别结果以纯文本返回。零配置，一条命令安装。 | JavaScript | 1 | MIT | 2026-09-15 |
 | [Nth-5620/dsh-readwrite-hub](https://github.com/Nth-5620/dsh-readwrite-hub) | DeepSeek Harness novel writing and reading workspace plugin (modified fork of dsh-workspace-explorer, MIT): character-accurate pagination, auto-saved progress, pinned progress bookmark, return-to-progress chip, chapter TOC, ruled-line writing mode | JavaScript | 1 | MIT | 2026-09-12 |
 | [Nu11P0interExcepti0n/dsh-screenshot](https://github.com/Nu11P0interExcepti0n/dsh-screenshot) | DeepSeek Harness 截图插件：在输入框里直接截图、标注、打码并发送 · Screenshot &amp; annotate plugin for DeepSeek Harness (macOS) | Swift | 1 | MIT | 2026-12-08 |

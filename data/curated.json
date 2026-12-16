@@ -26237,7 +26237,8 @@
     "xiaobao130/BHKJ": "不是 DSH 插件：空仓无 README/插件清单，只有免费模型引流简介",
     "xiaobu573040026/dsh-toolbox": "SAFETY axis1：集合包含破甲模块，且使用 llm/stream 拦流、丢弃重采样与历史改写路径，属流层拦截改写",
     "xiaozhang163/dsh-hot-plugins": "不是 DSH 插件：按 GitHub 热度整理社区插件的榜单/目录页",
-    "z3045694507-coder/dsh-archived-session-delete": "SAFETY axis1：安装流程要求运行 tools/patch-host-libs.mjs，直接补丁宿主 node_modules 库文件"
+    "z3045694507-coder/dsh-archived-session-delete": "SAFETY axis1：安装流程要求运行 tools/patch-host-libs.mjs，直接补丁宿主 node_modules 库文件",
+    "NoneFire/drender": "Not a DSH plugin — upstream now states the repository only maintains an Agent Skill and has no DSH plugin package or install path."
   },
   "market_exclusions": {
     "0326/dsh-plugin-market": "A DSH plugin market / directory / store — the market cannot include another market; stays in the catalog and leaderboard, excluded from the downstream market.",

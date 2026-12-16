@@ -46,11 +46,11 @@ No extra plugin required — add the curated index directly to DSH's built-in Di
 ## 🗺️ Ecosystem at a glance
 
 <!-- dsh:panorama:start -->
-As of 2026-12-16 the catalog lists **35,476** verified repositories. Here is the shape of it:
+As of 2026-12-16 the catalog lists **35,475** verified repositories. Here is the shape of it:
 
 ```mermaid
 mindmap
-  root((DSH ecosystem 35476))
+  root((DSH ecosystem 35475))
     UI and experience · 8802
       Usage and billing panels
       Sidebar workbenches
@@ -71,7 +71,7 @@ mindmap
       Knowledge bases and cross-session memory
       Deep research
       Academia and math
-    Design media and vision · 2428
+    Design media and vision · 2427
       Image understanding and OCR
       Design canvas and UI restoration
       Speech synthesis and recognition
@@ -394,7 +394,7 @@ Self-submitted recommendations from plugin authors, following the [contributing 
 - **Market data (npm feed):** [awesome-dsh-plugin-feed](https://www.npmjs.com/package/awesome-dsh-plugin-feed) publishes `market-catalog-v4.json` (schema 4 compact catalog with install status and mappings, the subscription, and editorial picks) and `packages.json` (the install-mapping source). It is projected by `scripts/safe-market-catalog.mjs`, packaged by `publish-npm-feed.mjs`, and mirrored through npmmirror. Schema 3 has been retired. See the [consumer specification](https://github.com/bruc3van/dsh-market-pro/blob/master/docs/market-json-spec.md).
 - **Chinese by default, bilingual:** native readability for the main audience, with a dedicated English entry point.
 
-As of 2026-12-16, the catalog lists **35,476** repositories across **44** primary languages; **32,646** declare a license and **35,046** are neither archived nor disabled (the catalog updates after each review merge — see [CATALOG.md](./CATALOG.md) for current numbers).
+As of 2026-12-16, the catalog lists **35,475** repositories across **44** primary languages; **32,645** declare a license and **35,045** are neither archived nor disabled (the catalog updates after each review merge — see [CATALOG.md](./CATALOG.md) for current numbers).
 
 ## ⚠️ Usage & safety
 
