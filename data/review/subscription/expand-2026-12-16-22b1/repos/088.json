@@ -1,0 +1,69 @@
+{
+  "full_name": "Jaye1465/dsh-fresh-session",
+  "originalPosition": 88,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 88,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-16T22:45:39.823Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "30231b4f42292d58c97b4e4e51208edf870dc215bf652f6d903c6b5a955ccb6b",
+      "url": "https://github.com/Jaye1465/dsh-fresh-session/blob/843930e8d29ff376b3132a5bcd5654b63382764b/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-fresh-session",
+      "version": "0.2.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Jaye1465/dsh-fresh-session",
+        "commit": "843930e8d29ff376b3132a5bcd5654b63382764b"
+      },
+      "manifestSha256": "a14339f3a9e79744dfef0908c9e1883d0a3c05fe30982bf96d84b191477c41de",
+      "manifestUrl": "https://github.com/Jaye1465/dsh-fresh-session/blob/843930e8d29ff376b3132a5bcd5654b63382764b/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.2-rc.3",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-fresh-session",
+        "versions": [
+          {
+            "version": "0.2.0",
+            "publishTimestamp": 1794717304,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Jaye1465/dsh-fresh-session",
+              "commit": "843930e8d29ff376b3132a5bcd5654b63382764b"
+            },
+            "engines": {
+              "dsh": ">=0.2.2-rc.3"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Jaye1465/dsh-fresh-session",
+    "commit": "843930e8d29ff376b3132a5bcd5654b63382764b",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-16T22:45:41.694Z"
+}

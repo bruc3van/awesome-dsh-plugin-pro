@@ -1,9 +1,136 @@
 {
-  "generated_at": "2026-12-16T07:57:01.479Z",
+  "generated_at": "2026-12-16T22:46:25.532Z",
   "min_stars": 0,
   "scanned": 0,
   "scan_review": 0,
-  "carried_forward": 0,
+  "carried_forward": 18,
   "applied": [],
-  "review": []
+  "review": [
+    {
+      "slug": "ang-XWBWZ/Pwiki",
+      "stars": 2,
+      "reason": "no install command extracted; package.json declares no dsh bundle",
+      "hint": "",
+      "candidates": []
+    },
+    {
+      "slug": "jishi7/dsh-diagram-design",
+      "stars": 1,
+      "reason": "no install command extracted; no package.json",
+      "hint": "",
+      "candidates": []
+    },
+    {
+      "slug": "seagoat/poe-copilot",
+      "stars": 1,
+      "reason": "no install command extracted; package.json declares no dsh bundle",
+      "hint": "",
+      "candidates": []
+    },
+    {
+      "slug": "evolution301/agent-control-tower",
+      "stars": 0,
+      "reason": "no install command extracted; no package.json",
+      "hint": "dsh plugin --profile <name> add ./packages/dsh-tower",
+      "candidates": []
+    },
+    {
+      "slug": "explorer-exe-bilibili/PlugFoundry",
+      "stars": 0,
+      "reason": "no install command extracted; no package.json",
+      "hint": "",
+      "candidates": []
+    },
+    {
+      "slug": "fabulousnm/HiFairy",
+      "stars": 0,
+      "reason": "no install command extracted; no package.json",
+      "hint": "",
+      "candidates": []
+    },
+    {
+      "slug": "fakeNihilist/dsh-plugins",
+      "stars": 0,
+      "reason": "no install command extracted; package.json declares no dsh bundle",
+      "hint": "",
+      "candidates": []
+    },
+    {
+      "slug": "Fan-Yiheng/dsh-frame-id-photo",
+      "stars": 0,
+      "reason": "no install command extracted; no package.json",
+      "hint": "",
+      "candidates": []
+    },
+    {
+      "slug": "fbzz/readproof",
+      "stars": 0,
+      "reason": "no install command extracted; no package.json",
+      "hint": "dsh plugin --profile web add ./integrations/deepseek-harness/dsh-plugin-readproof",
+      "candidates": []
+    },
+    {
+      "slug": "fdghdfghdfghd/dsh-github-publish-skill",
+      "stars": 0,
+      "reason": "no install command extracted; no package.json",
+      "hint": "",
+      "candidates": []
+    },
+    {
+      "slug": "federicobuilds/dsh-workbench",
+      "stars": 0,
+      "reason": "no install command extracted; package.json declares no dsh bundle",
+      "hint": "",
+      "candidates": []
+    },
+    {
+      "slug": "feely0208/dsh-scaffold",
+      "stars": 0,
+      "reason": "no install command extracted; package.json declares no dsh bundle",
+      "hint": "",
+      "candidates": []
+    },
+    {
+      "slug": "feiyu-whale-05/fusion-companion",
+      "stars": 0,
+      "reason": "no install command extracted; package.json declares no dsh bundle",
+      "hint": "dsh plugin --profile web add <target>/hosts/dshgo ，再在 App 插件页启用。",
+      "candidates": []
+    },
+    {
+      "slug": "fengt8291-lab/dsh-first-principles",
+      "stars": 0,
+      "reason": "no install command extracted; no package.json",
+      "hint": "",
+      "candidates": []
+    },
+    {
+      "slug": "firehuzi/scalpel-downloadx",
+      "stars": 0,
+      "reason": "no install command extracted; no package.json",
+      "hint": "",
+      "candidates": []
+    },
+    {
+      "slug": "fishingninja/ds-harness-notice-QQlike",
+      "stars": 0,
+      "reason": "no install command extracted; package.json declares no dsh bundle",
+      "hint": "",
+      "candidates": []
+    },
+    {
+      "slug": "Fishsb/DSH-Mana",
+      "stars": 0,
+      "reason": "no install command extracted; package.json declares no dsh bundle",
+      "hint": "",
+      "candidates": []
+    },
+    {
+      "slug": "Fivezy2005/dsh-ever-autoupdater",
+      "stars": 0,
+      "reason": "no install command extracted; no package.json",
+      "hint": "dsh plugin --profile <name> add <spec>）。",
+      "candidates": []
+    }
+  ]
 }

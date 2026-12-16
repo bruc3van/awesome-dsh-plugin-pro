@@ -1,0 +1,69 @@
+{
+  "full_name": "Kaius0629/dsh-oujingjing-progress",
+  "originalPosition": 190,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 190,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-16T22:46:17.507Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "b74f07e79b3ee486ffb039036333a8f8106e17d3909c5fb6906b91c7be5ff294",
+      "url": "https://github.com/Kaius0629/dsh-oujingjing-progress/blob/1cd8959bce17c08f38d68e0e420522ae0ac80b93/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-oujingjing-progress",
+      "version": "0.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Kaius0629/dsh-oujingjing-progress",
+        "commit": "1cd8959bce17c08f38d68e0e420522ae0ac80b93"
+      },
+      "manifestSha256": "a9ebe1d7b6c90bbe7e68eb6a9a66d89aa10db80a468f46df3cca4d75ca24f96e",
+      "manifestUrl": "https://github.com/Kaius0629/dsh-oujingjing-progress/blob/1cd8959bce17c08f38d68e0e420522ae0ac80b93/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.0-rc.1",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-oujingjing-progress",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1794124245,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Kaius0629/dsh-oujingjing-progress",
+              "commit": "1cd8959bce17c08f38d68e0e420522ae0ac80b93"
+            },
+            "engines": {
+              "dsh": ">=0.2.0-rc.1"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Kaius0629/dsh-oujingjing-progress",
+    "commit": "1cd8959bce17c08f38d68e0e420522ae0ac80b93",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-16T22:46:19.492Z"
+}

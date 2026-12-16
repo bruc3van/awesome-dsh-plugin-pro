@@ -1,0 +1,50 @@
+{
+  "full_name": "JKBJ828/dsh-context-manager",
+  "originalPosition": 59,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 59,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-16T22:45:29.265Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "a040063cfae8ec451a952882d92df1ec2526e3f2bdda07a30d8fa3a1e7b3e4d9",
+      "url": "https://github.com/JKBJ828/dsh-context-manager/blob/c2b39c54eb61fc0eea78fe6357eacbd4f51766cd/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-context-manager",
+      "version": "0.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/JKBJ828/dsh-context-manager",
+        "commit": "c2b39c54eb61fc0eea78fe6357eacbd4f51766cd"
+      },
+      "manifestSha256": "5b58f50dccfe49edf2a0218152648d0d8ab29bb03f00c3b1fb335c89b6d273cf",
+      "manifestUrl": "https://github.com/JKBJ828/dsh-context-manager/blob/c2b39c54eb61fc0eea78fe6357eacbd4f51766cd/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/JKBJ828/dsh-context-manager",
+    "commit": "c2b39c54eb61fc0eea78fe6357eacbd4f51766cd",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-16T22:45:31.313Z"
+}

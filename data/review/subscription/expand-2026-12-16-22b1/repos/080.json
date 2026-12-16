@@ -1,0 +1,69 @@
+{
+  "full_name": "JamieYoungYang/dsh-inkstone-theme",
+  "originalPosition": 80,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 80,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-16T22:45:36.967Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "eefc329b8f42379e3ce0a7b483342b30e8ce34fdb9579ce45c7666b06cacbb11",
+      "url": "https://github.com/JamieYoungYang/dsh-inkstone-theme/blob/a5759e938705f124083c3141fbf2d0b317f03925/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-inkstone-theme",
+      "version": "1.3.1",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/JamieYoungYang/dsh-inkstone-theme",
+        "commit": "a5759e938705f124083c3141fbf2d0b317f03925"
+      },
+      "manifestSha256": "32ea7a4a4b9cc2358c985694ea27b1d56e0c3a3d577ae00facaa53dcf93df198",
+      "manifestUrl": "https://github.com/JamieYoungYang/dsh-inkstone-theme/blob/a5759e938705f124083c3141fbf2d0b317f03925/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.2-rc.1",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-inkstone-theme",
+        "versions": [
+          {
+            "version": "1.3.1",
+            "publishTimestamp": 1795340816,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/JamieYoungYang/dsh-inkstone-theme",
+              "commit": "a5759e938705f124083c3141fbf2d0b317f03925"
+            },
+            "engines": {
+              "dsh": ">=0.2.2-rc.1"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/JamieYoungYang/dsh-inkstone-theme",
+    "commit": "a5759e938705f124083c3141fbf2d0b317f03925",
+    "releaseTags": 4,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-16T22:45:38.925Z"
+}

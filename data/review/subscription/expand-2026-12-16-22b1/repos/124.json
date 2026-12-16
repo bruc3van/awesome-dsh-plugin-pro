@@ -1,0 +1,77 @@
+{
+  "full_name": "Jinliyun-Hub/dsh-mc-toolkit-plugin",
+  "originalPosition": 124,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 124,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-16T22:45:52.981Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "d06b7be7739e3c8ef02fc862da6ff12f19cf4331857113f223538771ace433ab",
+      "url": "https://github.com/Jinliyun-Hub/dsh-mc-toolkit-plugin/blob/f21587c17d9fcafe3923ad89bb4f4ca02fe161dc/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.zh.md",
+      "sha256": "4e5b12d538a6b79243e4e51563df4ebc804c424c9056533e58c0ff4e25035fb5",
+      "url": "https://github.com/Jinliyun-Hub/dsh-mc-toolkit-plugin/blob/f21587c17d9fcafe3923ad89bb4f4ca02fe161dc/README.zh.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-mc-toolkit",
+      "version": "1.0.8",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Jinliyun-Hub/dsh-mc-toolkit-plugin",
+        "commit": "f21587c17d9fcafe3923ad89bb4f4ca02fe161dc"
+      },
+      "manifestSha256": "968c40adb2532e6721c8c6f4a1a1ff2f8caf38e5713ddb0467a83ff49f206ee8",
+      "manifestUrl": "https://github.com/Jinliyun-Hub/dsh-mc-toolkit-plugin/blob/f21587c17d9fcafe3923ad89bb4f4ca02fe161dc/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.2-rc.1 <0.4.0-0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-mc-toolkit",
+        "versions": [
+          {
+            "version": "1.0.8",
+            "publishTimestamp": 1797320220,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Jinliyun-Hub/dsh-mc-toolkit-plugin",
+              "commit": "f21587c17d9fcafe3923ad89bb4f4ca02fe161dc"
+            },
+            "engines": {
+              "dsh": ">=0.2.2-rc.1 <0.4.0-0"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Jinliyun-Hub/dsh-mc-toolkit-plugin",
+    "commit": "f21587c17d9fcafe3923ad89bb4f4ca02fe161dc",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-16T22:45:55.360Z"
+}

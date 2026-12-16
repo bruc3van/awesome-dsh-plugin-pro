@@ -1,0 +1,69 @@
+{
+  "full_name": "Jinquan-Leung/dsh-billing-hud",
+  "originalPosition": 126,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 126,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-16T22:45:53.657Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "66709b26b8f6155eb926acd648e9ad4e0c26ae0cb68bd9e720495e674b00b7f3",
+      "url": "https://github.com/Jinquan-Leung/dsh-billing-hud/blob/d4681646529ea6dfa86f96e017ff424f3a598835/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-billing-hud",
+      "version": "1.2.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Jinquan-Leung/dsh-billing-hud",
+        "commit": "d4681646529ea6dfa86f96e017ff424f3a598835"
+      },
+      "manifestSha256": "a30cb9d40813cc2f080f5b48253eead4c30be9c5af17f02b35b5967dc70e879c",
+      "manifestUrl": "https://github.com/Jinquan-Leung/dsh-billing-hud/blob/d4681646529ea6dfa86f96e017ff424f3a598835/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.2-rc.5",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-billing-hud",
+        "versions": [
+          {
+            "version": "1.2.0",
+            "publishTimestamp": 1796109887,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Jinquan-Leung/dsh-billing-hud",
+              "commit": "d4681646529ea6dfa86f96e017ff424f3a598835"
+            },
+            "engines": {
+              "dsh": ">=0.2.2-rc.5"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Jinquan-Leung/dsh-billing-hud",
+    "commit": "d4681646529ea6dfa86f96e017ff424f3a598835",
+    "releaseTags": 4,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-16T22:45:55.720Z"
+}

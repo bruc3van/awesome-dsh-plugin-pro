@@ -1,0 +1,48 @@
+{
+  "full_name": "JingHao-Leon/dsh-daily-digest",
+  "originalPosition": 123,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 123,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-16T22:45:52.794Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "97c4e7bd6b1aaef762b1ab15df14bb423390590fc1e2bfbe2a8653b4700e952c",
+      "url": "https://github.com/JingHao-Leon/dsh-daily-digest/blob/bf1ce9110c3613a7dbd89b4f06009630b54b6995/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.en.md",
+      "sha256": "90dbe4f8b39dc8c4b9b608576de56593d20fc41b68a7cc90198ff9d00b0a99b9",
+      "url": "https://github.com/JingHao-Leon/dsh-daily-digest/blob/bf1ce9110c3613a7dbd89b4f06009630b54b6995/README.en.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/JingHao-Leon/dsh-daily-digest",
+    "commit": "bf1ce9110c3613a7dbd89b4f06009630b54b6995",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "rootManifest": {
+    "name": null,
+    "version": null,
+    "dsh": null,
+    "engines": null
+  },
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-16T22:45:54.813Z"
+}

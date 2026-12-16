@@ -1,0 +1,66 @@
+{
+  "full_name": "JiayuREN1127/dsh-file-drag",
+  "originalPosition": 110,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 110,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-16T22:45:47.824Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "cc97ac1c4863ed0a30acb4954c698af0afa324cc3d86b49afc64e27bc1afed20",
+      "url": "https://github.com/JiayuREN1127/dsh-file-drag/blob/f096ccb7e87a59f3eed1512fe700bba7d5b56339/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-file-drag",
+      "version": "0.4.1",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/JiayuREN1127/dsh-file-drag",
+        "commit": "f096ccb7e87a59f3eed1512fe700bba7d5b56339"
+      },
+      "manifestSha256": "71dbe92aa31d65c86d2a509160982946e1b96e9a0b133146e3c3be916ff26efc",
+      "manifestUrl": "https://github.com/JiayuREN1127/dsh-file-drag/blob/f096ccb7e87a59f3eed1512fe700bba7d5b56339/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-file-drag",
+        "versions": [
+          {
+            "version": "0.4.1",
+            "publishTimestamp": 1794793035,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/JiayuREN1127/dsh-file-drag",
+              "commit": "f096ccb7e87a59f3eed1512fe700bba7d5b56339"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/JiayuREN1127/dsh-file-drag",
+    "commit": "f096ccb7e87a59f3eed1512fe700bba7d5b56339",
+    "releaseTags": 4,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-16T22:45:49.704Z"
+}

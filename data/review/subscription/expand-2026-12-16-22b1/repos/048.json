@@ -1,0 +1,77 @@
+{
+  "full_name": "JAYCou/codex-history-rail",
+  "originalPosition": 48,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 48,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-16T22:45:24.911Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "a7fc75334b98d4165f92fb95ed66055855d4db22a54f71a3db3fcd298d9d64ec",
+      "url": "https://github.com/JAYCou/codex-history-rail/blob/c42f4acaa2d70aa39539ff6eae8bf701f9c05dda/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    },
+    {
+      "path": "README.zh.md",
+      "sha256": "9dca1beda433a7672a6668ece5dbf5128259d97932b224d79c45898d150b569c",
+      "url": "https://github.com/JAYCou/codex-history-rail/blob/c42f4acaa2d70aa39539ff6eae8bf701f9c05dda/README.zh.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@jaycou/codex-history-rail",
+      "version": "1.0.2",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/JAYCou/codex-history-rail",
+        "commit": "c42f4acaa2d70aa39539ff6eae8bf701f9c05dda"
+      },
+      "manifestSha256": "aea35d0a1cf4a9f336cf30c3af2d9e176627667a2ed716ef2f5ce0f7a6b62a69",
+      "manifestUrl": "https://github.com/JAYCou/codex-history-rail/blob/c42f4acaa2d70aa39539ff6eae8bf701f9c05dda/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.1-rc.3 <0.3.0-0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "@jaycou/codex-history-rail",
+        "versions": [
+          {
+            "version": "1.0.2",
+            "publishTimestamp": 1793942825,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/JAYCou/codex-history-rail",
+              "commit": "c42f4acaa2d70aa39539ff6eae8bf701f9c05dda"
+            },
+            "engines": {
+              "dsh": ">=0.2.1-rc.3 <0.3.0-0"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/JAYCou/codex-history-rail",
+    "commit": "c42f4acaa2d70aa39539ff6eae8bf701f9c05dda",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-16T22:45:27.254Z"
+}

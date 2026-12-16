@@ -1,0 +1,91 @@
+{
+  "full_name": "KamiYA7/dsh-shot-ask",
+  "originalPosition": 191,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 191,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-16T22:46:18.295Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "6b0ff61b8e67684baedf1d98e388d816935790b71708da0fde85117f27bb2313",
+      "url": "https://github.com/KamiYA7/dsh-shot-ask/blob/e215457c1f243269f178a32d9235eb95b86e41a0/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    },
+    {
+      "path": "dsh-shot-ball/README.md",
+      "sha256": "9ce9a778ee22fdaf224299bd2dd37bf31ea7dad82c58055cac7d1c4cb8f910f7",
+      "url": "https://github.com/KamiYA7/dsh-shot-ask/blob/e215457c1f243269f178a32d9235eb95b86e41a0/dsh-shot-ball/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    },
+    {
+      "path": "dsh-shot-bridge/README.md",
+      "sha256": "2ac815ef84551bac75fa9d616977996964a94e0d67d02ed227c2d6ded1369c24",
+      "url": "https://github.com/KamiYA7/dsh-shot-ask/blob/e215457c1f243269f178a32d9235eb95b86e41a0/dsh-shot-bridge/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "dsh-shot-ask/README.md",
+      "sha256": "a73424d9f4b848fa21a16526881a66458e592b02a139102965c2570d66183d01",
+      "url": "https://github.com/KamiYA7/dsh-shot-ask/blob/e215457c1f243269f178a32d9235eb95b86e41a0/dsh-shot-ask/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-shot-ask",
+      "version": "0.2.0",
+      "path": "dsh-shot-ask",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/KamiYA7/dsh-shot-ask",
+        "commit": "e215457c1f243269f178a32d9235eb95b86e41a0",
+        "path": "dsh-shot-ask"
+      },
+      "manifestSha256": "c6cb20372c35bd23c1bc673796d908c66a4f51a221a63e0dd402550bacc60d2c",
+      "manifestUrl": "https://github.com/KamiYA7/dsh-shot-ask/blob/e215457c1f243269f178a32d9235eb95b86e41a0/dsh-shot-ask/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-shot-bridge",
+      "version": "0.1.0",
+      "path": "dsh-shot-bridge",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/KamiYA7/dsh-shot-ask",
+        "commit": "e215457c1f243269f178a32d9235eb95b86e41a0",
+        "path": "dsh-shot-bridge"
+      },
+      "manifestSha256": "df5b90f6150d38d58f93a262982c48105580d9e2b53c12e4f8789293e4c475d2",
+      "manifestUrl": "https://github.com/KamiYA7/dsh-shot-ask/blob/e215457c1f243269f178a32d9235eb95b86e41a0/dsh-shot-bridge/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/KamiYA7/dsh-shot-ask",
+    "commit": "e215457c1f243269f178a32d9235eb95b86e41a0",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "manual_install_review",
+  "finishedAt": "2026-12-16T22:46:22.349Z"
+}

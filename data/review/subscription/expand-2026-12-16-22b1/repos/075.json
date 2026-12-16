@@ -1,0 +1,150 @@
+{
+  "full_name": "JackyZhou0227/dsh-phone-fleet",
+  "originalPosition": 75,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 75,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-16T22:45:35.406Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "ff534e36dd9434e06535a89f59651a7cadfc840c3e3c46ff74a93c2d82d63530",
+      "url": "https://github.com/JackyZhou0227/dsh-phone-fleet/blob/4a1980319314fa2d97a827d1484a99f0a8d8540e/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "dsh-phone-fleet",
+          "command": "dsh plugin add dsh-phone-fleet",
+          "profile": "default"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-phone-fleet",
+      "version": "0.4.4",
+      "path": "plugin",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/JackyZhou0227/dsh-phone-fleet",
+        "commit": "4a1980319314fa2d97a827d1484a99f0a8d8540e",
+        "path": "plugin"
+      },
+      "manifestSha256": "c5971443e6d98e510770d1ea5aff329054e04c7f1b7084188ed03ef5ea6f7225",
+      "manifestUrl": "https://github.com/JackyZhou0227/dsh-phone-fleet/blob/4a1980319314fa2d97a827d1484a99f0a8d8540e/plugin/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-phone-fleet",
+        "versions": [
+          {
+            "version": "0.4.4",
+            "publishTimestamp": 1796122545,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/JackyZhou0227/dsh-phone-fleet",
+              "commit": "4a1980319314fa2d97a827d1484a99f0a8d8540e",
+              "path": "plugin"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "target": "dsh-phone-fleet",
+      "origin": "npm",
+      "name": "dsh-phone-fleet",
+      "status": "eligible_metadata",
+      "plugin": {
+        "name": "dsh-phone-fleet",
+        "title": {
+          "en": "Phone fleet",
+          "zh": "手机操作"
+        },
+        "description": {
+          "en": "Bring Android devices into DSH: agents drive the phone, a live mirror sits in the right sidebar, and one prompt can be dispatched to many devices.",
+          "zh": "将 Android、HarmonyOS 和 iOS 设备接入 DSH，由 agent 执行设备操作；支持右侧栏实时投屏、多设备同时操作及批量下发任务。"
+        },
+        "homepage": "https://github.com/JackyZhou0227/dsh-phone-fleet#readme",
+        "repository": {
+          "url": "https://github.com/JackyZhou0227/dsh-phone-fleet",
+          "directory": "plugin"
+        },
+        "metadata": {
+          "keywords": [
+            "dsh",
+            "dsh-plugin",
+            "deepseek-harness",
+            "android",
+            "adb",
+            "harmonyos",
+            "ios",
+            "phone",
+            "automation",
+            "ai-agent",
+            "multi-device"
+          ]
+        },
+        "icon": "data:image/webp;base64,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",
+        "versions": [
+          {
+            "version": "0.4.4",
+            "publishTimestamp": 1796123063,
+            "source": {
+              "type": "npm"
+            }
+          }
+        ]
+      },
+      "registrySha256": "c35edd6b74d8a901b6013b22ac9d596bc1ac4494f3127e28c53ffcdb31017780",
+      "evidence": [
+        {
+          "name": "dsh-phone-fleet",
+          "version": "0.4.4",
+          "tarball": "https://registry.npmjs.org/dsh-phone-fleet/-/dsh-phone-fleet-0.4.4.tgz",
+          "integrity": "sha512-50kgPOyifDwS1yqoyuDMaibICa8DhAxmjCbHy8lFqP/3HpRj8fvQj6sG/mdFphgVMlzUTWj7+QDH10gCakFiiQ=="
+        }
+      ],
+      "diagnostics": [
+        {
+          "name": "dsh-phone-fleet",
+          "code": "icon_optimized",
+          "status": "info",
+          "reason": "内嵌 SVG 图标精简或转为不超过 72px 的 WebP",
+          "inputSha256": "093b5cdefea0160a219ee27c12d8506ca5d7169297acec66333d446c7711bb74",
+          "outputSha256": "81ff7fd6696e1f550cbe1818a0a3593d311418ac9cb4143885f2fdcd4227ee2f",
+          "inputBytes": 6493,
+          "outputBytes": 2140
+        }
+      ],
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "dsh-phone-fleet",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/JackyZhou0227/dsh-phone-fleet",
+    "commit": "4a1980319314fa2d97a827d1484a99f0a8d8540e",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-16T22:45:37.560Z"
+}

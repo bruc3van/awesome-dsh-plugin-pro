@@ -1,0 +1,220 @@
+{
+  "full_name": "JoreyYan/dsh-durable-work",
+  "originalPosition": 157,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 157,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-16T22:46:05.955Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "211a9250c9bbdbcb4bc432a5589085845f3fef29d81f5feb5208642f2096a581",
+      "url": "https://github.com/JoreyYan/dsh-durable-work/blob/3ab3fc8b653be350a1d7832c6add99078bb007d9/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "@open-coo/dsh-effects",
+          "command": "dsh plugin --profile web add @open-coo/dsh-effects",
+          "profile": "web"
+        }
+      ]
+    },
+    {
+      "path": "README.zh-CN.md",
+      "sha256": "b8e9c35d7dde96965e5560bbf0d47e69a20dbfb96bb9512e363a5c8ff9e3160f",
+      "url": "https://github.com/JoreyYan/dsh-durable-work/blob/3ab3fc8b653be350a1d7832c6add99078bb007d9/README.zh-CN.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "@open-coo/dsh-effects",
+          "command": "dsh plugin --profile web add @open-coo/dsh-effects",
+          "profile": "web"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@open-coo/dsh-effects",
+      "version": "0.1.0",
+      "path": "packages/effects",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/JoreyYan/dsh-durable-work",
+        "commit": "3ab3fc8b653be350a1d7832c6add99078bb007d9",
+        "path": "packages/effects"
+      },
+      "manifestSha256": "a5e5b76abea7099a1354c676d81f3771aefad6e6ed0c823aabb62174e91efe8d",
+      "manifestUrl": "https://github.com/JoreyYan/dsh-durable-work/blob/3ab3fc8b653be350a1d7832c6add99078bb007d9/packages/effects/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.2-rc.5 <0.3.0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "@open-coo/dsh-effects",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1797004205,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/JoreyYan/dsh-durable-work",
+              "commit": "3ab3fc8b653be350a1d7832c6add99078bb007d9",
+              "path": "packages/effects"
+            },
+            "engines": {
+              "dsh": ">=0.2.2-rc.5 <0.3.0"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "@open-coo/dsh-outbox",
+      "version": "0.1.0",
+      "path": "packages/outbox",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/JoreyYan/dsh-durable-work",
+        "commit": "3ab3fc8b653be350a1d7832c6add99078bb007d9",
+        "path": "packages/outbox"
+      },
+      "manifestSha256": "61470a23e7de233f1da52d20126216139d629e895d83d6f3e1ad89b0fb2b540f",
+      "manifestUrl": "https://github.com/JoreyYan/dsh-durable-work/blob/3ab3fc8b653be350a1d7832c6add99078bb007d9/packages/outbox/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.2-rc.5 <0.3.0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "@open-coo/dsh-outbox",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1797004205,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/JoreyYan/dsh-durable-work",
+              "commit": "3ab3fc8b653be350a1d7832c6add99078bb007d9",
+              "path": "packages/outbox"
+            },
+            "engines": {
+              "dsh": ">=0.2.2-rc.5 <0.3.0"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "@open-coo/dsh-work-queue",
+      "version": "0.1.0",
+      "path": "packages/work-queue",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/JoreyYan/dsh-durable-work",
+        "commit": "3ab3fc8b653be350a1d7832c6add99078bb007d9",
+        "path": "packages/work-queue"
+      },
+      "manifestSha256": "72786da534a9846b0b5ec5af06593fe35becb6fd62fb743918df17e393539fdb",
+      "manifestUrl": "https://github.com/JoreyYan/dsh-durable-work/blob/3ab3fc8b653be350a1d7832c6add99078bb007d9/packages/work-queue/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.2-rc.5 <0.3.0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "@open-coo/dsh-work-queue",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1797004205,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/JoreyYan/dsh-durable-work",
+              "commit": "3ab3fc8b653be350a1d7832c6add99078bb007d9",
+              "path": "packages/work-queue"
+            },
+            "engines": {
+              "dsh": ">=0.2.2-rc.5 <0.3.0"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "target": "@open-coo/dsh-effects",
+      "origin": "npm",
+      "name": "@open-coo/dsh-effects",
+      "status": "eligible_metadata",
+      "plugin": {
+        "name": "@open-coo/dsh-effects",
+        "title": "@open-coo/dsh-effects",
+        "description": "Write receipts for DeepSeek Harness tools: an uncertain write pauses, is verified by reading back, and is never blindly repeated",
+        "homepage": "https://github.com/JoreyYan/dsh-durable-work/tree/main/packages/effects#readme",
+        "repository": {
+          "url": "https://github.com/JoreyYan/dsh-durable-work",
+          "directory": "packages/effects"
+        },
+        "metadata": {
+          "keywords": [
+            "dsh-plugin",
+            "dsh",
+            "deepseek-harness",
+            "agent",
+            "idempotency",
+            "durable",
+            "reliability"
+          ]
+        },
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1796990553,
+            "source": {
+              "type": "npm"
+            },
+            "engines": {
+              "dsh": ">=0.2.2-rc.5 <0.3.0"
+            }
+          }
+        ]
+      },
+      "registrySha256": "252ff52903687b186e0a749d411767d06098baed480ef33b5d6cbe5c9148c4dd",
+      "evidence": [
+        {
+          "name": "@open-coo/dsh-effects",
+          "version": "0.1.0",
+          "tarball": "https://registry.npmjs.org/@open-coo/dsh-effects/-/dsh-effects-0.1.0.tgz",
+          "integrity": "sha512-385j/eC6KxWfgGOxECUnIdOuxeah4c1mGNku/MBg4Wb89NmROArt6LOLb8oiGDAHqeuCWwLYBfaM4jj+VxYwEA=="
+        }
+      ],
+      "diagnostics": [],
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "@open-coo/dsh-effects",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/JoreyYan/dsh-durable-work",
+    "commit": "3ab3fc8b653be350a1d7832c6add99078bb007d9",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-16T22:46:10.333Z"
+}

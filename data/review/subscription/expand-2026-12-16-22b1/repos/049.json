@@ -1,0 +1,77 @@
+{
+  "full_name": "JAYcodr/dsh-opencode",
+  "originalPosition": 49,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 49,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-16T22:45:24.952Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "e1b3a7757c5aced0811a912c672cd86167bf4a3842082b5f25b93545cda7c915",
+      "url": "https://github.com/JAYcodr/dsh-opencode/blob/19f556711a6e9160062950a86f6d7e7e374d9d6c/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "dev/README.md",
+      "sha256": "61bf4eb25fa7295c3afeedfa519f853cf637c2df7d6065175d86a38f81098aa4",
+      "url": "https://github.com/JAYcodr/dsh-opencode/blob/19f556711a6e9160062950a86f6d7e7e374d9d6c/dev/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-opencode",
+      "version": "0.1.1",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/JAYcodr/dsh-opencode",
+        "commit": "19f556711a6e9160062950a86f6d7e7e374d9d6c"
+      },
+      "manifestSha256": "bac16c25432ccab40269124911e709f3aca11fee9d7ae54e95ead7126b2d2494",
+      "manifestUrl": "https://github.com/JAYcodr/dsh-opencode/blob/19f556711a6e9160062950a86f6d7e7e374d9d6c/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.1-rc.2 <0.3.0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-opencode",
+        "versions": [
+          {
+            "version": "0.1.1",
+            "publishTimestamp": 1794754444,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/JAYcodr/dsh-opencode",
+              "commit": "19f556711a6e9160062950a86f6d7e7e374d9d6c"
+            },
+            "engines": {
+              "dsh": ">=0.2.1-rc.2 <0.3.0"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/JAYcodr/dsh-opencode",
+    "commit": "19f556711a6e9160062950a86f6d7e7e374d9d6c",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-16T22:45:27.241Z"
+}

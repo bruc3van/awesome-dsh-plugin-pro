@@ -1,0 +1,66 @@
+{
+  "full_name": "Jimmyliweihao/dsh-aurora-effort-slider",
+  "originalPosition": 120,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 120,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-16T22:45:51.663Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "766323ffb4e30f1e2e7748fe624899e4cf53686872d246926f72399782292d69",
+      "url": "https://github.com/Jimmyliweihao/dsh-aurora-effort-slider/blob/8c30e19eb4d6fecb31c2255c152b9d29cd17aee4/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-aurora-effort-slider",
+      "version": "1.0.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Jimmyliweihao/dsh-aurora-effort-slider",
+        "commit": "8c30e19eb4d6fecb31c2255c152b9d29cd17aee4"
+      },
+      "manifestSha256": "8fe31ca5b3fd1cf362934e011a0bd9f3e1b78527344b19e0e215b205c3d246a8",
+      "manifestUrl": "https://github.com/Jimmyliweihao/dsh-aurora-effort-slider/blob/8c30e19eb4d6fecb31c2255c152b9d29cd17aee4/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-aurora-effort-slider",
+        "versions": [
+          {
+            "version": "1.0.0",
+            "publishTimestamp": 1791467737,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Jimmyliweihao/dsh-aurora-effort-slider",
+              "commit": "8c30e19eb4d6fecb31c2255c152b9d29cd17aee4"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Jimmyliweihao/dsh-aurora-effort-slider",
+    "commit": "8c30e19eb4d6fecb31c2255c152b9d29cd17aee4",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-16T22:45:53.657Z"
+}

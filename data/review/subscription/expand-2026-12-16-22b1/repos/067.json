@@ -1,0 +1,150 @@
+{
+  "full_name": "JYXxXYXxX/dsh-connect-qoder-bili",
+  "originalPosition": 67,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 67,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-16T22:45:31.972Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "738ab210d3656bd898ce5fc7d36eade0e13a380c2e9cbbd19e0aa8fb1ba776cc",
+      "url": "https://github.com/JYXxXYXxX/dsh-connect-qoder-bili/blob/cf3d32817f649edf1bc24ddd20934d57086e3e7f/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "@dmh2002/dsh-connect-qoder",
+          "command": "dsh plugin --profile desktop add @dmh2002/dsh-connect-qoder",
+          "profile": "desktop"
+        },
+        {
+          "install": "@dmh2002/dsh-connect-qoder",
+          "command": "dsh plugin --profile web add @dmh2002/dsh-connect-qoder",
+          "profile": "web"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-connect-qoder-bili",
+      "version": "0.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/JYXxXYXxX/dsh-connect-qoder-bili",
+        "commit": "cf3d32817f649edf1bc24ddd20934d57086e3e7f"
+      },
+      "manifestSha256": "830f0c49f314235e1962633d159468f1f1a0d411688afdea75313ba1ceca7bd2",
+      "manifestUrl": "https://github.com/JYXxXYXxX/dsh-connect-qoder-bili/blob/cf3d32817f649edf1bc24ddd20934d57086e3e7f/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.1.7-rc.1 <0.2.0-0 || >=0.2.0-rc.1 <0.3.0-0 || >=0.2.1-rc.1 <0.3.0-0 || >=0.2.2-rc.1 <0.3.0-0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-connect-qoder-bili",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1796293227,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/JYXxXYXxX/dsh-connect-qoder-bili",
+              "commit": "cf3d32817f649edf1bc24ddd20934d57086e3e7f"
+            },
+            "engines": {
+              "dsh": ">=0.1.7-rc.1 <0.2.0-0 || >=0.2.0-rc.1 <0.3.0-0 || >=0.2.1-rc.1 <0.3.0-0 || >=0.2.2-rc.1 <0.3.0-0"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "target": "@dmh2002/dsh-connect-qoder",
+      "origin": "npm",
+      "name": "@dmh2002/dsh-connect-qoder",
+      "status": "eligible_metadata",
+      "plugin": {
+        "name": "@dmh2002/dsh-connect-qoder",
+        "title": "@dmh2002/dsh-connect-qoder",
+        "description": "把 Qoder（通义灵码国内版 / 国际版）接入 DeepSeek Harness：PAT 多账号池、每日签到、积分读数与模型管理。",
+        "author": "dingminhua",
+        "homepage": "https://github.com/dingminhua/dsh-connect-qoder#readme",
+        "repository": {
+          "url": "https://github.com/dingminhua/dsh-connect-qoder"
+        },
+        "metadata": {
+          "keywords": [
+            "dsh-plugin",
+            "deepseek-harness",
+            "qoder",
+            "lingma",
+            "model-provider",
+            "credits",
+            "account-pool",
+            "check-in"
+          ]
+        },
+        "icon": "data:image/webp;base64,UklGRkwEAABXRUJQVlA4WAoAAAAQAAAARwAARwAAQUxQSMgAAAARcN1IclQtWkuOAhEBnxAbIgWH4JC44oB335d3J4D1/4sIhW3bNs5O+kB1AhE734bhmGBi6TiE1jsmIqaqG7aHUQDpsQ1dRUxc1HGvMDXdx7pgV8Y7RNRsoSqCeyyd7zd8YWxfbL1vFvzUWvrD0oQVAnMTrGF5QO2leCxnQRYmZ0Umpvh7appN5PPfz4c/5MND8uEz+fAiV8Y7RNTsgaoI7rF0XNRxbzzqPtYFE1PVDdsjWSk9tqGriImInW/DcExGcRxC6x0TAVZQOCBeAwAAUBMAnQEqSABIAD6VQppKJaO5rapUDDswEolqAKP/dsZO1X2d7J/keH/bb5gPN9/02om+gB5aHszI5bJlro3w5V5agjLO84XZMxqigOog3dARF0dsQwxerFD8575dq+r8ePPegeVjxnfZSkzuOsn7KW/96ePHV62eYq6VNZkGlnd6z9Fc1cn++OPsaufEAD0USvSyO45+aiYDAWHkZf99ZWsKOAD+6x5gpxh36ATuqWSNWkN/8uBFw6h6sH/2tD9Gb+nd5/twQ2bmAt9cbQDempj7c3BAyNiQNxPU/xuGeUak+9tnM2am0DcDxmXO1DwP1gutX4VbWKsFZGX5zREGrueyoDqEflXxrVUZvFb8klaVbaUuZdPxmWYYIwLahBU7F7PIerT33zpw8USXIndBlGLEDJvWlL53sUz8/UyK+1gBy1W8F62JAvS/iJq+EUjlPYab104p/vK3el4sYImLYF+r6+/Hm1afasekb2IcUQwiq/Xe0x5DfMlXA1yNwnVmqUPk6OoFR/32Mz9ntEGlzcFEykEDHXfmkuPmD0d4Cjj6Su0qnmdQ/Um/9wa06Q7TyHf6VjkltWf6J0gPSnEBi9a5d6EvWti1TvMd5+NKk7GJUbDlxI8r4wHWrEEwMIU4KgUGvsZTSk7H+B/X3V3meCuBIBwiJjgYK0bBmzj9+j9MKFYFGP/9eUmOcF4aIrKA19ygPUYdE9jy4UDvnzx7baZk8PnN5oxP/it+mFOIJCrdo7lW67SC1bqs9mY/Cj3y9OOnsKDBJnpNQ6T95JoMvYSfWoQailI0KYJE5e4LaQyR4BUsUnlYSdL3tkXRX+BoMDgMN1O8qOxq1I8mD9AC+W33UtO3aLBRGl49isLtb3cWT8AE1fkoc046QS3rpURTUoKHQhbeg9O1gPvZU90l5qC24NXUiY5lJlOZL5InW8zdeq/tOfx+Uw5F6nz6Pw3HgR7aFzrypBLTkx/891HOX4Krce/1hlVB0KWlzZV81d2LjY0M2721uOoP1u/teS7eZD29OSXsH5AgWRq/r7Nz5Of+2ev0hphGEfpHV4343sY29JfPQEgCyoL7DAv/pTq76ygzj4NkpN4NrRxXAg9O26pj7+S6yTPnNXGMHH4f2/JtX5WLPOFPMcSczfHAAA==",
+        "versions": [
+          {
+            "version": "1.27.1",
+            "publishTimestamp": 1795159821,
+            "source": {
+              "type": "npm"
+            },
+            "engines": {
+              "dsh": ">=0.1.7-rc.1 <0.2.0-0 || >=0.2.0-rc.1 <0.3.0-0 || >=0.2.1-rc.1 <0.3.0-0 || >=0.2.2-rc.1 <0.3.0-0"
+            }
+          }
+        ]
+      },
+      "registrySha256": "e132eed55f58ba0cb1c57b8fbe71d6482adc3576752682875c14614f2e7f7527",
+      "evidence": [
+        {
+          "name": "@dmh2002/dsh-connect-qoder",
+          "version": "1.27.1",
+          "tarball": "https://registry.npmjs.org/@dmh2002/dsh-connect-qoder/-/dsh-connect-qoder-1.27.1.tgz",
+          "integrity": "sha512-sHHRTW2sDkVU4hKX0z+ghXrp2As9j5T4PxmHTNxm4upFUWzAi6X9D8D6rOpf7s5eI/b5V+ds3gvk9CD5Cn6+3w=="
+        }
+      ],
+      "diagnostics": [
+        {
+          "name": "@dmh2002/dsh-connect-qoder",
+          "code": "icon_optimized",
+          "status": "info",
+          "reason": "内嵌位图图标重编码为不超过 72px 的 WebP",
+          "inputSha256": "0bca7f003f3f091ae0b08032cd300a8709e1e5d09c60b8e7b938cdca190e964e",
+          "outputSha256": "ffdb95b9b277f634acc0e9fcb2253e269e6b94e266e425b1567a9672c05f1a7d",
+          "inputBytes": 19813,
+          "outputBytes": 1108
+        }
+      ],
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "@dmh2002/dsh-connect-qoder",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/JYXxXYXxX/dsh-connect-qoder-bili",
+    "commit": "cf3d32817f649edf1bc24ddd20934d57086e3e7f",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-16T22:45:34.382Z"
+}

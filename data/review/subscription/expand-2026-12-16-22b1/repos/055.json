@@ -1,0 +1,66 @@
+{
+  "full_name": "JHyugou/dsh-tidy",
+  "originalPosition": 55,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 55,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-16T22:45:27.255Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "cce03248908839c4b1bbc62a7edadcf716e9b9b788cb533282832888f0c70b80",
+      "url": "https://github.com/JHyugou/dsh-tidy/blob/0926c4a605128ed1c27891e98ad6e04f60dbbd28/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-tidy",
+      "version": "0.2.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/JHyugou/dsh-tidy",
+        "commit": "0926c4a605128ed1c27891e98ad6e04f60dbbd28"
+      },
+      "manifestSha256": "27606343955b3d25697dc1eec829ed58180d4a6301aa9239322ded19a8ad4660",
+      "manifestUrl": "https://github.com/JHyugou/dsh-tidy/blob/0926c4a605128ed1c27891e98ad6e04f60dbbd28/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-tidy",
+        "versions": [
+          {
+            "version": "0.2.0",
+            "publishTimestamp": 1792370373,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/JHyugou/dsh-tidy",
+              "commit": "0926c4a605128ed1c27891e98ad6e04f60dbbd28"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/JHyugou/dsh-tidy",
+    "commit": "0926c4a605128ed1c27891e98ad6e04f60dbbd28",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-16T22:45:29.241Z"
+}

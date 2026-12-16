@@ -1,0 +1,69 @@
+{
+  "full_name": "Jasper-Alaric/dsh-a2a",
+  "originalPosition": 86,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 86,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-16T22:45:38.926Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "beb1c3c47ba0143017b0905362605a2271ca3a9779c67a54eae0b400d4ff198f",
+      "url": "https://github.com/Jasper-Alaric/dsh-a2a/blob/63b464732ee69892728781168e549a70099b59fd/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@jasper_alaric/dsh-a2a",
+      "version": "1.1.1",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Jasper-Alaric/dsh-a2a",
+        "commit": "63b464732ee69892728781168e549a70099b59fd"
+      },
+      "manifestSha256": "c889a8cc721f3f9c92ab1a81f05660a3b505be430f02142cf477bb2c2e879cca",
+      "manifestUrl": "https://github.com/Jasper-Alaric/dsh-a2a/blob/63b464732ee69892728781168e549a70099b59fd/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.2-rc.1 <0.3.0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "@jasper_alaric/dsh-a2a",
+        "versions": [
+          {
+            "version": "1.1.1",
+            "publishTimestamp": 1794448878,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Jasper-Alaric/dsh-a2a",
+              "commit": "63b464732ee69892728781168e549a70099b59fd"
+            },
+            "engines": {
+              "dsh": ">=0.2.2-rc.1 <0.3.0"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Jasper-Alaric/dsh-a2a",
+    "commit": "63b464732ee69892728781168e549a70099b59fd",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-16T22:45:40.821Z"
+}

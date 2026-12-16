@@ -1,0 +1,152 @@
+{
+  "full_name": "JoeyRedfield/dsh-obsidian-wikilinks",
+  "originalPosition": 146,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 146,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-16T22:46:01.143Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "2dc8437285febbffe427c254d38114e276072be02873790dd67574c054b60dbb",
+      "url": "https://github.com/JoeyRedfield/dsh-obsidian-wikilinks/blob/d26472b46b8db7739da98253124502fb79528b68/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "dsh-obsidian-wikilinks",
+          "command": "dsh plugin --profile <profile> add dsh-obsidian-wikilinks",
+          "profile": "default"
+        }
+      ]
+    },
+    {
+      "path": "README.zh.md",
+      "sha256": "06049bf785528eb90591cba592661ed2635fbfb0448e4d062db42cb6cc7bcd84",
+      "url": "https://github.com/JoeyRedfield/dsh-obsidian-wikilinks/blob/d26472b46b8db7739da98253124502fb79528b68/README.zh.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "dsh-obsidian-wikilinks",
+          "command": "dsh plugin --profile <profile> add dsh-obsidian-wikilinks",
+          "profile": "default"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-obsidian-wikilinks",
+      "version": "0.2.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/JoeyRedfield/dsh-obsidian-wikilinks",
+        "commit": "d26472b46b8db7739da98253124502fb79528b68"
+      },
+      "manifestSha256": "1c83c0bc0f37a7420c77881609111eaaecc5abbceeb42346126d9d33b068b682",
+      "manifestUrl": "https://github.com/JoeyRedfield/dsh-obsidian-wikilinks/blob/d26472b46b8db7739da98253124502fb79528b68/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-obsidian-wikilinks",
+        "versions": [
+          {
+            "version": "0.2.0",
+            "publishTimestamp": 1795438430,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/JoeyRedfield/dsh-obsidian-wikilinks",
+              "commit": "d26472b46b8db7739da98253124502fb79528b68"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "target": "dsh-obsidian-wikilinks",
+      "origin": "npm",
+      "name": "dsh-obsidian-wikilinks",
+      "status": "eligible_metadata",
+      "plugin": {
+        "name": "dsh-obsidian-wikilinks",
+        "title": "dsh-obsidian-wikilinks",
+        "description": "Make [[wiki links]] in DeepSeek Harness chat messages clickable: resolves the note in the session workspace and opens it in the right sidebar, or Cmd/Ctrl-click to open it in the default app. · 让 DSH 会话正文里的 [[笔记链接]] 标蓝可点。",
+        "author": "JoeyRedfield",
+        "homepage": "https://github.com/JoeyRedfield/dsh-obsidian-wikilinks#readme",
+        "repository": {
+          "url": "https://github.com/JoeyRedfield/dsh-obsidian-wikilinks"
+        },
+        "metadata": {
+          "keywords": [
+            "dsh",
+            "dsh-plugin",
+            "deepseek-harness",
+            "obsidian",
+            "wikilink",
+            "markdown",
+            "notes"
+          ]
+        },
+        "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCIgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiByb2xlPSJpbWciIGFyaWEtbGFiZWw9ImRzaC1vYnNpZGlhbi13aWtpbGlua3MiPjxyZWN0IHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgcng9IjE0IiBmaWxsPSIjMGYxNDE5Ii8+PGcgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjNGM4ZGZmIiBzdHJva2Utd2lkdGg9IjQuNSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNMjAgMTUgSDE0IFY0OSBIMjAiLz48cGF0aCBkPSJNMzAgMTUgSDI0IFY0OSBIMzAiLz48cGF0aCBkPSJNNDQgMTUgSDUwIFY0OSBINDQiLz48cGF0aCBkPSJNMzQgMTUgSDQwIFY0OSBIMzQiLz48L2c+PC9zdmc+",
+        "versions": [
+          {
+            "version": "0.2.0",
+            "publishTimestamp": 1795438524,
+            "source": {
+              "type": "npm"
+            }
+          }
+        ]
+      },
+      "registrySha256": "34d4dd59a74815a8dcb339f67ec314eac61f21227aeaa36e0013015753ae6c56",
+      "evidence": [
+        {
+          "name": "dsh-obsidian-wikilinks",
+          "version": "0.2.0",
+          "tarball": "https://registry.npmjs.org/dsh-obsidian-wikilinks/-/dsh-obsidian-wikilinks-0.2.0.tgz",
+          "integrity": "sha512-T8oMpF9m/Ne9Nr0vP275kosFQpF3/2FDJRPoxeqiFQCGRys1OCCvp313Q+iLBtvo1+UGk24a5f1+e3QIbnPs8g=="
+        }
+      ],
+      "diagnostics": [
+        {
+          "name": "dsh-obsidian-wikilinks",
+          "code": "icon_optimized",
+          "status": "info",
+          "reason": "内嵌 SVG 图标精简或转为不超过 72px 的 WebP",
+          "inputSha256": "db275ded270347f2c4dc7da02b156c0cd571654e05ba22face9a8630d337c832",
+          "outputSha256": "9e50bc7ef99d3726a4e45ed941f4c382072d4096a709407b7060fff97112aeab",
+          "inputBytes": 442,
+          "outputBytes": 411
+        }
+      ],
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "dsh-obsidian-wikilinks",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/JoeyRedfield/dsh-obsidian-wikilinks",
+    "commit": "d26472b46b8db7739da98253124502fb79528b68",
+    "releaseTags": 3,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-16T22:46:03.691Z"
+}

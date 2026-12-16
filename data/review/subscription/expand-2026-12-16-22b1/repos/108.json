@@ -1,0 +1,58 @@
+{
+  "full_name": "Jiale798/dsh-session-archive",
+  "originalPosition": 108,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 108,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-16T22:45:47.054Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "8ef086849882c7e15ed2dc59a9e3cd121ba6203b05c237248a3855b1ea4d46bf",
+      "url": "https://github.com/Jiale798/dsh-session-archive/blob/c9a2635e51058ab74f0bb99cb7ebeab5d267794f/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.en.md",
+      "sha256": "b9e1e95da30a62d06d2b8213c06e9a0ad59ef4350b53659ea6d94f14e66c641a",
+      "url": "https://github.com/Jiale798/dsh-session-archive/blob/c9a2635e51058ab74f0bb99cb7ebeab5d267794f/README.en.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@local/session-archive",
+      "version": "1.3.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Jiale798/dsh-session-archive",
+        "commit": "c9a2635e51058ab74f0bb99cb7ebeab5d267794f"
+      },
+      "manifestSha256": "009b38d8b9442a055d55f1ed62515f205ea5f87c00bb5453b7cca75a35f58bc2",
+      "manifestUrl": "https://github.com/Jiale798/dsh-session-archive/blob/c9a2635e51058ab74f0bb99cb7ebeab5d267794f/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Jiale798/dsh-session-archive",
+    "commit": "c9a2635e51058ab74f0bb99cb7ebeab5d267794f",
+    "releaseTags": 3,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "manual_install_review",
+  "finishedAt": "2026-12-16T22:45:49.362Z"
+}

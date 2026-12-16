@@ -1,0 +1,69 @@
+{
+  "full_name": "JiuYou-hub/dsh-workbench-plugin",
+  "originalPosition": 133,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 133,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-16T22:45:55.720Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "bdfa684832e7aab0f54963e24ca3e82ea85ca65b908c4d9ac7a5adab54e7d1ff",
+      "url": "https://github.com/JiuYou-hub/dsh-workbench-plugin/blob/bcfc1d8fadc6bfecc3e6a2e5753686e5ed63bd6b/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-workbench",
+      "version": "1.1.2",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/JiuYou-hub/dsh-workbench-plugin",
+        "commit": "bcfc1d8fadc6bfecc3e6a2e5753686e5ed63bd6b"
+      },
+      "manifestSha256": "fb1cb37afb88a818d36aaf45243c2eda50ea6a9b63d725c93160bc25780f42a5",
+      "manifestUrl": "https://github.com/JiuYou-hub/dsh-workbench-plugin/blob/bcfc1d8fadc6bfecc3e6a2e5753686e5ed63bd6b/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.2-rc.3 <0.3.0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-workbench",
+        "versions": [
+          {
+            "version": "1.1.2",
+            "publishTimestamp": 1796789720,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/JiuYou-hub/dsh-workbench-plugin",
+              "commit": "bcfc1d8fadc6bfecc3e6a2e5753686e5ed63bd6b"
+            },
+            "engines": {
+              "dsh": ">=0.2.2-rc.3 <0.3.0"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/JiuYou-hub/dsh-workbench-plugin",
+    "commit": "bcfc1d8fadc6bfecc3e6a2e5753686e5ed63bd6b",
+    "releaseTags": 2,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-16T22:45:57.645Z"
+}

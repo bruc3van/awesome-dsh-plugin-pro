@@ -1,0 +1,147 @@
+{
+  "full_name": "Ivan-unb/dsh-todo-note",
+  "originalPosition": 45,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 45,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-16T22:45:23.939Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "c6fe3b431820672f9ae333d543d0fe03e57c41692b987dc6f0fda7bc9cdaa0ff",
+      "url": "https://github.com/Ivan-unb/dsh-todo-note/blob/93b71f2d21c781845a814a410b52e85bc6a7cadd/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "git+https://github.com/Ivan-unb/Ivan-nb.git",
+          "command": "dsh plugin --profile <你的 profile> add git+https://github.com/Ivan-unb/Ivan-nb.git",
+          "profile": "default"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-todo-note",
+      "version": "0.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Ivan-unb/dsh-todo-note",
+        "commit": "93b71f2d21c781845a814a410b52e85bc6a7cadd"
+      },
+      "manifestSha256": "8f22fde13cec6cc811c3c8e86db0f10f0be3f60fc9f6a5b8c65f4d3fd92dfcba",
+      "manifestUrl": "https://github.com/Ivan-unb/dsh-todo-note/blob/93b71f2d21c781845a814a410b52e85bc6a7cadd/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-todo-note",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1794213406,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Ivan-unb/dsh-todo-note",
+              "commit": "93b71f2d21c781845a814a410b52e85bc6a7cadd"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "target": "git+https://github.com/Ivan-unb/Ivan-nb.git",
+      "origin": "git_target",
+      "name": "dsh-todo-note",
+      "status": "eligible_metadata",
+      "plugin": {
+        "name": "dsh-todo-note",
+        "title": {
+          "en": "Todo Note",
+          "zh": "待办便签"
+        },
+        "description": {
+          "en": "A desktop sticky note: paste a paragraph and it becomes todos with time, place, actions and requirements.",
+          "zh": "桌面待办便签：粘一段话，自动拆成时间、地点、事项和要求。"
+        },
+        "repository": {
+          "url": "https://github.com/Ivan-unb/Ivan-nb"
+        },
+        "metadata": {
+          "keywords": [
+            "dsh",
+            "deepseek-harness",
+            "plugin",
+            "todo",
+            "windows",
+            "wpf",
+            "powershell"
+          ]
+        },
+        "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCIgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IuW+heWKnuS+v+etviI+PHJlY3QgeD0iMTAiIHk9IjgiIHdpZHRoPSI0NCIgaGVpZ2h0PSI0OCIgcng9IjYiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzI0N2JiZiIgc3Ryb2tlLXdpZHRoPSI0Ii8+PHBhdGggZD0iTTIwIDIyaDI0TTIwIDMyaDI0TTIwIDQyaDE0IiBzdHJva2U9IiMyNDdiYmYiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PGNpcmNsZSBjeD0iNDgiIGN5PSI0NiIgcj0iOSIgZmlsbD0iIzI0N2JiZiIvPjxwYXRoIGQ9Ik00NCA0NmwzIDMgNS02IiBmaWxsPSJub25lIiBzdHJva2U9IiNmZmYiIHN0cm9rZS13aWR0aD0iMyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PC9zdmc+",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1794213406,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Ivan-unb/Ivan-nb",
+              "commit": "93b71f2d21c781845a814a410b52e85bc6a7cadd"
+            }
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "path": "",
+          "commit": "93b71f2d21c781845a814a410b52e85bc6a7cadd",
+          "name": "dsh-todo-note",
+          "version": "0.1.0",
+          "url": "https://github.com/Ivan-unb/Ivan-nb",
+          "manifestSha256": "8f22fde13cec6cc811c3c8e86db0f10f0be3f60fc9f6a5b8c65f4d3fd92dfcba",
+          "publishTimestamp": 1794213406
+        }
+      ]
+    },
+    {
+      "target": "git+https://github.com/Ivan-unb/Ivan-nb.git",
+      "origin": "git_target",
+      "path": "",
+      "commit": "93b71f2d21c781845a814a410b52e85bc6a7cadd",
+      "name": "dsh-todo-note",
+      "version": "0.1.0",
+      "code": "icon_optimized",
+      "status": "invalid_manifest",
+      "reason": "内嵌 SVG 图标精简或转为不超过 72px 的 WebP",
+      "inputSha256": "a828261dc8df2e08b7ba541f9bf664f8bf2cdfac9bb9b4947a810e936a9b2fbb",
+      "outputSha256": "710fc770de1d34ca2356afe9b006e4b5961f28d9fe6a3c058bcbb07be78bfb01",
+      "inputBytes": 494,
+      "outputBytes": 480
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "git+https://github.com/Ivan-unb/Ivan-nb.git",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Ivan-unb/dsh-todo-note",
+    "commit": "93b71f2d21c781845a814a410b52e85bc6a7cadd",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-16T22:45:30.115Z"
+}

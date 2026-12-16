@@ -1,0 +1,58 @@
+{
+  "full_name": "IamrrrED/dsh-balance-indicator",
+  "originalPosition": 12,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 12,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-16T22:45:10.236Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "d04467a41a7ae224e623b6e8c4b99308e2a69b18306cfba361d07ec322c258a1",
+      "url": "https://github.com/IamrrrED/dsh-balance-indicator/blob/662225c3c489abbebc614389814051706c74f404/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.ru.md",
+      "sha256": "b0ca8c7d427b6106933a36320b949100ea47bd0e0c2a52a007bf2d2daa739f06",
+      "url": "https://github.com/IamrrrED/dsh-balance-indicator/blob/662225c3c489abbebc614389814051706c74f404/README.ru.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-balance-indicator",
+      "version": "0.1.9",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/IamrrrED/dsh-balance-indicator",
+        "commit": "662225c3c489abbebc614389814051706c74f404"
+      },
+      "manifestSha256": "dc97837e357f9fee3c6e254528ff52762d1adfae01b40608569c5bdcdb17dcc0",
+      "manifestUrl": "https://github.com/IamrrrED/dsh-balance-indicator/blob/662225c3c489abbebc614389814051706c74f404/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/IamrrrED/dsh-balance-indicator",
+    "commit": "662225c3c489abbebc614389814051706c74f404",
+    "releaseTags": 4,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-16T22:45:12.816Z"
+}

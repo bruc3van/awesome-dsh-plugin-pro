@@ -1,0 +1,66 @@
+{
+  "full_name": "JacobYixi/ladybug-yoyo-pomodoro",
+  "originalPosition": 77,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 77,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-16T22:45:35.546Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "54502341ca2b0ee50e8676468110587d37a428ae3391f10cb24bda4047aa4c98",
+      "url": "https://github.com/JacobYixi/ladybug-yoyo-pomodoro/blob/ef42502d251eac127a8321da5f471faff9955cfb/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-ladybug-yoyo-pomodoro",
+      "version": "1.3.26",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/JacobYixi/ladybug-yoyo-pomodoro",
+        "commit": "ef42502d251eac127a8321da5f471faff9955cfb"
+      },
+      "manifestSha256": "24ca615292092d44ea43e0184f93225fa52b5e1cbea5630dab373165d42d39eb",
+      "manifestUrl": "https://github.com/JacobYixi/ladybug-yoyo-pomodoro/blob/ef42502d251eac127a8321da5f471faff9955cfb/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-ladybug-yoyo-pomodoro",
+        "versions": [
+          {
+            "version": "1.3.26",
+            "publishTimestamp": 1797432442,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/JacobYixi/ladybug-yoyo-pomodoro",
+              "commit": "ef42502d251eac127a8321da5f471faff9955cfb"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/JacobYixi/ladybug-yoyo-pomodoro",
+    "commit": "ef42502d251eac127a8321da5f471faff9955cfb",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-16T22:45:37.448Z"
+}

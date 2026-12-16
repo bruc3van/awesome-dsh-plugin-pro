@@ -1,0 +1,92 @@
+{
+  "full_name": "KKKcrk126/dsh-work-countdown",
+  "originalPosition": 179,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 179,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-16T22:46:14.036Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "9e4fd43f755b5c322da3fc7035da54fdfb96534b42a421af8b92ebc30ae65fb5",
+      "url": "https://github.com/KKKcrk126/dsh-work-countdown/blob/126b0933a1e2d3e8afea43994534dfe3fc45320e/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "dsh-work-countdown",
+          "command": "dsh plugin --profile <profile> add dsh-work-countdown",
+          "profile": "default"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-work-countdown",
+      "version": "1.0.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/KKKcrk126/dsh-work-countdown",
+        "commit": "126b0933a1e2d3e8afea43994534dfe3fc45320e"
+      },
+      "manifestSha256": "788ff08d934c77823fe68069f6fc4e2fdf57346bfd5b5ddef93883bb8df32f88",
+      "manifestUrl": "https://github.com/KKKcrk126/dsh-work-countdown/blob/126b0933a1e2d3e8afea43994534dfe3fc45320e/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": "^0.2.0-rc.1 || ^0.2.1-rc.1 || ^0.2.2-rc.1",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-work-countdown",
+        "versions": [
+          {
+            "version": "1.0.0",
+            "publishTimestamp": 1796691737,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/KKKcrk126/dsh-work-countdown",
+              "commit": "126b0933a1e2d3e8afea43994534dfe3fc45320e"
+            },
+            "engines": {
+              "dsh": "^0.2.0-rc.1 || ^0.2.1-rc.1 || ^0.2.2-rc.1"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "target": "dsh-work-countdown",
+      "origin": "npm",
+      "name": "dsh-work-countdown",
+      "version": null,
+      "code": "invalid_manifest",
+      "status": "invalid_manifest",
+      "reason": "missing or mismatched manifest",
+      "statusCode": "invalid_manifest",
+      "registrySha256": "1cdf981a12aafaa9759df5481540c37a3247f14fdf90a534c1d8486222825c4a"
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "dsh-work-countdown",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/KKKcrk126/dsh-work-countdown",
+    "commit": "126b0933a1e2d3e8afea43994534dfe3fc45320e",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-16T22:46:16.173Z"
+}

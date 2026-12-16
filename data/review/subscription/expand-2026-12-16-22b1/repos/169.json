@@ -1,0 +1,78 @@
+{
+  "full_name": "JyWr-star/davinci-resolve-dsh",
+  "originalPosition": 169,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 169,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-16T22:46:10.334Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "528225c2384131b6437d5bc30c95a9a27d06ad178aa3977ad3010c03f4aec121",
+      "url": "https://github.com/JyWr-star/davinci-resolve-dsh/blob/d68aa8a36121dd5090bc6e9e092e1348a2dfd695/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "https://github.com/JyWr-star/davinci-resolve-dsh",
+          "command": "dsh plugin --profile desktop add github:JyWr-star/davinci-resolve-dsh",
+          "profile": "desktop"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-davinci-resolve",
+      "version": "1.0.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/JyWr-star/davinci-resolve-dsh",
+        "commit": "d68aa8a36121dd5090bc6e9e092e1348a2dfd695"
+      },
+      "manifestSha256": "384083cb47acd4e442c89385b00fbf9b84498049535b4ef14dda96cab64cecee",
+      "manifestUrl": "https://github.com/JyWr-star/davinci-resolve-dsh/blob/d68aa8a36121dd5090bc6e9e092e1348a2dfd695/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-davinci-resolve",
+        "versions": [
+          {
+            "version": "1.0.0",
+            "publishTimestamp": 1795602644,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/JyWr-star/davinci-resolve-dsh",
+              "commit": "d68aa8a36121dd5090bc6e9e092e1348a2dfd695"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "https://github.com/JyWr-star/davinci-resolve-dsh",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/JyWr-star/davinci-resolve-dsh",
+    "commit": "d68aa8a36121dd5090bc6e9e092e1348a2dfd695",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-16T22:46:12.266Z"
+}

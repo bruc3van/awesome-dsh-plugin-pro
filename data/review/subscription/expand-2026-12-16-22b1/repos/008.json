@@ -1,0 +1,66 @@
+{
+  "full_name": "IHS470/dsh-global-rules",
+  "originalPosition": 8,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 8,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-16T22:45:07.374Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "1eb4f1497bc79188fd79280add4bceef1a21a7bfc5059f27d1c0ca60ea472d41",
+      "url": "https://github.com/IHS470/dsh-global-rules/blob/48fcda76c7a38acc0f7714bcfc55f8454066c99e/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-global-rules",
+      "version": "1.0.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/IHS470/dsh-global-rules",
+        "commit": "48fcda76c7a38acc0f7714bcfc55f8454066c99e"
+      },
+      "manifestSha256": "91216a64954ab8233b2b4a41d52e3e09150d2067b1e4f5fa95e715826f8ba710",
+      "manifestUrl": "https://github.com/IHS470/dsh-global-rules/blob/48fcda76c7a38acc0f7714bcfc55f8454066c99e/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-global-rules",
+        "versions": [
+          {
+            "version": "1.0.0",
+            "publishTimestamp": 1791030595,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/IHS470/dsh-global-rules",
+              "commit": "48fcda76c7a38acc0f7714bcfc55f8454066c99e"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/IHS470/dsh-global-rules",
+    "commit": "48fcda76c7a38acc0f7714bcfc55f8454066c99e",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-16T22:45:09.895Z"
+}

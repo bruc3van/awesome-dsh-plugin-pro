@@ -1,0 +1,50 @@
+{
+  "full_name": "Joshua-A-hub/dsh-telegram-bridge",
+  "originalPosition": 158,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 158,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-16T22:46:06.113Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "808cea3ef3ca91feb24e273c0039816d2a4694fd5f024245600e3aa20a9054dc",
+      "url": "https://github.com/Joshua-A-hub/dsh-telegram-bridge/blob/d316f1be73554931af8552542e3e15a56c122743/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@local/dsh-telegram",
+      "version": "0.3.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Joshua-A-hub/dsh-telegram-bridge",
+        "commit": "d316f1be73554931af8552542e3e15a56c122743"
+      },
+      "manifestSha256": "0f43fcb64d1fe7e720a753e7fa39f81185ee82abcedd00ec304c0c8cfabbada3",
+      "manifestUrl": "https://github.com/Joshua-A-hub/dsh-telegram-bridge/blob/d316f1be73554931af8552542e3e15a56c122743/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Joshua-A-hub/dsh-telegram-bridge",
+    "commit": "d316f1be73554931af8552542e3e15a56c122743",
+    "releaseTags": 3,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-16T22:46:08.029Z"
+}

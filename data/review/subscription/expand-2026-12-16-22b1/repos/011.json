@@ -1,0 +1,77 @@
+{
+  "full_name": "ITxuezhe/dsh-agent-floor",
+  "originalPosition": 11,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 11,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-16T22:45:09.896Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "1d4555cfeb03647cf6ea7dd63445b8bf70f85900c293adead448d211221aeb5e",
+      "url": "https://github.com/ITxuezhe/dsh-agent-floor/blob/76084822aeb453a7461555f926791ce47d9dc27c/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "scripts/README.md",
+      "sha256": "a7c9e74687cdffbb7dfa4b72bc75197e97cc88500b084d2f20f4318787e737c1",
+      "url": "https://github.com/ITxuezhe/dsh-agent-floor/blob/76084822aeb453a7461555f926791ce47d9dc27c/scripts/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-agent-floor",
+      "version": "0.4.1",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/ITxuezhe/dsh-agent-floor",
+        "commit": "76084822aeb453a7461555f926791ce47d9dc27c"
+      },
+      "manifestSha256": "386c9d1a1f6c9e80d41fc9d429a593b5c29bc377fd5481c9a5e99949a620b359",
+      "manifestUrl": "https://github.com/ITxuezhe/dsh-agent-floor/blob/76084822aeb453a7461555f926791ce47d9dc27c/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": "^0.2.0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-agent-floor",
+        "versions": [
+          {
+            "version": "0.4.1",
+            "publishTimestamp": 1795141641,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/ITxuezhe/dsh-agent-floor",
+              "commit": "76084822aeb453a7461555f926791ce47d9dc27c"
+            },
+            "engines": {
+              "dsh": "^0.2.0"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/ITxuezhe/dsh-agent-floor",
+    "commit": "76084822aeb453a7461555f926791ce47d9dc27c",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-16T22:45:12.317Z"
+}
