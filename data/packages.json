@@ -182192,14 +182192,14 @@
       "packages": [
         {
           "profile": "web",
-          "source": "url:https://github.com/whh110112/human-writing-skills/releases/download/dsh-v0.4.0/dsh-advanced-human-writing.tgz",
-          "command": "dsh plugin --profile web add https://github.com/whh110112/human-writing-skills/releases/download/dsh-v0.4.0/dsh-advanced-human-writing.tgz",
-          "install": "https://github.com/whh110112/human-writing-skills/releases/download/dsh-v0.4.0/dsh-advanced-human-writing.tgz"
+          "source": "url:https://github.com/whh110112/human-writing-skills/releases/download/dsh-v0.6.0/dsh-advanced-human-writing.tgz",
+          "command": "dsh plugin --profile web add https://github.com/whh110112/human-writing-skills/releases/download/dsh-v0.6.0/dsh-advanced-human-writing.tgz",
+          "install": "https://github.com/whh110112/human-writing-skills/releases/download/dsh-v0.6.0/dsh-advanced-human-writing.tgz"
         }
       ],
       "status": "readme-verified",
       "verified_date": "2026-12-16",
-      "verified_via": "README@HEAD + release asset HEAD",
+      "verified_via": "README@main + release asset HEAD",
       "verified_by": "review"
     },
     "tannnnhauser/pivot-web-search": {
@@ -212051,15 +212051,15 @@
     "lucky6star9/prompt-keep": {
       "packages": [
         {
-          "profile": "default",
-          "install": "https://github.com/lucky6star9/prompt-keep",
-          "source": "url:https://github.com/lucky6star9/prompt-keep",
-          "command": "dsh plugin add https://github.com/lucky6star9/prompt-keep"
+          "profile": "web",
+          "source": "npm:prompt-keep",
+          "command": "dsh plugin --profile web add prompt-keep",
+          "install": "prompt-keep"
         }
       ],
       "status": "readme-verified",
-      "verified_date": "2026-11-21",
-      "verified_via": "review",
+      "verified_date": "2026-12-16",
+      "verified_via": "README@main",
       "verified_by": "review"
     },
     "fengasdf/dsh-remote-screen2": {
@@ -337753,15 +337753,15 @@
       "packages": [
         {
           "profile": "desktop",
-          "source": "npm:dsh-apps",
-          "command": "dsh plugin --profile desktop add -w dsh-apps",
-          "install": "dsh-apps"
+          "source": "npm:@beacon-ai-labs/dsh-explore",
+          "command": "dsh plugin --profile desktop add -w @beacon-ai-labs/dsh-explore",
+          "install": "@beacon-ai-labs/dsh-explore"
         }
       ],
       "status": "readme-verified",
       "verified_date": "2026-12-16",
       "verified_via": "README@main",
-      "verified_by": "ci-auto"
+      "verified_by": "review"
     },
     "bigfatdsh/dsh-verify-gate": {
       "packages": [
@@ -346816,70 +346816,31 @@
       "manual_instructions": "clone 仓库后按 README 第六节接入：在目标 profile 的 cordis.patch.yml 增加 live-workbench 行，name 指向本机 checkout 中 plugin/dsh-live-workbench/dist/plugin.js 的 file:/// URL；如需源码热重载，再按同一节配置 hmr base/root。刷新网页后出现左下角入口，卸载时删除该行或设 disabled: true。"
     },
     "dongsheng123132/waitread": {
-      "packages": [
-        {
-          "profile": "web",
-          "source": "github:dongsheng123132/waitread#path:/adapters/dsh-waitread-tips",
-          "command": "dsh plugin --profile web add github:dongsheng123132/waitread#path:/adapters/dsh-waitread-tips",
-          "install": "https://github.com/dongsheng123132/waitread#path:/adapters/dsh-waitread-tips"
-        }
-      ],
+      "packages": [],
       "status": "readme-verified",
       "verified_date": "2026-12-16",
-      "verified_via": "review",
-      "verified_by": "review"
+      "verified_via": "README@master",
+      "verified_by": "review",
+      "install_mode": "manual",
+      "manual_instructions": "README 要求先构建适配器，再在 DSH 桌面版选择本地目录 adapters/dsh-waitread-tips，或用本地绝对路径执行 dsh plugin --profile web add；未提供远程安装目标。"
     },
     "donk3major/dsh-plugins": {
-      "packages": [
-        {
-          "profile": "desktop",
-          "source": "github:donk3major/dsh-plugins#path:/dsh-hakimi-bridge",
-          "command": "dsh plugin --profile desktop add github:donk3major/dsh-plugins#path:/dsh-hakimi-bridge",
-          "install": "https://github.com/donk3major/dsh-plugins#path:/dsh-hakimi-bridge"
-        },
-        {
-          "profile": "desktop",
-          "source": "github:donk3major/dsh-plugins#path:/dsh-screenshot-tool",
-          "command": "dsh plugin --profile desktop add github:donk3major/dsh-plugins#path:/dsh-screenshot-tool",
-          "install": "https://github.com/donk3major/dsh-plugins#path:/dsh-screenshot-tool"
-        }
-      ],
+      "packages": [],
       "status": "readme-verified",
       "verified_date": "2026-12-16",
-      "verified_via": "review",
-      "verified_by": "review"
+      "verified_via": "README@main",
+      "verified_by": "review",
+      "install_mode": "manual",
+      "manual_instructions": "README 要求把两个插件目录复制到 DSH 插件目录，并手工维护 profile dependencies 与 dsh.profile.bundles；未提供可直接粘贴的远程 dsh plugin add 目标。"
     },
     "dreamperday/dsh-team-toolkit": {
-      "packages": [
-        {
-          "profile": "desktop",
-          "source": "github:DreamPerday/dsh-team-toolkit#path:/packages/team-compact",
-          "command": "dsh plugin --profile desktop add github:DreamPerday/dsh-team-toolkit#path:/packages/team-compact",
-          "install": "https://github.com/DreamPerday/dsh-team-toolkit#path:/packages/team-compact"
-        },
-        {
-          "profile": "desktop",
-          "source": "github:DreamPerday/dsh-team-toolkit#path:/packages/team-ext",
-          "command": "dsh plugin --profile desktop add github:DreamPerday/dsh-team-toolkit#path:/packages/team-ext",
-          "install": "https://github.com/DreamPerday/dsh-team-toolkit#path:/packages/team-ext"
-        },
-        {
-          "profile": "desktop",
-          "source": "github:DreamPerday/dsh-team-toolkit#path:/packages/team-panel",
-          "command": "dsh plugin --profile desktop add github:DreamPerday/dsh-team-toolkit#path:/packages/team-panel",
-          "install": "https://github.com/DreamPerday/dsh-team-toolkit#path:/packages/team-panel"
-        },
-        {
-          "profile": "desktop",
-          "source": "github:DreamPerday/dsh-team-toolkit#path:/packages/team-effort",
-          "command": "dsh plugin --profile desktop add github:DreamPerday/dsh-team-toolkit#path:/packages/team-effort",
-          "install": "https://github.com/DreamPerday/dsh-team-toolkit#path:/packages/team-effort"
-        }
-      ],
+      "packages": [],
       "status": "readme-verified",
       "verified_date": "2026-12-16",
-      "verified_via": "review",
-      "verified_by": "review"
+      "verified_via": "README@main",
+      "verified_by": "review",
+      "install_mode": "manual",
+      "manual_instructions": "README 要求先 git clone 仓库，再用 plugin_manager install_bundle 指向本地克隆中的各 packages/team-* 绝对路径；link 安装要求保留本地克隆。"
     },
     "dungsil/dsh-plugins": {
       "packages": [],
@@ -346920,42 +346881,13 @@
       "manual_instructions": "先按 README 在本机 clone 仓库、npm install 并 npm start 启动取数节点；云端 agent 再按 README 配置反向隧道。随后在运行 agent 的 profile 中执行 dsh plugin --profile cloud add link:<服务器上仓库路径>/plugin，并按场景设置 FEED_NODE_URL。memory-long 与 memory-scoped 是独立插件目录，可按同样方式分别 link 安装。"
     },
     "eeyzs1/dsh-plugins": {
-      "packages": [
-        {
-          "profile": "desktop",
-          "source": "github:eeyzs1/dsh-plugins#path:/packages/attach-files",
-          "command": "dsh plugin --profile desktop add github:eeyzs1/dsh-plugins#path:/packages/attach-files",
-          "install": "https://github.com/eeyzs1/dsh-plugins#path:/packages/attach-files"
-        },
-        {
-          "profile": "desktop",
-          "source": "github:eeyzs1/dsh-plugins#path:/packages/browser-use",
-          "command": "dsh plugin --profile desktop add github:eeyzs1/dsh-plugins#path:/packages/browser-use",
-          "install": "https://github.com/eeyzs1/dsh-plugins#path:/packages/browser-use"
-        },
-        {
-          "profile": "desktop",
-          "source": "github:eeyzs1/dsh-plugins#path:/packages/chime",
-          "command": "dsh plugin --profile desktop add github:eeyzs1/dsh-plugins#path:/packages/chime",
-          "install": "https://github.com/eeyzs1/dsh-plugins#path:/packages/chime"
-        },
-        {
-          "profile": "desktop",
-          "source": "github:eeyzs1/dsh-plugins#path:/packages/image-gen",
-          "command": "dsh plugin --profile desktop add github:eeyzs1/dsh-plugins#path:/packages/image-gen",
-          "install": "https://github.com/eeyzs1/dsh-plugins#path:/packages/image-gen"
-        },
-        {
-          "profile": "desktop",
-          "source": "github:eeyzs1/dsh-plugins#path:/packages/llm-transport-recovery",
-          "command": "dsh plugin --profile desktop add github:eeyzs1/dsh-plugins#path:/packages/llm-transport-recovery",
-          "install": "https://github.com/eeyzs1/dsh-plugins#path:/packages/llm-transport-recovery"
-        }
-      ],
+      "packages": [],
       "status": "readme-verified",
       "verified_date": "2026-12-16",
-      "verified_via": "review",
-      "verified_by": "review"
+      "verified_via": "README@main",
+      "verified_by": "review",
+      "install_mode": "manual",
+      "manual_instructions": "README 与各包说明要求使用 DSH 应用自带 CLI 安装本地 packages/<插件> 绝对路径，或手工 link 到 profile；未提供可直接粘贴的远程安装目标。"
     },
     "eilyeee/dsh-browser-stride": {
       "packages": [],
@@ -347003,54 +346935,13 @@
       "manual_instructions": "先把仓库 clone 到 ~/mc-launcher（或设置 MCL_HOME 指向实际位置），再将仓库内 dsh-plugin 作为插件安装到 DSH；插件运行时依赖该 checkout 中的零依赖 Minecraft 启动器。"
     },
     "equentr/dsh_plugins": {
-      "packages": [
-        {
-          "profile": "web",
-          "source": "github:EquentR/dsh_plugins#path:/auth-gateway",
-          "command": "dsh plugin --profile web add github:EquentR/dsh_plugins#path:/auth-gateway",
-          "install": "https://github.com/EquentR/dsh_plugins#path:/auth-gateway"
-        },
-        {
-          "profile": "web",
-          "source": "github:EquentR/dsh_plugins#path:/delete-session",
-          "command": "dsh plugin --profile web add github:EquentR/dsh_plugins#path:/delete-session",
-          "install": "https://github.com/EquentR/dsh_plugins#path:/delete-session"
-        },
-        {
-          "profile": "web",
-          "source": "github:EquentR/dsh_plugins#path:/git-graph",
-          "command": "dsh plugin --profile web add github:EquentR/dsh_plugins#path:/git-graph",
-          "install": "https://github.com/EquentR/dsh_plugins#path:/git-graph"
-        },
-        {
-          "profile": "web",
-          "source": "github:EquentR/dsh_plugins#path:/mail-workbench",
-          "command": "dsh plugin --profile web add github:EquentR/dsh_plugins#path:/mail-workbench",
-          "install": "https://github.com/EquentR/dsh_plugins#path:/mail-workbench"
-        },
-        {
-          "profile": "web",
-          "source": "github:EquentR/dsh_plugins#path:/mentor",
-          "command": "dsh plugin --profile web add github:EquentR/dsh_plugins#path:/mentor",
-          "install": "https://github.com/EquentR/dsh_plugins#path:/mentor"
-        },
-        {
-          "profile": "web",
-          "source": "github:EquentR/dsh_plugins#path:/network-proxy",
-          "command": "dsh plugin --profile web add github:EquentR/dsh_plugins#path:/network-proxy",
-          "install": "https://github.com/EquentR/dsh_plugins#path:/network-proxy"
-        },
-        {
-          "profile": "web",
-          "source": "github:EquentR/dsh_plugins#path:/obedient-preset",
-          "command": "dsh plugin --profile web add github:EquentR/dsh_plugins#path:/obedient-preset",
-          "install": "https://github.com/EquentR/dsh_plugins#path:/obedient-preset"
-        }
-      ],
+      "packages": [],
       "status": "readme-verified",
       "verified_date": "2026-12-16",
-      "verified_via": "review",
-      "verified_by": "review"
+      "verified_via": "README@master",
+      "verified_by": "review",
+      "install_mode": "manual",
+      "manual_instructions": "README 要求各持久包先在本地目录安装依赖，再用 plugin_manager install_bundle 或 dsh plugin --profile web add 指向本地绝对路径；未提供可直接粘贴的远程安装目标。"
     },
     "ethan-decoy/questbranch-dsh": {
       "packages": [],

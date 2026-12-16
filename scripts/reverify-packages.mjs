@@ -53,6 +53,7 @@ export const SUBPAGE_READMES = {
   'littlemosquito123/reportgem-global-research': ['dsh-plugin/README.md'],
   'panjingyang7-cmd/jd-agent': ['jd-agent/README.md'],
   'goshawkgggg/dsh-fork': ['packages/dsh-fork/README.md'],
+  'eastyy/dsh-git': ['packages/html-editor/README.md', 'packages/version-bubble/README.md'],
   'goldenloaf24h/browserpaw': ['plugins/browserpaw-dsh/README.md'],
   'lukstei/dsh-plugins': [
     'packages/dsh-client-favicon/README.md',
