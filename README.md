@@ -46,48 +46,48 @@
 ## 🗺️ 生态全景
 
 <!-- dsh:panorama:start -->
-截至 2026-12-15 共收录 **35026** 个经核实的仓库。它们长这样：
+截至 2026-12-15 共收录 **35505** 个经核实的仓库。它们长这样：
 
 ```mermaid
 mindmap
-  root((DSH 插件生态 35026))
-    界面与体验 · 8680
+  root((DSH 插件生态 35505))
+    界面与体验 · 8811
       用量与计费面板
       侧边栏工作台
       皮肤与桌面宠物
       通知与输入增强
-    Agent 自动化与工作流 · 5832
+    Agent 自动化与工作流 · 5906
       会话与上下文管理
       定时循环与事件唤醒
       审批、预算与检查点
-    开发者工具 · 5555
+    开发者工具 · 5618
       Git 与 diff
       模型网关与密钥
       调试与诊断
-    实用工具与其他 · 3908
+    实用工具与其他 · 3950
       文件与编码
       格式转换
-    知识与研究 · 2424
+    知识与研究 · 2451
       知识库与跨会话记忆
       深度研究
       学术与数学
-    设计媒体与视觉 · 2390
+    设计媒体与视觉 · 2430
       图片理解与 OCR
       设计画布与 UI 还原
       语音合成与识别
-    集成与分享 · 2064
+    集成与分享 · 2095
       会话导入与分享
       远程访问
       IM 与外部集成
-    生态与资源 · 1883
+    生态与资源 · 1926
       插件市场与注册表
       技能库与插件管家
       开发模板与脚手架
-    网页与浏览器 · 1164
+    网页与浏览器 · 1175
       浏览器桥接与页面操作
       网页搜索与引用
       归档与网页取证
-    多 Agent 编排协作 · 1126
+    多 Agent 编排协作 · 1143
       子代理与编排看板
       舰队与团队协作
       角色分工与任务验收
@@ -302,33 +302,33 @@ mindmap
 | 4 | [MeteorNOX/DeepSeek-Balance-Whale-Widget](https://github.com/MeteorNOX/DeepSeek-Balance-Whale-Widget) | 住在 DSH 界面右下角的小鲸鱼娘，帮你盯着 DeepSeek 账户余额：QQ 弹弹、拖拽吸附、左吸附翻转、数字滚动动画，随界面自动启用。 | 7642 | MIT |
 | 5 | [PC2005-cloud/dsh-pet](https://github.com/PC2005-cloud/dsh-pet) | DSH 桌面宠物：一行命令装好即用的透明动画小桌宠，支持多开、大小位置随心配置；还内置 DIY 素材链，能用 AI 视频自造专属宠物。 | 7239 | MIT |
 | 6 | [T-Auto/dsh-ops](https://github.com/T-Auto/dsh-ops) | Windows 提效插件：自带 bash 5.3 与 PowerShell 7 接管反复报错的内置终端，配 Rust 编写的低 token 读… | 6355 | MIT |
-| 7 | [bowenliang123/dsh-context](https://github.com/bowenliang123/dsh-context) | 一站式 DeepSeek Harness 上下文可视化插件：Context 面板与命令，透视上下文组成、演进、压缩、剪枝等事件。 | 5615 | Apache-2.0 |
-| 8 | [omdsh-dev/DSH-better-sidebar](https://github.com/omdsh-dev/DSH-better-sidebar) | 开放的侧边栏底座，支持三方拓展注册新侧边栏页面。内置文件渲染编辑/终端/侧边对话/Git/子代理页面 | 5492 | MIT |
-| 9 | [liustack/modlens](https://github.com/liustack/modlens) | 全网最强 DeepSeek Harness 外挂视觉插件：为纯文本模型补上视觉，粘贴图片即得结构化 JSON 证据（OCR、版面、语义）。 | 5182 | MIT |
-| 10 | [liguobao/ds-harness-remote](https://github.com/liguobao/ds-harness-remote) | 基于 DSH 插件机制的多端远程访问方案：P2P 优先、端到端加密、低延迟，从 PC / Android / Web 随时操作远程 Harne… | 4674 | MIT |
-| 11 | [xmanrui/dsh-im](https://github.com/xmanrui/dsh-im) | 扫码或凭据把 IM 机器人接入 DeepSeek Harness：支持飞书、微信、钉钉、企业微信、QQ、Slack、Telegram 等。 | 4097 | MIT |
-| 12 | [shaobeichen/dsh-pocket](https://github.com/shaobeichen/dsh-pocket) | 把 DeepSeek Harness 装进你的口袋：电脑上跑 dsh web，手机扫码即同步访问（局域网 + 公网，实时同屏）。 | 3342 | GPL-2.0 |
-| 13 | [NanmiCoder/dsh-agent-teams](https://github.com/NanmiCoder/dsh-agent-teams) | 面向 DeepSeek Harness 的 AgentTeams 多 Agent 协作插件。 | 3338 | MIT |
-| 14 | [Small-tailqwq/dsh-deep-whale](https://github.com/Small-tailqwq/dsh-deep-whale) | 适用于 DeepSeek Harness 的鲸鱼娘系列皮肤。 | 3198 | NOASSERTION |
-| 15 | [Minglink/dsh-jailbreak-workflow](https://github.com/Minglink/dsh-jailbreak-workflow) | 画布式编排越狱提示词工作流：拖拽节点生成 plan-prompt，面向 LLM 红队与安全研究的可复现流水线。 | 2852 | NOASSERTION |
-| 16 | [dingminhua/dsh-connect-workbuddy](https://github.com/dingminhua/dsh-connect-workbuddy) | 把本地已登录的 WorkBuddy 模型接入 DeepSeek Harness，附只读积分总览与模型管理。 | 2595 | MIT |
-| 17 | [sixtysevenlf/dsh-blender-plugin](https://github.com/sixtysevenlf/dsh-blender-plugin) | DSH × Blender 实时直连建模插件：通过 TCP 通道提供 16 项工具与 186 种操作（视口截图、点选拾取、渲染剖析、无头卸载）… | 2516 | BSD-3-Clause |
-| 18 | [Devin-AXIS/deepseek-design](https://github.com/Devin-AXIS/deepseek-design) | DeepSeek Harness 可编辑设计系统：AI 生成、可视化编辑、模板市场与 PPT。 | 2244 | NOASSERTION |
-| 19 | [DDDMUC/dsh-free-search](https://github.com/DDDMUC/dsh-free-search) | 免费网页搜索 provider：DuckDuckGo 后端，无需 API Key | 2122 | MIT |
-| 20 | [shanliuling/dsh-image-gen](https://github.com/shanliuling/dsh-image-gen) | 在 DSH 对话里直接生成图片的轻量插件。 | 2108 | Apache-2.0 |
-| 21 | [flizzywine/dsh-tavern](https://github.com/flizzywine/dsh-tavern) | 基于 DSH 的 SillyTavern 类文字游戏 Agent：候选项生成、对话式人物卡编辑、剧本模式与素材抽取 | 2003 | AGPL-3.0 |
-| 22 | [Miaotofu01/Study-Mate](https://github.com/Miaotofu01/Study-Mate) | AI 学习搭档：定计划、讲知识、做项目，边学边做学透一门科目的 DSH 学习模式预设 | 1668 | MIT |
-| 23 | [c1overzz/dsh-bili-scroll](https://github.com/c1overzz/dsh-bili-scroll) | DSH 插件：每天替你刷一轮 B 站——自动搜视频、逐条读字幕原文再判断，把值得的写成 Markdown 报告，特别值得的会留一条评论 @ 你… | 1522 | MIT |
-| 24 | [ysr666/dsh-vision-router](https://github.com/ysr666/dsh-vision-router) | 纯文本 DeepSeek Harness Agent 的视觉之眼：免费视觉链（无需 Key）+ 像素级视觉工具（问答、定位、OCR），一行安装。 | 1321 | MIT |
-| 25 | [liangmianya/dsh-synapse](https://github.com/liangmianya/dsh-synapse) | 可视化非线性对话工作区：画布式会话探索与分支工作台。 | 1284 | MIT |
-| 26 | [op7418/dsh-guizang-design](https://github.com/op7418/dsh-guizang-design) | 歸藏设计插件：网页 PPT、图文卡片、网页排版、去 AI 味四个设计技能共用一套设计系统，附作品库、内容生产工作流与语气档案。 | 1263 | AGPL-3.0 |
-| 27 | [omdsh-dev/dsh-mnemon](https://github.com/omdsh-dev/dsh-mnemon) | 面向 DeepSeek Harness 的可组合三层记忆控制平面：持久运行时上下文、可检索项目文档、可插拔长期记忆与护栏策略，含 WebUI。 | 1256 | MIT |
-| 28 | [ZSeven-W/dsh-game-studio](https://github.com/ZSeven-W/dsh-game-studio) | 一句话描述小游戏，侧栏即点即玩：15 个 agent 工具接 DSH，也能在 Codex / Claude Code / Antigravit… | 1242 | MIT |
-| 29 | [mem9-ai/mem9](https://github.com/mem9-ai/mem9) | 为 OpenClaw 提供无限记忆。 | 1238 | Apache-2.0 |
-| 30 | [omdsh-dev/dsh-browser](https://github.com/omdsh-dev/dsh-browser) | 让 DSH 直接操控你正在用的浏览器：页面转结构化文本按编号操作元素，保留登录态，无需视觉模型。 | 1235 | MIT |
-| 31 | [Yu-tao-Li/dsh-computer-use-win](https://github.com/Yu-tao-Li/dsh-computer-use-win) | Windows 电脑操控插件：让 agent 看到并操作真实的 Windows 程序与网页——定位按钮与输入框、读屏、点击打字、窗口管理；网页… | 1189 | MIT |
-| 32 | [beiyege-01/dsh-voice-ai-girlfriend](https://github.com/beiyege-01/dsh-voice-ai-girlfriend) | 语音 AI 女友陪伴插件：集成 Whisper 语音输入、Qwen3-TTS 声音克隆、句子级流式朗读与数字人动画窗，支持插话与排队双模式及说… | 1157 | NOASSERTION |
-| 33 | [omdsh-dev/dsh-genui](https://github.com/omdsh-dev/dsh-genui) | 通过 dsh-ui 围栏在助手回复内内联渲染交互式 UI：布局、图表、表单、测验、Mermaid、3D 场景与回环到模型的事件循环。 | 1154 | MIT |
+| 7 | [omdsh-dev/DSH-better-sidebar](https://github.com/omdsh-dev/DSH-better-sidebar) | 开放的侧边栏底座，支持三方拓展注册新侧边栏页面。内置文件渲染编辑/终端/侧边对话/Git/子代理页面 | 5492 | MIT |
+| 8 | [liustack/modlens](https://github.com/liustack/modlens) | 全网最强 DeepSeek Harness 外挂视觉插件：为纯文本模型补上视觉，粘贴图片即得结构化 JSON 证据（OCR、版面、语义）。 | 5182 | MIT |
+| 9 | [liguobao/ds-harness-remote](https://github.com/liguobao/ds-harness-remote) | 基于 DSH 插件机制的多端远程访问方案：P2P 优先、端到端加密、低延迟，从 PC / Android / Web 随时操作远程 Harne… | 4674 | MIT |
+| 10 | [xmanrui/dsh-im](https://github.com/xmanrui/dsh-im) | 扫码或凭据把 IM 机器人接入 DeepSeek Harness：支持飞书、微信、钉钉、企业微信、QQ、Slack、Telegram 等。 | 4097 | MIT |
+| 11 | [shaobeichen/dsh-pocket](https://github.com/shaobeichen/dsh-pocket) | 把 DeepSeek Harness 装进你的口袋：电脑上跑 dsh web，手机扫码即同步访问（局域网 + 公网，实时同屏）。 | 3342 | GPL-2.0 |
+| 12 | [NanmiCoder/dsh-agent-teams](https://github.com/NanmiCoder/dsh-agent-teams) | 面向 DeepSeek Harness 的 AgentTeams 多 Agent 协作插件。 | 3338 | MIT |
+| 13 | [Small-tailqwq/dsh-deep-whale](https://github.com/Small-tailqwq/dsh-deep-whale) | 适用于 DeepSeek Harness 的鲸鱼娘系列皮肤。 | 3198 | NOASSERTION |
+| 14 | [Minglink/dsh-jailbreak-workflow](https://github.com/Minglink/dsh-jailbreak-workflow) | 画布式编排越狱提示词工作流：拖拽节点生成 plan-prompt，面向 LLM 红队与安全研究的可复现流水线。 | 2852 | NOASSERTION |
+| 15 | [dingminhua/dsh-connect-workbuddy](https://github.com/dingminhua/dsh-connect-workbuddy) | 把本地已登录的 WorkBuddy 模型接入 DeepSeek Harness，附只读积分总览与模型管理。 | 2595 | MIT |
+| 16 | [sixtysevenlf/dsh-blender-plugin](https://github.com/sixtysevenlf/dsh-blender-plugin) | DSH × Blender 实时直连建模插件：通过 TCP 通道提供 16 项工具与 186 种操作（视口截图、点选拾取、渲染剖析、无头卸载）… | 2516 | BSD-3-Clause |
+| 17 | [Devin-AXIS/deepseek-design](https://github.com/Devin-AXIS/deepseek-design) | DeepSeek Harness 可编辑设计系统：AI 生成、可视化编辑、模板市场与 PPT。 | 2244 | NOASSERTION |
+| 18 | [DDDMUC/dsh-free-search](https://github.com/DDDMUC/dsh-free-search) | 免费网页搜索 provider：DuckDuckGo 后端，无需 API Key | 2122 | MIT |
+| 19 | [shanliuling/dsh-image-gen](https://github.com/shanliuling/dsh-image-gen) | 在 DSH 对话里直接生成图片的轻量插件。 | 2108 | Apache-2.0 |
+| 20 | [flizzywine/dsh-tavern](https://github.com/flizzywine/dsh-tavern) | 基于 DSH 的 SillyTavern 类文字游戏 Agent：候选项生成、对话式人物卡编辑、剧本模式与素材抽取 | 2003 | AGPL-3.0 |
+| 21 | [Miaotofu01/Study-Mate](https://github.com/Miaotofu01/Study-Mate) | AI 学习搭档：定计划、讲知识、做项目，边学边做学透一门科目的 DSH 学习模式预设 | 1668 | MIT |
+| 22 | [c1overzz/dsh-bili-scroll](https://github.com/c1overzz/dsh-bili-scroll) | DSH 插件：每天替你刷一轮 B 站——自动搜视频、逐条读字幕原文再判断，把值得的写成 Markdown 报告，特别值得的会留一条评论 @ 你… | 1522 | MIT |
+| 23 | [ysr666/dsh-vision-router](https://github.com/ysr666/dsh-vision-router) | 纯文本 DeepSeek Harness Agent 的视觉之眼：免费视觉链（无需 Key）+ 像素级视觉工具（问答、定位、OCR），一行安装。 | 1321 | MIT |
+| 24 | [liangmianya/dsh-synapse](https://github.com/liangmianya/dsh-synapse) | 可视化非线性对话工作区：画布式会话探索与分支工作台。 | 1284 | MIT |
+| 25 | [op7418/dsh-guizang-design](https://github.com/op7418/dsh-guizang-design) | 歸藏设计插件：网页 PPT、图文卡片、网页排版、去 AI 味四个设计技能共用一套设计系统，附作品库、内容生产工作流与语气档案。 | 1263 | AGPL-3.0 |
+| 26 | [omdsh-dev/dsh-mnemon](https://github.com/omdsh-dev/dsh-mnemon) | 面向 DeepSeek Harness 的可组合三层记忆控制平面：持久运行时上下文、可检索项目文档、可插拔长期记忆与护栏策略，含 WebUI。 | 1256 | MIT |
+| 27 | [ZSeven-W/dsh-game-studio](https://github.com/ZSeven-W/dsh-game-studio) | 一句话描述小游戏，侧栏即点即玩：15 个 agent 工具接 DSH，也能在 Codex / Claude Code / Antigravit… | 1242 | MIT |
+| 28 | [mem9-ai/mem9](https://github.com/mem9-ai/mem9) | 为 OpenClaw 提供无限记忆。 | 1238 | Apache-2.0 |
+| 29 | [omdsh-dev/dsh-browser](https://github.com/omdsh-dev/dsh-browser) | 让 DSH 直接操控你正在用的浏览器：页面转结构化文本按编号操作元素，保留登录态，无需视觉模型。 | 1235 | MIT |
+| 30 | [Yu-tao-Li/dsh-computer-use-win](https://github.com/Yu-tao-Li/dsh-computer-use-win) | Windows 电脑操控插件：让 agent 看到并操作真实的 Windows 程序与网页——定位按钮与输入框、读屏、点击打字、窗口管理；网页… | 1189 | MIT |
+| 31 | [beiyege-01/dsh-voice-ai-girlfriend](https://github.com/beiyege-01/dsh-voice-ai-girlfriend) | 语音 AI 女友陪伴插件：集成 Whisper 语音输入、Qwen3-TTS 声音克隆、句子级流式朗读与数字人动画窗，支持插话与排队双模式及说… | 1157 | NOASSERTION |
+| 32 | [omdsh-dev/dsh-genui](https://github.com/omdsh-dev/dsh-genui) | 通过 dsh-ui 围栏在助手回复内内联渲染交互式 UI：布局、图表、表单、测验、Mermaid、3D 场景与回环到模型的事件循环。 | 1154 | MIT |
+| 33 | [BotHarness/DeepSeekBot](https://github.com/BotHarness/DeepSeekBot) | 开源 GrokBot 平替：在 DSH 上组建带长期记忆、身份权限与插件扩展能力的个人 Bot 团队。 | 1110 | MIT |
 | 34 | [liustack/modsearch](https://github.com/liustack/modsearch) | 全网最强 DeepSeek Harness 免费联网搜索插件：免注册免 API key，为不能联网的模型补上搜索，拿回结构化 JSON 证据。 | 1108 | MIT |
 | 35 | [saya-ch/dsh-mobile](https://github.com/saya-ch/dsh-mobile) | DeepSeek Harness 的 Android 客户端与安全远程访问插件：局域网/远程连接 DSH，移动界面与扩展能力高度自定义。 | 1107 | Apache-2.0 |
 | 36 | [fourzkw/dsh-drawai](https://github.com/fourzkw/dsh-drawai) | DrawAI 画布：DSH 右侧栏里的可编辑画布，图像创作与标注都在画板上完成；另配两个工具让模型直接改图。 | 1098 | NOASSERTION |
@@ -355,14 +355,15 @@ mindmap
 近期筛选收录的新项目，不定期更新：
 
 | 项目 | 简介 | 创建日期 |
-| [Xintao-H/dsh-lumatide](https://github.com/Xintao-H/dsh-lumatide) | 打字涟漪与底部极光主题，附会话活动看板、桌宠和按模型记忆的推理档位。 | 2026-11-26 |
-| [savormundane/miliastra-wonderland-plugin](https://github.com/savormundane/miliastra-wonderland-plugin) | 原神千星奇域创作者插件：查节点端口、排 Lua、编译节点图、审 GIL 与做界面素材。 | 2026-11-15 |
-| [shkzhang/dsh-latex-workshop](https://github.com/shkzhang/dsh-latex-workshop) | 多文件 LaTeX 工作台：实时预览、三向 SyncTeX、双语公式翻译与论文级对比。 | 2026-12-14 |
-| [HCY-PNG-png/dsh-auto-cad](https://github.com/HCY-PNG-png/dsh-auto-cad) | 用 COM 驱动 AutoCAD：读图绘图出图、BOM 与国标图框。 | 2026-12-08 |
-| [Tianyichi123/redline](https://github.com/Tianyichi123/redline) | 在运行中的应用上画红圈标问题，把视觉批注交给 Agent 并对照回放。 | 2026-12-13 |
-| [foxsave1015/bilibili-toolkit](https://github.com/foxsave1015/bilibili-toolkit) | 给会话加上 B 站有界读取、扫码登录，以及需确认的评论点赞投币。 | 2026-12-12 |
-| [AkeFun/dsh-handoff-note](https://github.com/AkeFun/dsh-handoff-note) | 结构化便签常驻系统提示，上下文满时用便签装配换窗替代模型摘要。 | 2026-12-13 |
-| [gsskvn/dsh-antigravity-bridge](https://github.com/gsskvn/dsh-antigravity-bridge) | 把 Antigravity、Claude Code、Codex、Cursor 接到当前 DSH 会话协作。 | 2026-12-13 |
+| [rzakbrodalko/dsh-mail-plugin](https://github.com/rzakbrodalko/dsh-mail-plugin) | IMAP 多邮箱读取与代理起草回复，发送前保留人工审阅闸门。 | 2026-11-12 |
+| [Kiseki1911/dsh-masterchat](https://github.com/Kiseki1911/dsh-masterchat) | 全局聊天与后台派单入口，右下角手牌汇总任务进度和回报。 | 2026-12-14 |
+| [cloudmusing/dsh-db-plugin](https://github.com/cloudmusing/dsh-db-plugin) | 多数据库 SQL 工作台：对象树、智能补全、结果网格与执行计划。 | 2026-12-10 |
+| [osman3n/dsh-plan-graph](https://github.com/osman3n/dsh-plan-graph) | 把 Agent 计划变成可编辑流程图，运行中可重接并约束执行路径。 | 2026-12-04 |
+| [HiBer2007/dsh-vm-bridge](https://github.com/HiBer2007/dsh-vm-bridge) | 统一虚拟机管理桥，向 DSH 暴露 Hyper-V、VMware、VirtualBox 等操作。 | 2026-12-14 |
+| [frameless-lab/tokilife](https://github.com/frameless-lab/tokilife) | 本地优先视觉相册，按场景、时间与服装管理一致的 AI 人物照片。 | 2026-12-12 |
+| [Chip-G0202/PaperEcho](https://github.com/Chip-G0202/PaperEcho) | 多学科文献工作流：OpenAlex、PubMed 与 RSS 溯源，交付 Zotero 或报告。 | 2026-05-20 |
+| [winlin926/mobile-review](https://github.com/winlin926/mobile-review) | 真机移动预览，通过 MCP 注入页面注释与截图辅助界面审阅。 | 2026-12-13 |
+
 
 ## 📣 作者自荐
 
@@ -393,7 +394,7 @@ mindmap
 - **市场数据（npm feed）：** [awesome-dsh-plugin-feed](https://www.npmjs.com/package/awesome-dsh-plugin-feed) 发布 `market-catalog-v4.json`（schema 4 紧凑目录：含安装状态与映射、官方订阅及编辑精选）和 `packages.json`（安装映射源）；由 `scripts/safe-market-catalog.mjs` 投影、`publish-npm-feed.mjs` 打包，国内经 npmmirror 镜像分发。schema 3 已下线。字段见下游的[消费协议](https://github.com/bruc3van/dsh-market-pro/blob/master/docs/market-json-spec.md)。
 - **中文默认，中英双语：** 普通用户可以直接理解，英文读者也有独立入口。
 
-截至 2026-12-15，全量目录收录 **35026** 个仓库、**44** 种主要语言；其中 **32231** 个声明了许可证，**34601** 个未归档且未禁用（目录随审核合并更新，最新统计以 [CATALOG.md](./CATALOG.md) 为准）。
+截至 2026-12-15，全量目录收录 **35505** 个仓库、**44** 种主要语言；其中 **32666** 个声明了许可证，**35077** 个未归档且未禁用（目录随审核合并更新，最新统计以 [CATALOG.md](./CATALOG.md) 为准）。
 
 ## ⚠️ 使用与安全
 

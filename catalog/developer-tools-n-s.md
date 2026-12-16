@@ -4,9 +4,9 @@ DSH 插件全量目录的「开发者工具（N–S）」分册 / The "Developer
 
 [← 目录总览 / Catalog index](../CATALOG.md) · [中文首页](../README.md) · [English home](../README_EN.md) · [Star Top 200](../TOP200.md) · [JSON data](../data/repositories.json)
 
-- 本册收录 / Entries in this volume: **986**
+- 本册收录 / Entries in this volume: **1003**
 - 快照日期 / Snapshot date: **2026-12-15 UTC**
-- 最近人工复核 / Last review merge: **2026-12-15**
+- 最近人工复核 / Last review merge: **2026-12-16**
 
 | Project | Description | Language | Stars | License | Updated |
 | --- | --- | --- | ---: | --- | --- |
@@ -545,6 +545,7 @@ DSH 插件全量目录的「开发者工具（N–S）」分册 / The "Developer
 | [navid-kianfar/dsh-advanced-sidebar](https://github.com/navid-kianfar/dsh-advanced-sidebar) | Advanced sidebar operations for the DeepSeek Harness Web Client: git changes, a terminal, a file browser, a dev-server preview, background tasks, Open in, Archive and Delete. | TypeScript | 0 | MIT | 2026-09-15 |
 | [navid-kianfar/dsh-worktree](https://github.com/navid-kianfar/dsh-worktree) | Git worktrees and branches for the DeepSeek Harness Web Client: a session-header chip that switches branches, creates worktrees, and opens them as harness workspaces. | TypeScript | 0 | MIT | 2026-09-15 |
 | [nefevcore/dsh-adt](https://github.com/nefevcore/dsh-adt) | ABAP Development Tools (ADT) plugin for DeepSeek Harness | TypeScript | 0 | — | 2026-10-04 |
+| [NekogamiJam/dsh-responses-persistent](https://github.com/NekogamiJam/dsh-responses-persistent) | Codex-style Persistent reasoning for OpenAI Responses models in DeepSeek Harness · 为 DSH 添加持续推理档位与本地时间预算 | JavaScript | 0 | MIT | 2026-12-14 |
 | [nekomona/dsh-plugin-zai-mcp](https://github.com/nekomona/dsh-plugin-zai-mcp) | 1-click Deepseek Harness plugin for Z.ai coding plan MCPs | JavaScript | 0 | MIT | 2026-08-18 |
 | [neltharion11/dsh-luxar-embedded](https://github.com/neltharion11/dsh-luxar-embedded) | DeepSeek Harness plugin for ESP-IDF and STM32CubeMX embedded development | JavaScript | 0 | — | 2026-09-17 |
 | [Nesarf/dsh-shell-surfaces](https://github.com/Nesarf/dsh-shell-surfaces) | The machine's execution surfaces as one DSH tool: WSL, the MSYS2 and Git userlands, PowerShell itself, nushell, interpreters, throwaway containers, ssh, real terminal windows and a real console -- each with the version it reports and the capabilities it has. | JavaScript | 0 | MIT | 2026-11-07 |
@@ -585,6 +586,7 @@ DSH 插件全量目录的「开发者工具（N–S）」分册 / The "Developer
 | [nypyp/dsh-device-auth](https://github.com/nypyp/dsh-device-auth) | Stable, revocable per-device login tokens for the DeepSeek Harness Web UI — paired clients survive restarts instead of copying the rotating launch token. | JavaScript | 0 | MIT | 2026-11-20 |
 | [O0range0O/dsh-antigravity](https://github.com/O0range0O/dsh-antigravity) | Google Antigravity models (Gemini, Claude, GPT-OSS) for DeepSeek Harness, with a live 5-hour/weekly quota chip | JavaScript | 0 | MIT | 2026-11-16 |
 | [obrua/dsh-fakeip-bridge](https://github.com/obrua/dsh-fakeip-bridge) | Restore DSH web_fetch behind a Clash/TUN fake-IP DNS while keeping the SSRF guard — configurable DSH plugin | JavaScript | 0 | MIT | 2026-11-14 |
+| [ocren0/dsh-llm-deveco](https://github.com/ocren0/dsh-llm-deveco) | Use DevEco Code (Huawei) free models inside DeepSeek Harness: hosts the DevEco OAuth proxy and registers the deveco-code provider. | JavaScript | 0 | NOASSERTION | 2026-12-15 |
 | [Octo-o-o-o/dsh-audit-ledger](https://github.com/Octo-o-o-o/dsh-audit-ledger) | Tamper-evident SHA-256 hash-chained audit ledger, OutputEvidence versioning, and L0-L3 compliance export plugin for DeepSeek Harness (dsh@0.2.2-rc.5). | TypeScript | 0 | NOASSERTION | 2026-11-22 |
 | [Octo-o-o-o/dsh-camel-hitl](https://github.com/Octo-o-o-o/dsh-camel-hitl) | Runtime CaMeL/Lethal-Trifecta taint tracking, monotonic ctx.tools.guard() enforcement, protected-path blocking, and digest-bound strong HITL confirmations for DeepSeek Harness (dsh@0.2.2-rc.5). | TypeScript | 0 | NOASSERTION | 2026-11-22 |
 | [Octo-o-o-o/dsh-self](https://github.com/Octo-o-o-o/dsh-self) | Turn any DeepSeek Harness workflow into an isolated, standalone desktop client — pack once with pinned dsh &amp; plugin versions and share installers directly. | TypeScript | 0 | NOASSERTION | 2026-12-04 |
@@ -620,6 +622,12 @@ DSH 插件全量目录的「开发者工具（N–S）」分册 / The "Developer
 | [p33333333333333l/dsh-mcp-servers](https://github.com/p33333333333333l/dsh-mcp-servers) | DSH MCP servers: view connection status, import configurations, and manage servers from the /mcp panel \| DSH MCP 服务器：通过 /mcp 面板查看连接状态、导入配置和管理服务器 | JavaScript | 0 | Apache-2.0 | 2026-12-07 |
 | [Pabears/software-phase-theory](https://github.com/Pabears/software-phase-theory) | 软件物态学（Software Phase Theory）+ ask-shiheng 编码前架构分诊 Skill · CC BY-SA 4.0 | Shell | 0 | CC-BY-SA-4.0 | 2026-11-10 |
 | [pageonelab/agentrouter-dsh](https://github.com/pageonelab/agentrouter-dsh) | AgentRouter for DeepSeek Harness. Find provider tools, preview prices and run research with a spending limit. | JavaScript | 0 | MIT | 2026-11-23 |
+| [PAGITYNEMO/dsh-brep](https://github.com/PAGITYNEMO/dsh-brep) | DSH plugin: direct OpenCASCADE exact B-rep kernel for solids, topology, Booleans, fillets, sections, distances and CAD exchange. | Python | 0 | MIT | 2026-12-15 |
+| [PAGITYNEMO/dsh-fit](https://github.com/PAGITYNEMO/dsh-fit) | DSH plugin: exact B-rep assembly measurements - feature parameters, clearance witnesses, interference volume and point classification. | JavaScript | 0 | MIT | 2026-12-15 |
+| [PAGITYNEMO/dsh-mech](https://github.com/PAGITYNEMO/dsh-mech) | DSH plugin: SE(3) rigid-body mechanism kernel with screw/wrench Jacobian rank, DOF, modes, quaternion solve and numerical conflict core. | Python | 0 | MIT | 2026-12-15 |
+| [PAGITYNEMO/dsh-ops-surface](https://github.com/PAGITYNEMO/dsh-ops-surface) | DSH file tool surface: five ops_* tools, 464 wire tokens, just-in-time constraints. MIT. | JavaScript | 0 | MIT | 2026-12-15 |
+| [PAGITYNEMO/dsh-rigid](https://github.com/PAGITYNEMO/dsh-rigid) | DSH plugin: first-order 3D constraint/Jacobian kernel with analytic rank and DOF, infinitesimal modes, solve and numerical conflict core. | Python | 0 | MIT | 2026-12-15 |
+| [PAGITYNEMO/dsh-topopt](https://github.com/PAGITYNEMO/dsh-topopt) | DSH plugin: 2-D SIMP topology optimization with FEA, density previews, threshold STL and independent verification metrics. | Python | 0 | MIT | 2026-12-15 |
 | [Paimonshen/dsh-code-lab](https://github.com/Paimonshen/dsh-code-lab) | 代码实验室 — DSH 插件：四语言悬浮运行面板 / 课程关卡评判 / 笔记片段 / 发到对话分析 | JavaScript | 0 | MIT | 2026-12-03 |
 | [palmfuture/dsh-ssh-plugin](https://github.com/palmfuture/dsh-ssh-plugin) | SSH remote control plugin for DeepSeek Harness: run commands, copy files, and drive interactive shells on other machines over OpenSSH. | JavaScript | 0 | MIT | 2026-11-23 |
 | [PandaAQI/dsh-retry-after](https://github.com/PandaAQI/dsh-retry-after) | Bridge the HTTP Retry-After header into DeepSeek Harness retry policy on OpenAI-compatible (pi-ai) routes — 429 backoff made honest | JavaScript | 0 | MIT | 2026-11-07 |
@@ -651,6 +659,7 @@ DSH 插件全量目录的「开发者工具（N–S）」分册 / The "Developer
 | [philo-max/dsh-local-llm](https://github.com/philo-max/dsh-local-llm) | Detect, probe and register local OpenAI-compatible LLMs (LM Studio, Ollama, vLLM, llama.cpp) as DeepSeek Harness model providers | JavaScript | 0 | MIT | 2026-10-31 |
 | [Phocinae/dsh-evidence](https://github.com/Phocinae/dsh-evidence) | dsh-preclaim: a deterministic pre-claim gate for DeepSeek Harness - a git commit, push or tag asserting something was verified is checked against what the session actually ran. | JavaScript | 0 | Apache-2.0 | 2026-10-20 |
 | [phoenixlucky/dsh-mcp-settings](https://github.com/phoenixlucky/dsh-mcp-settings) | Optional DeepSeek bundle for MCP server management, Chrome access, and Cognee memory settings in Web and Desktop profiles. | JavaScript | 0 | MIT | 2026-11-05 |
+| [phoenixlucky/dsh-plugin-manager-wj](https://github.com/phoenixlucky/dsh-plugin-manager-wj) | Read-only DeepSeek Harness Web plugin for inspecting runtime tool and MCP server registrations. | JavaScript | 0 | MIT | 2026-12-15 |
 | [phorcys/dsh-ssh-tunnel-provider](https://github.com/phorcys/dsh-ssh-tunnel-provider) | SSH-tunnelled multi-protocol model provider for DeepSeek Harness | JavaScript | 0 | MIT | 2026-11-05 |
 | [Pidan-Workshop/dsh-godot-play](https://github.com/Pidan-Workshop/dsh-godot-play) | 在 DSH Web GUI 一键构建并试玩 Godot Web 导出。Build &amp; play Godot Web exports in the DeepSeek Harness GUI with one click. | JavaScript | 0 | MIT | 2026-10-04 |
 | [pigman18/dsh-openai-gateway](https://github.com/pigman18/dsh-openai-gateway) | Expose every model of every provider configured in DeepSeek Harness as an OpenAI-compatible endpoint on a fixed loopback port, with a sidebar page for the port, key and model ids. | JavaScript | 0 | MIT | 2026-11-12 |
@@ -716,6 +725,7 @@ DSH 插件全量目录的「开发者工具（N–S）」分册 / The "Developer
 | [qq601359558/dsh-password-vault](https://github.com/qq601359558/dsh-password-vault) | Encrypted local password vault for DeepSeek Harness; AI uses credentials via short-lived leases and never sees plaintext. | JavaScript | 0 | MIT | 2026-11-11 |
 | [qq739844663/dsh-netcatty](https://github.com/qq739844663/dsh-netcatty) | dsh-netcatty 插件 | JavaScript | 0 | MIT | 2026-09-12 |
 | [qt-11564/dsh-git-seam](https://github.com/qt-11564/dsh-git-seam) | Structured git tools for DeepSeek Harness: diff-before-commit gate + deterministic porcelain parsing (Chinese/UTF-8 paths, Windows) | JavaScript | 0 | MIT | 2026-08-29 |
+| [que2333/dsh-powertools](https://github.com/que2333/dsh-powertools) | Codex-style agent features and configuration for DeepSeek Harness | JavaScript | 0 | MIT | 2026-12-14 |
 | [QuincySnow/dsh-privacy-guard](https://github.com/QuincySnow/dsh-privacy-guard) | DSH 隐私护栏：运行期切断会话日志上报、插件清单、固定标识头与 OTLP 埋点，并在设置页给出可验证的实时状态 | JavaScript | 0 | MIT | 2026-11-30 |
 | [QvShui/dsh-llm-qwen](https://github.com/QvShui/dsh-llm-qwen) | Qwen (DashScope) LLM 适配器插件 | JavaScript | 0 | MIT | 2026-09-12 |
 | [qwased/dsh-subagent-model-selector](https://github.com/qwased/dsh-subagent-model-selector) | DeepSeek Harness subagent model selector: per-model role metadata, per-session pin, and popupSelect UI for routing subagent delegation | TypeScript | 0 | — | 2026-10-05 |
@@ -808,6 +818,7 @@ DSH 插件全量目录的「开发者工具（N–S）」分册 / The "Developer
 | [Sazmir/dsh-llm-arena](https://github.com/Sazmir/dsh-llm-arena) | Arena API provider bundle for DeepSeek Harness, optimized for promotional Arena Router credits, with OpenAI Responses and a Windows Cloudflare fallback. | JavaScript | 0 | MIT | 2026-11-08 |
 | [scavanger2221/dsh-llm-opencode-go](https://github.com/scavanger2221/dsh-llm-opencode-go) | OpenCode Go models as a DeepSeek Harness provider, with session-affinity headers, a live model catalog, and a Web settings card | JavaScript | 0 | MIT | 2026-09-29 |
 | [scccy/dsh-enterworktree](https://github.com/scccy/dsh-enterworktree) | DSH 宿主插件：创建(或复用) git worktree 并自动开隔离 session，等价于 Claude Code /enterworktree。 | JavaScript | 0 | MIT | 2026-10-02 |
+| [schicker108/dsh-model-picker](https://github.com/schicker108/dsh-model-picker) | Centered two-step model picker for DeepSeek Harness: choose a provider first, then models with descriptions, prices, context, benchmark rank and local-model details. | JavaScript | 0 | MIT | 2026-12-14 |
 | [schovest/dsh-launch-token-env](https://github.com/schovest/dsh-launch-token-env) | DeepSeek Harness 插件 — 用环境变量固定 DSH Web 的 launch token（无需修改 DSH 包文件） | JavaScript | 0 | MIT | 2026-12-02 |
 | [scientificmaniac/dsh-npm-release](https://github.com/scientificmaniac/dsh-npm-release) | DSH 插件：npm 打包与发布。十项发布前检查、2FA 人工授权。 | JavaScript | 0 | MIT | 2026-11-20 |
 | [scwlkq/dsh-second-opinion](https://github.com/scwlkq/dsh-second-opinion) | Asynchronous second-model reviews for DeepSeek Harness | TypeScript | 0 | MIT | 2026-09-07 |
@@ -819,6 +830,7 @@ DSH 插件全量目录的「开发者工具（N–S）」分册 / The "Developer
 | [seacoral1223/dsh-connect-dumate](https://github.com/seacoral1223/dsh-connect-dumate) | 把百度搭子（DuMate）的模型与积分接入 DeepSeek Harness | JavaScript | 0 | MIT | 2026-11-16 |
 | [Sean-Gao/DSH](https://github.com/Sean-Gao/DSH) | DSH插件 | JavaScript | 0 | MIT | 2026-09-18 |
 | [Sect0R/dsh-job-log](https://github.com/Sect0R/dsh-job-log) | DeepSeek Harness (DSH) plugin: live background-job terminal output with clickable job ids. | JavaScript | 0 | MIT | 2026-11-13 |
+| [Seduce0068/dsh-gitbash-win](https://github.com/Seduce0068/dsh-gitbash-win) | DSH plugin: use Git for Windows bash as the agent shell on Windows. Additive: the official PowerShell executor and tools stay intact. | JavaScript | 0 | AGPL-3.0 | 2026-12-15 |
 | [Seller-1990/dsh-model-smart-config](https://github.com/Seller-1990/dsh-model-smart-config) | Smart model setup for DeepSeek Harness third-party API providers: recognize a model ID and fill in context window, input modalities and reasoning levels. | JavaScript | 0 | MIT | 2026-10-11 |
 | [Semidia/dsh-smart-route](https://github.com/Semidia/dsh-smart-route) | 智能路由：DSH 供应商自动路由（polyglot 替代）— 全错误码降级、一键启停、不污染模型列表 | JavaScript | 0 | MIT | 2026-09-18 |
 | [sena-nana/claude-session-bridge](https://github.com/sena-nana/claude-session-bridge) | DeepSeek Harness bundle for browsing local Claude Code and Codex sessions | JavaScript | 0 | — | 2026-11-06 |
@@ -826,6 +838,7 @@ DSH 插件全量目录的「开发者工具（N–S）」分册 / The "Developer
 | [Senti100/dsh-oidc](https://github.com/Senti100/dsh-oidc) | Provider-neutral OpenID Connect admission for DeepSeek Harness Web | TypeScript | 0 | MIT | 2026-10-07 |
 | [seonzzy/dsh-live-terminal](https://github.com/seonzzy/dsh-live-terminal) | A live terminal for DeepSeek Harness: the agent drives a real PTY through tools, and you watch and type into the same session from a right-sidebar tab. | JavaScript | 0 | MIT | 2026-11-13 |
 | [seonzzy/dsh-zen-adapter](https://github.com/seonzzy/dsh-zen-adapter) | OpenCode Zen free models for DeepSeek Harness, with live catalog discovery and no dependencies. | JavaScript | 0 | MIT | 2026-10-22 |
+| [Seraph310/dsh-reply-source](https://github.com/Seraph310/dsh-reply-source) | 回复模型来源 · Show the provider and model behind each DeepSeek Harness reply on Desktop and Web. | JavaScript | 0 | MIT | 2026-12-14 |
 | [Seraphoenixy/dsh-channel-hub](https://github.com/Seraphoenixy/dsh-channel-hub) | DeepSeek Harness 插件：集中管理多家模型渠道的账号、动态目录、额度与用量，本地 SQLite 记账。 | TypeScript | 0 | MIT | 2026-11-22 |
 | [seudut/dsh-remote-sudo](https://github.com/seudut/dsh-remote-sudo) | Ask for a sudo password in the DSH composer and run remote root commands over SSH without putting the password in the transcript. | JavaScript | 0 | MIT | 2026-10-25 |
 | [SeveNOlogy7/dsh-labview-mcp-kit](https://github.com/SeveNOlogy7/dsh-labview-mcp-kit) | LabVIEW MCP for DeepSeek Harness: mounts Zuehlke/labview-mcp with its 124 tool schemas revealed on demand, provisions the pinned runtime, and hands work to the eight upstream role agents. | JavaScript | 0 | MIT | 2026-11-28 |
@@ -920,6 +933,7 @@ DSH 插件全量目录的「开发者工具（N–S）」分册 / The "Developer
 | [sojo-negai/dsh-mcp-plus](https://github.com/sojo-negai/dsh-mcp-plus) | 图形化管理 DSH 的 MCP 服务器 —— 配置、状态、工具注册一站式完成。 | TypeScript | 0 | MIT | 2026-10-31 |
 | [sole373/dsh-agent-checkin](https://github.com/sole373/dsh-agent-checkin) | DeepSeek Harness 插件：聚合各 AI 客户端每日签到 + 余额看板，并把本机客户端模型接入 DSH（中文） | JavaScript | 0 | NOASSERTION | 2026-11-10 |
 | [SolidiFact/dsh-session-list-cache](https://github.com/SolidiFact/dsh-session-list-cache) | Retired: a controlled benchmark found no measurable gain. See the README. | JavaScript | 0 | Apache-2.0 | 2026-10-06 |
+| [solo-code-com/barnacle](https://github.com/solo-code-com/barnacle) | Barnacle: brings \[CC\]'s agent-harness power to DSH — the Solo-Code Harness port with governance, routing, review, handoff, and skills as a native plugin | JavaScript | 0 | MIT | 2026-12-15 |
 | [sologuy/dsh-llm-bailian-kimi](https://github.com/sologuy/dsh-llm-bailian-kimi) | Bailian (DashScope) Kimi LLM adapter plugin for DeepSeek Harness — kimi-k3 with image input, thinking and tool calling. No build step. | JavaScript | 0 | MIT | 2026-09-12 |
 | [somebdly/dsh-docker](https://github.com/somebdly/dsh-docker) | dsh-docker 是 DeepSeek Harness Web 的 Docker 管理面板插件：支持本机 CLI 与 SSH 远端多目标一键切换，统一管理 Docker MCP（部署/移除/搜索官方 Catalog/启停重启 Gateway/自定义部署）与容器镜像（启停/删除/日志/详情/交互式终端/新建/构建/导入）。凭据经 Windows DPAPI 加密存储，HTTP 仅限本机 loopback 访问，命令参数白名单防注入；免构建、纯 ESM、Client 零依赖。 | JavaScript | 0 | MIT | 2026-09-07 |
 | [sorawithcat/dsh-settings-sync](https://github.com/sorawithcat/dsh-settings-sync) | 设置同步插件：一份 JSON 带走插件清单、profile 配置、DSH_HOME 文件与浏览器本地设置，导入后可一键重装插件；与插件市场的 dsh-profile-backup 0.2 格式互通。 | JavaScript | 0 | BSD-3-Clause | 2026-10-10 |
@@ -929,6 +943,7 @@ DSH 插件全量目录的「开发者工具（N–S）」分册 / The "Developer
 | [SouthM/dsh-nanshan-publish-manager](https://github.com/SouthM/dsh-nanshan-publish-manager) | 【南山】DSH发布管理：以 npm 包（dsh.bundle + dsh.client）的官方形式，管理本机 DSH 组件的发布设置、发布预检查、npm 发布与发布记录。 | JavaScript | 0 | — | 2026-11-12 |
 | [SOVLOOKUP/dsh-mise](https://github.com/SOVLOOKUP/dsh-mise) | Toolchain manager for DeepSeek Harness (backed by mise): a settings page for installed and available versions, .mise.toml-driven install / use / uninstall / prune, PATH activation, and nine agent tools. | TypeScript | 0 | MIT | 2026-10-22 |
 | [SOVLOOKUP/dsh-tunnel-preview](https://github.com/SOVLOOKUP/dsh-tunnel-preview) | Cloudflare Tunnel port preview for DeepSeek Harness | JavaScript | 0 | MIT | 2026-10-28 |
+| [sparkjokerben/dsh-codex](https://github.com/sparkjokerben/dsh-codex) | DeepSeek Harness plugin: a Codex-style coding preset with code-mode tool orchestration and collaboration. | JavaScript | 0 | Apache-2.0 | 2026-12-15 |
 | [sparkjokerben/dsh-gooftoken-plugin](https://github.com/sparkjokerben/dsh-gooftoken-plugin) | DeepSeek Harness plugin: GoofToken OIDC login, one-click AI API setup, and per-session remote control | TypeScript | 0 | Apache-2.0 | 2026-12-04 |
 | [sparkwj/dsh-llama-cpp-provider](https://github.com/sparkwj/dsh-llama-cpp-provider) | llama.cpp provider plugin for DeepSeek Harness. Starts llama.cpp's server with DSH, loads models automatically, and keeps your conversations on your computer. | JavaScript | 0 | MIT | 2026-11-24 |
 | [spigknot/spig-dsh-thinking-provider](https://github.com/spigknot/spig-dsh-thinking-provider) | Níveis de esforço de pensamento para modelos de terceiros no DSH. Fork de @hytime/dsh-thinking-effort. | JavaScript | 0 | MIT | 2026-11-27 |
@@ -965,6 +980,7 @@ DSH 插件全量目录的「开发者工具（N–S）」分册 / The "Developer
 | [StillQuery/hgdb_monitor](https://github.com/StillQuery/hgdb_monitor) | 只读监控 HGDB / PostgreSQL 14+：实时总览、会话与阻塞链、Top SQL、复制状态，并向 Harness 提供 8 个 AI 查询工具。 | Go | 0 | — | 2026-11-20 |
 | [stitchmaps/dsh-db-connect](https://github.com/stitchmaps/dsh-db-connect) | DSH intranet database connections and metadata browser with Oracle 11.2 Thick support | JavaScript | 0 | MIT | 2026-11-05 |
 | [STLI69/coding-plan](https://github.com/STLI69/coding-plan) | Volcengine Ark Coding Plan provider route for DeepSeek Harness (dsh): all 15 Coding Plan models with per-model reasoning-effort control, generated from a single source and drift-checked weekly. | JavaScript | 0 | MIT | 2026-10-16 |
+| [Streamer-TP-Meteor/dsh-release-age](https://github.com/Streamer-TP-Meteor/dsh-release-age) | Show pnpm's minimumReleaseAge window on the DeepSeek Harness Plugins page: which update is installable now and how long the rest must wait. | JavaScript | 0 | MIT | 2026-12-15 |
 | [striveh/dsh-llm-call-inspector](https://github.com/striveh/dsh-llm-call-inspector) | Local request and response inspector for session-associated DeepSeek Harness LLM calls | TypeScript | 0 | MIT | 2026-09-12 |
 | [Sttrevens/dsh-linked-folders](https://github.com/Sttrevens/dsh-linked-folders) | dsh plugin: multi-folder workspace — global linked-folders list + per-session on-the-fly linking, managed from the Web sidebar. | JavaScript | 0 | MIT | 2026-09-12 |
 | [StudioPlatforms/aistupidlevel-sdk](https://github.com/StudioPlatforms/aistupidlevel-sdk) | Official SDKs for the AI Stupid Level Smart Router (benchmark-driven LLM router) and Data API: TypeScript, Python, Vercel AI SDK provider, MCP server, LangChain, n8n. | TypeScript | 0 | MIT | 2026-10-29 |
@@ -972,6 +988,7 @@ DSH 插件全量目录的「开发者工具（N–S）」分册 / The "Developer
 | [SUJIElearning/zhaoyu-mozi-engineer](https://github.com/SUJIElearning/zhaoyu-mozi-engineer) | Mozi the plugin engineer for DeepSeek Harness (DSH) - an Agent Skill that turns the AI into a reliable plugin engineer: find/install/build/debug. By Zhaoyu | — | 0 | MIT | 2026-10-22 |
 | [sulbon/dsh-houdini-vex](https://github.com/sulbon/dsh-houdini-vex) | Offline Houdini VEX function reference for DeepSeek Harness, with bilingual notes and examples | JavaScript | 0 | MIT | 2026-12-03 |
 | [Sumcam-L/dsh-big-coming](https://github.com/Sumcam-L/dsh-big-coming) | DeepSeek Harness plugin: probes the official model system fingerprint on a timer with a minimal request, and pops a random meme when it changes. | JavaScript | 0 | MIT | 2026-11-12 |
+| [Summer-Ever/DSH-Plugin](https://github.com/Summer-Ever/DSH-Plugin) | DeepSeek Harness 的 AI Web 开发桥：本地组件开发、SDK、诊断与原生插件接入 | JavaScript | 0 | — | 2026-12-14 |
 | [summer-firefly/dsh-serial](https://github.com/summer-firefly/dsh-serial) | DeepSeek Harness 串口终端插件：在 Web GUI 里像 minicom / SecureCRT 一样连接本机串口设备（USB 转串口、开发板 UART）。xterm.js 真实终端 + SSE 推流，会话驻留 Host 进程，切面板和刷新页面都不断线。 | JavaScript | 0 | NOASSERTION | 2026-11-20 |
 | [summmmerz/dsh-spend-guard](https://github.com/summmmerz/dsh-spend-guard) | DeepSeek Harness 宿主插件：滚动 10 分钟花费熔断（¥1 弹窗提醒 / ¥2 结束当前轮），弥补 dsh 核心没有花费上限的空白。 | JavaScript | 0 | MIT | 2026-11-07 |
 | [Sun-0306/dsh-code-runner](https://github.com/Sun-0306/dsh-code-runner) | Run Python, R, Node.js and other scripts from a DSH sidebar panel, with streaming output. · 在 DSH 侧栏面板里直接运行 Python、R、Node.js 等脚本，并实时查看输出。 | JavaScript | 0 | MIT | 2026-10-30 |

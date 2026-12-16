@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-15",
+  "updated_at": "2026-12-16",
   "entries": {
     "daha1216/dsh-adult-tension": {
       "reason": "Agent Skill（原生 SKILL）：`skill/adult-tension/` 含 SKILL.md + references + 运行时，安装方式是把该目录复制进 ~/.dsh/skills/，没有 cordis 插件或 dsh bundle 清单",
@@ -765,6 +765,34 @@
     "chenxu233/shixu": {
       "reason": "Design-stage channel kernel + persona engine; README says code has just started (in-memory driver only) and documents no dsh plugin add target.",
       "date": "2026-12-15"
+    },
+    "vicfei/dsh-ai-hedge-fund": {
+      "reason": "仓库是 Python 分析脚本与模板，Quick start 只运行 scripts/hedge_fund.py；未提供 DSH bundle、cordis.patch.yml 或插件安装目标。",
+      "date": "2026-12-16"
+    },
+    "chrock-hyper/dsh-bundle-template": {
+      "reason": "这是 DSH bundle 开发模板/脚手架示例，README 的安装命令用于建立开发 workspace；没有作为成品插件发布的安装目标。",
+      "date": "2026-12-16"
+    },
+    "clawk2026/dsh-precheck": {
+      "reason": "这是独立的 dsh-precheck 信任检查 CLI/服务（npm bin），用于检查其他插件；本身不是可装入 DSH 的插件 bundle。",
+      "date": "2026-12-16"
+    },
+    "codeloki15/deepseek_scp": {
+      "reason": "这是独立 MCP 消息交换与 DSH 运行编排项目，Quick start 启动 dsh/run.sh；没有可装入既有 DSH 的插件 bundle。",
+      "date": "2026-12-16"
+    },
+    "danreelkow/hdcs": {
+      "reason": "仓库主体是独立 HDCS 循环内核；README 仅说明 Control Room 会作为 Cordis 插件运行，未给出插件目录、manifest 或安装步骤。",
+      "date": "2026-12-16"
+    },
+    "dkan-xian/ui-color-audit-skill": {
+      "reason": "Agent Skill（SKILL.md + references/scripts），安装方式是放入 skills 目录或 Agensi 市场；不是 cordis 插件或 DSH bundle。",
+      "date": "2026-12-16"
+    },
+    "x3304/dsh-plugin-doctor": {
+      "reason": "这是离线插件合规检查 CLI / GitHub Action，用于检查其他插件发布产物；本身不是可安装的 DSH 插件。",
+      "date": "2026-12-16"
     }
   }
 }

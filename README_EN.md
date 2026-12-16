@@ -46,48 +46,48 @@ No extra plugin required — add the curated index directly to DSH's built-in Di
 ## 🗺️ Ecosystem at a glance
 
 <!-- dsh:panorama:start -->
-As of 2026-12-15 the catalog lists **35,026** verified repositories. Here is the shape of it:
+As of 2026-12-15 the catalog lists **35,505** verified repositories. Here is the shape of it:
 
 ```mermaid
 mindmap
-  root((DSH ecosystem 35026))
-    UI and experience · 8680
+  root((DSH ecosystem 35505))
+    UI and experience · 8811
       Usage and billing panels
       Sidebar workbenches
       Skins and desktop pets
       Notifications and input
-    Agents automation workflows · 5832
+    Agents automation workflows · 5906
       Session and context management
       Scheduled loops and event wakeups
       Approval budget and checkpoints
-    Developer tools · 5555
+    Developer tools · 5618
       Git and diff
       Model gateways and keys
       Debugging and diagnostics
-    Utilities and more · 3908
+    Utilities and more · 3950
       Files and encodings
       Format conversion
-    Knowledge and research · 2424
+    Knowledge and research · 2451
       Knowledge bases and cross-session memory
       Deep research
       Academia and math
-    Design media and vision · 2390
+    Design media and vision · 2430
       Image understanding and OCR
       Design canvas and UI restoration
       Speech synthesis and recognition
-    Integrations and sharing · 2064
+    Integrations and sharing · 2095
       Chat import and sharing
       Remote access
       IM and external integrations
-    Ecosystem and resources · 1883
+    Ecosystem and resources · 1926
       Plugin markets and registries
       Skill libraries and plugin managers
       Templates and scaffolds
-    Web and browser · 1164
+    Web and browser · 1175
       Browser bridge and page control
       Web search with citations
       Archiving and web forensics
-    Multi-agent orchestration · 1126
+    Multi-agent orchestration · 1143
       Subagents and orchestration boards
       Fleets and agent teams
       Role division and acceptance checks
@@ -302,33 +302,33 @@ Community popularity by stars, from the 2026-12-15 snapshot. Repositories riding
 | 4 | [MeteorNOX/DeepSeek-Balance-Whale-Widget](https://github.com/MeteorNOX/DeepSeek-Balance-Whale-Widget) | A bouncy whale-girl widget in the bottom-right corner of the DSH UI tra… | 7642 | MIT |
 | 5 | [PC2005-cloud/dsh-pet](https://github.com/PC2005-cloud/dsh-pet) | DSH desktop pet: a transparent animated companion installed in one comm… | 7239 | MIT |
 | 6 | [T-Auto/dsh-ops](https://github.com/T-Auto/dsh-ops) | Windows token-efficiency toolkit: bundled bash 5.3 and PowerShell 7 tak… | 6355 | MIT |
-| 7 | [bowenliang123/dsh-context](https://github.com/bowenliang123/dsh-context) | One-stop context visualizer for DSH: a Context panel and commands for c… | 5615 | Apache-2.0 |
-| 8 | [omdsh-dev/DSH-better-sidebar](https://github.com/omdsh-dev/DSH-better-sidebar) | Open sidebar foundation that lets third parties register new tabs; bund… | 5492 | MIT |
-| 9 | [liustack/modlens](https://github.com/liustack/modlens) | External vision for text-only models: paste an image and get structured… | 5182 | MIT |
-| 10 | [liguobao/ds-harness-remote](https://github.com/liguobao/ds-harness-remote) | Multi-device remote access built on the DSH plugin system: P2P-first, e… | 4674 | MIT |
-| 11 | [xmanrui/dsh-im](https://github.com/xmanrui/dsh-im) | Wire IM bots into DSH via QR code or credentials: Feishu, WeChat, DingT… | 4097 | MIT |
-| 12 | [shaobeichen/dsh-pocket](https://github.com/shaobeichen/dsh-pocket) | Put DSH in your pocket: run dsh web on the computer, scan a QR code fro… | 3342 | GPL-2.0 |
-| 13 | [NanmiCoder/dsh-agent-teams](https://github.com/NanmiCoder/dsh-agent-teams) | AgentTeams multi-agent collaboration plugin for DeepSeek Harness. | 3338 | MIT |
-| 14 | [Small-tailqwq/dsh-deep-whale](https://github.com/Small-tailqwq/dsh-deep-whale) | Whale-girl skin series for DeepSeek Harness. | 3198 | NOASSERTION |
-| 15 | [Minglink/dsh-jailbreak-workflow](https://github.com/Minglink/dsh-jailbreak-workflow) | Canvas-based editor composing jailbreak prompt workflows into reproduci… | 2852 | NOASSERTION |
-| 16 | [dingminhua/dsh-connect-workbuddy](https://github.com/dingminhua/dsh-connect-workbuddy) | Connect locally signed-in WorkBuddy models to DeepSeek Harness with a r… | 2595 | MIT |
-| 17 | [sixtysevenlf/dsh-blender-plugin](https://github.com/sixtysevenlf/dsh-blender-plugin) | Direct real-time Blender bridge for DSH over TCP: 16 tools across 186 o… | 2516 | BSD-3-Clause |
-| 18 | [Devin-AXIS/deepseek-design](https://github.com/Devin-AXIS/deepseek-design) | Editable design system for DSH: AI generation, visual editing, a templa… | 2244 | NOASSERTION |
-| 19 | [DDDMUC/dsh-free-search](https://github.com/DDDMUC/dsh-free-search) | Free web-search provider: DuckDuckGo backend, no API key. | 2122 | MIT |
-| 20 | [shanliuling/dsh-image-gen](https://github.com/shanliuling/dsh-image-gen) | Lightweight plugin that generates images right inside the DSH conversat… | 2108 | Apache-2.0 |
-| 21 | [flizzywine/dsh-tavern](https://github.com/flizzywine/dsh-tavern) | SillyTavern-style text-game agent on DSH: candidate-turn generation, co… | 2003 | AGPL-3.0 |
-| 22 | [Miaotofu01/Study-Mate](https://github.com/Miaotofu01/Study-Mate) | AI study partner that plans, explains, and builds projects with you — l… | 1668 | MIT |
-| 23 | [c1overzz/dsh-bili-scroll](https://github.com/c1overzz/dsh-bili-scroll) | A DSH plugin that scrolls Bilibili for you daily: searches videos, read… | 1522 | MIT |
-| 24 | [ysr666/dsh-vision-router](https://github.com/ysr666/dsh-vision-router) | Eyes for text-only DSH agents: a free vision chain (no key) plus pixel-… | 1321 | MIT |
-| 25 | [liangmianya/dsh-synapse](https://github.com/liangmianya/dsh-synapse) | Visual non-linear conversation workspace: canvas-style session explorat… | 1284 | MIT |
-| 26 | [op7418/dsh-guizang-design](https://github.com/op7418/dsh-guizang-design) | Guizang design suite: four skills — web slides, image-text cards, web t… | 1263 | AGPL-3.0 |
-| 27 | [omdsh-dev/dsh-mnemon](https://github.com/omdsh-dev/dsh-mnemon) | Composable three-layer memory control plane for DSH: persistent runtime… | 1256 | MIT |
-| 28 | [ZSeven-W/dsh-game-studio](https://github.com/ZSeven-W/dsh-game-studio) | Describe a small game in one sentence and play it in the DSH sidebar: 1… | 1242 | MIT |
-| 29 | [mem9-ai/mem9](https://github.com/mem9-ai/mem9) | Unlimited memory for OpenClaw. | 1238 | Apache-2.0 |
-| 30 | [omdsh-dev/dsh-browser](https://github.com/omdsh-dev/dsh-browser) | Let DSH drive the browser you are already using: pages become structure… | 1235 | MIT |
-| 31 | [Yu-tao-Li/dsh-computer-use-win](https://github.com/Yu-tao-Li/dsh-computer-use-win) | Windows computer-use plugin: lets the agent see and drive real Windows… | 1189 | MIT |
-| 32 | [beiyege-01/dsh-voice-ai-girlfriend](https://github.com/beiyege-01/dsh-voice-ai-girlfriend) | Voice AI companion plugin for DSH: Whisper voice input, Qwen3-TTS voice… | 1157 | NOASSERTION |
-| 33 | [omdsh-dev/dsh-genui](https://github.com/omdsh-dev/dsh-genui) | Inline interactive UI inside assistant replies via dsh-ui fences: layou… | 1154 | MIT |
+| 7 | [omdsh-dev/DSH-better-sidebar](https://github.com/omdsh-dev/DSH-better-sidebar) | Open sidebar foundation that lets third parties register new tabs; bund… | 5492 | MIT |
+| 8 | [liustack/modlens](https://github.com/liustack/modlens) | External vision for text-only models: paste an image and get structured… | 5182 | MIT |
+| 9 | [liguobao/ds-harness-remote](https://github.com/liguobao/ds-harness-remote) | Multi-device remote access built on the DSH plugin system: P2P-first, e… | 4674 | MIT |
+| 10 | [xmanrui/dsh-im](https://github.com/xmanrui/dsh-im) | Wire IM bots into DSH via QR code or credentials: Feishu, WeChat, DingT… | 4097 | MIT |
+| 11 | [shaobeichen/dsh-pocket](https://github.com/shaobeichen/dsh-pocket) | Put DSH in your pocket: run dsh web on the computer, scan a QR code fro… | 3342 | GPL-2.0 |
+| 12 | [NanmiCoder/dsh-agent-teams](https://github.com/NanmiCoder/dsh-agent-teams) | AgentTeams multi-agent collaboration plugin for DeepSeek Harness. | 3338 | MIT |
+| 13 | [Small-tailqwq/dsh-deep-whale](https://github.com/Small-tailqwq/dsh-deep-whale) | Whale-girl skin series for DeepSeek Harness. | 3198 | NOASSERTION |
+| 14 | [Minglink/dsh-jailbreak-workflow](https://github.com/Minglink/dsh-jailbreak-workflow) | Canvas-based editor composing jailbreak prompt workflows into reproduci… | 2852 | NOASSERTION |
+| 15 | [dingminhua/dsh-connect-workbuddy](https://github.com/dingminhua/dsh-connect-workbuddy) | Connect locally signed-in WorkBuddy models to DeepSeek Harness with a r… | 2595 | MIT |
+| 16 | [sixtysevenlf/dsh-blender-plugin](https://github.com/sixtysevenlf/dsh-blender-plugin) | Direct real-time Blender bridge for DSH over TCP: 16 tools across 186 o… | 2516 | BSD-3-Clause |
+| 17 | [Devin-AXIS/deepseek-design](https://github.com/Devin-AXIS/deepseek-design) | Editable design system for DSH: AI generation, visual editing, a templa… | 2244 | NOASSERTION |
+| 18 | [DDDMUC/dsh-free-search](https://github.com/DDDMUC/dsh-free-search) | Free web-search provider: DuckDuckGo backend, no API key. | 2122 | MIT |
+| 19 | [shanliuling/dsh-image-gen](https://github.com/shanliuling/dsh-image-gen) | Lightweight plugin that generates images right inside the DSH conversat… | 2108 | Apache-2.0 |
+| 20 | [flizzywine/dsh-tavern](https://github.com/flizzywine/dsh-tavern) | SillyTavern-style text-game agent on DSH: candidate-turn generation, co… | 2003 | AGPL-3.0 |
+| 21 | [Miaotofu01/Study-Mate](https://github.com/Miaotofu01/Study-Mate) | AI study partner that plans, explains, and builds projects with you — l… | 1668 | MIT |
+| 22 | [c1overzz/dsh-bili-scroll](https://github.com/c1overzz/dsh-bili-scroll) | A DSH plugin that scrolls Bilibili for you daily: searches videos, read… | 1522 | MIT |
+| 23 | [ysr666/dsh-vision-router](https://github.com/ysr666/dsh-vision-router) | Eyes for text-only DSH agents: a free vision chain (no key) plus pixel-… | 1321 | MIT |
+| 24 | [liangmianya/dsh-synapse](https://github.com/liangmianya/dsh-synapse) | Visual non-linear conversation workspace: canvas-style session explorat… | 1284 | MIT |
+| 25 | [op7418/dsh-guizang-design](https://github.com/op7418/dsh-guizang-design) | Guizang design suite: four skills — web slides, image-text cards, web t… | 1263 | AGPL-3.0 |
+| 26 | [omdsh-dev/dsh-mnemon](https://github.com/omdsh-dev/dsh-mnemon) | Composable three-layer memory control plane for DSH: persistent runtime… | 1256 | MIT |
+| 27 | [ZSeven-W/dsh-game-studio](https://github.com/ZSeven-W/dsh-game-studio) | Describe a small game in one sentence and play it in the DSH sidebar: 1… | 1242 | MIT |
+| 28 | [mem9-ai/mem9](https://github.com/mem9-ai/mem9) | Unlimited memory for OpenClaw. | 1238 | Apache-2.0 |
+| 29 | [omdsh-dev/dsh-browser](https://github.com/omdsh-dev/dsh-browser) | Let DSH drive the browser you are already using: pages become structure… | 1235 | MIT |
+| 30 | [Yu-tao-Li/dsh-computer-use-win](https://github.com/Yu-tao-Li/dsh-computer-use-win) | Windows computer-use plugin: lets the agent see and drive real Windows… | 1189 | MIT |
+| 31 | [beiyege-01/dsh-voice-ai-girlfriend](https://github.com/beiyege-01/dsh-voice-ai-girlfriend) | Voice AI companion plugin for DSH: Whisper voice input, Qwen3-TTS voice… | 1157 | NOASSERTION |
+| 32 | [omdsh-dev/dsh-genui](https://github.com/omdsh-dev/dsh-genui) | Inline interactive UI inside assistant replies via dsh-ui fences: layou… | 1154 | MIT |
+| 33 | [BotHarness/DeepSeekBot](https://github.com/BotHarness/DeepSeekBot) | Open-source GrokBot-style personal bot team for DSH, with persistent me… | 1110 | MIT |
 | 34 | [liustack/modsearch](https://github.com/liustack/modsearch) | Free web search for DSH: no signup, no API key — brings structured JSON… | 1108 | MIT |
 | 35 | [saya-ch/dsh-mobile](https://github.com/saya-ch/dsh-mobile) | Android client and secure remote access for DSH: LAN/remote connections… | 1107 | Apache-2.0 |
 | 36 | [fourzkw/dsh-drawai](https://github.com/fourzkw/dsh-drawai) | DrawAI canvas: an editable drawing canvas in the DSH right sidebar, wit… | 1098 | NOASSERTION |
@@ -355,14 +355,15 @@ Community popularity by stars, from the 2026-12-15 snapshot. Repositories riding
 Screened recent projects, updated from time to time:
 
 | Project | Description | Created |
-| [Xintao-H/dsh-lumatide](https://github.com/Xintao-H/dsh-lumatide) | Typing ripples and a bottom aurora theme, plus a session board, a desktop pet, and per-model reasoning-effort memory. | 2026-11-26 |
-| [savormundane/miliastra-wonderland-plugin](https://github.com/savormundane/miliastra-wonderland-plugin) | Genshin Miliastra Wonderland creator tools: inspect node ports, format Lua, compile graphs, review GIL, and make UI assets. | 2026-11-15 |
-| [shkzhang/dsh-latex-workshop](https://github.com/shkzhang/dsh-latex-workshop) | Multi-file LaTeX workbench: live preview, 3-way SyncTeX, bilingual math translation, and paper-level diffs. | 2026-12-14 |
-| [HCY-PNG-png/dsh-auto-cad](https://github.com/HCY-PNG-png/dsh-auto-cad) | Drive AutoCAD over COM: read, draw, plot, BOM, and national-standard title blocks. | 2026-12-08 |
-| [Tianyichi123/redline](https://github.com/Tianyichi123/redline) | Draw red circles on a running app, hand the visual notes to the agent, then compare or rewind. | 2026-12-13 |
-| [foxsave1015/bilibili-toolkit](https://github.com/foxsave1015/bilibili-toolkit) | Bounded Bilibili reads, QR login, and confirmed comments, likes, and coins for the session. | 2026-12-12 |
-| [AkeFun/dsh-handoff-note](https://github.com/AkeFun/dsh-handoff-note) | Structured sticky notes stay in the system prompt; when context fills, they replace the model summary for a window swap. | 2026-12-13 |
-| [gsskvn/dsh-antigravity-bridge](https://github.com/gsskvn/dsh-antigravity-bridge) | Bridge Antigravity, Claude Code, Codex, and Cursor into the live DSH session. | 2026-12-13 |
+| [rzakbrodalko/dsh-mail-plugin](https://github.com/rzakbrodalko/dsh-mail-plugin) | Read multiple IMAP mailboxes and draft agent replies, with a human review gate before sending. | 2026-11-12 |
+| [Kiseki1911/dsh-masterchat](https://github.com/Kiseki1911/dsh-masterchat) | Global chat and background dispatch, with bottom-right cards tracking task progress and reports. | 2026-12-14 |
+| [cloudmusing/dsh-db-plugin](https://github.com/cloudmusing/dsh-db-plugin) | Multi-database SQL workbench: object tree, smart completion, result grid, and execution plans. | 2026-12-10 |
+| [osman3n/dsh-plan-graph](https://github.com/osman3n/dsh-plan-graph) | Turns agent plans into an editable flowchart that can be rewired while constraining execution. | 2026-12-04 |
+| [HiBer2007/dsh-vm-bridge](https://github.com/HiBer2007/dsh-vm-bridge) | Unified VM management bridge exposing Hyper-V, VMware, VirtualBox, and related operations to DSH. | 2026-12-14 |
+| [frameless-lab/tokilife](https://github.com/frameless-lab/tokilife) | Local-first visual photo album for consistent AI-character photos by scene, time, and outfit. | 2026-12-12 |
+| [Chip-G0202/PaperEcho](https://github.com/Chip-G0202/PaperEcho) | Multidisciplinary literature workflow tracing OpenAlex, PubMed, and RSS sources into Zotero or reports. | 2026-05-20 |
+| [winlin926/mobile-review](https://github.com/winlin926/mobile-review) | Real-device mobile preview, using MCP-driven annotations and screenshots for UI review. | 2026-12-13 |
+
 
 ## 📣 Author showcase
 
@@ -393,7 +394,7 @@ Self-submitted recommendations from plugin authors, following the [contributing 
 - **Market data (npm feed):** [awesome-dsh-plugin-feed](https://www.npmjs.com/package/awesome-dsh-plugin-feed) publishes `market-catalog-v4.json` (schema 4 compact catalog with install status and mappings, the subscription, and editorial picks) and `packages.json` (the install-mapping source). It is projected by `scripts/safe-market-catalog.mjs`, packaged by `publish-npm-feed.mjs`, and mirrored through npmmirror. Schema 3 has been retired. See the [consumer specification](https://github.com/bruc3van/dsh-market-pro/blob/master/docs/market-json-spec.md).
 - **Chinese by default, bilingual:** native readability for the main audience, with a dedicated English entry point.
 
-As of 2026-12-15, the catalog lists **35,026** repositories across **44** primary languages; **32,231** declare a license and **34,601** are neither archived nor disabled (the catalog updates after each review merge — see [CATALOG.md](./CATALOG.md) for current numbers).
+As of 2026-12-15, the catalog lists **35,505** repositories across **44** primary languages; **32,666** declare a license and **35,077** are neither archived nor disabled (the catalog updates after each review merge — see [CATALOG.md](./CATALOG.md) for current numbers).
 
 ## ⚠️ Usage & safety
 

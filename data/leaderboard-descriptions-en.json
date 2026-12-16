@@ -5,6 +5,7 @@
   "Aisland-SJL/dsh-worktable": "Agent project management console for DSH: sidebar app drawer, dockable split workspaces, and a control room monitoring every project live.",
   "Alice-Marx/dsh-model-router": "A cost-aware model-routing workbench for DSH Desktop: plan locally, compare configured routes, inspect execution permissions, and run dependent work packages via model APIs or vendor CLIs; includes a GALGame side-module.",
   "Anionex/dsh-vision-toolkit": "A stronger vision toolkit for text-only models: one-line install, paste-to-recognize, multi-image QA, and screenshot-to-UI restoration.",
+  "BotHarness/DeepSeekBot": "Open-source GrokBot-style personal bot team for DSH, with persistent memory, identities, permissions, and plugin extensibility.",
   "DDDMUC/dsh-free-search": "Free web-search provider: DuckDuckGo backend, no API key.",
   "Devin-AXIS/deepseek-design": "Editable design system for DSH: AI generation, visual editing, a template market, and PPT.",
   "EthanYoQ/Invoice-Downloader": "Invoice tidy-up and expense prep: batch-collect PDF/OFD invoices from mailboxes, OCR them into an archive, and summarize into Excel.",
