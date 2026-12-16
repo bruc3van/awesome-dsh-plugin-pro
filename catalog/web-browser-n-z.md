@@ -4,7 +4,7 @@ DSH 插件全量目录的「网页与浏览器（N–Z）」分册 / The "Web & 
 
 [← 目录总览 / Catalog index](../CATALOG.md) · [中文首页](../README.md) · [English home](../README_EN.md) · [Star Top 200](../TOP200.md) · [JSON data](../data/repositories.json)
 
-- 本册收录 / Entries in this volume: **517**
+- 本册收录 / Entries in this volume: **518**
 - 快照日期 / Snapshot date: **2026-12-16 UTC**
 - 最近人工复核 / Last review merge: **2026-12-16**
 
@@ -77,6 +77,7 @@ DSH 插件全量目录的「网页与浏览器（N–Z）」分册 / The "Web & 
 | [umineko987/dsh-search-enhance](https://github.com/umineko987/dsh-search-enhance) | 提供 Grok-compatible 网页搜索、保留来源分页、Context7 与 Exa 文档检索、有界网页提取、站点映射、子代理研究 | TypeScript | 4 | — | 2026-11-14 |
 | [Walvez/dsh-search-failover](https://github.com/Walvez/dsh-search-failover) | DSH provider-level web search failover pool: 8 free/paid backends with quota-aware circuit breaking (keeps native web_search) | JavaScript | 4 | MIT | 2026-10-21 |
 | [WhichWitchWin/character-archives](https://github.com/WhichWitchWin/character-archives) | DSH Tavern 插件「人物档案馆」：让 NPC 记住自己知道什么 | JavaScript | 4 | GPL-3.0 | 2026-11-18 |
+| [Yaemikoreal/dsh-bili-tidewatch](https://github.com/Yaemikoreal/dsh-bili-tidewatch) | DSH plugin「dsh-tidewatch」— let AI agents actually use Bilibili: search, subtitles, comments, likes, dynamics. Local-first, credentials stay on your machine. | JavaScript | 4 | MIT | 2026-12-16 |
 | [yzd6552-commits/dsh-browseruse](https://github.com/yzd6552-commits/dsh-browseruse) | browser-use style browser automation plugin for DeepSeek Harness: drives a dedicated Chrome instance (persistent profile) via playwright-core — fine-grained tools, autonomous tasks, scheduling, dangerous-action confirmation, captcha hand-off | JavaScript | 4 | MIT | 2026-11-09 |
 | [ZBber-lab/cau-portal-open](https://github.com/ZBber-lab/cau-portal-open) | 农大门户（cau-portal）：中国农业大学通知公告 DSH 插件 + 爬虫/AI 加工管道（开源工具，数据由使用者自建） | JavaScript | 4 | MIT | 2026-10-30 |
 | [nekonya77/dsh-bilibili-viral](https://github.com/nekonya77/dsh-bilibili-viral) | 每天扒 B站爆款，拆标题、选题、封面、脚本；每周给 5 条可拍内容和 10 张封面。 | Python | 3 | MIT | 2026-11-26 |

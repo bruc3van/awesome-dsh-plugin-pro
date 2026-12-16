@@ -4,7 +4,7 @@ DSH 插件全量目录的「开发者工具（G–M）」分册 / The "Developer
 
 [← 目录总览 / Catalog index](../CATALOG.md) · [中文首页](../README.md) · [English home](../README_EN.md) · [Star Top 200](../TOP200.md) · [JSON data](../data/repositories.json)
 
-- 本册收录 / Entries in this volume: **1646**
+- 本册收录 / Entries in this volume: **1647**
 - 快照日期 / Snapshot date: **2026-12-16 UTC**
 - 最近人工复核 / Last review merge: **2026-12-16**
 
@@ -972,6 +972,7 @@ DSH 插件全量目录的「开发者工具（G–M）」分册 / The "Developer
 | [hrygo/dsh-ptc-tool-search](https://github.com/hrygo/dsh-ptc-tool-search) | Progressive tool discovery for DeepSeek Harness PTC using the official scoped registry | JavaScript | 0 | MIT | 2026-11-20 |
 | [hstar-7/dsh-tool-manage](https://github.com/hstar-7/dsh-tool-manage) | DeepSeek Harness tool manager: MCP servers, Agent Skills, variables, and visibility policy in one panel. | TypeScript | 0 | MIT | 2026-12-01 |
 | [hsushjk/dsh-uriauth](https://github.com/hsushjk/dsh-uriauth) | DeepSeek Harness（DSH）插件，给 DSH Web UI 一个固定的免 token 入口 | JavaScript | 0 | MIT | 2026-10-31 |
+| [hu-p/hp-dsh-agent](https://github.com/hu-p/hp-dsh-agent) | 丽迅deepseekagent工具 | JavaScript | 0 | — | 2026-12-16 |
 | [HuaimaoCy/dsh-codex-chatgpt](https://github.com/HuaimaoCy/dsh-codex-chatgpt) | Use the Codex desktop app's ChatGPT models inside DeepSeek Harness: a first-class LLM provider plus conversation-access tools, reusing the desktop app's own ChatGPT sign-in. | JavaScript | 0 | — | 2026-09-26 |
 | [huandu/dsh-review-threads](https://github.com/huandu/dsh-review-threads) | Persistent GitHub-style review threads for DeepSeek Harness diffs | TypeScript | 0 | MIT | 2026-10-23 |
 | [huangjua/dsh-evidence](https://github.com/huangjua/dsh-evidence) | 🛡️ Verifiable, tamper-proof audit evidence bundles and hash-chained receipts for DSH agents | JavaScript | 0 | BSD-3-Clause | 2026-10-02 |

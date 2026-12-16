@@ -4,7 +4,7 @@ DSH 插件全量目录的「开发者工具（T–Z）」分册 / The "Developer
 
 [← 目录总览 / Catalog index](../CATALOG.md) · [中文首页](../README.md) · [English home](../README_EN.md) · [Star Top 200](../TOP200.md) · [JSON data](../data/repositories.json)
 
-- 本册收录 / Entries in this volume: **1366**
+- 本册收录 / Entries in this volume: **1367**
 - 快照日期 / Snapshot date: **2026-12-16 UTC**
 - 最近人工复核 / Last review merge: **2026-12-16**
 
@@ -38,6 +38,7 @@ DSH 插件全量目录的「开发者工具（T–Z）」分册 / The "Developer
 | [tingfeng347/dsh-vscode-workbench](https://github.com/tingfeng347/dsh-vscode-workbench) | DeepSeek Harness 的 VS Code 风格工作台：资源管理器、Monaco 编辑、Markdown 与 PDF 预览、全文搜索、Git 暂存与提交、可分屏的官方终端和内置或系统浏览器都在同一界面，右侧可直接和 DSH 对话，主题、布局与语言服务在 DSH 设置中统一管理。 | TypeScript | 35 | MIT | 2026-12-12 |
 | [WLV-ZEDD/dsh-chatgpt-web](https://github.com/WLV-ZEDD/dsh-chatgpt-web) | DSH ChatGPT Free bridges standard ChatGPT Web directly into DeepSeek Harness | TypeScript | 34 | MIT | 2026-12-03 |
 | [zaimokuza-yoshiteru/dsh-acp-adapter](https://github.com/zaimokuza-yoshiteru/dsh-acp-adapter) | Use AI agents from the DSH session UI. | TypeScript | 34 | MIT | 2026-12-15 |
+| [Yunado/dsh-local-qol](https://github.com/Yunado/dsh-local-qol) | DeepSeek Harness QoL plugin for the local Qwen3.8 line (27B/Flash-Next): per-request thinking budgets, a compaction backend that stops burning the output cap on thinking, and a settings tab. 本地 Qwen3.8 线的 DSH QoL 插件：逐请求 thinking 预算、不再把输出帽烧在 thinking 上的压缩后端、设置 tab。 | JavaScript | 32 | MIT | 2026-12-15 |
 | [xiaozhe7772222/dsh-opencode-zen](https://github.com/xiaozhe7772222/dsh-opencode-zen) | 0 元接入 6 个免费大模型：OpenCode Zen 免费档模型零配置接入 DeepSeek Harness，免注册免充值，内置 6 个免费模型，多 Key 轮换与限流退避。 | JavaScript | 31 | MIT | 2026-11-25 |
 | [Yuaneen/dsh-token-gateway](https://github.com/Yuaneen/dsh-token-gateway) | Token budget gateway for DeepSeek Harness: one admission gate for every model call. | JavaScript | 31 | MIT | 2026-12-15 |
 | [yequ172672/dsh-codex-subscription](https://github.com/yequ172672/dsh-codex-subscription) | DSH 插件:直接复用 Codex CLI 本地登录订阅凭证,在 DeepSeek Harness 中使用 ChatGPT 订阅模型,无需 API Key \| DSH plugin: reuse your Codex CLI local subscription login to use ChatGPT subscription models in DeepSeek Harness, no API key required | JavaScript | 30 | — | 2026-11-20 |

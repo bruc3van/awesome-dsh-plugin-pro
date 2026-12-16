@@ -3291,19 +3291,6 @@
       "verified_date": "2026-09-26",
       "verified_via": "README@main"
     },
-    "demacia1314/dsh-airdrop": {
-      "packages": [
-        {
-          "profile": "web",
-          "install": "dsh-airdrop",
-          "source": "npm:dsh-airdrop",
-          "command": "dsh plugin --profile web add dsh-airdrop"
-        }
-      ],
-      "status": "readme-verified",
-      "verified_date": "2026-09-26",
-      "verified_via": "README@main"
-    },
     "detongz/dsh-client-ui-obsidian-memory": {
       "packages": [
         {
@@ -39948,20 +39935,6 @@
       "verified_via": "manifest@9429b56d8ac6",
       "note": "官方 dshRange 下未声明 engines.dsh 视为不受限；身份由仓库/包名/README 对应关系核实，不是实机兼容验收。"
     },
-    "john-20260101/zgs-ppt": {
-      "packages": [
-        {
-          "profile": "web",
-          "source": "github:John-20260101/zgs-ppt",
-          "install": "https://github.com/John-20260101/zgs-ppt",
-          "command": "dsh plugin --profile web add github:John-20260101/zgs-ppt"
-        }
-      ],
-      "status": "readme-verified",
-      "verified_date": "2026-11-19",
-      "verified_via": "README + Git commit",
-      "note": "官方 dshRange 下未声明 engines.dsh 视为不受限；身份由仓库/包名/README 对应关系核实，不是实机兼容验收。"
-    },
     "jestions-dev/dsh-download-server": {
       "packages": [
         {
@@ -44449,20 +44422,6 @@
       "status": "repo-fallback",
       "verified_date": "2026-11-20",
       "verified_via": "manifest@93c3fce64f0a",
-      "note": "README 未提供可用的安装命令；按已核验来源写入跟踪式目标，每日重新核验并把线上输出固定到精确版本或 commit。"
-    },
-    "aiprobuilder/flowx": {
-      "packages": [
-        {
-          "profile": "web",
-          "source": "github:AIpRoBuilder/FlowX#path:/plugins/deepseek-harness-flowx",
-          "install": "https://github.com/AIpRoBuilder/FlowX#path:/plugins/deepseek-harness-flowx",
-          "command": "dsh plugin --profile web add \"github:AIpRoBuilder/FlowX#path:/plugins/deepseek-harness-flowx\""
-        }
-      ],
-      "status": "repo-fallback",
-      "verified_date": "2026-11-20",
-      "verified_via": "manifest@b1d0c1f26e0e",
       "note": "README 未提供可用的安装命令；按已核验来源写入跟踪式目标，每日重新核验并把线上输出固定到精确版本或 commit。"
     },
     "fangqian616/consensus-pipeline": {
@@ -108869,19 +108828,6 @@
       "verified_date": "2026-11-21",
       "verified_via": "README@main"
     },
-    "4444wjt/dsh-plugin-veriscope": {
-      "packages": [
-        {
-          "profile": "veriscope-demo",
-          "install": "https://github.com/4444wjt/dsh-plugin-veriscope",
-          "source": "github:4444wjt/dsh-plugin-veriscope",
-          "command": "dsh plugin --profile veriscope-demo add github:4444wjt/dsh-plugin-veriscope"
-        }
-      ],
-      "status": "readme-verified",
-      "verified_date": "2026-11-21",
-      "verified_via": "README@main"
-    },
     "kimufly/dsh-fullscreen-shortcut": {
       "packages": [
         {
@@ -124669,19 +124615,6 @@
           "install": "https://github.com/Asgoresmilelong/dsh-stickerbook",
           "source": "github:Asgoresmilelong/dsh-stickerbook",
           "command": "dsh plugin --profile desktop add github:Asgoresmilelong/dsh-stickerbook"
-        }
-      ],
-      "status": "readme-verified",
-      "verified_date": "2026-11-21",
-      "verified_via": "README@main"
-    },
-    "ariakage/dsh-claude-effort-slider": {
-      "packages": [
-        {
-          "profile": "web",
-          "install": "https://github.com/Ariakage/dsh-claude-effort-slider",
-          "source": "github:Ariakage/dsh-claude-effort-slider",
-          "command": "dsh plugin --profile web add github:Ariakage/dsh-claude-effort-slider"
         }
       ],
       "status": "readme-verified",
@@ -180427,20 +180360,6 @@
       "verified_via": "review",
       "verified_by": "review"
     },
-    "qing-gu-web/dsh-prompt-expansion": {
-      "packages": [
-        {
-          "profile": "default",
-          "install": "dsh-prompt-expansion",
-          "source": "npm:dsh-prompt-expansion",
-          "command": "dsh plugin add dsh-prompt-expansion"
-        }
-      ],
-      "status": "readme-verified",
-      "verified_date": "2026-11-21",
-      "verified_via": "review",
-      "verified_by": "review"
-    },
     "vicfei/dsh-openbb": {
       "packages": [
         {
@@ -205410,15 +205329,6 @@
       "verified_date": "2026-11-21",
       "verified_via": "review",
       "verified_by": "review"
-    },
-    "yaemikoreal/dsh-plugin-obsidian": {
-      "packages": [],
-      "status": "readme-verified",
-      "verified_date": "2026-11-21",
-      "verified_via": "review",
-      "verified_by": "review",
-      "install_mode": "manual",
-      "manual_instructions": "README 安装目标未能通过自动核验；转人工说明。"
     },
     "scccy/dsh-hindsight-config": {
       "packages": [],
@@ -251527,15 +251437,6 @@
       "install_mode": "manual",
       "manual_instructions": "按 README 完成插件与管理端配置。上游安装说明中的 dsh-external/dsh-cc-connect 已迁移到 whiteguo233/dsh-cc-connect，GitHub 仓库 ID 已核对。"
     },
-    "yaemikoreal/bilibiliplayer": {
-      "packages": [],
-      "status": "readme-verified",
-      "verified_date": "2026-11-28",
-      "verified_via": "review",
-      "verified_by": "review",
-      "install_mode": "manual",
-      "manual_instructions": "git clone 后先把 dsh-plugin/cordis.patch.yml 里 command/args/cwd 三处路径改成本机位置，再执行 dsh plugin --profile desktop add link:<项目路径>/dsh-plugin 并重启 DSH。"
-    },
     "ahn66/dsh-usage-lens": {
       "packages": [],
       "status": "readme-verified",
@@ -262705,15 +262606,6 @@
       "verified_by": "review",
       "install_mode": "manual",
       "manual_instructions": "README 安装：克隆仓库后在 DSH「Plugins → Add plugin」选择仓库内的 plugin/ 子目录（插件本体为 Node 零依赖 bundle）。"
-    },
-    "violet-amethyst/meeting-crew": {
-      "packages": [],
-      "status": "readme-verified",
-      "verified_date": "2026-12-02",
-      "verified_via": "review",
-      "verified_by": "review",
-      "install_mode": "manual",
-      "manual_instructions": "v0.8.0 公开预览版，适用于 DSH Web。实时转写需要配置自己的语音服务凭据。终端安装命令：dsh plugin --profile web add https://github.com/Violet-Amethyst/meeting-crew/releases/download/v0.8.0/dsh-meeting-mode-0.8.0.tgz"
     },
     "wjddidi-1/dsh-plugin-toolkit": {
       "packages": [
@@ -294010,19 +293902,6 @@
       "verified_by": "review",
       "install_mode": "manual",
       "manual_instructions": "npm 名 dsh-context-track 在 registry 404（2026-11-21 核验，README 亦自述发布状态待定）；GitHub 直装（lib/ 入库）。"
-    },
-    "yunado/dsh-qwen-local-qol": {
-      "packages": [
-        {
-          "profile": "web",
-          "install": "https://github.com/Yunado/dsh-qwen-local-qol",
-          "source": "github:Yunado/dsh-qwen-local-qol",
-          "command": "dsh plugin --profile web add github:Yunado/dsh-qwen-local-qol"
-        }
-      ],
-      "status": "readme-verified",
-      "verified_date": "2026-11-17",
-      "verified_via": "README@main"
     },
     "jin-shuo/joycode-proxy": {
       "packages": [
@@ -329988,20 +329867,6 @@
       "verified_via": "manifest@package.json#dsh @main",
       "verified_by": "ci-auto"
     },
-    "ainkom/llm-rate-pacer": {
-      "packages": [
-        {
-          "profile": "web",
-          "source": "github:ainkom/llm-rate-pacer",
-          "command": "dsh plugin --profile web add github:ainkom/llm-rate-pacer",
-          "install": "https://github.com/ainkom/llm-rate-pacer"
-        }
-      ],
-      "status": "repo-fallback",
-      "verified_date": "2026-12-15",
-      "verified_via": "manifest@package.json#dsh @main",
-      "verified_by": "ci-auto"
-    },
     "albertdope/dsh-prompt-refine": {
       "packages": [
         {
@@ -333460,20 +333325,6 @@
       "status": "repo-fallback",
       "verified_date": "2026-12-15",
       "verified_via": "manifest@package.json#dsh @main",
-      "verified_by": "ci-auto"
-    },
-    "demacia1314/dsh-remote-deliver": {
-      "packages": [
-        {
-          "profile": "web",
-          "source": "npm:dsh-remote-deliver",
-          "command": "dsh plugin --profile web add dsh-remote-deliver",
-          "install": "dsh-remote-deliver"
-        }
-      ],
-      "status": "repo-fallback",
-      "verified_date": "2026-12-15",
-      "verified_via": "manifest@package.json (npm repository match) @main",
       "verified_by": "ci-auto"
     },
     "demonese/dsh-remember-reasoning-effort": {
@@ -337464,20 +337315,6 @@
       "status": "repo-fallback",
       "verified_date": "2026-12-16",
       "verified_via": "manifest@package.json (npm repository match) @main",
-      "verified_by": "ci-auto"
-    },
-    "1653880804-gif/dsh-prompt-enhancer": {
-      "packages": [
-        {
-          "profile": "web",
-          "source": "github:1653880804-gif/dsh-prompt-enhancer",
-          "command": "dsh plugin --profile web add github:1653880804-gif/dsh-prompt-enhancer",
-          "install": "https://github.com/1653880804-gif/dsh-prompt-enhancer"
-        }
-      ],
-      "status": "repo-fallback",
-      "verified_date": "2026-12-16",
-      "verified_via": "manifest@package.json#dsh @main",
       "verified_by": "ci-auto"
     },
     "240xu/dsh-camera-button": {
@@ -342682,26 +342519,6 @@
       "install_mode": "manual",
       "manual_instructions": "在 DSH → Plugins → Add plugin 选择本仓库 plugin/ 目录，或用 plugin_manager install_bundle；首次打开后端设置页完成向导，插件调用 plugin/bin 或 kernel/build 下的 vmbridge.exe。"
     },
-    "hu-p/lesoon-dsh-agent": {
-      "packages": [
-        {
-          "profile": "desktop",
-          "source": "github:hu-p/hp-dsh-agent#path:/packages/dsh-watchdog",
-          "command": "dsh plugin --profile desktop add github:hu-p/hp-dsh-agent#path:/packages/dsh-watchdog",
-          "install": "https://github.com/hu-p/hp-dsh-agent#path:/packages/dsh-watchdog"
-        },
-        {
-          "profile": "desktop",
-          "source": "github:hu-p/hp-dsh-agent#path:/packages/dsh-knowledge-base",
-          "command": "dsh plugin --profile desktop add github:hu-p/hp-dsh-agent#path:/packages/dsh-knowledge-base",
-          "install": "https://github.com/hu-p/hp-dsh-agent#path:/packages/dsh-knowledge-base"
-        }
-      ],
-      "status": "readme-verified",
-      "verified_date": "2026-12-16",
-      "verified_via": "README@HEAD + GitHub paths",
-      "verified_by": "review"
-    },
     "kiive357q/dsh-power-suite": {
       "packages": [],
       "status": "readme-verified",
@@ -347243,6 +347060,112 @@
       "verified_by": "review",
       "install_mode": "manual",
       "manual_instructions": "从 Releases 下载同版本的 dsh-plugin-questbranch-0.1.0-dev.3.tgz 与 .sha256，先核对 SHA-256；退出 DSH 后用自带 CLI 执行 dsh plugin --profile desktop add <下载后的 tgz 路径>，再重启 DSH。试用建议使用 README 示例中的隔离 profile。"
+    },
+    "zy219233/dsh-prompt-expansion": {
+      "packages": [
+        {
+          "profile": "default",
+          "install": "dsh-prompt-expansion",
+          "source": "npm:dsh-prompt-expansion",
+          "command": "dsh plugin add dsh-prompt-expansion"
+        }
+      ],
+      "status": "readme-verified",
+      "verified_date": "2026-11-21",
+      "verified_via": "review",
+      "verified_by": "review"
+    },
+    "wjt-dev/dsh-plugin-veriscope": {
+      "packages": [
+        {
+          "profile": "veriscope-demo",
+          "install": "https://github.com/wjt-dev/dsh-plugin-veriscope",
+          "source": "github:wjt-dev/dsh-plugin-veriscope",
+          "command": "dsh plugin --profile veriscope-demo add github:wjt-dev/dsh-plugin-veriscope"
+        }
+      ],
+      "status": "readme-verified",
+      "verified_date": "2026-11-21",
+      "verified_via": "README@main"
+    },
+    "hu-p/hp-dsh-agent": {
+      "packages": [
+        {
+          "profile": "desktop",
+          "source": "github:hu-p/hp-dsh-agent#path:/packages/dsh-watchdog",
+          "command": "dsh plugin --profile desktop add github:hu-p/hp-dsh-agent#path:/packages/dsh-watchdog",
+          "install": "https://github.com/hu-p/hp-dsh-agent#path:/packages/dsh-watchdog"
+        },
+        {
+          "profile": "desktop",
+          "source": "github:hu-p/hp-dsh-agent#path:/packages/dsh-knowledge-base",
+          "command": "dsh plugin --profile desktop add github:hu-p/hp-dsh-agent#path:/packages/dsh-knowledge-base",
+          "install": "https://github.com/hu-p/hp-dsh-agent#path:/packages/dsh-knowledge-base"
+        }
+      ],
+      "status": "readme-verified",
+      "verified_date": "2026-12-16",
+      "verified_via": "README@HEAD + GitHub paths",
+      "verified_by": "review"
+    },
+    "aiprobuilder/utter": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:AIpRoBuilder/Utter#path:/plugins/deepseek-harness-flowx",
+          "install": "https://github.com/AIpRoBuilder/Utter#path:/plugins/deepseek-harness-flowx",
+          "command": "dsh plugin --profile web add \"github:AIpRoBuilder/Utter#path:/plugins/deepseek-harness-flowx\""
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-11-20",
+      "verified_via": "manifest@b1d0c1f26e0e",
+      "note": "README 未提供可用的安装命令；按已核验来源写入跟踪式目标，每日重新核验并把线上输出固定到精确版本或 commit。"
+    },
+    "yaemikoreal/dsh-bili-tidewatch": {
+      "packages": [],
+      "status": "readme-verified",
+      "verified_date": "2026-11-28",
+      "verified_via": "review",
+      "verified_by": "review",
+      "install_mode": "manual",
+      "manual_instructions": "git clone 后先把 dsh-plugin/cordis.patch.yml 里 command/args/cwd 三处路径改成本机位置，再执行 dsh plugin --profile desktop add link:<项目路径>/dsh-plugin 并重启 DSH。"
+    },
+    "amethyst-cosmos/meeting-crew": {
+      "packages": [],
+      "status": "readme-verified",
+      "verified_date": "2026-12-02",
+      "verified_via": "review",
+      "verified_by": "review",
+      "install_mode": "manual",
+      "manual_instructions": "v0.8.0 公开预览版，适用于 DSH Web。实时转写需要配置自己的语音服务凭据。终端安装命令：dsh plugin --profile web add https://github.com/Violet-Amethyst/meeting-crew/releases/download/v0.8.0/dsh-meeting-mode-0.8.0.tgz"
+    },
+    "yunado/dsh-local-qol": {
+      "packages": [
+        {
+          "profile": "web",
+          "install": "https://github.com/Yunado/dsh-local-qol",
+          "source": "github:Yunado/dsh-local-qol",
+          "command": "dsh plugin --profile web add github:Yunado/dsh-local-qol"
+        }
+      ],
+      "status": "readme-verified",
+      "verified_date": "2026-11-17",
+      "verified_via": "README@main"
+    },
+    "guo-congcong/dsh-prompt-enhancer": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:Guo-CongCong/dsh-prompt-enhancer",
+          "command": "dsh plugin --profile web add github:Guo-CongCong/dsh-prompt-enhancer",
+          "install": "https://github.com/Guo-CongCong/dsh-prompt-enhancer"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-16",
+      "verified_via": "manifest@package.json#dsh @main",
+      "verified_by": "ci-auto"
     }
   }
 }

@@ -4,7 +4,7 @@ DSH 插件全量目录的「多 Agent 编排与协作」分册 / The "Multi-Agen
 
 [← 目录总览 / Catalog index](../CATALOG.md) · [中文首页](../README.md) · [English home](../README_EN.md) · [Star Top 200](../TOP200.md) · [JSON data](../data/repositories.json)
 
-- 本册收录 / Entries in this volume: **1142**
+- 本册收录 / Entries in this volume: **1143**
 - 快照日期 / Snapshot date: **2026-12-16 UTC**
 - 最近人工复核 / Last review merge: **2026-12-16**
 
@@ -849,6 +849,7 @@ DSH 插件全量目录的「多 Agent 编排与协作」分册 / The "Multi-Agen
 | [KasenRi/dsh-orbit-browser-plugins](https://github.com/KasenRi/dsh-orbit-browser-plugins) | Orbit deterministic engineering orchestration and controlled browser automation plugins for DeepSeek Harness. | TypeScript | 0 | MIT | 2026-09-24 |
 | [KazeLiu/codex-dsh-dispatch](https://github.com/KazeLiu/codex-dsh-dispatch) | A local MCP bridge for delegating tasks to native DeepSeek Harness sessions. | TypeScript | 0 | — | 2026-11-19 |
 | [keeptrue/dsh-work-team](https://github.com/keeptrue/dsh-work-team) | Boss-view work team for DSH: role-based teammates, per-role models, and a live office in the sidebar. | JavaScript | 0 | MIT | 2026-10-27 |
+| [keiran-yao/lead-model-orchestrator](https://github.com/keiran-yao/lead-model-orchestrator) | LMO: DeepSeek Harness plugin for lead-worker model collaboration, source evidence, isolated code patches and live model activity. Includes Python CLI / MCP support. | TypeScript | 0 | MIT | 2026-12-10 |
 | [kelai141/local-git-4-llm](https://github.com/kelai141/local-git-4-llm) | 模拟git的多llm同工作区协作dsh插件 | TypeScript | 0 | MIT | 2026-09-12 |
 | [kenjoe41/dsh-sidecar](https://github.com/kenjoe41/dsh-sidecar) | Background sidecar subagents for the DeepSeek Harness: unique names, separate cwd/git-worktree spaces, review-on-demand results. | JavaScript | 0 | MIT | 2026-10-17 |
 | [KhalidAlnujaidi/mr-meeseeks](https://github.com/KhalidAlnujaidi/mr-meeseeks) | Mr. Meeseeks: heterogeneous free-model teams for DeepSeek Harness (dsh-agent-teams replica with Meeseeks art) + Budget-AGI brain-and-swarm preset + swarm scripts | C++ | 0 | MIT | 2026-09-29 |

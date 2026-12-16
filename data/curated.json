@@ -10,7 +10,8 @@
     "Jing494/agentic-env-presets": 1456746720,
     "cuteG41cute/dsh-time-stamp": 1336840769,
     "erlingmijiang/dsh-translation-plugin": 1488522617,
-    "GeoSyntax/dsh-plugin-time-machine": 1375879363
+    "GeoSyntax/dsh-plugin-time-machine": 1375879363,
+    "dsh-plugin-natural/dsh-auto-review-default": 1495120670
   },
   "category_overrides": {
     "173787247/dsh-wsl-git": "developer-tools",
@@ -3556,7 +3557,6 @@
     "qifenglun1/dsh-plugin-rss": "web-browser",
     "qihongmu/dsh-plugins": "ecosystem-resources",
     "qilin-zhu/dsh-model-relay": "developer-tools",
-    "qing-gu-web/dsh-prompt-expansion": "agents-workflows",
     "qing3a/dsh-event-auditor": "developer-tools",
     "qing3a/dsh-plugin-verify": "ecosystem-resources",
     "qing3a/dsh-tray": "ui-experience",
@@ -3926,7 +3926,6 @@
     "SJCLZ/MixlabLz-dsh-skills": "ecosystem-resources",
     "sjdhdbbf/dsh-doubao-gateway": "developer-tools",
     "SJTUMalPan/dsh-subpages": "ecosystem-resources",
-    "Skeltx/dsh-moduleapi": "developer-tools",
     "Sky-lll27/DSH-chat-keeper": "agents-workflows",
     "skyf0xx/hedgehog-core-deepseek-harness": "ecosystem-resources",
     "skyjjgw/dsh-plugin-android-preview": "developer-tools",
@@ -5036,7 +5035,6 @@
     "y2187218823/dsh-code-ctx": "developer-tools",
     "y2zyyr/smart-session-title": "agents-workflows",
     "Yaaaaaaa233/dsh-plan-and-execute": "agents-workflows",
-    "Yaemikoreal/dsh-plugin-obsidian": "knowledge-research",
     "yailPeralta/ast-mcp-server": "developer-tools",
     "Yaing-Yan/dsh-better-retry": "developer-tools",
     "yakoylp/dsh-md-convert": "utilities",
@@ -7357,7 +7355,6 @@
     "Lh1314-China/dsh-whale-sight": "media-vision",
     "VukanCekic/dsh-swarm": "multi-agents",
     "xiaoxi-kobo/dsh-proxy-identity": "developer-tools",
-    "RDYRD/dsh-imagegen": "media-vision",
     "bgmmd/dsh-todo-list": "agents-workflows",
     "fangqiuci/feiyu-brain": "knowledge-research",
     "aporb/dsh-discord": "integrations-sharing",
@@ -11488,7 +11485,6 @@
     "JochenYang/dsh-remote": "integrations-sharing",
     "Joe-0202/dsh-archive-manager": "agents-workflows",
     "joeseesun/qiaomu-cover-design-dsh": "media-vision",
-    "John-20260101/zgs-ppt": "media-vision",
     "john-walks-slow/dsh-clear-mind": "agents-workflows",
     "john-walks-slow/dsh-im-humanize": "integrations-sharing",
     "john-walks-slow/dsh-simulated-life": "agents-workflows",
@@ -12873,7 +12869,6 @@
     "Rcyc-1025/dsh-build-driver": "developer-tools",
     "Rcyc-1025/dsh-crash-triage": "developer-tools",
     "RDYRD/dsh-drag-out": "integrations-sharing",
-    "ReachGa0/dsh-desktop": "ui-experience",
     "readfish/dsh-client-theme-cyber": "ui-experience",
     "ready-player-zero/dsh-lan-relay": "multi-agents",
     "Ready22Race/dsh-team-task": "multi-agents",
@@ -14603,7 +14598,6 @@
     "lijiaqi-AI-Product-Manager/dsh-agent-compare": "multi-agents",
     "kingOfSoySauce/dsh-liang-skin": "ui-experience",
     "regrevia/Envoy": "knowledge-research",
-    "AIpRoBuilder/FlowX": "agents-workflows",
     "franksong2702/dsh-codex-connect": "developer-tools",
     "Ychris12138/dsh-usage-stats": "ui-experience",
     "GDWhisper/dsh-ntr": "developer-tools",
@@ -15383,7 +15377,6 @@
     "FuriousKinght/dsh-fk-rollback": "developer-tools",
     "SakuraYH1080/dsh-quick-restart": "ui-experience",
     "dasazira-QAQ/dsh-kugou-music": "media-vision",
-    "Yaemikoreal/BilibiliPlayer": "web-browser",
     "Echo-Cry/dsh-intel-pulse": "web-browser",
     "XXGxiaoyu/dsh-session-sync": "integrations-sharing",
     "fan20yong/dsh-session-manager-next": "utilities",
@@ -15757,13 +15750,11 @@
     "1234ab484/dsh-question": "agents-workflows",
     "43aquarius/luna-rest-guard": "agents-workflows",
     "43aquarius/luna-threshold-sense": "agents-workflows",
-    "4444wjt/dsh-plugin-veriscope": "agents-workflows",
     "7gzgn/dsh-emotion": "agents-workflows",
     "88208555/entrorove-dsh-plugin": "developer-tools",
     "AdamsShen/dsh-autopilot-harness": "agents-workflows",
     "Anzerwhite/dsh-local-codex": "agents-workflows",
     "ApakohZzz/dsh-custom-json-mcp": "developer-tools",
-    "Ariakage/dsh-claude-effort-slider": "ui-experience",
     "FrankieeW/dsh-remote-agents": "agents-workflows",
     "Ghdhdhhake/dsh-reveal-in-explorer": "utilities",
     "GodCC6/dsh-updater": "developer-tools",
@@ -16230,7 +16221,6 @@
     "tang-bugu/dsh-kiro-cli": "developer-tools",
     "tf961656585/dsh-plugin-skill-manager": "agents-workflows",
     "thaning0/dsh-llm-codex-auth-native-compact-image": "developer-tools",
-    "ther000/dsh-skill-easy": "ui-experience",
     "tianluyao328/dsh-float-reader": "utilities",
     "tlsneo/dsh-gpt-fastmode": "developer-tools",
     "tokenaissance/dsh-router": "developer-tools",
@@ -17429,7 +17419,6 @@
     "chubbyclaw-com/dsh-acp-full": "developer-tools",
     "cnidrs/recursus": "agents-workflows",
     "cognicores/claraconverts-agents": "integrations-sharing",
-    "demacia1314/dsh-remote-deliver": "integrations-sharing",
     "edwardyh/dsh-seance": "agents-workflows",
     "elfgzp/dsh-agent-team-playbook": "ecosystem-resources",
     "fan56/dsh-vault": "developer-tools",
@@ -18441,7 +18430,6 @@
     "lwklbb/DSH-SessionGraph": "knowledge-research",
     "Max-Null/dsh-skill-mcp-center": "agents-workflows",
     "chenzhiyong1994/dsh-cost-guard": "developer-tools",
-    "demacia1314/dsh-airdrop": "ui-experience",
     "XiaoMoDern/dsh-trajectory-teacher": "knowledge-research",
     "zydg/dsh-cost": "developer-tools",
     "kongshan-zhuyu/dsh-balance-quota": "developer-tools",
@@ -19944,7 +19932,6 @@
     "ViCrack/dsh-toolview-kit": "ui-experience",
     "Vikrant-Aleph/dsh-antigravity-gateway": "developer-tools",
     "Vildaevc/dsh-peak-hours-check": "ui-experience",
-    "Violet-Amethyst/meeting-crew": "utilities",
     "wangneo276-lgtm/rewords-ai-mcp": "media-vision",
     "weiplwei/dsh-amd-quota": "ui-experience",
     "weiplwei/task-complete-notifier": "ui-experience",
@@ -20594,7 +20581,6 @@
     "xuanyuanchumo/dsh-plugin-git-dev-kb": "developer-tools",
     "YangYu10410/dsh-session-sidebar": "ui-experience",
     "YoakeLight/dsh-open-in-app-off": "ui-experience",
-    "YoakeLight/dsh-preset-chat": "agents-workflows",
     "YoakeLight/dsh-session-recycle": "agents-workflows",
     "YoakeLight/dsh-thinking-zh": "agents-workflows",
     "YoakeLight/dsh-workspace-reveal": "ui-experience",
@@ -20781,7 +20767,6 @@
     "miluli-web/dsh-openkodo": "developer-tools",
     "monta-6969/dsh-native-pack": "agents-workflows",
     "mooremok/dsh-whalesong": "ui-experience",
-    "mostcat1992-code/dsh-phone-link": "integrations-sharing",
     "mycx123/dsh-cleanup-review": "agents-workflows",
     "n8ndvjm86s-del/dsh-approval-enter": "ui-experience",
     "natgurlain/dsh-token-usage": "developer-tools",
@@ -21087,7 +21072,6 @@
     "nightshadecf/dsh-essentials": "ui-experience",
     "ningqi24/dsh-free-buddy-fix": "developer-tools",
     "sysusicily/dsh-context-track": "developer-tools",
-    "Yunado/dsh-qwen-local-qol": "developer-tools",
     "40n14/dsh-agent-handoff": "multi-agents",
     "42ans/Ipsenav-browser": "web-browser",
     "42ans/frontend-skill-atlas": "knowledge-research",
@@ -22385,7 +22369,6 @@
     "xuanyuanchumo/dsh-env-general": "developer-tools",
     "yangkaimiaoyy/dsh-todo-transfer": "integrations-sharing",
     "yanxuanm/dsh-mini-music-bar": "media-vision",
-    "yaoqinran/lead-model-orchestrator": "multi-agents",
     "YBKIKL/dsh-clarify": "agents-workflows",
     "Youth314/RA2YR-Agent": "utilities",
     "yt-x/dsh-webview-quote": "web-browser",
@@ -22791,7 +22774,6 @@
     "ACTlost/dsh-plugins": "ui-experience",
     "Adam1315138/dsh-file-versioner": "utilities",
     "Aiden-J112/DSH-Bamboo": "integrations-sharing",
-    "Ainkom/llm-rate-pacer": "developer-tools",
     "AkeFun/dsh-handoff-note": "agents-workflows",
     "AlbertDope/dsh-prompt-refine": "agents-workflows",
     "Allone8/dsh-ding": "ui-experience",
@@ -23029,7 +23011,6 @@
     "1271675621tjt/Cococscreator-To-Playable-DeepSeekHarness": "ui-experience",
     "12lai12/dsh-plugin-doc-work": "utilities",
     "13681008864/multi-folder-workspace": "agents-workflows",
-    "1653880804-gif/dsh-prompt-enhancer": "agents-workflows",
     "1807763192ni/dsh-aws-quick": "ui-experience",
     "240xu/dsh-camera-button": "ui-experience",
     "2415254816-creator/deepseek-harness-Ubuntu-linux": "ecosystem-resources",
@@ -23286,7 +23267,6 @@
     "hiljane863-eng/dsh-github-strict": "agents-workflows",
     "hluica/dsh-session-panel-toc": "ui-experience",
     "hong111109/dsh-biru-polish": "media-vision",
-    "hu-p/lesoon-dsh-agent": "developer-tools",
     "huangyu8675-oss/sidebar-tidy": "ui-experience",
     "humiture/dsh-celebrate-buddy": "ui-experience",
     "iasiv5/dsh-pkill-guard": "developer-tools",
@@ -23479,7 +23459,17 @@
     "zws20070309/dsh-jianbao": "utilities",
     "zws20070309/dsh-mathlab": "knowledge-research",
     "zws20070309/dsh-nature": "knowledge-research",
-    "zws20070309/dsh-token-heatmap": "ui-experience"
+    "zws20070309/dsh-token-heatmap": "ui-experience",
+    "Zy219233/dsh-prompt-expansion": "agents-workflows",
+    "keiran-yao/lead-model-orchestrator": "multi-agents",
+    "wjt-dev/dsh-plugin-veriscope": "agents-workflows",
+    "hu-p/hp-dsh-agent": "developer-tools",
+    "YoakeLight/dsh-preset-pure": "agents-workflows",
+    "AIpRoBuilder/Utter": "agents-workflows",
+    "Yaemikoreal/dsh-bili-tidewatch": "web-browser",
+    "amethyst-cosmos/meeting-crew": "utilities",
+    "Yunado/dsh-local-qol": "developer-tools",
+    "Guo-CongCong/dsh-prompt-enhancer": "agents-workflows"
   },
   "description_overrides": {
     "43456-awa/dsh-notepad": "钉在 DeepSeek Harness Web GUI 的常驻记事本插件，可拖动、可固定。",
@@ -23681,7 +23671,6 @@
     "AIBanlv/AIBanlv-Bot": "Kept out of the star board: a desktop companion form — an independent digital-human desktop-pet app (Electron/Android installers from aibanlv.ai) whose plugin half (demos/web-desktop-pet/harness-client-plugin) only connects it to a logged-in Harness client. Stays in the catalog.",
     "Aicksion/dsh-clean-desktop-shell-pro": "Kept out of the star board: a desktop shell (enhanced fork of dsh-clean-desktop-shell) wrapping the web profile in a native window. Stays in the catalog.",
     "Aily-DSH/dsh-plugin-index": "Kept out of the star board: a plugin market / store / directory / installer — the market cannot include another market (an index-format-1 catalog source consumed by the built-in market's custom index setting). Stays in the catalog.",
-    "AIpRoBuilder/FlowX": "Kept out of the star board: Genuinely installable (plugins/deepseek-harness-flowx/cordis.patch.yml plus a FlowX skill), but stars accrued as a general-purpose agent-workflow MCP/Python-SDK product for any agent host; the DSH plugin is an optional read-only viewer sub-path added 2026-11-09. Stays in the catalog.",
     "alanzhao0128/dsh-desktop": "Kept out of the star board: a desktop shell/launcher/client, not an installable DSH plugin. Stays in the catalog.",
     "AlaxonYegar/dsh-desktop-pet": "Kept out of the star board: a standalone desktop pet app — the plugin half only spawns the Electron app and unrefs; it keeps running without DSH. Stays in the catalog.",
     "alchaincyf/huashu-design": "Kept out of the star board: stars accrued as a viral cross-runtime design skill for Claude Code / Codex / Cursor & any agent (nuwa-skill sibling; built 2026-04, tagged dsh-plugin only on 2026-11-04) — the audience is the skill itself, not the DSH plugin ecosystem. Stays in the catalog.",
@@ -24197,7 +24186,6 @@
     "RAFOLIE/dsh-desktop-windowos": "Kept out of the star board: a desktop shell/launcher/client, not an installable DSH plugin. Stays in the catalog.",
     "railgun0325/dsh-phone": "Kept out of the star board: a desktop shell/launcher/client, not an installable DSH plugin. Stays in the catalog.",
     "RayJinStudio/Deepseek_Harness_QTDesktop": "Kept out of the star board: a desktop shell/launcher/client, not an installable DSH plugin. Stays in the catalog.",
-    "ReachGa0/dsh-desktop": "Kept out of the star board: a desktop shell/launcher/client, not an installable DSH plugin. Stays in the catalog.",
     "reactive-resume/reactive-resume": "Kept out of the star board: stars accrued as the general ReactiveResume resume builder (repo since 2020); the packages/dsh-plugin bundle is a recent add-on. Stays in the catalog.",
     "realguan/dsh-dock": "Kept out of the star board: a desktop control center with a built-in plugin center — the market cannot include another market. Stays in the catalog.",
     "REALOIYO/dsh-plugin-market": "Kept out of the star board: a plugin market / store / directory — the market cannot include another market. Stays in the catalog.",
@@ -24667,7 +24655,8 @@
     "Wuxie233/dsh-plugin-busy-enter-steer": "Kept out of the star board: retired adapter-deployed plugin. Stays in the catalog.",
     "Wuxie233/dsh-plugin-enter-newline": "Kept out of the star board: retired adapter-deployed plugin. Stays in the catalog.",
     "Wuxie233/dsh-plugin-skill-router": "Kept out of the star board: retired adapter-deployed plugin. Stays in the catalog.",
-    "zjunlp/SkillNet-dsh": "Kept out of the star board: a skill discovery and installation marketplace inside DSH. Stays in the catalog."
+    "zjunlp/SkillNet-dsh": "Kept out of the star board: a skill discovery and installation marketplace inside DSH. Stays in the catalog.",
+    "AIpRoBuilder/Utter": "Kept out of the star board: Genuinely installable (plugins/deepseek-harness-flowx/cordis.patch.yml plus a FlowX skill), but stars accrued as a general-purpose agent-workflow MCP/Python-SDK product for any agent host; the DSH plugin is an optional read-only viewer sub-path added 2026-11-09. Stays in the catalog."
   },
   "excluded_repos": {
     "01men/CDPP": "Not a DSH plugin — a cross-border document-processing platform repo (no README, no DSH install path).",
@@ -26838,7 +26827,6 @@
     "railgun0325/dsh-phone": "Not an installable DSH plugin — a desktop shell/launcher; stays in the catalog and leaderboard, excluded from the downstream market.",
     "Ranz-Feng/dsh-web-import": "Not an installable DSH plugin — a standalone npm CLI that imports DeepSeek Web chat history into Harness; stays in the catalog and leaderboard, excluded from the downstream market.",
     "RayJinStudio/Deepseek_Harness_QTDesktop": "Not an installable DSH plugin — a desktop client; stays in the catalog and leaderboard, excluded from the downstream market.",
-    "ReachGa0/dsh-desktop": "Not an installable DSH plugin — a desktop shell/launcher; stays in the catalog and leaderboard, excluded from the downstream market.",
     "realguan/dsh-dock": "A desktop control center with a built-in plugin market — the market cannot include another market; stays in the catalog, excluded from the downstream market.",
     "REALOIYO/dsh-plugin-market": "A DSH plugin market / directory / store — the market cannot include another market; stays in the catalog, excluded from the downstream market.",
     "reimu-create/deepseek-harness-portable": "Not an installable DSH plugin — a desktop shell/launcher; stays in the catalog and leaderboard, excluded from the downstream market.",
@@ -39900,15 +39888,6 @@
         "会话头"
       ]
     },
-    "violet-amethyst/meeting-crew": {
-      "s": "AI 会议助手：实时转写、回复建议与会议摘要一键生成导出",
-      "k": [
-        "会议",
-        "转写",
-        "摘要",
-        "助手"
-      ]
-    },
     "wangneo276-lgtm/rewords-ai-mcp": {
       "s": "ReWords 官方 MCP：图内文字编辑、翻译、移除与提取，多宿主插件",
       "k": [
@@ -46178,14 +46157,6 @@
         "界面"
       ]
     },
-    "yoakelight/dsh-preset-chat": {
-      "s": "对话模式预设：只保留联网与识图能力，收窄工具面防误操作",
-      "k": [
-        "对话预设",
-        "chat",
-        "工具收窄"
-      ]
-    },
     "yoakelight/dsh-session-recycle": {
       "s": "会话删除进 Windows 回收站：连子代理与投影缓存，可回滚",
       "k": [
@@ -48098,18 +48069,6 @@
         "sound",
         "铃声",
         "通知"
-      ]
-    },
-    "mostcat1992-code/dsh-phone-link": {
-      "s": "手机 App 远程控制电脑 DSH：6 位连接码或扫码配对、电脑确认后查看会话列表、续发消息并处理工具审批",
-      "k": [
-        "远程助手",
-        "手机",
-        "远程控制",
-        "remote",
-        "phone",
-        "配对",
-        "移动端"
       ]
     },
     "mycx123/dsh-cleanup-review": {
@@ -64258,16 +64217,6 @@
         "黑胶"
       ]
     },
-    "yaoqinran/lead-model-orchestrator": {
-      "s": "由主模型规划终审、次模型执行子任务，并展示隔离补丁与活动",
-      "k": [
-        "LMO",
-        "主次模型",
-        "编排",
-        "Qwen",
-        "DeepSeek"
-      ]
-    },
     "ybkikl/dsh-clarify": {
       "s": "先列出任务缺项再拆包派给子智能体，右侧栏核对清单与 UI 画布",
       "k": [
@@ -68415,17 +68364,6 @@
         "状态"
       ]
     },
-    "ainkom/llm-rate-pacer": {
-      "s": "在 llm/stream 瀑布层排队限流模型请求，作曲栏显示滑动窗口配额",
-      "k": [
-        "限流",
-        "rate limit",
-        "llm/stream",
-        "429",
-        "throttle",
-        "配额"
-      ]
-    },
     "akefun/dsh-handoff-note": {
       "s": "结构化便签常驻系统提示，上下文满时用便签装配换窗替代模型摘要",
       "k": [
@@ -70888,18 +70826,6 @@
         "multi",
         "folder",
         "workspace",
-        "工作流",
-        "插件",
-        "DeepSeek Harness"
-      ]
-    },
-    "1653880804-gif/dsh-prompt-enhancer": {
-      "s": "DSH 提示词增强插件：提交前把一句话扩成可执行任务书（本地规则 + BYOK 云端增强）",
-      "k": [
-        "prompt-enhancer",
-        "prompt",
-        "enhancer",
-        "提示词",
         "工作流",
         "插件",
         "DeepSeek Harness"
@@ -73931,18 +73857,6 @@
         "DeepSeek Harness"
       ]
     },
-    "hu-p/lesoon-dsh-agent": {
-      "s": "丽迅deepseekagent工具，在 DSH 中提供对应功能并增强日常使用体验",
-      "k": [
-        "lesoon-agent",
-        "lesoon",
-        "agent",
-        "Agent",
-        "开发",
-        "插件",
-        "DeepSeek Harness"
-      ]
-    },
     "huangyu8675-oss/sidebar-tidy": {
       "s": "DSH web-sidebar bundle: keep the session list above the pl",
       "k": [
@@ -76293,6 +76207,57 @@
         "heatmap",
         "用量",
         "界面",
+        "插件",
+        "DeepSeek Harness"
+      ]
+    },
+    "keiran-yao/lead-model-orchestrator": {
+      "s": "由主模型规划终审、次模型执行子任务，并展示隔离补丁与活动",
+      "k": [
+        "LMO",
+        "主次模型",
+        "编排",
+        "Qwen",
+        "DeepSeek"
+      ]
+    },
+    "hu-p/hp-dsh-agent": {
+      "s": "丽迅deepseekagent工具，在 DSH 中提供对应功能并增强日常使用体验",
+      "k": [
+        "lesoon-agent",
+        "lesoon",
+        "agent",
+        "Agent",
+        "开发",
+        "插件",
+        "DeepSeek Harness"
+      ]
+    },
+    "yoakelight/dsh-preset-pure": {
+      "s": "对话模式预设：只保留联网与识图能力，收窄工具面防误操作",
+      "k": [
+        "对话预设",
+        "chat",
+        "工具收窄"
+      ]
+    },
+    "amethyst-cosmos/meeting-crew": {
+      "s": "AI 会议助手：实时转写、回复建议与会议摘要一键生成导出",
+      "k": [
+        "会议",
+        "转写",
+        "摘要",
+        "助手"
+      ]
+    },
+    "guo-congcong/dsh-prompt-enhancer": {
+      "s": "DSH 提示词增强插件：提交前把一句话扩成可执行任务书（本地规则 + BYOK 云端增强）",
+      "k": [
+        "prompt-enhancer",
+        "prompt",
+        "enhancer",
+        "提示词",
+        "工作流",
         "插件",
         "DeepSeek Harness"
       ]

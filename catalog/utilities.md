@@ -4,7 +4,7 @@ DSH 插件全量目录的「实用工具与其他」分册 / The "Utilities & Ot
 
 [← 目录总览 / Catalog index](../CATALOG.md) · [中文首页](../README.md) · [English home](../README_EN.md) · [Star Top 200](../TOP200.md) · [JSON data](../data/repositories.json)
 
-- 本册收录 / Entries in this volume: **3948**
+- 本册收录 / Entries in this volume: **3949**
 - 快照日期 / Snapshot date: **2026-12-16 UTC**
 - 最近人工复核 / Last review merge: **2026-12-16**
 
@@ -1535,6 +1535,7 @@ DSH 插件全量目录的「实用工具与其他」分册 / The "Utilities & Ot
 | [altmanWang/dsh_plugin_btc_dashboard](https://github.com/altmanWang/dsh_plugin_btc_dashboard) | OKX BTC DASHBOARD | JavaScript | 0 | MIT | 2026-11-01 |
 | [AMap-Web/gaode-dsh-experts](https://github.com/AMap-Web/gaode-dsh-experts) | 高德地图官方综合服务 · DeepSeek Harness 专家套件 | Python | 0 | NOASSERTION | 2026-12-07 |
 | [amberpulse/dsh-storymine](https://github.com/amberpulse/dsh-storymine) | 写东西卡住了就问一句"别人怎么写这一段"，条目推到右侧面板，正文里不刷屏。 | JavaScript | 0 | MIT | 2026-10-21 |
+| [amethyst-cosmos/meeting-crew](https://github.com/amethyst-cosmos/meeting-crew) | Meeting Crew is an AI meeting assistant for DeepSeek Harness with live transcription, reply suggestions, and summaries. | JavaScript | 0 | MIT | 2026-12-15 |
 | [AMeYunCloud/renpy-toolkit](https://github.com/AMeYunCloud/renpy-toolkit) | Ren'Py translation and localization toolkit: generate, port, validate and back up translation files. | Python | 0 | NOASSERTION | 2026-11-11 |
 | [ami3go/dsh-sidebar-sysmon](https://github.com/ami3go/dsh-sidebar-sysmon) | Live CPU and memory meter for the DeepSeek Harness Web sidebar | JavaScript | 0 | — | 2026-11-06 |
 | [amphilagus/dsh-gamer](https://github.com/amphilagus/dsh-gamer) | DSH bundle + 游戏玩家 preset: play on a dsh-gaming-platform instance. | TypeScript | 0 | MIT | 2026-10-30 |

@@ -4,7 +4,7 @@ DSH 插件全量目录的「Agent、自动化与工作流（G–M）」分册 / 
 
 [← 目录总览 / Catalog index](../CATALOG.md) · [中文首页](../README.md) · [English home](../README_EN.md) · [Star Top 200](../TOP200.md) · [JSON data](../data/repositories.json)
 
-- 本册收录 / Entries in this volume: **1798**
+- 本册收录 / Entries in this volume: **1799**
 - 快照日期 / Snapshot date: **2026-12-16 UTC**
 - 最近人工复核 / Last review merge: **2026-12-16**
 
@@ -547,6 +547,7 @@ DSH 插件全量目录的「Agent、自动化与工作流（G–M）」分册 / 
 | [guix4ever/dsh-nook](https://github.com/guix4ever/dsh-nook) | 拟人化插件：住在 DeepSeek Harness 里的 AI 伙伴（默认叫大D老师）。记得你、在相处中慢慢长出性格、自己去看东西、会主动来找你。 | JavaScript | 1 | MIT | 2026-11-06 |
 | [gulagala001/dsh-btw](https://github.com/gulagala001/dsh-btw) | 在 DSH 里随时问个侧问，不打断正在跑的任务，还能复用当前的提示词缓存。 Ask side questions in DeepSeek Harness without interrupting the current task, reusing the prompt cache. | JavaScript | 1 | MIT | 2026-11-12 |
 | [gulagala001/dsh-persona-plugin](https://github.com/gulagala001/dsh-persona-plugin) | 给 DSH 里的 AI 设人格，全局或按会话选，可以新建、导入和分享。 AI personalities for DeepSeek Harness. Choose one globally or per conversation, and create, import or share your own. | JavaScript | 1 | MIT | 2026-11-12 |
+| [Guo-CongCong/dsh-prompt-enhancer](https://github.com/Guo-CongCong/dsh-prompt-enhancer) | DeepSeek Harness 提示词增强插件：把一句话扩成可执行任务书，支持本地规则与 BYOK 云端增强 | TypeScript | 1 | MIT | 2026-12-16 |
 | [Gurp-S/dsh-wsc](https://github.com/Gurp-S/dsh-wsc) | Deterministic XEYO WSC compaction plugin for DeepSeek Harness | JavaScript | 1 | MIT | 2026-11-24 |
 | [GuyeQiuchen/dsh-fish-jiyu](https://github.com/GuyeQiuchen/dsh-fish-jiyu) | Deterministic zero-model context compaction for DeepSeek Harness: recent turns stay verbatim, older turns become facts or seq pointers, and folded text remains recallable. | JavaScript | 1 | NOASSERTION | 2026-12-05 |
 | [guyuefangyuanl/deepseek-better-harness](https://github.com/guyuefangyuanl/deepseek-better-harness) | Better Harness evidence lanes as three independently installable DeepSeek Harness skill bundles. Zero runtime dependencies. | JavaScript | 1 | MIT | 2026-09-12 |

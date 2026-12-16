@@ -4,7 +4,7 @@ DSH 插件全量目录的「Agent、自动化与工作流（U–Z）」分册 / 
 
 [← 目录总览 / Catalog index](../CATALOG.md) · [中文首页](../README.md) · [English home](../README_EN.md) · [Star Top 200](../TOP200.md) · [JSON data](../data/repositories.json)
 
-- 本册收录 / Entries in this volume: **1123**
+- 本册收录 / Entries in this volume: **1126**
 - 快照日期 / Snapshot date: **2026-12-16 UTC**
 - 最近人工复核 / Last review merge: **2026-12-16**
 
@@ -545,6 +545,7 @@ DSH 插件全量目录的「Agent、自动化与工作流（U–Z）」分册 / 
 | [ztl0001/dsh-custom-instructions](https://github.com/ztl0001/dsh-custom-instructions) | One system prompt for every workspace — a Custom instructions page in DSH's Settings panel. · 在 DSH 设置里新增「自定义指令」页，一处写下对所有工作区生效的系统提示词。 | JavaScript | 1 | MIT | 2026-11-25 |
 | [zxl176463834/dsh-whale-senses](https://github.com/zxl176463834/dsh-whale-senses) | 给 AI 装上眼睛耳朵嘴和手｜DSH 感官插件，v0.7 起能连续读屏、自己点按钮 | JavaScript | 1 | — | 2026-12-03 |
 | [zxsimple/dsh-revive](https://github.com/zxsimple/dsh-revive) | DSH 会话回放视图：逐轮流式重放、一键复刻到新会话、以及把回放录成 WebM 视频 | JavaScript | 1 | MIT | 2026-11-08 |
+| [Zy219233/dsh-prompt-expansion](https://github.com/Zy219233/dsh-prompt-expansion) | A DSH prompt optimizer for software development and visual design | JavaScript | 1 | MIT | 2026-12-16 |
 | [zyf2492313716-cloud/dsh-session-hub](https://github.com/zyf2492313716-cloud/dsh-session-hub) | Cross-agent session hub for DeepSeek Harness (DSH) - seamless import &amp; search across OpenCode, Claude Code, Antigravity, and DSH | JavaScript | 1 | MIT | 2026-11-11 |
 | [Zyl20030506/dsh-session-delete](https://github.com/Zyl20030506/dsh-session-delete) | A recycle bin for DeepSeek Harness sessions: a red menu row moves a session into a 3-day bin that can be restored or purged from the sidebar foot. | JavaScript | 1 | MIT | 2026-11-08 |
 | [Zymjason/DSH_Git_Workbench](https://github.com/Zymjason/DSH_Git_Workbench) | DGW：GUI Git tool for Deepseek Harness | JavaScript | 1 | MIT | 2026-11-12 |
@@ -661,6 +662,7 @@ DSH 插件全量目录的「Agent、自动化与工作流（U–Z）」分册 / 
 | [wjf1/dsh-prompt-enhance](https://github.com/wjf1/dsh-prompt-enhance) | DeepSeek Harness 编辑器的 ✨ 提示词增强按钮：草稿改写为可执行提示词，多级撤销 + token 级前后对比 · Sparkle button in the DSH composer: rewrite drafts into executable prompts, with multi-level undo and token-level diff | TypeScript | 0 | Apache-2.0 | 2026-11-22 |
 | [wjingshan/dsh-plan-guard](https://github.com/wjingshan/dsh-plan-guard) | DSH 的规划 skill + 写时断言插件：前者让模型动手前想清楚，后者在它重踩旧坑时当场拦住。不建通用体系，只固化真实发生过的事。 | JavaScript | 0 | MIT | 2026-09-25 |
 | [wjkkk-ai/dsh-explain-first](https://github.com/wjkkk-ai/dsh-explain-first) | DSH 插件：让 agent 在调用工具前先用正文说清要做什么（输出结构契约 + 正文率测量） | JavaScript | 0 | MIT | 2026-11-29 |
+| [wjt-dev/dsh-plugin-veriscope](https://github.com/wjt-dev/dsh-plugin-veriscope) | VeriScope 离线门禁重放 · DSH 插件 | JavaScript | 0 | MIT | 2026-10-18 |
 | [wk-xjd/dsh-plugin-taskflow](https://github.com/wk-xjd/dsh-plugin-taskflow) | TaskFlow for DeepSeek Harness: liquid-glass task list, per-task summaries, per-turn digests | JavaScript | 0 | MIT | 2026-11-11 |
 | [wlyzqm/dsh-tool-interrupt](https://github.com/wlyzqm/dsh-tool-interrupt) | 在手动停止工具运行的时候提供理由，不中断会话按需调整。 | JavaScript | 0 | MIT | 2026-10-29 |
 | [wngzwng/dsh-prompt-library](https://github.com/wngzwng/dsh-prompt-library) | Prompt Library for DeepSeek Harness (DSH): save, tag, rate, search and reuse prompts; quick picker beside the composer; local storage with CSV/JSON backup. | JavaScript | 0 | MIT | 2026-11-12 |
@@ -937,6 +939,7 @@ DSH 插件全量目录的「Agent、自动化与工作流（U–Z）」分册 / 
 | [YMRwithNoworry/dsh-global-system-prompt](https://github.com/YMRwithNoworry/dsh-global-system-prompt) | Global prompt for DeepSeek Harness (dsh): one user-editable block injected into every conversation's system prompt, mirrored into each session project's AGENTS.md, and edited from the web settings panel. | JavaScript | 0 | MIT | 2026-10-03 |
 | [ymz001130/dsh-strict-rules](https://github.com/ymz001130/dsh-strict-rules) | DeepSeek Harness 全局行为规则插件：先问后做、未答重问、交付前润色、门禁与子代理继承。 | JavaScript | 0 | MIT | 2026-11-04 |
 | [ymz001130/dsh-style-memory](https://github.com/ymz001130/dsh-style-memory) | DeepSeek Harness 风格记忆插件：从修订中学习个人写作风格，交付前做 AI 特征门禁。 | JavaScript | 0 | MIT | 2026-11-01 |
+| [YoakeLight/dsh-preset-pure](https://github.com/YoakeLight/dsh-preset-pure) | DSH 纯聊模式预设插件：添加「纯聊模式」Agent 预设，只保留联网与识图能力。 | JavaScript | 0 | MIT | 2026-12-15 |
 | [YoakeLight/dsh-session-recycle](https://github.com/YoakeLight/dsh-session-recycle) | DSH 会话删除插件：在会话菜单中增加「删除会话（回收站）」。 | JavaScript | 0 | MIT | 2026-12-03 |
 | [YoakeLight/dsh-thinking-zh](https://github.com/YoakeLight/dsh-thinking-zh) | DSH 中文思考插件：注入「用简体中文思考」规则并在每轮追加中文锚点。 | JavaScript | 0 | MIT | 2026-12-03 |
 | [Yocaihua8/dsh-prompt-improver](https://github.com/Yocaihua8/dsh-prompt-improver) | DSH 提示词增强：按需结合对话、记忆和项目片段增强草稿，支持预览、专用模型与安全撤销。 | JavaScript | 0 | MIT | 2026-10-31 |
