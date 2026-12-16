@@ -182192,15 +182192,16 @@
       "packages": [
         {
           "profile": "web",
-          "source": "url:https://github.com/whh110112/human-writing-skills/releases/download/dsh-v0.6.0/dsh-advanced-human-writing.tgz",
-          "command": "dsh plugin --profile web add https://github.com/whh110112/human-writing-skills/releases/download/dsh-v0.6.0/dsh-advanced-human-writing.tgz",
-          "install": "https://github.com/whh110112/human-writing-skills/releases/download/dsh-v0.6.0/dsh-advanced-human-writing.tgz"
+          "install": "https://github.com/whh110112/human-writing-skills",
+          "source": "github:whh110112/human-writing-skills",
+          "command": "dsh plugin --profile web add github:whh110112/human-writing-skills"
         }
       ],
       "status": "readme-verified",
       "verified_date": "2026-12-16",
-      "verified_via": "README@main + release asset HEAD",
-      "verified_by": "review"
+      "verified_via": "README@main + package.json#dsh",
+      "verified_by": "review",
+      "note": "README 安装为版本化 Release 直链且上游发版极快；仓库根 package.json 声明 dsh.bundle，按裸仓库地址策略记录，版本由下游安装时自然取最新。"
     },
     "tannnnhauser/pivot-web-search": {
       "packages": [],
