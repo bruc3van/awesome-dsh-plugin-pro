@@ -370,7 +370,6 @@ mindmap
 插件作者按 [CONTRIBUTING](./CONTRIBUTING.md#作者自荐--self-promotion) 规范自行提交的推荐位：**不经编辑部审核，也不代表质量或安全背书**，安装前请自行评估（见下方「使用与安全」）。本区最多保留 30 条，区满后先进先出；条目若被上方[精选推荐](#-精选推荐)收录，会从本区移除、不占名额。首页只展示**最近 10 条**，完整列表见 [SHOWCASE.md](./SHOWCASE.md)。
 
 <!-- dsh:showcase:start -->
-- **[dsh-skill-cockpit](https://github.com/huanlin-labs/dsh-skill-cockpit)**（[@huanlin-labs](https://github.com/huanlin-labs) · 2026-11-26）— DSH 的本地技能全能面板：四页管理（列表、分组、结构体检、用量统计），能看出哪个技能真被调用过；支持按相关度自动加载并分严格/标准/宽松三档，装前可先跑 `dsh-skill-cockpit-doctor` 自检。
 - **[dsh-agent-roster](https://github.com/dsh-agent-roster/dsh-agent-roster)**（[@dsh-agent-roster](https://github.com/dsh-agent-roster) · 2026-11-27）— 把多 Agent 团队写成可评审、可版本化的档案文件：每个成员的人设、模型与工具边界定义在 `roster.yaml` 里，建团前后都能核对真正跑起来的团队（逐字段比 `team.json`，「漂移 / 被覆盖 / 无证据」三档分开报）；跑偏了可以把运行值回写档案或整队换代，队长人设是活文件、每步重读。适合团队一多就没人记得清「谁用什么模型、边界是什么」的场景；npm 包 `@stofone/dsh-agent-roster`。
 - **[dsh-plugin-vibefather](https://github.com/liyupi/vibefather)**（[@liyupi](https://github.com/liyupi) · 2026-11-26）— 为 DSH 接入 VibeFather 网站模板库：同时挂载远程 MCP 服务（6 个只读工具：search_templates / get_template / get_prompt / get_design_md / list_tags / get_source，无需 API Key）与内置 Agent Skill，直接检索并按原版提示词和 DESIGN.md 构建 320+ 原创网站模板；npm：`dsh-plugin-vibefather`。
 - **[dsh-deepcanary](https://github.com/Oscar-Williams/dsh-deepcanary)**（[@Oscar-Williams](https://github.com/Oscar-Williams) · 2026-12-01）— 面向 DeepSeek Harness 的原生任务收件箱、实时 SSE 通知与离席 Webhook 提醒插件：按 C0–C3 区分阻塞审批/提问、连续工具失败与常规动态，接入原生主面板、底栏快速预览抽屉、侧边栏会话状态点与右键菜单，支持 IANA 时区免打扰、每小时打断预算，以及向飞书/钉钉/企业微信/Bark/ntfy/通用 JSON 延迟推送脱敏元数据；全本地隐私边界，npm 包：dsh-deepcanary。
@@ -380,6 +379,7 @@ mindmap
 - **[dsh-session-matrix](https://github.com/Wanqiu12345/dsh-session-matrix)**（[@Wanqiu12345](https://github.com/Wanqiu12345) · 2026-12-09）— DSH 多会话工作台：原生会话默认两栏、最多四格并排运行，主子 Agent 脉络图看清挂靠关系与占用，顶栏峰谷价提醒与费用估算，上下文压缩预警配通用交接提示词，文件路径与网页链接点击就地预览；npm 包 dsh-session-matrix。
 - **[dsh-story-weaver](https://github.com/hldz-top/dsh-story-weaver)**（[@hldz-top](https://github.com/hldz-top) · 2026-12-09）— 独立长篇小说六环节创作插件：在原生设置页为设定、规划、正文、正文润色、评审与连续性分别绑定模型与思考强度；支持白话故事大纲与过审自动暂停确认、去 AI 味审校、分层记忆与断点续跑，并一键生成带人物关系网与零 Token 节奏诊断的离线互动 HTML 阅读档案（npm：`dsh-story-weaver`）。
 - **[MetaOnticVideo](https://github.com/wxsimon2022/dsh-metaontic-video)**（[@wxsimon2022](https://github.com/wxsimon2022) · 2026-12-15）— 在 DeepSeek Harness 中用文字或图片制作最长 5 分钟的视频。先审核脚本、分镜和费用预估，再逐段预览、续拍并在本机合并。也支持文生图和单图修改（npm：`dsh-metaontic-video`）。
+- **[wallaby-memory](https://github.com/Dawncoral/wallaby-memory)**（[@Dawncoral](https://github.com/Dawncoral) · 2026-12-15）— 纯 Markdown 的项目长期记忆，npm 包即 DSH 插件包：在项目里跑一次 `npx wallaby-memory init`，再 `dsh plugin --profile web add wallaby-memory`，dsh 就为它所在的文件夹启动 Memory MCP 服务；智能体每次开工经它读 MEMORY.md 和 NOW.md，新事实先进 PROPOSALS.md，等人批准。不装数据库，服务本身不调用任何模型，需要 Python 3.9 或更新版本。[LongMemEval-S 单次读取测试](https://github.com/Dawncoral/wallaby-memory/tree/main/extras/benchmarks/longmemeval)首轮 482/500（96.4%，作答 Claude Opus 5.5、评分 Kimi K3.1 Pro）。
 <!-- dsh:showcase:end -->
 
 [查看全部 30 条自荐 →](./SHOWCASE.md)
