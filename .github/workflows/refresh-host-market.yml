@@ -237,3 +237,21 @@ jobs:
             echo "::error::R2 upload for $RELEASE_REVISION failed; the gateway keeps serving this release from GitHub until the next successful upload."
             exit 1
           fi
+
+  trigger-feed:
+    needs: [refresh, publish, publish-r2]
+    # Runs dispatched with GITHUB_TOKEN (stale-source retries and freshness
+    # repairs) do not trigger downstream workflow_run events.
+    if: ${{ !cancelled() && needs.publish.outputs.published == 'true' && github.event_name == 'workflow_dispatch' && github.actor == 'github-actions[bot]' }}
+    continue-on-error: true
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      actions: write
+    steps:
+      - name: Dispatch npm feed publication for bot-triggered refresh
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          gh workflow run publish-npm-feed.yml --repo "$GITHUB_REPOSITORY" --ref main

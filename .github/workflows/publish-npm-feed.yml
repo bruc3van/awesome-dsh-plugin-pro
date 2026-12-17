@@ -91,7 +91,18 @@ jobs:
             exit 0
           fi
           run_id="$(jq -er '.runId' <<< "$status")"
-          if [ "$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$run_id" --jq '.conclusion')" = success ]; then
+          conclusion=""
+          attempt=0
+          while [ "$attempt" -lt 12 ]; do
+            attempt=$((attempt + 1))
+            run_state="$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$run_id" --jq '[.status, (.conclusion // "")] | @tsv')"
+            IFS=$'\t' read -r run_status conclusion <<< "$run_state"
+            if [ "$run_status" = completed ]; then
+              break
+            fi
+            sleep 5
+          done
+          if [ "$conclusion" = success ]; then
             echo "ready=true" >> "$GITHUB_OUTPUT"
           fi
       - name: Install npm with Trusted Publishing support

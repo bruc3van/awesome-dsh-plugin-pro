@@ -145,3 +145,23 @@ test('host index generation step times out before its job and leaves a failure r
   assert.equal(genStep.env?.GH_TOKEN, '${{ github.token }}', 'read-only GH_TOKEN is wired for gh auth setup-git')
   assert.match(genStep.run, /gh auth setup-git/, 'GitHub HTTPS git lookups must authenticate with the read-only token')
 })
+
+test('bot-triggered host market refresh dispatches npm feed publication and release gate waits for run completion', () => {
+  const host = workflows.get('refresh-host-market.yml')
+  const trigger = host.jobs['trigger-feed']
+  assert.ok(trigger, 'trigger-feed job must exist on refresh-host-market.yml')
+  assert.ok(trigger.needs.includes('publish') && trigger.needs.includes('publish-r2'))
+  assert.equal(trigger['continue-on-error'], true)
+  assert.equal(trigger.permissions?.actions, 'write')
+  assert.match(trigger.if, /needs\.publish\.outputs\.published == 'true'/)
+  assert.match(trigger.if, /workflow_dispatch/)
+  assert.match(trigger.if, /github-actions\[bot\]/)
+  const triggerRun = trigger.steps.map((step) => step.run ?? '').join('\n')
+  assert.match(triggerRun, /gh workflow run publish-npm-feed\.yml/)
+
+  const publish = workflows.get('publish-npm-feed.yml')
+  const gate = publish.jobs.publish.steps.find((step) => step.id === 'release')
+  assert.ok(gate, 'release gate step must exist')
+  assert.match(gate.run, /completed/)
+  assert.match(gate.run, /conclusion" = success/)
+})
