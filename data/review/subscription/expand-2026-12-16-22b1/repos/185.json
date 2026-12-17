@@ -1,0 +1,98 @@
+{
+  "full_name": "Kairos0922/dsh-langfuse-otel",
+  "originalPosition": 185,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 185,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-16T22:46:16.174Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "2ec616b23287e850c5daac05e5713c67c6b8f969132c5abf700511bb20d70678",
+      "url": "https://github.com/Kairos0922/dsh-langfuse-otel/blob/00fb8739bd5f40e8a705e5333cff427ee0805c97/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "dsh-langfuse-otel",
+          "command": "dsh plugin --profile headless add dsh-langfuse-otel",
+          "profile": "headless"
+        }
+      ]
+    },
+    {
+      "path": "README.zh.md",
+      "sha256": "934def0125f1e4356337945bedb667b28dae73d508285f6b83616ca286c1000d",
+      "url": "https://github.com/Kairos0922/dsh-langfuse-otel/blob/00fb8739bd5f40e8a705e5333cff427ee0805c97/README.zh.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "dsh-langfuse-otel",
+          "command": "dsh plugin --profile headless add dsh-langfuse-otel",
+          "profile": "headless"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-langfuse-otel",
+      "version": "0.4.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Kairos0922/dsh-langfuse-otel",
+        "commit": "00fb8739bd5f40e8a705e5333cff427ee0805c97"
+      },
+      "manifestSha256": "5253619da4b1911e30c8f251aa45f23188f648da0063efec430ab16fef7744fb",
+      "manifestUrl": "https://github.com/Kairos0922/dsh-langfuse-otel/blob/00fb8739bd5f40e8a705e5333cff427ee0805c97/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-langfuse-otel",
+        "versions": [
+          {
+            "version": "0.4.0",
+            "publishTimestamp": 1796052190,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Kairos0922/dsh-langfuse-otel",
+              "commit": "00fb8739bd5f40e8a705e5333cff427ee0805c97"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "target": "dsh-langfuse-otel",
+      "origin": "npm",
+      "status": "source_not_found",
+      "reason": "npm registry 404"
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "dsh-langfuse-otel",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Kairos0922/dsh-langfuse-otel",
+    "commit": "00fb8739bd5f40e8a705e5333cff427ee0805c97",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-16T22:46:18.641Z"
+}

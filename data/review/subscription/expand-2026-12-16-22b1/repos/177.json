@@ -1,0 +1,69 @@
+{
+  "full_name": "KJOY0314/dsh-almost-anything",
+  "originalPosition": 177,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 177,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-16T22:46:13.132Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "feefb66dc84e77bc885b797980f6cc1d15ad6ea3d0da3b17f63fdecd94c7ad79",
+      "url": "https://github.com/KJOY0314/dsh-almost-anything/blob/bb9351d74b510c6852b38b4fa4251410f149f46a/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-almost-anything",
+      "version": "1.0.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/KJOY0314/dsh-almost-anything",
+        "commit": "bb9351d74b510c6852b38b4fa4251410f149f46a"
+      },
+      "manifestSha256": "2312c66ff847eb0d8c1ff4adc877a911c8e99614fbb9bba9d378c432f0367c1a",
+      "manifestUrl": "https://github.com/KJOY0314/dsh-almost-anything/blob/bb9351d74b510c6852b38b4fa4251410f149f46a/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.1-rc.1 <0.3.0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-almost-anything",
+        "versions": [
+          {
+            "version": "1.0.0",
+            "publishTimestamp": 1795570969,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/KJOY0314/dsh-almost-anything",
+              "commit": "bb9351d74b510c6852b38b4fa4251410f149f46a"
+            },
+            "engines": {
+              "dsh": ">=0.2.1-rc.1 <0.3.0"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/KJOY0314/dsh-almost-anything",
+    "commit": "bb9351d74b510c6852b38b4fa4251410f149f46a",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-16T22:46:15.132Z"
+}

@@ -1,0 +1,50 @@
+{
+  "full_name": "JinzhaoTian/git-worktree-graph",
+  "originalPosition": 128,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 128,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-16T22:45:54.026Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "2fd0d861eeec1483deb47c82f2a030c9b025e386ffd932a3d005737a989dfec8",
+      "url": "https://github.com/JinzhaoTian/git-worktree-graph/blob/ec935a69971889854ad6024248c26f3c85a71fdb/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@JinzhaoTian/git-worktree-graph",
+      "version": "0.3.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/JinzhaoTian/git-worktree-graph",
+        "commit": "ec935a69971889854ad6024248c26f3c85a71fdb"
+      },
+      "manifestSha256": "c10334d6a0fcffd7af67ba006271bada8e9c56e708ac60696065b1f5db4aaea9",
+      "manifestUrl": "https://github.com/JinzhaoTian/git-worktree-graph/blob/ec935a69971889854ad6024248c26f3c85a71fdb/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/JinzhaoTian/git-worktree-graph",
+    "commit": "ec935a69971889854ad6024248c26f3c85a71fdb",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-16T22:45:56.138Z"
+}

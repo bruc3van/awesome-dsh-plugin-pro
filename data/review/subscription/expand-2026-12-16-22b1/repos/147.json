@@ -1,0 +1,77 @@
+{
+  "full_name": "JohnXu22786/calendar",
+  "originalPosition": 147,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 147,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-16T22:46:01.650Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "811a8d880c5c33f62efd0249d283e5e17f96f3576583f306f0f369893b969b92",
+      "url": "https://github.com/JohnXu22786/calendar/blob/e675a4d280fe4ce375d1fa983a7da62e0c62d861/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    },
+    {
+      "path": "README.zh.md",
+      "sha256": "b54d7c4e282bbf7249e46218cf8c803f1c5a2fa70ea81a635f8a545ac22696e1",
+      "url": "https://github.com/JohnXu22786/calendar/blob/e675a4d280fe4ce375d1fa983a7da62e0c62d861/README.zh.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-calendar",
+      "version": "0.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/JohnXu22786/calendar",
+        "commit": "e675a4d280fe4ce375d1fa983a7da62e0c62d861"
+      },
+      "manifestSha256": "087cd6c919055983a8e0459ef551b3dde13a0b4df0d1ef4f277dcc046eb3299a",
+      "manifestUrl": "https://github.com/JohnXu22786/calendar/blob/e675a4d280fe4ce375d1fa983a7da62e0c62d861/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.1.0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-calendar",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1790724872,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/JohnXu22786/calendar",
+              "commit": "e675a4d280fe4ce375d1fa983a7da62e0c62d861"
+            },
+            "engines": {
+              "dsh": ">=0.1.0"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/JohnXu22786/calendar",
+    "commit": "e675a4d280fe4ce375d1fa983a7da62e0c62d861",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-16T22:46:04.270Z"
+}

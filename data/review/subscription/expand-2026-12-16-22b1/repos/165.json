@@ -1,0 +1,66 @@
+{
+  "full_name": "JungleYXu/dsh-dossier",
+  "originalPosition": 165,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 165,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-16T22:46:09.042Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "8a01656000bbde0c01a965b558d835dca5412daefeb986a0c337aed4fdd30705",
+      "url": "https://github.com/JungleYXu/dsh-dossier/blob/4c4859c68eb67e88e427e644824819b6554fea3b/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-dossier",
+      "version": "1.0.2",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/JungleYXu/dsh-dossier",
+        "commit": "4c4859c68eb67e88e427e644824819b6554fea3b"
+      },
+      "manifestSha256": "a76b42b391e3dda6458c218d2cfd85d13e865b5612dd427ac9e3a686f75638e0",
+      "manifestUrl": "https://github.com/JungleYXu/dsh-dossier/blob/4c4859c68eb67e88e427e644824819b6554fea3b/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-dossier",
+        "versions": [
+          {
+            "version": "1.0.2",
+            "publishTimestamp": 1795175963,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/JungleYXu/dsh-dossier",
+              "commit": "4c4859c68eb67e88e427e644824819b6554fea3b"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/JungleYXu/dsh-dossier",
+    "commit": "4c4859c68eb67e88e427e644824819b6554fea3b",
+    "releaseTags": 2,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-16T22:46:11.007Z"
+}

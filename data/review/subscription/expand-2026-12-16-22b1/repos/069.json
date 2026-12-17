@@ -1,0 +1,58 @@
+{
+  "full_name": "Jacendev/dsh-tailscale-access",
+  "originalPosition": 69,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 69,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-16T22:45:33.151Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "d55b48850ae9699cec2cd0f1885e6d6e274d94b413ef8db0ffd11a29422d1f8d",
+      "url": "https://github.com/Jacendev/dsh-tailscale-access/blob/6f317a8fb612ef2d7def10bd4469deda759ee55e/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.zh.md",
+      "sha256": "3709fedf567b68d26b7b3e94d28a0b38d78af148eeb35b598a033c5cc39a7cdd",
+      "url": "https://github.com/Jacendev/dsh-tailscale-access/blob/6f317a8fb612ef2d7def10bd4469deda759ee55e/README.zh.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@local/dsh-tailscale-access",
+      "version": "0.7.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Jacendev/dsh-tailscale-access",
+        "commit": "6f317a8fb612ef2d7def10bd4469deda759ee55e"
+      },
+      "manifestSha256": "12034f69d6f8d2132dd3e7d5af55345561d8118ed1e879a1187bf5c5e0804069",
+      "manifestUrl": "https://github.com/Jacendev/dsh-tailscale-access/blob/6f317a8fb612ef2d7def10bd4469deda759ee55e/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Jacendev/dsh-tailscale-access",
+    "commit": "6f317a8fb612ef2d7def10bd4469deda759ee55e",
+    "releaseTags": 2,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-16T22:45:35.424Z"
+}

@@ -1,0 +1,66 @@
+{
+  "full_name": "JHyugou/dsh-remind",
+  "originalPosition": 53,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 53,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-16T22:45:27.218Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "ae5e62058d813a63ca9281b5edfb5207e030dd724eb565613b75128ff663c7dc",
+      "url": "https://github.com/JHyugou/dsh-remind/blob/a609cba71228919a9b27e4b8fe446810a8225577/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-remind",
+      "version": "0.2.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/JHyugou/dsh-remind",
+        "commit": "a609cba71228919a9b27e4b8fe446810a8225577"
+      },
+      "manifestSha256": "9bc8666537c540340c5a566031e952beebbd9227189991ea8f4aab28109a0184",
+      "manifestUrl": "https://github.com/JHyugou/dsh-remind/blob/a609cba71228919a9b27e4b8fe446810a8225577/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-remind",
+        "versions": [
+          {
+            "version": "0.2.0",
+            "publishTimestamp": 1792371249,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/JHyugou/dsh-remind",
+              "commit": "a609cba71228919a9b27e4b8fe446810a8225577"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/JHyugou/dsh-remind",
+    "commit": "a609cba71228919a9b27e4b8fe446810a8225577",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-16T22:45:29.309Z"
+}

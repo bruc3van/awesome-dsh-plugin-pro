@@ -1,0 +1,50 @@
+{
+  "full_name": "JJTovo/dsh-hunyuan-3d",
+  "originalPosition": 58,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 58,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-16T22:45:29.242Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "c3fe9cd1e67f50fed2ef6d92a35217f242c8625f7eab0e931a6a441e7ec3227a",
+      "url": "https://github.com/JJTovo/dsh-hunyuan-3d/blob/93850a4bf761bbb1879dfecf0c7387800b8a265f/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-hunyuan-3d",
+      "version": "0.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/JJTovo/dsh-hunyuan-3d",
+        "commit": "93850a4bf761bbb1879dfecf0c7387800b8a265f"
+      },
+      "manifestSha256": "9eabbe7edb85bc1516b3cb4f1cfd76205251f74016d3abe1a90838b6519c5f54",
+      "manifestUrl": "https://github.com/JJTovo/dsh-hunyuan-3d/blob/93850a4bf761bbb1879dfecf0c7387800b8a265f/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/JJTovo/dsh-hunyuan-3d",
+    "commit": "93850a4bf761bbb1879dfecf0c7387800b8a265f",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-16T22:45:31.303Z"
+}

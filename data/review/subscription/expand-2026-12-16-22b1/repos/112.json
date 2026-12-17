@@ -1,0 +1,74 @@
+{
+  "full_name": "JieCore/dsh-team-dev",
+  "originalPosition": 112,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 112,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-16T22:45:48.538Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "46fb91437d2501f7a58187d9b104ab017847e80fc1078b0c0c11295c15d6529c",
+      "url": "https://github.com/JieCore/dsh-team-dev/blob/3fd6276b5222b335685d0869bdac483a4560c08e/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.zh.md",
+      "sha256": "201bec80e1e67c0ea49ca013442ce8e2266953719971fc6acca5b686fcaff83b",
+      "url": "https://github.com/JieCore/dsh-team-dev/blob/3fd6276b5222b335685d0869bdac483a4560c08e/README.zh.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-team-dev",
+      "version": "0.2.7",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/JieCore/dsh-team-dev",
+        "commit": "3fd6276b5222b335685d0869bdac483a4560c08e"
+      },
+      "manifestSha256": "379d4e4c270e1f700a062ecb1f91ee951a33679a00f08e127ec1ad9bc9cf4815",
+      "manifestUrl": "https://github.com/JieCore/dsh-team-dev/blob/3fd6276b5222b335685d0869bdac483a4560c08e/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-team-dev",
+        "versions": [
+          {
+            "version": "0.2.7",
+            "publishTimestamp": 1794830129,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/JieCore/dsh-team-dev",
+              "commit": "3fd6276b5222b335685d0869bdac483a4560c08e"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/JieCore/dsh-team-dev",
+    "commit": "3fd6276b5222b335685d0869bdac483a4560c08e",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-16T22:45:50.971Z"
+}

@@ -1,0 +1,40 @@
+{
+  "full_name": "Kanzhenijuede/aurabot-mod-douyin-chat",
+  "originalPosition": 194,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 194,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-16T22:46:19.168Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "4a007da07b3bef8dc2642ba3f8ea8851a5af1071bc6d15d66a5754b27a955ff8",
+      "url": "https://github.com/Kanzhenijuede/aurabot-mod-douyin-chat/blob/022887d1f55e61e031c42af00c80085918550b00/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Kanzhenijuede/aurabot-mod-douyin-chat",
+    "commit": "022887d1f55e61e031c42af00c80085918550b00",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "rootManifest": {
+    "name": "aurabot-mod-douyin-chat",
+    "version": "0.1.0",
+    "dsh": null,
+    "engines": null
+  },
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-16T22:46:21.161Z"
+}

@@ -1,0 +1,66 @@
+{
+  "full_name": "JWE24-code/moqi",
+  "originalPosition": 64,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 64,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-16T22:45:31.303Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "c53d07f304618a4d5265e59f0a4f7a23fbb83b043870143a34ae943feb98eecc",
+      "url": "https://github.com/JWE24-code/moqi/blob/1b94ed7027a15267686daa084d735dce0911c86d/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "moqi-tui",
+      "version": "0.5.2",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/JWE24-code/moqi",
+        "commit": "1b94ed7027a15267686daa084d735dce0911c86d"
+      },
+      "manifestSha256": "0e69bf0c76406763a8e92d8ddbc4a999f6ae49784ab6ff762dcf69ce73731c2a",
+      "manifestUrl": "https://github.com/JWE24-code/moqi/blob/1b94ed7027a15267686daa084d735dce0911c86d/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "moqi-tui",
+        "versions": [
+          {
+            "version": "0.5.2",
+            "publishTimestamp": 1794165360,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/JWE24-code/moqi",
+              "commit": "1b94ed7027a15267686daa084d735dce0911c86d"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/JWE24-code/moqi",
+    "commit": "1b94ed7027a15267686daa084d735dce0911c86d",
+    "releaseTags": 13,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-16T22:45:33.492Z"
+}

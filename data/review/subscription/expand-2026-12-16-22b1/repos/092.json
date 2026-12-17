@@ -1,0 +1,51 @@
+{
+  "full_name": "Jegozhou/dsh-scale-commander",
+  "originalPosition": 92,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 92,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-16T22:45:41.039Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "ab95b1a1a0a400ae23445f308ab46c4dfd7c4b82e6a50d5dff70a7ecff7c928e",
+      "url": "https://github.com/Jegozhou/dsh-scale-commander/blob/52cedf88a4540aa608bc1c701bad9ebfef314cd3/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-scale-commander",
+      "version": "1.0.0",
+      "path": "package",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Jegozhou/dsh-scale-commander",
+        "commit": "52cedf88a4540aa608bc1c701bad9ebfef314cd3",
+        "path": "package"
+      },
+      "manifestSha256": "ea280575eeec6acf20373207bebe69cb8e8f6ad0bf62c13de0a046e7d9e880e3",
+      "manifestUrl": "https://github.com/Jegozhou/dsh-scale-commander/blob/52cedf88a4540aa608bc1c701bad9ebfef314cd3/package/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Jegozhou/dsh-scale-commander",
+    "commit": "52cedf88a4540aa608bc1c701bad9ebfef314cd3",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-16T22:45:43.434Z"
+}

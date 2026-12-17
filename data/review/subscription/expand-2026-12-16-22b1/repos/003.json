@@ -1,0 +1,48 @@
+{
+  "full_name": "jishi7/dsh-diagram-design",
+  "originalPosition": 3,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 3,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-16T22:45:06.673Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "00eb2d9434e3c3ab9ec036dae64045b936cbee1c01ab48be0e435a260dacc13a",
+      "url": "https://github.com/jishi7/dsh-diagram-design/blob/22d4dc317bf58eeb67f744b74778b07cf1cd3461/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.en.md",
+      "sha256": "3f07a32bb62fabde7125c6669335543053576f13d76f1394bf4f260948df6eeb",
+      "url": "https://github.com/jishi7/dsh-diagram-design/blob/22d4dc317bf58eeb67f744b74778b07cf1cd3461/README.en.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/jishi7/dsh-diagram-design",
+    "commit": "22d4dc317bf58eeb67f744b74778b07cf1cd3461",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "rootManifest": {
+    "name": null,
+    "version": null,
+    "dsh": null,
+    "engines": null
+  },
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-16T22:45:09.029Z"
+}

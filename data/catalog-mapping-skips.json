@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-16",
+  "updated_at": "2026-12-17",
   "entries": {
     "daha1216/dsh-adult-tension": {
       "reason": "Agent Skill（原生 SKILL）：`skill/adult-tension/` 含 SKILL.md + references + 运行时，安装方式是把该目录复制进 ~/.dsh/skills/，没有 cordis 插件或 dsh bundle 清单",
@@ -853,6 +853,30 @@
     "lh1314-china/dsh-shiori-mc": {
       "reason": "上游 README（90 行）无任何安装说明：全文仅功能、安全、记忆流与限制章节，没有 dsh plugin/npm/github 任何安装路径。npm 包 dsh-shiori-mc 虽存在且 repository 指向本仓库，但上游未记录即不符合收录口径；若上游补回安装文档可重新评估。",
       "date": "2026-12-16"
+    },
+    "jishi7/dsh-diagram-design": {
+      "reason": "README 安装说明仅将根目录 SKILL.md 安装到 Skill 目录，没有 DSH 插件安装目标。",
+      "date": "2026-12-17"
+    },
+    "fdghdfghdfghd/dsh-github-publish-skill": {
+      "reason": "README 仅给出 Skill 安装与 SSH 发布配置，没有 DSH 插件包。",
+      "date": "2026-12-17"
+    },
+    "feely0208/dsh-scaffold": {
+      "reason": "README 将其定义为只发布到 npm 的 CLI 脚手架，无 Cordis 组合层，不是可安装的 DSH 插件。",
+      "date": "2026-12-17"
+    },
+    "ang-xwbwz/pwiki": {
+      "reason": "上游安装页只提供 CLI、MCP 和网页包，未提供 DSH 原生插件安装目标。",
+      "date": "2026-12-17"
+    },
+    "explorer-exe-bilibili/plugfoundry": {
+      "reason": "上游为独立 Windows 截图插件宿主，DSH 用于协助开发插件，没有安装到 DSH 的插件清单。",
+      "date": "2026-12-17"
+    },
+    "firehuzi/scalpel-downloadx": {
+      "reason": "独立下载基础工具，README 提供 Python/应用安装，无可安装的 DSH 插件包。",
+      "date": "2026-12-17"
     }
   }
 }

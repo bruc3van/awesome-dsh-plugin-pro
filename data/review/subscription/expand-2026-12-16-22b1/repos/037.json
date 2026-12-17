@@ -1,0 +1,50 @@
+{
+  "full_name": "Iophinie/dsh-workspace-mover",
+  "originalPosition": 37,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 37,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-16T22:45:20.321Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "429d580f25f5abb7cd925ffe4f25e0b60a253994986f64f557b8fbe83e0297ba",
+      "url": "https://github.com/Iophinie/dsh-workspace-mover/blob/c5644a4f1eb41539afffa2a54d9d1e4f0f67b485/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@local/workspace-mover",
+      "version": "1.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Iophinie/dsh-workspace-mover",
+        "commit": "c5644a4f1eb41539afffa2a54d9d1e4f0f67b485"
+      },
+      "manifestSha256": "3e6b34b79c230d2e840ac606269da60c28ac280abff36203797deec9be914665",
+      "manifestUrl": "https://github.com/Iophinie/dsh-workspace-mover/blob/c5644a4f1eb41539afffa2a54d9d1e4f0f67b485/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Iophinie/dsh-workspace-mover",
+    "commit": "c5644a4f1eb41539afffa2a54d9d1e4f0f67b485",
+    "releaseTags": 2,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-16T22:45:22.305Z"
+}

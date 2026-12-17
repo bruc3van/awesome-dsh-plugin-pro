@@ -1,0 +1,66 @@
+{
+  "full_name": "KagurazakaNyaa/dsh-history-cache",
+  "originalPosition": 184,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 184,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-16T22:46:15.507Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "759a4d18dec8d7b06ae920ceda8ebed31f8ccf3313a8ce22fab29ece8d32bf76",
+      "url": "https://github.com/KagurazakaNyaa/dsh-history-cache/blob/f74e6cac0b3b1820b3ebf584a8920e9c0a1911bb/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@kagurazakanyaa/dsh-history-cache",
+      "version": "0.1.1",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/KagurazakaNyaa/dsh-history-cache",
+        "commit": "f74e6cac0b3b1820b3ebf584a8920e9c0a1911bb"
+      },
+      "manifestSha256": "bde12cddda2741f68b7e75396eff26ba617d8769e9e87972e2650c165608e3ce",
+      "manifestUrl": "https://github.com/KagurazakaNyaa/dsh-history-cache/blob/f74e6cac0b3b1820b3ebf584a8920e9c0a1911bb/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "@kagurazakanyaa/dsh-history-cache",
+        "versions": [
+          {
+            "version": "0.1.1",
+            "publishTimestamp": 1792555081,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/KagurazakaNyaa/dsh-history-cache",
+              "commit": "f74e6cac0b3b1820b3ebf584a8920e9c0a1911bb"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/KagurazakaNyaa/dsh-history-cache",
+    "commit": "f74e6cac0b3b1820b3ebf584a8920e9c0a1911bb",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-16T22:46:17.507Z"
+}

@@ -1,0 +1,69 @@
+{
+  "full_name": "IdealRainBowbridge/dsh_bot",
+  "originalPosition": 21,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 21,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-16T22:45:14.242Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "23b71ee0459a0dde85644f898cc25c06bae71f89f3395d6abd28d3d1bde933d3",
+      "url": "https://github.com/IdealRainBowbridge/dsh_bot/blob/7dbcc8bbbe485b31ff46f5b9fde7239614ed2905/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh_bot",
+      "version": "0.4.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/IdealRainBowbridge/dsh_bot",
+        "commit": "7dbcc8bbbe485b31ff46f5b9fde7239614ed2905"
+      },
+      "manifestSha256": "40022ead1417e501e3955504226fd4a3690fa1ef306b88502b60da0c20227dda",
+      "manifestUrl": "https://github.com/IdealRainBowbridge/dsh_bot/blob/7dbcc8bbbe485b31ff46f5b9fde7239614ed2905/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.1-rc.2 <0.3.0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh_bot",
+        "versions": [
+          {
+            "version": "0.4.0",
+            "publishTimestamp": 1793834096,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/IdealRainBowbridge/dsh_bot",
+              "commit": "7dbcc8bbbe485b31ff46f5b9fde7239614ed2905"
+            },
+            "engines": {
+              "dsh": ">=0.2.1-rc.2 <0.3.0"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/IdealRainBowbridge/dsh_bot",
+    "commit": "7dbcc8bbbe485b31ff46f5b9fde7239614ed2905",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-16T22:45:16.442Z"
+}

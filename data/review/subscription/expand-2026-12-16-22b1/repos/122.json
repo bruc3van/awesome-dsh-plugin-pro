@@ -1,0 +1,69 @@
+{
+  "full_name": "JinSuperOfficial/dsh-proxy-switcher",
+  "originalPosition": 122,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 122,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-16T22:45:51.913Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "1c579ec6ad1d721f426e9bbb7b8eac0c359dc0d0f8613b9681fd94a50ac8f8fc",
+      "url": "https://github.com/JinSuperOfficial/dsh-proxy-switcher/blob/14e092231470b002bf04c4f7b1807adedc2928da/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-proxy-switcher",
+      "version": "1.0.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/JinSuperOfficial/dsh-proxy-switcher",
+        "commit": "14e092231470b002bf04c4f7b1807adedc2928da"
+      },
+      "manifestSha256": "a4ec3bbca0ff90757d5fb038c7b955aed83c707dfd4315ee176e2ea2101c3293",
+      "manifestUrl": "https://github.com/JinSuperOfficial/dsh-proxy-switcher/blob/14e092231470b002bf04c4f7b1807adedc2928da/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": "^0.2.0-rc.1",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-proxy-switcher",
+        "versions": [
+          {
+            "version": "1.0.0",
+            "publishTimestamp": 1790954910,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/JinSuperOfficial/dsh-proxy-switcher",
+              "commit": "14e092231470b002bf04c4f7b1807adedc2928da"
+            },
+            "engines": {
+              "dsh": "^0.2.0-rc.1"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/JinSuperOfficial/dsh-proxy-switcher",
+    "commit": "14e092231470b002bf04c4f7b1807adedc2928da",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-16T22:45:54.024Z"
+}

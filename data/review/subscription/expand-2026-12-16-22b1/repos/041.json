@@ -1,0 +1,166 @@
+{
+  "full_name": "IridensityGray/dsh-work-migrator",
+  "originalPosition": 41,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 41,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-16T22:45:22.305Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "52245c4f7012688c86374e90036d2bd12612489ee179d2bff4835cc40f54f165",
+      "url": "https://github.com/IridensityGray/dsh-work-migrator/blob/39e7f942c6f338d15c92bfd5b1adc89d6bfa2d27/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "@iridensity_gray/dsh-work-migrator",
+          "command": "dsh plugin --profile <profile> add @iridensity_gray/dsh-work-migrator",
+          "profile": "default"
+        }
+      ]
+    },
+    {
+      "path": "README.zh.md",
+      "sha256": "dc0132f62ad830d758942b9dbe0e48faf418483abacb5e26656173b1aa5ee3b2",
+      "url": "https://github.com/IridensityGray/dsh-work-migrator/blob/39e7f942c6f338d15c92bfd5b1adc89d6bfa2d27/README.zh.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "@iridensity_gray/dsh-work-migrator",
+          "command": "dsh plugin --profile <profile> add @iridensity_gray/dsh-work-migrator",
+          "profile": "default"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@iridensity_gray/dsh-work-migrator",
+      "version": "1.4.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/IridensityGray/dsh-work-migrator",
+        "commit": "39e7f942c6f338d15c92bfd5b1adc89d6bfa2d27"
+      },
+      "manifestSha256": "2bf8db5975daa503839d57575c1e3c904dbcf61d281478f17690c81bde8f4311",
+      "manifestUrl": "https://github.com/IridensityGray/dsh-work-migrator/blob/39e7f942c6f338d15c92bfd5b1adc89d6bfa2d27/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.2-rc.5",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "@iridensity_gray/dsh-work-migrator",
+        "versions": [
+          {
+            "version": "1.4.0",
+            "publishTimestamp": 1795953432,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/IridensityGray/dsh-work-migrator",
+              "commit": "39e7f942c6f338d15c92bfd5b1adc89d6bfa2d27"
+            },
+            "engines": {
+              "dsh": ">=0.2.2-rc.5"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "target": "@iridensity_gray/dsh-work-migrator",
+      "origin": "npm",
+      "name": "@iridensity_gray/dsh-work-migrator",
+      "status": "eligible_metadata",
+      "plugin": {
+        "name": "@iridensity_gray/dsh-work-migrator",
+        "title": {
+          "en": "Work migrator",
+          "zh": "工作迁移"
+        },
+        "description": {
+          "en": "Export a development work (code, data, conversation history and image attachments) as one pack, or import it on any machine and file it under a category or a directory-tree location you choose. Conversations stay usable after import.",
+          "zh": "把开发工作（代码、数据、对话记录和图片附件）导出成一个包，或在任意电脑上导入并按指定分组或目录树位置重新归档。导入后对话可继续使用。"
+        },
+        "author": "BDJC",
+        "homepage": "https://github.com/IridensityGray/dsh-work-migrator#readme",
+        "repository": {
+          "url": "https://github.com/IridensityGray/dsh-work-migrator"
+        },
+        "metadata": {
+          "keywords": [
+            "dsh",
+            "deepseek-harness",
+            "dsh-plugin",
+            "plugin",
+            "workspace",
+            "migration",
+            "export",
+            "import",
+            "attachments"
+          ]
+        },
+        "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgdmlld0JveD0iMCAwIDY0IDY0Ij48cmVjdCB4PSI2IiB5PSIxNCIgd2lkdGg9IjIyIiBoZWlnaHQ9IjE3IiByeD0iMi41IiBmaWxsPSIjM2E2ZWE1IiBvcGFjaXR5PSIwLjkyIi8+PHBhdGggZD0iTTYgMTguNWEyLjUgMi41IDAgMCAxIDIuNS0yLjVoNmwyLjIgMi44aDExLjNhMi41IDIuNSAwIDAgMSAyLjUgMi41djEwYTIuNSAyLjUgMCAwIDEtMi41IDIuNUg4LjVBMi41IDIuNSAwIDAgMSA2IDMxLjV6IiBmaWxsPSIjM2E2ZWE1Ii8+PHJlY3QgeD0iMzYiIHk9IjMzIiB3aWR0aD0iMjIiIGhlaWdodD0iMTciIHJ4PSIyLjUiIGZpbGw9IiMyZThiNTciIG9wYWNpdHk9IjAuOTIiLz48cGF0aCBkPSJNMzYgMzcuNWEyLjUgMi41IDAgMCAxIDIuNS0yLjVoNmwyLjIgMi44aDExLjNhMi41IDIuNSAwIDAgMSAyLjUgMi41djEwYTIuNSAyLjUgMCAwIDEtMi41IDIuNUgzOC41QTIuNSAyLjUgMCAwIDEgMzYgNTAuNXoiIGZpbGw9IiMyZThiNTciLz48cGF0aCBkPSJNMjAgMzhjNiAwIDEwIDMgMTUgNiIgc3Ryb2tlPSIjZjJiMTM0IiBzdHJva2Utd2lkdGg9IjIuNiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBmaWxsPSJub25lIi8+PHBhdGggZD0iTTMyIDQxLjVsNC41IDIuOC0xLjItNS4yIiBmaWxsPSIjZjJiMTM0Ii8+PHBhdGggZD0iTTQ2IDI2Yy02IDAtMTAtMy0xNS02IiBzdHJva2U9IiNmMmIxMzQiIHN0cm9rZS13aWR0aD0iMi42IiBzdHJva2UtbGluZWNhcD0icm91bmQiIGZpbGw9Im5vbmUiLz48cGF0aCBkPSJNMzQgMjIuNWwtNC41LTIuOCAxLjIgNS4yIiBmaWxsPSIjZjJiMTM0Ii8+PC9zdmc+",
+        "versions": [
+          {
+            "version": "1.4.0",
+            "publishTimestamp": 1795952901,
+            "source": {
+              "type": "npm"
+            },
+            "engines": {
+              "dsh": ">=0.2.2-rc.5"
+            }
+          }
+        ]
+      },
+      "registrySha256": "a914535a578c01f2b561ac1abe57baa7116e3a3fafe74b89cf0bd863d75103b0",
+      "evidence": [
+        {
+          "name": "@iridensity_gray/dsh-work-migrator",
+          "version": "1.4.0",
+          "tarball": "https://registry.npmjs.org/@iridensity_gray/dsh-work-migrator/-/dsh-work-migrator-1.4.0.tgz",
+          "integrity": "sha512-XP/S91oIYjj2HULjk0N0VQK/cqbLoAvTtrC3bw5wDBqoPpbqUOIv7Ik5V37T6pVgBZg+jyjTXQgDsMhDfPryzA=="
+        }
+      ],
+      "diagnostics": [
+        {
+          "name": "@iridensity_gray/dsh-work-migrator",
+          "code": "icon_optimized",
+          "status": "info",
+          "reason": "内嵌 SVG 图标精简或转为不超过 72px 的 WebP",
+          "inputSha256": "e204e57a4c9b5829d7ebba2eee21ec99997323bd749028e6cf5b57d521e94b8c",
+          "outputSha256": "334199578918825e1f179ea5229a450fd8e0fb43a15040fa82e685fc8a68b486",
+          "inputBytes": 962,
+          "outputBytes": 855
+        }
+      ],
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "@iridensity_gray/dsh-work-migrator",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/IridensityGray/dsh-work-migrator",
+    "commit": "39e7f942c6f338d15c92bfd5b1adc89d6bfa2d27",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-16T22:45:24.911Z"
+}

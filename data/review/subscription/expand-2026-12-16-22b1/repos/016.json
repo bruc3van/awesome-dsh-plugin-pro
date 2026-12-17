@@ -1,0 +1,83 @@
+{
+  "full_name": "Ice-Bearmax/canghai",
+  "originalPosition": 16,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 16,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-16T22:45:12.319Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "52828ef3a62cb09c5effc89550ef6b2bb39bce240c26d61cf7d8ab60c7e598b1",
+      "url": "https://github.com/Ice-Bearmax/canghai/blob/954ab2e344aa5c835a09dc5d463828537e31ea4a/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "https://github.com/Ice-Bearmax/canghai",
+          "command": "dsh plugin --profile desktop add github:Ice-Bearmax/canghai",
+          "profile": "desktop"
+        },
+        {
+          "install": "https://github.com/Ice-Bearmax/canghai",
+          "command": "dsh plugin --profile web add github:Ice-Bearmax/canghai",
+          "profile": "web"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "canghai",
+      "version": "0.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Ice-Bearmax/canghai",
+        "commit": "954ab2e344aa5c835a09dc5d463828537e31ea4a"
+      },
+      "manifestSha256": "22f1d54fbd7ffe9e1e9298756b82679dfac6a6f7721cdb89e2568ce49f255217",
+      "manifestUrl": "https://github.com/Ice-Bearmax/canghai/blob/954ab2e344aa5c835a09dc5d463828537e31ea4a/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "canghai",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1797375773,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Ice-Bearmax/canghai",
+              "commit": "954ab2e344aa5c835a09dc5d463828537e31ea4a"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "https://github.com/Ice-Bearmax/canghai",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Ice-Bearmax/canghai",
+    "commit": "954ab2e344aa5c835a09dc5d463828537e31ea4a",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-16T22:45:14.349Z"
+}

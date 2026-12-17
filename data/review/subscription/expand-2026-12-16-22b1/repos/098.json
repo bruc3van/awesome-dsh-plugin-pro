@@ -1,0 +1,160 @@
+{
+  "full_name": "JesBrian/dsh-theme-qanta-hud",
+  "originalPosition": 98,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 98,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-16T22:45:43.434Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "a2a42e7a011982283032468ee90e5ef8a7ea0fa5f42e701bfe616d9926e640f3",
+      "url": "https://github.com/JesBrian/dsh-theme-qanta-hud/blob/a53faf677732e25a685e8f93f4f9beae507776d5/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "https://github.com/JesBrian/dsh-theme-qanta-hud",
+          "command": "dsh plugin --profile <profile> add github:JesBrian/dsh-theme-qanta-hud",
+          "profile": "default"
+        },
+        {
+          "install": "dsh-theme-qanta-hud",
+          "command": "dsh plugin --profile <profile> add dsh-theme-qanta-hud",
+          "profile": "default"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-theme-qanta-hud",
+      "version": "1.1.1",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/JesBrian/dsh-theme-qanta-hud",
+        "commit": "a53faf677732e25a685e8f93f4f9beae507776d5"
+      },
+      "manifestSha256": "30661fa816eca85e587d462c43066e01a188bdbaeb2c8d057d38c3f8e2db09c8",
+      "manifestUrl": "https://github.com/JesBrian/dsh-theme-qanta-hud/blob/a53faf677732e25a685e8f93f4f9beae507776d5/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.2-rc.3 <0.4.0-0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-theme-qanta-hud",
+        "versions": [
+          {
+            "version": "1.1.1",
+            "publishTimestamp": 1797265369,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/JesBrian/dsh-theme-qanta-hud",
+              "commit": "a53faf677732e25a685e8f93f4f9beae507776d5"
+            },
+            "engines": {
+              "dsh": ">=0.2.2-rc.3 <0.4.0-0"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "target": "dsh-theme-qanta-hud",
+      "origin": "npm",
+      "name": "dsh-theme-qanta-hud",
+      "status": "eligible_metadata",
+      "plugin": {
+        "name": "dsh-theme-qanta-hud",
+        "title": {
+          "en": "00 Qan[T] HUD theme",
+          "zh": "00 Qan[T] HUD 主题"
+        },
+        "description": {
+          "en": "Gundam 00 cockpit theme: a HUD boot animation plays on every load (about 3 s, any key or click skips it); once the shell mounts, the cockpit wallpaper is softly blurred with a gentle breathing halo, the blank home shows the centre ring with its cyan wings, and the palette turns sky-blue (#7DD3FC) on navy with a daylight variant for light mode. Tune wallpaper blur (0 = sharp), veil opacity and background mode from the plugin's Settings page. Restart DSH once after enabling; disable the bundle to restore the previous theme. Artwork uses watermark-removed frames from the reference video.",
+          "zh": "以高达00 驾驶舱菜单的风格重塑界面：每次加载播放约 3 秒的 HUD 启动动画（任意键或点击可跳过）、进入应用后驾驶舱壁纸柔和模糊并叠加天蓝呼吸光晕、首页中央圆环与青色翼弧、深蓝底 + 浅天蓝（#7DD3FC）配色（含浅色变体）。在插件设置中可调节「壁纸模糊度」（0 = 清晰）、底色不透明度与背景模式。启用后重启一次 DSH 生效；停用本插件即可恢复原样。"
+        },
+        "author": "JesBrian",
+        "homepage": "https://github.com/JesBrian/dsh-theme-qanta-hud#readme",
+        "repository": {
+          "url": "https://github.com/JesBrian/dsh-theme-qanta-hud"
+        },
+        "metadata": {
+          "keywords": [
+            "dsh",
+            "deepseek-harness",
+            "theme",
+            "hud",
+            "wallpaper",
+            "qanta",
+            "gundam"
+          ]
+        },
+        "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzNiIgaGVpZ2h0PSIzNiIgdmlld0JveD0iMCAwIDM2IDM2Ij48Y2lyY2xlIGN4PSIxOCIgY3k9IjE4IiByPSI3LjUiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzNiNWE5NCIgc3Ryb2tlLXdpZHRoPSIxLjYiLz48cGF0aCBkPSJNOS4xOSAyNS4zOUExMS41IDExLjUgMCAwIDEgMTAuNjEgOS4xOSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMmZiOGM2IiBzdHJva2Utd2lkdGg9IjMiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxwYXRoIGQ9Ik0yNi44MSAyNS4zOUExMS41IDExLjUgMCAwIDAgMjUuMzkgOS4xOSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMmZiOGM2IiBzdHJva2Utd2lkdGg9IjMiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxwYXRoIGQ9Ik0xOCA4LjJ2LTIuNCIgc3Ryb2tlPSIjM2I1YTk0IiBzdHJva2Utd2lkdGg9IjEuNiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PHBhdGggZD0iTTE4IDMwLjJ2LTIuNCIgc3Ryb2tlPSIjM2I1YTk0IiBzdHJva2Utd2lkdGg9IjEuNiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PC9zdmc+",
+        "versions": [
+          {
+            "version": "1.1.1",
+            "publishTimestamp": 1797346556,
+            "source": {
+              "type": "npm"
+            },
+            "engines": {
+              "dsh": ">=0.2.2-rc.3 <0.4.0-0"
+            }
+          }
+        ]
+      },
+      "registrySha256": "ba47f2ab13654b2ede29184a78a849f9fa3fa936a2a98232a463246374290244",
+      "evidence": [
+        {
+          "name": "dsh-theme-qanta-hud",
+          "version": "1.1.1",
+          "tarball": "https://registry.npmjs.org/dsh-theme-qanta-hud/-/dsh-theme-qanta-hud-1.1.1.tgz",
+          "integrity": "sha512-kfpoIbHVDlCz23S26zkrOCS76xLakxtjbaVzhk6D0thtqs2LNL6e42q3/0H8VrdUiK3jtCBErT2cDLvf6eKOqQ=="
+        }
+      ],
+      "diagnostics": [
+        {
+          "name": "dsh-theme-qanta-hud",
+          "code": "icon_optimized",
+          "status": "info",
+          "reason": "内嵌 SVG 图标精简或转为不超过 72px 的 WebP",
+          "inputSha256": "97791724b7d58de9718d73592a51d7d56af2087e522e8aa522977901dfb3d5de",
+          "outputSha256": "1c8a36af4ebfe2219f2a1e2361457f7bb20305c5994d9bc194e7e2fe7a3419e5",
+          "inputBytes": 593,
+          "outputBytes": 576
+        }
+      ],
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "https://github.com/JesBrian/dsh-theme-qanta-hud",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    },
+    {
+      "code": "documented_target_not_mapped",
+      "target": "dsh-theme-qanta-hud",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/JesBrian/dsh-theme-qanta-hud",
+    "commit": "a53faf677732e25a685e8f93f4f9beae507776d5",
+    "releaseTags": 3,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-16T22:45:45.538Z"
+}

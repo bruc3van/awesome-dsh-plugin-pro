@@ -1,0 +1,50 @@
+{
+  "full_name": "Iophinie/dsh-peak-indicator",
+  "originalPosition": 36,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 36,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-16T22:45:20.129Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "81957eeb756867dc80d19baa31818f7ed3fb9e16354cfb2a64be5c9030093d6a",
+      "url": "https://github.com/Iophinie/dsh-peak-indicator/blob/2123734e35dfc653162f7f1455f9139f9e39c5ba/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@local/dsh-peak-indicator",
+      "version": "1.0.2",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Iophinie/dsh-peak-indicator",
+        "commit": "2123734e35dfc653162f7f1455f9139f9e39c5ba"
+      },
+      "manifestSha256": "162c4df1123c495ed96b10bb633d6c1cf4fe7a1a9601a68aab210ac8182db48d",
+      "manifestUrl": "https://github.com/Iophinie/dsh-peak-indicator/blob/2123734e35dfc653162f7f1455f9139f9e39c5ba/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Iophinie/dsh-peak-indicator",
+    "commit": "2123734e35dfc653162f7f1455f9139f9e39c5ba",
+    "releaseTags": 3,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-16T22:45:22.092Z"
+}

@@ -1,0 +1,145 @@
+{
+  "full_name": "Junlet/dsh-turn-prompt",
+  "originalPosition": 167,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 167,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-16T22:46:09.801Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "d23d52824d1e767c75d33f57974c7d6f7bc98747a0a4247b34c1f3b31472eb60",
+      "url": "https://github.com/Junlet/dsh-turn-prompt/blob/1177d158af2e7730db4cae50ff91bf74624a6bf9/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "dsh-turn-prompt",
+          "command": "dsh plugin --profile web add dsh-turn-prompt",
+          "profile": "web"
+        },
+        {
+          "install": "dsh-turn-prompt",
+          "command": "dsh plugin --profile desktop add dsh-turn-prompt",
+          "profile": "desktop"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-turn-prompt",
+      "version": "0.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Junlet/dsh-turn-prompt",
+        "commit": "1177d158af2e7730db4cae50ff91bf74624a6bf9"
+      },
+      "manifestSha256": "ad82755813e882ea77178a9fec83a38d6d961f0e0434f7090a42e93ff2cab253",
+      "manifestUrl": "https://github.com/Junlet/dsh-turn-prompt/blob/1177d158af2e7730db4cae50ff91bf74624a6bf9/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-turn-prompt",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1795574874,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Junlet/dsh-turn-prompt",
+              "commit": "1177d158af2e7730db4cae50ff91bf74624a6bf9"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "target": "dsh-turn-prompt",
+      "origin": "npm",
+      "name": "dsh-turn-prompt",
+      "status": "eligible_metadata",
+      "plugin": {
+        "name": "dsh-turn-prompt",
+        "title": {
+          "en": "Turn prompt",
+          "zh": "本轮提示词"
+        },
+        "description": {
+          "en": "Pick one prompt preset beside the message input. While it is selected its text joins the system prompt of the next turn, and the selection returns to the default of no extra prompt when that turn ends. Open the control to choose a set, or use Manage inside it to add, edit, delete, and restore the shipped sets; saved sets stay in this browser. Prompts travel as a system-prompt section for the turns you send, so the transcript keeps exactly the words you typed, and a new selection takes effect on the next turn's first request. Turning the plugin off removes both the control and the prompt text.",
+          "zh": "在输入框旁选一套提示词预设。选中后，它的正文会加入下一轮的系统提示词；本轮结束时，选项自动回到「默认（不附加提示词）」。点开控件即可选择，面板里的「管理」可以新增、修改、删除预设，也能恢复随包附带的几套；保存的预设留在本浏览器。提示词作为系统提示词片段只作用于你发出的那几轮，对话记录里仍是你打的字；新选择在下一轮第一次请求时生效。关掉插件后按钮和注入一并消失。"
+        },
+        "metadata": {
+          "keywords": [
+            "dsh",
+            "dsh-plugin",
+            "deepseek-harness",
+            "cordis-plugin",
+            "prompt",
+            "prompt-preset",
+            "system-prompt",
+            "提示词"
+          ]
+        },
+        "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzNiIgaGVpZ2h0PSIzNiIgdmlld0JveD0iMCAwIDM2IDM2IiBmaWxsPSJub25lIj48cGF0aCBkPSJNNi41IDExLjVoMTguNSIgc3Ryb2tlPSIjNmI3Nzg3IiBzdHJva2Utd2lkdGg9IjIuNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PHBhdGggZD0iTTYuNSAxOGgxMSIgc3Ryb2tlPSIjNmI3Nzg3IiBzdHJva2Utd2lkdGg9IjIuNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PHBhdGggZD0iTTE3LjUgMjVsMyAzIDYuNS03IiBzdHJva2U9IiM0ZDZiZmUiIHN0cm9rZS13aWR0aD0iMi42IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48L3N2Zz4=",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1795574038,
+            "source": {
+              "type": "npm"
+            }
+          }
+        ]
+      },
+      "registrySha256": "dd5ad4e0e50944c26efff8b86b3913296e1fccaa5ef4e525d8dc637cd77a34c9",
+      "evidence": [
+        {
+          "name": "dsh-turn-prompt",
+          "version": "0.1.0",
+          "tarball": "https://registry.npmjs.org/dsh-turn-prompt/-/dsh-turn-prompt-0.1.0.tgz",
+          "integrity": "sha512-EW6hm/22beJKySO832nPk2qpIJxKk8tNMTusn3RVwKfdsEoQj5DxPZZs79x8W5bEj0GjG57rCst/Y5QBMalcXA=="
+        }
+      ],
+      "diagnostics": [
+        {
+          "name": "dsh-turn-prompt",
+          "code": "icon_optimized",
+          "status": "info",
+          "reason": "内嵌 SVG 图标精简或转为不超过 72px 的 WebP",
+          "inputSha256": "9e8a44a45e1a796bb07258e5e3c32c737bf4cdacd6d85d9f4df9d9fd1989ed6c",
+          "outputSha256": "89abf7832e2d898521ea4965b2dd33c2650b5b92a1348d42a1b24bf8a7c3434f",
+          "inputBytes": 391,
+          "outputBytes": 380
+        }
+      ],
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "dsh-turn-prompt",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Junlet/dsh-turn-prompt",
+    "commit": "1177d158af2e7730db4cae50ff91bf74624a6bf9",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-16T22:46:11.958Z"
+}

@@ -1,9 +1,111 @@
 {
-  "generated_at": "2026-12-16T07:57:01.479Z",
+  "generated_at": "2026-12-17T04:24:21.542Z",
   "min_stars": 0,
   "scanned": 0,
   "scan_review": 0,
-  "carried_forward": 0,
+  "carried_forward": 13,
   "applied": [],
-  "review": []
+  "review": [
+    {
+      "slug": "c137650/dsh-game-studio",
+      "stars": 0,
+      "reason": "no install command extracted; package.json declares no dsh bundle",
+      "hint": "",
+      "candidates": []
+    },
+    {
+      "slug": "federicobuilds/dsh-workbench",
+      "stars": 0,
+      "reason": "no install command extracted; package.json declares no dsh bundle",
+      "hint": "",
+      "candidates": []
+    },
+    {
+      "slug": "fishingninja/ds-harness-notice-QQlike",
+      "stars": 0,
+      "reason": "no install command extracted; package.json declares no dsh bundle",
+      "hint": "",
+      "candidates": []
+    },
+    {
+      "slug": "Fivezy2005/dsh-ever-autoupdater",
+      "stars": 0,
+      "reason": "no install command extracted; no package.json",
+      "hint": "dsh plugin --profile <name> add <spec>）。",
+      "candidates": []
+    },
+    {
+      "slug": "gifts1912/ai-humanizer-chinese-rewrite-plaintone",
+      "stars": 0,
+      "reason": "npm dsh-ai-humanizer-chinese-rewrite-plaintone declares no repository (authorship unproven); no package.json",
+      "hint": "dsh plugin --profile web add dsh-ai-humanizer-chinese-rewrite-plaintone",
+      "candidates": [
+        "npm:dsh-ai-humanizer-chinese-rewrite-plaintone"
+      ]
+    },
+    {
+      "slug": "gifts1912/gongwen-official-document-format-redmast",
+      "stars": 0,
+      "reason": "npm dsh-gongwen-official-document-format-redmast declares no repository (authorship unproven); no package.json",
+      "hint": "dsh plugin --profile web add dsh-gongwen-official-document-format-redmast",
+      "candidates": [
+        "npm:dsh-gongwen-official-document-format-redmast"
+      ]
+    },
+    {
+      "slug": "gifts1912/resume-optimizer-jd-match-cvtailor",
+      "stars": 0,
+      "reason": "npm dsh-resume-optimizer-jd-match-cvtailor declares no repository (authorship unproven); no package.json",
+      "hint": "dsh plugin --profile web add dsh-resume-optimizer-jd-match-cvtailor",
+      "candidates": [
+        "npm:dsh-resume-optimizer-jd-match-cvtailor"
+      ]
+    },
+    {
+      "slug": "gifts1912/tender-bid-checker-bidmatch",
+      "stars": 0,
+      "reason": "npm dsh-tender-bid-checker-bidmatch declares no repository (authorship unproven); no package.json",
+      "hint": "dsh plugin --profile web add dsh-tender-bid-checker-bidmatch",
+      "candidates": [
+        "npm:dsh-tender-bid-checker-bidmatch"
+      ]
+    },
+    {
+      "slug": "gifts1912/thesis-format-word-template-thesisfit",
+      "stars": 0,
+      "reason": "npm dsh-thesis-format-word-template-thesisfit declares no repository (authorship unproven); no package.json",
+      "hint": "dsh plugin --profile web add dsh-thesis-format-word-template-thesisfit",
+      "candidates": [
+        "npm:dsh-thesis-format-word-template-thesisfit"
+      ]
+    },
+    {
+      "slug": "GLSYCOSMIC/dsh-plugin-suite",
+      "stars": 0,
+      "reason": "no install command extracted; package.json declares no dsh bundle",
+      "hint": "",
+      "candidates": []
+    },
+    {
+      "slug": "kjx372124896/HSD-work-table",
+      "stars": 0,
+      "reason": "no install command extracted; no package.json",
+      "hint": "",
+      "candidates": []
+    },
+    {
+      "slug": "LeiGuangTianYi/agent-beacon",
+      "stars": 0,
+      "reason": "no install command extracted; package.json declares no dsh bundle",
+      "hint": "",
+      "candidates": []
+    },
+    {
+      "slug": "wzq-xzwj/crewline",
+      "stars": 0,
+      "reason": "no install command extracted; package.json declares no dsh bundle",
+      "hint": "",
+      "candidates": []
+    }
+  ]
 }

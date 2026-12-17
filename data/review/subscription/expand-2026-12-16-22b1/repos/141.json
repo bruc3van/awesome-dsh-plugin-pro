@@ -1,0 +1,143 @@
+{
+  "full_name": "JoblessJoe/dsh-connectors",
+  "originalPosition": 141,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 141,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-16T22:45:59.537Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "a149612ccb10c42fa52db11c63e8d982aa55f7340d8beeaaeb4c89e7f63ee54b",
+      "url": "https://github.com/JoblessJoe/dsh-connectors/blob/4067261291db998ad37a76970c1282cf5b229e1c/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "dsh-connectors",
+          "command": "npx @deepseek-ai/dsh plugin --profile web add dsh-connectors",
+          "profile": "web"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-connectors",
+      "version": "0.1.5",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/JoblessJoe/dsh-connectors",
+        "commit": "4067261291db998ad37a76970c1282cf5b229e1c"
+      },
+      "manifestSha256": "1341f87f333e79d4f22d307f52810ac8396944a94010f9e88866cb36a8f9bbac",
+      "manifestUrl": "https://github.com/JoblessJoe/dsh-connectors/blob/4067261291db998ad37a76970c1282cf5b229e1c/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-connectors",
+        "versions": [
+          {
+            "version": "0.1.5",
+            "publishTimestamp": 1795888522,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/JoblessJoe/dsh-connectors",
+              "commit": "4067261291db998ad37a76970c1282cf5b229e1c"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "target": "dsh-connectors",
+      "origin": "npm",
+      "name": "dsh-connectors",
+      "status": "eligible_metadata",
+      "plugin": {
+        "name": "dsh-connectors",
+        "title": "dsh-connectors",
+        "description": "Claude-style Connectors for DeepSeek Harness (dsh): add any MCP server from Settings → Connectors — remote with OAuth sign-in (works even when dsh runs on a headless server), bearer token, or a local command. Tokens refresh on their own, connections heal themselves, no YAML, no restart.",
+        "author": "Johannes Tebbert",
+        "homepage": "https://joblessjoe.com/dsh-connectors",
+        "repository": {
+          "url": "https://github.com/JoblessJoe/dsh-connectors"
+        },
+        "metadata": {
+          "keywords": [
+            "deepseek",
+            "deepseek-harness",
+            "dsh",
+            "dsh-plugin",
+            "mcp",
+            "model-context-protocol",
+            "connectors",
+            "oauth",
+            "mcp-client",
+            "remote-mcp",
+            "claude-connectors",
+            "dsh插件"
+          ]
+        },
+        "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgdmlld0JveD0iMCAwIDY0IDY0Ij48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImljLWJnIiB4MT0iMCIgeTE9IjAiIHgyPSIxIiB5Mj0iMSI+PHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjMUIyQjRBIi8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjMDcwQjE2Ii8+PC9saW5lYXJHcmFkaWVudD48cmFkaWFsR3JhZGllbnQgaWQ9ImljLWdsb3ciIGN4PSIuNSIgY3k9Ii41NSIgcj0iLjU1Ij48c3RvcCBvZmZzZXQ9IjAiIHN0b3AtY29sb3I9IiMyMkQzRUUiIHN0b3Atb3BhY2l0eT0iLjI4Ii8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjMjJEM0VFIiBzdG9wLW9wYWNpdHk9IjAiLz48L3JhZGlhbEdyYWRpZW50PjxsaW5lYXJHcmFkaWVudCBpZD0iaWMtdHJhY2UiIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAiIHN0b3AtY29sb3I9IiMyMkQzRUUiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiNBM0U2MzUiLz48L2xpbmVhckdyYWRpZW50PjxmaWx0ZXIgaWQ9ImljLWJsdXIiIHg9Ii0yMCUiIHk9Ii0yMCUiIHdpZHRoPSIxNDAlIiBoZWlnaHQ9IjE0MCUiPjxmZUdhdXNzaWFuQmx1ciBzdGREZXZpYXRpb249IjIiLz48L2ZpbHRlcj48Y2xpcFBhdGggaWQ9ImljLWMiPjxyZWN0IHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgcng9IjE1Ii8+PC9jbGlwUGF0aD48L2RlZnM+PGcgY2xpcC1wYXRoPSJ1cmwoI2ljLWMpIj48cmVjdCB3aWR0aD0iNjQiIGhlaWdodD0iNjQiIGZpbGw9InVybCgjaWMtYmcpIi8+PHJlY3Qgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiBmaWxsPSJ1cmwoI2ljLWdsb3cpIi8+PHBhdGggZD0iTTAgMTZoNjRNMCAyNGg2NE0wIDMyaDY0TTAgNDBoNjRNMCA0OGg2NE0xNiAwdjY0TTI0IDB2NjRNMzIgMHY2NE00MCAwdjY0TTQ4IDB2NjQiIHN0cm9rZT0iIzdERDNGQyIgc3Ryb2tlLW9wYWNpdHk9Ii4wNyIgc3Ryb2tlLXdpZHRoPSIxIi8+PC9nPjxnIGZpbGw9Im5vbmUiIHN0cm9rZT0idXJsKCNpYy10cmFjZSkiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI+PGcgc3Ryb2tlLXdpZHRoPSI1IiBmaWx0ZXI9InVybCgjaWMtYmx1cikiIG9wYWNpdHk9Ii42Ij48cGF0aCBkPSJNMjYgMTR2OU0zOCAxNHY5TTIwIDIzaDI0djdhMTIgMTIgMCAwIDEtMjQgMHpNMzIgNDJ2OSIvPjwvZz48ZyBzdHJva2Utd2lkdGg9IjMuNCI+PHBhdGggZD0iTTI2IDE0djlNMzggMTR2OU0yMCAyM2gyNHY3YTEyIDEyIDAgMCAxLTI0IDB6TTMyIDQydjkiLz48L2c+PC9nPjxjaXJjbGUgY3g9IjMyIiBjeT0iNTEiIHI9IjUuNSIgZmlsbD0iI0EzRTYzNSIgb3BhY2l0eT0iLjM1IiBmaWx0ZXI9InVybCgjaWMtYmx1cikiLz48Y2lyY2xlIGN4PSIzMiIgY3k9IjUxIiByPSIzIiBmaWxsPSIjRUNGQ0NCIi8+PHJlY3QgeD0iLjUiIHk9Ii41IiB3aWR0aD0iNjMiIGhlaWdodD0iNjMiIHJ4PSIxNC41IiBmaWxsPSJub25lIiBzdHJva2U9IiNmZmYiIHN0cm9rZS1vcGFjaXR5PSIuMSIvPjwvc3ZnPg==",
+        "versions": [
+          {
+            "version": "0.1.5",
+            "publishTimestamp": 1795888697,
+            "source": {
+              "type": "npm"
+            }
+          }
+        ]
+      },
+      "registrySha256": "820bf5093730ecdcc4c74ad843a83ba4af0b8aef7ac4e90ea00a869482984371",
+      "evidence": [
+        {
+          "name": "dsh-connectors",
+          "version": "0.1.5",
+          "tarball": "https://registry.npmjs.org/dsh-connectors/-/dsh-connectors-0.1.5.tgz",
+          "integrity": "sha512-gN/QJQXC020Zb77v2EzBl75cMUatLeIXGsBKL5OI7XlEyUXvCmstlaefQZdjmntv+yfClCuOFRi5CeN3miX1Dg=="
+        }
+      ],
+      "diagnostics": [
+        {
+          "name": "dsh-connectors",
+          "code": "icon_optimized",
+          "status": "info",
+          "reason": "内嵌 SVG 图标精简或转为不超过 72px 的 WebP",
+          "inputSha256": "1a2451c33bd0a9663cbbfdc83255c838b1cd5afa12064ab9d947c482919667c2",
+          "outputSha256": "cb08a2a22bdbec89ba14354886cd962dc41aeb92ba2cfc6bb472e17817c30caa",
+          "inputBytes": 1661,
+          "outputBytes": 1582
+        }
+      ],
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "dsh-connectors",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/JoblessJoe/dsh-connectors",
+    "commit": "4067261291db998ad37a76970c1282cf5b229e1c",
+    "releaseTags": 5,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-16T22:46:01.650Z"
+}

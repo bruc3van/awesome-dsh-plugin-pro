@@ -1,0 +1,50 @@
+{
+  "full_name": "ImHaoYuan/dsh-mobile-mirror",
+  "originalPosition": 25,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 25,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-16T22:45:16.071Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "1902dcbf9bf44d0d1762a32ab7fc609039ba4712512daece91f86f379ed528e6",
+      "url": "https://github.com/ImHaoYuan/dsh-mobile-mirror/blob/4bed2f065263546e74d7a36530592e4f795db21b/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-mobile-mirror",
+      "version": "1.3.5",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/ImHaoYuan/dsh-mobile-mirror",
+        "commit": "4bed2f065263546e74d7a36530592e4f795db21b"
+      },
+      "manifestSha256": "c9784c6d6e78c0dad0bc59a2df8a74d33abc3033014506b45ba9d7ce43502522",
+      "manifestUrl": "https://github.com/ImHaoYuan/dsh-mobile-mirror/blob/4bed2f065263546e74d7a36530592e4f795db21b/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/ImHaoYuan/dsh-mobile-mirror",
+    "commit": "4bed2f065263546e74d7a36530592e4f795db21b",
+    "releaseTags": 4,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-16T22:45:18.120Z"
+}

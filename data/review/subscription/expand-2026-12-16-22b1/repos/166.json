@@ -1,0 +1,84 @@
+{
+  "full_name": "Junlet/dsh-task-board-session-link",
+  "originalPosition": 166,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 166,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-16T22:46:09.337Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "423d09519d2c2d9f3d9f16d88208879da88f75abb9d926ed24fddf4d9f19691a",
+      "url": "https://github.com/Junlet/dsh-task-board-session-link/blob/ebd5c6d3a5a0181c5138ef0a77719fede6612fb5/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "dsh-task-board-session-link",
+          "command": "dsh plugin --profile web add dsh-task-board-session-link",
+          "profile": "web"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-task-board-session-link",
+      "version": "0.1.1",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Junlet/dsh-task-board-session-link",
+        "commit": "ebd5c6d3a5a0181c5138ef0a77719fede6612fb5"
+      },
+      "manifestSha256": "6c69ad7f8cd1b4772447a0eacf78bb651c3e25f28419b8b1315af6337efc835f",
+      "manifestUrl": "https://github.com/Junlet/dsh-task-board-session-link/blob/ebd5c6d3a5a0181c5138ef0a77719fede6612fb5/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-task-board-session-link",
+        "versions": [
+          {
+            "version": "0.1.1",
+            "publishTimestamp": 1795580992,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Junlet/dsh-task-board-session-link",
+              "commit": "ebd5c6d3a5a0181c5138ef0a77719fede6612fb5"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "target": "dsh-task-board-session-link",
+      "origin": "npm",
+      "status": "source_not_found",
+      "reason": "npm registry 404"
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "dsh-task-board-session-link",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Junlet/dsh-task-board-session-link",
+    "commit": "ebd5c6d3a5a0181c5138ef0a77719fede6612fb5",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-16T22:46:11.440Z"
+}
