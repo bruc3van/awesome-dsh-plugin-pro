@@ -4,7 +4,7 @@ DSH 插件全量目录的「生态与资源」分册 / The "Ecosystem & Resource
 
 [← 目录总览 / Catalog index](../CATALOG.md) · [中文首页](../README.md) · [English home](../README_EN.md) · [Star Top 200](../TOP200.md) · [JSON data](../data/repositories.json)
 
-- 本册收录 / Entries in this volume: **1925**
+- 本册收录 / Entries in this volume: **1926**
 - 快照日期 / Snapshot date: **2026-12-16 UTC**
 - 最近人工复核 / Last review merge: **2026-12-17**
 
@@ -1894,6 +1894,7 @@ DSH 插件全量目录的「生态与资源」分册 / The "Ecosystem & Resource
 | [yustillrain/dsh-plugin-tool-repository](https://github.com/yustillrain/dsh-plugin-tool-repository) | DSH 插件仓库 第三方插件 让你可视化管理已安装的 skill/插件 对skill/插件功能进行介绍和分类  | JavaScript | 0 | MIT | 2026-08-26 |
 | [yuzhichenai/dsh-desktop](https://github.com/yuzhichenai/dsh-desktop) | DSH 桌面端：DeepSeek Harness 官方 Web UI 的 Tauri 桌面壳（新手友好版）。Tauri desktop shell for DeepSeek Harness web UI. | — | 0 | — | 2026-08-15 |
 | [yyh-001/dsh-supermarket](https://github.com/yyh-001/dsh-supermarket) | 超级市场：面向 AI 的 DSH 多市场插件，统一发现、管理与使用 Skills、MCP、Claude Mods、整合包和 Agent 预设。 | — | 0 | — | 2026-10-15 |
+| [yywlp/dsh-plugin-better-conversation-experience](https://github.com/yywlp/dsh-plugin-better-conversation-experience) | Better Conversation Experience — plays a chime, pins waiting/finished conversations to the top of the sidebar workspace list and puts the count of conversations that need you on the DeepSeek Harness taskbar button (Windows). | JavaScript | 0 | MIT | 2026-12-16 |
 | [yzlin499/dsh-yzlin499-easy-plugins](https://github.com/yzlin499/dsh-yzlin499-easy-plugins) | 非常好的小工具，毛坯房DSH可以看看。 | JavaScript | 0 | MIT | 2026-11-11 |
 | [yzsnstotz/hanamesh-plugin-app-host](https://github.com/yzsnstotz/hanamesh-plugin-app-host) | Browse and open local apps and manage their views in DeepSeek Harness (DSH) 0.2.x. | JavaScript | 0 | NOASSERTION | 2026-12-15 |
 | [zcx-zg/dsh-plugin-manager](https://github.com/zcx-zg/dsh-plugin-manager) | Manage installed DSH (DeepSeek Harness) plugins: list, enable, disable, delete - from model tools or a web Settings page. | JavaScript | 0 | MIT | 2026-11-21 |

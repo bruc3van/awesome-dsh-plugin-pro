@@ -17581,20 +17581,6 @@
       "verified_date": "2026-11-16",
       "verified_via": "README + npm registry"
     },
-    "mengwex/dsh-block-ptc": {
-      "packages": [
-        {
-          "profile": "web",
-          "source": "github:mengwEX/dsh-block-ptc",
-          "install": "https://github.com/mengwEX/dsh-block-ptc",
-          "command": "dsh plugin --profile web add github:mengwEX/dsh-block-ptc"
-        }
-      ],
-      "status": "repo-fallback",
-      "verified_date": "2026-11-16",
-      "verified_via": "manifest@91de32fe9aef",
-      "note": "README 未提供可用的安装命令；按已核验来源写入跟踪式目标，每日重新核验并把线上输出固定到精确版本或 commit。"
-    },
     "topmindspace/dsh-super-kanban": {
       "packages": [
         {
@@ -51899,25 +51885,6 @@
       "status": "readme-verified",
       "verified_date": "2026-11-21",
       "verified_via": "README@main"
-    },
-    "jazzulu/find-dsh-plugins": {
-      "packages": [
-        {
-          "profile": "default",
-          "install": "https://github.com/JazzuLu/find-dsh-plugins",
-          "source": "github:JazzuLu/find-dsh-plugins",
-          "command": "dsh plugin add github:JazzuLu/find-dsh-plugins"
-        },
-        {
-          "profile": "web",
-          "install": "https://github.com/JazzuLu/find-dsh-plugins",
-          "source": "github:JazzuLu/find-dsh-plugins",
-          "command": "dsh plugin --profile web add github:JazzuLu/find-dsh-plugins"
-        }
-      ],
-      "status": "readme-verified",
-      "verified_date": "2026-11-21",
-      "verified_via": "README@master"
     },
     "dlive/dsh-qqbot-community": {
       "packages": [
@@ -89340,19 +89307,6 @@
       "verified_date": "2026-11-21",
       "verified_via": "README@main"
     },
-    "floatingfur/dsh-paperpanel": {
-      "packages": [
-        {
-          "profile": "web",
-          "install": "https://github.com/Floatingfur/dsh-paperpanel",
-          "source": "github:Floatingfur/dsh-paperpanel",
-          "command": "dsh plugin --profile web add github:Floatingfur/dsh-paperpanel"
-        }
-      ],
-      "status": "readme-verified",
-      "verified_date": "2026-11-21",
-      "verified_via": "README@main"
-    },
     "apeincodemountain/llm-wiki-sidebar": {
       "packages": [
         {
@@ -109567,19 +109521,6 @@
       "verified_date": "2026-11-21",
       "verified_via": "README@main"
     },
-    "lingsuiya/deepseek-web-import-f": {
-      "packages": [
-        {
-          "profile": "default",
-          "install": "https://github.com/LingSuiYA/deepseek-web-import-f",
-          "source": "github:LingSuiYA/deepseek-web-import-f",
-          "command": "dsh plugin add github:LingSuiYA/deepseek-web-import-f"
-        }
-      ],
-      "status": "readme-verified",
-      "verified_date": "2026-11-21",
-      "verified_via": "README@main"
-    },
     "uceqi114/dsh-ice-probe": {
       "packages": [
         {
@@ -112505,19 +112446,6 @@
           "install": "https://github.com/Jerry2262/dsh-fingerprint",
           "source": "github:Jerry2262/dsh-fingerprint",
           "command": "dsh plugin --profile web add github:Jerry2262/dsh-fingerprint"
-        }
-      ],
-      "status": "readme-verified",
-      "verified_date": "2026-11-21",
-      "verified_via": "README@main"
-    },
-    "yusaltyfish/dsh-onebot-qq-opsgate": {
-      "packages": [
-        {
-          "profile": "web",
-          "install": "https://github.com/YUsaltyfish/dsh-onebot-qq-opsgate",
-          "source": "github:YUsaltyfish/dsh-onebot-qq-opsgate",
-          "command": "dsh plugin --profile web add github:YUsaltyfish/dsh-onebot-qq-opsgate"
         }
       ],
       "status": "readme-verified",
@@ -198822,20 +198750,6 @@
       "install_mode": "manual",
       "manual_instructions": "npm 名 dsh-wonder-tools 的 registry repository 指向 apherchin/dsh-wonder-tools（他人包，corpus sweep 2026-11-21 核验）——同名不同主，不录。"
     },
-    "liyang52520/dsh-web-login": {
-      "packages": [
-        {
-          "profile": "web",
-          "install": "git+https://github.com/liyang52520/dsh-web-login.git",
-          "source": "url:git+https://github.com/liyang52520/dsh-web-login.git",
-          "command": "dsh plugin --profile web add git+https://github.com/liyang52520/dsh-web-login.git"
-        }
-      ],
-      "status": "readme-verified",
-      "verified_date": "2026-11-21",
-      "verified_via": "review",
-      "verified_by": "review"
-    },
     "hateyoulittle/dsh-web-tinyfish": {
       "packages": [],
       "status": "readme-verified",
@@ -220938,20 +220852,6 @@
           "install": "dsh-palette",
           "source": "npm:dsh-palette",
           "command": "dsh plugin --profile web add dsh-palette@latest"
-        }
-      ],
-      "status": "readme-verified",
-      "verified_date": "2026-11-21",
-      "verified_via": "review",
-      "verified_by": "review"
-    },
-    "damonbao/dsh-models-input-modalities": {
-      "packages": [
-        {
-          "profile": "web",
-          "install": "@jcy2387/dsh-models-input-modalities",
-          "source": "npm:@jcy2387/dsh-models-input-modalities",
-          "command": "dsh plugin --profile web add @jcy2387/dsh-models-input-modalities@0.2.0-rc.2"
         }
       ],
       "status": "readme-verified",
@@ -284950,20 +284850,6 @@
       "verified_via": "manifest@package.json#dsh @main",
       "verified_by": "ci-auto"
     },
-    "guyeqiuchen/dsh-fish-jiyu": {
-      "packages": [
-        {
-          "profile": "web",
-          "source": "npm:dsh-fish-jiyu",
-          "command": "dsh plugin --profile web add dsh-fish-jiyu",
-          "install": "dsh-fish-jiyu"
-        }
-      ],
-      "status": "readme-verified",
-      "verified_date": "2026-12-05",
-      "verified_via": "README@main",
-      "verified_by": "ci-auto"
-    },
     "handy-git/dsh-weather-effects": {
       "packages": [
         {
@@ -288904,15 +288790,6 @@
       "verified_by": "review",
       "install_mode": "manual",
       "manual_instructions": "安装 = 放进 self-plugins/，profile package.json 加 \"dsh-agent-llm-retry\": \"link:<工作区>/self-plugins/dsh-agent-llm-retry\"，再挂 cordis.patch.yml"
-    },
-    "jonah791/dsh-agent-skill-forge": {
-      "packages": [],
-      "status": "readme-verified",
-      "verified_date": "2026-12-06",
-      "verified_via": "review",
-      "verified_by": "review",
-      "install_mode": "manual",
-      "manual_instructions": "安装 = 放进 self-plugins/，profile package.json 加 link 依赖，npm install && npm run build 后挂 cordis.patch.yml"
     },
     "jonah791/dsh-agent-telegram": {
       "packages": [],
@@ -325906,20 +325783,6 @@
       "verified_via": "README@main",
       "verified_by": "ci-auto"
     },
-    "ccr-wer/dsh-lifecycle-cache-cleaner": {
-      "packages": [
-        {
-          "profile": "web",
-          "source": "npm:dsh-lifecycle-cache-cleaner",
-          "command": "dsh plugin --profile web add dsh-lifecycle-cache-cleaner",
-          "install": "dsh-lifecycle-cache-cleaner"
-        }
-      ],
-      "status": "repo-fallback",
-      "verified_date": "2026-12-14",
-      "verified_via": "manifest@package.json (npm repository match) @main",
-      "verified_by": "ci-auto"
-    },
     "ccr-wer/dsh-workbuddy-lite": {
       "packages": [
         {
@@ -337723,20 +337586,6 @@
       "verified_via": "manifest@package.json (npm repository match) @main",
       "verified_by": "ci-auto"
     },
-    "beacon-ai-labs/dsh-apps": {
-      "packages": [
-        {
-          "profile": "desktop",
-          "source": "npm:@beacon-ai-labs/dsh-explore",
-          "command": "dsh plugin --profile desktop add -w @beacon-ai-labs/dsh-explore",
-          "install": "@beacon-ai-labs/dsh-explore"
-        }
-      ],
-      "status": "readme-verified",
-      "verified_date": "2026-12-16",
-      "verified_via": "README@main",
-      "verified_by": "review"
-    },
     "bigfatdsh/dsh-verify-gate": {
       "packages": [
         {
@@ -340975,20 +340824,6 @@
       "verified_via": "README@main",
       "verified_by": "ci-auto"
     },
-    "sprinkler126/dsh-manuscript-desk": {
-      "packages": [
-        {
-          "profile": "web",
-          "source": "github:sprinkler126/dsh-manuscript-desk",
-          "command": "dsh plugin --profile web add github:sprinkler126/dsh-manuscript-desk",
-          "install": "https://github.com/sprinkler126/dsh-manuscript-desk"
-        }
-      ],
-      "status": "repo-fallback",
-      "verified_date": "2026-12-16",
-      "verified_via": "manifest@package.json#dsh @main",
-      "verified_by": "ci-auto"
-    },
     "starryexplorer91-spec/dsh-margin-notes": {
       "packages": [
         {
@@ -341802,20 +341637,6 @@
           "source": "github:ywxtxws/dsh-redshift-boot",
           "command": "dsh plugin --profile web add github:ywxtxws/dsh-redshift-boot",
           "install": "https://github.com/ywxtxws/dsh-redshift-boot"
-        }
-      ],
-      "status": "repo-fallback",
-      "verified_date": "2026-12-16",
-      "verified_via": "manifest@package.json#dsh @main",
-      "verified_by": "ci-auto"
-    },
-    "yywlp/dsh-plugin-turn-chime": {
-      "packages": [
-        {
-          "profile": "web",
-          "source": "github:yywlp/dsh-plugin-turn-chime",
-          "command": "dsh plugin --profile web add github:yywlp/dsh-plugin-turn-chime",
-          "install": "https://github.com/yywlp/dsh-plugin-turn-chime"
         }
       ],
       "status": "repo-fallback",
@@ -352107,6 +351928,85 @@
       "status": "repo-fallback",
       "verified_date": "2026-12-12",
       "verified_via": "manifest@package.json (npm repository match) @main",
+      "verified_by": "ci-auto"
+    },
+    "ccr-wer/dsh-memory-desk": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "npm:dsh-lifecycle-cache-cleaner",
+          "command": "dsh plugin --profile web add dsh-lifecycle-cache-cleaner",
+          "install": "dsh-lifecycle-cache-cleaner"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-14",
+      "verified_via": "manifest@package.json (npm repository match) @main",
+      "verified_by": "ci-auto"
+    },
+    "guyeqiuchen/dsh-compack-carp": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "npm:dsh-fish-jiyu",
+          "command": "dsh plugin --profile web add dsh-fish-jiyu",
+          "install": "dsh-fish-jiyu"
+        }
+      ],
+      "status": "readme-verified",
+      "verified_date": "2026-12-05",
+      "verified_via": "README@main",
+      "verified_by": "ci-auto"
+    },
+    "jonah791/dsh-agent-memory-forge": {
+      "packages": [],
+      "status": "readme-verified",
+      "verified_date": "2026-12-06",
+      "verified_via": "review",
+      "verified_by": "review",
+      "install_mode": "manual",
+      "manual_instructions": "安装 = 放进 self-plugins/，profile package.json 加 link 依赖，npm install && npm run build 后挂 cordis.patch.yml"
+    },
+    "beacon-ai-labs/dsh-explore": {
+      "packages": [
+        {
+          "profile": "desktop",
+          "source": "npm:@beacon-ai-labs/dsh-explore",
+          "command": "dsh plugin --profile desktop add -w @beacon-ai-labs/dsh-explore",
+          "install": "@beacon-ai-labs/dsh-explore"
+        }
+      ],
+      "status": "readme-verified",
+      "verified_date": "2026-12-16",
+      "verified_via": "README@main",
+      "verified_by": "review"
+    },
+    "mengwex/infinite-context": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:mengwEX/infinite-context",
+          "install": "https://github.com/mengwEX/infinite-context",
+          "command": "dsh plugin --profile web add github:mengwEX/infinite-context"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-11-16",
+      "verified_via": "manifest@91de32fe9aef",
+      "note": "README 未提供可用的安装命令；按已核验来源写入跟踪式目标，每日重新核验并把线上输出固定到精确版本或 commit。"
+    },
+    "yywlp/dsh-plugin-better-conversation-experience": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:yywlp/dsh-plugin-better-conversation-experience",
+          "command": "dsh plugin --profile web add github:yywlp/dsh-plugin-better-conversation-experience",
+          "install": "https://github.com/yywlp/dsh-plugin-better-conversation-experience"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-16",
+      "verified_via": "manifest@package.json#dsh @main",
       "verified_by": "ci-auto"
     }
   }

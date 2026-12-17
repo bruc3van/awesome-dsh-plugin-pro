@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T03:52:50.054Z",
+  "generated_at": "2026-12-17T04:12:39.866Z",
   "snapshot_date": "2026-12-16",
   "pending": [
     {
@@ -1119,26 +1119,6 @@
         "dsh-plugin",
         "ffmpeg",
         "video-blooper"
-      ]
-    },
-    {
-      "first_seen": "2026-12-16",
-      "full_name": "GuyeQiuchen/dsh-compack-carp",
-      "html_url": "https://github.com/GuyeQiuchen/dsh-compack-carp",
-      "description": "Deterministic zero-model context compaction for DeepSeek Harness: recent turns stay verbatim, older turns become facts or seq pointers, and folded text remains recallable.",
-      "language": "JavaScript",
-      "stargazers_count": 11,
-      "forks_count": 0,
-      "license": "NOASSERTION",
-      "created_at": "2026-11-20T11:48:48Z",
-      "pushed_at": "2026-12-16T12:47:06Z",
-      "topics": [
-        "compaction",
-        "context-compression",
-        "context-window",
-        "deepseek-harness",
-        "dsh-plugin",
-        "recall"
       ]
     },
     {
@@ -3866,33 +3846,6 @@
     },
     {
       "first_seen": "2026-12-16",
-      "full_name": "beacon-ai-labs/dsh-explore",
-      "html_url": "https://github.com/beacon-ai-labs/dsh-explore",
-      "description": "DSH Explore brings standout AI projects from across the web into DeepSeek Harness. Find inspiration in chat, explore the originals, and turn an idea you love into your next build.",
-      "language": null,
-      "stargazers_count": 1,
-      "forks_count": 0,
-      "license": "NOASSERTION",
-      "created_at": "2026-12-15T09:41:47Z",
-      "pushed_at": "2026-12-16T14:12:27Z",
-      "topics": [
-        "ai-projects",
-        "creative-ai",
-        "creative-coding",
-        "data-visualization",
-        "deepseek",
-        "deepseek-harness",
-        "dsh",
-        "dsh-apps",
-        "dsh-explore",
-        "dsh-plugin",
-        "inspiration",
-        "interactive-html",
-        "vibe-coding"
-      ]
-    },
-    {
-      "first_seen": "2026-12-16",
       "full_name": "blmugknj/dsh-lazy-tools-lite",
       "html_url": "https://github.com/blmugknj/dsh-lazy-tools-lite",
       "description": "Per-agent deferred tool loading for DeepSeek Harness (DSH)",
@@ -3993,29 +3946,6 @@
         "desktop-pet",
         "dsh",
         "dsh-plugin"
-      ]
-    },
-    {
-      "first_seen": "2026-12-16",
-      "full_name": "ccr-wer/dsh-memory-desk",
-      "html_url": "https://github.com/ccr-wer/dsh-memory-desk",
-      "description": "DSH 本地 Agent 的 KV cache 生命周期管理：探测不到本地部署就不动引擎（fail-closed）",
-      "language": "JavaScript",
-      "stargazers_count": 0,
-      "forks_count": 0,
-      "license": "MIT",
-      "created_at": "2026-11-12T13:24:02Z",
-      "pushed_at": "2026-12-16T10:16:19Z",
-      "topics": [
-        "agent-memory",
-        "dsh-plugin",
-        "dsh-plugin-desktop",
-        "dsh-plugin-market",
-        "dsh-skill",
-        "kv-cache",
-        "llama-cpp",
-        "llm-agent",
-        "local-llm"
       ]
     },
     {
@@ -6226,21 +6156,6 @@
     },
     {
       "first_seen": "2026-12-16",
-      "full_name": "jonah791/dsh-agent-memory-forge",
-      "html_url": "https://github.com/jonah791/dsh-agent-memory-forge",
-      "description": "被动记忆熔炉：零模型成本采集会话轨迹、送达沉淀信号并销账；提炼与写入委托主记忆，只沉淀地图、状态与可复用经验，不生成或修改技能。",
-      "language": "TypeScript",
-      "stargazers_count": 1,
-      "forks_count": 0,
-      "license": null,
-      "created_at": "2026-08-17T00:43:27Z",
-      "pushed_at": "2026-12-16T17:40:26Z",
-      "topics": [
-        "dsh-plugin"
-      ]
-    },
-    {
-      "first_seen": "2026-12-16",
       "full_name": "js-science-engineer/dsh-skill-radar",
       "html_url": "https://github.com/js-science-engineer/dsh-skill-radar",
       "description": "DSH Skill Radar — colorful skill badges, task-to-skill recommendations and per-node skill maps for DeepSeek Harness",
@@ -7220,27 +7135,6 @@
     },
     {
       "first_seen": "2026-12-16",
-      "full_name": "lyx-9527/dsh-network-optimizer",
-      "html_url": "https://github.com/lyx-9527/dsh-network-optimizer",
-      "description": "GitHub 节点优选：扫描各 GitHub 域名的最优 IP 并写入 hosts，绕开 DNS 轮换、黑洞 IP 与证书不匹配。DSH 插件。",
-      "language": "JavaScript",
-      "stargazers_count": 0,
-      "forks_count": 0,
-      "license": "MIT",
-      "created_at": "2026-12-06T09:59:09Z",
-      "pushed_at": "2026-12-16T18:22:57Z",
-      "topics": [
-        "deepseek-harness",
-        "dns",
-        "dsh",
-        "dsh-plugin",
-        "github",
-        "hosts",
-        "windows"
-      ]
-    },
-    {
-      "first_seen": "2026-12-16",
       "full_name": "lzhengxue/wishful-pm",
       "html_url": "https://github.com/lzhengxue/wishful-pm",
       "description": "Wishful PM (许愿式编程项目经理): a wishful-programming project manager agent preset + project panel for DeepSeek Harness. Install: dsh plugin --profile <profile> add wishful-pm",
@@ -7420,26 +7314,6 @@
         "dsh-plugin",
         "plugin",
         "session-title"
-      ]
-    },
-    {
-      "first_seen": "2026-12-16",
-      "full_name": "mengwEX/infinite-context",
-      "html_url": "https://github.com/mengwEX/infinite-context",
-      "description": "Agent-driven context compaction for long-running work across harnesses. First adapter: DeepSeek Harness. Codex and other PTC harnesses are planned.",
-      "language": "JavaScript",
-      "stargazers_count": 104,
-      "forks_count": 9,
-      "license": "MIT",
-      "created_at": "2026-10-15T03:15:18Z",
-      "pushed_at": "2026-12-16T09:08:20Z",
-      "topics": [
-        "ai-agents",
-        "context-management",
-        "deepseek-harness",
-        "dsh",
-        "dsh-plugin",
-        "ptc"
       ]
     },
     {
@@ -9697,30 +9571,6 @@
     },
     {
       "first_seen": "2026-12-16",
-      "full_name": "yywlp/dsh-plugin-better-conversation-experience",
-      "html_url": "https://github.com/yywlp/dsh-plugin-better-conversation-experience",
-      "description": "Better Conversation Experience — plays a chime, pins waiting/finished conversations to the top of the sidebar workspace list and puts the count of conversations that need you on the DeepSeek Harness taskbar button (Windows).",
-      "language": "JavaScript",
-      "stargazers_count": 0,
-      "forks_count": 0,
-      "license": "MIT",
-      "created_at": "2026-12-15T06:45:49Z",
-      "pushed_at": "2026-12-16T16:04:04Z",
-      "topics": [
-        "attention",
-        "better-experience",
-        "deepseek-harness",
-        "dsh",
-        "dsh-plugin",
-        "notification",
-        "sound",
-        "taskbar",
-        "unread",
-        "windows"
-      ]
-    },
-    {
-      "first_seen": "2026-12-16",
       "full_name": "yzyz2022/dsh-conversation-browser",
       "html_url": "https://github.com/yzyz2022/dsh-conversation-browser",
       "description": "Per-conversation Chrome/Edge automation for DSH over CDP: each conversation gets an on-demand isolated profile, debug port and marker tab, with eight cdp_* tools for batch steps, saved scripts, page JS, screenshots, pixel/DOM/JS assertions and conversation-scoped tabs. Failed CDP calls are logged to cdp-errors/ incidents for AI analysis.",
@@ -9947,44 +9797,26 @@
     "adamcjm/dsh-workspace-visibility",
     "alibaba/loongsuite-pilot",
     "asxiuxiu/dsh-quick-open",
-    "beacon-ai-labs/dsh-apps",
-    "ccr-wer/dsh-Lifecycle-Cache-Cleaner",
     "curo22/dsh-wb400-guard",
     "DamonBao/dsh-dungeon-party",
-    "DamonBao/dsh-models-input-modalities",
-    "Floatingfur/dsh-paperpanel",
     "flywalker68/dsh-memory-keeper",
     "Fqh22/workspace-memory",
-    "GuyeQiuchen/dsh-fish-jiyu",
     "hyhmrright/brooks-lint",
     "JAKE1266/dsh-doubao-ui",
     "JAKE1266/dsh-kimi-ui",
     "JAKE1266/dsh-nailong-ui",
-    "JazzuLu/find-dsh-plugins",
     "jcaiagent7143-ui/linkdigest-mcp",
-    "jonah791/dsh-agent-skill-forge",
     "leinian114514/dsh-memory",
-    "LingSuiYA/deepseek-web-import-f",
-    "liyang52520/dsh-web-login",
-    "lyx-9527/dsh-github-optimizer",
-    "mengwEX/dsh-block-ptc",
     "Nana7mi0721/anima-prompt-caption",
     "Nana7mi0721/anima-prompt-naturalang",
     "NingYuanLee/dsh-personal-system-rules",
     "QiuXu-Tech/memex",
     "Sakayorilove/dsh-laurel",
     "sluminositys/dsh-artifactloop",
-    "Sprinkler126/dsh-manuscript-desk",
     "ventisyn/dsh-agent-control",
     "wednesday-solutions/chime-scheduler",
     "wyin77/dsh-plugin-prompt-optimizer",
-    "XiaoleC05/dsh-assist-suite",
-    "youkucola/dsh-aurabot-private-notice",
-    "youkucola/dsh-aurabot-world-parlor",
     "youkucola/dsh-videostory",
-    "youkucola/dsh-web-auto-auth",
-    "YUsaltyfish/dsh-onebot-qq-opsgate",
-    "yywlp/dsh-plugin-turn-chime",
     "zer0zio-stack/dsh-opencode-go-quota",
     "zilliztech/memsearch",
     "zrk222/code-factory"

@@ -4,7 +4,7 @@ DSH 插件全量目录的「知识与研究」分册 / The "Knowledge & Research
 
 [← 目录总览 / Catalog index](../CATALOG.md) · [中文首页](../README.md) · [English home](../README_EN.md) · [Star Top 200](../TOP200.md) · [JSON data](../data/repositories.json)
 
-- 本册收录 / Entries in this volume: **2446**
+- 本册收录 / Entries in this volume: **2447**
 - 快照日期 / Snapshot date: **2026-12-16 UTC**
 - 最近人工复核 / Last review merge: **2026-12-17**
 
@@ -1348,6 +1348,7 @@ DSH 插件全量目录的「知识与研究」分册 / The "Knowledge & Research
 | [Castile/dsh-weread-studio](https://github.com/Castile/dsh-weread-studio) | 微信读书工作台 DSH 插件：书架/进度/划线笔记同步、本地 EPUB-TXT 书库、内置阅读器（字号/行距/字体/主题/划线）、选区查词与 AI 对话 | JavaScript | 0 | MIT | 2026-11-16 |
 | [cavenzhong/dsh-obsidian-memo](https://github.com/cavenzhong/dsh-obsidian-memo) | DeepSeek Harness 的 Obsidian 便签插件：把 Obsidian 文件夹变成淡色便签墙，随手记、贴图、勾待办；值得继续的想法拖成项目。笔记仍是本地 Markdown。 | JavaScript | 0 | MIT | 2026-11-20 |
 | [ccr-wer/dsh-devlog-auto](https://github.com/ccr-wer/dsh-devlog-auto) | 给 DSH 用的开发日志插件。自动记录"为什么"和"踩了什么坑"。 | JavaScript | 0 | MIT | 2026-10-19 |
+| [ccr-wer/dsh-memory-desk](https://github.com/ccr-wer/dsh-memory-desk) | DSH 本地 Agent 的 KV cache 生命周期管理：探测不到本地部署就不动引擎（fail-closed） | JavaScript | 0 | MIT | 2026-12-16 |
 | [champeil/deep_search_agent](https://github.com/champeil/deep_search_agent) | deepsearch agent | Python | 0 | MIT | 2026-11-11 |
 | [changjiang91/dsh-memcore](https://github.com/changjiang91/dsh-memcore) | 统一记忆内核（DSH 插件）：SQLite 事件库 + 预算注入 + 日记与人格 + 关系图 + 梗词典 + 设置面板 | JavaScript | 0 | — | 2026-12-13 |
 | [chaoguang668/dsh-continual-evolve-handoff](https://github.com/chaoguang668/dsh-continual-evolve-handoff) | Fork of ZK-Andy/dsh-continual-evolve: adds evolve_read action=handoff - the four-question handoff view (who / progress / next / blocked) as a projection over the memory store. | TypeScript | 0 | MIT | 2026-11-03 |

@@ -4,7 +4,7 @@ DSH 插件全量目录的「网页与浏览器（A–M）」分册 / The "Web & 
 
 [← 目录总览 / Catalog index](../CATALOG.md) · [中文首页](../README.md) · [English home](../README_EN.md) · [Star Top 200](../TOP200.md) · [JSON data](../data/repositories.json)
 
-- 本册收录 / Entries in this volume: **657**
+- 本册收录 / Entries in this volume: **658**
 - 快照日期 / Snapshot date: **2026-12-16 UTC**
 - 最近人工复核 / Last review merge: **2026-12-17**
 
@@ -235,6 +235,7 @@ DSH 插件全量目录的「网页与浏览器（A–M）」分册 / The "Web & 
 | [baiyang-poob1/dsh-web-read](https://github.com/baiyang-poob1/dsh-web-read) | Read public web pages with a sandboxed headless browser, optional JavaScript rendering and script inspection for DeepSeek Harness. | JavaScript | 1 | MIT | 2026-11-30 |
 | [BaoBao1996121/dsh-restart-ui](https://github.com/BaoBao1996121/dsh-restart-ui) | One-click cross-platform restart button for DeepSeek Harness Web UI | JavaScript | 1 | MIT | 2026-10-21 |
 | [BaronCyrus/dsh-google-chrome-use](https://github.com/BaronCyrus/dsh-google-chrome-use) | Let DeepSeek Harness use Google Chrome on macOS and Windows | JavaScript | 1 | MIT | 2026-12-07 |
+| [beacon-ai-labs/dsh-explore](https://github.com/beacon-ai-labs/dsh-explore) | DSH Explore brings standout AI projects from across the web into DeepSeek Harness. Find inspiration in chat, explore the originals, and turn an idea you love into your next build. | — | 1 | NOASSERTION | 2026-12-16 |
 | [binskyz/dsh-yunpa](https://github.com/binskyz/dsh-yunpa) | DSH 插件：本地加密凭据库 + 无头浏览器登录态 + 带登录态抓取（贴吧/NGA/Pixiv/书屋），含浏览器密码迁移与设置页 | JavaScript | 1 | MIT | 2026-11-15 |
 | [Biogod2020/dsh-bing-search](https://github.com/Biogod2020/dsh-bing-search) | DSH web search: DuckDuckGo first, locale-aware Bing fallback, quality scores so agents skip junk. | Python | 1 | MIT | 2026-09-18 |
 | [bluechips-zhao/dsh-browser-slotpool](https://github.com/bluechips-zhao/dsh-browser-slotpool) | DSH bundle: slot-pool wrapper for concurrent browser sessions｜并发浏览器会话槽位池插件 | JavaScript | 1 | MIT | 2026-09-27 |

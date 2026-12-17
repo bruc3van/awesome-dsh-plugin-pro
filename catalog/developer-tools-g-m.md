@@ -4,7 +4,7 @@ DSH 插件全量目录的「开发者工具（G–M）」分册 / The "Developer
 
 [← 目录总览 / Catalog index](../CATALOG.md) · [中文首页](../README.md) · [English home](../README_EN.md) · [Star Top 200](../TOP200.md) · [JSON data](../data/repositories.json)
 
-- 本册收录 / Entries in this volume: **1645**
+- 本册收录 / Entries in this volume: **1646**
 - 快照日期 / Snapshot date: **2026-12-16 UTC**
 - 最近人工复核 / Last review merge: **2026-12-17**
 
@@ -1470,6 +1470,7 @@ DSH 插件全量目录的「开发者工具（G–M）」分册 / The "Developer
 | [Lyoko-Jeremie/dsh-ts-ls](https://github.com/Lyoko-Jeremie/dsh-ts-ls) | DSH Typescript Language Service | JavaScript | 0 | — | 2026-12-04 |
 | [Lysander-9/dsh-intermi](https://github.com/Lysander-9/dsh-intermi) | Interactive view of the persistent terminal used by each DSH Agent. | JavaScript | 0 | — | 2026-10-30 |
 | [lyuwen/dsh-codeact-tools](https://github.com/lyuwen/dsh-codeact-tools) | CodeAct Agent toolkit for DeepSeek Harness, developed with DeepSeek Harness | TypeScript | 0 | NOASSERTION | 2026-09-12 |
+| [lyx-9527/dsh-network-optimizer](https://github.com/lyx-9527/dsh-network-optimizer) | GitHub 节点优选：扫描各 GitHub 域名的最优 IP 并写入 hosts，绕开 DNS 轮换、黑洞 IP 与证书不匹配。DSH 插件。 | JavaScript | 0 | MIT | 2026-12-16 |
 | [LYXDSG/dsh-mcp-cost](https://github.com/LYXDSG/dsh-mcp-cost) | MCP cost panel for DeepSeek Harness: list every MCP server in the profile, toggle it hot without restarting, see its runtime phase, and estimate the input tokens each one costs. | JavaScript | 0 | MIT | 2026-11-17 |
 | [LzfandHky/dsh-agent-trust](https://github.com/LzfandHky/dsh-agent-trust) | Six DeepSeek Harness skills for trusting coding agents: runtime verification, feature maps, evidence-first debugging, skill evals, agent-ready architecture. | JavaScript | 0 | MIT | 2026-11-17 |
 | [lzhphantom/kgraph-plugin](https://github.com/lzhphantom/kgraph-plugin) | DSH（DeepSeek Harness）组合包插件：只读扫描任意项目目录，自动构建**模块级 + 文件级知识图谱**，帮助快速理解项目整体架构与设计思路，为后续进化、优化提供依据。 | JavaScript | 0 | MIT | 2026-08-16 |

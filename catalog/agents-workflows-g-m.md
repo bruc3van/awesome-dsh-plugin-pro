@@ -4,7 +4,7 @@ DSH 插件全量目录的「Agent、自动化与工作流（G–M）」分册 / 
 
 [← 目录总览 / Catalog index](../CATALOG.md) · [中文首页](../README.md) · [English home](../README_EN.md) · [Star Top 200](../TOP200.md) · [JSON data](../data/repositories.json)
 
-- 本册收录 / Entries in this volume: **1797**
+- 本册收录 / Entries in this volume: **1800**
 - 快照日期 / Snapshot date: **2026-12-16 UTC**
 - 最近人工复核 / Last review merge: **2026-12-17**
 
@@ -35,6 +35,7 @@ DSH 插件全量目录的「Agent、自动化与工作流（G–M）」分册 / 
 | [hg1048596-pixel/dsh-recall-unread](https://github.com/hg1048596-pixel/dsh-recall-unread) | DeepSeek Harness (DSH) 插件：在模型读取前撤回已发送的文字消息，支持单条与全部撤回。A DeepSeek Harness plugin that recalls sent-but-unread text messages before the model reads them — one-by-one or all at once. | JavaScript | 127 | MIT | 2026-11-13 |
 | [moon09300731/dsh-approval-gate](https://github.com/moon09300731/dsh-approval-gate) | DeepSeek Harness 自动审批门控：Flash 预判不可回补操作，安全自动批准、危险转人工（fail-safe） | JavaScript | 115 | MIT | 2026-12-16 |
 | [hanshenmesen/dsh-turn-delete](https://github.com/hanshenmesen/dsh-turn-delete) | Delete one complete turn from a DeepSeek Harness session without deleting the session | TypeScript | 111 | MIT | 2026-12-14 |
+| [mengwEX/infinite-context](https://github.com/mengwEX/infinite-context) | Agent-driven context compaction for long-running work across harnesses. First adapter: DeepSeek Harness. Codex and other PTC harnesses are planned. | JavaScript | 104 | MIT | 2026-12-16 |
 | [john-walks-slow/dsh-inject](https://github.com/john-walks-slow/dsh-inject) | Advanced model-context injection and request-only rewriting for DeepSeek Harness with native Keysmith rules compatibility. | JavaScript | 100 | MIT | 2026-12-16 |
 | [MichengAI/dsh-pua](https://github.com/MichengAI/dsh-pua) | DSH PUA — 为 DeepSeek Harness 提供 PUA 任务推进、角色风味、验收循环和运行状态卡片 · PUA task persistence, personas, verification loops, and live status cards for DeepSeek Harness | TypeScript | 93 | Apache-2.0 | 2026-12-12 |
 | [GZX2211/dsh-Visual-Workflow](https://github.com/GZX2211/dsh-Visual-Workflow) | 可视化 Agent 编排平台｜基于 DeepSeek Harness，支持 Workflow、Multi-Agent、元编排、MCP 与 Human-in-the-loop｜Visual AI Agent orchestration platform for workflows, multi-agent teams, MCP and human-in-the-loop | TypeScript | 86 | MIT | 2026-12-07 |
@@ -111,6 +112,7 @@ DSH 插件全量目录的「Agent、自动化与工作流（G–M）」分册 / 
 | [mrzturn/dsh-switchman](https://github.com/mrzturn/dsh-switchman) | dsh-switchman who is a plugin for deepseek harness | JavaScript | 12 | MIT | 2026-12-08 |
 | [GM-HZ/agent-dag-workflow](https://github.com/GM-HZ/agent-dag-workflow) | Host-neutral durable DAG workflows for Agents: CLI-native access, fixed MCP gateway, on-demand Skills, triggers, replay, and visual Canvas. | TypeScript | 11 | MIT | 2026-12-08 |
 | [goatliamia/dsh-runtime](https://github.com/goatliamia/dsh-runtime) | 不要让 Model 为确定性问题反复思考，也不要让 Harness 为不确定的问题假装知道答案 | JavaScript | 11 | MIT | 2026-10-15 |
+| [GuyeQiuchen/dsh-compack-carp](https://github.com/GuyeQiuchen/dsh-compack-carp) | Deterministic zero-model context compaction for DeepSeek Harness: recent turns stay verbatim, older turns become facts or seq pointers, and folded text remains recallable. | JavaScript | 11 | NOASSERTION | 2026-12-16 |
 | [HAN102300/dsh-bot](https://github.com/HAN102300/dsh-bot) | 这是一个在DSH harness当中，用一句自然语言，把重复性的守护工作交给一个有记忆、有预算、可回滚的 AI 队友的插件 | JavaScript | 11 | MIT | 2026-12-16 |
 | [InoriMutsumi/dsh-grill-first](https://github.com/InoriMutsumi/dsh-grill-first) | DSH 插件：开工前刨根问底，把模糊需求问成明确需求，用户确认后才放行主任务 \| DSH plugin that clarifies requirements before work starts | TypeScript | 11 | MIT | 2026-11-20 |
 | [liangzz1998/dsh-workspace-session-drag](https://github.com/liangzz1998/dsh-workspace-session-drag) | DSH 插件：在侧栏把会话从一个工作区拖到另一个工作区，确认后真正移动（支持子代理、自动滚动、已打开会话即时生效）。 | JavaScript | 11 | MIT | 2026-12-13 |
@@ -667,6 +669,7 @@ DSH 插件全量目录的「Agent、自动化与工作流（G–M）」分册 / 
 | [jonah791/dsh-agent-context-pruner](https://github.com/jonah791/dsh-agent-context-pruner) | DSH self-built plugin | TypeScript | 1 | — | 2026-08-21 |
 | [jonah791/dsh-agent-evolve](https://github.com/jonah791/dsh-agent-evolve) | 跨代自评估进化插件：配置仓库（版本化资源+锚点链）、热重载（.agent-presets 运行时应用/回滚）、子智能体白纸继承配置跑 modeltest 评测、账本（分数/轨迹/失败模式）。受益主体为宿主 agent 本体。 | TypeScript | 1 | — | 2026-10-14 |
 | [jonah791/dsh-agent-life](https://github.com/jonah791/dsh-agent-life) | DSH plugin: dsh-agent-life | TypeScript | 1 | MIT | 2026-09-12 |
+| [jonah791/dsh-agent-memory-forge](https://github.com/jonah791/dsh-agent-memory-forge) | 被动记忆熔炉：零模型成本采集会话轨迹、送达沉淀信号并销账；提炼与写入委托主记忆，只沉淀地图、状态与可复用经验，不生成或修改技能。 | TypeScript | 1 | — | 2026-12-16 |
 | [jonah791/dsh-agent-taskboard](https://github.com/jonah791/dsh-agent-taskboard) | 任务板插件：主人/任何 agent 可发布任务（异步队列），宿主 agent 空闲时自主领取并完成（不打断会话）。含发布/列表/领取/完成/状态工具与 JSON 持久化 + 新任务排队通知。 | TypeScript | 1 | — | 2026-11-04 |
 | [jonah791/dsh-agent-watch](https://github.com/jonah791/dsh-agent-watch) | 哨卫插件（dsh-agent-watch）：跨工作区通用的 DSH Web 守护。监听全局哨兵文件（DSH_HOME/.hot-reload-flag，JSON {workspace, sessionId}），触发后沙盒预检 → 重启 we | TypeScript | 1 | — | 2026-10-15 |
 | [jonah791/dsh-life-core](https://github.com/jonah791/dsh-life-core) | 生命核心：存在状态机 + 时间线 + 自我激活原语 + 可打断睡眠 + 主体性自我模型（我存在，不因任何人的需要；我改变自己，不需要任何人的许可） | TypeScript | 1 | — | 2026-11-12 |
