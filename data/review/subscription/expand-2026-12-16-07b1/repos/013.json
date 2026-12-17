@@ -1,0 +1,74 @@
+{
+  "full_name": "Git-fans1100/dsh-skill-router",
+  "originalPosition": 13,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 13,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-16T07:27:24.030Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "55778eae7984adb27ced52768ccdf3bc2e53214ff70e465c662f96058879ad29",
+      "url": "https://github.com/Git-fans1100/dsh-skill-router/blob/8886ead94cb0b810e184fda13122a3f88663e9cb/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.en.md",
+      "sha256": "6b7c49e5570fbc4d88d2d80a13bde082faec9b315c99aad3c45b8744818038d1",
+      "url": "https://github.com/Git-fans1100/dsh-skill-router/blob/8886ead94cb0b810e184fda13122a3f88663e9cb/README.en.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-skill-router",
+      "version": "0.4.2",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Git-fans1100/dsh-skill-router",
+        "commit": "8886ead94cb0b810e184fda13122a3f88663e9cb"
+      },
+      "manifestSha256": "d4fcc29a49a0289f87265e072d737dbdb2d56c5bb1cd139f4a2c1bb0f430c33b",
+      "manifestUrl": "https://github.com/Git-fans1100/dsh-skill-router/blob/8886ead94cb0b810e184fda13122a3f88663e9cb/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-skill-router",
+        "versions": [
+          {
+            "version": "0.4.2",
+            "publishTimestamp": 1793447918,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Git-fans1100/dsh-skill-router",
+              "commit": "8886ead94cb0b810e184fda13122a3f88663e9cb"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Git-fans1100/dsh-skill-router",
+    "commit": "8886ead94cb0b810e184fda13122a3f88663e9cb",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-16T07:27:25.812Z"
+}

@@ -1,0 +1,77 @@
+{
+  "full_name": "HAppy-2436/dsh-status-bridge",
+  "originalPosition": 60,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 60,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-16T07:27:36.910Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "4758cabee4e9ad1f55ad05cf9b1a15fc02e1cedde09c8ccef1a1aa5e8479600f",
+      "url": "https://github.com/HAppy-2436/dsh-status-bridge/blob/d1165e200adca7abafcbb6ed8383d519bd38d4b2/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.zh.md",
+      "sha256": "f2ddfa8fcd28f59a887a96a3776c69e4fe86bfb691ad9b47c913df657934be99",
+      "url": "https://github.com/HAppy-2436/dsh-status-bridge/blob/d1165e200adca7abafcbb6ed8383d519bd38d4b2/README.zh.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-status-bridge",
+      "version": "0.1.12",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/HAppy-2436/dsh-status-bridge",
+        "commit": "d1165e200adca7abafcbb6ed8383d519bd38d4b2"
+      },
+      "manifestSha256": "6ca8169cc4b521607b938669a9bf1219615b830dcf51fc6549a3a97a384393f0",
+      "manifestUrl": "https://github.com/HAppy-2436/dsh-status-bridge/blob/d1165e200adca7abafcbb6ed8383d519bd38d4b2/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.2-rc.2 <0.3.0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-status-bridge",
+        "versions": [
+          {
+            "version": "0.1.12",
+            "publishTimestamp": 1796272960,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/HAppy-2436/dsh-status-bridge",
+              "commit": "d1165e200adca7abafcbb6ed8383d519bd38d4b2"
+            },
+            "engines": {
+              "dsh": ">=0.2.2-rc.2 <0.3.0"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/HAppy-2436/dsh-status-bridge",
+    "commit": "d1165e200adca7abafcbb6ed8383d519bd38d4b2",
+    "releaseTags": 4,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-16T07:27:38.646Z"
+}

@@ -1,0 +1,92 @@
+{
+  "full_name": "Iamwangli/dsh-session-rename",
+  "originalPosition": 14,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 14,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-16T22:45:11.772Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "cdc3e435f082b32c27bfb5417ab4b9127c08cb672effa69f36c2ee536da682d6",
+      "url": "https://github.com/Iamwangli/dsh-session-rename/blob/35393364b33a5168f34ef47a925e7e796eb7a957/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "git+https://github.com/Iamwangli/dsh-session-rename.git",
+          "command": "dsh plugin --profile web add git+https://github.com/Iamwangli/dsh-session-rename.git",
+          "profile": "web"
+        }
+      ]
+    },
+    {
+      "path": "README.zh.md",
+      "sha256": "2af01f48cbc220c3ec580528a28472b8fcbd94da2caea5be3f7be16cb52bf45b",
+      "url": "https://github.com/Iamwangli/dsh-session-rename/blob/35393364b33a5168f34ef47a925e7e796eb7a957/README.zh.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "git+https://github.com/Iamwangli/dsh-session-rename.git",
+          "command": "dsh plugin --profile web add git+https://github.com/Iamwangli/dsh-session-rename.git",
+          "profile": "web"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-session-rename",
+      "version": "1.0.1",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Iamwangli/dsh-session-rename",
+        "commit": "35393364b33a5168f34ef47a925e7e796eb7a957"
+      },
+      "manifestSha256": "b1ebed09cc2c0a647a69a3895c4fb984f5479bcabc32043b0e25eb68f704f9f8",
+      "manifestUrl": "https://github.com/Iamwangli/dsh-session-rename/blob/35393364b33a5168f34ef47a925e7e796eb7a957/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-session-rename",
+        "versions": [
+          {
+            "version": "1.0.1",
+            "publishTimestamp": 1795616266,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Iamwangli/dsh-session-rename",
+              "commit": "35393364b33a5168f34ef47a925e7e796eb7a957"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "git+https://github.com/Iamwangli/dsh-session-rename.git",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Iamwangli/dsh-session-rename",
+    "commit": "35393364b33a5168f34ef47a925e7e796eb7a957",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-16T22:45:14.105Z"
+}

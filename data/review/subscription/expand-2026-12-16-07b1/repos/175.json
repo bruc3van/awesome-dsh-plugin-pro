@@ -1,0 +1,95 @@
+{
+  "full_name": "Houraiji9/dsh-grok-build",
+  "originalPosition": 175,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 175,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-16T07:28:06.334Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "75355da4183b183998b99d9c5cd199d1295cf5e02430cc8644638999ea2ad8eb",
+      "url": "https://github.com/Houraiji9/dsh-grok-build/blob/66ea068b85ec49285d2e092aac75ce3022611fc5/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "https://github.com/Houraiji9/dsh-grok-build",
+          "command": "dsh plugin --profile web add github:Houraiji9/dsh-grok-build",
+          "profile": "web"
+        }
+      ]
+    },
+    {
+      "path": "README.zh.md",
+      "sha256": "b861fb304f49da5a7e433aa51c2ea74639d29e13fb1bd8830a3010a243590b6f",
+      "url": "https://github.com/Houraiji9/dsh-grok-build/blob/66ea068b85ec49285d2e092aac75ce3022611fc5/README.zh.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "https://github.com/Houraiji9/dsh-grok-build",
+          "command": "dsh plugin --profile web add github:Houraiji9/dsh-grok-build",
+          "profile": "web"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-grok-build",
+      "version": "1.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Houraiji9/dsh-grok-build",
+        "commit": "66ea068b85ec49285d2e092aac75ce3022611fc5"
+      },
+      "manifestSha256": "e214413041ad0b3b679a6fde5474378f475831d4a40e9e3fe22faed9e84a6358",
+      "manifestUrl": "https://github.com/Houraiji9/dsh-grok-build/blob/66ea068b85ec49285d2e092aac75ce3022611fc5/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.0-rc.2",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-grok-build",
+        "versions": [
+          {
+            "version": "1.1.0",
+            "publishTimestamp": 1795808355,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Houraiji9/dsh-grok-build",
+              "commit": "66ea068b85ec49285d2e092aac75ce3022611fc5"
+            },
+            "engines": {
+              "dsh": ">=0.2.0-rc.2"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "https://github.com/Houraiji9/dsh-grok-build",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Houraiji9/dsh-grok-build",
+    "commit": "66ea068b85ec49285d2e092aac75ce3022611fc5",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-16T07:28:07.955Z"
+}

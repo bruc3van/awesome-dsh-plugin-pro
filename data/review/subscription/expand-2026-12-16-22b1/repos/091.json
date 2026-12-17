@@ -1,0 +1,58 @@
+{
+  "full_name": "Jegozhou/dsh-excalidraw",
+  "originalPosition": 91,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 91,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-16T22:45:40.827Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "4bbceff8a7e020ad929bd9737ecc35470fb8e302a1f441c49b1f70c33fa32f1c",
+      "url": "https://github.com/Jegozhou/dsh-excalidraw/blob/02ff68df28247779f60925218f92fc8d76bf46ab/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    },
+    {
+      "path": "test/e2e/README.md",
+      "sha256": "afa5bbb3db661bb63185b5461cc45dd858878b1268e263cfc91afa53cc66473c",
+      "url": "https://github.com/Jegozhou/dsh-excalidraw/blob/02ff68df28247779f60925218f92fc8d76bf46ab/test/e2e/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-excalidraw",
+      "version": "0.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Jegozhou/dsh-excalidraw",
+        "commit": "02ff68df28247779f60925218f92fc8d76bf46ab"
+      },
+      "manifestSha256": "39279f1f7573298bcb2ced5f7eb7dad314f2a2c054fa75582a51a4b32cea4665",
+      "manifestUrl": "https://github.com/Jegozhou/dsh-excalidraw/blob/02ff68df28247779f60925218f92fc8d76bf46ab/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Jegozhou/dsh-excalidraw",
+    "commit": "02ff68df28247779f60925218f92fc8d76bf46ab",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "manual_install_review",
+  "finishedAt": "2026-12-16T22:45:43.330Z"
+}

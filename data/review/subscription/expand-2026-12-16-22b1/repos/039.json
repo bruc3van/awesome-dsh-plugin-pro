@@ -1,0 +1,160 @@
+{
+  "full_name": "IridensityGray/dsh-session-notify",
+  "originalPosition": 39,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 39,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-16T22:45:20.970Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "c23b35663068153e474bc4607d080292bd473d765bc25997a4433ce9b6daf32c",
+      "url": "https://github.com/IridensityGray/dsh-session-notify/blob/f4274230d8b7093cd161ffe782621d1f39a8bad9/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "@iridensity_gray/dsh-session-notify",
+          "command": "dsh plugin --profile desktop add @iridensity_gray/dsh-session-notify",
+          "profile": "desktop"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@iridensity_gray/dsh-session-notify",
+      "version": "2.0.1",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/IridensityGray/dsh-session-notify",
+        "commit": "f4274230d8b7093cd161ffe782621d1f39a8bad9"
+      },
+      "manifestSha256": "7533dbcb8284f49bcbeddd17804fd74fe37b825e9103e9fa45440af7e92b565c",
+      "manifestUrl": "https://github.com/IridensityGray/dsh-session-notify/blob/f4274230d8b7093cd161ffe782621d1f39a8bad9/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.2-rc.5",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "@iridensity_gray/dsh-session-notify",
+        "versions": [
+          {
+            "version": "2.0.1",
+            "publishTimestamp": 1796088017,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/IridensityGray/dsh-session-notify",
+              "commit": "f4274230d8b7093cd161ffe782621d1f39a8bad9"
+            },
+            "engines": {
+              "dsh": ">=0.2.2-rc.5"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "target": "@iridensity_gray/dsh-session-notify",
+      "origin": "npm",
+      "name": "@iridensity_gray/dsh-session-notify",
+      "status": "eligible_metadata",
+      "plugin": {
+        "name": "@iridensity_gray/dsh-session-notify",
+        "title": {
+          "en": "Conversation pause reminders",
+          "zh": "对话停止提醒"
+        },
+        "description": {
+          "en": "Reminds you when a conversation pauses: a Windows notification, a short chime, and a small clickable card at the top-right of the screen. Covers waiting for a choice, waiting for approval, a finished turn, an idle conversation, and errors or interruptions, across every workspace. The bell at the sidebar foot toggles each reminder kind, sets the idle delay, and plays tests.",
+          "zh": "会话暂停时提醒你：弹出 Windows 通知、播放提示音，并在屏幕右上角显示可点击的小卡片。覆盖「等你选择选项」「等你授权」「任务完成」「空闲等待输入」「出错/中断」五种情况，监控所有工作区、所有会话。点侧栏底部的铃铛可以开关每种提醒、调整空闲判定时长和测试效果。"
+        },
+        "homepage": "https://github.com/IridensityGray/dsh-session-notify#readme",
+        "repository": {
+          "url": "https://github.com/IridensityGray/dsh-session-notify"
+        },
+        "metadata": {
+          "keywords": [
+            "dsh",
+            "dsh-plugin",
+            "harness",
+            "notification",
+            "desktop"
+          ]
+        },
+        "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzNiIgaGVpZ2h0PSIzNiIgdmlld0JveD0iMCAwIDM2IDM2Ij48cGF0aCBkPSJNMTEgMjQuMlYxNy40YTcgNyAwIDAgMSAxNCAwdjYuOGwxLjYgMi40YS45LjkgMCAwIDEtLjc2IDEuNEgxMC4xNmEuOS45IDAgMCAxLS43Ni0xLjRMMTEgMjQuMnoiIGZpbGw9IiMzYTZlYTUiLz48cGF0aCBkPSJNMTUuNiAyOS4zYTIuNiAyLjYgMCAwIDAgNC44IDAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzNhNmVhNSIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48Y2lyY2xlIGN4PSIyNS40IiBjeT0iMTEuMiIgcj0iNS4yIiBmaWxsPSIjZTg1NDNmIi8+PHBhdGggZD0iTTI1LjQgOC40djMuNCIgc3Ryb2tlPSIjZmZmZmZmIiBzdHJva2Utd2lkdGg9IjEuOSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PGNpcmNsZSBjeD0iMjUuNCIgY3k9IjE0LjIiIHI9IjEuMTUiIGZpbGw9IiNmZmZmZmYiLz48L3N2Zz4=",
+        "versions": [
+          {
+            "version": "2.0.1",
+            "publishTimestamp": 1796087855,
+            "source": {
+              "type": "npm"
+            },
+            "engines": {
+              "dsh": ">=0.2.2-rc.5"
+            }
+          },
+          {
+            "version": "2.0.0",
+            "publishTimestamp": 1796087438,
+            "source": {
+              "type": "npm"
+            }
+          }
+        ]
+      },
+      "registrySha256": "f9e81d7a32cf46f28c2cfc8331843a8f5abfedfe4791fff0db56dce7c68c779c",
+      "evidence": [
+        {
+          "name": "@iridensity_gray/dsh-session-notify",
+          "version": "2.0.1",
+          "tarball": "https://registry.npmjs.org/@iridensity_gray/dsh-session-notify/-/dsh-session-notify-2.0.1.tgz",
+          "integrity": "sha512-VchLxhqNds3TV5MKauuItV+s6ZF1lb5JJn5AuVz6cSln+aFYqZKIdlb7mjjNO2WBdGqToSW8ihDfYSN9c5CJ6A=="
+        },
+        {
+          "name": "@iridensity_gray/dsh-session-notify",
+          "version": "2.0.0",
+          "tarball": "https://registry.npmjs.org/@iridensity_gray/dsh-session-notify/-/dsh-session-notify-2.0.0.tgz",
+          "integrity": "sha512-FqZcBINEFtNAt3THgCS1i6aJs/IsRDKkBtAUVczYnf3szVvFMB7TZtJODoSEv+qfTDywNIzMIZls04fU/BHPoQ=="
+        }
+      ],
+      "diagnostics": [
+        {
+          "name": "@iridensity_gray/dsh-session-notify",
+          "code": "icon_optimized",
+          "status": "info",
+          "reason": "内嵌 SVG 图标精简或转为不超过 72px 的 WebP",
+          "inputSha256": "63deec0b0c1d52ae923432a3b1210f7ca5a4374ee9723c2eb1c492929263d2fc",
+          "outputSha256": "870b5f3217a636accb608c18ecc906df13c4ea84395049a881d20256347b4e85",
+          "inputBytes": 526,
+          "outputBytes": 509
+        }
+      ],
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "@iridensity_gray/dsh-session-notify",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/IridensityGray/dsh-session-notify",
+    "commit": "f4274230d8b7093cd161ffe782621d1f39a8bad9",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-16T22:45:23.938Z"
+}

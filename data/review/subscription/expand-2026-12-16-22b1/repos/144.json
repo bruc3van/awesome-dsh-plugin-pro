@@ -1,0 +1,62 @@
+{
+  "full_name": "JoeEmp/plan-ex",
+  "originalPosition": 144,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 144,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-16T22:46:00.915Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "388884dfec8fa6dd1b268da57c76496bb70f82ae504a7bdb3533b901d4ee31aa",
+      "url": "https://github.com/JoeEmp/plan-ex/blob/81878b91c6e6781d8cb48bb7e29a1960a452fa3c/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "git+https://github.com/JoeEmp/plan-ex.git",
+          "command": "dsh plugin add git+https://github.com/JoeEmp/plan-ex.git",
+          "profile": "default"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-plugin-plan-ex",
+      "version": "0.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/JoeEmp/plan-ex",
+        "commit": "81878b91c6e6781d8cb48bb7e29a1960a452fa3c"
+      },
+      "manifestSha256": "0198fc75e0d327c586280770664303da8cb2f70a243ea65908c9ae39d0b56b9b",
+      "manifestUrl": "https://github.com/JoeEmp/plan-ex/blob/81878b91c6e6781d8cb48bb7e29a1960a452fa3c/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "git+https://github.com/JoeEmp/plan-ex.git",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/JoeEmp/plan-ex",
+    "commit": "81878b91c6e6781d8cb48bb7e29a1960a452fa3c",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-16T22:46:02.926Z"
+}

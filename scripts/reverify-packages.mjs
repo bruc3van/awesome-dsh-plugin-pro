@@ -27,7 +27,7 @@
 import { appendFile, readFile, writeFile } from 'node:fs/promises';
 import { dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { extractInstallTargets, npmBase } from './readme-install.mjs';
+import { classify, extractInstallTargets, npmBase } from './readme-install.mjs';
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const README_NAMES = ['README.md', 'readme.md', 'README.zh-CN.md', 'README_zh.md', 'README_CN.md', 'README.zh.md', 'README-EN.md', 'README_EN.md'];
@@ -42,6 +42,59 @@ const jsonReportPath = jsonReportArg?.slice('--json-report='.length);
 export const SUBPAGE_READMES = {
   'tiwe0/geochat': ['plugins/deepseek-harness/README.md'],
   'chenamel/deterministic-pixel-art': ['integrations/dsh/README.md'],
+  'binarytape/littlepress': ['integrations/README.md'],
+  'zxjc-niusile/paperloom': ['paperloom-dsh/README.md'],
+  'beatapi/beatapi-agent-plugin': ['harness/README.md'],
+  'hieupt1904/project-flow-explainer': ['dsh-plugin/README.md'],
+  'xthingillu-sketch/dsh-mnemos-continuity': ['INSTALL.md'],
+  'kinneeeyqaq/dsh-plugins': ['packages/dailycycle/README.md', 'packages/learnloop/README.md'],
+  'agentearth-ai/agentearth-integrations': ['dsh/agentearth/README.md'],
+  'westwall586/dsh-westwall-plugins': ['packages/friendly-expression/README.md'],
+  'littlemosquito123/reportgem-global-research': ['dsh-plugin/README.md'],
+  'panjingyang7-cmd/jd-agent': ['jd-agent/README.md'],
+  'goshawkgggg/dsh-fork': ['packages/dsh-fork/README.md'],
+  'eastyy/dsh-git': ['packages/html-editor/README.md', 'packages/version-bubble/README.md'],
+  'goldenloaf24h/browserpaw': ['plugins/browserpaw-dsh/README.md'],
+  'lukstei/dsh-plugins': [
+    'packages/dsh-client-favicon/README.md',
+    'packages/dsh-client-hint-quote/README.md',
+    'packages/dsh-client-kanban/README.md',
+    'packages/dsh-client-notify/README.md',
+    'packages/dsh-client-review-git/README.md',
+    'packages/dsh-client-session-tabs/README.md',
+    'packages/dsh-log/README.md',
+    'packages/dsh-schedule-script/README.md',
+    'packages/dsh-scratch-dir/README.md',
+    'packages/dsh-session-handoff/README.md',
+    'packages/dsh-sidecar/README.md',
+    'packages/dsh-yaml-workflow/README.md',
+  ],
+  'kangyishuai/dsh-plugins': [
+    'packages/advisor/README.md',
+    'packages/artifacts/README.md',
+    'packages/btw/README.md',
+    'packages/casefile/README.md',
+    'packages/next-step/README.md',
+    'packages/projects/README.md',
+    'packages/session-delete/README.md',
+    'packages/session-rewind/README.md',
+  ],
+};
+
+export const README_GITHUB_ALIASES = {
+  'chenxy-dev/dsh-palm-plugin': ['chenxy-dev/dsh-web-remote'],
+  'pref2rence/dsh-mermaid': ['preference-cmd/dsh-mermaid'],
+  'd0ublechess/dsh-todo-progress-guard': ['laochenfeizhai/dsh-todo-progress-guard'],
+  'rjp718/dsh-genoffice-captain': ['rajpaulsingh6-stack/dsh-genoffice-captain'],
+  'rushxai/dsh-camera': ['ilovecnxx/dsh-camera'],
+  'viboanko/dsh-tz-switch': ['caffrey-li/dsh-tz-switch'],
+  'xintrace/dsh-skill-manager': ['yixin2021/dsh-skill-manager'],
+  'heykarld/dsh-everything-oauth': ['kam74515-boop/dsh-everything-oauth'],
+  'heykarld/dsh-show-me-how-much': ['kam74515-boop/dsh-show-me-how-much'],
+  'pref2rence/dsh-antigravity': ['preference-cmd/dsh-antigravity'],
+  'terry-code-lab/dsh-mermaid-web': ['terrywangcode/dsh-mermaid-web'],
+  'wjt-dev/dsh-plugin-veriscope': ['4444wjt/dsh-plugin-veriscope'],
+  'yunado/dsh-local-qol': ['Yunado/dsh-qwen-local-qol'],
 };
 
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
@@ -68,6 +121,10 @@ export function verifyReadmeText(slug, record, text) {
   if ((record.install_mode ?? 'command') === 'manual') return { problems, notes };
 
   const [owner, repo] = slug.split('/');
+  text = text
+    .replace(/<owner>/gi, owner)
+    .replace(/<repo>/gi, repo)
+    .replace(/#<(?:[\w-]*commit[\w-]*|完整commit)>/gi, '#');
   const { picks, found, segments } = extractInstallTargets(text, { owner, repo, maxTargets: Infinity });
   const extractedKeys = new Set(picks.map((p) => normalKey(p.source)));
   // One package can be documented under several profiles (web / desktop /
@@ -103,11 +160,20 @@ export function verifyReadmeText(slug, record, text) {
   // slashes (`#path:/x` ≡ `#path:x`).
   const githubNorm = (s) => {
     const [repoPart, ...refs] = githubBare(s).replace(/^github:/i, '').split('#');
+    const segments = repoPart.split('/').filter(Boolean);
+    const slashPath = segments.length > 2 ? segments.slice(2).join('/') : '';
+    const repo = segments.slice(0, 2).join('/');
     const paths = refs.flatMap((r) => r.split('&')).filter((p) => /path/i.test(p)).map((p) => p.replace(/^path:\/*/i, 'path:').replace(/\/+$/, ''));
-    return paths.length ? repoPart.toLowerCase() + '#' + paths.join('&') : repoPart.toLowerCase();
+    if (slashPath && !paths.length) paths.push(`path:${slashPath}`);
+    return paths.length ? repo.toLowerCase() + '#' + paths.join('&') : repo.toLowerCase();
+  };
+  const gitUrlGithubNorm = (s) => {
+    const match = /^git\+https:\/\/github\.com\/([\w.-]+\/[\w.-]+?)(?:\.git)?\/?(?:#(\S+))?$/i.exec(s);
+    if (!match) return null;
+    return githubNorm(`github:${match[1]}${match[2] ? `#${match[2]}` : ''}`);
   };
   const upstreamTokens = new Set(
-    found.flatMap((f) => [f.target, npmBase(f.target), githubNorm(f.target)]),
+    found.flatMap((f) => [f.target, npmBase(f.target), githubNorm(f.target), githubNorm(f.cls.source), gitUrlGithubNorm(f.target)].filter(Boolean)),
   );
   for (const { command } of segments) {
     const addM = /(?:^|\s)add\s+/.exec(command);
@@ -119,8 +185,17 @@ export function verifyReadmeText(slug, record, text) {
         upstreamTokens.add(stripped);
         upstreamTokens.add(npmBase(stripped));
         upstreamTokens.add(githubNorm(stripped));
+        const cls = classify(stripped);
+        if (cls.kind === 'github') upstreamTokens.add(githubNorm(cls.source));
+        const gitUrlNorm = gitUrlGithubNorm(stripped);
+        if (gitUrlNorm) upstreamTokens.add(gitUrlNorm);
       }
     }
+  }
+  const gitInstallUrlRe = /git\+https:\/\/github\.com\/[\w.-]+\/[\w.-]+(?:\.git)?#[^\s"')\]]*path:[^\s"')\]]+/gi;
+  for (const match of text.matchAll(gitInstallUrlRe)) {
+    const normalized = gitUrlGithubNorm(match[0]);
+    if (normalized) upstreamTokens.add(normalized);
   }
   // Paste-string presence: a README may document the install target only as a
   // paste name — plugin-panel prose ("Add plugin, enter `ds-bot`"), a bare
@@ -131,16 +206,17 @@ export function verifyReadmeText(slug, record, text) {
   // documented. Command freshness is meaningless there (no candidates), so
   // only presence is checked.
   const proseTokens = new Set();
-  if (segments.length === 0) {
-    let fenceM;
-    const fenceRe = /```[^\n]*\n([\s\S]*?)```/g;
-    while ((fenceM = fenceRe.exec(text))) {
-      for (const line of fenceM[1].split('\n')) if (line.trim()) proseTokens.add(line.trim());
-    }
-    let inlineM;
-    const inlineRe = /`([^`\n]+)`/g;
-    while ((inlineM = inlineRe.exec(text))) proseTokens.add(inlineM[1]);
+  let fenceM;
+  const fenceRe = /```[^\n]*\n([\s\S]*?)```/g;
+  while ((fenceM = fenceRe.exec(text))) {
+    for (const line of fenceM[1].split('\n')) if (line.trim()) proseTokens.add(line.trim());
   }
+  let inlineM;
+  const inlineRe = /`([^`\n]+)`/g;
+  while ((inlineM = inlineRe.exec(text))) proseTokens.add(inlineM[1]);
+  const npmInstallProse =
+    /install(?:ed)?\s+from\s+npm|installed\s+through\s+the\s+plugin\s+manager/i.test(text) ||
+    /安装源是\s*(?:\*\*)?npm(?:\*\*)?|从\s*npm\s*安装|插件.{0,30}包名填|包名填/i.test(text);
   const escapeRe = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
   const mentionsNeedle = (needle, tokens) => {
     if (!needle) return false;
@@ -163,6 +239,19 @@ export function verifyReadmeText(slug, record, text) {
     for (const token of proseTokens) if (selfReleaseRe.test(token)) return true;
     return selfReleaseRe.test(text);
   };
+  const selfRepoUrlRe = new RegExp(`https://github\\.com/${escapeRe(slug)}(?:\\.git)?(?=$|[^\\w/.-])`, 'i');
+  const hasGuiSelfRepoInstall = () => {
+    const lines = text.split(/\r?\n/);
+    for (const [index, line] of lines.entries()) {
+      if (!selfRepoUrlRe.test(line)) continue;
+      const window = lines.slice(Math.max(0, index - 4), index + 5).join('\n');
+      if (/install|安装|add plugin|添加插件|plugin manager|插件管理|repository address|仓库地址/i.test(window)) return true;
+    }
+    return false;
+  };
+  const hasSelfReferenceInstallProse = () =>
+    /(?:plugin manager|add plugin|install|安装|插件)[\s\S]{0,160}this (?:directory|repository)|this (?:directory|repository)[\s\S]{0,160}(?:plugin manager|add plugin|install|安装|插件)/i.test(text) ||
+    /(?:plugin manager|add plugin|install|安装|插件)[\s\S]{0,160}(?:本仓库|当前仓库)|(?:本仓库|当前仓库)[\s\S]{0,160}(?:plugin manager|add plugin|install|安装|插件)/i.test(text);
 
   for (const pkg of record.packages ?? []) {
     const key = normalKey(pkg.source);
@@ -193,6 +282,19 @@ export function verifyReadmeText(slug, record, text) {
         mentionsNeedle(npmBase(payload), proseTokens) ||
         mentionsNeedle(payload, proseTokens) ||
         mentionsNeedle(githubSlug, proseTokens));
+    const npmProseDocumented =
+      pkg.source.startsWith('npm:') &&
+      npmInstallProse &&
+      mentionsNeedle(npmBase(payload), proseTokens);
+    const inlinePathDocumented =
+      pkg.source.startsWith('github:') &&
+      pkg.source.includes('#path:') &&
+      mentionsNeedle(payload, proseTokens);
+    const selfRepoProseDocumented = bareSelfRepo && (hasGuiSelfRepoInstall() || hasSelfReferenceInstallProse());
+    const aliasDocumented =
+      pkg.source.startsWith('github:') &&
+      (README_GITHUB_ALIASES[slug] ?? []).some((alias) => upstreamTokens.has(githubNorm(alias)));
+    const exactUrlDocumented = pkg.source.startsWith('url:') && text.includes(payload);
     const stillDocumented =
       selfRepo ||
       manifestFallback ||
@@ -201,6 +303,11 @@ export function verifyReadmeText(slug, record, text) {
       upstreamTokens.has(npmBase(payload)) ||
       upstreamTokens.has(githubNorm(payload)) ||
       proseDocumented ||
+      npmProseDocumented ||
+      inlinePathDocumented ||
+      selfRepoProseDocumented ||
+      aliasDocumented ||
+      exactUrlDocumented ||
       (bareSelfRepo && hasSelfReleaseUrl());
     if (!stillDocumented) {
       problems.push(`${slug}: recorded target ${pkg.source} is no longer documented in the upstream README — update or drop the mapping`);
@@ -242,6 +349,10 @@ export function verifyReadmeText(slug, record, text) {
           if (/^--profile$/i.test(t)) { i++; continue; }
           if (/^-/.test(t)) continue;
           if (/^github:/i.test(t)) { out.push('gh:' + githubNorm(t)); continue; }
+          const gitUrlNorm = gitUrlGithubNorm(t);
+          if (gitUrlNorm) { out.push('gh:' + gitUrlNorm); continue; }
+          const cls = classify(t);
+          if (cls.kind === 'github') { out.push('gh:' + githubNorm(cls.source)); continue; }
           out.push('npm:' + npmBase(t));
         }
         return out.sort().join('|');
@@ -307,7 +418,6 @@ async function main() {
   async function fetchReadme(slug) {
     if (readmeCache.has(slug)) return readmeCache.get(slug);
     const branch = branchBySlug.get(slug) ?? 'main';
-    const candidates = [...(SUBPAGE_READMES[slug] ?? []), ...README_NAMES];
     const fetchOne = async (name) => {
       const url = `https://raw.githubusercontent.com/${slug}/${branch}/${name}`;
       for (let tries = 0; tries < 2; tries++) {
@@ -333,7 +443,16 @@ async function main() {
       return null;
     };
     const attempt = async () => {
-      for (const name of candidates) {
+      const subpages = SUBPAGE_READMES[slug] ?? [];
+      if (subpages.length) {
+        const parts = [];
+        for (const name of subpages) {
+          const text = await fetchOne(name);
+          if (text !== null) parts.push(text);
+        }
+        if (parts.length) return parts.join('\n\n');
+      }
+      for (const name of README_NAMES) {
         const text = await fetchOne(name);
         if (text !== null) return text;
       }

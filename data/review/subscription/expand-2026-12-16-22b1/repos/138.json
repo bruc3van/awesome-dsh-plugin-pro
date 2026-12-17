@@ -1,0 +1,78 @@
+{
+  "full_name": "Joanna521/dsh-bigfile-clear",
+  "originalPosition": 138,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 138,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-16T22:45:58.023Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "d3158daffcb91be32c690846446b60d439f204a954af44bf2534268d8c04b09f",
+      "url": "https://github.com/Joanna521/dsh-bigfile-clear/blob/339f0b3230a9dd0200cd77655a90b37478b3b38c/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "https://github.com/Joanna521/dsh-bigfile-clear",
+          "command": "dsh plugin add github:Joanna521/dsh-bigfile-clear",
+          "profile": "default"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-bigfile-clear",
+      "version": "1.0.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Joanna521/dsh-bigfile-clear",
+        "commit": "339f0b3230a9dd0200cd77655a90b37478b3b38c"
+      },
+      "manifestSha256": "4ff67d5830f3b42c2256467ed5b8bbfe12c49bee34036a3dbd26d8bca1adb9c7",
+      "manifestUrl": "https://github.com/Joanna521/dsh-bigfile-clear/blob/339f0b3230a9dd0200cd77655a90b37478b3b38c/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-bigfile-clear",
+        "versions": [
+          {
+            "version": "1.0.0",
+            "publishTimestamp": 1796721229,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Joanna521/dsh-bigfile-clear",
+              "commit": "339f0b3230a9dd0200cd77655a90b37478b3b38c"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "https://github.com/Joanna521/dsh-bigfile-clear",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Joanna521/dsh-bigfile-clear",
+    "commit": "339f0b3230a9dd0200cd77655a90b37478b3b38c",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-16T22:46:00.049Z"
+}

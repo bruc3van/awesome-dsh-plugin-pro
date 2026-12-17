@@ -1,0 +1,92 @@
+{
+  "full_name": "Iamwangli/dsh-composer-expand",
+  "originalPosition": 13,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 13,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-16T22:45:11.030Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "c5ea85ec12f525e99528d7f068b61f1258232641b991dc0dfc1b2833c4cb16c7",
+      "url": "https://github.com/Iamwangli/dsh-composer-expand/blob/37086ba824d02425b2c871d8a170bef035c4c4f5/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "git+https://github.com/Iamwangli/dsh-composer-expand.git",
+          "command": "dsh plugin --profile web add git+https://github.com/Iamwangli/dsh-composer-expand.git",
+          "profile": "web"
+        }
+      ]
+    },
+    {
+      "path": "README.zh.md",
+      "sha256": "cd00f638036c04fbcc3250e2c36e57e90952673174831de23bac936022c05ac9",
+      "url": "https://github.com/Iamwangli/dsh-composer-expand/blob/37086ba824d02425b2c871d8a170bef035c4c4f5/README.zh.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "git+https://github.com/Iamwangli/dsh-composer-expand.git",
+          "command": "dsh plugin --profile web add git+https://github.com/Iamwangli/dsh-composer-expand.git",
+          "profile": "web"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-composer-expand",
+      "version": "1.0.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Iamwangli/dsh-composer-expand",
+        "commit": "37086ba824d02425b2c871d8a170bef035c4c4f5"
+      },
+      "manifestSha256": "ce4aa043d7c8003d5400338d329d7a08e710bedfbc3a83211a360e105f16f3db",
+      "manifestUrl": "https://github.com/Iamwangli/dsh-composer-expand/blob/37086ba824d02425b2c871d8a170bef035c4c4f5/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-composer-expand",
+        "versions": [
+          {
+            "version": "1.0.0",
+            "publishTimestamp": 1795614539,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Iamwangli/dsh-composer-expand",
+              "commit": "37086ba824d02425b2c871d8a170bef035c4c4f5"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "git+https://github.com/Iamwangli/dsh-composer-expand.git",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Iamwangli/dsh-composer-expand",
+    "commit": "37086ba824d02425b2c871d8a170bef035c4c4f5",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-16T22:45:13.462Z"
+}

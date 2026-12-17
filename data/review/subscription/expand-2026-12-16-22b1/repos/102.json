@@ -1,0 +1,74 @@
+{
+  "full_name": "Jfreey/dsh-opencode-go-usage",
+  "originalPosition": 102,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 102,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-16T22:45:44.670Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "e65ca96a1579d6da4f1f9ee33a24739679b713e6dde757603bd0deaebe44986c",
+      "url": "https://github.com/Jfreey/dsh-opencode-go-usage/blob/f0ca5f65cf12dfde6d9774fdb6c5413e785cb66c/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.zh.md",
+      "sha256": "4a1880e7776a5bd8b0984e6c8c30aaecbc6b8f70c8a441cdf330040884283266",
+      "url": "https://github.com/Jfreey/dsh-opencode-go-usage/blob/f0ca5f65cf12dfde6d9774fdb6c5413e785cb66c/README.zh.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-opencode-go-usage",
+      "version": "1.0.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Jfreey/dsh-opencode-go-usage",
+        "commit": "f0ca5f65cf12dfde6d9774fdb6c5413e785cb66c"
+      },
+      "manifestSha256": "61e6ee030abe3a065b58ccdd3226bc5aeda49c843e19d81accb10f022f66341a",
+      "manifestUrl": "https://github.com/Jfreey/dsh-opencode-go-usage/blob/f0ca5f65cf12dfde6d9774fdb6c5413e785cb66c/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-opencode-go-usage",
+        "versions": [
+          {
+            "version": "1.0.0",
+            "publishTimestamp": 1793856547,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Jfreey/dsh-opencode-go-usage",
+              "commit": "f0ca5f65cf12dfde6d9774fdb6c5413e785cb66c"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Jfreey/dsh-opencode-go-usage",
+    "commit": "f0ca5f65cf12dfde6d9774fdb6c5413e785cb66c",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-16T22:45:46.950Z"
+}

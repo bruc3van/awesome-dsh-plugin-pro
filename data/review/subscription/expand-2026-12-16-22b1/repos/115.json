@@ -1,0 +1,66 @@
+{
+  "full_name": "Jihao2048/dsh-cpu-guard",
+  "originalPosition": 115,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 115,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-16T22:45:49.661Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "ef5d6d23feff33a4026d243d28c6c98c5bfa1604c8217ef95575d130db0f4879",
+      "url": "https://github.com/Jihao2048/dsh-cpu-guard/blob/3f5ded96ed9b5a8e919b678346965d2bed1b5095/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-cpu-guard",
+      "version": "1.0.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Jihao2048/dsh-cpu-guard",
+        "commit": "3f5ded96ed9b5a8e919b678346965d2bed1b5095"
+      },
+      "manifestSha256": "9685d47c050ebeded349f74e344709b5bb8945035dd2dbdc08cb56c653235f63",
+      "manifestUrl": "https://github.com/Jihao2048/dsh-cpu-guard/blob/3f5ded96ed9b5a8e919b678346965d2bed1b5095/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-cpu-guard",
+        "versions": [
+          {
+            "version": "1.0.0",
+            "publishTimestamp": 1797145225,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Jihao2048/dsh-cpu-guard",
+              "commit": "3f5ded96ed9b5a8e919b678346965d2bed1b5095"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Jihao2048/dsh-cpu-guard",
+    "commit": "3f5ded96ed9b5a8e919b678346965d2bed1b5095",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-16T22:45:51.663Z"
+}

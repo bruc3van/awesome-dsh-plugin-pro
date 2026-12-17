@@ -1,0 +1,144 @@
+{
+  "full_name": "GuyeQiuchen/dsh-jiyiti-memory",
+  "originalPosition": 47,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 47,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-16T07:27:32.937Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "1d8b53dcc2277d6319e626e48ec0c6fe3ac5e8560363c5c320313fa4dd58b4c4",
+      "url": "https://github.com/GuyeQiuchen/dsh-jiyiti-memory/blob/ddc942410179d74bdb8240d6eafdc081b05b9851/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "dsh-jiyiti-memory",
+          "command": "dsh plugin --profile web add dsh-jiyiti-memory",
+          "profile": "web"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-jiyiti-memory",
+      "version": "1.2.1",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/GuyeQiuchen/dsh-jiyiti-memory",
+        "commit": "ddc942410179d74bdb8240d6eafdc081b05b9851"
+      },
+      "manifestSha256": "8be72bb766a9df429a9fc0aa40ff649bc29dec1a12ee377e3aa16133b8b7e3b0",
+      "manifestUrl": "https://github.com/GuyeQiuchen/dsh-jiyiti-memory/blob/ddc942410179d74bdb8240d6eafdc081b05b9851/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-jiyiti-memory",
+        "versions": [
+          {
+            "version": "1.2.1",
+            "publishTimestamp": 1797248770,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/GuyeQiuchen/dsh-jiyiti-memory",
+              "commit": "ddc942410179d74bdb8240d6eafdc081b05b9851"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "target": "dsh-jiyiti-memory",
+      "origin": "npm",
+      "name": "dsh-jiyiti-memory",
+      "status": "eligible_metadata",
+      "plugin": {
+        "name": "dsh-jiyiti-memory",
+        "title": {
+          "en": "Fish memory (compact)",
+          "zh": "肥鱼记忆体（精简版）"
+        },
+        "description": {
+          "en": "One small memory block per session instead of a full dump: persona read from SOUL.md (none if the page has no persona section), house rules plus one hard rule, top index entries and recent log, with on-demand recall tools.",
+          "zh": "每轮只注入一小段记忆：人设（从 SOUL.md 读，不写就没有）、家规与一行铁律、索引前几条、最近动态；细节用 mem_recall 按需取（命中给那一节），写回用 mem_log / mem_page。"
+        },
+        "author": "GuyeQiuchen",
+        "homepage": "https://github.com/GuyeQiuchen/dsh-jiyiti-memory#readme",
+        "repository": {
+          "url": "https://github.com/GuyeQiuchen/dsh-jiyiti-memory"
+        },
+        "metadata": {
+          "keywords": [
+            "dsh",
+            "deepseek-harness",
+            "memory",
+            "long-term-memory",
+            "compaction",
+            "recall",
+            "agent-memory"
+          ]
+        },
+        "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJGaXNoIG1lbW9yeSI+PHJlY3Qgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiByeD0iMTQiIGZpbGw9IiMxMjNBNEQiLz48cGF0aCBkPSJNMTIgMzRjOC0xMCAyMC0xMiAyOC02IDQgMyA2IDcgNCAxMS0yIDQtNyA2LTEyIDYtOCAwLTE2LTQtMjAtMTF6IiBmaWxsPSIjNEZDM0U4Ii8+PHBhdGggZD0iTTQ0IDM5bDEwIDgtMTIgMSAyLTl6IiBmaWxsPSIjMkU5QkM1Ii8+PGNpcmNsZSBjeD0iMjEiIGN5PSIzMyIgcj0iMi42IiBmaWxsPSIjMEIyNDMwIi8+PHBhdGggZD0iTTggNDRjNiA0IDE0IDYgMjIgNSIgc3Ryb2tlPSIjN0ZFMEZGIiBzdHJva2Utd2lkdGg9IjIiIGZpbGw9Im5vbmUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjwvc3ZnPg==",
+        "versions": [
+          {
+            "version": "1.2.1",
+            "publishTimestamp": 1797248975,
+            "source": {
+              "type": "npm"
+            }
+          }
+        ]
+      },
+      "registrySha256": "ce4dd81438a1adade9c97457da47d7a4efc9636fdabb8cd649b8524c96315938",
+      "evidence": [
+        {
+          "name": "dsh-jiyiti-memory",
+          "version": "1.2.1",
+          "tarball": "https://registry.npmjs.org/dsh-jiyiti-memory/-/dsh-jiyiti-memory-1.2.1.tgz",
+          "integrity": "sha512-W7oCzxEVheasTp5e6YS8f/FMyDS/6Oiv7Ncapo3oF30jDK/Llekrx36MjxlvmyK1+AZZF2cu47hRCYTXOyFVBA=="
+        }
+      ],
+      "diagnostics": [
+        {
+          "name": "dsh-jiyiti-memory",
+          "code": "icon_optimized",
+          "status": "info",
+          "reason": "内嵌 SVG 图标精简或转为不超过 72px 的 WebP",
+          "inputSha256": "a1055c295dc970750e662c9a2c484a8ee4168ec93c60697112c461222b2a48b7",
+          "outputSha256": "35bd08dfe76fcb60988bb9d653ac692e45d6d7452930ee6f5feedf3be34b1c85",
+          "inputBytes": 459,
+          "outputBytes": 442
+        }
+      ],
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "dsh-jiyiti-memory",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/GuyeQiuchen/dsh-jiyiti-memory",
+    "commit": "ddc942410179d74bdb8240d6eafdc081b05b9851",
+    "releaseTags": 10,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-16T07:27:34.529Z"
+}

@@ -1,0 +1,40 @@
+{
+  "full_name": "HometownVoyager/dsh-pdf-editor",
+  "originalPosition": 165,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 165,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-16T07:28:04.208Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "03396767802ff3d5eea8e2a3b7ba236c00cdf86957491c9a69360944bf9d8c35",
+      "url": "https://github.com/HometownVoyager/dsh-pdf-editor/blob/f43b3a9133853e6b85169755529679a04518e158/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/HometownVoyager/dsh-pdf-editor",
+    "commit": "f43b3a9133853e6b85169755529679a04518e158",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "rootManifest": {
+    "name": "@dsh-external/dsh-pdf-editor",
+    "version": "0.0.1",
+    "dsh": null,
+    "engines": null
+  },
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-16T07:28:05.666Z"
+}

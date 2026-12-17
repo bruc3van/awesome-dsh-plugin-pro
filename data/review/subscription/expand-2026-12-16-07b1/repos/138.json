@@ -1,0 +1,69 @@
+{
+  "full_name": "Heresy0/dsh-redframe-digitizer",
+  "originalPosition": 138,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 138,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-16T07:27:57.125Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "de33ab1bfa8946a926d774b91654063165d6c1d9a9f388d3dd48abe3965b1869",
+      "url": "https://github.com/Heresy0/dsh-redframe-digitizer/blob/c2513d5e354d3797219b087cdba28f2a05b470a4/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-redframe-digitizer",
+      "version": "0.5.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Heresy0/dsh-redframe-digitizer",
+        "commit": "c2513d5e354d3797219b087cdba28f2a05b470a4"
+      },
+      "manifestSha256": "2e5fd38fd9d439d86f2b7496184286a95138d96aaa13d62a46ac7ae8597f894a",
+      "manifestUrl": "https://github.com/Heresy0/dsh-redframe-digitizer/blob/c2513d5e354d3797219b087cdba28f2a05b470a4/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.2-rc.3 <0.3.0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-redframe-digitizer",
+        "versions": [
+          {
+            "version": "0.5.0",
+            "publishTimestamp": 1794757892,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Heresy0/dsh-redframe-digitizer",
+              "commit": "c2513d5e354d3797219b087cdba28f2a05b470a4"
+            },
+            "engines": {
+              "dsh": ">=0.2.2-rc.3 <0.3.0"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Heresy0/dsh-redframe-digitizer",
+    "commit": "c2513d5e354d3797219b087cdba28f2a05b470a4",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-16T07:27:58.445Z"
+}

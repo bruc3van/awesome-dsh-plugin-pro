@@ -1,0 +1,107 @@
+{
+  "full_name": "catcatchcatast/dsh-remote-hosts",
+  "originalPosition": 2,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 2,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-16T22:45:06.670Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "17fb40a897ca495cd9c6d1d5b1776d44de53fd5ea34f014c5f27df2bbfb61231",
+      "url": "https://github.com/catcatchcatast/dsh-remote-hosts/blob/72624133636da9e83e8d159167de962fa1fe110c/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-remote-hosts",
+      "version": "0.2.0-rc.2",
+      "path": "packages/remote-hosts",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/catcatchcatast/dsh-remote-hosts",
+        "commit": "72624133636da9e83e8d159167de962fa1fe110c",
+        "path": "packages/remote-hosts"
+      },
+      "manifestSha256": "1f0e99b0447df1560cf8667b60aa3d6f7e233c27df92a8b1e3cd1ffddfd96351",
+      "manifestUrl": "https://github.com/catcatchcatast/dsh-remote-hosts/blob/72624133636da9e83e8d159167de962fa1fe110c/packages/remote-hosts/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": "0.2.2-rc.5 || 0.3.0-rc.2",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-remote-hosts",
+        "versions": [
+          {
+            "version": "0.2.0-rc.2",
+            "publishTimestamp": 1797389644,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/catcatchcatast/dsh-remote-hosts",
+              "commit": "72624133636da9e83e8d159167de962fa1fe110c",
+              "path": "packages/remote-hosts"
+            },
+            "engines": {
+              "dsh": "0.2.2-rc.5 || 0.3.0-rc.2"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-runtime-interface",
+      "version": "0.1.0-rc.2",
+      "path": "packages/runtime-interface",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/catcatchcatast/dsh-remote-hosts",
+        "commit": "72624133636da9e83e8d159167de962fa1fe110c",
+        "path": "packages/runtime-interface"
+      },
+      "manifestSha256": "34dc3453a47cad9370d4e0ed6932cf017d6d0f8fbb9d2ccf43d43989d1796cdc",
+      "manifestUrl": "https://github.com/catcatchcatast/dsh-remote-hosts/blob/72624133636da9e83e8d159167de962fa1fe110c/packages/runtime-interface/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": "0.2.2-rc.5 || 0.3.0-rc.2",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-runtime-interface",
+        "versions": [
+          {
+            "version": "0.1.0-rc.2",
+            "publishTimestamp": 1797389644,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/catcatchcatast/dsh-remote-hosts",
+              "commit": "72624133636da9e83e8d159167de962fa1fe110c",
+              "path": "packages/runtime-interface"
+            },
+            "engines": {
+              "dsh": "0.2.2-rc.5 || 0.3.0-rc.2"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/catcatchcatast/dsh-remote-hosts",
+    "commit": "72624133636da9e83e8d159167de962fa1fe110c",
+    "releaseTags": 4,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-16T22:45:10.235Z"
+}

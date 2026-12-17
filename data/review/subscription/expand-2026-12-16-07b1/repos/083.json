@@ -1,0 +1,74 @@
+{
+  "full_name": "HYLZJU/dsh-notepad",
+  "originalPosition": 83,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 83,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-16T07:27:42.865Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "e0a9498dca5f35ab2e68319aca93a768d0fcf8be5e107807913cdf2f3e2de558",
+      "url": "https://github.com/HYLZJU/dsh-notepad/blob/c031ecf7fafe26bbae33273a8a8d4e1cd9d7b71a/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    },
+    {
+      "path": "README_EN.md",
+      "sha256": "7257cdbfbff4ca138d93ef56c96466b3305143de7d0faedc51b14302833e8d40",
+      "url": "https://github.com/HYLZJU/dsh-notepad/blob/c031ecf7fafe26bbae33273a8a8d4e1cd9d7b71a/README_EN.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-notepad",
+      "version": "0.1.6",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/HYLZJU/dsh-notepad",
+        "commit": "c031ecf7fafe26bbae33273a8a8d4e1cd9d7b71a"
+      },
+      "manifestSha256": "e77a194769a24b84066fd92daed88604f6b80a0f061158587a9f012105387278",
+      "manifestUrl": "https://github.com/HYLZJU/dsh-notepad/blob/c031ecf7fafe26bbae33273a8a8d4e1cd9d7b71a/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-notepad",
+        "versions": [
+          {
+            "version": "0.1.6",
+            "publishTimestamp": 1795250288,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/HYLZJU/dsh-notepad",
+              "commit": "c031ecf7fafe26bbae33273a8a8d4e1cd9d7b71a"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/HYLZJU/dsh-notepad",
+    "commit": "c031ecf7fafe26bbae33273a8a8d4e1cd9d7b71a",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-16T07:27:44.771Z"
+}

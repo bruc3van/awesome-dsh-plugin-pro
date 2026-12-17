@@ -1,0 +1,66 @@
+{
+  "full_name": "HUHUhim/dsh-taskbar-badge",
+  "originalPosition": 78,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 78,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-16T07:27:41.463Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "3be5cf1b7ed8569548d954869469bfea2dbb007a059b4ed4912d353ffa44437e",
+      "url": "https://github.com/HUHUhim/dsh-taskbar-badge/blob/8ba054868293a2bda8834d6b4e9e2ec1a5760403/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-taskbar-badge",
+      "version": "0.2.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/HUHUhim/dsh-taskbar-badge",
+        "commit": "8ba054868293a2bda8834d6b4e9e2ec1a5760403"
+      },
+      "manifestSha256": "7503b063a16b1669f1786feb72b33a76922db1d4a3a143e1e6a6e16087c227d5",
+      "manifestUrl": "https://github.com/HUHUhim/dsh-taskbar-badge/blob/8ba054868293a2bda8834d6b4e9e2ec1a5760403/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-taskbar-badge",
+        "versions": [
+          {
+            "version": "0.2.0",
+            "publishTimestamp": 1795491472,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/HUHUhim/dsh-taskbar-badge",
+              "commit": "8ba054868293a2bda8834d6b4e9e2ec1a5760403"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/HUHUhim/dsh-taskbar-badge",
+    "commit": "8ba054868293a2bda8834d6b4e9e2ec1a5760403",
+    "releaseTags": 3,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-16T07:27:42.864Z"
+}

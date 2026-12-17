@@ -1,0 +1,77 @@
+{
+  "full_name": "JiuXiangZ/dsh-folder-grant",
+  "originalPosition": 132,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 132,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-16T22:45:55.627Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "4b0e886261b5148d11866829d53f377a5c59955aa6d50ff39075f9c026dd6d4f",
+      "url": "https://github.com/JiuXiangZ/dsh-folder-grant/blob/8a305d89f2eb4f22a8f055672f6a1e336c580276/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    },
+    {
+      "path": "README.en.md",
+      "sha256": "1e0c763783e305174dd8163f21acc9c866d48527494c9de79e294a44f4af58a9",
+      "url": "https://github.com/JiuXiangZ/dsh-folder-grant/blob/8a305d89f2eb4f22a8f055672f6a1e336c580276/README.en.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-folder-grant",
+      "version": "0.7.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/JiuXiangZ/dsh-folder-grant",
+        "commit": "8a305d89f2eb4f22a8f055672f6a1e336c580276"
+      },
+      "manifestSha256": "16208a865d525441a2720ae9f498641712bf4fabe676e1e9e6459aa962fcdbac",
+      "manifestUrl": "https://github.com/JiuXiangZ/dsh-folder-grant/blob/8a305d89f2eb4f22a8f055672f6a1e336c580276/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.2-rc.2 <0.4.0-0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-folder-grant",
+        "versions": [
+          {
+            "version": "0.7.0",
+            "publishTimestamp": 1797343643,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/JiuXiangZ/dsh-folder-grant",
+              "commit": "8a305d89f2eb4f22a8f055672f6a1e336c580276"
+            },
+            "engines": {
+              "dsh": ">=0.2.2-rc.2 <0.4.0-0"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/JiuXiangZ/dsh-folder-grant",
+    "commit": "8a305d89f2eb4f22a8f055672f6a1e336c580276",
+    "releaseTags": 11,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-16T22:45:58.023Z"
+}

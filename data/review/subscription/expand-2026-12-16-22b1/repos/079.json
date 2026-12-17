@@ -1,0 +1,66 @@
+{
+  "full_name": "James7665/dsh-postbox",
+  "originalPosition": 79,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 79,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-16T22:45:36.687Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "59f59ee9256e68bd61538b3cb0a0fc9163056d05c33c680f22f1aa329d980446",
+      "url": "https://github.com/James7665/dsh-postbox/blob/00567fb4b994d3ee42ae8d64e0aaf107325450e6/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-postbox",
+      "version": "0.2.5",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/James7665/dsh-postbox",
+        "commit": "00567fb4b994d3ee42ae8d64e0aaf107325450e6"
+      },
+      "manifestSha256": "2a3d5b3f9b8221a02548f8475ffe87e2260bb665766adf42343cb59e35bd394b",
+      "manifestUrl": "https://github.com/James7665/dsh-postbox/blob/00567fb4b994d3ee42ae8d64e0aaf107325450e6/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-postbox",
+        "versions": [
+          {
+            "version": "0.2.5",
+            "publishTimestamp": 1796086523,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/James7665/dsh-postbox",
+              "commit": "00567fb4b994d3ee42ae8d64e0aaf107325450e6"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/James7665/dsh-postbox",
+    "commit": "00567fb4b994d3ee42ae8d64e0aaf107325450e6",
+    "releaseTags": 5,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-16T22:45:38.705Z"
+}

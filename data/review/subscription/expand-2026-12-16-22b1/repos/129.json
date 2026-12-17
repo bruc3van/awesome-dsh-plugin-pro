@@ -1,0 +1,78 @@
+{
+  "full_name": "JioCNMoon/dsh-plugin-rea",
+  "originalPosition": 129,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 129,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-16T22:45:54.813Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "92e52dab1f6dcbf2f3df24463952f0672d7dfc6851ee801c803b0e688f47ef12",
+      "url": "https://github.com/JioCNMoon/dsh-plugin-rea/blob/e4e223e3b30e62a5e9a7bd137332a4fb4d3d175b/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "https://github.com/JioCNMoon/dsh-plugin-rea",
+          "command": "dsh plugin --profile web add github:JioCNMoon/dsh-plugin-rea",
+          "profile": "web"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-plugin-rea-android",
+      "version": "1.0.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/JioCNMoon/dsh-plugin-rea",
+        "commit": "e4e223e3b30e62a5e9a7bd137332a4fb4d3d175b"
+      },
+      "manifestSha256": "e5de9eee8c67f93bbe60265b591cf58d3575d3cd0520b91a344e0c75d82a9f3b",
+      "manifestUrl": "https://github.com/JioCNMoon/dsh-plugin-rea/blob/e4e223e3b30e62a5e9a7bd137332a4fb4d3d175b/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-plugin-rea-android",
+        "versions": [
+          {
+            "version": "1.0.0",
+            "publishTimestamp": 1797222588,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/JioCNMoon/dsh-plugin-rea",
+              "commit": "e4e223e3b30e62a5e9a7bd137332a4fb4d3d175b"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "https://github.com/JioCNMoon/dsh-plugin-rea",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/JioCNMoon/dsh-plugin-rea",
+    "commit": "e4e223e3b30e62a5e9a7bd137332a4fb4d3d175b",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-16T22:45:56.725Z"
+}

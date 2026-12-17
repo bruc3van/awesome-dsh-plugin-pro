@@ -1,0 +1,97 @@
+{
+  "full_name": "Hanfei799/dsh-balance-chip",
+  "originalPosition": 106,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 106,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-16T07:27:49.127Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "3417e036dc6af3ad6e3be2e556ab967574f328791eceb9f33cd92096ffce11d0",
+      "url": "https://github.com/Hanfei799/dsh-balance-chip/blob/f933db2095a727d61b938739b1448c336d0a2296/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "@hanfei799/dsh-balance-chip",
+          "command": "dsh plugin --profile web add @hanfei799/dsh-balance-chip",
+          "profile": "web"
+        },
+        {
+          "install": "https://github.com/Hanfei799/dsh-balance-chip",
+          "command": "dsh plugin --profile web add github:Hanfei799/dsh-balance-chip",
+          "profile": "web"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@hanfei799/dsh-balance-chip",
+      "version": "1.6.1",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Hanfei799/dsh-balance-chip",
+        "commit": "f933db2095a727d61b938739b1448c336d0a2296"
+      },
+      "manifestSha256": "6120adfbc9e2e203da6fc5513143d2690cc14a50e5428a9340e44542da37b402",
+      "manifestUrl": "https://github.com/Hanfei799/dsh-balance-chip/blob/f933db2095a727d61b938739b1448c336d0a2296/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.2-rc.1",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "@hanfei799/dsh-balance-chip",
+        "versions": [
+          {
+            "version": "1.6.1",
+            "publishTimestamp": 1795840367,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Hanfei799/dsh-balance-chip",
+              "commit": "f933db2095a727d61b938739b1448c336d0a2296"
+            },
+            "engines": {
+              "dsh": ">=0.2.2-rc.1"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "target": "@hanfei799/dsh-balance-chip",
+      "origin": "npm",
+      "status": "source_not_found",
+      "reason": "npm registry 404"
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "@hanfei799/dsh-balance-chip",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    },
+    {
+      "code": "documented_target_not_mapped",
+      "target": "https://github.com/Hanfei799/dsh-balance-chip",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Hanfei799/dsh-balance-chip",
+    "commit": "f933db2095a727d61b938739b1448c336d0a2296",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-16T07:27:50.644Z"
+}

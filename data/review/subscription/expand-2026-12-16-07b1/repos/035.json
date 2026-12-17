@@ -1,0 +1,77 @@
+{
+  "full_name": "GoshawkGGGG/dsh-safe-tool",
+  "originalPosition": 35,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 35,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-16T07:27:29.243Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "8e962a1af3e2cbce92827519a16ae86e46689256350453d6679dcc4c9bfe8862",
+      "url": "https://github.com/GoshawkGGGG/dsh-safe-tool/blob/e393b6e9af7aa09bc19e6d59953b714b564fa413/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    },
+    {
+      "path": "README.en.md",
+      "sha256": "a2318ecd6d76f00e8ea9fcd633a53933f641e5d1bdfdc81a79788860266b7989",
+      "url": "https://github.com/GoshawkGGGG/dsh-safe-tool/blob/e393b6e9af7aa09bc19e6d59953b714b564fa413/README.en.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-safe-tool",
+      "version": "0.3.0-rc.1",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/GoshawkGGGG/dsh-safe-tool",
+        "commit": "e393b6e9af7aa09bc19e6d59953b714b564fa413"
+      },
+      "manifestSha256": "0245e13f02ab689ec5b843f0b52fa8d9b9d45402456ce5bc6876fa64cf3eb78a",
+      "manifestUrl": "https://github.com/GoshawkGGGG/dsh-safe-tool/blob/e393b6e9af7aa09bc19e6d59953b714b564fa413/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.3.0-rc.2 <0.4.0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": false,
+      "plugin": {
+        "name": "dsh-safe-tool",
+        "versions": [
+          {
+            "version": "0.3.0-rc.1",
+            "publishTimestamp": 1797386244,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/GoshawkGGGG/dsh-safe-tool",
+              "commit": "e393b6e9af7aa09bc19e6d59953b714b564fa413"
+            },
+            "engines": {
+              "dsh": ">=0.3.0-rc.2 <0.4.0"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/GoshawkGGGG/dsh-safe-tool",
+    "commit": "e393b6e9af7aa09bc19e6d59953b714b564fa413",
+    "releaseTags": 5,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-16T07:27:30.951Z"
+}

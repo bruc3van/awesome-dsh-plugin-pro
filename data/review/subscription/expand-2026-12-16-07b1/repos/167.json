@@ -1,0 +1,50 @@
+{
+  "full_name": "HometownVoyager/dsh-step-fpga",
+  "originalPosition": 167,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 167,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-16T07:28:04.523Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "c8cb5a65ae48ac82e07abe2488b4e1768c7924e768033bc6dc767e33b6960250",
+      "url": "https://github.com/HometownVoyager/dsh-step-fpga/blob/f960e3896e86d6cedc16f841a4dddd81112ac016/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@local/dsh-step-fpga",
+      "version": "1.0.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/HometownVoyager/dsh-step-fpga",
+        "commit": "f960e3896e86d6cedc16f841a4dddd81112ac016"
+      },
+      "manifestSha256": "93efa3ff723a01463ad50ef9fb6d98409978dea8f3ed580613e10b4bb103024f",
+      "manifestUrl": "https://github.com/HometownVoyager/dsh-step-fpga/blob/f960e3896e86d6cedc16f841a4dddd81112ac016/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/HometownVoyager/dsh-step-fpga",
+    "commit": "f960e3896e86d6cedc16f841a4dddd81112ac016",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-16T07:28:06.031Z"
+}

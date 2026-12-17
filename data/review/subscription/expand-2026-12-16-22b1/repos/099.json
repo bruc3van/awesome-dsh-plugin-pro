@@ -1,0 +1,161 @@
+{
+  "full_name": "Jessicaisleep/dsh-bilibili-pull",
+  "originalPosition": 99,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 99,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-16T22:45:43.512Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "38980200943baace67338d2f9b8eab47a344f785c523e284dc43e64fbd9322eb",
+      "url": "https://github.com/Jessicaisleep/dsh-bilibili-pull/blob/d4b420ac351350767c40a10890ec80b403a2df7e/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "git+https://github.com/Jessicaisleep/dsh-bilibili-pull",
+          "command": "dsh plugin --profile web add git+https://github.com/Jessicaisleep/dsh-bilibili-pull",
+          "profile": "web"
+        },
+        {
+          "install": "dsh-bilibili-pull",
+          "command": "dsh plugin --profile web add dsh-bilibili-pull",
+          "profile": "web"
+        }
+      ]
+    },
+    {
+      "path": "README.zh.md",
+      "sha256": "e1a9a1224e928f894489a5d2e3a604b8d51c86f930a1594acdf5f60eaaae0fd5",
+      "url": "https://github.com/Jessicaisleep/dsh-bilibili-pull/blob/d4b420ac351350767c40a10890ec80b403a2df7e/README.zh.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "git+https://github.com/Jessicaisleep/dsh-bilibili-pull",
+          "command": "dsh plugin --profile web add git+https://github.com/Jessicaisleep/dsh-bilibili-pull",
+          "profile": "web"
+        },
+        {
+          "install": "dsh-bilibili-pull",
+          "command": "dsh plugin --profile web add dsh-bilibili-pull",
+          "profile": "web"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-bilibili-pull",
+      "version": "0.8.1",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Jessicaisleep/dsh-bilibili-pull",
+        "commit": "d4b420ac351350767c40a10890ec80b403a2df7e"
+      },
+      "manifestSha256": "99622b3c6f0e73ef3d5e1c5881d52a6b2f4526c6254596a875fbb9a0e9bd2053",
+      "manifestUrl": "https://github.com/Jessicaisleep/dsh-bilibili-pull/blob/d4b420ac351350767c40a10890ec80b403a2df7e/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.1.0-rc.6 <0.4.0-0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-bilibili-pull",
+        "versions": [
+          {
+            "version": "0.8.1",
+            "publishTimestamp": 1797108580,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Jessicaisleep/dsh-bilibili-pull",
+              "commit": "d4b420ac351350767c40a10890ec80b403a2df7e"
+            },
+            "engines": {
+              "dsh": ">=0.1.0-rc.6 <0.4.0-0"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "target": "dsh-bilibili-pull",
+      "origin": "npm",
+      "name": "dsh-bilibili-pull",
+      "status": "eligible_metadata",
+      "plugin": {
+        "name": "dsh-bilibili-pull",
+        "title": "dsh-bilibili-pull",
+        "description": "DeepSeek Harness tool plugin: analyze Bilibili videos — transcript first, subtitle-driven keyframes, model summaries",
+        "author": "Jessicaisleep",
+        "homepage": "https://github.com/Jessicaisleep/dsh-bilibili-pull",
+        "repository": {
+          "url": "https://github.com/Jessicaisleep/dsh-bilibili-pull"
+        },
+        "metadata": {
+          "keywords": [
+            "deepseek-harness",
+            "dsh",
+            "plugin",
+            "bilibili",
+            "video",
+            "tool",
+            "cordis"
+          ]
+        },
+        "versions": [
+          {
+            "version": "0.8.1",
+            "publishTimestamp": 1797108988,
+            "source": {
+              "type": "npm"
+            },
+            "engines": {
+              "dsh": ">=0.1.0-rc.6 <0.4.0-0"
+            }
+          }
+        ]
+      },
+      "registrySha256": "948a310a588f69c0c4a3ad89359cfec35cd2010b62a16da3cab54600d0727d5b",
+      "evidence": [
+        {
+          "name": "dsh-bilibili-pull",
+          "version": "0.8.1",
+          "tarball": "https://registry.npmjs.org/dsh-bilibili-pull/-/dsh-bilibili-pull-0.8.1.tgz",
+          "integrity": "sha512-KmoXK+D6uJm8Kr3Tjg3ClrsYV+Hxc1CxFQ7NVUdVDA6/WPGGi2Uz3wCvybqGu3Uuh9ZoNCKXHAkce63D0Y0/tg=="
+        }
+      ],
+      "diagnostics": [],
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "git+https://github.com/Jessicaisleep/dsh-bilibili-pull",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    },
+    {
+      "code": "documented_target_not_mapped",
+      "target": "dsh-bilibili-pull",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Jessicaisleep/dsh-bilibili-pull",
+    "commit": "d4b420ac351350767c40a10890ec80b403a2df7e",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-16T22:45:46.062Z"
+}

@@ -104,15 +104,6 @@ jobs:
         if: steps.release.outputs.ready == 'true'
         id: publish
         run: node scripts/publish-npm-feed.mjs --publish
-      - name: Refresh jsDelivr feed aliases
-        if: steps.release.outputs.ready == 'true'
-        timeout-minutes: 2
-        run: |
-          for feed_alias in awesome-dsh-plugin-feed@latest awesome-dsh-plugin-feed; do
-            for feed_file in data/market-catalog-v4.json data/packages.json data/plugin-selection-meta.json; do
-              curl --fail --silent --show-error "https://purge.jsdelivr.net/npm/$feed_alias/$feed_file"
-            done
-          done
       # A single fire-and-forget sync ping is not enough: on 2026-11-25 it ran
       # eleven seconds after npm publish, before the registry propagated, synced
       # zero versions, and the mirror served the previous feed for nearly an
@@ -123,3 +114,11 @@ jobs:
         if: steps.release.outputs.ready == 'true'
         timeout-minutes: 22
         run: node scripts/await-npm-mirror-sync.mjs "${{ steps.publish.outputs.feed_version }}"
+      # jsDelivr resolves @latest through a version-metadata cache whose upper
+      # lag is ten minutes. Purging before that window can cache the previous
+      # release as latest again for twelve hours, so the purge is gated on the
+      # npm publish time and verified through x-jsd-version.
+      - name: Refresh jsDelivr feed aliases
+        if: steps.release.outputs.ready == 'true'
+        timeout-minutes: 15
+        run: node scripts/purge-jsdelivr-feed.mjs "${{ steps.publish.outputs.feed_version }}"

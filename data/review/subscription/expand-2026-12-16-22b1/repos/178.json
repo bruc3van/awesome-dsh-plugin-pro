@@ -1,0 +1,66 @@
+{
+  "full_name": "KK-SUPERstar/dsh-email-Bot",
+  "originalPosition": 178,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 178,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-16T22:46:13.379Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "5bf9cb51eb074089d342715af155294d9a078cc94ea52b9a5ed6f73ef31a4a36",
+      "url": "https://github.com/KK-SUPERstar/dsh-email-Bot/blob/0c2d1a0f05f1c9fc211696d76d8beccbfa69970c/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@k-superstar/dsh-email",
+      "version": "1.0.1",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/KK-SUPERstar/dsh-email-Bot",
+        "commit": "0c2d1a0f05f1c9fc211696d76d8beccbfa69970c"
+      },
+      "manifestSha256": "4b1f0c39c7b73a0405a348b668dadc55eab663da9691269ea5218876a135ddaa",
+      "manifestUrl": "https://github.com/KK-SUPERstar/dsh-email-Bot/blob/0c2d1a0f05f1c9fc211696d76d8beccbfa69970c/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "@k-superstar/dsh-email",
+        "versions": [
+          {
+            "version": "1.0.1",
+            "publishTimestamp": 1797248467,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/KK-SUPERstar/dsh-email-Bot",
+              "commit": "0c2d1a0f05f1c9fc211696d76d8beccbfa69970c"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/KK-SUPERstar/dsh-email-Bot",
+    "commit": "0c2d1a0f05f1c9fc211696d76d8beccbfa69970c",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-16T22:46:15.506Z"
+}

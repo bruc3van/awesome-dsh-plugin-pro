@@ -1,0 +1,50 @@
+{
+  "full_name": "Harua79/dsh-balance-ledger",
+  "originalPosition": 115,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 115,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-16T07:27:50.667Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "adeb6c2bbbe010da6050590858b3caee4d6a794dced7fced2798279e4ac109de",
+      "url": "https://github.com/Harua79/dsh-balance-ledger/blob/cd32e27c2c1df8aec48374983d6af460c406ac55/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@local/dsh-balance-ledger",
+      "version": "1.0.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Harua79/dsh-balance-ledger",
+        "commit": "cd32e27c2c1df8aec48374983d6af460c406ac55"
+      },
+      "manifestSha256": "f157f0c2e30431a97561cfadd6b781e73d0fa52c80cb772965f12016775c25e1",
+      "manifestUrl": "https://github.com/Harua79/dsh-balance-ledger/blob/cd32e27c2c1df8aec48374983d6af460c406ac55/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Harua79/dsh-balance-ledger",
+    "commit": "cd32e27c2c1df8aec48374983d6af460c406ac55",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "manual_install_review",
+  "finishedAt": "2026-12-16T07:27:52.103Z"
+}

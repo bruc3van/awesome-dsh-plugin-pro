@@ -1,0 +1,69 @@
+{
+  "full_name": "GerdonMa/dsh-webdav-sync",
+  "originalPosition": 4,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 4,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-16T07:27:20.864Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "71a443763d8374bfb9b95c8511952c30b2bc0a21663be3d7714ea24c9e8fb024",
+      "url": "https://github.com/GerdonMa/dsh-webdav-sync/blob/c67a898d794d8a8a7f87b71710edc1dafb906acc/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-webdav-sync",
+      "version": "0.2.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/GerdonMa/dsh-webdav-sync",
+        "commit": "c67a898d794d8a8a7f87b71710edc1dafb906acc"
+      },
+      "manifestSha256": "6625a1faf7955460298d3f8e0d151ac23976ecc736f1f56b13f67509fe76b337",
+      "manifestUrl": "https://github.com/GerdonMa/dsh-webdav-sync/blob/c67a898d794d8a8a7f87b71710edc1dafb906acc/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": "^0.1.7-rc.1 || ^0.2.0-rc.1",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-webdav-sync",
+        "versions": [
+          {
+            "version": "0.2.0",
+            "publishTimestamp": 1796193519,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/GerdonMa/dsh-webdav-sync",
+              "commit": "c67a898d794d8a8a7f87b71710edc1dafb906acc"
+            },
+            "engines": {
+              "dsh": "^0.1.7-rc.1 || ^0.2.0-rc.1"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/GerdonMa/dsh-webdav-sync",
+    "commit": "c67a898d794d8a8a7f87b71710edc1dafb906acc",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-16T07:27:22.573Z"
+}

@@ -42,6 +42,7 @@ export const npmBase = (name) => {
 
 export function cleanSegment(raw) {
   let line = raw.replace(/`+/g, ' ').replaceAll('**', '').trim();
+  line = line.replace(/<\/?(?:sub|sup|code|b|strong|em|i|br|p|span|div|table|tr|td|th|img|h[1-6])(?:\s[^>]*)?>/gi, ' ');
   line = line.replace(/^\s*(?:[-*+>|$~]+\s*)+/, '');
   line = line.replace(/\s+/g, ' ').trim();
   const ci = line.indexOf(' #');
@@ -134,14 +135,27 @@ export function classify(target) {
   const t = target;
   // README version placeholders are examples, not installable references.
   if (/(?:#|@)v?x\.y\.z(?:$|[&/])/i.test(t)) return { kind: 'other' };
-  if (/^github:[\w.-]+\/[\w.-]+(#\S+)?$/i.test(t)) {
-    const owner = t.slice(7).split('/')[0].toLowerCase();
+  const githubShort = /^github:([\w.-]+)\/([\w.-]+)(?:\/([\w./-]+?))?(#\S+)?$/i.exec(t);
+  if (githubShort) {
+    const owner = githubShort[1].toLowerCase();
     if (PLACEHOLDER_OWNERS.has(owner)) return { kind: 'other' };
-    return { kind: 'github', source: `github:${t.slice(7)}` };
+    const refs = [];
+    if (githubShort[4]) refs.push(githubShort[4].slice(1));
+    if (githubShort[3]) refs.push(`path:/${githubShort[3].replace(/^\/+|\/+$/g, '')}`);
+    return { kind: 'github', source: `github:${githubShort[1]}/${githubShort[2]}${refs.length ? `#${refs.join('&')}` : ''}` };
   }
   if (/^(?:git\+)?https:\/\/\S+$/.test(t)) {
     // Documentation placeholders, never a real download host.
     if (/^https:\/\/example\.(com|org)\//i.test(t)) return { kind: 'other' };
+    const githubTree = /^https:\/\/github\.com\/([\w.-]+\/[\w.-]+)\/tree\/[^/]+\/([\w./-]+?)\/?$/i.exec(t);
+    if (githubTree) {
+      return { kind: 'github', source: `github:${githubTree[1]}#path:/${githubTree[2]}` };
+    }
+    const githubUrl = /^https:\/\/github\.com\/([\w.-]+\/[\w.-]+)\/?(?:#(\S+))?$/i.exec(t);
+    if (githubUrl) {
+      const slug = githubUrl[1].replace(/\.git$/i, '');
+      return { kind: 'github', source: `github:${slug}${githubUrl[2] ? `#${githubUrl[2]}` : ''}` };
+    }
     return { kind: 'url', source: `url:${t}` };
   }
   if (
@@ -211,7 +225,8 @@ export function targetsFrom(segments) {
       break;
     }
     if (targetToken === null) continue;
-    const target = targetToken.replace(/^["']+|["']+$/g, '');
+    let target = targetToken.replace(/^["']+|["']+$/g, '');
+    target = target.replace(/@(?:\$\{[^{}]+\}|\$[A-Za-z_]\w*|%[A-Za-z_]\w*%)$/, '');
     if (target === '' || /[<>{}"'`$\\|]/.test(target)) continue;
     // Markdown code boundaries disambiguate package names from prose. Outside
     // code, retain explicit specs and a single final plain package token;
@@ -252,7 +267,7 @@ export const MAX_TARGETS = 3;
 export function isSelfTarget(f, ownerLower, repoName) {
   const t = f.target.toLowerCase();
   if (f.cls.kind === 'github') {
-    const [owner, rest = ''] = t.slice('github:'.length).split('/');
+    const [owner, rest = ''] = f.cls.source.toLowerCase().slice('github:'.length).split('/');
     const name = rest.split('#')[0].replace(/\.git$/, '');
     return owner === ownerLower || name === repoName;
   }

@@ -1,0 +1,69 @@
+{
+  "full_name": "HJ-Create-World/dsh-cineforge",
+  "originalPosition": 67,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 67,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-16T07:27:38.646Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "885c2459cf74ad685e95266fce521e736686b44e2724a0eda634f449fd507e87",
+      "url": "https://github.com/HJ-Create-World/dsh-cineforge/blob/fbc5e0eb9bb132c422134f1fe7c83aa591d711e7/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-cineforge",
+      "version": "0.5.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/HJ-Create-World/dsh-cineforge",
+        "commit": "fbc5e0eb9bb132c422134f1fe7c83aa591d711e7"
+      },
+      "manifestSha256": "522c8c2f50ad0610e0645a23a9c4bca7ccb42f68cdbf64cd272156b4e8e39eea",
+      "manifestUrl": "https://github.com/HJ-Create-World/dsh-cineforge/blob/fbc5e0eb9bb132c422134f1fe7c83aa591d711e7/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.2-rc.3",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-cineforge",
+        "versions": [
+          {
+            "version": "0.5.0",
+            "publishTimestamp": 1795653809,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/HJ-Create-World/dsh-cineforge",
+              "commit": "fbc5e0eb9bb132c422134f1fe7c83aa591d711e7"
+            },
+            "engines": {
+              "dsh": ">=0.2.2-rc.3"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/HJ-Create-World/dsh-cineforge",
+    "commit": "fbc5e0eb9bb132c422134f1fe7c83aa591d711e7",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-16T07:27:40.052Z"
+}

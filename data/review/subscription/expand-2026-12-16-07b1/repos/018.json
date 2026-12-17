@@ -1,0 +1,69 @@
+{
+  "full_name": "GlariaLuminous/dsh-canvas",
+  "originalPosition": 18,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 18,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-16T07:27:24.771Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "3fda6d37ed259a94fe7dc64b5141f97fe490d7c70f31825cd38a6db6450707d8",
+      "url": "https://github.com/GlariaLuminous/dsh-canvas/blob/291ae6bc296e6b2d1757b52c5b2c02cf038f9728/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-canvas-workbench",
+      "version": "0.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/GlariaLuminous/dsh-canvas",
+        "commit": "291ae6bc296e6b2d1757b52c5b2c02cf038f9728"
+      },
+      "manifestSha256": "74b4bb485597e3eb42aaea8bb129190db5acd270efee13abf78eda53d6b98ae9",
+      "manifestUrl": "https://github.com/GlariaLuminous/dsh-canvas/blob/291ae6bc296e6b2d1757b52c5b2c02cf038f9728/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": "0.2.1-rc.2",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-canvas-workbench",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1797009064,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/GlariaLuminous/dsh-canvas",
+              "commit": "291ae6bc296e6b2d1757b52c5b2c02cf038f9728"
+            },
+            "engines": {
+              "dsh": "0.2.1-rc.2"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/GlariaLuminous/dsh-canvas",
+    "commit": "291ae6bc296e6b2d1757b52c5b2c02cf038f9728",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-16T07:27:26.350Z"
+}

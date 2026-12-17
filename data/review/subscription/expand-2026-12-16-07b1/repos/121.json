@@ -1,0 +1,50 @@
+{
+  "full_name": "Hawking300Lee/dsh-gx-liebiao",
+  "originalPosition": 121,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 121,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-16T07:27:52.709Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "e7734ac2869dccf620013bf35fa1947260b1702741befc02505c829c3e4aa554",
+      "url": "https://github.com/Hawking300Lee/dsh-gx-liebiao/blob/5d3b5622429d5dbfefa4a58431c7aaf7c6c12a2c/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-gx-liebiao",
+      "version": "0.12",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Hawking300Lee/dsh-gx-liebiao",
+        "commit": "5d3b5622429d5dbfefa4a58431c7aaf7c6c12a2c"
+      },
+      "manifestSha256": "54ab8acde7dbcba2b62ccc0a9420db62d9ac94a1cee60edf04ea58843c4c4501",
+      "manifestUrl": "https://github.com/Hawking300Lee/dsh-gx-liebiao/blob/5d3b5622429d5dbfefa4a58431c7aaf7c6c12a2c/package.json",
+      "status": "invalid_manifest",
+      "reason": "$.plugins[0].versions[0].version must be an exact SemVer version"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Hawking300Lee/dsh-gx-liebiao",
+    "commit": "5d3b5622429d5dbfefa4a58431c7aaf7c6c12a2c",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "manual_install_review",
+  "finishedAt": "2026-12-16T07:27:54.089Z"
+}

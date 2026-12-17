@@ -1,0 +1,77 @@
+{
+  "full_name": "Irrow627/dsh-quick-actions",
+  "originalPosition": 43,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 43,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-16T22:45:22.812Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "095a42e6fc10eb8794d138cb5f5ad08766eb7d85516e0965070d6d5ceb833211",
+      "url": "https://github.com/Irrow627/dsh-quick-actions/blob/919b7fa4521e15f4e405d518a44aad67e1e7a852/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    },
+    {
+      "path": "README.en.md",
+      "sha256": "3565bdb8e596156e9aedb4917887b6d9284f38261aaac9fd6ce06f0f7c762f97",
+      "url": "https://github.com/Irrow627/dsh-quick-actions/blob/919b7fa4521e15f4e405d518a44aad67e1e7a852/README.en.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-quick-actions",
+      "version": "1.0.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Irrow627/dsh-quick-actions",
+        "commit": "919b7fa4521e15f4e405d518a44aad67e1e7a852"
+      },
+      "manifestSha256": "f76c7488177cfb59cd5d5a19ea67373b8c4d4e86ec016b1d235fe61d694e14e1",
+      "manifestUrl": "https://github.com/Irrow627/dsh-quick-actions/blob/919b7fa4521e15f4e405d518a44aad67e1e7a852/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.2-rc.3 <0.3.0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-quick-actions",
+        "versions": [
+          {
+            "version": "1.0.0",
+            "publishTimestamp": 1794908351,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Irrow627/dsh-quick-actions",
+              "commit": "919b7fa4521e15f4e405d518a44aad67e1e7a852"
+            },
+            "engines": {
+              "dsh": ">=0.2.2-rc.3 <0.3.0"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Irrow627/dsh-quick-actions",
+    "commit": "919b7fa4521e15f4e405d518a44aad67e1e7a852",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-16T22:45:25.180Z"
+}

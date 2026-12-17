@@ -1,0 +1,74 @@
+{
+  "full_name": "JackZo400/dsh-sticker-library",
+  "originalPosition": 73,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 73,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-16T22:45:34.385Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "4d9e42f46c0f7965c0cd13a40ff2b04e753b94280d8c88d50f525bc8f7b78ae3",
+      "url": "https://github.com/JackZo400/dsh-sticker-library/blob/c021dbb3e230009e1d312efd06f0e039835dbef7/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.en.md",
+      "sha256": "3408d3fc54e9b50dc63c7f3e70b1a24c08f0cc2b6a4a51a4b9eadb4b08e91618",
+      "url": "https://github.com/JackZo400/dsh-sticker-library/blob/c021dbb3e230009e1d312efd06f0e039835dbef7/README.en.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-sticker-library",
+      "version": "0.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/JackZo400/dsh-sticker-library",
+        "commit": "c021dbb3e230009e1d312efd06f0e039835dbef7"
+      },
+      "manifestSha256": "5f2f1ea431c73319beddd1f7bf85d2d506a3c1c0704d0dda3318ad3d9f90edb7",
+      "manifestUrl": "https://github.com/JackZo400/dsh-sticker-library/blob/c021dbb3e230009e1d312efd06f0e039835dbef7/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-sticker-library",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1794894874,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/JackZo400/dsh-sticker-library",
+              "commit": "c021dbb3e230009e1d312efd06f0e039835dbef7"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/JackZo400/dsh-sticker-library",
+    "commit": "c021dbb3e230009e1d312efd06f0e039835dbef7",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-16T22:45:36.686Z"
+}

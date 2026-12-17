@@ -1,0 +1,291 @@
+{
+  "full_name": "HydronPlus/dsh-usage-bar",
+  "originalPosition": 193,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 193,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-16T07:28:11.092Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "51dd01367c0771ef73cd7b769fb5cf33d094166ed6434e19a48a3b46296819db",
+      "url": "https://github.com/HydronPlus/dsh-usage-bar/blob/23b1e9a3431e2d32b9379139849fe90fc952f44c/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "dsh-usage-bar",
+          "command": "dsh plugin --profile <profile> add dsh-usage-bar",
+          "profile": "default"
+        },
+        {
+          "install": "https://github.com/HydronPlus/dsh-usage-bar",
+          "command": "dsh plugin --profile <profile> add github:HydronPlus/dsh-usage-bar",
+          "profile": "default"
+        },
+        {
+          "install": "dsh-usage-bar@latest",
+          "command": "dsh plugin --profile <profile> add dsh-usage-bar@latest",
+          "profile": "default"
+        }
+      ]
+    },
+    {
+      "path": "docs/readme/README_zh.md",
+      "sha256": "78fb841075a1fb966d1a488f1deffeee8abb17ddc6792e4e7d8f974adde7a886",
+      "url": "https://github.com/HydronPlus/dsh-usage-bar/blob/23b1e9a3431e2d32b9379139849fe90fc952f44c/docs/readme/README_zh.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "dsh-usage-bar",
+          "command": "dsh plugin --profile <profile名> add dsh-usage-bar",
+          "profile": "default"
+        },
+        {
+          "install": "https://github.com/HydronPlus/dsh-usage-bar",
+          "command": "dsh plugin --profile <profile名> add github:HydronPlus/dsh-usage-bar",
+          "profile": "default"
+        },
+        {
+          "install": "dsh-usage-bar@latest",
+          "command": "dsh plugin --profile <profile名> add dsh-usage-bar@latest",
+          "profile": "default"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-usage-bar",
+      "version": "1.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/HydronPlus/dsh-usage-bar",
+        "commit": "23b1e9a3431e2d32b9379139849fe90fc952f44c"
+      },
+      "manifestSha256": "8da56e3514bf03f14ced5ec6a5247b3e878dc3d91bdd59b547ba511a7eb4b506",
+      "manifestUrl": "https://github.com/HydronPlus/dsh-usage-bar/blob/23b1e9a3431e2d32b9379139849fe90fc952f44c/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.3.0-rc.1 <0.4.0-0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": false,
+      "plugin": {
+        "name": "dsh-usage-bar",
+        "versions": [
+          {
+            "version": "1.1.0",
+            "publishTimestamp": 1797130512,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/HydronPlus/dsh-usage-bar",
+              "commit": "23b1e9a3431e2d32b9379139849fe90fc952f44c"
+            },
+            "engines": {
+              "dsh": ">=0.3.0-rc.1 <0.4.0-0"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "target": "dsh-usage-bar",
+      "origin": "npm",
+      "name": "dsh-usage-bar",
+      "status": "eligible_metadata",
+      "plugin": {
+        "name": "dsh-usage-bar",
+        "title": {
+          "en": "dsh-usage-bar Cumulative Input Meter",
+          "zh": "dsh-usage-bar 累计输入进度条"
+        },
+        "description": {
+          "en": "Shows this session's cumulative billed input tokens (0→500M) in the session header.",
+          "zh": "在会话顶部显示本会话累计计费输入 token（0→500M），超过阈值提醒新开对话。"
+        },
+        "author": "HydronPlus",
+        "homepage": "https://github.com/HydronPlus/dsh-usage-bar#readme",
+        "repository": {
+          "url": "https://github.com/HydronPlus/dsh-usage-bar"
+        },
+        "metadata": {
+          "keywords": [
+            "dsh",
+            "dsh-plugin",
+            "token-usage",
+            "usage-bar",
+            "context-meter"
+          ]
+        },
+        "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyMDggMjA4IiB3aWR0aD0iMjA4IiBoZWlnaHQ9IjIwOCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJkc2gtdXNhZ2UtYmFyIj48cmVjdCB4PSIxLjMiIHk9IjEuMyIgd2lkdGg9IjIwNS40IiBoZWlnaHQ9IjIwNS40IiByeD0iMzEiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2U1ZTdlYiIgc3Ryb2tlLXdpZHRoPSIyIi8+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoNTcgMzQpIHNjYWxlKDMuOSkiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzBmMTcyYSIgc3Ryb2tlLXdpZHRoPSIyIj48cmVjdCB4PSIyIiB5PSI5IiB3aWR0aD0iMjAiIGhlaWdodD0iNiIgcng9IjMiLz48cmVjdCB4PSI0IiB5PSIxMSIgd2lkdGg9IjYiIGhlaWdodD0iMiIgcng9IjEiIGZpbGw9IiMwZjE3MmEiIHN0cm9rZT0ibm9uZSIvPjwvZz48dGV4dCB4PSIxMDQiIHk9IjE3MiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9Ii1hcHBsZS1zeXN0ZW0sICdTZWdvZSBVSScsIEhlbHZldGljYSwgQXJpYWwsIHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMjIiIGZvbnQtd2VpZ2h0PSI2MDAiIGZpbGw9IiMwZjE3MmEiPmRzaC11c2FnZS1iYXI8L3RleHQ+PC9zdmc+",
+        "versions": [
+          {
+            "version": "1.1.0",
+            "publishTimestamp": 1797130825,
+            "source": {
+              "type": "npm"
+            },
+            "engines": {
+              "dsh": ">=0.3.0-rc.1 <0.4.0-0"
+            }
+          },
+          {
+            "version": "1.0.0",
+            "publishTimestamp": 1796543154,
+            "source": {
+              "type": "npm"
+            },
+            "engines": {
+              "dsh": ">=0.2.0-rc.1 <0.3.0-0"
+            }
+          }
+        ]
+      },
+      "registrySha256": "af93a3f578be3b89bef71e04fe8634699e4dd3d8447ab3a353f631608b261be8",
+      "evidence": [
+        {
+          "name": "dsh-usage-bar",
+          "version": "1.1.0",
+          "tarball": "https://registry.npmjs.org/dsh-usage-bar/-/dsh-usage-bar-1.1.0.tgz",
+          "integrity": "sha512-ttNtu3bkyGkT19Hv+uKRzY8h5lGhtKcEehqmB6LmbsgG317mGRyRN+OBZzy/aYvRv91064hoCj+l4KsuE3g7DQ=="
+        },
+        {
+          "name": "dsh-usage-bar",
+          "version": "1.0.0",
+          "tarball": "https://registry.npmjs.org/dsh-usage-bar/-/dsh-usage-bar-1.0.0.tgz",
+          "integrity": "sha512-o+QJgkNAccfiodzxqUyKO/y6d/7osHokpYt3jzeS31D9dteFHtXrg4Qr6BDxnGA7zoGrAajazazjb5Wot8gwqg=="
+        }
+      ],
+      "diagnostics": [
+        {
+          "name": "dsh-usage-bar",
+          "code": "icon_optimized",
+          "status": "info",
+          "reason": "内嵌 SVG 图标精简或转为不超过 72px 的 WebP",
+          "inputSha256": "06067505cd2c528c085319100a4d20895ee3bdae8ddc91bf2e68f74b9cd46ce3",
+          "outputSha256": "c820b6636b6bb8debe4cb70e1c1338fad06543cd22ac526f9b1649863b2424fd",
+          "inputBytes": 663,
+          "outputBytes": 639
+        }
+      ],
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true
+    },
+    {
+      "target": "dsh-usage-bar@latest",
+      "origin": "npm",
+      "name": "dsh-usage-bar",
+      "status": "eligible_metadata",
+      "plugin": {
+        "name": "dsh-usage-bar",
+        "title": {
+          "en": "dsh-usage-bar Cumulative Input Meter",
+          "zh": "dsh-usage-bar 累计输入进度条"
+        },
+        "description": {
+          "en": "Shows this session's cumulative billed input tokens (0→500M) in the session header.",
+          "zh": "在会话顶部显示本会话累计计费输入 token（0→500M），超过阈值提醒新开对话。"
+        },
+        "author": "HydronPlus",
+        "homepage": "https://github.com/HydronPlus/dsh-usage-bar#readme",
+        "repository": {
+          "url": "https://github.com/HydronPlus/dsh-usage-bar"
+        },
+        "metadata": {
+          "keywords": [
+            "dsh",
+            "dsh-plugin",
+            "token-usage",
+            "usage-bar",
+            "context-meter"
+          ]
+        },
+        "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyMDggMjA4IiB3aWR0aD0iMjA4IiBoZWlnaHQ9IjIwOCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJkc2gtdXNhZ2UtYmFyIj48cmVjdCB4PSIxLjMiIHk9IjEuMyIgd2lkdGg9IjIwNS40IiBoZWlnaHQ9IjIwNS40IiByeD0iMzEiIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iI2U1ZTdlYiIgc3Ryb2tlLXdpZHRoPSIyIi8+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoNTcgMzQpIHNjYWxlKDMuOSkiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzBmMTcyYSIgc3Ryb2tlLXdpZHRoPSIyIj48cmVjdCB4PSIyIiB5PSI5IiB3aWR0aD0iMjAiIGhlaWdodD0iNiIgcng9IjMiLz48cmVjdCB4PSI0IiB5PSIxMSIgd2lkdGg9IjYiIGhlaWdodD0iMiIgcng9IjEiIGZpbGw9IiMwZjE3MmEiIHN0cm9rZT0ibm9uZSIvPjwvZz48dGV4dCB4PSIxMDQiIHk9IjE3MiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9Ii1hcHBsZS1zeXN0ZW0sICdTZWdvZSBVSScsIEhlbHZldGljYSwgQXJpYWwsIHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMjIiIGZvbnQtd2VpZ2h0PSI2MDAiIGZpbGw9IiMwZjE3MmEiPmRzaC11c2FnZS1iYXI8L3RleHQ+PC9zdmc+",
+        "versions": [
+          {
+            "version": "1.1.0",
+            "publishTimestamp": 1797130825,
+            "source": {
+              "type": "npm"
+            },
+            "engines": {
+              "dsh": ">=0.3.0-rc.1 <0.4.0-0"
+            }
+          },
+          {
+            "version": "1.0.0",
+            "publishTimestamp": 1796543154,
+            "source": {
+              "type": "npm"
+            },
+            "engines": {
+              "dsh": ">=0.2.0-rc.1 <0.3.0-0"
+            }
+          }
+        ]
+      },
+      "registrySha256": "af93a3f578be3b89bef71e04fe8634699e4dd3d8447ab3a353f631608b261be8",
+      "evidence": [
+        {
+          "name": "dsh-usage-bar",
+          "version": "1.1.0",
+          "tarball": "https://registry.npmjs.org/dsh-usage-bar/-/dsh-usage-bar-1.1.0.tgz",
+          "integrity": "sha512-ttNtu3bkyGkT19Hv+uKRzY8h5lGhtKcEehqmB6LmbsgG317mGRyRN+OBZzy/aYvRv91064hoCj+l4KsuE3g7DQ=="
+        },
+        {
+          "name": "dsh-usage-bar",
+          "version": "1.0.0",
+          "tarball": "https://registry.npmjs.org/dsh-usage-bar/-/dsh-usage-bar-1.0.0.tgz",
+          "integrity": "sha512-o+QJgkNAccfiodzxqUyKO/y6d/7osHokpYt3jzeS31D9dteFHtXrg4Qr6BDxnGA7zoGrAajazazjb5Wot8gwqg=="
+        }
+      ],
+      "diagnostics": [
+        {
+          "name": "dsh-usage-bar",
+          "code": "icon_optimized",
+          "status": "info",
+          "reason": "内嵌 SVG 图标精简或转为不超过 72px 的 WebP",
+          "inputSha256": "06067505cd2c528c085319100a4d20895ee3bdae8ddc91bf2e68f74b9cd46ce3",
+          "outputSha256": "c820b6636b6bb8debe4cb70e1c1338fad06543cd22ac526f9b1649863b2424fd",
+          "inputBytes": 663,
+          "outputBytes": 639
+        }
+      ],
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "dsh-usage-bar",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    },
+    {
+      "code": "documented_target_not_mapped",
+      "target": "https://github.com/HydronPlus/dsh-usage-bar",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    },
+    {
+      "code": "documented_target_not_mapped",
+      "target": "dsh-usage-bar@latest",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/HydronPlus/dsh-usage-bar",
+    "commit": "23b1e9a3431e2d32b9379139849fe90fc952f44c",
+    "releaseTags": 7,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-16T07:28:13.022Z"
+}

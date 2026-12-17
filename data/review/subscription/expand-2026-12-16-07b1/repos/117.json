@@ -1,0 +1,69 @@
+{
+  "full_name": "Haruka06317/dsh-connect-autoclaw",
+  "originalPosition": 117,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 117,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-16T07:27:51.334Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "3ecbe4d8b397382f7579a2f866edabeb67ca52c60984089a99c0b516546bad49",
+      "url": "https://github.com/Haruka06317/dsh-connect-autoclaw/blob/33420194c76471f7dae7d9e3a058bae8e46cd73c/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-connect-autoclaw",
+      "version": "0.2.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Haruka06317/dsh-connect-autoclaw",
+        "commit": "33420194c76471f7dae7d9e3a058bae8e46cd73c"
+      },
+      "manifestSha256": "e3f6c01061904e684aacfa4508dad24a0aa412e8837e5ed1afceb47b5c5f9d46",
+      "manifestUrl": "https://github.com/Haruka06317/dsh-connect-autoclaw/blob/33420194c76471f7dae7d9e3a058bae8e46cd73c/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.2-rc.5 <0.3.0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-connect-autoclaw",
+        "versions": [
+          {
+            "version": "0.2.0",
+            "publishTimestamp": 1796407509,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Haruka06317/dsh-connect-autoclaw",
+              "commit": "33420194c76471f7dae7d9e3a058bae8e46cd73c"
+            },
+            "engines": {
+              "dsh": ">=0.2.2-rc.5 <0.3.0"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Haruka06317/dsh-connect-autoclaw",
+    "commit": "33420194c76471f7dae7d9e3a058bae8e46cd73c",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-16T07:27:52.728Z"
+}

@@ -1,0 +1,69 @@
+{
+  "full_name": "JYXxXYXxX/dsh-connect-doubao-bili",
+  "originalPosition": 65,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 65,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-16T22:45:31.313Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "7cebac69e8dfc38f94cd05e61bab0fb71ccbf8c8ea1900c3cf5990b9f95412c7",
+      "url": "https://github.com/JYXxXYXxX/dsh-connect-doubao-bili/blob/f0483d2f580a2f4d32c371cfd0a25f72c862d7c5/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-connect-doubao-bili",
+      "version": "0.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/JYXxXYXxX/dsh-connect-doubao-bili",
+        "commit": "f0483d2f580a2f4d32c371cfd0a25f72c862d7c5"
+      },
+      "manifestSha256": "931ad84f27691cb0c05f710e094c6d76b994f1f8d8c30af5f4a4ac8c9e2ae1f3",
+      "manifestUrl": "https://github.com/JYXxXYXxX/dsh-connect-doubao-bili/blob/f0483d2f580a2f4d32c371cfd0a25f72c862d7c5/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.1.7-rc.1 <0.3.0-0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-connect-doubao-bili",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1796293225,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/JYXxXYXxX/dsh-connect-doubao-bili",
+              "commit": "f0483d2f580a2f4d32c371cfd0a25f72c862d7c5"
+            },
+            "engines": {
+              "dsh": ">=0.1.7-rc.1 <0.3.0-0"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/JYXxXYXxX/dsh-connect-doubao-bili",
+    "commit": "f0483d2f580a2f4d32c371cfd0a25f72c862d7c5",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-16T22:45:33.294Z"
+}

@@ -1,0 +1,84 @@
+{
+  "full_name": "Hakuno410/dsh-board-bridge",
+  "originalPosition": 89,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 89,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-16T07:27:44.410Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "4f845a6fff438ffad9b0b2ebd5bfe6c1411aef6c4b9c261fd0034b04ba349b4b",
+      "url": "https://github.com/Hakuno410/dsh-board-bridge/blob/51d77f75af56ef248677f889a599146bf80b9d0a/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "dsh-board-bridge",
+          "command": "dsh plugin add dsh-board-bridge",
+          "profile": "default"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-board-bridge",
+      "version": "0.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Hakuno410/dsh-board-bridge",
+        "commit": "51d77f75af56ef248677f889a599146bf80b9d0a"
+      },
+      "manifestSha256": "cadab8fd45464d52126abf0428aa451943296d747461d6d29b6a8afe3ba0c365",
+      "manifestUrl": "https://github.com/Hakuno410/dsh-board-bridge/blob/51d77f75af56ef248677f889a599146bf80b9d0a/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-board-bridge",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1795533612,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Hakuno410/dsh-board-bridge",
+              "commit": "51d77f75af56ef248677f889a599146bf80b9d0a"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "target": "dsh-board-bridge",
+      "origin": "npm",
+      "status": "source_not_found",
+      "reason": "npm registry 404"
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "dsh-board-bridge",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Hakuno410/dsh-board-bridge",
+    "commit": "51d77f75af56ef248677f889a599146bf80b9d0a",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-16T07:27:45.830Z"
+}

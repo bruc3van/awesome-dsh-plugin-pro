@@ -1,0 +1,66 @@
+{
+  "full_name": "JeffKeeping/dsh-usage-dashboard",
+  "originalPosition": 90,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 90,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-16T22:45:40.442Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "283bf0553d6b1c65dd3724e59df8034fb737a098ab5a622bce77fba114902b00",
+      "url": "https://github.com/JeffKeeping/dsh-usage-dashboard/blob/d4a28fd0a5ae860091b89277a3faa33871117162/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-usage-dashboard",
+      "version": "1.0.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/JeffKeeping/dsh-usage-dashboard",
+        "commit": "d4a28fd0a5ae860091b89277a3faa33871117162"
+      },
+      "manifestSha256": "3d58fabaa85efbd56b6ccca458aa7db980bfa76856051ad6e065446b58f1a29e",
+      "manifestUrl": "https://github.com/JeffKeeping/dsh-usage-dashboard/blob/d4a28fd0a5ae860091b89277a3faa33871117162/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-usage-dashboard",
+        "versions": [
+          {
+            "version": "1.0.0",
+            "publishTimestamp": 1792254271,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/JeffKeeping/dsh-usage-dashboard",
+              "commit": "d4a28fd0a5ae860091b89277a3faa33871117162"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/JeffKeeping/dsh-usage-dashboard",
+    "commit": "d4a28fd0a5ae860091b89277a3faa33871117162",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-16T22:45:42.342Z"
+}

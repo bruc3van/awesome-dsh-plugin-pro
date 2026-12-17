@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-15",
+  "updated_at": "2026-12-17",
   "entries": {
     "daha1216/dsh-adult-tension": {
       "reason": "Agent Skill（原生 SKILL）：`skill/adult-tension/` 含 SKILL.md + references + 运行时，安装方式是把该目录复制进 ~/.dsh/skills/，没有 cordis 插件或 dsh bundle 清单",
@@ -765,6 +765,118 @@
     "chenxu233/shixu": {
       "reason": "Design-stage channel kernel + persona engine; README says code has just started (in-memory driver only) and documents no dsh plugin add target.",
       "date": "2026-12-15"
+    },
+    "vicfei/dsh-ai-hedge-fund": {
+      "reason": "仓库是 Python 分析脚本与模板，Quick start 只运行 scripts/hedge_fund.py；未提供 DSH bundle、cordis.patch.yml 或插件安装目标。",
+      "date": "2026-12-16"
+    },
+    "chrock-hyper/dsh-bundle-template": {
+      "reason": "这是 DSH bundle 开发模板/脚手架示例，README 的安装命令用于建立开发 workspace；没有作为成品插件发布的安装目标。",
+      "date": "2026-12-16"
+    },
+    "clawk2026/dsh-precheck": {
+      "reason": "这是独立的 dsh-precheck 信任检查 CLI/服务（npm bin），用于检查其他插件；本身不是可装入 DSH 的插件 bundle。",
+      "date": "2026-12-16"
+    },
+    "codeloki15/deepseek_scp": {
+      "reason": "这是独立 MCP 消息交换与 DSH 运行编排项目，Quick start 启动 dsh/run.sh；没有可装入既有 DSH 的插件 bundle。",
+      "date": "2026-12-16"
+    },
+    "danreelkow/hdcs": {
+      "reason": "仓库主体是独立 HDCS 循环内核；README 仅说明 Control Room 会作为 Cordis 插件运行，未给出插件目录、manifest 或安装步骤。",
+      "date": "2026-12-16"
+    },
+    "dkan-xian/ui-color-audit-skill": {
+      "reason": "Agent Skill（SKILL.md + references/scripts），安装方式是放入 skills 目录或 Agensi 市场；不是 cordis 插件或 DSH bundle。",
+      "date": "2026-12-16"
+    },
+    "x3304/dsh-plugin-doctor": {
+      "reason": "这是离线插件合规检查 CLI / GitHub Action，用于检查其他插件发布产物；本身不是可安装的 DSH 插件。",
+      "date": "2026-12-16"
+    },
+    "dongsheng123132/dsh-aigc-family": {
+      "reason": "这是七个包的开发汇总仓；README 的 npm 安装目标均指向已拆出的独立仓库（如 dsh-song、dsh-t2i），本仓不是这些 npm 包的 registry repository，且仓内副本版本滞后。",
+      "date": "2026-12-16"
+    },
+    "dsh-agent-roster/agent-teams": {
+      "reason": "Agent Roster 角色/队伍归档：通过 roster 索引拉取并由 dsh-agent-teams 消费，本身不是可安装的 DSH 插件。",
+      "date": "2026-12-16"
+    },
+    "dsh-agent-roster/metagpt-company": {
+      "reason": "Agent Roster 角色/队伍归档：通过 roster 索引拉取并由 dsh-agent-teams 消费，本身不是可安装的 DSH 插件。",
+      "date": "2026-12-16"
+    },
+    "dsh-agent-roster/openmanus": {
+      "reason": "Agent Roster 角色/队伍归档：通过 roster 索引拉取并由 dsh-agent-teams 消费，本身不是可安装的 DSH 插件。",
+      "date": "2026-12-16"
+    },
+    "dshmarketplace/dsh-plugin-validator": {
+      "reason": "这是用 Docker 在隔离 profile 中验证其他插件安装结果的批量检查工具；本身不是可装入 DSH 的插件。",
+      "date": "2026-12-16"
+    },
+    "esyion/dsh-plugin-react": {
+      "reason": "这是生成 DSH React 插件工程的脚手架 CLI（pnpm dlx/npm exec），template 包名仍是占位符；本身不是成品插件。",
+      "date": "2026-12-16"
+    },
+    "ethanwang-fyi/dsh-opencode-go-model-updater": {
+      "reason": "这是让 DSH Agent clone 后遵循 SKILL.md 执行的 OpenCode Go 模型列表更新流程；仓库无 dsh bundle 或插件 manifest。",
+      "date": "2026-12-16"
+    },
+    "lh1314-china/dsh-shiori-bridge": {
+      "reason": "上游 README 已无安装章节或任何插件安装路径；仅有 package.json 与 npm registry 归属证据，按本轮复核规则不足以保留安装映射。",
+      "date": "2026-12-16"
+    },
+    "xiaopalu-max/dsh-local-font-studio": {
+      "reason": "upstream-no-install-path: README 当前没有任何插件安装路径",
+      "date": "2026-12-16"
+    },
+    "samuel-shao/dsh-config-autostart": {
+      "reason": "上游 README 与 README.en 没有任何插件安装路径；npm 包也未发布。",
+      "date": "2026-12-16"
+    },
+    "lh1314-china/dsh-powang": {
+      "reason": "上游 README 已移除全部插件安装路径；npm 包存在但没有上游安装文档支撑。",
+      "date": "2026-12-16"
+    },
+    "xiaobaga281/dsh-goal-iteration": {
+      "reason": "上游 README 没有任何插件安装路径，只有安装后的配置与测试说明。",
+      "date": "2026-12-16"
+    },
+    "jyxxxyxxx/dsh-workbuddy-bili-bridge": {
+      "reason": "该 fork 的 README 仍要求安装原上游 npm 包 dsh-connect-workbuddy，未提供 fork 自身的 npm、GitHub、Release 或本地安装路径。",
+      "date": "2026-12-16"
+    },
+    "laurence8023/dsh-ig5-badge-hider": {
+      "reason": "上游 README 与中文 README 均未提供获取或安装入口；不得仅凭同名 npm 包推断安装映射。",
+      "date": "2026-12-16"
+    },
+    "lh1314-china/dsh-shiori-mc": {
+      "reason": "上游 README（90 行）无任何安装说明：全文仅功能、安全、记忆流与限制章节，没有 dsh plugin/npm/github 任何安装路径。npm 包 dsh-shiori-mc 虽存在且 repository 指向本仓库，但上游未记录即不符合收录口径；若上游补回安装文档可重新评估。",
+      "date": "2026-12-16"
+    },
+    "jishi7/dsh-diagram-design": {
+      "reason": "README 安装说明仅将根目录 SKILL.md 安装到 Skill 目录，没有 DSH 插件安装目标。",
+      "date": "2026-12-17"
+    },
+    "fdghdfghdfghd/dsh-github-publish-skill": {
+      "reason": "README 仅给出 Skill 安装与 SSH 发布配置，没有 DSH 插件包。",
+      "date": "2026-12-17"
+    },
+    "feely0208/dsh-scaffold": {
+      "reason": "README 将其定义为只发布到 npm 的 CLI 脚手架，无 Cordis 组合层，不是可安装的 DSH 插件。",
+      "date": "2026-12-17"
+    },
+    "ang-xwbwz/pwiki": {
+      "reason": "上游安装页只提供 CLI、MCP 和网页包，未提供 DSH 原生插件安装目标。",
+      "date": "2026-12-17"
+    },
+    "explorer-exe-bilibili/plugfoundry": {
+      "reason": "上游为独立 Windows 截图插件宿主，DSH 用于协助开发插件，没有安装到 DSH 的插件清单。",
+      "date": "2026-12-17"
+    },
+    "firehuzi/scalpel-downloadx": {
+      "reason": "独立下载基础工具，README 提供 Python/应用安装，无可安装的 DSH 插件包。",
+      "date": "2026-12-17"
     }
   }
 }

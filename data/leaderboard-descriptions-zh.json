@@ -6,6 +6,7 @@
   "Alice-Marx/dsh-model-router": "DSH 桌面端的成本感知模型路由工作台：本地规划、对比已配置路由、检查执行权限，经模型 API 或官方 CLI 运行依赖工作包；附 GALGame 副模块。",
   "Anionex/dsh-vision-toolkit": "为纯文本模型设计更强大的视觉工具箱：一行安装使用、粘贴图片直接识别、多张图片问答、截图到前端 UI 还原等。",
   "Awesome-AI-Pedia/Awesome-AI-Pedia": "全维度 AI 资源百科：收录大模型、智能 Agent、RAG、多模态、MLOps、AI 应用工具等，DSH 插件也在其列，一站式 AI 导航库。",
+  "BotHarness/DeepSeekBot": "开源 GrokBot 平替：在 DSH 上组建带长期记忆、身份权限与插件扩展能力的个人 Bot 团队。",
   "DDDMUC/dsh-free-search": "免费网页搜索 provider：DuckDuckGo 后端，无需 API Key",
   "Devin-AXIS/deepseek-design": "DeepSeek Harness 可编辑设计系统：AI 生成、可视化编辑、模板市场与 PPT。",
   "Electricitysheep/dsh-handbook": "DeepSeek Harness (dsh) 从 0 到 1 深度手册：安装、插件开发、性能调优、多 Agent 实测对比（中英 PDF）。",

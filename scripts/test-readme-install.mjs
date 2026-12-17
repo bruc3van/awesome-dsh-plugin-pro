@@ -316,3 +316,50 @@ test('commandsFrom joins POSIX backslash line continuations inside fenced code b
   assert.equal(win.picks.length, 1);
   assert.equal(win.picks[0].source, 'npm:dsh-demo');
 });
+
+test('extractInstallTargets reads commands inside simple HTML formatting tags', () => {
+  const html = '<table><tr><td><sub><code>dsh plugin --profile desktop add @maxbill/dsh-file-explorer</code></sub></td></tr></table>';
+  const { picks } = extractInstallTargets(html, { owner: 'maxbill', repo: 'dsh-file-explorer' });
+  assert.equal(picks.length, 1);
+  assert.equal(picks[0].source, 'npm:@maxbill/dsh-file-explorer');
+  assert.equal(picks[0].command, 'dsh plugin --profile desktop add @maxbill/dsh-file-explorer');
+});
+
+test('classify treats bare GitHub repository URLs as github targets and git+ refs as urls', () => {
+  assert.deepEqual(classify('https://github.com/Daphne999/dsh-promo-card'), {
+    kind: 'github',
+    source: 'github:Daphne999/dsh-promo-card',
+  });
+  assert.deepEqual(classify('git+https://github.com/panjingyang7-cmd/jd-agent.git#v1.8.0&path:/jd-agent'), {
+    kind: 'url',
+    source: 'url:git+https://github.com/panjingyang7-cmd/jd-agent.git#v1.8.0&path:/jd-agent',
+  });
+  assert.deepEqual(classify('https://github.com/o/r/releases/download/v1/r.tgz'), {
+    kind: 'url',
+    source: 'url:https://github.com/o/r/releases/download/v1/r.tgz',
+  });
+});
+
+test('classify normalizes slash-style github monorepo paths to path selectors', () => {
+  assert.deepEqual(classify('github:zhuyeqi/dsh-plugin/dsh-key-guard'), {
+    kind: 'github',
+    source: 'github:zhuyeqi/dsh-plugin#path:/dsh-key-guard',
+  });
+});
+
+test('extractInstallTargets treats shell-variable npm version suffixes as unpinned package refs', () => {
+  const result = extractInstallTargets(
+    'npx --yes --package=x -- dsh plugin --profile web add "dsh-demo@${demo_version:?}" --registry=https://registry.npmjs.org/',
+    { owner: 'o', repo: 'r' },
+  );
+  assert.equal(result.picks.length, 1);
+  assert.equal(result.picks[0].source, 'npm:dsh-demo');
+  assert.equal(result.picks[0].install, 'dsh-demo');
+});
+
+test('classify normalizes github tree page monorepo urls to path selectors', () => {
+  assert.deepEqual(classify('https://github.com/jsshwqz/cua-hub/tree/main/integrations/dsh-plugin'), {
+    kind: 'github',
+    source: 'github:jsshwqz/cua-hub#path:/integrations/dsh-plugin',
+  });
+});

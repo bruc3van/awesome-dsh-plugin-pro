@@ -1,0 +1,66 @@
+{
+  "full_name": "JiaLe1145/dsh-plugin-git-history",
+  "originalPosition": 106,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 106,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-16T22:45:46.490Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "9fde1e6313b15be13cd6c6382a4f96967b057b526e1294009add96c950364d83",
+      "url": "https://github.com/JiaLe1145/dsh-plugin-git-history/blob/6b0490b04fc466617d82a30078d0bf3c7263508d/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-plugin-git-history",
+      "version": "1.0.1",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/JiaLe1145/dsh-plugin-git-history",
+        "commit": "6b0490b04fc466617d82a30078d0bf3c7263508d"
+      },
+      "manifestSha256": "2b56e56deae89617a8d97621561bf14cdfd34f3ef67272164e9b552c638d026b",
+      "manifestUrl": "https://github.com/JiaLe1145/dsh-plugin-git-history/blob/6b0490b04fc466617d82a30078d0bf3c7263508d/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-plugin-git-history",
+        "versions": [
+          {
+            "version": "1.0.1",
+            "publishTimestamp": 1795080339,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/JiaLe1145/dsh-plugin-git-history",
+              "commit": "6b0490b04fc466617d82a30078d0bf3c7263508d"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/JiaLe1145/dsh-plugin-git-history",
+    "commit": "6b0490b04fc466617d82a30078d0bf3c7263508d",
+    "releaseTags": 2,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-16T22:45:48.364Z"
+}

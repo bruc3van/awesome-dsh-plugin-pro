@@ -1,259 +1,111 @@
 {
-  "generated_at": "2026-12-15T12:12:39.902Z",
+  "generated_at": "2026-12-17T04:24:21.542Z",
   "min_stars": 0,
   "scanned": 0,
   "scan_review": 0,
-  "carried_forward": 35,
+  "carried_forward": 13,
   "applied": [],
   "review": [
     {
-      "slug": "Tianyichi123/redline",
-      "stars": 2,
-      "reason": "no install command extracted; package.json declares no dsh bundle",
-      "hint": "",
-      "candidates": []
-    },
-    {
-      "slug": "jonah791/dsh-sec-tools",
-      "stars": 1,
-      "reason": "no install command extracted; package.json declares no dsh bundle",
-      "hint": "",
-      "candidates": []
-    },
-    {
-      "slug": "torfqy/dsh-paper-mode",
-      "stars": 1,
-      "reason": "no install command extracted; no package.json",
-      "hint": "dsh plugin --profile web add link:~/dsh-paper-mode/paper-mode",
-      "candidates": []
-    },
-    {
-      "slug": "vicfei/dsh-ai-hedge-fund",
-      "stars": 1,
-      "reason": "no install command extracted; no package.json",
-      "hint": "",
-      "candidates": []
-    },
-    {
-      "slug": "18706/personal-plugins",
+      "slug": "c137650/dsh-game-studio",
       "stars": 0,
       "reason": "no install command extracted; package.json declares no dsh bundle",
       "hint": "",
       "candidates": []
     },
     {
-      "slug": "ACTlost/dsh-plugins",
-      "stars": 0,
-      "reason": "no install command extracted; no package.json",
-      "hint": "dsh plugin --profile desktop add link:/绝对路径/packages/dsh-token-dashboard",
-      "candidates": []
-    },
-    {
-      "slug": "Blazinghands/paopaoHands",
+      "slug": "federicobuilds/dsh-workbench",
       "stars": 0,
       "reason": "no install command extracted; package.json declares no dsh bundle",
       "hint": "",
       "candidates": []
     },
     {
-      "slug": "cherub0/dsh-workbench",
-      "stars": 0,
-      "reason": "no install command extracted; no package.json",
-      "hint": "",
-      "candidates": []
-    },
-    {
-      "slug": "chou109/dsh-toolkit",
-      "stars": 0,
-      "reason": "no install command extracted; no package.json",
-      "hint": "dsh plugin --profile <profile> add /absolute/path/to/components/msgrail/plugin/dsh-msgrail",
-      "candidates": []
-    },
-    {
-      "slug": "chou109/dsh-workspace-launcher",
-      "stars": 0,
-      "reason": "no install command extracted; no package.json",
-      "hint": "dsh plugin --profile <profile> add /absolute/path/to/plugin/dsh-workspace-launcher",
-      "candidates": []
-    },
-    {
-      "slug": "chrock-hyper/dsh-bundle-template",
-      "stars": 0,
-      "reason": "no install command extracted; package.json declares no dsh bundle",
-      "hint": "dsh plugin --profile dev add ./packages/bundle",
-      "candidates": []
-    },
-    {
-      "slug": "chrock-hyper/dsh-hyper-mode",
+      "slug": "fishingninja/ds-harness-notice-QQlike",
       "stars": 0,
       "reason": "no install command extracted; package.json declares no dsh bundle",
       "hint": "",
       "candidates": []
     },
     {
-      "slug": "chuyue-1/deepseek-harness-gamepad-cursor",
+      "slug": "Fivezy2005/dsh-ever-autoupdater",
       "stars": 0,
       "reason": "no install command extracted; no package.json",
-      "hint": "dsh plugin --profile web add ../deepseek-harness-gamepad-cursor/plugin",
+      "hint": "dsh plugin --profile <name> add <spec>）。",
       "candidates": []
     },
     {
-      "slug": "Ck-epsilon/Aura",
+      "slug": "gifts1912/ai-humanizer-chinese-rewrite-plaintone",
       "stars": 0,
-      "reason": "no install command extracted; no package.json",
-      "hint": "dsh plugin --profile aurafolio add \"$r\\core\" \"$r\\cardea\" \"$r\\rail\" \"$r\\tools\" \"$r\\theme\" \"$r\\settings\" \"$r\\bundle\"",
-      "candidates": []
-    },
-    {
-      "slug": "clawk2026/dsh-precheck",
-      "stars": 0,
-      "reason": "no install command extracted; package.json declares no dsh bundle",
-      "hint": "",
-      "candidates": []
-    },
-    {
-      "slug": "codeh007/mtmdsh",
-      "stars": 0,
-      "reason": "no install command extracted; package.json declares no dsh bundle",
-      "hint": "",
-      "candidates": []
-    },
-    {
-      "slug": "codeloki15/deepseek_SCP",
-      "stars": 0,
-      "reason": "no install command extracted; no package.json",
-      "hint": "",
-      "candidates": []
-    },
-    {
-      "slug": "codesimplebird/dsh-plugins",
-      "stars": 0,
-      "reason": "no install command extracted; no package.json",
-      "hint": "dsh plugin --profile desktop add \"file:<本仓库路径>\\plugins\\dsh-turn-tps\"",
-      "candidates": []
-    },
-    {
-      "slug": "coffee401/ftir-toolkit",
-      "stars": 0,
-      "reason": "no install command extracted; no package.json",
-      "hint": "",
-      "candidates": []
-    },
-    {
-      "slug": "colerehbein/dsh-hermes-kit",
-      "stars": 0,
-      "reason": "no install command extracted; no package.json",
-      "hint": "",
-      "candidates": []
-    },
-    {
-      "slug": "ColorlessBoy/murdoku-teacher",
-      "stars": 0,
-      "reason": "no install command extracted; no package.json",
-      "hint": "",
-      "candidates": []
-    },
-    {
-      "slug": "conple/dsh-plugins",
-      "stars": 0,
-      "reason": "no install command extracted; no package.json",
-      "hint": "dsh plugin --profile desktop add ./plugins/dsh-sky-tint",
-      "candidates": []
-    },
-    {
-      "slug": "constx1337/dsh-chat",
-      "stars": 0,
-      "reason": "no install command extracted; package.json declares no dsh bundle",
-      "hint": "",
-      "candidates": []
-    },
-    {
-      "slug": "cookie-zl/colony-dsh-plugins",
-      "stars": 0,
-      "reason": "no install command extracted; no package.json",
-      "hint": "dsh plugin add /path/to/colony-dsh-plugins/packages/workspace-guard",
-      "candidates": []
-    },
-    {
-      "slug": "CoolrfulDARkness/resource-lease",
-      "stars": 0,
-      "reason": "no install command extracted; no package.json",
-      "hint": "",
-      "candidates": []
-    },
-    {
-      "slug": "ctcbyzx/baizhi-cloud-browser",
-      "stars": 0,
-      "reason": "no install command extracted; no package.json",
-      "hint": "",
-      "candidates": []
-    },
-    {
-      "slug": "cute-aaa/dsh-fish-body",
-      "stars": 0,
-      "reason": "command is not a concrete paste-safe `dsh plugin` invocation; no package.json",
-      "hint": "dsh plugin --profile <profile> add dsh-fish-body ， <profile> 按你在用的界面填—— dsh web 填 web ，桌面应用（Electron 版）填 desktop 。",
+      "reason": "npm dsh-ai-humanizer-chinese-rewrite-plaintone declares no repository (authorship unproven); no package.json",
+      "hint": "dsh plugin --profile web add dsh-ai-humanizer-chinese-rewrite-plaintone",
       "candidates": [
-        "npm:dsh-fish-body"
+        "npm:dsh-ai-humanizer-chinese-rewrite-plaintone"
       ]
     },
     {
-      "slug": "cuteG41cute/dsh-screenshot",
+      "slug": "gifts1912/gongwen-official-document-format-redmast",
       "stars": 0,
-      "reason": "no install command extracted; package.json declares no dsh bundle",
-      "hint": "",
-      "candidates": []
-    },
-    {
-      "slug": "dandandujie/My-Plugins",
-      "stars": 0,
-      "reason": "no install command extracted; no package.json",
-      "hint": "",
-      "candidates": []
-    },
-    {
-      "slug": "Danreelkow/HDCS",
-      "stars": 0,
-      "reason": "no install command extracted; no package.json",
-      "hint": "",
-      "candidates": []
-    },
-    {
-      "slug": "dashitongzhi/dsh-config-webdav-sync",
-      "stars": 0,
-      "reason": "no install command extracted; package.json declares no dsh bundle",
-      "hint": "",
-      "candidates": []
-    },
-    {
-      "slug": "datoucai0/dsh-plugins",
-      "stars": 0,
-      "reason": "no install command extracted; no package.json",
-      "hint": "dsh plugin --profile web add \"file:<你的用户目录>/dsh-plugins/packages/dsh-local-kit\"",
-      "candidates": []
-    },
-    {
-      "slug": "deepseekmaid/dsh-link-guard",
-      "stars": 0,
-      "reason": "no install command extracted; package.json declares no dsh bundle",
-      "hint": "",
-      "candidates": []
-    },
-    {
-      "slug": "Dkan-Xian/ui-color-audit-skill",
-      "stars": 0,
-      "reason": "no install command extracted; no package.json",
-      "hint": "",
-      "candidates": []
-    },
-    {
-      "slug": "dkmnx/recollect",
-      "stars": 0,
-      "reason": "command is not a concrete paste-safe `dsh plugin` invocation; no package.json",
-      "hint": "dsh plugin --profile <name> add dsh-recollect@latest",
+      "reason": "npm dsh-gongwen-official-document-format-redmast declares no repository (authorship unproven); no package.json",
+      "hint": "dsh plugin --profile web add dsh-gongwen-official-document-format-redmast",
       "candidates": [
-        "npm:dsh-recollect@latest"
+        "npm:dsh-gongwen-official-document-format-redmast"
       ]
+    },
+    {
+      "slug": "gifts1912/resume-optimizer-jd-match-cvtailor",
+      "stars": 0,
+      "reason": "npm dsh-resume-optimizer-jd-match-cvtailor declares no repository (authorship unproven); no package.json",
+      "hint": "dsh plugin --profile web add dsh-resume-optimizer-jd-match-cvtailor",
+      "candidates": [
+        "npm:dsh-resume-optimizer-jd-match-cvtailor"
+      ]
+    },
+    {
+      "slug": "gifts1912/tender-bid-checker-bidmatch",
+      "stars": 0,
+      "reason": "npm dsh-tender-bid-checker-bidmatch declares no repository (authorship unproven); no package.json",
+      "hint": "dsh plugin --profile web add dsh-tender-bid-checker-bidmatch",
+      "candidates": [
+        "npm:dsh-tender-bid-checker-bidmatch"
+      ]
+    },
+    {
+      "slug": "gifts1912/thesis-format-word-template-thesisfit",
+      "stars": 0,
+      "reason": "npm dsh-thesis-format-word-template-thesisfit declares no repository (authorship unproven); no package.json",
+      "hint": "dsh plugin --profile web add dsh-thesis-format-word-template-thesisfit",
+      "candidates": [
+        "npm:dsh-thesis-format-word-template-thesisfit"
+      ]
+    },
+    {
+      "slug": "GLSYCOSMIC/dsh-plugin-suite",
+      "stars": 0,
+      "reason": "no install command extracted; package.json declares no dsh bundle",
+      "hint": "",
+      "candidates": []
+    },
+    {
+      "slug": "kjx372124896/HSD-work-table",
+      "stars": 0,
+      "reason": "no install command extracted; no package.json",
+      "hint": "",
+      "candidates": []
+    },
+    {
+      "slug": "LeiGuangTianYi/agent-beacon",
+      "stars": 0,
+      "reason": "no install command extracted; package.json declares no dsh bundle",
+      "hint": "",
+      "candidates": []
+    },
+    {
+      "slug": "wzq-xzwj/crewline",
+      "stars": 0,
+      "reason": "no install command extracted; package.json declares no dsh bundle",
+      "hint": "",
+      "candidates": []
     }
   ]
 }

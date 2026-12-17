@@ -1,0 +1,162 @@
+{
+  "full_name": "JoblessJoe/deep-projects",
+  "originalPosition": 139,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 139,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-16T22:45:59.033Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "5477b1592c25de34819c85596c49e00c43e82509baef3172ebb689bcb98f1052",
+      "url": "https://github.com/JoblessJoe/deep-projects/blob/117db0a45fee7cbc6e24dd4465c72d4538ced91a/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "deep-projects",
+          "command": "npx @deepseek-ai/dsh plugin --profile web add deep-projects",
+          "profile": "web"
+        },
+        {
+          "install": "https://github.com/JoblessJoe/deep-projects",
+          "command": "npx @deepseek-ai/dsh plugin --profile web add github:JoblessJoe/deep-projects",
+          "profile": "web"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "deep-projects",
+      "version": "0.4.15",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/JoblessJoe/deep-projects",
+        "commit": "117db0a45fee7cbc6e24dd4465c72d4538ced91a"
+      },
+      "manifestSha256": "3a4dcfd1171f792ac0278d809407f66367fe0bf1545491b1a1ed2ce29c5d5844",
+      "manifestUrl": "https://github.com/JoblessJoe/deep-projects/blob/117db0a45fee7cbc6e24dd4465c72d4538ced91a/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.2-rc.1 <0.4.0-0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "deep-projects",
+        "versions": [
+          {
+            "version": "0.4.15",
+            "publishTimestamp": 1797183485,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/JoblessJoe/deep-projects",
+              "commit": "117db0a45fee7cbc6e24dd4465c72d4538ced91a"
+            },
+            "engines": {
+              "dsh": ">=0.2.2-rc.1 <0.4.0-0"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "target": "deep-projects",
+      "origin": "npm",
+      "name": "deep-projects",
+      "status": "eligible_metadata",
+      "plugin": {
+        "name": "deep-projects",
+        "title": "deep-projects",
+        "description": "Claude-Desktop-style Projects for DeepSeek Harness (dsh): named rooms in the sidebar, each with a goal, custom instructions, knowledge files and a memory your agents keep up to date, so you never explain a project twice.",
+        "author": "Johannes Tebbert",
+        "homepage": "https://joblessjoe.com/deep-projects",
+        "repository": {
+          "url": "https://github.com/JoblessJoe/deep-projects"
+        },
+        "metadata": {
+          "keywords": [
+            "deepseek",
+            "deepseek-harness",
+            "dsh",
+            "dsh-plugin",
+            "client-plugin",
+            "projects",
+            "workspaces",
+            "claude",
+            "memory",
+            "context",
+            "agents-md",
+            "knowledge",
+            "项目管理",
+            "工作区",
+            "dsh插件"
+          ]
+        },
+        "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJjdXJyZW50Q29sb3IiIHN0cm9rZS13aWR0aD0iMS44IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPjxwYXRoIGQ9Ik0zIDdhMiAyIDAgMCAxIDItMmg0bDIgMmg4YTIgMiAwIDAgMSAyIDJ2OWEyIDIgMCAwIDEtMiAySDVhMiAyIDAgMCAxLTItMlY3eiIvPjxwYXRoIGQ9Ik0zIDExaDE4IiBvcGFjaXR5PSIwLjUiLz48L3N2Zz4=",
+        "versions": [
+          {
+            "version": "0.4.13",
+            "publishTimestamp": 1796463998,
+            "source": {
+              "type": "npm"
+            },
+            "engines": {
+              "dsh": ">=0.2.2-rc.1 <0.4.0-0"
+            }
+          }
+        ]
+      },
+      "registrySha256": "3fb1f4ffd13e84e31829ce8b130068f0a6c6d1854fbb31ba197de83c247cea70",
+      "evidence": [
+        {
+          "name": "deep-projects",
+          "version": "0.4.13",
+          "tarball": "https://registry.npmjs.org/deep-projects/-/deep-projects-0.4.13.tgz",
+          "integrity": "sha512-IVEqy5o7dy06/roii7jsfhvnyIecShKQRtMmhvk2wE0Xv8oKYD+Vp8pOnBQ7Ie+Z1X6zpSYXpDBYyzXOwfZ2pQ=="
+        }
+      ],
+      "diagnostics": [
+        {
+          "name": "deep-projects",
+          "code": "icon_optimized",
+          "status": "info",
+          "reason": "内嵌 SVG 图标精简或转为不超过 72px 的 WebP",
+          "inputSha256": "6974beea975472b4b2c97270d13a237b0fb0b9844bf02b99bde309ed42888e04",
+          "outputSha256": "df7969bc94456b8335e377769776cf6180fbe664d0f27b8085fa6ae5bd721f3d",
+          "inputBytes": 295,
+          "outputBytes": 287
+        }
+      ],
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "deep-projects",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    },
+    {
+      "code": "documented_target_not_mapped",
+      "target": "https://github.com/JoblessJoe/deep-projects",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/JoblessJoe/deep-projects",
+    "commit": "117db0a45fee7cbc6e24dd4465c72d4538ced91a",
+    "releaseTags": 15,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-16T22:46:01.142Z"
+}

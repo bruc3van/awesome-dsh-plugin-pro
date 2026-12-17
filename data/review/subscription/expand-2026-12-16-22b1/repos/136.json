@@ -1,0 +1,160 @@
+{
+  "full_name": "Jiyr0119/dsh-write-gate",
+  "originalPosition": 136,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 136,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-16T22:45:57.549Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "a0448d304ff91f8ec368aa10ef799f8b9bcdda2e5838a09ebd59a7e4f5c54f78",
+      "url": "https://github.com/Jiyr0119/dsh-write-gate/blob/d7cd3830dca76670ddebc41100ef02c06fb484e0/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "@jiyr0119/dsh-write-gate",
+          "command": "dsh plugin --profile web add -w @jiyr0119/dsh-write-gate",
+          "profile": "web"
+        }
+      ]
+    },
+    {
+      "path": "README.zh.md",
+      "sha256": "a872444aba20d73bb5f3a0769abf04dc49844f9ccb32bf340937880d1f5c70bf",
+      "url": "https://github.com/Jiyr0119/dsh-write-gate/blob/d7cd3830dca76670ddebc41100ef02c06fb484e0/README.zh.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "@jiyr0119/dsh-write-gate",
+          "command": "dsh plugin --profile web add -w @jiyr0119/dsh-write-gate",
+          "profile": "web"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@jiyr0119/dsh-write-gate",
+      "version": "0.9.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Jiyr0119/dsh-write-gate",
+        "commit": "d7cd3830dca76670ddebc41100ef02c06fb484e0"
+      },
+      "manifestSha256": "e78378175a99e5cf86f90f54d1f4b00ea2d3f7067f8e6e4929428da02e3b1131",
+      "manifestUrl": "https://github.com/Jiyr0119/dsh-write-gate/blob/d7cd3830dca76670ddebc41100ef02c06fb484e0/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": "^0.3.0-rc.1",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": false,
+      "plugin": {
+        "name": "@jiyr0119/dsh-write-gate",
+        "versions": [
+          {
+            "version": "0.9.0",
+            "publishTimestamp": 1797305863,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Jiyr0119/dsh-write-gate",
+              "commit": "d7cd3830dca76670ddebc41100ef02c06fb484e0"
+            },
+            "engines": {
+              "dsh": "^0.3.0-rc.1"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "target": "@jiyr0119/dsh-write-gate",
+      "origin": "npm",
+      "name": "@jiyr0119/dsh-write-gate",
+      "status": "eligible_metadata",
+      "plugin": {
+        "name": "@jiyr0119/dsh-write-gate",
+        "title": "@jiyr0119/dsh-write-gate",
+        "description": "DeepSeek Harness 写入前审阅闸门:在 write/edit/apply_patch 真正执行前,用平台审批席位把改动摘要交给用户放行或拒绝 | Pre-write review gate for DSH: asks for approval on write/edit/apply_patch before the tool body runs, with path allowlists and a bounded preview.",
+        "homepage": "https://github.com/Jiyr0119/dsh-write-gate",
+        "repository": {
+          "url": "https://github.com/Jiyr0119/dsh-write-gate"
+        },
+        "metadata": {
+          "keywords": [
+            "deepseek-harness",
+            "cordis",
+            "plugin",
+            "approval",
+            "write",
+            "guard"
+          ]
+        },
+        "versions": [
+          {
+            "version": "0.9.0",
+            "publishTimestamp": 1797306048,
+            "source": {
+              "type": "npm"
+            },
+            "engines": {
+              "dsh": "^0.3.0-rc.1"
+            }
+          },
+          {
+            "version": "0.7.0",
+            "publishTimestamp": 1796276578,
+            "source": {
+              "type": "npm"
+            },
+            "engines": {
+              "dsh": ">=0.2.2-rc.5 <0.3.0-0"
+            }
+          }
+        ]
+      },
+      "registrySha256": "3ef0ee51757a8ef445bd1c00c30595997c443d94657c106c6a861de1194444a5",
+      "evidence": [
+        {
+          "name": "@jiyr0119/dsh-write-gate",
+          "version": "0.9.0",
+          "tarball": "https://registry.npmjs.org/@jiyr0119/dsh-write-gate/-/dsh-write-gate-0.9.0.tgz",
+          "integrity": "sha512-BE57clYiWmAGkF+KnTH+xY35oOfZBMZwH2xu/jgX3MsiJW0BfB+tvRTBvAzwFX6Ol/2Q/SnEEWGK+VPooA2sdg=="
+        },
+        {
+          "name": "@jiyr0119/dsh-write-gate",
+          "version": "0.7.0",
+          "tarball": "https://registry.npmjs.org/@jiyr0119/dsh-write-gate/-/dsh-write-gate-0.7.0.tgz",
+          "integrity": "sha512-qN8O1zZ9Lfs4SJa7dQHE42dxJPlPK9p3kXT4fD1GykNiSPhUFwm/cL7BBgpCSD4y45GNZw6iRHStpgsgFsX18w=="
+        }
+      ],
+      "diagnostics": [],
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "@jiyr0119/dsh-write-gate",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Jiyr0119/dsh-write-gate",
+    "commit": "d7cd3830dca76670ddebc41100ef02c06fb484e0",
+    "releaseTags": 7,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-16T22:46:00.914Z"
+}

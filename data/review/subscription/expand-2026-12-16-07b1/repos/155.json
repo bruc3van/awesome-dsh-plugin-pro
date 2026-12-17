@@ -1,0 +1,77 @@
+{
+  "full_name": "Hjay1101/dsh-ios-control",
+  "originalPosition": 155,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 155,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-16T07:28:01.214Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "3276ce799f30e9c884f104f141557c861b8d796806d9e3a0e204aa988256e402",
+      "url": "https://github.com/Hjay1101/dsh-ios-control/blob/416787c9ab37ffbdb36e67eb782b24fbb987f08d/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    },
+    {
+      "path": "mimo/README.md",
+      "sha256": "6a2b5c48ae4a7e0bab18dbaa3168f5f3c1cd8d04f05f338bda8c5fbce6bf3f98",
+      "url": "https://github.com/Hjay1101/dsh-ios-control/blob/416787c9ab37ffbdb36e67eb782b24fbb987f08d/mimo/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-ios-control",
+      "version": "0.2.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Hjay1101/dsh-ios-control",
+        "commit": "416787c9ab37ffbdb36e67eb782b24fbb987f08d"
+      },
+      "manifestSha256": "e8b7c3e4da59ecd7b6cbd7c4e13c2fb036b437e9c9613e6453045b451195ff2e",
+      "manifestUrl": "https://github.com/Hjay1101/dsh-ios-control/blob/416787c9ab37ffbdb36e67eb782b24fbb987f08d/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.1-rc.2 <0.3.0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-ios-control",
+        "versions": [
+          {
+            "version": "0.2.0",
+            "publishTimestamp": 1792773074,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Hjay1101/dsh-ios-control",
+              "commit": "416787c9ab37ffbdb36e67eb782b24fbb987f08d"
+            },
+            "engines": {
+              "dsh": ">=0.2.1-rc.2 <0.3.0"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Hjay1101/dsh-ios-control",
+    "commit": "416787c9ab37ffbdb36e67eb782b24fbb987f08d",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-16T07:28:03.022Z"
+}

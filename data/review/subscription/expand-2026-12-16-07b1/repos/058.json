@@ -1,0 +1,50 @@
+{
+  "full_name": "H2CO3w/scholia",
+  "originalPosition": 58,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 58,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-16T07:27:36.273Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "79f4f464dd3d894fd130e4e0ac89a501a2db854c3b533771db38dc2b57cf2227",
+      "url": "https://github.com/H2CO3w/scholia/blob/5f405639e581c7ecc9ee5fb09cf5742abc3f65c9/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-scholia",
+      "version": "0.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/H2CO3w/scholia",
+        "commit": "5f405639e581c7ecc9ee5fb09cf5742abc3f65c9"
+      },
+      "manifestSha256": "81eff0036c0dfc6a16e5eb02647b694d3453e2ea2ab67014af9a0d1fa595f417",
+      "manifestUrl": "https://github.com/H2CO3w/scholia/blob/5f405639e581c7ecc9ee5fb09cf5742abc3f65c9/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/H2CO3w/scholia",
+    "commit": "5f405639e581c7ecc9ee5fb09cf5742abc3f65c9",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-16T07:27:37.778Z"
+}

@@ -1,0 +1,126 @@
+{
+  "full_name": "IceiNate/dsh-anti-empty-error",
+  "originalPosition": 18,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 18,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-16T22:45:13.463Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "e6c277945882b89f75aa740313ff5e05bb3dcbdd979b6be5472d7183dd762db7",
+      "url": "https://github.com/IceiNate/dsh-anti-empty-error/blob/2bcd50d25d8b3da9075bb9de8947af2071c25618/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "anti-empty-error",
+          "command": "dsh plugin --profile web add anti-empty-error",
+          "profile": "web"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "anti-empty-error",
+      "version": "1.0.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/IceiNate/dsh-anti-empty-error",
+        "commit": "2bcd50d25d8b3da9075bb9de8947af2071c25618"
+      },
+      "manifestSha256": "1af6eed1a9f1cf54ce6047f3ff54fa56387af48404bd99e632fc4cf1cc76c9da",
+      "manifestUrl": "https://github.com/IceiNate/dsh-anti-empty-error/blob/2bcd50d25d8b3da9075bb9de8947af2071c25618/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "anti-empty-error",
+        "versions": [
+          {
+            "version": "1.0.0",
+            "publishTimestamp": 1796590565,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/IceiNate/dsh-anti-empty-error",
+              "commit": "2bcd50d25d8b3da9075bb9de8947af2071c25618"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "target": "anti-empty-error",
+      "origin": "npm",
+      "name": "anti-empty-error",
+      "status": "eligible_metadata",
+      "plugin": {
+        "name": "anti-empty-error",
+        "title": "anti-empty-error",
+        "description": "Retry a DeepSeek Harness turn when the model answers with only tool-call control residue or leaks a tool call into plain text, instead of ending the turn with nothing.",
+        "homepage": "https://github.com/IceiNate/dsh-anti-empty-error#readme",
+        "repository": {
+          "url": "https://github.com/IceiNate/dsh-anti-empty-error"
+        },
+        "metadata": {
+          "keywords": [
+            "dsh",
+            "dsh-plugin",
+            "deepseek-harness",
+            "empty-response",
+            "degenerate-output",
+            "tool-call-leak",
+            "retry",
+            "guard"
+          ]
+        },
+        "versions": [
+          {
+            "version": "1.0.0",
+            "publishTimestamp": 1796589637,
+            "source": {
+              "type": "npm"
+            }
+          }
+        ]
+      },
+      "registrySha256": "5b4699db38a84e5ffa4fb7a6193bb1c311b37ca76923988cacda755a6599525d",
+      "evidence": [
+        {
+          "name": "anti-empty-error",
+          "version": "1.0.0",
+          "tarball": "https://registry.npmjs.org/anti-empty-error/-/anti-empty-error-1.0.0.tgz",
+          "integrity": "sha512-uOZyHM+est9rCIJWAVlpiTOy3BCLQsfDEz0WDgrZUfbWGMtxqvV3jItey8M9Zm+9a/n9zySqP1OZsMzwiMP8Rg=="
+        }
+      ],
+      "diagnostics": [],
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "anti-empty-error",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/IceiNate/dsh-anti-empty-error",
+    "commit": "2bcd50d25d8b3da9075bb9de8947af2071c25618",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-16T22:45:15.511Z"
+}

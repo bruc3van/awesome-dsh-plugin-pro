@@ -1,0 +1,50 @@
+{
+  "full_name": "HitMargin/dsh-archived-sessions",
+  "originalPosition": 151,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 151,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-16T07:28:00.438Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "938c3c1d4d651aca80aa4135fcf6c13dbeb371ad8057323b4b1ebca913b4eba1",
+      "url": "https://github.com/HitMargin/dsh-archived-sessions/blob/c154d69800f46ed1959cd4bda7f293b42a01264c/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-archived-sessions",
+      "version": "0.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/HitMargin/dsh-archived-sessions",
+        "commit": "c154d69800f46ed1959cd4bda7f293b42a01264c"
+      },
+      "manifestSha256": "9b711915aa1b7babe4af09d81bf472169f5a1df2724ef980a0b03aeabd4b96f9",
+      "manifestUrl": "https://github.com/HitMargin/dsh-archived-sessions/blob/c154d69800f46ed1959cd4bda7f293b42a01264c/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/HitMargin/dsh-archived-sessions",
+    "commit": "c154d69800f46ed1959cd4bda7f293b42a01264c",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-16T07:28:01.842Z"
+}

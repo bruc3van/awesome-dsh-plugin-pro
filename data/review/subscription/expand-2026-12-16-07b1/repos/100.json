@@ -1,0 +1,81 @@
+{
+  "full_name": "HandsYe/dsh-12306-countdown",
+  "originalPosition": 100,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 100,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-16T07:27:47.078Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "93e005b48bf48d347a8b09c73c967bd836836c3881eba4c8be1f7700ca740b61",
+      "url": "https://github.com/HandsYe/dsh-12306-countdown/blob/d0bc85fce04565a83f1b60318edf5eae7c2f93d9/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "https://github.com/HandsYe/dsh-12306-countdown",
+          "command": "dsh plugin add https://github.com/HandsYe/dsh-12306-countdown",
+          "profile": "default"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@handsye/railway-holiday-countdown",
+      "version": "1.4.2",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/HandsYe/dsh-12306-countdown",
+        "commit": "d0bc85fce04565a83f1b60318edf5eae7c2f93d9"
+      },
+      "manifestSha256": "3cc784c718e650a6c8cfdc755256c3f81961ac53d62c9425c8325efbe55e44ac",
+      "manifestUrl": "https://github.com/HandsYe/dsh-12306-countdown/blob/d0bc85fce04565a83f1b60318edf5eae7c2f93d9/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": "^0.3.0-rc.1",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": false,
+      "plugin": {
+        "name": "@handsye/railway-holiday-countdown",
+        "versions": [
+          {
+            "version": "1.4.2",
+            "publishTimestamp": 1797226781,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/HandsYe/dsh-12306-countdown",
+              "commit": "d0bc85fce04565a83f1b60318edf5eae7c2f93d9"
+            },
+            "engines": {
+              "dsh": "^0.3.0-rc.1"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "https://github.com/HandsYe/dsh-12306-countdown",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/HandsYe/dsh-12306-countdown",
+    "commit": "d0bc85fce04565a83f1b60318edf5eae7c2f93d9",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-16T07:27:48.409Z"
+}

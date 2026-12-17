@@ -1,0 +1,77 @@
+{
+  "full_name": "Golden2002/dsh-teaching-material-workbench",
+  "originalPosition": 30,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 30,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-16T07:27:28.061Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "eed6fedbb079ef4888b984ba76fa00156f4727bd17ad3356f31519fe96de44c0",
+      "url": "https://github.com/Golden2002/dsh-teaching-material-workbench/blob/51353540ed92600fca913f785a661e804e3a98ff/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    },
+    {
+      "path": "community/README.md",
+      "sha256": "80ae9d8c6cbf98aba5aab430c89e3c05ef52847480843809cda8334a00f82de8",
+      "url": "https://github.com/Golden2002/dsh-teaching-material-workbench/blob/51353540ed92600fca913f785a661e804e3a98ff/community/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-teaching-material-workbench",
+      "version": "0.6.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Golden2002/dsh-teaching-material-workbench",
+        "commit": "51353540ed92600fca913f785a661e804e3a98ff"
+      },
+      "manifestSha256": "4d021cfa76139194b2a878c086f118a385653d05857300ca79305092ccb57d1f",
+      "manifestUrl": "https://github.com/Golden2002/dsh-teaching-material-workbench/blob/51353540ed92600fca913f785a661e804e3a98ff/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.2-rc.1",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-teaching-material-workbench",
+        "versions": [
+          {
+            "version": "0.6.0",
+            "publishTimestamp": 1794128175,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Golden2002/dsh-teaching-material-workbench",
+              "commit": "51353540ed92600fca913f785a661e804e3a98ff"
+            },
+            "engines": {
+              "dsh": ">=0.2.2-rc.1"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Golden2002/dsh-teaching-material-workbench",
+    "commit": "51353540ed92600fca913f785a661e804e3a98ff",
+    "releaseTags": 6,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-16T07:27:29.774Z"
+}

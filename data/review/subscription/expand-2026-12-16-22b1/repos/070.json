@@ -1,0 +1,58 @@
+{
+  "full_name": "Jacendev/dsh-timewindow-runner",
+  "originalPosition": 70,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 70,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-16T22:45:33.306Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "f6f74cfeefd70c3b88d101715cd0183150d10d9bf6da89b8011e76814f921cf0",
+      "url": "https://github.com/Jacendev/dsh-timewindow-runner/blob/0c63271767f99b538705e2061f16bca097f2acb9/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.zh.md",
+      "sha256": "e9d9e9d0e35fe09b08accf9c66b66f6bfa8d14d069e76c99fa7176b0b74f62fe",
+      "url": "https://github.com/Jacendev/dsh-timewindow-runner/blob/0c63271767f99b538705e2061f16bca097f2acb9/README.zh.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@local/dsh-timewindow-runner",
+      "version": "0.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Jacendev/dsh-timewindow-runner",
+        "commit": "0c63271767f99b538705e2061f16bca097f2acb9"
+      },
+      "manifestSha256": "73a0e397ef9852bb9d06b32a4071cc1f8ae085c104869081e8fbfa3cd4a633a4",
+      "manifestUrl": "https://github.com/Jacendev/dsh-timewindow-runner/blob/0c63271767f99b538705e2061f16bca097f2acb9/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Jacendev/dsh-timewindow-runner",
+    "commit": "0c63271767f99b538705e2061f16bca097f2acb9",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-16T22:45:35.545Z"
+}

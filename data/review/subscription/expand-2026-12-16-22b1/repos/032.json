@@ -1,0 +1,66 @@
+{
+  "full_name": "Inoue-Cyrene/dsh-ctrl-wheel-zoom",
+  "originalPosition": 32,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 32,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-16T22:45:18.275Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "8899b40a7f3a5c692f84aaf35a739e43f492e94f1f2e53ec99853203d7cdac14",
+      "url": "https://github.com/Inoue-Cyrene/dsh-ctrl-wheel-zoom/blob/5b68bf6150d246a836d6ddebc18f5aa7cba79e7b/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-ctrl-wheel-zoom",
+      "version": "1.0.1",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Inoue-Cyrene/dsh-ctrl-wheel-zoom",
+        "commit": "5b68bf6150d246a836d6ddebc18f5aa7cba79e7b"
+      },
+      "manifestSha256": "8f9c57a7da5eacfa9000be84247cd788d0981cad7e98382e10d9159af0235341",
+      "manifestUrl": "https://github.com/Inoue-Cyrene/dsh-ctrl-wheel-zoom/blob/5b68bf6150d246a836d6ddebc18f5aa7cba79e7b/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-ctrl-wheel-zoom",
+        "versions": [
+          {
+            "version": "1.0.1",
+            "publishTimestamp": 1792125880,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Inoue-Cyrene/dsh-ctrl-wheel-zoom",
+              "commit": "5b68bf6150d246a836d6ddebc18f5aa7cba79e7b"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Inoue-Cyrene/dsh-ctrl-wheel-zoom",
+    "commit": "5b68bf6150d246a836d6ddebc18f5aa7cba79e7b",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-16T22:45:20.320Z"
+}

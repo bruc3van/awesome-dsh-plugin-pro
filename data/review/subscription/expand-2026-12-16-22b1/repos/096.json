@@ -1,0 +1,84 @@
+{
+  "full_name": "Jerry426-131/dsh-pc-monitor",
+  "originalPosition": 96,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 96,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-16T22:45:42.578Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "a2f7318abf01221a9cef69b3a3c7409eed4d6da7db8b9f529fdb6690a8dfa4bf",
+      "url": "https://github.com/Jerry426-131/dsh-pc-monitor/blob/83d786b55d1d77cfea6e57e1addaba29ceb12556/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "dsh-pc-monitor",
+          "command": "dsh plugin add dsh-pc-monitor",
+          "profile": "default"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-pc-monitor",
+      "version": "0.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Jerry426-131/dsh-pc-monitor",
+        "commit": "83d786b55d1d77cfea6e57e1addaba29ceb12556"
+      },
+      "manifestSha256": "bd8c28419ea24090004483f00c87bc5b9fb5c1ff2861d1f4ac2f85691ce7d73a",
+      "manifestUrl": "https://github.com/Jerry426-131/dsh-pc-monitor/blob/83d786b55d1d77cfea6e57e1addaba29ceb12556/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-pc-monitor",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1795444176,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Jerry426-131/dsh-pc-monitor",
+              "commit": "83d786b55d1d77cfea6e57e1addaba29ceb12556"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "target": "dsh-pc-monitor",
+      "origin": "npm",
+      "status": "source_not_found",
+      "reason": "npm registry 404"
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "dsh-pc-monitor",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Jerry426-131/dsh-pc-monitor",
+    "commit": "83d786b55d1d77cfea6e57e1addaba29ceb12556",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-16T22:45:44.627Z"
+}

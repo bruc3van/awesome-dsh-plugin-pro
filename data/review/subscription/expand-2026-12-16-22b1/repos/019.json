@@ -1,0 +1,69 @@
+{
+  "full_name": "IceyOrange/dsh-moonix",
+  "originalPosition": 19,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 19,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-16T22:45:14.010Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "7575d8561f973300a16e92eec5fb4ad4865e76e98a12ed470c08f8abe970d5b4",
+      "url": "https://github.com/IceyOrange/dsh-moonix/blob/a3df0e053ae9a10039e122c1b83fe5723ed19e52/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@moonix/dsh-moonix",
+      "version": "0.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/IceyOrange/dsh-moonix",
+        "commit": "a3df0e053ae9a10039e122c1b83fe5723ed19e52"
+      },
+      "manifestSha256": "1493cede20a93afc92562625efabb100ec2e1da987e65994db2a71b35eced2ba",
+      "manifestUrl": "https://github.com/IceyOrange/dsh-moonix/blob/a3df0e053ae9a10039e122c1b83fe5723ed19e52/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.2-rc.2 <0.3.0 || >=0.2.3-alpha.2 <=0.2.3-alpha.4",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "@moonix/dsh-moonix",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1796971833,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/IceyOrange/dsh-moonix",
+              "commit": "a3df0e053ae9a10039e122c1b83fe5723ed19e52"
+            },
+            "engines": {
+              "dsh": ">=0.2.2-rc.2 <0.3.0 || >=0.2.3-alpha.2 <=0.2.3-alpha.4"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/IceyOrange/dsh-moonix",
+    "commit": "a3df0e053ae9a10039e122c1b83fe5723ed19e52",
+    "releaseTags": 4,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-16T22:45:16.125Z"
+}

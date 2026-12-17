@@ -1,0 +1,137 @@
+{
+  "full_name": "GnaneshKunal/dsh-duet",
+  "originalPosition": 23,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 23,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-16T07:27:25.813Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "cfd2ba482233e208d5039250d2356655eb58a0549f556bee530274bbe64e162b",
+      "url": "https://github.com/GnaneshKunal/dsh-duet/blob/17bcf69e32a4c9b358c7afd9c90852313b05a293/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "@gnanesh/dsh-duet",
+          "command": "dsh plugin --profile web add @gnanesh/dsh-duet",
+          "profile": "web"
+        }
+      ]
+    },
+    {
+      "path": "ios/README.md",
+      "sha256": "b42a6c1d1bff1bb70f99b69729126d4f85a71682b2aa5aaba946955f6eaea684",
+      "url": "https://github.com/GnaneshKunal/dsh-duet/blob/17bcf69e32a4c9b358c7afd9c90852313b05a293/ios/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@gnanesh/dsh-duet",
+      "version": "0.2.1",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/GnaneshKunal/dsh-duet",
+        "commit": "17bcf69e32a4c9b358c7afd9c90852313b05a293"
+      },
+      "manifestSha256": "b28be4c099ad67aab172adc1953a354ac52d1c77db30d74eb5fcda10f390a4e4",
+      "manifestUrl": "https://github.com/GnaneshKunal/dsh-duet/blob/17bcf69e32a4c9b358c7afd9c90852313b05a293/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": "^0.3.0-alpha.1",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": false,
+      "plugin": {
+        "name": "@gnanesh/dsh-duet",
+        "versions": [
+          {
+            "version": "0.2.1",
+            "publishTimestamp": 1797222541,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/GnaneshKunal/dsh-duet",
+              "commit": "17bcf69e32a4c9b358c7afd9c90852313b05a293"
+            },
+            "engines": {
+              "dsh": "^0.3.0-alpha.1"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "target": "@gnanesh/dsh-duet",
+      "origin": "npm",
+      "name": "@gnanesh/dsh-duet",
+      "status": "eligible_metadata",
+      "plugin": {
+        "name": "@gnanesh/dsh-duet",
+        "title": "@gnanesh/dsh-duet",
+        "description": "A messaging-style web app for DeepSeek Harness: channels, tasks and finished work, served at /duet by the running dsh web host.",
+        "homepage": "https://github.com/GnaneshKunal/dsh-duet#readme",
+        "repository": {
+          "url": "https://github.com/GnaneshKunal/dsh-duet"
+        },
+        "metadata": {
+          "keywords": [
+            "dsh",
+            "deepseek-harness",
+            "dsh-plugin",
+            "agent",
+            "pwa"
+          ]
+        },
+        "versions": [
+          {
+            "version": "0.2.1",
+            "publishTimestamp": 1797044649,
+            "source": {
+              "type": "npm"
+            },
+            "engines": {
+              "dsh": "^0.3.0-alpha.1"
+            }
+          }
+        ]
+      },
+      "registrySha256": "70d04ab09e6a06830cbbe7eb3c4ad4ed017c861eab5aa226728e3c6f90eae941",
+      "evidence": [
+        {
+          "name": "@gnanesh/dsh-duet",
+          "version": "0.2.1",
+          "tarball": "https://registry.npmjs.org/@gnanesh/dsh-duet/-/dsh-duet-0.2.1.tgz",
+          "integrity": "sha512-qsEbBGoctDDtkDE1fpynTz7SEKpDBmEKVwsc5up3n3RGnmzDY911e30mCUmLxI7zzwOsosiPjiE8bCMxL67Hgw=="
+        }
+      ],
+      "diagnostics": [],
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": false
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "@gnanesh/dsh-duet",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/GnaneshKunal/dsh-duet",
+    "commit": "17bcf69e32a4c9b358c7afd9c90852313b05a293",
+    "releaseTags": 4,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-16T07:27:28.055Z"
+}

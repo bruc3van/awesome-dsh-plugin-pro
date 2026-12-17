@@ -1,0 +1,66 @@
+{
+  "full_name": "Hawking300Lee/dsh-skill-creator-hawking300",
+  "originalPosition": 122,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 122,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-16T07:27:52.729Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "92276a65ac7d338424e8e4c4eaf3eb2079576a286a984d00e3e433b49fce6e32",
+      "url": "https://github.com/Hawking300Lee/dsh-skill-creator-hawking300/blob/e8ddf95ec037e20c84c4a1dabcf28690074141af/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-skill-creator-hawking300",
+      "version": "1.0.1",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Hawking300Lee/dsh-skill-creator-hawking300",
+        "commit": "e8ddf95ec037e20c84c4a1dabcf28690074141af"
+      },
+      "manifestSha256": "1f3f4691049fab6e7612b9feeac3144c9dc4983fd3bb9b07e9343854d7b8af2a",
+      "manifestUrl": "https://github.com/Hawking300Lee/dsh-skill-creator-hawking300/blob/e8ddf95ec037e20c84c4a1dabcf28690074141af/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-skill-creator-hawking300",
+        "versions": [
+          {
+            "version": "1.0.1",
+            "publishTimestamp": 1797059214,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Hawking300Lee/dsh-skill-creator-hawking300",
+              "commit": "e8ddf95ec037e20c84c4a1dabcf28690074141af"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Hawking300Lee/dsh-skill-creator-hawking300",
+    "commit": "e8ddf95ec037e20c84c4a1dabcf28690074141af",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-16T07:27:54.134Z"
+}

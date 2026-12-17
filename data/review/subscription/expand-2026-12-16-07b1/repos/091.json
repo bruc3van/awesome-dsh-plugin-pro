@@ -1,0 +1,66 @@
+{
+  "full_name": "Hakuno410/dsh-turn-cost",
+  "originalPosition": 91,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 91,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-16T07:27:44.771Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "bf8a1f7e88d7c6b48c0ee0293744b490bace7de9884a3e6df4e38eb8cc63aa9b",
+      "url": "https://github.com/Hakuno410/dsh-turn-cost/blob/1f98507c3a242ee8ea7bdfdecb595fa05e180f5b/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-turn-cost",
+      "version": "1.0.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Hakuno410/dsh-turn-cost",
+        "commit": "1f98507c3a242ee8ea7bdfdecb595fa05e180f5b"
+      },
+      "manifestSha256": "6878e42c29a71c2793f98a66076bb24ff15742c438b2c0dcc0801909a43c1540",
+      "manifestUrl": "https://github.com/Hakuno410/dsh-turn-cost/blob/1f98507c3a242ee8ea7bdfdecb595fa05e180f5b/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-turn-cost",
+        "versions": [
+          {
+            "version": "1.0.0",
+            "publishTimestamp": 1796138190,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Hakuno410/dsh-turn-cost",
+              "commit": "1f98507c3a242ee8ea7bdfdecb595fa05e180f5b"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Hakuno410/dsh-turn-cost",
+    "commit": "1f98507c3a242ee8ea7bdfdecb595fa05e180f5b",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-16T07:27:46.163Z"
+}

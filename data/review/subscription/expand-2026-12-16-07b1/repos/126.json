@@ -1,0 +1,50 @@
+{
+  "full_name": "Hector387420489/dsh-session-reaper",
+  "originalPosition": 126,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 126,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-16T07:27:54.090Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "602f3ad1cd29d1422f63d46f41017769fd5304db429d7d3aaeeb48f0a53489fc",
+      "url": "https://github.com/Hector387420489/dsh-session-reaper/blob/bc224c8900ef661a0bbe18d4c5ac1d81d88ffb75/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@Hector387420489/dsh-session-reaper",
+      "version": "0.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Hector387420489/dsh-session-reaper",
+        "commit": "bc224c8900ef661a0bbe18d4c5ac1d81d88ffb75"
+      },
+      "manifestSha256": "0667f7fbf7070e7af29ac64e743c9b2424659082b1cf609adfc834520768ad0d",
+      "manifestUrl": "https://github.com/Hector387420489/dsh-session-reaper/blob/bc224c8900ef661a0bbe18d4c5ac1d81d88ffb75/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Hector387420489/dsh-session-reaper",
+    "commit": "bc224c8900ef661a0bbe18d4c5ac1d81d88ffb75",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-16T07:27:55.415Z"
+}

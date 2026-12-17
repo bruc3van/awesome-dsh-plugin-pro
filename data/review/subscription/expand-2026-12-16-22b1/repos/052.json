@@ -1,0 +1,66 @@
+{
+  "full_name": "JHyugou/dsh-everything-search",
+  "originalPosition": 52,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 52,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-16T22:45:26.929Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "e9630b987dd35d07bd316e8dd7bd50f42e73053c92e64f77c2eb986652ca0684",
+      "url": "https://github.com/JHyugou/dsh-everything-search/blob/ad6109df72a147f56b60abbca5859783e6d65046/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-everything-search",
+      "version": "0.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/JHyugou/dsh-everything-search",
+        "commit": "ad6109df72a147f56b60abbca5859783e6d65046"
+      },
+      "manifestSha256": "d49ec3839ec46b33e5c455d629a04f901e5129ec094a67b2b79aaf4baa6f42b5",
+      "manifestUrl": "https://github.com/JHyugou/dsh-everything-search/blob/ad6109df72a147f56b60abbca5859783e6d65046/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-everything-search",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1792370934,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/JHyugou/dsh-everything-search",
+              "commit": "ad6109df72a147f56b60abbca5859783e6d65046"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/JHyugou/dsh-everything-search",
+    "commit": "ad6109df72a147f56b60abbca5859783e6d65046",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-16T22:45:28.954Z"
+}

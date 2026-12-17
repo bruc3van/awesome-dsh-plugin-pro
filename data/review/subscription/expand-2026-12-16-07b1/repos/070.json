@@ -1,0 +1,66 @@
+{
+  "full_name": "HSCisAvailableForUsername/dsh-computer-use-rawinput",
+  "originalPosition": 70,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 70,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-16T07:27:39.400Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "4e921dd1bbf03854e189e4f615b0ad010545e8f70016309ace1b2c32a9303400",
+      "url": "https://github.com/HSCisAvailableForUsername/dsh-computer-use-rawinput/blob/1ed4d6604773c86f5b9fb682e09f0c1de3122be3/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-computer-use-rawinput",
+      "version": "0.8.3-rawinput.1",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/HSCisAvailableForUsername/dsh-computer-use-rawinput",
+        "commit": "1ed4d6604773c86f5b9fb682e09f0c1de3122be3"
+      },
+      "manifestSha256": "c2e4a143fe4881469b6e34ddd7a58c635af8b0e81442ca4b430954ae8b154cc5",
+      "manifestUrl": "https://github.com/HSCisAvailableForUsername/dsh-computer-use-rawinput/blob/1ed4d6604773c86f5b9fb682e09f0c1de3122be3/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-computer-use-rawinput",
+        "versions": [
+          {
+            "version": "0.8.3-rawinput.1",
+            "publishTimestamp": 1794274156,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/HSCisAvailableForUsername/dsh-computer-use-rawinput",
+              "commit": "1ed4d6604773c86f5b9fb682e09f0c1de3122be3"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/HSCisAvailableForUsername/dsh-computer-use-rawinput",
+    "commit": "1ed4d6604773c86f5b9fb682e09f0c1de3122be3",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-16T07:27:40.846Z"
+}

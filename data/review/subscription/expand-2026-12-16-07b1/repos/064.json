@@ -1,0 +1,50 @@
+{
+  "full_name": "HHH84h/deepseek-harness-side-chat",
+  "originalPosition": 64,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 64,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-16T07:27:37.883Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "3b34d9bde6245452518109e2f740b42faa6da2ba13d5876253271be1a2eedeae",
+      "url": "https://github.com/HHH84h/deepseek-harness-side-chat/blob/008084f9d3f342569569efd70bb510667d5f13bd/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.en.md",
+      "sha256": "3fdedceb8b74b9164e01c248577769e30f43b3a371f0ce9cc120c84b09d16095",
+      "url": "https://github.com/HHH84h/deepseek-harness-side-chat/blob/008084f9d3f342569569efd70bb510667d5f13bd/README.en.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/HHH84h/deepseek-harness-side-chat",
+    "commit": "008084f9d3f342569569efd70bb510667d5f13bd",
+    "releaseTags": 2,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "rootManifest": {
+    "name": "deepseek-harness-side-chat",
+    "version": "1.1.3",
+    "dsh": null,
+    "engines": {
+      "node": ">=20"
+    }
+  },
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-16T07:27:40.173Z"
+}

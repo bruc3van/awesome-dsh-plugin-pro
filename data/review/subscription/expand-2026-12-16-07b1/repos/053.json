@@ -1,0 +1,155 @@
+{
+  "full_name": "H-ATK/dsh-usage",
+  "originalPosition": 53,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 53,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-16T07:27:34.697Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "c009676eac7ef0888b42dabc900ac716cd017d902b4d484053c0bb2804df5db4",
+      "url": "https://github.com/H-ATK/dsh-usage/blob/97822975636423b0aee3adc5e29b1ffa8b21871c/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "https://github.com/H-ATK/dsh-usage#v1.15.8",
+          "command": "dsh plugin --profile desktop add github:H-ATK/dsh-usage#v1.15.8",
+          "profile": "desktop"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-usage-balance-card",
+      "version": "1.15.8",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/H-ATK/dsh-usage",
+        "commit": "97822975636423b0aee3adc5e29b1ffa8b21871c"
+      },
+      "manifestSha256": "f7da014405a105b80266d066e9106470aaa0c97a9f152cfb95823da36f40083f",
+      "manifestUrl": "https://github.com/H-ATK/dsh-usage/blob/97822975636423b0aee3adc5e29b1ffa8b21871c/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.2-rc.3",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-usage-balance-card",
+        "versions": [
+          {
+            "version": "1.15.8",
+            "publishTimestamp": 1795391747,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/H-ATK/dsh-usage",
+              "commit": "97822975636423b0aee3adc5e29b1ffa8b21871c"
+            },
+            "engines": {
+              "dsh": ">=0.2.2-rc.3"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "target": "https://github.com/H-ATK/dsh-usage#v1.15.8",
+      "origin": "git_target",
+      "name": "dsh-usage-balance-card",
+      "status": "eligible_metadata",
+      "plugin": {
+        "name": "dsh-usage-balance-card",
+        "title": {
+          "en": "Usage statistics",
+          "zh": "使用量统计"
+        },
+        "description": {
+          "en": "Usage, token, cache, and cost statistics by workspace, model, and channel, with overview, per-turn ledger, price table, and CSV/Excel export.",
+          "zh": "按工作区、模型和渠道统计 DSH 使用量、Token、缓存与费用；支持用量总览、逐轮轨迹、价格表和 CSV/Excel 导出。"
+        },
+        "author": "H-ATK",
+        "homepage": "https://github.com/H-ATK/dsh-usage#readme",
+        "repository": {
+          "url": "https://github.com/H-ATK/dsh-usage"
+        },
+        "metadata": {
+          "keywords": [
+            "dsh-plugin",
+            "deepseek-harness",
+            "deepseek",
+            "usage",
+            "balance",
+            "token",
+            "cost"
+          ]
+        },
+        "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzNiIgaGVpZ2h0PSIzNiIgdmlld0JveD0iMCAwIDM2IDM2IiBmaWxsPSJub25lIj48cmVjdCB4PSI2IiB5PSIxMC41IiB3aWR0aD0iMjQiIGhlaWdodD0iMTYuNSIgcng9IjQiIHN0cm9rZT0iIzNCODJGNiIgc3Ryb2tlLXdpZHRoPSIyLjIiLz48cGF0aCBkPSJNNiAxNS41SDMwIiBzdHJva2U9IiMzQjgyRjYiIHN0cm9rZS13aWR0aD0iMi4yIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48cGF0aCBkPSJNMTAuNSAyMS44SDE3LjUiIHN0cm9rZT0iIzkzQzVGRCIgc3Ryb2tlLXdpZHRoPSIyLjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxjaXJjbGUgY3g9IjI1IiBjeT0iMjEuOCIgcj0iMy40IiBmaWxsPSIjRjU5RTBCIi8+PHBhdGggZD0iTTI1IDIwLjFWMjMuNU0yNC4xIDIxLjFIMjUuNk0yNC4xIDIyLjVIMjUuNiIgc3Ryb2tlPSIjRkZGN0VEIiBzdHJva2Utd2lkdGg9IjEiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjwvc3ZnPg==",
+        "versions": [
+          {
+            "version": "1.15.8",
+            "publishTimestamp": 1795329308,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/H-ATK/dsh-usage",
+              "commit": "a3377379c58a9f4f3298cd1be9f066ce337df737"
+            },
+            "engines": {
+              "dsh": ">=0.2.2-rc.3"
+            }
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "path": "",
+          "commit": "a3377379c58a9f4f3298cd1be9f066ce337df737",
+          "name": "dsh-usage-balance-card",
+          "version": "1.15.8",
+          "url": "https://github.com/H-ATK/dsh-usage",
+          "manifestSha256": "f7da014405a105b80266d066e9106470aaa0c97a9f152cfb95823da36f40083f",
+          "publishTimestamp": 1795329308
+        }
+      ]
+    },
+    {
+      "target": "https://github.com/H-ATK/dsh-usage#v1.15.8",
+      "origin": "git_target",
+      "path": "",
+      "commit": "a3377379c58a9f4f3298cd1be9f066ce337df737",
+      "name": "dsh-usage-balance-card",
+      "version": "1.15.8",
+      "code": "icon_optimized",
+      "status": "invalid_manifest",
+      "reason": "内嵌 SVG 图标精简或转为不超过 72px 的 WebP",
+      "inputSha256": "6a85e96019fa82f66c48ff0ed3eb61a64c3a96d61fab68fa700844a406d34463",
+      "outputSha256": "1c5715825c0efe4df85106b954f7c11406317a835db52c73b2522c9b88fc2bb6",
+      "inputBytes": 537,
+      "outputBytes": 520
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "https://github.com/H-ATK/dsh-usage#v1.15.8",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/H-ATK/dsh-usage",
+    "commit": "97822975636423b0aee3adc5e29b1ffa8b21871c",
+    "releaseTags": 5,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-16T07:27:37.882Z"
+}

@@ -1,0 +1,81 @@
+{
+  "full_name": "JinRuiAMOPhy/dsh-branch-handoff",
+  "originalPosition": 121,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 121,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-16T22:45:51.688Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "39add1ebdaa0279f24c45583b2d87b443c70b09650226e0ab91e494e5edae3f9",
+      "url": "https://github.com/JinRuiAMOPhy/dsh-branch-handoff/blob/82c39fccb4c64c71b76619cef3c7f120e63fd211/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "https://github.com/JinRuiAMOPhy/dsh-branch-handoff",
+          "command": "dsh plugin --profile desktop add github:JinRuiAMOPhy/dsh-branch-handoff",
+          "profile": "desktop"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-branch-handoff",
+      "version": "0.7.7",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/JinRuiAMOPhy/dsh-branch-handoff",
+        "commit": "82c39fccb4c64c71b76619cef3c7f120e63fd211"
+      },
+      "manifestSha256": "1f39edcc9fdaef1fe870d36eda60532140e96aa4dbcf87bf73027be065cbc3bf",
+      "manifestUrl": "https://github.com/JinRuiAMOPhy/dsh-branch-handoff/blob/82c39fccb4c64c71b76619cef3c7f120e63fd211/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.1.0-rc.6",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-branch-handoff",
+        "versions": [
+          {
+            "version": "0.7.7",
+            "publishTimestamp": 1797077302,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/JinRuiAMOPhy/dsh-branch-handoff",
+              "commit": "82c39fccb4c64c71b76619cef3c7f120e63fd211"
+            },
+            "engines": {
+              "dsh": ">=0.1.0-rc.6"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "https://github.com/JinRuiAMOPhy/dsh-branch-handoff",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/JinRuiAMOPhy/dsh-branch-handoff",
+    "commit": "82c39fccb4c64c71b76619cef3c7f120e63fd211",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-16T22:45:53.730Z"
+}

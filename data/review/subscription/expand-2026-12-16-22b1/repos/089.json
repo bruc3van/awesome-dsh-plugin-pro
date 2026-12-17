@@ -1,0 +1,82 @@
+{
+  "full_name": "Jd44chs/dsh-Shutdown-Guard-plus",
+  "originalPosition": 89,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 89,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-16T22:45:39.847Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "90e1aad0a925f78aa18f6aee83a46b6b31fe64a70dd07b8213d2f6997f55eb30",
+      "url": "https://github.com/Jd44chs/dsh-Shutdown-Guard-plus/blob/cc86c37090a0cb633445db00f68a5c3a80c6f0ca/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.upstream.md",
+      "sha256": "17db9fae7d701e9c3d877ae07ff7db5890113c9f1dc0b3190afa08a2958b70f9",
+      "url": "https://github.com/Jd44chs/dsh-Shutdown-Guard-plus/blob/cc86c37090a0cb633445db00f68a5c3a80c6f0ca/README.upstream.md",
+      "ambiguous": true,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.en.md",
+      "sha256": "3c71c492d287fd78d1b267885a496474b005ae5a1fe6932e3bbd7db06f004623",
+      "url": "https://github.com/Jd44chs/dsh-Shutdown-Guard-plus/blob/cc86c37090a0cb633445db00f68a5c3a80c6f0ca/README.en.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-shutdown-guard-plus",
+      "version": "1.6.0-plus.1",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Jd44chs/dsh-Shutdown-Guard-plus",
+        "commit": "cc86c37090a0cb633445db00f68a5c3a80c6f0ca"
+      },
+      "manifestSha256": "1863bd2d3fbcc26e21628072ed94b87acfdec0dd704a58053b0d2346248778e7",
+      "manifestUrl": "https://github.com/Jd44chs/dsh-Shutdown-Guard-plus/blob/cc86c37090a0cb633445db00f68a5c3a80c6f0ca/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-shutdown-guard-plus",
+        "versions": [
+          {
+            "version": "1.6.0-plus.1",
+            "publishTimestamp": 1794046995,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Jd44chs/dsh-Shutdown-Guard-plus",
+              "commit": "cc86c37090a0cb633445db00f68a5c3a80c6f0ca"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Jd44chs/dsh-Shutdown-Guard-plus",
+    "commit": "cc86c37090a0cb633445db00f68a5c3a80c6f0ca",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-16T22:45:42.577Z"
+}

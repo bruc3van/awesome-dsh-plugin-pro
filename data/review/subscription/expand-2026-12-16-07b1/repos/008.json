@@ -1,0 +1,66 @@
+{
+  "full_name": "Ghostdu-AI/dsh-sidebar-nav-scroll",
+  "originalPosition": 8,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 8,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-16T07:27:22.607Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "b915fa7be24ccb600238a434ec3de6d783093875ea091b513eebf3daa582ac68",
+      "url": "https://github.com/Ghostdu-AI/dsh-sidebar-nav-scroll/blob/5b3bcf67678bd06bb3f30ee7be1d1e3a2c08917e/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-sidebar-nav-scroll",
+      "version": "1.0.2",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Ghostdu-AI/dsh-sidebar-nav-scroll",
+        "commit": "5b3bcf67678bd06bb3f30ee7be1d1e3a2c08917e"
+      },
+      "manifestSha256": "47bb7440228a28e3bbc942ee37735740426321a495d10ba7d826f6fc2b18dcc4",
+      "manifestUrl": "https://github.com/Ghostdu-AI/dsh-sidebar-nav-scroll/blob/5b3bcf67678bd06bb3f30ee7be1d1e3a2c08917e/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-sidebar-nav-scroll",
+        "versions": [
+          {
+            "version": "1.0.2",
+            "publishTimestamp": 1795052123,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Ghostdu-AI/dsh-sidebar-nav-scroll",
+              "commit": "5b3bcf67678bd06bb3f30ee7be1d1e3a2c08917e"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Ghostdu-AI/dsh-sidebar-nav-scroll",
+    "commit": "5b3bcf67678bd06bb3f30ee7be1d1e3a2c08917e",
+    "releaseTags": 2,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-16T07:27:24.030Z"
+}

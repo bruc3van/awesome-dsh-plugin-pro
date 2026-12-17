@@ -1,0 +1,134 @@
+{
+  "full_name": "HHHHK1/dsh-knowledge-vault",
+  "originalPosition": 65,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 65,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-16T07:27:37.900Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "8a43e325a26bc8240522255bbec2ab0b07d0ca78503ecef38630a4163027fffa",
+      "url": "https://github.com/HHHHK1/dsh-knowledge-vault/blob/ad70c70ba1002b3e841d878d19ef4762573aa34e/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "dsh-knowledge-vault",
+          "command": "dsh plugin --profile desktop add dsh-knowledge-vault",
+          "profile": "desktop"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-knowledge-vault",
+      "version": "0.4.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/HHHHK1/dsh-knowledge-vault",
+        "commit": "ad70c70ba1002b3e841d878d19ef4762573aa34e"
+      },
+      "manifestSha256": "0bf6bb8d0dffe4cc6a45a5720c599086cf8fd3f961751544c50f95dbf2e95394",
+      "manifestUrl": "https://github.com/HHHHK1/dsh-knowledge-vault/blob/ad70c70ba1002b3e841d878d19ef4762573aa34e/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.1-rc.1",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-knowledge-vault",
+        "versions": [
+          {
+            "version": "0.4.0",
+            "publishTimestamp": 1795671509,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/HHHHK1/dsh-knowledge-vault",
+              "commit": "ad70c70ba1002b3e841d878d19ef4762573aa34e"
+            },
+            "engines": {
+              "dsh": ">=0.2.1-rc.1"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "target": "dsh-knowledge-vault",
+      "origin": "npm",
+      "name": "dsh-knowledge-vault",
+      "status": "eligible_metadata",
+      "plugin": {
+        "name": "dsh-knowledge-vault",
+        "title": "dsh-knowledge-vault",
+        "description": "把和 DeepSeek Harness 的讨论归纳成一条条 Markdown 知识笔记：一个技术点一篇，可置顶、收纳、拖拽或键盘排序、按标签筛选、按最近更新查看。",
+        "author": "时迟",
+        "homepage": "https://github.com/HHHHK1/dsh-knowledge-vault#readme",
+        "repository": {
+          "url": "https://github.com/HHHHK1/dsh-knowledge-vault"
+        },
+        "metadata": {
+          "keywords": [
+            "deepseek-harness",
+            "dsh",
+            "dsh-plugin",
+            "knowledge-base",
+            "notes",
+            "markdown",
+            "obsidian",
+            "vault",
+            "second-brain"
+          ]
+        },
+        "versions": [
+          {
+            "version": "0.4.0",
+            "publishTimestamp": 1795671647,
+            "source": {
+              "type": "npm"
+            },
+            "engines": {
+              "dsh": ">=0.2.1-rc.1"
+            }
+          }
+        ]
+      },
+      "registrySha256": "59eca41dc0882f528020a682df4cda1fa99f253d488cbf8056cb624beb71cba3",
+      "evidence": [
+        {
+          "name": "dsh-knowledge-vault",
+          "version": "0.4.0",
+          "tarball": "https://registry.npmjs.org/dsh-knowledge-vault/-/dsh-knowledge-vault-0.4.0.tgz",
+          "integrity": "sha512-L6yFGlGbvzOxnwubTx8RXnlxB0A+16QB7vmDKNQ1/Pm/R0fSQdhUyWI3GsMcxXdOVjqLzPlDOKit5Z/MdnPXAA=="
+        }
+      ],
+      "diagnostics": [],
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "dsh-knowledge-vault",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/HHHHK1/dsh-knowledge-vault",
+    "commit": "ad70c70ba1002b3e841d878d19ef4762573aa34e",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-16T07:27:39.337Z"
+}

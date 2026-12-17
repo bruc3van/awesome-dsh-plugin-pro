@@ -1,0 +1,86 @@
+{
+  "full_name": "IAWWW/dsh-projects-memory",
+  "originalPosition": 197,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 197,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-16T07:28:12.659Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "a69f8c847970449c06e8955b218f3ae5e3dee7ba8c86d53b6ed43cff3586f9c6",
+      "url": "https://github.com/IAWWW/dsh-projects-memory/blob/4b4cfb4a049ce3dbb1c302e6b9464a6000c00410/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "https://github.com/IAWWW/dsh-projects-memory",
+          "command": "dsh plugin --profile desktop add github:IAWWW/dsh-projects-memory",
+          "profile": "desktop"
+        },
+        {
+          "install": "https://github.com/IAWWW/dsh-projects-memory",
+          "command": "dsh plugin --profile web add github:IAWWW/dsh-projects-memory",
+          "profile": "web"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-projects-memory",
+      "version": "1.2.2",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/IAWWW/dsh-projects-memory",
+        "commit": "4b4cfb4a049ce3dbb1c302e6b9464a6000c00410"
+      },
+      "manifestSha256": "7a48e3a007fb90202b201e888631934c08057895df2a3e5ad15a3b893ffa0845",
+      "manifestUrl": "https://github.com/IAWWW/dsh-projects-memory/blob/4b4cfb4a049ce3dbb1c302e6b9464a6000c00410/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": "^0.3.0-rc.2",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": false,
+      "plugin": {
+        "name": "dsh-projects-memory",
+        "versions": [
+          {
+            "version": "1.2.2",
+            "publishTimestamp": 1797341415,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/IAWWW/dsh-projects-memory",
+              "commit": "4b4cfb4a049ce3dbb1c302e6b9464a6000c00410"
+            },
+            "engines": {
+              "dsh": "^0.3.0-rc.2"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "https://github.com/IAWWW/dsh-projects-memory",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/IAWWW/dsh-projects-memory",
+    "commit": "4b4cfb4a049ce3dbb1c302e6b9464a6000c00410",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-16T07:28:14.068Z"
+}

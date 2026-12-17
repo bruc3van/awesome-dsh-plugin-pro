@@ -1,0 +1,151 @@
+{
+  "full_name": "HatsuneMiku030/dsh-dotnet-skills",
+  "originalPosition": 119,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 119,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-16T07:27:52.009Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "26044a7a90742397de4c22b193ee1b37d4890c0309faeeaf5ff683b8f2526872",
+      "url": "https://github.com/HatsuneMiku030/dsh-dotnet-skills/blob/73eb1b8990cf1a856f2774915bdec270092e207d/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "@hatsunemiku030/dsh-dotnet-skills",
+          "command": "dsh plugin --profile desktop add @hatsunemiku030/dsh-dotnet-skills",
+          "profile": "desktop"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@hatsunemiku030/dsh-dotnet-skills",
+      "version": "2.1.0",
+      "path": "bundle",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/HatsuneMiku030/dsh-dotnet-skills",
+        "commit": "73eb1b8990cf1a856f2774915bdec270092e207d",
+        "path": "bundle"
+      },
+      "manifestSha256": "784e06eb9f16bbd688478031677f1a64ab2618842cb5a2478166838f50f9a9c5",
+      "manifestUrl": "https://github.com/HatsuneMiku030/dsh-dotnet-skills/blob/73eb1b8990cf1a856f2774915bdec270092e207d/bundle/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.0-0 <0.4.0-0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "@hatsunemiku030/dsh-dotnet-skills",
+        "versions": [
+          {
+            "version": "2.1.0",
+            "publishTimestamp": 1797299248,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/HatsuneMiku030/dsh-dotnet-skills",
+              "commit": "73eb1b8990cf1a856f2774915bdec270092e207d",
+              "path": "bundle"
+            },
+            "engines": {
+              "dsh": ">=0.2.0-0 <0.4.0-0"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "target": "@hatsunemiku030/dsh-dotnet-skills",
+      "origin": "npm",
+      "name": "@hatsunemiku030/dsh-dotnet-skills",
+      "status": "eligible_metadata",
+      "plugin": {
+        "name": "@hatsunemiku030/dsh-dotnet-skills",
+        "title": {
+          "en": ".NET skills",
+          "zh": ".NET 技能库"
+        },
+        "description": {
+          "en": "Installs the .NET team's agent skills from github.com/dotnet/skills and manages them from a page in the sidebar. Click the stacked-plates icon in the left sidebar to open it: it lists the upstream plugin groups and their skills, shows which groups are installed, and marks the ones upstream has changed since you installed them. Install, update, or remove a group, or use 全部安装 to take everything; the page re-checks upstream over HTTPS and caches the archive it downloads. Upstream ships these skills inside a plugin shell (a manifest plus a C# language-server declaration); this bundle strips that shell and writes only the skills, as ordinary folders under your DeepSeek Harness user skills directory. They are then available in every workspace and every conversation, without a restart, because the shipped filesystem skill provider discovers them like any other skill. The archive is cached per upstream commit under the DeepSeek Harness home, and the install record lives there too. Uninstalling a group deletes exactly the skill folders it installed. Disabling this bundle removes the page and the dotnet_skills tool but leaves installed skills in place.",
+          "zh": "安装 .NET 团队在 github.com/dotnet/skills 维护的 agent skills，并提供一个侧栏页面来管理它们。点左侧栏的三层堆叠图标即可打开：页面列出上游的插件分组与技能，标出哪些分组已安装、哪些在上游有了变化。可以单独安装、更新、移除某个分组，也可以一键「全部安装」。页面通过 HTTPS 重新检查上游，并缓存下载的压缩包。上游是把技能包在插件外壳里的（一份清单加一份 C# 语言服务器声明），本插件把这层外壳剥掉，只取技能本体，写成 DeepSeek Harness 用户技能目录下的普通文件夹——因此它们对任意工作区、任意对话都可用，且新会话立刻生效，无需重启（这是 Harness 自带的文件系统技能提供者在发现的）。压缩包按上游提交缓存在 Harness 主目录，安装记录也在那里。移除某个分组只会删掉它自己装的那些技能文件夹。停用本插件会移除侧栏页面和 dotnet_skills 工具，但已安装的技能会保留。"
+        },
+        "author": "HatsuneMiku030",
+        "homepage": "https://github.com/HatsuneMiku030/dsh-dotnet-skills#readme",
+        "repository": {
+          "url": "https://github.com/HatsuneMiku030/dsh-dotnet-skills",
+          "directory": "bundle"
+        },
+        "metadata": {
+          "keywords": [
+            "deepseek-harness",
+            "dsh-plugin",
+            "dotnet",
+            "skills",
+            "agent-skills"
+          ]
+        },
+        "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzNiIgaGVpZ2h0PSIzNiIgdmlld0JveD0iMCAwIDM2IDM2IiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IkEgc3RhY2sgb2YgbGF5ZXJlZCBwbGF0ZXMgd2l0aCBhIHNtYWxsIHNwYXJrIj48cGF0aCBkPSJNMTggMTguNSAyOSAyNCAxOCAyOS41IDcgMjRaIiBmaWxsPSIjOTJBMEVDIi8+PHBhdGggZD0iTTE4IDE0IDI5IDE5LjUgMTggMjUgNyAxOS41WiIgZmlsbD0iIzZDN0NFNCIvPjxwYXRoIGQ9Ik0xOCA5LjUgMjkgMTUgMTggMjAuNSA3IDE1WiIgZmlsbD0iIzQwNTFDRSIvPjxwYXRoIGQ9Ik0yNy42IDUuMiAyOC4zIDcuNSAzMC42IDguMiAyOC4zIDguOSAyNy42IDExLjIgMjYuOSA4LjkgMjQuNiA4LjIgMjYuOSA3LjVaIiBmaWxsPSIjRjBBOTNCIi8+PC9zdmc+",
+        "versions": [
+          {
+            "version": "2.1.0",
+            "publishTimestamp": 1797299626,
+            "source": {
+              "type": "npm"
+            },
+            "engines": {
+              "dsh": ">=0.2.0-0 <0.4.0-0"
+            }
+          }
+        ]
+      },
+      "registrySha256": "9e1cb2a408ded0f70c9ded2782e31d6cd50076ceb1fde09140056a223dac73c0",
+      "evidence": [
+        {
+          "name": "@hatsunemiku030/dsh-dotnet-skills",
+          "version": "2.1.0",
+          "tarball": "https://registry.npmjs.org/@hatsunemiku030/dsh-dotnet-skills/-/dsh-dotnet-skills-2.1.0.tgz",
+          "integrity": "sha512-9L36jDNIVkBq7kCj5Dcb2LD1nafrfRSTZeXl/HiR9VUGjUsKsQgrLyqHuyO0+p46LUf4ossMdSrs0IhoSGypQg=="
+        }
+      ],
+      "diagnostics": [
+        {
+          "name": "@hatsunemiku030/dsh-dotnet-skills",
+          "code": "icon_optimized",
+          "status": "info",
+          "reason": "内嵌 SVG 图标精简或转为不超过 72px 的 WebP",
+          "inputSha256": "964d6d44452797a3e4dbd3b3bf768aec3208d000cc0d19fdb5d6c87bca390570",
+          "outputSha256": "ceba3d3cbf54143c1f2a61a506f0b89c492647f06fd87a049e9abdd2b70e2c68",
+          "inputBytes": 437,
+          "outputBytes": 423
+        }
+      ],
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "@hatsunemiku030/dsh-dotnet-skills",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/HatsuneMiku030/dsh-dotnet-skills",
+    "commit": "73eb1b8990cf1a856f2774915bdec270092e207d",
+    "releaseTags": 2,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-16T07:27:53.903Z"
+}

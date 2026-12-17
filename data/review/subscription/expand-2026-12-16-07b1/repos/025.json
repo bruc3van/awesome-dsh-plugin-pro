@@ -1,0 +1,66 @@
+{
+  "full_name": "Gnatnaituy/dsh-sidebar-browser",
+  "originalPosition": 25,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 25,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-16T07:27:26.859Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "827a5ae336c38e12719a9a127fc87539c62509ab7796669430cf99e665195dca",
+      "url": "https://github.com/Gnatnaituy/dsh-sidebar-browser/blob/ea65f863ff77b813db774d6106cf7b6913059ff3/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-sidebar-browser",
+      "version": "0.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Gnatnaituy/dsh-sidebar-browser",
+        "commit": "ea65f863ff77b813db774d6106cf7b6913059ff3"
+      },
+      "manifestSha256": "1c372e88c49752e2f4d25642e4f5d60db66f68de10148c9c1b2299d30f041579",
+      "manifestUrl": "https://github.com/Gnatnaituy/dsh-sidebar-browser/blob/ea65f863ff77b813db774d6106cf7b6913059ff3/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-sidebar-browser",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1797274893,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Gnatnaituy/dsh-sidebar-browser",
+              "commit": "ea65f863ff77b813db774d6106cf7b6913059ff3"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Gnatnaituy/dsh-sidebar-browser",
+    "commit": "ea65f863ff77b813db774d6106cf7b6913059ff3",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-16T07:27:28.323Z"
+}

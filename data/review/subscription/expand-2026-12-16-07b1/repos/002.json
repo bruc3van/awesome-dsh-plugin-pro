@@ -1,0 +1,66 @@
+{
+  "full_name": "Gentaine/dsh-qq-memory",
+  "originalPosition": 2,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 2,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-16T07:27:20.858Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "6f224f0c5b4258eb80e4d691ab4ebada677e638ba90567efa0a4dc398bc1186a",
+      "url": "https://github.com/Gentaine/dsh-qq-memory/blob/2abb68170b8f4e2c56f7a3bb1f7ab0823250e0e5/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-qq-memory",
+      "version": "0.2.1",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Gentaine/dsh-qq-memory",
+        "commit": "2abb68170b8f4e2c56f7a3bb1f7ab0823250e0e5"
+      },
+      "manifestSha256": "bbbfbbb8cf051f10a6c579134107b146fa1285388aa2ce0e45559244542f7b58",
+      "manifestUrl": "https://github.com/Gentaine/dsh-qq-memory/blob/2abb68170b8f4e2c56f7a3bb1f7ab0823250e0e5/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-qq-memory",
+        "versions": [
+          {
+            "version": "0.2.1",
+            "publishTimestamp": 1793428664,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Gentaine/dsh-qq-memory",
+              "commit": "2abb68170b8f4e2c56f7a3bb1f7ab0823250e0e5"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Gentaine/dsh-qq-memory",
+    "commit": "2abb68170b8f4e2c56f7a3bb1f7ab0823250e0e5",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-16T07:27:22.626Z"
+}

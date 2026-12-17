@@ -1,0 +1,113 @@
+{
+  "full_name": "Jarvis1919/dsh-task-completion-notifier",
+  "originalPosition": 83,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 83,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-16T22:45:37.560Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "bd6e747550358e7fe4418b2093bf0be1a65fed07b63e3cc79365650c5f02b0ac",
+      "url": "https://github.com/Jarvis1919/dsh-task-completion-notifier/blob/ae2aeed9e303067bd147910afe711ccad3ed7d12/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "https://github.com/Jarvis1919/dsh-task-completion-notifier/releases/download/v1.0.2/dsh-task-completion-notifier-1.0.2.tgz",
+          "command": "dsh plugin --profile <profile> add -w \"https://github.com/Jarvis1919/dsh-task-completion-notifier/releases/download/v1.0.2/dsh-task-completion-notifier-1.0.2.tgz\"",
+          "profile": "default"
+        },
+        {
+          "install": "https://github.com/Jarvis1919/dsh-task-completion-notifier",
+          "command": "dsh plugin --profile <profile> add github:Jarvis1919/dsh-task-completion-notifier",
+          "profile": "default"
+        }
+      ]
+    },
+    {
+      "path": "README.en.md",
+      "sha256": "af83941fea4feb22b9f1873b06690ed3c69e5fdf044aa0942248de47ca1ef43e",
+      "url": "https://github.com/Jarvis1919/dsh-task-completion-notifier/blob/ae2aeed9e303067bd147910afe711ccad3ed7d12/README.en.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "https://github.com/Jarvis1919/dsh-task-completion-notifier/releases/download/v1.0.2/dsh-task-completion-notifier-1.0.2.tgz",
+          "command": "dsh plugin --profile <profile> add -w \"https://github.com/Jarvis1919/dsh-task-completion-notifier/releases/download/v1.0.2/dsh-task-completion-notifier-1.0.2.tgz\"",
+          "profile": "default"
+        },
+        {
+          "install": "https://github.com/Jarvis1919/dsh-task-completion-notifier",
+          "command": "dsh plugin --profile <profile> add github:Jarvis1919/dsh-task-completion-notifier",
+          "profile": "default"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-task-completion-notifier",
+      "version": "1.0.2",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Jarvis1919/dsh-task-completion-notifier",
+        "commit": "ae2aeed9e303067bd147910afe711ccad3ed7d12"
+      },
+      "manifestSha256": "d33cba6f8e152ce8a078030b199d5f8b0b05cba7f277489cbea434b66b0128c9",
+      "manifestUrl": "https://github.com/Jarvis1919/dsh-task-completion-notifier/blob/ae2aeed9e303067bd147910afe711ccad3ed7d12/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-task-completion-notifier",
+        "versions": [
+          {
+            "version": "1.0.2",
+            "publishTimestamp": 1795757778,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Jarvis1919/dsh-task-completion-notifier",
+              "commit": "ae2aeed9e303067bd147910afe711ccad3ed7d12"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "target": "https://github.com/Jarvis1919/dsh-task-completion-notifier/releases/download/v1.0.2/dsh-task-completion-notifier-1.0.2.tgz",
+      "status": "unsupported_source",
+      "code": "unsupported_tarball",
+      "reason": "format-1 不支持直接 tarball 来源；需提供 npm 包或可核实的 Git 来源"
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "https://github.com/Jarvis1919/dsh-task-completion-notifier/releases/download/v1.0.2/dsh-task-completion-notifier-1.0.2.tgz",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    },
+    {
+      "code": "documented_target_not_mapped",
+      "target": "https://github.com/Jarvis1919/dsh-task-completion-notifier",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Jarvis1919/dsh-task-completion-notifier",
+    "commit": "ae2aeed9e303067bd147910afe711ccad3ed7d12",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-16T22:45:39.846Z"
+}

@@ -1,0 +1,78 @@
+{
+  "full_name": "JulyFai/dsh-chat-mode",
+  "originalPosition": 162,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 162,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-16T22:46:07.770Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "da7a2ebd716c01e7def1a3d40b2d42254bcfa3bc7125fc97f626d8715176933a",
+      "url": "https://github.com/JulyFai/dsh-chat-mode/blob/36dab5aa1a3b2541475862e6debe04944b121c64/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "git+https://github.com/JulyFai/dsh-chat-mode.git",
+          "command": "dsh plugin add git+https://github.com/JulyFai/dsh-chat-mode.git",
+          "profile": "default"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-chat-mode",
+      "version": "1.5.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/JulyFai/dsh-chat-mode",
+        "commit": "36dab5aa1a3b2541475862e6debe04944b121c64"
+      },
+      "manifestSha256": "689224ac96afde6927d4fcd769e269a0df5057478edb7758f8dc3e92806d4e17",
+      "manifestUrl": "https://github.com/JulyFai/dsh-chat-mode/blob/36dab5aa1a3b2541475862e6debe04944b121c64/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-chat-mode",
+        "versions": [
+          {
+            "version": "1.5.0",
+            "publishTimestamp": 1796308185,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/JulyFai/dsh-chat-mode",
+              "commit": "36dab5aa1a3b2541475862e6debe04944b121c64"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "git+https://github.com/JulyFai/dsh-chat-mode.git",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/JulyFai/dsh-chat-mode",
+    "commit": "36dab5aa1a3b2541475862e6debe04944b121c64",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-16T22:46:09.800Z"
+}

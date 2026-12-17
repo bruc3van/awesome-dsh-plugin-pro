@@ -1,0 +1,66 @@
+{
+  "full_name": "Henvy-Mango/dsh-porthole",
+  "originalPosition": 135,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 135,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-16T07:27:56.553Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "96502ed6aa7535ab69ff396142219e9b4beadd911a6d3c4df444c97a857146da",
+      "url": "https://github.com/Henvy-Mango/dsh-porthole/blob/918b917602d6cb6a4c8f37ee9334a1fd33ddda2d/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-porthole",
+      "version": "1.6.1",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Henvy-Mango/dsh-porthole",
+        "commit": "918b917602d6cb6a4c8f37ee9334a1fd33ddda2d"
+      },
+      "manifestSha256": "56cfc47ebac499fd023c1eb19c313a8850a140fa261a3cd8a7117700d49d8479",
+      "manifestUrl": "https://github.com/Henvy-Mango/dsh-porthole/blob/918b917602d6cb6a4c8f37ee9334a1fd33ddda2d/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-porthole",
+        "versions": [
+          {
+            "version": "1.6.1",
+            "publishTimestamp": 1797180211,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Henvy-Mango/dsh-porthole",
+              "commit": "918b917602d6cb6a4c8f37ee9334a1fd33ddda2d"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Henvy-Mango/dsh-porthole",
+    "commit": "918b917602d6cb6a4c8f37ee9334a1fd33ddda2d",
+    "releaseTags": 13,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-16T07:27:58.041Z"
+}
