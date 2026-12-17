@@ -4,9 +4,9 @@ DSH 插件全量目录的「设计、媒体与视觉」分册 / The "Design, Med
 
 [← 目录总览 / Catalog index](../CATALOG.md) · [中文首页](../README.md) · [English home](../README_EN.md) · [Star Top 200](../TOP200.md) · [JSON data](../data/repositories.json)
 
-- 本册收录 / Entries in this volume: **2426**
+- 本册收录 / Entries in this volume: **2429**
 - 快照日期 / Snapshot date: **2026-12-16 UTC**
-- 最近人工复核 / Last review merge: **2026-12-16**
+- 最近人工复核 / Last review merge: **2026-12-17**
 
 | Project | Description | Language | Stars | License | Updated |
 | --- | --- | --- | ---: | --- | --- |
@@ -114,6 +114,7 @@ DSH 插件全量目录的「设计、媒体与视觉」分册 / The "Design, Med
 | [InariNGT-Ofiicial/dsh-cover-pipeline](https://github.com/InariNGT-Ofiicial/dsh-cover-pipeline) | 面向 DeepSeek Harness 的本地 AI 翻唱插件：9 个工具串起分离 → 换声 → 移调 → 混音 → 验收，JavaScript 零运行时依赖，重活交给 MSST / DDSP 两套 Python 工程。 | JavaScript | 30 | MIT | 2026-12-09 |
 | [27painter/dsh-sw-cad](https://github.com/27painter/dsh-sw-cad) | DSH/Codex/Antigravity  × AutoCAD &amp; SolidWorks · MCP servers + skills, a deliver check that reads the drawing back, and a half-delivery mode that rejects values outside a standards table (Windows, COM) | Python | 29 | MIT | 2026-12-16 |
 | [Eileenes/dsh-reel](https://github.com/Eileenes/dsh-reel) | 插件宣传台 for DSH：输入插件名，在本机出 28 秒真机界面宣传片与封面。自带逐帧渲染器（本机 Chrome，运动模糊 + 硬切保护），npm 装完即可出片，不需要 Onetake 运行时。 | TypeScript | 29 | MIT | 2026-12-13 |
+| [Tencent/workrally-for-dsh](https://github.com/Tencent/workrally-for-dsh) | workrally-for-dsh 是 WorkRally 的 DeepSeek Harness（DSH）插件，npm 包名为 dsh-workrally。装好后，DSH 里的 Agent 可以直接调用 WorkRally 生图、生视频、整理画布；插件同时带来一组创作技能，以及一个能看任务进度、成果和灵感模板的创作台。 | JavaScript | 29 | MIT | 2026-12-16 |
 | [JR-JR07/dsh-modlens-installer](https://github.com/JR-JR07/dsh-modlens-installer) | dsh + ModLens 视觉能力一键安装包：给 DeepSeek Harness 装上看图能力（Windows EXE 安装器 + 智谱 GLM-4V-Flash 免费视觉引擎） | PowerShell | 27 | MIT | 2026-12-13 |
 | [CM-Silence/dsh-mo-image](https://github.com/CM-Silence/dsh-mo-image) | 让DSH能够接入生图模型并像GPT一样生成图片 | JavaScript | 26 | NOASSERTION | 2026-12-12 |
 | [mangfufu/dsh-comfyui-web](https://github.com/mangfufu/dsh-comfyui-web) | 在 dsh 网页中编辑 ComfyUI、实时预览并让 AI 操作工作流。 | JavaScript | 26 | — | 2026-12-16 |
@@ -496,6 +497,7 @@ DSH 插件全量目录的「设计、媒体与视觉」分册 / The "Design, Med
 | [QXingYShu/dsh-comfyui-image](https://github.com/QXingYShu/dsh-comfyui-image) | DeepSeek Harness plugin that drives a local ComfyUI image workflow (Z-Image-Turbo, Qwen-Image-2.1) from the agent | JavaScript | 3 | MIT | 2026-11-28 |
 | [redhunt07/dsh-voice-conversation](https://github.com/redhunt07/dsh-voice-conversation) | Hands-free Italian/English voice conversations for DSH, with automatic prompts, an inline chat dock and optional local speech models. | JavaScript | 3 | MIT | 2026-11-01 |
 | [Ren-xing/dsh-audio-tools](https://github.com/Ren-xing/dsh-audio-tools) | DSH audio tools: probe, convert/extract audio tracks, and transcribe speech with your own ffmpeg + whisper.cpp or any OpenAI-compatible API. | JavaScript | 3 | MIT | 2026-12-09 |
+| [ReuHomi/dsh-uxml-preview](https://github.com/ReuHomi/dsh-uxml-preview) | A Step 0 prototype for Unity UXML preview in DeepSeek Harness | JavaScript | 3 | Apache-2.0 | 2026-12-15 |
 | [ripls56/dsh-voice-ru](https://github.com/ripls56/dsh-voice-ru) | Local Russian speech-to-text provider for DeepSeek Harness voice input: NVIDIA Nemotron 3.5 ASR 0.6B (GGUF) on transcribe.cpp. Model and native runtime download on first use, sha256-verified. | JavaScript | 3 | MIT | 2026-12-10 |
 | [RoderickWilliams/dsh-local-3d-studio](https://github.com/RoderickWilliams/dsh-local-3d-studio) | DSH plugin: local 3D studio orchestration with Three.js procedural modeling, multi-view rendering, and auto-detection of Blender / COLMAP / ComfyUI. | JavaScript | 3 | MIT | 2026-11-17 |
 | [SamurAIGPT/dsh-plugin-muapi](https://github.com/SamurAIGPT/dsh-plugin-muapi) | DeepSeek Harness plugin exposing MuApi's 100+ image/video/audio generation models as an agent tool | TypeScript | 3 | MIT | 2026-10-19 |
@@ -1737,6 +1739,7 @@ DSH 插件全量目录的「设计、媒体与视觉」分册 / The "Design, Med
 | [lakeofsky347/dsh-vision](https://github.com/lakeofsky347/dsh-vision) | Vision Bridge for DeepSeek Harness: 识图路由插件，图片交给视觉模型描述后回填给纯文本 DeepSeek | JavaScript | 0 | MIT | 2026-08-14 |
 | [lalilulelo3/dsh-session-gallery](https://github.com/lalilulelo3/dsh-session-gallery) | DSH 插件：右栏图片管理器（会话图片 / 工作台 / 图片库）+ 内建 AI 出图 | TypeScript | 0 | MIT | 2026-11-08 |
 | [LamplitIsles/kepos-speech](https://github.com/LamplitIsles/kepos-speech) | Qwen/Volcengine TTS/STT for dsh | TypeScript | 0 | Apache-2.0 | 2026-09-10 |
+| [Lang1073/dsh-image-annotate](https://github.com/Lang1073/dsh-image-annotate) | Annotate draft and chat-history images in the DeepSeek Harness Web GUI. | JavaScript | 0 | MIT | 2026-12-15 |
 | [Laniakea5C/dsh-comfyui-canvas-control](https://github.com/Laniakea5C/dsh-comfyui-canvas-control) | 需分开安装：DSH 装插件，ComfyUI 的 custom_nodes 目录装节点 ZIP。Two installs for DSH: the plugin and the ComfyUI node. Edit and run the live canvas in split view, or use the node alone for local HTTP MCP. | JavaScript | 0 | MIT | 2026-12-15 |
 | [lankongtongmeng/dsh-pixelbar-studio](https://github.com/lankongtongmeng/dsh-pixelbar-studio) | DSH plugin + bitmap/animation toolkit for the Edifier Halo PixelBar 256x32 dot-matrix screen | Python | 0 | NOASSERTION | 2026-11-08 |
 | [Lanzgale/dsh-listener](https://github.com/Lanzgale/dsh-listener) | 安全版本地语音输入插件 for DeepSeek Harness:同源宿主代理 + 127.0.0.1 + token,SenseVoice-Small INT8 ONNX 本地转写,音频不出网。 | JavaScript | 0 | — | 2026-11-03 |

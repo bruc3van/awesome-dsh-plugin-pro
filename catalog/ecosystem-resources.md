@@ -4,9 +4,9 @@ DSH 插件全量目录的「生态与资源」分册 / The "Ecosystem & Resource
 
 [← 目录总览 / Catalog index](../CATALOG.md) · [中文首页](../README.md) · [English home](../README_EN.md) · [Star Top 200](../TOP200.md) · [JSON data](../data/repositories.json)
 
-- 本册收录 / Entries in this volume: **1924**
+- 本册收录 / Entries in this volume: **1925**
 - 快照日期 / Snapshot date: **2026-12-16 UTC**
-- 最近人工复核 / Last review merge: **2026-12-16**
+- 最近人工复核 / Last review merge: **2026-12-17**
 
 | Project | Description | Language | Stars | License | Updated |
 | --- | --- | --- | ---: | --- | --- |
@@ -25,6 +25,7 @@ DSH 插件全量目录的「生态与资源」分册 / The "Ecosystem & Resource
 | [dshplugin/dsh-plugin-hub](https://github.com/dshplugin/dsh-plugin-hub) | DSH Plugin 插件市场 - DeepSeek Harness Plugin Market (DSH) 下载与安装 · 插件大全 | TypeScript | 608 | MIT | 2026-12-16 |
 | [bruc3van/awesome-dsh-plugin-pro](https://github.com/bruc3van/awesome-dsh-plugin-pro) | DSH（DeepSeek Harness）插件审核目录与订阅源：30,000+ 核实仓库、300 编辑精选，驱动 DSH Market Pro 市场与发现页。Reviewed DSH plugin market directory &amp; Discover feed — topic-spam filtered, daily updated. | JavaScript | 545 | MIT | 2026-12-16 |
 | [hust-open-atom-club/oh-dsh](https://github.com/hust-open-atom-club/oh-dsh) |  一套 DSH runtime，Desktop、Web 与 TUI 三种开发体验。 | TypeScript | 324 | MIT | 2026-12-08 |
+| [nexu-io/opendesign-tv](https://github.com/nexu-io/opendesign-tv) | 🎬 Open-source Higgsfield &amp; LibTV alternative — 200+ viral short drama &amp; motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 local &amp; 1/10-cost models. 🌍 Ship 1M-view &amp; $100K dramas on ReelShort, DramaBox, ShortMax, PineDrama, 红果 &amp; TikTok. | TypeScript | 307 | Apache-2.0 | 2026-12-16 |
 | [Fishquito7/dsh-skill-mcp-panel](https://github.com/Fishquito7/dsh-skill-mcp-panel) | DSH plugin: skill and MCP management（skill/MCP管理工具） | JavaScript | 304 | MIT | 2026-12-15 |
 | [pax-beehive/dsh-hub-cli](https://github.com/pax-beehive/dsh-hub-cli) | Open-source CLI, schemas, resolver, and DSH agent tools for DSH Plugin Hub | TypeScript | 253 | MIT | 2026-12-15 |
 | [awesome-dsh-plugin/dsh-find-plugin](https://github.com/awesome-dsh-plugin/dsh-find-plugin) | Find DSH plugins inside the agent — live GitHub dsh-plugin topic search, star-ranked / 会话内搜索发现 DSH 插件 | JavaScript | 247 | MIT | 2026-12-16 |

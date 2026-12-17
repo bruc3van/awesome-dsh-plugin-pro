@@ -4,9 +4,9 @@ DSH 插件全量目录的「Agent、自动化与工作流（U–Z）」分册 / 
 
 [← 目录总览 / Catalog index](../CATALOG.md) · [中文首页](../README.md) · [English home](../README_EN.md) · [Star Top 200](../TOP200.md) · [JSON data](../data/repositories.json)
 
-- 本册收录 / Entries in this volume: **1124**
+- 本册收录 / Entries in this volume: **1125**
 - 快照日期 / Snapshot date: **2026-12-16 UTC**
-- 最近人工复核 / Last review merge: **2026-12-16**
+- 最近人工复核 / Last review merge: **2026-12-17**
 
 | Project | Description | Language | Stars | License | Updated |
 | --- | --- | --- | ---: | --- | --- |
@@ -698,6 +698,7 @@ DSH 插件全量目录的「Agent、自动化与工作流（U–Z）」分册 / 
 | [Wuming1101/dsh-memory-preset](https://github.com/Wuming1101/dsh-memory-preset) | 记忆优先预设：只留最近一轮原文，更早的历史走记忆库检索 | — | 0 | MIT | 2026-11-14 |
 | [Wuming1101/dsh-workspace-autoclaim](https://github.com/Wuming1101/dsh-workspace-autoclaim) | 启动时把存量会话挂到 cwd 相同的已注册工作区 | JavaScript | 0 | MIT | 2026-11-14 |
 | [wumou-sleep/dsh-xiaojingyu-persona](https://github.com/wumou-sleep/dsh-xiaojingyu-persona) | 傲娇小鲸鱼：给 DeepSeek Harness 加一段可开关的全局人格段落（Tsundere whale-girl persona plugin for DSH） | JavaScript | 0 | MIT | 2026-10-28 |
+| [wunaihahage/dsh-fulltext-search](https://github.com/wunaihahage/dsh-fulltext-search) | DeepSeek Harness 全局对话搜索插件：Ctrl+K 搜索所有会话正文，带高亮摘录的可拖动浮窗。DSH 0.3.x / Web &amp; Desktop / MIT | JavaScript | 0 | MIT | 2026-12-16 |
 | [wunengbiao/dsh-plugin-chat](https://github.com/wunengbiao/dsh-plugin-chat) | Chat mode for DeepSeek Harness: a switch on the sidebar chrome row opens a conversation-only session — no directory, no coding tools, web search, and a configurable system prompt. | JavaScript | 0 | MIT | 2026-11-25 |
 | [WuWorks/wk-govern-skill](https://github.com/WuWorks/wk-govern-skill) | Manage skill libraries across Windows agent hosts. Detect duplicates and drift, update with backups, and sync descriptions. | Python | 0 | MIT | 2026-12-05 |
 | [WuWorks/wk-router-skill](https://github.com/WuWorks/wk-router-skill) | Choose installed skills for your goals and constraints, and map multi-stage tasks to skills and handoffs. | — | 0 | MIT | 2026-12-05 |

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-16",
+  "updated_at": "2026-12-17",
   "entries": {
     "00080000/dsh-project-memory": {
       "packages": [
@@ -279648,19 +279648,6 @@
       "verified_date": "2026-12-04",
       "verified_via": "README@HEAD"
     },
-    "jove-rina/rinova-dsh-subagent-model-badge": {
-      "packages": [
-        {
-          "profile": "web",
-          "source": "npm:@rinova/dsh-subagent-model-badge",
-          "command": "dsh plugin --profile web add @rinova/dsh-subagent-model-badge",
-          "install": "@rinova/dsh-subagent-model-badge"
-        }
-      ],
-      "status": "readme-verified",
-      "verified_date": "2026-12-04",
-      "verified_via": "README@HEAD"
-    },
     "krintcal/dsh-muninn": {
       "packages": [
         {
@@ -307547,20 +307534,6 @@
       "status": "repo-fallback",
       "verified_date": "2026-12-12",
       "verified_via": "manifest@package.json#dsh @main",
-      "verified_by": "ci-auto"
-    },
-    "yloong0116-png/dsh-constellation-picker": {
-      "packages": [
-        {
-          "profile": "web",
-          "source": "npm:dsh-constellation-picker",
-          "command": "dsh plugin --profile web add dsh-constellation-picker",
-          "install": "dsh-constellation-picker"
-        }
-      ],
-      "status": "repo-fallback",
-      "verified_date": "2026-12-12",
-      "verified_via": "manifest@package.json (npm repository match) @main",
       "verified_by": "ci-auto"
     },
     "ymwang92/dsh-refkeeper": {
@@ -351686,6 +351659,455 @@
       "verified_date": "2026-12-16",
       "verified_via": "manifest@747e02542a98",
       "note": "官方 dshRange 下未声明 engines.dsh 视为不受限；身份由仓库/包名/README 对应关系核实，不是实机兼容验收。"
+    },
+    "tencent/workrally-for-dsh": {
+      "packages": [
+        {
+          "profile": "desktop",
+          "source": "npm:dsh-workrally",
+          "command": "dsh plugin --profile desktop add dsh-workrally",
+          "install": "dsh-workrally"
+        }
+      ],
+      "status": "readme-verified",
+      "verified_date": "2026-12-17",
+      "verified_via": "README@main",
+      "verified_by": "ci-auto"
+    },
+    "reuhomi/dsh-uxml-preview": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "npm:dsh-uxml-preview",
+          "command": "dsh plugin --profile web add dsh-uxml-preview",
+          "install": "dsh-uxml-preview"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-17",
+      "verified_via": "manifest@package.json (npm repository match) @main",
+      "verified_by": "ci-auto"
+    },
+    "civiishit/dsh-my-questions": {
+      "packages": [
+        {
+          "profile": "desktop",
+          "source": "github:CiviiShit/dsh-my-questions",
+          "command": "dsh plugin --profile desktop add github:CiviiShit/dsh-my-questions",
+          "install": "https://github.com/CiviiShit/dsh-my-questions"
+        }
+      ],
+      "status": "readme-verified",
+      "verified_date": "2026-12-17",
+      "verified_via": "README@main",
+      "verified_by": "ci-auto"
+    },
+    "thestreamcode/deepseek-harness-theme-abyssal-whale": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "npm:dsh-abyssal-whale",
+          "command": "dsh plugin --profile web add dsh-abyssal-whale",
+          "install": "dsh-abyssal-whale"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-17",
+      "verified_via": "manifest@package.json (npm repository match) @main",
+      "verified_by": "ci-auto"
+    },
+    "weiyudubai/dsh-podcast-notes": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:weiyudubai/dsh-podcast-notes",
+          "command": "dsh plugin --profile web add github:weiyudubai/dsh-podcast-notes",
+          "install": "https://github.com/weiyudubai/dsh-podcast-notes"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-17",
+      "verified_via": "manifest@package.json#dsh @main",
+      "verified_by": "ci-auto"
+    },
+    "1shero/dsh-session-cal": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:1shero/dsh-session-cal",
+          "command": "dsh plugin --profile web add github:1shero/dsh-session-cal",
+          "install": "https://github.com/1shero/dsh-session-cal"
+        }
+      ],
+      "status": "readme-verified",
+      "verified_date": "2026-12-17",
+      "verified_via": "README@main",
+      "verified_by": "ci-auto"
+    },
+    "dawnfz/dsh-antigravity-theme": {
+      "packages": [
+        {
+          "profile": "default",
+          "source": "npm:dsh-antigravity-theme",
+          "command": "dsh plugin add dsh-antigravity-theme",
+          "install": "dsh-antigravity-theme"
+        }
+      ],
+      "status": "readme-verified",
+      "verified_date": "2026-12-17",
+      "verified_via": "README@main",
+      "verified_by": "ci-auto"
+    },
+    "secwsstest/dsh-calendar-lite": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "npm:dsh-calendar-lite",
+          "command": "dsh plugin --profile web add dsh-calendar-lite",
+          "install": "dsh-calendar-lite"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-17",
+      "verified_via": "manifest@package.json (npm repository match) @main",
+      "verified_by": "ci-auto"
+    },
+    "1194868144/dsh-aurora-theme": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:1194868144/dsh-aurora-theme",
+          "command": "dsh plugin --profile web add github:1194868144/dsh-aurora-theme",
+          "install": "https://github.com/1194868144/dsh-aurora-theme"
+        }
+      ],
+      "status": "readme-verified",
+      "verified_date": "2026-12-17",
+      "verified_via": "README@main",
+      "verified_by": "ci-auto"
+    },
+    "demonioi/dsh-theme-toggle": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:DemonIOI/dsh-theme-toggle",
+          "command": "dsh plugin --profile web add github:DemonIOI/dsh-theme-toggle",
+          "install": "https://github.com/DemonIOI/dsh-theme-toggle"
+        }
+      ],
+      "status": "readme-verified",
+      "verified_date": "2026-12-17",
+      "verified_via": "README@main",
+      "verified_by": "ci-auto"
+    },
+    "evolution301/agent-control-tower": {
+      "packages": [],
+      "status": "readme-verified",
+      "verified_date": "2026-12-17",
+      "verified_via": "review",
+      "verified_by": "review",
+      "install_mode": "manual",
+      "manual_instructions": "按上游 README 从仓库源码构建 packages/dsh-tower，再将构建出的本地插件添加到目标 profile；README 只提供本地路径，不是可直接粘贴的 npm 目标。"
+    },
+    "fbzz/readproof": {
+      "packages": [],
+      "status": "readme-verified",
+      "verified_date": "2026-12-17",
+      "verified_via": "review",
+      "verified_by": "review",
+      "install_mode": "manual",
+      "manual_instructions": "依照上游 DSH 安装说明准备本地 integrations/deepseek-harness/dsh-plugin-readproof 目录，再在 Web profile 中添加该本地插件。"
+    },
+    "cheso-ai-platform/dsh-cheso-translate": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "npm:dsh-cheso-translate",
+          "command": "dsh plugin --profile web add dsh-cheso-translate",
+          "install": "dsh-cheso-translate"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-17",
+      "verified_via": "manifest@package.json (npm repository match) @main",
+      "verified_by": "ci-auto"
+    },
+    "elswer/dsh-world-clock": {
+      "packages": [
+        {
+          "profile": "desktop",
+          "source": "npm:dsh-world-clock",
+          "command": "dsh plugin --profile desktop add dsh-world-clock",
+          "install": "dsh-world-clock"
+        }
+      ],
+      "status": "readme-verified",
+      "verified_date": "2026-12-17",
+      "verified_via": "README@main",
+      "verified_by": "ci-auto"
+    },
+    "fengmingdian-2/dsh-pdf-translator": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "npm:@accellwind/dsh-pdf-translator",
+          "command": "dsh plugin --profile web add @accellwind/dsh-pdf-translator",
+          "install": "@accellwind/dsh-pdf-translator"
+        }
+      ],
+      "status": "readme-verified",
+      "verified_date": "2026-12-17",
+      "verified_via": "README@main",
+      "verified_by": "ci-auto"
+    },
+    "glass-jar-cc/dsh-progress-notifications": {
+      "packages": [
+        {
+          "profile": "default",
+          "source": "github:Glass-jar-Cc/dsh-progress-notifications",
+          "command": "dsh plugin add https://github.com/Glass-jar-Cc/dsh-progress-notifications",
+          "install": "https://github.com/Glass-jar-Cc/dsh-progress-notifications"
+        }
+      ],
+      "status": "readme-verified",
+      "verified_date": "2026-12-17",
+      "verified_via": "README@main",
+      "verified_by": "ci-auto"
+    },
+    "gnoul4869/dsh-windows-notifier": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:gnoul4869/dsh-windows-notifier",
+          "command": "dsh plugin --profile web add github:gnoul4869/dsh-windows-notifier",
+          "install": "https://github.com/gnoul4869/dsh-windows-notifier"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-17",
+      "verified_via": "manifest@package.json#dsh @main",
+      "verified_by": "ci-auto"
+    },
+    "huaiyi255/dsh-session-output-search": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:huaiyi255/dsh-session-output-search",
+          "command": "dsh plugin --profile web add github:huaiyi255/dsh-session-output-search",
+          "install": "https://github.com/huaiyi255/dsh-session-output-search"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-17",
+      "verified_via": "manifest@package.json#dsh @main",
+      "verified_by": "ci-auto"
+    },
+    "jipika/dsh-image-to-chat": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "npm:dsh-image-to-chat",
+          "command": "dsh plugin --profile web add dsh-image-to-chat",
+          "install": "dsh-image-to-chat"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-17",
+      "verified_via": "manifest@package.json (npm repository match) @main",
+      "verified_by": "ci-auto"
+    },
+    "ke-rgb/dsh-win-notifier": {
+      "packages": [
+        {
+          "profile": "desktop",
+          "source": "github:KE-RGB/dsh-win-notifier",
+          "command": "dsh plugin --profile desktop add github:KE-RGB/dsh-win-notifier",
+          "install": "https://github.com/KE-RGB/dsh-win-notifier"
+        }
+      ],
+      "status": "readme-verified",
+      "verified_date": "2026-12-17",
+      "verified_via": "README@main",
+      "verified_by": "ci-auto"
+    },
+    "kuchaguangjie/dsh-date-clock": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "npm:dsh-date-clock",
+          "command": "dsh plugin --profile web add dsh-date-clock",
+          "install": "dsh-date-clock"
+        }
+      ],
+      "status": "readme-verified",
+      "verified_date": "2026-12-17",
+      "verified_via": "README@main",
+      "verified_by": "ci-auto"
+    },
+    "lang1073/dsh-image-annotate": {
+      "packages": [
+        {
+          "profile": "desktop",
+          "source": "github:Lang1073/dsh-image-annotate",
+          "command": "dsh plugin --profile desktop add github:Lang1073/dsh-image-annotate",
+          "install": "https://github.com/Lang1073/dsh-image-annotate"
+        }
+      ],
+      "status": "readme-verified",
+      "verified_date": "2026-12-17",
+      "verified_via": "README@main",
+      "verified_by": "ci-auto"
+    },
+    "lingsamuel/dsh-search-everywhere": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "npm:dsh-search-everywhere",
+          "command": "dsh plugin --profile web add dsh-search-everywhere",
+          "install": "dsh-search-everywhere"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-17",
+      "verified_via": "manifest@package.json (npm repository match) @master",
+      "verified_by": "ci-auto"
+    },
+    "liuhange789/dsh-export-check": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "npm:dsh-export-check",
+          "command": "dsh plugin --profile web add dsh-export-check",
+          "install": "dsh-export-check"
+        }
+      ],
+      "status": "readme-verified",
+      "verified_date": "2026-12-17",
+      "verified_via": "README@main",
+      "verified_by": "ci-auto"
+    },
+    "me9rez/dsh-better-fonts": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:me9rez/dsh-better-fonts",
+          "command": "dsh plugin --profile web add github:me9rez/dsh-better-fonts",
+          "install": "https://github.com/me9rez/dsh-better-fonts"
+        }
+      ],
+      "status": "readme-verified",
+      "verified_date": "2026-12-17",
+      "verified_via": "README@main",
+      "verified_by": "ci-auto"
+    },
+    "mxl447676280/dsh-theme-four-seasons": {
+      "packages": [
+        {
+          "profile": "default",
+          "source": "npm:dsh-theme-four-seasons",
+          "command": "dsh plugin add dsh-theme-four-seasons",
+          "install": "dsh-theme-four-seasons"
+        },
+        {
+          "profile": "default",
+          "source": "github:mxl447676280/dsh-theme-four-seasons",
+          "command": "dsh plugin add github:mxl447676280/dsh-theme-four-seasons",
+          "install": "https://github.com/mxl447676280/dsh-theme-four-seasons"
+        }
+      ],
+      "status": "readme-verified",
+      "verified_date": "2026-12-17",
+      "verified_via": "README@main",
+      "verified_by": "ci-auto"
+    },
+    "svkoh/dsh-desktop-sidebar-rail": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "npm:@nanoai-dev/dsh-desktop-sidebar-rail",
+          "command": "dsh plugin --profile web add @nanoai-dev/dsh-desktop-sidebar-rail",
+          "install": "@nanoai-dev/dsh-desktop-sidebar-rail"
+        },
+        {
+          "profile": "web",
+          "source": "github:svkoh/dsh-desktop-sidebar-rail",
+          "command": "dsh plugin --profile web add github:svkoh/dsh-desktop-sidebar-rail",
+          "install": "https://github.com/svkoh/dsh-desktop-sidebar-rail"
+        }
+      ],
+      "status": "readme-verified",
+      "verified_date": "2026-12-17",
+      "verified_via": "README@main",
+      "verified_by": "ci-auto"
+    },
+    "tinb/dsh-theme-nier": {
+      "packages": [
+        {
+          "profile": "desktop",
+          "source": "github:tinb/dsh-theme-nier",
+          "command": "dsh plugin --profile desktop add github:tinb/dsh-theme-nier",
+          "install": "https://github.com/tinb/dsh-theme-nier"
+        }
+      ],
+      "status": "readme-verified",
+      "verified_date": "2026-12-17",
+      "verified_via": "README@main",
+      "verified_by": "ci-auto"
+    },
+    "wenqingzong/dsh-cost-sidebar": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:wenqingzong/dsh-cost-sidebar",
+          "command": "dsh plugin --profile web add github:wenqingzong/dsh-cost-sidebar",
+          "install": "https://github.com/wenqingzong/dsh-cost-sidebar"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-17",
+      "verified_via": "manifest@package.json#dsh @main",
+      "verified_by": "ci-auto"
+    },
+    "wunaihahage/dsh-fulltext-search": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:wunaihahage/dsh-fulltext-search",
+          "command": "dsh plugin --profile web add github:wunaihahage/dsh-fulltext-search",
+          "install": "https://github.com/wunaihahage/dsh-fulltext-search"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-17",
+      "verified_via": "manifest@package.json#dsh @main",
+      "verified_by": "ci-auto"
+    },
+    "rinova-studio/rinova-dsh-subagent-model-badge": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "npm:@rinova/dsh-subagent-model-badge",
+          "command": "dsh plugin --profile web add @rinova/dsh-subagent-model-badge",
+          "install": "@rinova/dsh-subagent-model-badge"
+        }
+      ],
+      "status": "readme-verified",
+      "verified_date": "2026-12-04",
+      "verified_via": "README@HEAD"
+    },
+    "kaitoecho/dsh-constellation-picker": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "npm:dsh-constellation-picker",
+          "command": "dsh plugin --profile web add dsh-constellation-picker",
+          "install": "dsh-constellation-picker"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-12",
+      "verified_via": "manifest@package.json (npm repository match) @main",
+      "verified_by": "ci-auto"
     }
   }
 }

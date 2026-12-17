@@ -46,17 +46,17 @@ No extra plugin required — add the curated index directly to DSH's built-in Di
 ## 🗺️ Ecosystem at a glance
 
 <!-- dsh:panorama:start -->
-As of 2026-12-16 the catalog lists **35,461** verified repositories. Here is the shape of it:
+As of 2026-12-16 the catalog lists **35,494** verified repositories. Here is the shape of it:
 
 ```mermaid
 mindmap
-  root((DSH ecosystem 35461))
-    UI and experience · 8800
+  root((DSH ecosystem 35494))
+    UI and experience · 8820
       Usage and billing panels
       Sidebar workbenches
       Skins and desktop pets
       Notifications and input
-    Agents automation workflows · 5901
+    Agents automation workflows · 5903
       Session and context management
       Scheduled loops and event wakeups
       Approval budget and checkpoints
@@ -64,14 +64,14 @@ mindmap
       Git and diff
       Model gateways and keys
       Debugging and diagnostics
-    Utilities and more · 3949
+    Utilities and more · 3954
       Files and encodings
       Format conversion
-    Knowledge and research · 2444
+    Knowledge and research · 2446
       Knowledge bases and cross-session memory
       Deep research
       Academia and math
-    Design media and vision · 2426
+    Design media and vision · 2429
       Image understanding and OCR
       Design canvas and UI restoration
       Speech synthesis and recognition
@@ -79,7 +79,7 @@ mindmap
       Chat import and sharing
       Remote access
       IM and external integrations
-    Ecosystem and resources · 1924
+    Ecosystem and resources · 1925
       Plugin markets and registries
       Skill libraries and plugin managers
       Templates and scaffolds
@@ -355,14 +355,14 @@ Community popularity by stars, from the 2026-12-16 snapshot. Repositories riding
 Screened recent projects, updated from time to time:
 
 | Project | Description | Created |
-| [rzakbrodalko/dsh-mail-plugin](https://github.com/rzakbrodalko/dsh-mail-plugin) | Read multiple IMAP mailboxes and draft agent replies, with a human review gate before sending. | 2026-11-12 |
-| [Kiseki1911/dsh-masterchat](https://github.com/Kiseki1911/dsh-masterchat) | Global chat and background dispatch, with bottom-right cards tracking task progress and reports. | 2026-12-14 |
-| [cloudmusing/dsh-db-plugin](https://github.com/cloudmusing/dsh-db-plugin) | Multi-database SQL workbench: object tree, smart completion, result grid, and execution plans. | 2026-12-10 |
-| [osman3n/dsh-plan-graph](https://github.com/osman3n/dsh-plan-graph) | Turns agent plans into an editable flowchart that can be rewired while constraining execution. | 2026-12-04 |
-| [HiBer2007/dsh-vm-bridge](https://github.com/HiBer2007/dsh-vm-bridge) | Unified VM management bridge exposing Hyper-V, VMware, VirtualBox, and related operations to DSH. | 2026-12-14 |
-| [frameless-lab/tokilife](https://github.com/frameless-lab/tokilife) | Local-first visual photo album for consistent AI-character photos by scene, time, and outfit. | 2026-12-12 |
-| [Chip-G0202/PaperEcho](https://github.com/Chip-G0202/PaperEcho) | Multidisciplinary literature workflow tracing OpenAlex, PubMed, and RSS sources into Zotero or reports. | 2026-05-20 |
-| [winlin926/mobile-review](https://github.com/winlin926/mobile-review) | Real-device mobile preview, using MCP-driven annotations and screenshots for UI review. | 2026-12-13 |
+| [1194868144/dsh-aurora-theme](https://github.com/1194868144/dsh-aurora-theme) | Light and dark aurora themes with frosted-glass styling. | 2026-12-16 |
+| [DawnFz/dsh-antigravity-theme](https://github.com/DawnFz/dsh-antigravity-theme) | Antigravity-inspired light and dark themes for the DSH interface. | 2026-12-15 |
+| [DemonIOI/dsh-theme-toggle](https://github.com/DemonIOI/dsh-theme-toggle) | Switch light, dark, or system appearance from the sidebar account menu. | 2026-12-16 |
+| [CiviiShit/dsh-my-questions](https://github.com/CiviiShit/dsh-my-questions) | A sidebar index of user questions with previews and click-to-jump navigation. | 2026-12-16 |
+| [Tencent/workrally-for-dsh](https://github.com/Tencent/workrally-for-dsh) | Connects WorkRally image, video, and canvas tools with a dashboard for tasks and assets. | 2026-12-14 |
+| [ReuHomi/dsh-uxml-preview](https://github.com/ReuHomi/dsh-uxml-preview) | Preview Unity UI Toolkit UXML layouts inside DSH. | 2026-12-02 |
+| [weiyudubai/dsh-podcast-notes](https://github.com/weiyudubai/dsh-podcast-notes) | Follow podcast feeds, collect transcripts, and edit and highlight interview notes. | 2026-11-13 |
+| [1shero/dsh-session-cal](https://github.com/1shero/dsh-session-cal) | A workspace calendar that groups session activity into time blocks for review. | 2026-12-16 |
 
 
 ## 📣 Author showcase
@@ -394,7 +394,7 @@ Self-submitted recommendations from plugin authors, following the [contributing 
 - **Market data (npm feed):** [awesome-dsh-plugin-feed](https://www.npmjs.com/package/awesome-dsh-plugin-feed) publishes `market-catalog-v4.json` (schema 4 compact catalog with install status and mappings, the subscription, and editorial picks) and `packages.json` (the install-mapping source). It is projected by `scripts/safe-market-catalog.mjs`, packaged by `publish-npm-feed.mjs`, and mirrored through npmmirror. Schema 3 has been retired. See the [consumer specification](https://github.com/bruc3van/dsh-market-pro/blob/master/docs/market-json-spec.md).
 - **Chinese by default, bilingual:** native readability for the main audience, with a dedicated English entry point.
 
-As of 2026-12-16, the catalog lists **35,461** repositories across **44** primary languages; **32,634** declare a license and **35,022** are neither archived nor disabled (the catalog updates after each review merge — see [CATALOG.md](./CATALOG.md) for current numbers).
+As of 2026-12-16, the catalog lists **35,494** repositories across **44** primary languages; **32,664** declare a license and **35,055** are neither archived nor disabled (the catalog updates after each review merge — see [CATALOG.md](./CATALOG.md) for current numbers).
 
 ## ⚠️ Usage & safety
 

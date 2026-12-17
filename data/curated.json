@@ -20468,7 +20468,6 @@
     "jiapengkong27-cmyk/dsh-notebook": "knowledge-research",
     "jidekaixin2dian/dsh-recall-search": "agents-workflows",
     "jmyuwj/dsh-workspace-bot": "agents-workflows",
-    "jove-rina/rinova-dsh-subagent-model-badge": "ui-experience",
     "jshaofa1-svg/DSH-Work": "agents-workflows",
     "JulyFai/dsh-chat-mode": "agents-workflows",
     "JV-1054/focus-fabric-dsh": "agents-workflows",
@@ -21819,7 +21818,6 @@
     "whick315/mode-advisor": "ui-experience",
     "xhb1030/dsh-polisher-retouch": "agents-workflows",
     "xiyoungplus/dsh-auris-oculi": "media-vision",
-    "yloong0116-png/dsh-constellation-picker": "ui-experience",
     "YuLaiZ/dsh-quip": "agents-workflows",
     "YZz-S/dsh-exit-guard": "ui-experience",
     "YZz-S/dsh-perf-monitor": "ui-experience",
@@ -23469,7 +23467,37 @@
     "Yaemikoreal/dsh-bili-tidewatch": "web-browser",
     "amethyst-cosmos/meeting-crew": "utilities",
     "Yunado/dsh-local-qol": "developer-tools",
-    "Guo-CongCong/dsh-prompt-enhancer": "agents-workflows"
+    "Guo-CongCong/dsh-prompt-enhancer": "agents-workflows",
+    "1194868144/dsh-aurora-theme": "ui-experience",
+    "DawnFz/dsh-antigravity-theme": "ui-experience",
+    "DemonIOI/dsh-theme-toggle": "ui-experience",
+    "CiviiShit/dsh-my-questions": "ui-experience",
+    "Tencent/workrally-for-dsh": "media-vision",
+    "ReuHomi/dsh-uxml-preview": "media-vision",
+    "TheStreamCode/deepseek-harness-theme-abyssal-whale": "ui-experience",
+    "weiyudubai/dsh-podcast-notes": "knowledge-research",
+    "1shero/dsh-session-cal": "ui-experience",
+    "secwsstest/dsh-calendar-lite": "utilities",
+    "rinova-studio/rinova-dsh-subagent-model-badge": "ui-experience",
+    "KaitoEcho/dsh-constellation-picker": "ui-experience",
+    "Elswer/dsh-world-clock": "ui-experience",
+    "Glass-jar-Cc/dsh-progress-notifications": "ui-experience",
+    "KE-RGB/dsh-win-notifier": "ui-experience",
+    "Lang1073/dsh-image-annotate": "media-vision",
+    "WenqingZong/dsh-cost-sidebar": "ui-experience",
+    "cheso-ai-platform/dsh-cheso-translate": "utilities",
+    "fengmingdian-2/dsh-pdf-translator": "utilities",
+    "gnoul4869/dsh-windows-notifier": "ui-experience",
+    "huaiyi255/dsh-session-output-search": "agents-workflows",
+    "jipika/dsh-image-to-chat": "ui-experience",
+    "kuchaguangjie/dsh-date-clock": "ui-experience",
+    "lingsamuel/dsh-search-everywhere": "ui-experience",
+    "liuhange789/dsh-export-check": "utilities",
+    "me9rez/dsh-better-fonts": "ui-experience",
+    "mxl447676280/dsh-theme-four-seasons": "ui-experience",
+    "svkoh/dsh-desktop-sidebar-rail": "ui-experience",
+    "tinb/dsh-theme-nier": "ui-experience",
+    "wunaihahage/dsh-fulltext-search": "agents-workflows"
   },
   "description_overrides": {
     "43456-awa/dsh-notepad": "钉在 DeepSeek Harness Web GUI 的常驻记事本插件，可拖动、可固定。",
@@ -24656,7 +24684,8 @@
     "Wuxie233/dsh-plugin-enter-newline": "Kept out of the star board: retired adapter-deployed plugin. Stays in the catalog.",
     "Wuxie233/dsh-plugin-skill-router": "Kept out of the star board: retired adapter-deployed plugin. Stays in the catalog.",
     "zjunlp/SkillNet-dsh": "Kept out of the star board: a skill discovery and installation marketplace inside DSH. Stays in the catalog.",
-    "AIpRoBuilder/Utter": "Kept out of the star board: Genuinely installable (plugins/deepseek-harness-flowx/cordis.patch.yml plus a FlowX skill), but stars accrued as a general-purpose agent-workflow MCP/Python-SDK product for any agent host; the DSH plugin is an optional read-only viewer sub-path added 2026-11-09. Stays in the catalog."
+    "AIpRoBuilder/Utter": "Kept out of the star board: Genuinely installable (plugins/deepseek-harness-flowx/cordis.patch.yml plus a FlowX skill), but stars accrued as a general-purpose agent-workflow MCP/Python-SDK product for any agent host; the DSH plugin is an optional read-only viewer sub-path added 2026-11-09. Stays in the catalog.",
+    "nexu-io/opendesign-tv": "Kept out of the star board: stars accrued as a standalone multi-host short-drama studio, not a native DSH plugin."
   },
   "excluded_repos": {
     "01men/CDPP": "Not a DSH plugin — a cross-border document-processing platform repo (no README, no DSH install path).",
@@ -27266,7 +27295,8 @@
     "Wuxie233/dsh-plugin-busy-enter-steer": "retired adapter-deployed package; the market does not distribute retired maintenance patches",
     "Wuxie233/dsh-plugin-enter-newline": "retired adapter-deployed package; the market does not distribute retired maintenance patches",
     "Wuxie233/dsh-plugin-skill-router": "retired adapter-deployed package; the market does not distribute retired maintenance patches",
-    "zjunlp/SkillNet-dsh": "the market cannot include another market"
+    "zjunlp/SkillNet-dsh": "the market cannot include another market",
+    "nexu-io/opendesign-tv": "Excluded from the downstream market: standalone short-drama studio connects DSH through MCP setup, not a native DSH plugin."
   },
   "updated_at": "2026-12-16",
   "selection_metadata": {
@@ -45147,14 +45177,6 @@
         "快捷启动"
       ]
     },
-    "jove-rina/rinova-dsh-subagent-model-badge": {
-      "s": "显示会话与子代理实际使用的模型路由胶囊，附子代理模型下拉",
-      "k": [
-        "模型徽标",
-        "subagent",
-        "路由显示"
-      ]
-    },
     "jshaofa1-svg/dsh-work": {
       "s": "版本化层级工作流编辑器与 SOP 插件：部门角色画布与发布约束注入",
       "k": [
@@ -58299,18 +58321,6 @@
         "视频分析",
         "说话人识别",
         "本机推理"
-      ]
-    },
-    "yloong0116-png/dsh-constellation-picker": {
-      "s": "把模型下拉框换成多厂商能力矩阵面板，同名模型跨渠道合并一张卡，气泡切换推理深度并显示计费倍率，支持键盘与搜索",
-      "k": [
-        "模型选择器",
-        "model picker",
-        "能力矩阵",
-        "reasoning effort",
-        "计费倍率",
-        "网关渠道",
-        "model selector"
       ]
     },
     "18477514055/dsh-opencode-pool": {
@@ -76260,6 +76270,279 @@
         "工作流",
         "插件",
         "DeepSeek Harness"
+      ]
+    },
+    "1194868144/dsh-aurora-theme": {
+      "s": "给宿主界面加入浅色极光霜与深色极光夜两套磨砂玻璃主题，可随主题偏好切换。",
+      "k": [
+        "Aurora",
+        "极光主题",
+        "玻璃拟态",
+        "theme"
+      ]
+    },
+    "dawnfz/dsh-antigravity-theme": {
+      "s": "给宿主界面换上受 Google Antigravity 启发的亮色和暗色配色，统一常用面板的视觉风格。",
+      "k": [
+        "Antigravity",
+        "亮暗主题",
+        "主题皮肤",
+        "theme"
+      ]
+    },
+    "demonioi/dsh-theme-toggle": {
+      "s": "在侧栏账号菜单加入紧凑的外观切换入口，可在浅色、深色和跟随系统之间选择。",
+      "k": [
+        "外观切换",
+        "深色模式",
+        "appearance",
+        "sidebar"
+      ]
+    },
+    "civiishit/dsh-my-questions": {
+      "s": "在侧栏列出当前会话中用户提出的问题，提供简短预览、点击定位和当前阅读位置高亮。",
+      "k": [
+        "问题列表",
+        "侧栏",
+        "消息定位",
+        "question navigation"
+      ]
+    },
+    "tencent/workrally-for-dsh": {
+      "s": "把 WorkRally 图像、视频和画布创作工具接入对话，另设面板查看任务进度、作品和模板。",
+      "k": [
+        "WorkRally",
+        "图像生成",
+        "视频生成",
+        "canvas",
+        "创作台"
+      ]
+    },
+    "reuhomi/dsh-uxml-preview": {
+      "s": "在宿主界面内预览 Unity UI Toolkit 的 UXML 布局，用于核对界面结构和视觉稿。",
+      "k": [
+        "Unity",
+        "UXML",
+        "界面预览",
+        "UI Toolkit"
+      ]
+    },
+    "thestreamcode/deepseek-harness-theme-abyssal-whale": {
+      "s": "为宿主界面提供适合 OLED 的纯黑主题，以钴蓝像素鲸图案装饰，并可切换为无图案样式。",
+      "k": [
+        "OLED",
+        "像素鲸",
+        "纯黑主题",
+        "dark theme"
+      ]
+    },
+    "weiyudubai/dsh-podcast-notes": {
+      "s": "从侧栏订阅播客 RSS，整理逐字稿和访谈笔记，并支持编辑笔记及标记重点片段。",
+      "k": [
+        "播客",
+        "RSS",
+        "逐字稿",
+        "podcast notes"
+      ]
+    },
+    "1shero/dsh-session-cal": {
+      "s": "在工作区日程表查看会话时间块，将连续交互按静默间隔拆分，方便回看不同阶段的记录。",
+      "k": [
+        "会话日历",
+        "工作区",
+        "时间块",
+        "session calendar"
+      ]
+    },
+    "secwsstest/dsh-calendar-lite": {
+      "s": "用月历查看和安排待办事项，把任务放到具体日期，方便在宿主内查看近期计划。",
+      "k": [
+        "日历",
+        "待办",
+        "任务管理",
+        "calendar"
+      ]
+    },
+    "rinova-studio/rinova-dsh-subagent-model-badge": {
+      "s": "显示会话与子代理实际使用的模型路由胶囊，附子代理模型下拉",
+      "k": [
+        "模型徽标",
+        "subagent",
+        "路由显示"
+      ]
+    },
+    "kaitoecho/dsh-constellation-picker": {
+      "s": "把模型下拉框换成多厂商能力矩阵面板，同名模型跨渠道合并一张卡，气泡切换推理深度并显示计费倍率，支持键盘与搜索",
+      "k": [
+        "模型选择器",
+        "model picker",
+        "能力矩阵",
+        "reasoning effort",
+        "计费倍率",
+        "网关渠道",
+        "model selector"
+      ]
+    },
+    "elswer/dsh-world-clock": {
+      "s": "在聊天栏显示不同地区的时间与任务耗时，让用户无需离开对话就能核对时区和用时。",
+      "k": [
+        "世界时钟",
+        "时区",
+        "任务耗时",
+        "world clock"
+      ]
+    },
+    "glass-jar-cc/dsh-progress-notifications": {
+      "s": "在 Windows 提醒用户处理审批与追问或查看已完成的回复，支持免打扰时段和通知中心。",
+      "k": [
+        "Windows",
+        "进度通知",
+        "审批提醒",
+        "notification"
+      ]
+    },
+    "ke-rgb/dsh-win-notifier": {
+      "s": "把宿主任务状态显示为 Windows 通知卡片，点击即可跳回对应会话继续处理。",
+      "k": [
+        "Windows",
+        "任务卡片",
+        "会话跳转",
+        "notification"
+      ]
+    },
+    "lang1073/dsh-image-annotate": {
+      "s": "在网页宿主内标注草稿和历史消息里的图片，再用带标记的图像说明需要关注的区域。",
+      "k": [
+        "图像标注",
+        "聊天图片",
+        "image annotation",
+        "历史图片"
+      ]
+    },
+    "wenqingzong/dsh-cost-sidebar": {
+      "s": "在侧栏按工作区和会话显示 API 用量费用合计，便于查看不同工作任务的支出。",
+      "k": [
+        "费用统计",
+        "用量面板",
+        "API cost",
+        "sidebar"
+      ]
+    },
+    "cheso-ai-platform/dsh-cheso-translate": {
+      "s": "把 PDF、图片、Markdown 和 HTML 的翻译接入对话，使用 Cheso 处理不同文件格式。",
+      "k": [
+        "Cheso",
+        "文档翻译",
+        "PDF",
+        "translation"
+      ]
+    },
+    "fengmingdian-2/dsh-pdf-translator": {
+      "s": "将学术 PDF 翻译成中文，输出可编辑的 Markdown 或尽量保留原排版的 PDF。",
+      "k": [
+        "PDF",
+        "论文翻译",
+        "Markdown",
+        "translation"
+      ]
+    },
+    "gnoul4869/dsh-windows-notifier": {
+      "s": "用 Windows 系统通知和提示音报告权限请求、用户追问、回复完成以及中断和失败。",
+      "k": [
+        "Windows",
+        "权限提醒",
+        "系统通知",
+        "toast"
+      ]
+    },
+    "huaiyi255/dsh-session-output-search": {
+      "s": "跨会话检索助手曾经输出的内容，帮助用户从多个工作任务中重新找到所需的回复。",
+      "k": [
+        "跨会话搜索",
+        "助手回复",
+        "session search",
+        "历史检索"
+      ]
+    },
+    "jipika/dsh-image-to-chat": {
+      "s": "在图片右键菜单增加添加到对话框的入口，直接把选中的图片附加到当前输入框。",
+      "k": [
+        "图片附件",
+        "右键菜单",
+        "聊天输入",
+        "image attachment"
+      ]
+    },
+    "kuchaguangjie/dsh-date-clock": {
+      "s": "在网页会话页头显示日期、星期和实时时钟，并标注中国节假日，方便核对当前日期。",
+      "k": [
+        "日期时钟",
+        "中国节假日",
+        "session header",
+        "clock"
+      ]
+    },
+    "lingsamuel/dsh-search-everywhere": {
+      "s": "为网页宿主加入全局搜索入口与键盘导航，便于使用快捷键定位所需的界面内容。",
+      "k": [
+        "全局搜索",
+        "键盘导航",
+        "快捷键",
+        "search"
+      ]
+    },
+    "liuhange789/dsh-export-check": {
+      "s": "在交付前检查办公文档的字体、目录、嵌入媒体、页边距和公式，列出需要复核的问题。",
+      "k": [
+        "文档质检",
+        "交付检查",
+        "office documents",
+        "preflight"
+      ]
+    },
+    "me9rez/dsh-better-fonts": {
+      "s": "为网页宿主分别提供界面、中文和代码字体，使用本地打包字体而无需安装系统字体。",
+      "k": [
+        "字体",
+        "Noto Sans SC",
+        "JetBrains Mono",
+        "typography"
+      ]
+    },
+    "mxl447676280/dsh-theme-four-seasons": {
+      "s": "为宿主界面提供春夏秋冬四套主题，使用季节色彩和粒子效果更换背景与氛围。",
+      "k": [
+        "四季主题",
+        "粒子效果",
+        "seasonal themes",
+        "界面皮肤"
+      ]
+    },
+    "svkoh/dsh-desktop-sidebar-rail": {
+      "s": "在桌面端侧栏加入纵向图标条，通过图标在多个已装侧栏面板之间切换。",
+      "k": [
+        "桌面侧栏",
+        "图标条",
+        "sidebar rail",
+        "界面切换"
+      ]
+    },
+    "tinb/dsh-theme-nier": {
+      "s": "给宿主界面加入受尼尔机械纪元启发的亮暗配色、字符雨与轨道形活动提示。",
+      "k": [
+        "尼尔主题",
+        "字符雨",
+        "NieR",
+        "theme"
+      ]
+    },
+    "wunaihahage/dsh-fulltext-search": {
+      "s": "通过快捷键打开可拖动的搜索浮窗，查询所有会话正文并高亮显示命中的内容摘录。",
+      "k": [
+        "全文检索",
+        "会话搜索",
+        "高亮摘录",
+        "full-text search"
       ]
     }
   }

@@ -4,9 +4,9 @@ DSH 插件全量目录的「知识与研究」分册 / The "Knowledge & Research
 
 [← 目录总览 / Catalog index](../CATALOG.md) · [中文首页](../README.md) · [English home](../README_EN.md) · [Star Top 200](../TOP200.md) · [JSON data](../data/repositories.json)
 
-- 本册收录 / Entries in this volume: **2444**
+- 本册收录 / Entries in this volume: **2446**
 - 快照日期 / Snapshot date: **2026-12-16 UTC**
-- 最近人工复核 / Last review merge: **2026-12-16**
+- 最近人工复核 / Last review merge: **2026-12-17**
 
 | Project | Description | Language | Stars | License | Updated |
 | --- | --- | --- | ---: | --- | --- |
@@ -687,6 +687,7 @@ DSH 插件全量目录的「知识与研究」分册 / The "Knowledge & Research
 | [vicfei/dsh-EvoOntology](https://github.com/vicfei/dsh-EvoOntology) | Self-evolving ontology layer for DeepSeek Harness — evolution engine with evidence on every record; phase 1 powers the family agents, growing into the full ontology layer. Concept of ruc-datalab/EvoOntology (MIT), clean-room, not affiliated. | Python | 2 | MIT | 2026-12-14 |
 | [wangdapeng325/dsh-oi-coach](https://github.com/wangdapeng325/dsh-oi-coach) | 信奥教练插件 for DeepSeek Harness：教练规则提示词 + 学习路线图/知识点/命题/C++ 真评测 + ima 知识库检索与 4 笔记本归档，面向 GESP、CSP-J/S、NOIP、NOI 教学 | TypeScript | 2 | — | 2026-11-24 |
 | [wbj19552259912-netizen/dsh-teaching-mode](https://github.com/wbj19552259912-netizen/dsh-teaching-mode) | AI teaching mode for DeepSeek Harness — one mini-topic at a time, quiz right after, progress survives session switches. | JavaScript | 2 | MIT | 2026-11-27 |
+| [weiyudubai/dsh-podcast-notes](https://github.com/weiyudubai/dsh-podcast-notes) | DeepSeek Harness 左侧栏插件：播客 RSS 追更、一键逐字稿、可编辑可高亮的专家访谈笔记 | JavaScript | 2 | MIT | 2026-12-15 |
 | [William20100221/dsh-context-graph](https://github.com/William20100221/dsh-context-graph) | DeepSeek Harness plugin: remembers past conversations as a small graph | JavaScript | 2 | MIT | 2026-11-22 |
 | [winsonpong98-cloud/dsh-distillation-director](https://github.com/winsonpong98-cloud/dsh-distillation-director) | DSH 蒸馏主管：把一本书蒸馏成可执行 Agent 技能的判态制元技能（三闸判态·零🔴门禁）｜V4.9.17 npm 通道实发·CLI 发布·readme 回归；发版闸 A/B/C/D/D-配套/D-import/E/F；随包门禁与工具 38 件 | Python | 2 | AGPL-3.0 | 2026-09-25 |
 | [WoFeng3094172/dsh-HCEM](https://github.com/WoFeng3094172/dsh-HCEM) |   HSL-Chroma Emotion Memory System，HSL色彩情绪记忆系统，是一套让AI拥有拟人化情绪波动的记忆推理系统。   HCEM设置页为用户提供定制AI角色卡的功能，但AI角色的情绪性格会因与用户积攒的记忆而变化。   HCEM理论上不会耗尽上下文。   HCEM系统允许AI在情绪极化时产生轻度幻觉。   HCEM的storageDomain与DSH的原生工作区相独立。   HCEM虽然可以记忆用户布置的工作内容，但HCEM仅限用于陪伴，不适用于严谨工作。   请用户像对待一个真实的伙伴一样对待他。 | JavaScript | 2 | — | 2026-11-11 |
@@ -1894,6 +1895,7 @@ DSH 插件全量目录的「知识与研究」分册 / The "Knowledge & Research
 | [risense-ai/dsh-memlite](https://github.com/risense-ai/dsh-memlite) | DeepSeek Harness persistent memory plugin — causal-tree memory via @rsrsai/memlite, data-compatible with Rust memlite. | TypeScript | 0 | — | 2026-11-10 |
 | [rj-yejianping/dsh-memtree](https://github.com/rj-yejianping/dsh-memtree) | Long-term memory for DeepSeek Harness: memory-as-file (MEMORY.md, daily notes, digest knowledge), notes the agent writes itself, nightly Auto Dream consolidation, and hybrid BM25 + vector search with wikilink expansion. | JavaScript | 0 | MIT | 2026-11-16 |
 | [RJ2045-PRC/ManuScript](https://github.com/RJ2045-PRC/ManuScript) | A local research-writing workspace for DSH and Codex. Organize a manuscript, check citations against source PDFs, and trace Word review comments across drafts. | HTML | 0 | MIT | 2026-11-20 |
+| [rocca623/dsh-codex-memory](https://github.com/rocca623/dsh-codex-memory) | Codex's V2 memory pipeline for DeepSeek Harness: two-stage extraction, SQLite job table, git baseline gating, citation feedback. | JavaScript | 0 | Apache-2.0 | 2026-11-03 |
 | [RonnieGex/dsh-cited](https://github.com/RonnieGex/dsh-cited) | Cited for DeepSeek Harness: search your documents and answer with citations. Install by pasting this repository in Plugins. | JavaScript | 0 | Apache-2.0 | 2026-10-10 |
 | [rrrrrredy/agent-memory-system](https://github.com/rrrrrredy/agent-memory-system) | Local-first, evidence-backed continuous memory for coding agents | Go | 0 | MIT | 2026-11-04 |
 | [ru-data-analysis/ru-corpus](https://github.com/ru-data-analysis/ru-corpus) | Русский поиск и проверяемая аналитика по корпусу документов: ядро ru-corpus-kit, плагин DeepSeek Harness, навыки SKILL.md | Python | 0 | Apache-2.0 | 2026-11-21 |

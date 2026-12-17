@@ -4,9 +4,9 @@ DSH 插件全量目录的「Agent、自动化与工作流（G–M）」分册 / 
 
 [← 目录总览 / Catalog index](../CATALOG.md) · [中文首页](../README.md) · [English home](../README_EN.md) · [Star Top 200](../TOP200.md) · [JSON data](../data/repositories.json)
 
-- 本册收录 / Entries in this volume: **1796**
+- 本册收录 / Entries in this volume: **1797**
 - 快照日期 / Snapshot date: **2026-12-16 UTC**
-- 最近人工复核 / Last review merge: **2026-12-16**
+- 最近人工复核 / Last review merge: **2026-12-17**
 
 | Project | Description | Language | Stars | License | Updated |
 | --- | --- | --- | ---: | --- | --- |
@@ -1079,6 +1079,7 @@ DSH 插件全量目录的「Agent、自动化与工作流（G–M）」分册 / 
 | [hua-1111/dsh-logos-forge](https://github.com/hua-1111/dsh-logos-forge) | Prompt forge for DeepSeek Harness: one draft becomes three parallel rewrites, read for intent first and scored blind, then bound back into the composer. | JavaScript | 0 | MIT | 2026-11-11 |
 | [hua2003-liu/dsh-stop-that-shit](https://github.com/hua2003-liu/dsh-stop-that-shit) | Unofficial DeepSeek Harness (DSH) adapter for Stop That Shit: two skills, /sts, and a per-session tool-call contract (deny/ask). | JavaScript | 0 | MIT | 2026-10-27 |
 | [huaer-ai/dsh-session-keepalive](https://github.com/huaer-ai/dsh-session-keepalive) | Bounded per-tab session keep-alive for DeepSeek Harness, with native settings and privacy-preserving diagnostics. | JavaScript | 0 | MIT | 2026-11-28 |
+| [huaiyi255/dsh-session-output-search](https://github.com/huaiyi255/dsh-session-output-search) | Cross-session search over assistant outputs for DeepSeek Harness (DSH) | JavaScript | 0 | — | 2026-12-15 |
 | [hualidan42-beep/dsh-plugin-archive-shelf](https://github.com/hualidan42-beep/dsh-plugin-archive-shelf) | DSH 归藏：列出归档会话、看清聊了什么、一键放出来接着聊 | JavaScript | 0 | — | 2026-11-09 |
 | [huangjua/dsh-context-economy](https://github.com/huangjua/dsh-context-economy) | ⚡ Context economy layer for DSH: symbol/import graph indexing with 80-93% token savings | TypeScript | 0 | BSD-3-Clause | 2026-10-02 |
 | [huangjua/dsh-session-index](https://github.com/huangjua/dsh-session-index) | 🔍 Full-text session search &amp; bookmarking engine for DSH with native CJK substring search | TypeScript | 0 | BSD-3-Clause | 2026-10-02 |
