@@ -865,6 +865,18 @@
     "feely0208/dsh-scaffold": {
       "reason": "README 将其定义为只发布到 npm 的 CLI 脚手架，无 Cordis 组合层，不是可安装的 DSH 插件。",
       "date": "2026-12-17"
+    },
+    "ang-xwbwz/pwiki": {
+      "reason": "上游安装页只提供 CLI、MCP 和网页包，未提供 DSH 原生插件安装目标。",
+      "date": "2026-12-17"
+    },
+    "explorer-exe-bilibili/plugfoundry": {
+      "reason": "上游为独立 Windows 截图插件宿主，DSH 用于协助开发插件，没有安装到 DSH 的插件清单。",
+      "date": "2026-12-17"
+    },
+    "firehuzi/scalpel-downloadx": {
+      "reason": "独立下载基础工具，README 提供 Python/应用安装，无可安装的 DSH 插件包。",
+      "date": "2026-12-17"
     }
   }
 }

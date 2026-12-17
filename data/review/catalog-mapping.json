@@ -1,322 +1,15 @@
 {
-  "generated_at": "2026-12-17T03:52:03.791Z",
+  "generated_at": "2026-12-17T04:24:21.542Z",
   "min_stars": 0,
-  "scanned": 18,
+  "scanned": 0,
   "scan_review": 0,
   "carried_forward": 13,
-  "applied": [
-    {
-      "slug": "cheso-ai-platform/dsh-cheso-translate",
-      "stars": 0,
-      "branches": "main",
-      "packages": [
-        {
-          "profile": "web",
-          "source": "npm:dsh-cheso-translate",
-          "command": "dsh plugin --profile web add dsh-cheso-translate",
-          "install": "dsh-cheso-translate"
-        }
-      ],
-      "via": "manifest",
-      "evidence": "manifest@package.json (npm repository match)"
-    },
-    {
-      "slug": "Elswer/dsh-world-clock",
-      "stars": 0,
-      "branches": "main",
-      "packages": [
-        {
-          "profile": "desktop",
-          "source": "npm:dsh-world-clock",
-          "command": "dsh plugin --profile desktop add dsh-world-clock",
-          "install": "dsh-world-clock"
-        }
-      ],
-      "via": "readme"
-    },
-    {
-      "slug": "fengmingdian-2/dsh-pdf-translator",
-      "stars": 0,
-      "branches": "main",
-      "packages": [
-        {
-          "profile": "web",
-          "source": "npm:@accellwind/dsh-pdf-translator",
-          "command": "dsh plugin --profile web add @accellwind/dsh-pdf-translator",
-          "install": "@accellwind/dsh-pdf-translator"
-        }
-      ],
-      "via": "readme"
-    },
-    {
-      "slug": "Glass-jar-Cc/dsh-progress-notifications",
-      "stars": 0,
-      "branches": "main",
-      "packages": [
-        {
-          "profile": "default",
-          "source": "github:Glass-jar-Cc/dsh-progress-notifications",
-          "command": "dsh plugin add https://github.com/Glass-jar-Cc/dsh-progress-notifications",
-          "install": "https://github.com/Glass-jar-Cc/dsh-progress-notifications"
-        }
-      ],
-      "via": "readme"
-    },
-    {
-      "slug": "gnoul4869/dsh-windows-notifier",
-      "stars": 0,
-      "branches": "main",
-      "packages": [
-        {
-          "profile": "web",
-          "source": "github:gnoul4869/dsh-windows-notifier",
-          "command": "dsh plugin --profile web add github:gnoul4869/dsh-windows-notifier",
-          "install": "https://github.com/gnoul4869/dsh-windows-notifier"
-        }
-      ],
-      "via": "manifest",
-      "evidence": "manifest@package.json#dsh"
-    },
-    {
-      "slug": "huaiyi255/dsh-session-output-search",
-      "stars": 0,
-      "branches": "main",
-      "packages": [
-        {
-          "profile": "web",
-          "source": "github:huaiyi255/dsh-session-output-search",
-          "command": "dsh plugin --profile web add github:huaiyi255/dsh-session-output-search",
-          "install": "https://github.com/huaiyi255/dsh-session-output-search"
-        }
-      ],
-      "via": "manifest",
-      "evidence": "manifest@package.json#dsh"
-    },
-    {
-      "slug": "jipika/dsh-image-to-chat",
-      "stars": 0,
-      "branches": "main",
-      "packages": [
-        {
-          "profile": "web",
-          "source": "npm:dsh-image-to-chat",
-          "command": "dsh plugin --profile web add dsh-image-to-chat",
-          "install": "dsh-image-to-chat"
-        }
-      ],
-      "via": "manifest",
-      "evidence": "manifest@package.json (npm repository match)"
-    },
-    {
-      "slug": "KE-RGB/dsh-win-notifier",
-      "stars": 0,
-      "branches": "main",
-      "packages": [
-        {
-          "profile": "desktop",
-          "source": "github:KE-RGB/dsh-win-notifier",
-          "command": "dsh plugin --profile desktop add github:KE-RGB/dsh-win-notifier",
-          "install": "https://github.com/KE-RGB/dsh-win-notifier"
-        }
-      ],
-      "via": "readme"
-    },
-    {
-      "slug": "kuchaguangjie/dsh-date-clock",
-      "stars": 0,
-      "branches": "main",
-      "packages": [
-        {
-          "profile": "web",
-          "source": "npm:dsh-date-clock",
-          "command": "dsh plugin --profile web add dsh-date-clock",
-          "install": "dsh-date-clock"
-        }
-      ],
-      "via": "readme"
-    },
-    {
-      "slug": "Lang1073/dsh-image-annotate",
-      "stars": 0,
-      "branches": "main",
-      "packages": [
-        {
-          "profile": "desktop",
-          "source": "github:Lang1073/dsh-image-annotate",
-          "command": "dsh plugin --profile desktop add github:Lang1073/dsh-image-annotate",
-          "install": "https://github.com/Lang1073/dsh-image-annotate"
-        }
-      ],
-      "via": "readme"
-    },
-    {
-      "slug": "lingsamuel/dsh-search-everywhere",
-      "stars": 0,
-      "branches": "master",
-      "packages": [
-        {
-          "profile": "web",
-          "source": "npm:dsh-search-everywhere",
-          "command": "dsh plugin --profile web add dsh-search-everywhere",
-          "install": "dsh-search-everywhere"
-        }
-      ],
-      "via": "manifest",
-      "evidence": "manifest@package.json (npm repository match)"
-    },
-    {
-      "slug": "liuhange789/dsh-export-check",
-      "stars": 0,
-      "branches": "main",
-      "packages": [
-        {
-          "profile": "web",
-          "source": "npm:dsh-export-check",
-          "command": "dsh plugin --profile web add dsh-export-check",
-          "install": "dsh-export-check"
-        }
-      ],
-      "via": "readme"
-    },
-    {
-      "slug": "me9rez/dsh-better-fonts",
-      "stars": 0,
-      "branches": "main",
-      "packages": [
-        {
-          "profile": "web",
-          "source": "github:me9rez/dsh-better-fonts",
-          "command": "dsh plugin --profile web add github:me9rez/dsh-better-fonts",
-          "install": "https://github.com/me9rez/dsh-better-fonts"
-        }
-      ],
-      "via": "readme"
-    },
-    {
-      "slug": "mxl447676280/dsh-theme-four-seasons",
-      "stars": 0,
-      "branches": "main",
-      "packages": [
-        {
-          "profile": "default",
-          "source": "npm:dsh-theme-four-seasons",
-          "command": "dsh plugin add dsh-theme-four-seasons",
-          "install": "dsh-theme-four-seasons"
-        },
-        {
-          "profile": "default",
-          "source": "github:mxl447676280/dsh-theme-four-seasons",
-          "command": "dsh plugin add github:mxl447676280/dsh-theme-four-seasons",
-          "install": "https://github.com/mxl447676280/dsh-theme-four-seasons"
-        }
-      ],
-      "via": "readme"
-    },
-    {
-      "slug": "svkoh/dsh-desktop-sidebar-rail",
-      "stars": 0,
-      "branches": "main",
-      "packages": [
-        {
-          "profile": "web",
-          "source": "npm:@nanoai-dev/dsh-desktop-sidebar-rail",
-          "command": "dsh plugin --profile web add @nanoai-dev/dsh-desktop-sidebar-rail",
-          "install": "@nanoai-dev/dsh-desktop-sidebar-rail"
-        },
-        {
-          "profile": "web",
-          "source": "github:svkoh/dsh-desktop-sidebar-rail",
-          "command": "dsh plugin --profile web add github:svkoh/dsh-desktop-sidebar-rail",
-          "install": "https://github.com/svkoh/dsh-desktop-sidebar-rail"
-        }
-      ],
-      "via": "readme"
-    },
-    {
-      "slug": "tinb/dsh-theme-nier",
-      "stars": 0,
-      "branches": "main",
-      "packages": [
-        {
-          "profile": "desktop",
-          "source": "github:tinb/dsh-theme-nier",
-          "command": "dsh plugin --profile desktop add github:tinb/dsh-theme-nier",
-          "install": "https://github.com/tinb/dsh-theme-nier"
-        }
-      ],
-      "via": "readme"
-    },
-    {
-      "slug": "WenqingZong/dsh-cost-sidebar",
-      "stars": 0,
-      "branches": "main",
-      "packages": [
-        {
-          "profile": "web",
-          "source": "github:wenqingzong/dsh-cost-sidebar",
-          "command": "dsh plugin --profile web add github:wenqingzong/dsh-cost-sidebar",
-          "install": "https://github.com/wenqingzong/dsh-cost-sidebar"
-        }
-      ],
-      "via": "manifest",
-      "evidence": "manifest@package.json#dsh"
-    },
-    {
-      "slug": "wunaihahage/dsh-fulltext-search",
-      "stars": 0,
-      "branches": "main",
-      "packages": [
-        {
-          "profile": "web",
-          "source": "github:wunaihahage/dsh-fulltext-search",
-          "command": "dsh plugin --profile web add github:wunaihahage/dsh-fulltext-search",
-          "install": "https://github.com/wunaihahage/dsh-fulltext-search"
-        }
-      ],
-      "via": "manifest",
-      "evidence": "manifest@package.json#dsh"
-    }
-  ],
+  "applied": [],
   "review": [
     {
-      "slug": "ang-XWBWZ/Pwiki",
-      "stars": 2,
-      "reason": "no install command extracted; package.json declares no dsh bundle",
-      "hint": "",
-      "candidates": []
-    },
-    {
-      "slug": "seagoat/poe-copilot",
-      "stars": 1,
-      "reason": "no install command extracted; package.json declares no dsh bundle",
-      "hint": "",
-      "candidates": []
-    },
-    {
-      "slug": "explorer-exe-bilibili/PlugFoundry",
-      "stars": 0,
-      "reason": "no install command extracted; no package.json",
-      "hint": "",
-      "candidates": []
-    },
-    {
-      "slug": "fabulousnm/HiFairy",
-      "stars": 0,
-      "reason": "no install command extracted; no package.json",
-      "hint": "",
-      "candidates": []
-    },
-    {
-      "slug": "fakeNihilist/dsh-plugins",
+      "slug": "c137650/dsh-game-studio",
       "stars": 0,
       "reason": "no install command extracted; package.json declares no dsh bundle",
-      "hint": "",
-      "candidates": []
-    },
-    {
-      "slug": "Fan-Yiheng/dsh-frame-id-photo",
-      "stars": 0,
-      "reason": "no install command extracted; no package.json",
       "hint": "",
       "candidates": []
     },
@@ -328,35 +21,7 @@
       "candidates": []
     },
     {
-      "slug": "feiyu-whale-05/fusion-companion",
-      "stars": 0,
-      "reason": "no install command extracted; package.json declares no dsh bundle",
-      "hint": "dsh plugin --profile web add <target>/hosts/dshgo ，再在 App 插件页启用。",
-      "candidates": []
-    },
-    {
-      "slug": "fengt8291-lab/dsh-first-principles",
-      "stars": 0,
-      "reason": "no install command extracted; no package.json",
-      "hint": "",
-      "candidates": []
-    },
-    {
-      "slug": "firehuzi/scalpel-downloadx",
-      "stars": 0,
-      "reason": "no install command extracted; no package.json",
-      "hint": "",
-      "candidates": []
-    },
-    {
       "slug": "fishingninja/ds-harness-notice-QQlike",
-      "stars": 0,
-      "reason": "no install command extracted; package.json declares no dsh bundle",
-      "hint": "",
-      "candidates": []
-    },
-    {
-      "slug": "Fishsb/DSH-Mana",
       "stars": 0,
       "reason": "no install command extracted; package.json declares no dsh bundle",
       "hint": "",
@@ -367,6 +32,79 @@
       "stars": 0,
       "reason": "no install command extracted; no package.json",
       "hint": "dsh plugin --profile <name> add <spec>）。",
+      "candidates": []
+    },
+    {
+      "slug": "gifts1912/ai-humanizer-chinese-rewrite-plaintone",
+      "stars": 0,
+      "reason": "npm dsh-ai-humanizer-chinese-rewrite-plaintone declares no repository (authorship unproven); no package.json",
+      "hint": "dsh plugin --profile web add dsh-ai-humanizer-chinese-rewrite-plaintone",
+      "candidates": [
+        "npm:dsh-ai-humanizer-chinese-rewrite-plaintone"
+      ]
+    },
+    {
+      "slug": "gifts1912/gongwen-official-document-format-redmast",
+      "stars": 0,
+      "reason": "npm dsh-gongwen-official-document-format-redmast declares no repository (authorship unproven); no package.json",
+      "hint": "dsh plugin --profile web add dsh-gongwen-official-document-format-redmast",
+      "candidates": [
+        "npm:dsh-gongwen-official-document-format-redmast"
+      ]
+    },
+    {
+      "slug": "gifts1912/resume-optimizer-jd-match-cvtailor",
+      "stars": 0,
+      "reason": "npm dsh-resume-optimizer-jd-match-cvtailor declares no repository (authorship unproven); no package.json",
+      "hint": "dsh plugin --profile web add dsh-resume-optimizer-jd-match-cvtailor",
+      "candidates": [
+        "npm:dsh-resume-optimizer-jd-match-cvtailor"
+      ]
+    },
+    {
+      "slug": "gifts1912/tender-bid-checker-bidmatch",
+      "stars": 0,
+      "reason": "npm dsh-tender-bid-checker-bidmatch declares no repository (authorship unproven); no package.json",
+      "hint": "dsh plugin --profile web add dsh-tender-bid-checker-bidmatch",
+      "candidates": [
+        "npm:dsh-tender-bid-checker-bidmatch"
+      ]
+    },
+    {
+      "slug": "gifts1912/thesis-format-word-template-thesisfit",
+      "stars": 0,
+      "reason": "npm dsh-thesis-format-word-template-thesisfit declares no repository (authorship unproven); no package.json",
+      "hint": "dsh plugin --profile web add dsh-thesis-format-word-template-thesisfit",
+      "candidates": [
+        "npm:dsh-thesis-format-word-template-thesisfit"
+      ]
+    },
+    {
+      "slug": "GLSYCOSMIC/dsh-plugin-suite",
+      "stars": 0,
+      "reason": "no install command extracted; package.json declares no dsh bundle",
+      "hint": "",
+      "candidates": []
+    },
+    {
+      "slug": "kjx372124896/HSD-work-table",
+      "stars": 0,
+      "reason": "no install command extracted; no package.json",
+      "hint": "",
+      "candidates": []
+    },
+    {
+      "slug": "LeiGuangTianYi/agent-beacon",
+      "stars": 0,
+      "reason": "no install command extracted; package.json declares no dsh bundle",
+      "hint": "",
+      "candidates": []
+    },
+    {
+      "slug": "wzq-xzwj/crewline",
+      "stars": 0,
+      "reason": "no install command extracted; package.json declares no dsh bundle",
+      "hint": "",
       "candidates": []
     }
   ]

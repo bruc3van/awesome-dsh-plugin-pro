@@ -46,48 +46,48 @@
 ## 🗺️ 生态全景
 
 <!-- dsh:panorama:start -->
-截至 2026-12-16 共收录 **35501** 个经核实的仓库。它们长这样：
+截至 2026-12-16 共收录 **35892** 个经核实的仓库。它们长这样：
 
 ```mermaid
 mindmap
-  root((DSH 插件生态 35501))
-    界面与体验 · 8820
+  root((DSH 插件生态 35892))
+    界面与体验 · 8935
       用量与计费面板
       侧边栏工作台
       皮肤与桌面宠物
       通知与输入增强
-    Agent 自动化与工作流 · 5906
+    Agent 自动化与工作流 · 5983
       会话与上下文管理
       定时循环与事件唤醒
       审批、预算与检查点
-    开发者工具 · 5613
+    开发者工具 · 5669
       Git 与 diff
       模型网关与密钥
       调试与诊断
-    实用工具与其他 · 3954
+    实用工具与其他 · 3989
       文件与编码
       格式转换
-    知识与研究 · 2447
+    知识与研究 · 2464
       知识库与跨会话记忆
       深度研究
       学术与数学
-    设计媒体与视觉 · 2429
+    设计媒体与视觉 · 2458
       图片理解与 OCR
       设计画布与 UI 还原
       语音合成与识别
-    集成与分享 · 2089
+    集成与分享 · 2115
       会话导入与分享
       远程访问
       IM 与外部集成
-    生态与资源 · 1926
+    生态与资源 · 1940
       插件市场与注册表
       技能库与插件管家
       开发模板与脚手架
-    网页与浏览器 · 1175
+    网页与浏览器 · 1186
       浏览器桥接与页面操作
       网页搜索与引用
       归档与网页取证
-    多 Agent 编排协作 · 1142
+    多 Agent 编排协作 · 1153
       子代理与编排看板
       舰队与团队协作
       角色分工与任务验收
@@ -355,14 +355,14 @@ mindmap
 近期筛选收录的新项目，不定期更新：
 
 | 项目 | 简介 | 创建日期 |
-| [1194868144/dsh-aurora-theme](https://github.com/1194868144/dsh-aurora-theme) | 给宿主界面加入浅色极光霜与深色极光夜两套磨砂玻璃主题，可随主题偏好切换。 | 2026-12-16 |
-| [DawnFz/dsh-antigravity-theme](https://github.com/DawnFz/dsh-antigravity-theme) | 给宿主界面换上受 Google Antigravity 启发的亮色和暗色配色，统一常用面板的视觉风格。 | 2026-12-15 |
-| [DemonIOI/dsh-theme-toggle](https://github.com/DemonIOI/dsh-theme-toggle) | 在侧栏账号菜单加入紧凑的外观切换入口，可在浅色、深色和跟随系统之间选择。 | 2026-12-16 |
-| [CiviiShit/dsh-my-questions](https://github.com/CiviiShit/dsh-my-questions) | 在侧栏列出当前会话中用户提出的问题，提供简短预览、点击定位和当前阅读位置高亮。 | 2026-12-16 |
-| [Tencent/workrally-for-dsh](https://github.com/Tencent/workrally-for-dsh) | 把 WorkRally 图像、视频和画布创作工具接入对话，另设面板查看任务进度、作品和模板。 | 2026-12-14 |
-| [ReuHomi/dsh-uxml-preview](https://github.com/ReuHomi/dsh-uxml-preview) | 在宿主界面内预览 Unity UI Toolkit 的 UXML 布局，用于核对界面结构和视觉稿。 | 2026-12-02 |
-| [weiyudubai/dsh-podcast-notes](https://github.com/weiyudubai/dsh-podcast-notes) | 从侧栏订阅播客 RSS，整理逐字稿和访谈笔记，并支持编辑笔记及标记重点片段。 | 2026-11-13 |
-| [1shero/dsh-session-cal](https://github.com/1shero/dsh-session-cal) | 在工作区日程表查看会话时间块，将连续交互按静默间隔拆分，方便回看不同阶段的记录。 | 2026-12-16 |
+| [misakadengdeng/DSH-Parallax](https://github.com/misakadengdeng/DSH-Parallax) | 通过交互式提问探索用户的初始想法，按信息缺口与风险优先级整理可执行的开发目标。 | 2026-12-15 |
+| [Kraionix/dsh-workspace-view-tools](https://github.com/Kraionix/dsh-workspace-view-tools) | 通过只读工具改进工作区侧栏的文件浏览与内容查看，让用户不用离开宿主就能核对工作区。 | 2026-12-15 |
+| [liu-657667/dsh-github-pr-report](https://github.com/liu-657667/dsh-github-pr-report) | 在宿主内以只读看板汇总 GitHub 拉取请求状态，方便查看公开 PR 的进展。 | 2026-12-09 |
+| [alen-hh/dsh-markdown-notes](https://github.com/alen-hh/dsh-markdown-notes) | 在右侧栏编辑与预览 Markdown 便笺，把笔记引用入对话或导出为文本文件。 | 2026-12-15 |
+| [Bswy-shuchi/dsh-attention-notify](https://github.com/Bswy-shuchi/dsh-attention-notify) | 在 Windows 上为每张待确认卡单独发送系统通知，点击通知会回到发起确认的会话。 | 2026-12-16 |
+| [gallonp/dsh-ov-observatory](https://github.com/gallonp/dsh-ov-observatory) | 在宿主中只读浏览 OpenViking 的多层虚拟文件系统，查看资源分组及被动工程指标。 | 2026-12-16 |
+| [gqy20/dsh-presentation-coach](https://github.com/gqy20/dsh-presentation-coach) | 从大纲生成演示稿和逐页讲稿，支持带字幕的试讲、问答演练、引文校核与文件导出。 | 2026-12-11 |
+| [Haoming0311/dsh-timebox](https://github.com/Haoming0311/dsh-timebox) | 在输入框为任务设置可交付的时间预算，促使智能体按剩余时间调整计划并在时限内产出。 | 2026-12-16 |
 
 
 ## 📣 作者自荐
@@ -394,7 +394,7 @@ mindmap
 - **市场数据（npm feed）：** [awesome-dsh-plugin-feed](https://www.npmjs.com/package/awesome-dsh-plugin-feed) 发布 `market-catalog-v4.json`（schema 4 紧凑目录：含安装状态与映射、官方订阅及编辑精选）和 `packages.json`（安装映射源）；由 `scripts/safe-market-catalog.mjs` 投影、`publish-npm-feed.mjs` 打包，国内经 npmmirror 镜像分发。schema 3 已下线。字段见下游的[消费协议](https://github.com/bruc3van/dsh-market-pro/blob/master/docs/market-json-spec.md)。
 - **中文默认，中英双语：** 普通用户可以直接理解，英文读者也有独立入口。
 
-截至 2026-12-16，全量目录收录 **35501** 个仓库、**44** 种主要语言；其中 **32670** 个声明了许可证，**35062** 个未归档且未禁用（目录随审核合并更新，最新统计以 [CATALOG.md](./CATALOG.md) 为准）。
+截至 2026-12-16，全量目录收录 **35892** 个仓库、**46** 种主要语言；其中 **33024** 个声明了许可证，**35452** 个未归档且未禁用（目录随审核合并更新，最新统计以 [CATALOG.md](./CATALOG.md) 为准）。
 
 ## ⚠️ 使用与安全
 

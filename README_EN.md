@@ -46,48 +46,48 @@ No extra plugin required — add the curated index directly to DSH's built-in Di
 ## 🗺️ Ecosystem at a glance
 
 <!-- dsh:panorama:start -->
-As of 2026-12-16 the catalog lists **35,501** verified repositories. Here is the shape of it:
+As of 2026-12-16 the catalog lists **35,892** verified repositories. Here is the shape of it:
 
 ```mermaid
 mindmap
-  root((DSH ecosystem 35501))
-    UI and experience · 8820
+  root((DSH ecosystem 35892))
+    UI and experience · 8935
       Usage and billing panels
       Sidebar workbenches
       Skins and desktop pets
       Notifications and input
-    Agents automation workflows · 5906
+    Agents automation workflows · 5983
       Session and context management
       Scheduled loops and event wakeups
       Approval budget and checkpoints
-    Developer tools · 5613
+    Developer tools · 5669
       Git and diff
       Model gateways and keys
       Debugging and diagnostics
-    Utilities and more · 3954
+    Utilities and more · 3989
       Files and encodings
       Format conversion
-    Knowledge and research · 2447
+    Knowledge and research · 2464
       Knowledge bases and cross-session memory
       Deep research
       Academia and math
-    Design media and vision · 2429
+    Design media and vision · 2458
       Image understanding and OCR
       Design canvas and UI restoration
       Speech synthesis and recognition
-    Integrations and sharing · 2089
+    Integrations and sharing · 2115
       Chat import and sharing
       Remote access
       IM and external integrations
-    Ecosystem and resources · 1926
+    Ecosystem and resources · 1940
       Plugin markets and registries
       Skill libraries and plugin managers
       Templates and scaffolds
-    Web and browser · 1175
+    Web and browser · 1186
       Browser bridge and page control
       Web search with citations
       Archiving and web forensics
-    Multi-agent orchestration · 1142
+    Multi-agent orchestration · 1153
       Subagents and orchestration boards
       Fleets and agent teams
       Role division and acceptance checks
@@ -355,14 +355,14 @@ Community popularity by stars, from the 2026-12-16 snapshot. Repositories riding
 Screened recent projects, updated from time to time:
 
 | Project | Description | Created |
-| [1194868144/dsh-aurora-theme](https://github.com/1194868144/dsh-aurora-theme) | Light and dark aurora themes with frosted-glass styling. | 2026-12-16 |
-| [DawnFz/dsh-antigravity-theme](https://github.com/DawnFz/dsh-antigravity-theme) | Antigravity-inspired light and dark themes for the DSH interface. | 2026-12-15 |
-| [DemonIOI/dsh-theme-toggle](https://github.com/DemonIOI/dsh-theme-toggle) | Switch light, dark, or system appearance from the sidebar account menu. | 2026-12-16 |
-| [CiviiShit/dsh-my-questions](https://github.com/CiviiShit/dsh-my-questions) | A sidebar index of user questions with previews and click-to-jump navigation. | 2026-12-16 |
-| [Tencent/workrally-for-dsh](https://github.com/Tencent/workrally-for-dsh) | Connects WorkRally image, video, and canvas tools with a dashboard for tasks and assets. | 2026-12-14 |
-| [ReuHomi/dsh-uxml-preview](https://github.com/ReuHomi/dsh-uxml-preview) | Preview Unity UI Toolkit UXML layouts inside DSH. | 2026-12-02 |
-| [weiyudubai/dsh-podcast-notes](https://github.com/weiyudubai/dsh-podcast-notes) | Follow podcast feeds, collect transcripts, and edit and highlight interview notes. | 2026-11-13 |
-| [1shero/dsh-session-cal](https://github.com/1shero/dsh-session-cal) | A workspace calendar that groups session activity into time blocks for review. | 2026-12-16 |
+| [misakadengdeng/DSH-Parallax](https://github.com/misakadengdeng/DSH-Parallax) | Uses guided questions to turn an initial idea into a concrete development objective. | 2026-12-15 |
+| [Kraionix/dsh-workspace-view-tools](https://github.com/Kraionix/dsh-workspace-view-tools) | Adds read-only file browsing and inspection to the workspace sidebar. | 2026-12-15 |
+| [liu-657667/dsh-github-pr-report](https://github.com/liu-657667/dsh-github-pr-report) | Summarizes GitHub pull-request status in a read-only dashboard. | 2026-12-09 |
+| [alen-hh/dsh-markdown-notes](https://github.com/alen-hh/dsh-markdown-notes) | Edit and preview Markdown notes, then reference or export them. | 2026-12-15 |
+| [Bswy-shuchi/dsh-attention-notify](https://github.com/Bswy-shuchi/dsh-attention-notify) | Sends Windows notifications for review prompts and links back to the corresponding chat. | 2026-12-16 |
+| [gallonp/dsh-ov-observatory](https://github.com/gallonp/dsh-ov-observatory) | Provides a read-only view of OpenViking resources and operational metrics. | 2026-12-16 |
+| [gqy20/dsh-presentation-coach](https://github.com/gqy20/dsh-presentation-coach) | Builds slides and speaker notes from an outline and supports rehearsal. | 2026-12-11 |
+| [Haoming0311/dsh-timebox](https://github.com/Haoming0311/dsh-timebox) | Sets a task time budget so the assistant can plan around the deadline. | 2026-12-16 |
 
 
 ## 📣 Author showcase
@@ -394,7 +394,7 @@ Self-submitted recommendations from plugin authors, following the [contributing 
 - **Market data (npm feed):** [awesome-dsh-plugin-feed](https://www.npmjs.com/package/awesome-dsh-plugin-feed) publishes `market-catalog-v4.json` (schema 4 compact catalog with install status and mappings, the subscription, and editorial picks) and `packages.json` (the install-mapping source). It is projected by `scripts/safe-market-catalog.mjs`, packaged by `publish-npm-feed.mjs`, and mirrored through npmmirror. Schema 3 has been retired. See the [consumer specification](https://github.com/bruc3van/dsh-market-pro/blob/master/docs/market-json-spec.md).
 - **Chinese by default, bilingual:** native readability for the main audience, with a dedicated English entry point.
 
-As of 2026-12-16, the catalog lists **35,501** repositories across **44** primary languages; **32,670** declare a license and **35,062** are neither archived nor disabled (the catalog updates after each review merge — see [CATALOG.md](./CATALOG.md) for current numbers).
+As of 2026-12-16, the catalog lists **35,892** repositories across **46** primary languages; **33,024** declare a license and **35,452** are neither archived nor disabled (the catalog updates after each review merge — see [CATALOG.md](./CATALOG.md) for current numbers).
 
 ## ⚠️ Usage & safety
 
