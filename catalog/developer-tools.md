@@ -4,7 +4,7 @@ DSH 插件全量目录的「开发者工具（A–F）」分册 / The "Developer
 
 [← 目录总览 / Catalog index](../CATALOG.md) · [中文首页](../README.md) · [English home](../README_EN.md) · [Star Top 200](../TOP200.md) · [JSON data](../data/repositories.json)
 
-- 本册收录 / Entries in this volume: **1610**
+- 本册收录 / Entries in this volume: **1611**
 - 快照日期 / Snapshot date: **2026-12-16 UTC**
 - 最近人工复核 / Last review merge: **2026-12-17**
 
@@ -81,6 +81,7 @@ DSH 插件全量目录的「开发者工具（A–F）」分册 / The "Developer
 | [dsh-plugins/dsh-auxiliary](https://github.com/dsh-plugins/dsh-auxiliary) | Auxiliary models for DeepSeek Harness: vision understanding and context compression through dedicated model routes. DeepSeek Harness 辅助模型插件：为视觉理解、上下文压缩、审批审查、子代理、会话标题与图片生成提供独立的模型路由、工具与系统提示，全程不触碰主对话模型。 | TypeScript | 16 | LGPL-3.0 | 2026-11-19 |
 | [eghrhegpe/dsh-connect-sensenova-token-plan](https://github.com/eghrhegpe/dsh-connect-sensenova-token-plan) | \[DSH Plugins\] 商汤接入 DSH 的全家桶：查看积分额度、接入API与商汤小浣熊桌面端，429重试 | JavaScript | 16 | MIT | 2026-12-10 |
 | [fakechris/dsh-harness-ops](https://github.com/fakechris/dsh-harness-ops) | DSH 运维工具箱：升级、重启、故障都不用操心。① 官方每日快照 A/B 双槽轮换——旧插件迁移+构建+验收全过才原子切换，一键回滚，旧版本永远兜底；② 守护 10s 自动拉起 web + agent 断点自动续接，重启无人值守；③ web 全挂（A/B 都坏、agent 不可用）时 dsh-doctor 一条命令自救：九项诊断→机械修复配置→LLM 深度检测修复（完整推理实时可见）→拉起 web。install via: git clone + bash scripts/install.sh | Python | 16 | MIT | 2026-11-27 |
+| [finogeeks/finsafe](https://github.com/finogeeks/finsafe) | Zero trust. Zero rewrites. Low latency. Drop-in, OS-enforced sandboxing for your existing AI agents. | JavaScript | 16 | — | 2026-12-13 |
 | [Arienax/dsh-gxworks](https://github.com/Arienax/dsh-gxworks) | DeepSeek Harness bundle: connects the GXWorks Agent MCP server and ships its PLC task-routing skill. | JavaScript | 15 | AGPL-3.0 | 2026-12-15 |
 | [BiBoyang/dsh-eval-harness](https://github.com/BiBoyang/dsh-eval-harness) | DSH 插件评测工具：YAML 用例驱动真实 agent 回归评测 + baseline 对比 PASS/WARN/FAIL 门禁｜Regression eval harness for DeepSeek Harness plugins | TypeScript | 15 | — | 2026-12-16 |
 | [buhuikongpan/dsh-win-gitbash](https://github.com/buhuikongpan/dsh-win-gitbash) | Git Bash tool plugin for Windows (replaces pwsh and WSL-only bash) | JavaScript | 15 | MIT | 2026-11-23 |

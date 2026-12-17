@@ -4,7 +4,7 @@ DSH 插件全量目录的「Agent、自动化与工作流（A–F）」分册 / 
 
 [← 目录总览 / Catalog index](../CATALOG.md) · [中文首页](../README.md) · [English home](../README_EN.md) · [Star Top 200](../TOP200.md) · [JSON data](../data/repositories.json)
 
-- 本册收录 / Entries in this volume: **1638**
+- 本册收录 / Entries in this volume: **1639**
 - 快照日期 / Snapshot date: **2026-12-16 UTC**
 - 最近人工复核 / Last review merge: **2026-12-17**
 
@@ -644,6 +644,7 @@ DSH 插件全量目录的「Agent、自动化与工作流（A–F）」分册 / 
 | [caoTbenren0/dsh-edit-resend](https://github.com/caoTbenren0/dsh-edit-resend) | DSH plugin: edit a sent user message   and resend it (fork a new branch), auto-archive the original session | JavaScript | 1 | MIT | 2026-09-12 |
 | [cariousWhite/dsh-ctx-vm](https://github.com/cariousWhite/dsh-ctx-vm) | DeepSeek Harness (DSH) 上下文管理插件：无损归档、前缀稳定的四区投影、缓存经济学门控的折页，让长会话不再全价重读。 \| Virtual context memory for DSH: lossless CAS archive, prefix-stable 4-zone projection, cache-economy-gated folding. | TypeScript | 1 | Apache-2.0 | 2026-12-14 |
 | [CarlCN2003/dsh-model-fallback](https://github.com/CarlCN2003/dsh-model-fallback) | Primary and multi-level backup model failover router for DeepSeek Harness (DSH), with cross-provider reasoning effort clamping, exponential cooldown, and per-turn recovery. | JavaScript | 1 | MIT | 2026-11-22 |
+| [caseclose/dsh-whip-supervisor](https://github.com/caseclose/dsh-whip-supervisor) | DeepSeek Harness host-only plugin: a separate supervisor model nudges the main model into writing user-visible text when it only thinks and calls tools. | JavaScript | 1 | MIT | 2026-12-16 |
 | [catsenior507/dsh-clock](https://github.com/catsenior507/dsh-clock) | Calendar and clock for DeepSeek Harness: an alarm wakes a chosen conversation at a chosen instant, by keyword, with the system time and the drift injected into the wake. In-process timer plus a Windows Task Scheduler mirror. | TypeScript | 1 | MIT | 2026-10-17 |
 | [catsenior507/dsh-policy-strict-gate](https://github.com/catsenior507/dsh-policy-strict-gate) | Enforce strict checks as dsh harness policy: repeated-failure intervention, a glob-protected critical-path gate that blocks with diagnostics, and an automatic post-write check. | JavaScript | 1 | MIT | 2026-10-17 |
 | [cccuuuhhh/dsh-skill-groups](https://github.com/cccuuuhhh/dsh-skill-groups) | DSH plugin: group skills and toggle any combination, with drag-to-reorder and per-group catalog cost preview | JavaScript | 1 | — | 2026-11-10 |

@@ -4,7 +4,7 @@ DSH 插件全量目录的「知识与研究」分册 / The "Knowledge & Research
 
 [← 目录总览 / Catalog index](../CATALOG.md) · [中文首页](../README.md) · [English home](../README_EN.md) · [Star Top 200](../TOP200.md) · [JSON data](../data/repositories.json)
 
-- 本册收录 / Entries in this volume: **2464**
+- 本册收录 / Entries in this volume: **2465**
 - 快照日期 / Snapshot date: **2026-12-16 UTC**
 - 最近人工复核 / Last review merge: **2026-12-17**
 
@@ -150,6 +150,7 @@ DSH 插件全量目录的「知识与研究」分册 / The "Knowledge & Research
 | [TecFancy/dsh-deeptutor](https://github.com/TecFancy/dsh-deeptutor) | Learning assistant extension for DeepSeek Harness (dsh): brings DeepTutor tutoring to your agent — deep explanations, self-test questions, learning paths, personal knowledge-base search (RAG), and note archiving. \| 面向 DeepSeek Harness 的学习辅助扩展:为 agent 接入 DeepTutor 辅导能力 —— 深度讲解、自测题、学习路径规划、个人知识库检索(RAG)与笔记归档。 | TypeScript | 16 | MIT | 2026-12-15 |
 | [XieZongChen/dsh-md-notes](https://github.com/XieZongChen/dsh-md-notes) | A note-taking plugin for DeepSeek Harness (DSH). It provides a full MD notes manager and MD notes editor, letting you quickly capture conversation content into notes. Notes can be maintained by syncing to a Git repository | TypeScript | 16 | MIT | 2026-11-08 |
 | [Zilize/parallax-dsh](https://github.com/Zilize/parallax-dsh) | DeepSeek Harness (dsh) plugin for comprehensive arXiv literature search, with Jev-powered AI screening and classification. | TypeScript | 16 | Apache-2.0 | 2026-12-11 |
+| [Dawncoral/wallaby-memory](https://github.com/Dawncoral/wallaby-memory) | AI remembers, you find. One command, uvx or npx wallaby-memory init, sets up file-based long-term memory for AI coding agents: the memory files, a Memory MCP server and the project config of each client it finds, plus a zero-dependency governance CLI for change conduction, premise checks and contradiction history. | Python | 15 | Apache-2.0 | 2026-12-16 |
 | [detongz/dsh-client-ui-obsidian-memory](https://github.com/detongz/dsh-client-ui-obsidian-memory) | deepseek harness plugin obsidian memory | JavaScript | 15 | MIT | 2026-10-02 |
 | [KingsleyAsher/Personal-Knowledge-Base](https://github.com/KingsleyAsher/Personal-Knowledge-Base) | DSH knowledge-base plugin and Windows desktop client sharing original-file indexing, classification, retrieval and compatible library services. 插件 2.5.5 / 客户端 1.1.2。 | JavaScript | 15 | MIT | 2026-11-17 |
 | [madage/dsh-self-improved](https://github.com/madage/dsh-self-improved) | DeepSeek Harness long-term memory &amp; self-evolving plugin: L0 capture -&gt; L1 memory extraction -&gt; L2 scene grouping -&gt; L3 user persona, auto recall injection + skill synthesis, fully local. | TypeScript | 15 | MIT | 2026-11-05 |

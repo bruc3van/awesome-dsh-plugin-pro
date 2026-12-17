@@ -357144,6 +357144,45 @@
       "verified_by": "review",
       "install_mode": "manual",
       "manual_instructions": "从上游 Release 选择 AgentGraph-DeepSeek.tgz，确认平台和上游提供的校验信息后，按 README 导入目标 DSH profile。"
+    },
+    "caseclose/dsh-whip-supervisor": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "npm:dsh-whip-supervisor",
+          "command": "dsh plugin --profile web add dsh-whip-supervisor",
+          "install": "dsh-whip-supervisor"
+        }
+      ],
+      "status": "readme-verified",
+      "verified_date": "2026-12-17",
+      "verified_via": "README + npm registry"
+    },
+    "dawncoral/wallaby-memory": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "npm:wallaby-memory",
+          "command": "dsh plugin --profile web add wallaby-memory",
+          "install": "wallaby-memory"
+        }
+      ],
+      "status": "readme-verified",
+      "verified_date": "2026-12-17",
+      "verified_via": "README + npm registry"
+    },
+    "finogeeks/finsafe": {
+      "packages": [
+        {
+          "profile": "desktop",
+          "source": "npm:@finogeeks2026/finshield-dsh",
+          "command": "dsh plugin --profile desktop add -w @finogeeks2026/finshield-dsh",
+          "install": "@finogeeks2026/finshield-dsh"
+        }
+      ],
+      "status": "readme-verified",
+      "verified_date": "2026-12-17",
+      "verified_via": "README + npm registry"
     }
   }
 }

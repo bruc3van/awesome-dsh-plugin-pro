@@ -46,28 +46,28 @@ No extra plugin required — add the curated index directly to DSH's built-in Di
 ## 🗺️ Ecosystem at a glance
 
 <!-- dsh:panorama:start -->
-As of 2026-12-16 the catalog lists **35,892** verified repositories. Here is the shape of it:
+As of 2026-12-16 the catalog lists **35,895** verified repositories. Here is the shape of it:
 
 ```mermaid
 mindmap
-  root((DSH ecosystem 35892))
+  root((DSH ecosystem 35895))
     UI and experience · 8935
       Usage and billing panels
       Sidebar workbenches
       Skins and desktop pets
       Notifications and input
-    Agents automation workflows · 5983
+    Agents automation workflows · 5984
       Session and context management
       Scheduled loops and event wakeups
       Approval budget and checkpoints
-    Developer tools · 5669
+    Developer tools · 5670
       Git and diff
       Model gateways and keys
       Debugging and diagnostics
     Utilities and more · 3989
       Files and encodings
       Format conversion
-    Knowledge and research · 2464
+    Knowledge and research · 2465
       Knowledge bases and cross-session memory
       Deep research
       Academia and math
@@ -355,13 +355,13 @@ Community popularity by stars, from the 2026-12-16 snapshot. Repositories riding
 Screened recent projects, updated from time to time:
 
 | Project | Description | Created |
-| [misakadengdeng/DSH-Parallax](https://github.com/misakadengdeng/DSH-Parallax) | Uses guided questions to turn an initial idea into a concrete development objective. | 2026-12-15 |
+| [caseclose/dsh-whip-supervisor](https://github.com/caseclose/dsh-whip-supervisor) | Uses a supervisor model to send a notice when the main model keeps calling tools without writing to the user. | 2026-12-16 |
+| [Dawncoral/wallaby-memory](https://github.com/Dawncoral/wallaby-memory) | Stores project memory in Markdown, retrieves it through MCP, and queues new records for human approval. | 2026-09-13 |
+| [finogeeks/finsafe](https://github.com/finogeeks/finsafe) | Adds OS-level sandboxing and file access policies to DSH on Windows and macOS under a custom product license. | 2026-05-08 |
 | [Kraionix/dsh-workspace-view-tools](https://github.com/Kraionix/dsh-workspace-view-tools) | Adds read-only file browsing and inspection to the workspace sidebar. | 2026-12-15 |
-| [liu-657667/dsh-github-pr-report](https://github.com/liu-657667/dsh-github-pr-report) | Summarizes GitHub pull-request status in a read-only dashboard. | 2026-12-09 |
 | [alen-hh/dsh-markdown-notes](https://github.com/alen-hh/dsh-markdown-notes) | Edit and preview Markdown notes, then reference or export them. | 2026-12-15 |
 | [Bswy-shuchi/dsh-attention-notify](https://github.com/Bswy-shuchi/dsh-attention-notify) | Sends Windows notifications for review prompts and links back to the corresponding chat. | 2026-12-16 |
 | [gallonp/dsh-ov-observatory](https://github.com/gallonp/dsh-ov-observatory) | Provides a read-only view of OpenViking resources and operational metrics. | 2026-12-16 |
-| [gqy20/dsh-presentation-coach](https://github.com/gqy20/dsh-presentation-coach) | Builds slides and speaker notes from an outline and supports rehearsal. | 2026-12-11 |
 | [Haoming0311/dsh-timebox](https://github.com/Haoming0311/dsh-timebox) | Sets a task time budget so the assistant can plan around the deadline. | 2026-12-16 |
 
 
@@ -394,7 +394,7 @@ Self-submitted recommendations from plugin authors, following the [contributing 
 - **Market data (npm feed):** [awesome-dsh-plugin-feed](https://www.npmjs.com/package/awesome-dsh-plugin-feed) publishes `market-catalog-v4.json` (schema 4 compact catalog with install status and mappings, the subscription, and editorial picks) and `packages.json` (the install-mapping source). It is projected by `scripts/safe-market-catalog.mjs`, packaged by `publish-npm-feed.mjs`, and mirrored through npmmirror. Schema 3 has been retired. See the [consumer specification](https://github.com/bruc3van/dsh-market-pro/blob/master/docs/market-json-spec.md).
 - **Chinese by default, bilingual:** native readability for the main audience, with a dedicated English entry point.
 
-As of 2026-12-16, the catalog lists **35,892** repositories across **46** primary languages; **33,024** declare a license and **35,452** are neither archived nor disabled (the catalog updates after each review merge — see [CATALOG.md](./CATALOG.md) for current numbers).
+As of 2026-12-16, the catalog lists **35,895** repositories across **46** primary languages; **33,026** declare a license and **35,455** are neither archived nor disabled (the catalog updates after each review merge — see [CATALOG.md](./CATALOG.md) for current numbers).
 
 ## ⚠️ Usage & safety
 

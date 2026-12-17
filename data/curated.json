@@ -23869,7 +23869,10 @@
     "YZ-max0/dsh-workspace-creator": "ui-experience",
     "zhangmengweimuscle/dsh-api-meter": "ui-experience",
     "ZIJG-W/dsh-appshot": "ui-experience",
-    "zzc775/CoMakeAI-MCP": "integrations-sharing"
+    "zzc775/CoMakeAI-MCP": "integrations-sharing",
+    "caseclose/dsh-whip-supervisor": "agents-workflows",
+    "Dawncoral/wallaby-memory": "knowledge-research",
+    "finogeeks/finsafe": "developer-tools"
   },
   "description_overrides": {
     "43456-awa/dsh-notepad": "钉在 DeepSeek Harness Web GUI 的常驻记事本插件，可拖动、可固定。",
@@ -25428,7 +25431,6 @@
     "fHall833/flameox": "Not a DSH plugin — a same-day repost of morluto/flameox (an already-excluded generic tool) under a throwaway account; repost-network copy.",
     "filippoc3708/dsh-noema": "Not a DSH plugin — a same-day repost of ZSeven-W/dsh-noema under a throwaway account; repost-network copy.",
     "FilippoSmirnov88486/opencode2dsh": "Repost/clone of FishBottle7/opencode2dsh",
-    "finogeeks/finsafe": "Not a DSH plugin — a standalone process-level sandbox / desktop security product (finshield installer with Windows/macOS/Linux releases); DSH appears only in its agent compatibility test matrix, no DSH plugin install path.",
     "Fioraen/My-code-warehouse": "Not a DSH plugin — a personal code dump.",
     "Flan246/dsh-lit-search-mcp": "Not a DSH plugin — a generic academic-literature MCP server for any MCP host (claude mcp add / npx); no DSH install path in this repo.",
     "Flan246/dsh-plugin-litmus": "Not a DSH plugin — a standalone acceptance-testing CLI (dsh-litmus) for DSH plugin developers.",
@@ -26667,7 +26669,6 @@
     "notdotof/dsh-Gemini-Platform-API": "README 与组合清单确认在 llm/stream 上处理上游失败并自动切换凭据和请求，触发流层拦截规则；不把普通模型接入本身视为违规。 https://raw.githubusercontent.com/notdotof/dsh-Gemini-Platform-API/HEAD/README.md",
     "qq111987654321/dsh-emberwick": "实际入口 index.js 在 agent/pre-step 自动对现有会话面写入段落替换事件，旧工具回合被重写成摘要，属于宿主会话历史处置。 https://raw.githubusercontent.com/qq111987654321/dsh-emberwick/HEAD/index.js",
     "yysf-Fiee/dsh-pilot": "入口 index.js 注册全局 llm/stream 钩子并在运行时自行阻止预算超限的请求，触发流层拦截和修改请求执行边界的目录规则。 https://raw.githubusercontent.com/yysf-Fiee/dsh-pilot/HEAD/index.js",
-    "Dawncoral/wallaby-memory": "README 的支持矩阵和安装说明给出独立文件、Skill 与 MCP 路径，根目录没有 DSH bundle；属于跨宿主记忆工具。 https://github.com/Dawncoral/wallaby-memory",
     "gifts1912/token-cost-budget-limit-tokenlid": "README 明示在 LLM 流处理层阻止请求，而非仅提示预算或使用正常用户界面；触及宿主完整性轴。 https://github.com/gifts1912/token-cost-budget-limit-tokenlid",
     "WangDai1/dsh-session-admin": "README 说明直接改写会话存储与索引把日志移动给其他工作区，并永久删除目录，触及现有会话数据完整性轴。 https://github.com/WangDai1/dsh-session-admin",
     "xiaozhizi220/dsh-session-subagent-manager": "README 明示清空功能会以墓碑记录替换既有会话消息及工具输出，并改写子会话记录，触及宿主完整性轴。 https://github.com/xiaozhizi220/dsh-session-subagent-manager"
@@ -80371,6 +80372,37 @@
         "器件选型",
         "型号查询",
         "CoMake AI"
+      ]
+    },
+    "caseclose/dsh-whip-supervisor": {
+      "s": "检测主模型连续调用工具却未向用户输出文字的情况，由独立监督模型发送提示，并限制提醒次数与频率。",
+      "k": [
+        "监督模型",
+        "工具调用",
+        "进度提示",
+        "supervisor",
+        "agent steering"
+      ]
+    },
+    "dawncoral/wallaby-memory": {
+      "s": "将项目长期记忆保存在 Markdown 文件中，通过宿主内的 MCP 服务检索，新记录由人工审批。",
+      "k": [
+        "长期记忆",
+        "项目记忆",
+        "Markdown",
+        "MCP",
+        "memory retrieval"
+      ]
+    },
+    "finogeeks/finsafe": {
+      "s": "为 Windows 和 macOS 上的 DSH 提供操作系统级沙箱，并通过文件访问策略限制读写权限。",
+      "k": [
+        "沙箱",
+        "文件权限",
+        "访问控制",
+        "sandbox",
+        "Windows",
+        "macOS"
       ]
     }
   }
