@@ -274676,20 +274676,6 @@
       "verified_via": "manifest@package.json#dsh @main",
       "verified_by": "ci-auto"
     },
-    "uniterra-solutions/pdd-software-development": {
-      "packages": [
-        {
-          "profile": "web",
-          "source": "github:Uniterra-Solutions/pdd-software-development",
-          "command": "dsh plugin --profile web add github:Uniterra-Solutions/pdd-software-development",
-          "install": "https://github.com/Uniterra-Solutions/pdd-software-development"
-        }
-      ],
-      "status": "readme-verified",
-      "verified_date": "2026-12-03",
-      "verified_via": "README@main",
-      "verified_by": "ci-auto"
-    },
     "vioeveann/dsh-rhine-lab-team": {
       "packages": [
         {
@@ -314097,20 +314083,6 @@
       "verified_via": "manifest@package.json#dsh @main",
       "verified_by": "ci-auto"
     },
-    "1521036689/dsh-qingzhou": {
-      "packages": [
-        {
-          "profile": "web",
-          "source": "github:1521036689/dsh-qingzhou",
-          "command": "dsh plugin --profile web add github:1521036689/dsh-qingzhou",
-          "install": "https://github.com/1521036689/dsh-qingzhou"
-        }
-      ],
-      "status": "repo-fallback",
-      "verified_date": "2026-12-13",
-      "verified_via": "manifest@package.json#dsh @main",
-      "verified_by": "ci-auto"
-    },
     "666su/dsh-multi-balance": {
       "packages": [
         {
@@ -325387,20 +325359,6 @@
       "status": "repo-fallback",
       "verified_date": "2026-12-14",
       "verified_via": "manifest@package.json#dsh @main",
-      "verified_by": "ci-auto"
-    },
-    "caprimoon/dsh-plugin-session-sidebar-delete": {
-      "packages": [
-        {
-          "profile": "desktop",
-          "source": "github:caprimoon/dsh-plugin-session-sidebar-delete",
-          "command": "dsh plugin --profile desktop add github:caprimoon/dsh-plugin-session-sidebar-delete",
-          "install": "https://github.com/caprimoon/dsh-plugin-session-sidebar-delete"
-        }
-      ],
-      "status": "readme-verified",
-      "verified_date": "2026-12-14",
-      "verified_via": "README@main",
       "verified_by": "ci-auto"
     },
     "capxh73/dsh-plugin-herdr-win": {
@@ -351909,26 +351867,6 @@
       "verified_via": "README@main",
       "verified_by": "ci-auto"
     },
-    "howtomakeaname/dsh-skydive": {
-      "packages": [
-        {
-          "profile": "desktop",
-          "source": "npm:dsh-skydive",
-          "command": "dsh plugin --profile desktop add dsh-skydive",
-          "install": "dsh-skydive"
-        },
-        {
-          "profile": "web",
-          "source": "npm:dsh-skydive",
-          "command": "dsh plugin --profile web add dsh-skydive",
-          "install": "dsh-skydive"
-        }
-      ],
-      "status": "readme-verified",
-      "verified_date": "2026-12-17",
-      "verified_via": "README@main",
-      "verified_by": "ci-auto"
-    },
     "misakadengdeng/dsh-parallax": {
       "packages": [
         {
@@ -353265,20 +353203,6 @@
       "verified_via": "manifest@package.json#dsh @main",
       "verified_by": "ci-auto"
     },
-    "derrick-peng/dsh-expert-mode": {
-      "packages": [
-        {
-          "profile": "web",
-          "source": "github:derrick-peng/dsh-expert-mode",
-          "command": "dsh plugin --profile web add github:derrick-peng/dsh-expert-mode",
-          "install": "https://github.com/derrick-peng/dsh-expert-mode"
-        }
-      ],
-      "status": "repo-fallback",
-      "verified_date": "2026-12-17",
-      "verified_via": "manifest@package.json#dsh @main",
-      "verified_by": "ci-auto"
-    },
     "dflyan/dsh-gpu-lab": {
       "packages": [
         {
@@ -353537,20 +353461,6 @@
       "verified_via": "manifest@package.json#dsh @main",
       "verified_by": "ci-auto"
     },
-    "gallonp/dsh-ov-observatory": {
-      "packages": [
-        {
-          "profile": "web",
-          "source": "github:gallonp/dsh-ov-observatory",
-          "command": "dsh plugin --profile web add github:gallonp/dsh-ov-observatory",
-          "install": "https://github.com/gallonp/dsh-ov-observatory"
-        }
-      ],
-      "status": "repo-fallback",
-      "verified_date": "2026-12-17",
-      "verified_via": "manifest@package.json#dsh @main",
-      "verified_by": "ci-auto"
-    },
     "gauss-long/dsh-codexstyle-effort": {
       "packages": [
         {
@@ -353558,20 +353468,6 @@
           "source": "npm:dsh-codexstyle-effort",
           "command": "dsh plugin --profile web add dsh-codexstyle-effort",
           "install": "dsh-codexstyle-effort"
-        }
-      ],
-      "status": "readme-verified",
-      "verified_date": "2026-12-17",
-      "verified_via": "README@main",
-      "verified_by": "ci-auto"
-    },
-    "gifts1912/domcraft": {
-      "packages": [
-        {
-          "profile": "web",
-          "source": "npm:dsh-domcraft",
-          "command": "dsh plugin --profile web add dsh-domcraft",
-          "install": "dsh-domcraft"
         }
       ],
       "status": "readme-verified",
@@ -354123,20 +354019,6 @@
       "status": "readme-verified",
       "verified_date": "2026-12-17",
       "verified_via": "README@main",
-      "verified_by": "ci-auto"
-    },
-    "jiezhou9/dsh-voice-chat": {
-      "packages": [
-        {
-          "profile": "web",
-          "source": "github:jiezhou9/dsh-voice-chat",
-          "command": "dsh plugin --profile web add github:jiezhou9/dsh-voice-chat",
-          "install": "https://github.com/jiezhou9/dsh-voice-chat"
-        }
-      ],
-      "status": "repo-fallback",
-      "verified_date": "2026-12-17",
-      "verified_via": "manifest@package.json#dsh @main",
       "verified_by": "ci-auto"
     },
     "jipika/dsh-psd-preview": {
@@ -356641,20 +356523,6 @@
       "verified_via": "manifest@package.json#dsh @main",
       "verified_by": "ci-auto"
     },
-    "yingzheng213/yingzheng-superagent-hub": {
-      "packages": [
-        {
-          "profile": "web",
-          "source": "github:YingZheng213/YingZheng-SuperAgent-Hub#path:plugins/dsh-vibe-translator",
-          "command": "dsh plugin --profile web add github:YingZheng213/YingZheng-SuperAgent-Hub#path:plugins/dsh-vibe-translator",
-          "install": "https://github.com/YingZheng213/YingZheng-SuperAgent-Hub#path:plugins/dsh-vibe-translator"
-        }
-      ],
-      "status": "readme-verified",
-      "verified_date": "2026-12-17",
-      "verified_via": "README@main",
-      "verified_by": "ci-auto"
-    },
     "yinlb3/dsh-policy-guard": {
       "packages": [
         {
@@ -357183,6 +357051,138 @@
       "status": "readme-verified",
       "verified_date": "2026-12-17",
       "verified_via": "README + npm registry"
+    },
+    "uniterra-solutions/engineering-judgement-toolkit": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:Uniterra-Solutions/engineering-judgement-toolkit",
+          "command": "dsh plugin --profile web add github:Uniterra-Solutions/engineering-judgement-toolkit",
+          "install": "https://github.com/Uniterra-Solutions/engineering-judgement-toolkit"
+        }
+      ],
+      "status": "readme-verified",
+      "verified_date": "2026-12-03",
+      "verified_via": "README@main",
+      "verified_by": "ci-auto"
+    },
+    "caprimoon/dsh-plugin-sidebar-activity": {
+      "packages": [
+        {
+          "profile": "desktop",
+          "source": "github:caprimoon/dsh-plugin-sidebar-activity",
+          "command": "dsh plugin --profile desktop add github:caprimoon/dsh-plugin-sidebar-activity",
+          "install": "https://github.com/caprimoon/dsh-plugin-sidebar-activity"
+        }
+      ],
+      "status": "readme-verified",
+      "verified_date": "2026-12-14",
+      "verified_via": "README@main",
+      "verified_by": "ci-auto"
+    },
+    "1521036689/dsh-longflow": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:1521036689/dsh-longflow",
+          "command": "dsh plugin --profile web add github:1521036689/dsh-longflow",
+          "install": "https://github.com/1521036689/dsh-longflow"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-13",
+      "verified_via": "manifest@package.json#dsh @main",
+      "verified_by": "ci-auto"
+    },
+    "derrick-peng/dsh-plugin-expert-mode": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:Derrick-PENG/dsh-plugin-expert-mode",
+          "command": "dsh plugin --profile web add github:Derrick-PENG/dsh-plugin-expert-mode",
+          "install": "https://github.com/Derrick-PENG/dsh-plugin-expert-mode"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-17",
+      "verified_via": "manifest@package.json#dsh @main",
+      "verified_by": "ci-auto"
+    },
+    "gallonp/dsh-ov-lens": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:gallonp/dsh-ov-lens",
+          "command": "dsh plugin --profile web add github:gallonp/dsh-ov-lens",
+          "install": "https://github.com/gallonp/dsh-ov-lens"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-17",
+      "verified_via": "manifest@package.json#dsh @main",
+      "verified_by": "ci-auto"
+    },
+    "jiezhou9/dsh-plugin-voice-chat": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:jiezhou9/dsh-plugin-voice-chat",
+          "command": "dsh plugin --profile web add github:jiezhou9/dsh-plugin-voice-chat",
+          "install": "https://github.com/jiezhou9/dsh-plugin-voice-chat"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-17",
+      "verified_via": "manifest@package.json#dsh @main",
+      "verified_by": "ci-auto"
+    },
+    "yingzheng213/dsh-vibe-translator": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:YingZheng213/dsh-vibe-translator#path:plugins/dsh-vibe-translator",
+          "command": "dsh plugin --profile web add github:YingZheng213/dsh-vibe-translator#path:plugins/dsh-vibe-translator",
+          "install": "https://github.com/YingZheng213/dsh-vibe-translator#path:plugins/dsh-vibe-translator"
+        }
+      ],
+      "status": "readme-verified",
+      "verified_date": "2026-12-17",
+      "verified_via": "README@main",
+      "verified_by": "ci-auto"
+    },
+    "gifts1912/frontend-ui-design-linter-domcraft": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "npm:dsh-domcraft",
+          "command": "dsh plugin --profile web add dsh-domcraft",
+          "install": "dsh-domcraft"
+        }
+      ],
+      "status": "readme-verified",
+      "verified_date": "2026-12-17",
+      "verified_via": "README@main",
+      "verified_by": "ci-auto"
+    },
+    "howtomakeaname/dsh-cua-turbo": {
+      "packages": [
+        {
+          "profile": "desktop",
+          "source": "npm:dsh-skydive",
+          "command": "dsh plugin --profile desktop add dsh-skydive",
+          "install": "dsh-skydive"
+        },
+        {
+          "profile": "web",
+          "source": "npm:dsh-skydive",
+          "command": "dsh plugin --profile web add dsh-skydive",
+          "install": "dsh-skydive"
+        }
+      ],
+      "status": "readme-verified",
+      "verified_date": "2026-12-17",
+      "verified_via": "README@main",
+      "verified_by": "ci-auto"
     }
   }
 }
