@@ -1268,12 +1268,17 @@
           "source": "npm:dsh-embedded-workbench",
           "command": "dsh plugin --profile web add dsh-embedded-workbench",
           "install": "dsh-embedded-workbench"
+        },
+        {
+          "profile": "default",
+          "install": "https://github.com/AmethystLuna/embedded-workbench",
+          "source": "github:AmethystLuna/embedded-workbench",
+          "command": "dsh plugin add \"github:AmethystLuna/embedded-workbench\""
         }
       ],
-      "status": "repo-fallback",
-      "verified_date": "2026-12-10",
-      "verified_via": "manifest@package.json (npm upgrade)",
-      "verified_by": "ci-auto"
+      "status": "readme-verified",
+      "verified_date": "2026-12-18",
+      "verified_via": "README@master + npm registry"
     },
     "amlyczz/dsh-agy-link": {
       "packages": [
@@ -5188,15 +5193,20 @@
       "packages": [
         {
           "profile": "default",
-          "source": "npm:dsh-zotero-local",
-          "command": "dsh plugin --profile default add dsh-zotero-local",
-          "install": "dsh-zotero-local"
+          "install": "https://github.com/Hongcheng-LI/dsh-zotero",
+          "source": "github:Hongcheng-LI/dsh-zotero",
+          "command": "dsh plugin add github:Hongcheng-LI/dsh-zotero"
+        },
+        {
+          "profile": "web",
+          "install": "https://github.com/Hongcheng-LI/dsh-zotero",
+          "source": "github:Hongcheng-LI/dsh-zotero",
+          "command": "dsh plugin --profile web add github:Hongcheng-LI/dsh-zotero"
         }
       ],
-      "status": "repo-fallback",
-      "verified_date": "2026-12-10",
-      "verified_via": "manifest@package.json (npm upgrade)",
-      "verified_by": "ci-auto"
+      "status": "readme-verified",
+      "verified_date": "2026-12-18",
+      "verified_via": "README@main"
     },
     "hongming-huang/dsh-file-upload": {
       "packages": [
@@ -357179,6 +357189,20 @@
       "status": "readme-verified",
       "verified_date": "2026-12-18",
       "verified_via": "review",
+      "verified_by": "review"
+    },
+    "wxsimon2022/dsh-metaontic-content": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "npm:dsh-metaontic-content",
+          "command": "dsh plugin --profile web add dsh-metaontic-content",
+          "install": "dsh-metaontic-content"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-18",
+      "verified_via": "manifest@package.json + npm registry",
       "verified_by": "review"
     }
   }

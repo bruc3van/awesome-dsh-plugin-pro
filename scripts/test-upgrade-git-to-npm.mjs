@@ -42,6 +42,20 @@ test('selectGitUpgradeCandidates prioritizes repos pushed after verified_date', 
   assert.deepEqual(selected.map((c) => c.slug), ['acme/old-verified', 'acme/already-fresh'])
 })
 
+test('GitHub-to-npm upgrades skip records with multiple package mappings', () => {
+  const repo = { full_name: 'acme/demo', pushed_at: '2026-12-01T00:00:00Z' }
+  const record = { packages: [
+    { profile: 'web', source: 'github:acme/demo' },
+    { profile: 'headless', source: 'github:acme/demo' },
+  ] }
+  const candidates = selectGitUpgradeCandidates(
+    { entries: { 'acme/demo': record } },
+    { fetched_at: SNAPSHOT_AT, repositories: [repo] },
+  )
+  assert.deepEqual(candidates, [])
+  assert.throws(() => buildUpgradedRecord(record, 'acme-demo', '2026-12-08'), /exactly one package mapping/)
+})
+
 test('probeNpmUpgrade upgrades only when package.json is public and npm repository matches slug', async () => {
   const fetcher = async (url) => {
     if (url.endsWith('/acme/good/main/package.json')) {

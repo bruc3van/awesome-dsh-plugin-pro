@@ -4,7 +4,7 @@ DSH 插件全量目录的「集成与分享」分册 / The "Integrations & Shari
 
 [← 目录总览 / Catalog index](../CATALOG.md) · [中文首页](../README.md) · [English home](../README_EN.md) · [Star Top 200](../TOP200.md) · [JSON data](../data/repositories.json)
 
-- 本册收录 / Entries in this volume: **2147**
+- 本册收录 / Entries in this volume: **2148**
 - 快照日期 / Snapshot date: **2026-12-17 UTC**
 - 最近人工复核 / Last review merge: **2026-12-18**
 
@@ -1059,6 +1059,7 @@ DSH 插件全量目录的「集成与分享」分册 / The "Integrations & Shari
 | [wufa-cat/dsh-qq-bot](https://github.com/wufa-cat/dsh-qq-bot) | QQ 群聊/私聊机器人插件（DeepSeek Harness，macOS/Windows 开箱即用）：OneBot v11/NapCat、人设、表情包、工具白名单与联网搜索、对话巡检、关键词规则、定时消息、记忆管理。基于 ezoiLZH/QQ-bot，经原作者许可发布。 | JavaScript | 1 | MIT | 2026-10-25 |
 | [wuwo1979/dsh-qqbot-muu](https://github.com/wuwo1979/dsh-qqbot-muu) | 把一只「记得住人」的 QQ 助手养在自己电脑上：双层记忆、人格养成、表情包、桌宠、B 站运营，全程本地跑，数据不出机器。 \| Local-first QQ companion plugin for DeepSeek Harness | JavaScript | 1 | MIT | 2026-12-13 |
 | [wwj-wwj1/dsh-device-link](https://github.com/wwj-wwj1/dsh-device-link) | DeepSeek Harness 侧边栏「设备互联」插件：一键把本机 DSH 开放给局域网手机或经 EasyTier 组网的异地设备，关掉即收回。 | JavaScript | 1 | MIT | 2026-11-06 |
+| [wxsimon2022/dsh-metaontic-content](https://github.com/wxsimon2022/dsh-metaontic-content) | 辅助自媒体选题、写稿和改编短视频口播稿，经用户确认后将定稿同步至指定微信公众号的草稿箱。 | TypeScript | 1 | NOASSERTION | 2026-12-18 |
 | [wyinthe/dsh-qq](https://github.com/wyinthe/dsh-qq) | 把 QQ（NapCat / OneBot11）接到 DeepSeek Harness：私聊收发文字、语音、图片、表情，可绑定到指定会话 | JavaScript | 1 | MIT | 2026-11-06 |
 | [Xiang-ling-Wang/dsh-qmt-bridge](https://github.com/Xiang-ling-Wang/dsh-qmt-bridge) | 无 miniQMT 权限时，用 QMT 内置 Python + 签名订单文件桥连接 DSH 与 QMT。 | JavaScript | 1 | MIT | 2026-11-08 |
 | [XiangXiaoYuan5254/dsh-jingjing](https://github.com/XiangXiaoYuan5254/dsh-jingjing) | 鲸鲸：住在 DeepSeek Harness 里的一整个她。QQ 聊天、人设与记忆、心情、作息、主动找你、自己刷 B 站和上网、写日记，和「大肥鱼的家」连在一起。 | JavaScript | 1 | MIT | 2026-11-22 |

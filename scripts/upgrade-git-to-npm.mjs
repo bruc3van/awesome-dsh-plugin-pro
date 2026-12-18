@@ -5,8 +5,8 @@
 //
 // Dry-run by default; pass `--apply` to update data/packages.json in place.
 // Safe by construction:
-//   - Only inspects active (90-day push gate) command-mode entries whose
-//     recorded targets are all bare `github:owner/repo` (no `#path:` monorepos).
+//   - Only inspects active (90-day push gate) command-mode entries with one
+//     bare `github:owner/repo` target (no `#path:` monorepos).
 //   - Requires root `package.json` to be non-private and the published npm
 //     packument's `repository` field to match this exact slug.
 //   - Records `status: 'repo-fallback'` + `verified_via: 'manifest@package.json (npm upgrade)'`
@@ -26,14 +26,9 @@ const CONCURRENCY = 8
 export function isGitUpgradeCandidate(slug, record, repo, snapshotFetchedAt) {
   if (!record || typeof record !== 'object') return false
   if ((record.install_mode ?? 'command') !== 'command') return false
-  const pkgs = Array.isArray(record.packages) ? record.packages : []
-  if (pkgs.length === 0) return false
-  // Skip any entry that already has an npm target, non-github target, or monorepo #path: selector.
-  for (const pkg of pkgs) {
-    const src = String(pkg?.source ?? '')
-    if (!src.startsWith('github:') || src.includes('#')) return false
-    if (src.slice(7).toLowerCase() !== slug.toLowerCase()) return false
-  }
+  if (!Array.isArray(record.packages) || record.packages.length !== 1) return false
+  const source = String(record.packages[0]?.source ?? '')
+  if (!source.startsWith('github:') || source.slice(7).toLowerCase() !== slug.toLowerCase()) return false
   if (!repo || repo.archived || repo.disabled) return false
   const gate = mappingGate(repo, snapshotFetchedAt)
   return gate.ok === true
@@ -76,6 +71,9 @@ export function selectGitUpgradeCandidates(packagesData, snapshot, { limit = 150
 
 /** Build the upgraded `packages.json` entry preserving profile and metadata. */
 export function buildUpgradedRecord(record, packageName, today) {
+  if (!Array.isArray(record.packages) || record.packages.length !== 1) {
+    throw new Error('A GitHub-to-npm upgrade requires exactly one package mapping')
+  }
   const canonical = canonicalNpmSpec(packageName)
   const existingProfile = String(record.packages?.[0]?.profile || 'web')
   const upgradedPkg = {

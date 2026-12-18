@@ -9,7 +9,7 @@
 // Everything after it — npm names, @version pins, #tag / #commit / &path:
 // selectors — is manually pinned intent and is preserved byte for byte.
 
-const GITHUB_SLUG_CONTEXT = /(github\.com\/|github:)([A-Za-z0-9._-]+)\/([A-Za-z0-9._-]+)/g
+const GITHUB_SLUG_CONTEXT = /(^|[\s"'`(<\[])((?:url:)?(?:(?:(?:git\+)?https?:\/\/|git:\/\/|(?:git\+)?ssh:\/\/git@)?github\.com\/|https:\/\/codeload\.github\.com\/|git@github\.com:|github:))([a-z0-9._-]+)\/([a-z0-9._-]+)/gi
 
 export function isSameOwnerRename({ from, to }) {
   return from.split('/')[0].toLowerCase() === to.split('/')[0].toLowerCase()
@@ -21,10 +21,13 @@ export function syncSlug(value, from, to) {
   const [toOwner, toRepo] = to.split('/')
   return String(value).replace(
     GITHUB_SLUG_CONTEXT,
-    (match, prefix, owner, repo) =>
-      owner.toLowerCase() === fromOwner && repo.toLowerCase() === fromRepo
-        ? `${prefix}${toOwner}/${toRepo}`
-        : match,
+    (match, boundary, prefix, owner, repo) => {
+      if (owner.toLowerCase() !== fromOwner) return match
+      const lowerRepo = repo.toLowerCase()
+      if (lowerRepo === fromRepo) return `${boundary}${prefix}${toOwner}/${toRepo}`
+      if (lowerRepo === `${fromRepo}.git`) return `${boundary}${prefix}${toOwner}/${toRepo}${repo.slice(-4)}`
+      return match
+    },
   )
 }
 

@@ -24274,7 +24274,8 @@
     "zzl0244/dsh-session-handoff-lite": "utilities",
     "zzl0244/dsh-session-mytrash": "utilities",
     "zzw-lab/llm-workbench": "integrations-sharing",
-    "Su-1003/dsh-notify-sound": "ui-experience"
+    "Su-1003/dsh-notify-sound": "ui-experience",
+    "wxsimon2022/dsh-metaontic-content": "integrations-sharing"
   },
   "description_overrides": {
     "43456-awa/dsh-notepad": "钉在 DeepSeek Harness Web GUI 的常驻记事本插件，可拖动、可固定。",
@@ -24432,7 +24433,8 @@
     "vIKUNv/dsh-plugin-sync": "DSH 双端同步插件：把鱼社存档打包校验后放进中转盘，另一台机器收下，实现一条鱼、一份记忆、两台机器手动交接",
     "quanxin-star/Quanxin-s-repo": "DSH 情绪与情感插件：会话级情绪与跨会话情感账本，每轮注入系统提示底色",
     "Yiwan-star/dsh-register-patrol": "语域巡检：按规则挑出对话里不像人说的话，逐条给出理由与修改建议，只建议一处，不改写原文。",
-    "ViboAnko/dsh-tz-switch": "Windows 时区切换插件：面板逐行列出时区实时时间与 UTC 偏移，点击整行切换系统时区，可搜索全部 144 个 Windows 时区、拖拽排序，侧栏带实时小钟。"
+    "ViboAnko/dsh-tz-switch": "Windows 时区切换插件：面板逐行列出时区实时时间与 UTC 偏移，点击整行切换系统时区，可搜索全部 144 个 Windows 时区、拖拽排序，侧栏带实时小钟。",
+    "wxsimon2022/dsh-metaontic-content": "辅助自媒体选题、写稿和改编短视频口播稿，经用户确认后将定稿同步至指定微信公众号的草稿箱。"
   },
   "leaderboard_exclusions": {
     "091022yyj/deepseek-harness-desktop": "Kept out of the star board: a desktop shell/launcher/client, not an installable DSH plugin. Stays in the catalog.",
@@ -84874,6 +84876,15 @@
         "sound",
         "notification",
         "alert"
+      ]
+    },
+    "wxsimon2022/dsh-metaontic-content": {
+      "s": "辅助自媒体选题、写稿和改编短视频口播稿，经用户确认后将定稿同步至指定微信公众号的草稿箱。",
+      "k": [
+        "自媒体创作",
+        "微信公众号",
+        "草稿同步",
+        "短视频口播稿"
       ]
     }
   }

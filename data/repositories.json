@@ -2,7 +2,7 @@
   "source": "https://github.com/topics/dsh-plugin",
   "query": "topic:dsh-plugin",
   "fetched_at": "2026-12-17T18:59:38.153Z",
-  "total_count": 40243,
+  "total_count": 40244,
   "repositories": [
     {
       "id": 113965016,
@@ -1037058,6 +1037058,28 @@
         "dsh-plugin",
         "dsh-theme",
         "theme"
+      ]
+    },
+    {
+      "id": 1497720564,
+      "full_name": "wxsimon2022/dsh-metaontic-content",
+      "html_url": "https://github.com/wxsimon2022/dsh-metaontic-content",
+      "description": "dsh-metaontic-content",
+      "homepage": null,
+      "language": "TypeScript",
+      "stargazers_count": 1,
+      "forks_count": 0,
+      "open_issues_count": 0,
+      "license": "NOASSERTION",
+      "archived": false,
+      "disabled": false,
+      "created_at": "2026-12-15T11:59:19Z",
+      "updated_at": "2026-12-18T00:14:55Z",
+      "pushed_at": "2026-12-18T01:03:15Z",
+      "default_branch": "master",
+      "size_kb": 138,
+      "topics": [
+        "dsh-plugin"
       ]
     },
     {

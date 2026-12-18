@@ -56,8 +56,31 @@ test('only github slug contexts move; npm names and #ref pins stay byte-identica
   assert.equal(syncSlug('github:Other/Old-Repo', RENAME.from, RENAME.to), 'github:Other/Old-Repo', 'a different owner with the same repo name is untouched');
 });
 
+test('renames preserve Git suffixes and skip other hosts and repositories', () => {
+  for (const prefix of ['https://github.com/', 'url:git+https://github.com/', 'git@github.com:', 'github:']) {
+    assert.equal(syncSlug(`${prefix}owner/old-repo.GIT#path:pkg`, RENAME.from, RENAME.to), `${prefix}Owner/New-Repo.GIT#path:pkg`);
+  }
+  assert.equal(
+    syncSlug('url:https://codeload.github.com/owner/old-repo/tar.gz/v1', RENAME.from, RENAME.to),
+    'url:https://codeload.github.com/Owner/New-Repo/tar.gz/v1',
+  );
+  for (const value of [
+    'https://notgithub.com/owner/old-repo',
+    'https://mirror.github.com/owner/old-repo',
+    'https://example.com/github.com/owner/old-repo',
+    'https://github.com/owner/old-repo.extra.git',
+    'notgithub:owner/old-repo',
+  ]) {
+    assert.equal(syncSlug(value, RENAME.from, RENAME.to), value);
+  }
+});
+
 test('same-owner pure renames sync references and keep the original approval', () => {
   const data = baseData();
+  const mapping = data.packages.entries['owner/old-repo'].packages[0];
+  for (const field of ['source', 'install', 'command']) {
+    mapping[field] = mapping[field].replace('Old-Repo', 'Old-Repo.git');
+  }
   const result = applyRenames(data, [RENAME, { from: 'Other/Keep', to: 'Other/Kept' }]);
   assert.deepEqual(result.applied, [RENAME, { from: 'Other/Keep', to: 'Other/Kept' }]);
   assert.deepEqual(result.review, []);
@@ -66,9 +89,9 @@ test('same-owner pure renames sync references and keep the original approval', (
   const moved = result.packages.entries['owner/new-repo'];
   assert.equal(moved.status, 'readme-verified');
   assert.equal(moved.verified_date, '2026-09-26');
-  assert.equal(moved.packages[0].source, 'github:Owner/New-Repo#v1.2.3&path:/pkg');
-  assert.equal(moved.packages[0].install, 'https://github.com/Owner/New-Repo#v1.2.3&path:/pkg');
-  assert.equal(moved.packages[0].command, 'dsh plugin --profile web add "github:Owner/New-Repo#v1.2.3&path:/pkg"');
+  assert.equal(moved.packages[0].source, 'github:Owner/New-Repo.git#v1.2.3&path:/pkg');
+  assert.equal(moved.packages[0].install, 'https://github.com/Owner/New-Repo.git#v1.2.3&path:/pkg');
+  assert.equal(moved.packages[0].command, 'dsh plugin --profile web add "github:Owner/New-Repo.git#v1.2.3&path:/pkg"');
   assert.equal(moved.packages[1].source, 'npm:@Owner/old-repo', 'npm target is untouched by the slug move');
   assert.equal(result.packages.entries['owner/old-repo'], undefined);
   assert.deepEqual(result.descriptions[0], { 'owner/new-repo': '旧名描述' });

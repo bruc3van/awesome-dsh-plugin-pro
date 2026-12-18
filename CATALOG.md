@@ -10,9 +10,9 @@ This page automatically lists public repositories under GitHub's [`dsh-plugin` t
 
 The catalog is split into one volume per category — the full list outgrew GitHub's single-page Markdown rendering limit. Each row below is a complete volume.
 
-- Repositories: **36287**
+- Repositories: **36288**
 - Primary languages: **46**
-- Declared licenses: **33432**
+- Declared licenses: **33433**
 - Refreshed: **2026-12-17 UTC**
 - 最近人工复核 / Last review merge: **2026-12-18**
 
@@ -28,7 +28,7 @@ The catalog is split into one volume per category — the full list outgrew GitH
 | [设计、媒体与视觉 / Design, Media & Vision](./catalog/media-vision.md) | 2484 |
 | [网页与浏览器（A–M） / Web & Browser (A–M)](./catalog/web-browser.md) | 666 |
 | [网页与浏览器（N–Z） / Web & Browser (N–Z)](./catalog/web-browser-n-z.md) | 520 |
-| [集成与分享 / Integrations & Sharing](./catalog/integrations-sharing.md) | 2147 |
+| [集成与分享 / Integrations & Sharing](./catalog/integrations-sharing.md) | 2148 |
 | [知识与研究 / Knowledge & Research](./catalog/knowledge-research.md) | 2491 |
 | [开发者工具（A–F） / Developer Tools (A–F)](./catalog/developer-tools.md) | 1615 |
 | [开发者工具（G–M） / Developer Tools (G–M)](./catalog/developer-tools-g-m.md) | 1719 |
