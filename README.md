@@ -46,48 +46,48 @@
 ## 🗺️ 生态全景
 
 <!-- dsh:panorama:start -->
-截至 2026-12-17 共收录 **35869** 个经核实的仓库。它们长这样：
+截至 2026-12-17 共收录 **36287** 个经核实的仓库。它们长这样：
 
 ```mermaid
 mindmap
-  root((DSH 插件生态 35869))
-    界面与体验 · 8928
+  root((DSH 插件生态 36287))
+    界面与体验 · 9016
       用量与计费面板
       侧边栏工作台
       皮肤与桌面宠物
       通知与输入增强
-    Agent 自动化与工作流 · 5979
+    Agent 自动化与工作流 · 6040
       会话与上下文管理
       定时循环与事件唤醒
       审批、预算与检查点
-    开发者工具 · 5664
+    开发者工具 · 5730
       Git 与 diff
       模型网关与密钥
       调试与诊断
-    实用工具与其他 · 3987
+    实用工具与其他 · 4081
       文件与编码
       格式转换
-    知识与研究 · 2465
+    知识与研究 · 2491
       知识库与跨会话记忆
       深度研究
       学术与数学
-    设计媒体与视觉 · 2456
+    设计媒体与视觉 · 2484
       图片理解与 OCR
       设计画布与 UI 还原
       语音合成与识别
-    集成与分享 · 2112
+    集成与分享 · 2147
       会话导入与分享
       远程访问
       IM 与外部集成
-    生态与资源 · 1939
+    生态与资源 · 1945
       插件市场与注册表
       技能库与插件管家
       开发模板与脚手架
-    网页与浏览器 · 1185
+    网页与浏览器 · 1186
       浏览器桥接与页面操作
       网页搜索与引用
       归档与网页取证
-    多 Agent 编排协作 · 1154
+    多 Agent 编排协作 · 1167
       子代理与编排看板
       舰队与团队协作
       角色分工与任务验收
@@ -355,14 +355,14 @@ mindmap
 近期筛选收录的新项目，不定期更新：
 
 | 项目 | 简介 | 创建日期 |
-| [caseclose/dsh-whip-supervisor](https://github.com/caseclose/dsh-whip-supervisor) | 在主模型持续调用工具而未输出文字时，由监督模型向主会话发送提示。 | 2026-12-16 |
-| [Dawncoral/wallaby-memory](https://github.com/Dawncoral/wallaby-memory) | 以 Markdown 保存项目长期记忆，通过 MCP 检索，新记录由人工审批。 | 2026-09-13 |
-| [finogeeks/finsafe](https://github.com/finogeeks/finsafe) | 为 Windows 和 macOS 上的 DSH 提供操作系统级沙箱及文件访问策略。采用自定义产品许可证。 | 2026-05-08 |
-| [Kraionix/dsh-workspace-view-tools](https://github.com/Kraionix/dsh-workspace-view-tools) | 通过只读工具改进工作区侧栏的文件浏览与内容查看，让用户不用离开宿主就能核对工作区。 | 2026-12-15 |
-| [alen-hh/dsh-markdown-notes](https://github.com/alen-hh/dsh-markdown-notes) | 在右侧栏编辑与预览 Markdown 便笺，把笔记引用入对话或导出为文本文件。 | 2026-12-15 |
-| [Bswy-shuchi/dsh-attention-notify](https://github.com/Bswy-shuchi/dsh-attention-notify) | 在 Windows 上为每张待确认卡单独发送系统通知，点击通知会回到发起确认的会话。 | 2026-12-16 |
-| [gallonp/dsh-ov-observatory](https://github.com/gallonp/dsh-ov-observatory) | 在宿主中只读浏览 OpenViking 的多层虚拟文件系统，查看资源分组及被动工程指标。 | 2026-12-16 |
-| [Haoming0311/dsh-timebox](https://github.com/Haoming0311/dsh-timebox) | 在输入框为任务设置可交付的时间预算，促使智能体按剩余时间调整计划并在时限内产出。 | 2026-12-16 |
+| [Kirakila7/dsh-oceandive](https://github.com/Kirakila7/dsh-oceandive) | 把语音与屏幕桌面代理接到 DSH：本地安全门、引导标注，并可复用现有桌面订阅。 | 2026-12-16 |
+| [Sai-suki/dsh-helm](https://github.com/Sai-suki/dsh-helm) | 把本机 DSH 会话接到自托管中继，用手机查看任务、追加指令、停止运行并回答确认。 | 2026-12-17 |
+| [ihero3/dsh-image-video](https://github.com/ihero3/dsh-image-video) | 在对话中调用文生图、文生视频、语音合成与语音克隆，结果下载到本地。 | 2026-08-20 |
+| [kinganyi/dsh-superfish](https://github.com/kinganyi/dsh-superfish) | 把对话产出沉淀为语料记忆与知识库，并用带岗位纪律的 AI 军团推进项目。 | 2026-12-16 |
+| [wuyuanjiang1/dsh-widget](https://github.com/wuyuanjiang1/dsh-widget) | 在对话里嵌入可交互图：函数曲线、思维导图、电路示意与三维模型。 | 2026-12-11 |
+| [CheeseAgent/dsh-whale-office](https://github.com/CheeseAgent/dsh-whale-office) | 无边框像素鲸鱼办公室桌宠：六工位实时显示会话状态、子代理小鲸与节日主题。 | 2026-12-17 |
+| [luckyzhou666/dsh-voiceover](https://github.com/luckyzhou666/dsh-voiceover) | 强制每步先写可见旁白再调工具，完成后折叠过程行，只留干净最终汇报。 | 2026-12-15 |
+| [Sunset-Bound/dsh-workbuddy-trae-hub](https://github.com/Sunset-Bound/dsh-workbuddy-trae-hub) | 在渠道中心统一管理 WorkBuddy 与 Trae 多账号，查看额度并做流式性能监控。 | 2026-12-13 |
 
 
 ## 📣 作者自荐
@@ -394,7 +394,7 @@ mindmap
 - **市场数据（npm feed）：** [awesome-dsh-plugin-feed](https://www.npmjs.com/package/awesome-dsh-plugin-feed) 发布 `market-catalog-v4.json`（schema 4 紧凑目录：含安装状态与映射、官方订阅及编辑精选）和 `packages.json`（安装映射源）；由 `scripts/safe-market-catalog.mjs` 投影、`publish-npm-feed.mjs` 打包，国内经 npmmirror 镜像分发。schema 3 已下线。字段见下游的[消费协议](https://github.com/bruc3van/dsh-market-pro/blob/master/docs/market-json-spec.md)。
 - **中文默认，中英双语：** 普通用户可以直接理解，英文读者也有独立入口。
 
-截至 2026-12-17，全量目录收录 **35869** 个仓库、**46** 种主要语言；其中 **33056** 个声明了许可证，**35398** 个未归档且未禁用（目录随审核合并更新，最新统计以 [CATALOG.md](./CATALOG.md) 为准）。
+截至 2026-12-17，全量目录收录 **36287** 个仓库、**46** 种主要语言；其中 **33432** 个声明了许可证，**35812** 个未归档且未禁用（目录随审核合并更新，最新统计以 [CATALOG.md](./CATALOG.md) 为准）。
 
 ## ⚠️ 使用与安全
 

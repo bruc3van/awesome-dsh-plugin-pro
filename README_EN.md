@@ -46,48 +46,48 @@ No extra plugin required — add the curated index directly to DSH's built-in Di
 ## 🗺️ Ecosystem at a glance
 
 <!-- dsh:panorama:start -->
-As of 2026-12-17 the catalog lists **35,869** verified repositories. Here is the shape of it:
+As of 2026-12-17 the catalog lists **36,287** verified repositories. Here is the shape of it:
 
 ```mermaid
 mindmap
-  root((DSH ecosystem 35869))
-    UI and experience · 8928
+  root((DSH ecosystem 36287))
+    UI and experience · 9016
       Usage and billing panels
       Sidebar workbenches
       Skins and desktop pets
       Notifications and input
-    Agents automation workflows · 5979
+    Agents automation workflows · 6040
       Session and context management
       Scheduled loops and event wakeups
       Approval budget and checkpoints
-    Developer tools · 5664
+    Developer tools · 5730
       Git and diff
       Model gateways and keys
       Debugging and diagnostics
-    Utilities and more · 3987
+    Utilities and more · 4081
       Files and encodings
       Format conversion
-    Knowledge and research · 2465
+    Knowledge and research · 2491
       Knowledge bases and cross-session memory
       Deep research
       Academia and math
-    Design media and vision · 2456
+    Design media and vision · 2484
       Image understanding and OCR
       Design canvas and UI restoration
       Speech synthesis and recognition
-    Integrations and sharing · 2112
+    Integrations and sharing · 2147
       Chat import and sharing
       Remote access
       IM and external integrations
-    Ecosystem and resources · 1939
+    Ecosystem and resources · 1945
       Plugin markets and registries
       Skill libraries and plugin managers
       Templates and scaffolds
-    Web and browser · 1185
+    Web and browser · 1186
       Browser bridge and page control
       Web search with citations
       Archiving and web forensics
-    Multi-agent orchestration · 1154
+    Multi-agent orchestration · 1167
       Subagents and orchestration boards
       Fleets and agent teams
       Role division and acceptance checks
@@ -355,14 +355,14 @@ Community popularity by stars, from the 2026-12-17 snapshot. Repositories riding
 Screened recent projects, updated from time to time:
 
 | Project | Description | Created |
-| [caseclose/dsh-whip-supervisor](https://github.com/caseclose/dsh-whip-supervisor) | Uses a supervisor model to send a notice when the main model keeps calling tools without writing to the user. | 2026-12-16 |
-| [Dawncoral/wallaby-memory](https://github.com/Dawncoral/wallaby-memory) | Stores project memory in Markdown, retrieves it through MCP, and queues new records for human approval. | 2026-09-13 |
-| [finogeeks/finsafe](https://github.com/finogeeks/finsafe) | Adds OS-level sandboxing and file access policies to DSH on Windows and macOS under a custom product license. | 2026-05-08 |
-| [Kraionix/dsh-workspace-view-tools](https://github.com/Kraionix/dsh-workspace-view-tools) | Adds read-only file browsing and inspection to the workspace sidebar. | 2026-12-15 |
-| [alen-hh/dsh-markdown-notes](https://github.com/alen-hh/dsh-markdown-notes) | Edit and preview Markdown notes, then reference or export them. | 2026-12-15 |
-| [Bswy-shuchi/dsh-attention-notify](https://github.com/Bswy-shuchi/dsh-attention-notify) | Sends Windows notifications for review prompts and links back to the corresponding chat. | 2026-12-16 |
-| [gallonp/dsh-ov-observatory](https://github.com/gallonp/dsh-ov-observatory) | Provides a read-only view of OpenViking resources and operational metrics. | 2026-12-16 |
-| [Haoming0311/dsh-timebox](https://github.com/Haoming0311/dsh-timebox) | Sets a task time budget so the assistant can plan around the deadline. | 2026-12-16 |
+| [Kirakila7/dsh-oceandive](https://github.com/Kirakila7/dsh-oceandive) | Connects a voice-and-screen desktop agent to DSH with a local safety gate, guided labeling, and reuse of an existing desktop subscription. | 2026-12-16 |
+| [Sai-suki/dsh-helm](https://github.com/Sai-suki/dsh-helm) | Relays the local DSH session to a self-hosted hub so a phone can view tasks, add instructions, stop a run, and answer confirmations. | 2026-12-17 |
+| [ihero3/dsh-image-video](https://github.com/ihero3/dsh-image-video) | Calls text-to-image, text-to-video, speech synthesis, and voice cloning from chat, then downloads the results locally. | 2026-08-20 |
+| [kinganyi/dsh-superfish](https://github.com/kinganyi/dsh-superfish) | Turns chat output into corpus memory and a knowledge vault, then runs a role-disciplined AI team with humans in the loop. | 2026-12-16 |
+| [wuyuanjiang1/dsh-widget](https://github.com/wuyuanjiang1/dsh-widget) | Embeds interactive figures in chat: function curves, mind maps, circuit sketches, and 3D models that update as you drag sliders. | 2026-12-11 |
+| [CheeseAgent/dsh-whale-office](https://github.com/CheeseAgent/dsh-whale-office) | A borderless pixel whale-office desktop pet with six desks showing session status, baby-whale subagents, and holiday themes. | 2026-12-17 |
+| [luckyzhou666/dsh-voiceover](https://github.com/luckyzhou666/dsh-voiceover) | Forces a visible narrator line before each tool call, then folds the process rows so only the final report stays. | 2026-12-15 |
+| [Sunset-Bound/dsh-workbuddy-trae-hub](https://github.com/Sunset-Bound/dsh-workbuddy-trae-hub) | A channel hub for WorkBuddy and Trae accounts: login quotas, models, streaming performance, and session scheduling. | 2026-12-13 |
 
 
 ## 📣 Author showcase
@@ -394,7 +394,7 @@ Self-submitted recommendations from plugin authors, following the [contributing 
 - **Market data (npm feed):** [awesome-dsh-plugin-feed](https://www.npmjs.com/package/awesome-dsh-plugin-feed) publishes `market-catalog-v4.json` (schema 4 compact catalog with install status and mappings, the subscription, and editorial picks) and `packages.json` (the install-mapping source). It is projected by `scripts/safe-market-catalog.mjs`, packaged by `publish-npm-feed.mjs`, and mirrored through npmmirror. Schema 3 has been retired. See the [consumer specification](https://github.com/bruc3van/dsh-market-pro/blob/master/docs/market-json-spec.md).
 - **Chinese by default, bilingual:** native readability for the main audience, with a dedicated English entry point.
 
-As of 2026-12-17, the catalog lists **35,869** repositories across **46** primary languages; **33,056** declare a license and **35,398** are neither archived nor disabled (the catalog updates after each review merge — see [CATALOG.md](./CATALOG.md) for current numbers).
+As of 2026-12-17, the catalog lists **36,287** repositories across **46** primary languages; **33,432** declare a license and **35,812** are neither archived nor disabled (the catalog updates after each review merge — see [CATALOG.md](./CATALOG.md) for current numbers).
 
 ## ⚠️ Usage & safety
 
