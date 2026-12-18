@@ -117,7 +117,7 @@ mindmap
 
 ### 🖥️ 桌面与终端
 
-- **想要独立的桌面客户端**，而不是浏览器标签页：[DSH Desktop Pro](https://github.com/bruc3van/dsh-desktop-pro) —— DeepSeek Harness 的专业版桌面客户端，主打企业级配置：个人装好就能用，窗口加载原汁原味的官方 Web UI，关闭窗口任务照跑、常驻托盘随点随开；安装包自带官方运行时，双击即用，不用装 Node.js、也不用敲命令，首次启动自动订阅本清单的精选插件列表，在「发现」页浏览和按需安装。放进公司用也合适：IT 部署开源管理服务端（或只放一份配置文件），统一配置模型网关、插件订阅、Skill 和工具权限，员工用公司账号登录即得，带用量额度与防篡改审计。支持 macOS、Windows、Linux 三大平台；安全上逐层加固——窗口沙箱、导航锁定、更新链路校验、权限最小化。
+- **想要独立的桌面客户端**，而不是浏览器标签页：[DSMatrix](https://dsmatrix.app/) —— DeepSeek Harness 的专业版桌面客户端，主打企业级配置：个人装好就能用，窗口加载原汁原味的官方 Web UI，关闭窗口任务照跑、常驻托盘随点随开；安装包自带官方运行时，双击即用，不用装 Node.js、也不用敲命令，首次启动自动订阅本清单的精选插件列表，在「发现」页浏览和按需安装。放进公司用也合适：IT 部署开源管理服务端（或只放一份配置文件），统一配置模型网关、插件订阅、Skill 和工具权限，员工用公司账号登录即得，带用量额度与防篡改审计。支持 macOS、Windows、Linux 三大平台；安全上逐层加固——窗口沙箱、导航锁定、更新链路校验、权限最小化。
 - **想在终端里用 Claude Code 风格界面**：[dsh-TUI](https://github.com/ccch1mneyyy/dsh-TUI) —— 全屏交互终端：状态行、思考流展开、上下文/TPS 仪表。
 - **想在 Windows 上少折腾终端**：[dsh-ops](https://github.com/T-Auto/dsh-ops) —— Windows 提效套装：可选自带 Bash 接管反复报错的内置终端，配原生 Rust 低 token 读取工具，提升 token 效率。
 - **想在安卓手机上本地跑 DSH**：[dsh-mobile-apk](https://github.com/kelai141/dsh-mobile-apk) —— 安卓壳 APK：WebView UI + 内嵌 Termux 运行时、SAF 目录桥、保活服务与看门狗。只想用手机遥控电脑上已在跑的 DSH，见下方 [dsh-pocket](https://github.com/shaobeichen/dsh-pocket)。
@@ -125,7 +125,7 @@ mindmap
 
 | | | |
 | :---: | :---: | :---: |
-| <a href="https://github.com/bruc3van/dsh-desktop-pro"><img src="https://github.com/bruc3van/dsh-desktop-pro/raw/main/docs/images/dsh-desktop-home.png" alt="DSH Desktop Pro · 客户端" width="280"></a><br>[DSH Desktop Pro](https://github.com/bruc3van/dsh-desktop-pro) | <a href="https://github.com/bruc3van/dsh-desktop-pro"><img src="https://raw.githubusercontent.com/bruc3van/dsh-desktop-pro/main/docs/images/console-overview.png" alt="DSH Desktop Pro · 管理控制台" width="280"></a><br>[DSH Desktop Pro](https://github.com/bruc3van/dsh-desktop-pro) | <a href="https://github.com/ccch1mneyyy/dsh-TUI"><img src="https://raw.githubusercontent.com/ccch1mneyyy/dsh-TUI/main/screenshots/social-preview.png" alt="dsh-TUI" width="280"></a><br>[dsh-TUI](https://github.com/ccch1mneyyy/dsh-TUI) |
+| <a href="https://dsmatrix.app/"><img src="https://raw.githubusercontent.com/bruc3van/dsmatrix/main/docs/images/dsmatrix-home.png" alt="DSMatrix · 客户端" width="280"></a><br>[DSMatrix](https://dsmatrix.app/) | <a href="https://dsmatrix.app/"><img src="https://raw.githubusercontent.com/bruc3van/dsmatrix/main/docs/images/console-overview.png" alt="DSMatrix · 管理控制台" width="280"></a><br>[DSMatrix](https://dsmatrix.app/) | <a href="https://github.com/ccch1mneyyy/dsh-TUI"><img src="https://raw.githubusercontent.com/ccch1mneyyy/dsh-TUI/main/screenshots/social-preview.png" alt="dsh-TUI" width="280"></a><br>[dsh-TUI](https://github.com/ccch1mneyyy/dsh-TUI) |
 | <a href="https://github.com/T-Auto/dsh-ops"><img src="https://raw.githubusercontent.com/T-Auto/dsh-ops/main/docs/assets/462/row-page.jpg" alt="dsh-ops" width="280"></a><br>[dsh-ops](https://github.com/T-Auto/dsh-ops) | <a href="https://github.com/tw93/Mole"><img src="https://raw.githubusercontent.com/tw93/Mole/main/docs/img/big-mole.png" alt="Mole · 电脑清理工具" width="280"></a><br>[Mole](https://github.com/tw93/Mole) | |
 
 ### 🧰 界面与工作台
@@ -277,7 +277,7 @@ mindmap
 
 | 套装 | 适合 | 组合 |
 | --- | --- | --- |
-| 日常体验 | 第一次装插件：先装桌面客户端，再把侧边栏变成工作台 | [DSH Desktop Pro](https://github.com/bruc3van/dsh-desktop-pro) · [DSH-better-sidebar](https://github.com/omdsh-dev/DSH-better-sidebar) |
+| 日常体验 | 第一次装插件：先装桌面客户端，再把侧边栏变成工作台 | [DSMatrix](https://dsmatrix.app/) · [DSH-better-sidebar](https://github.com/omdsh-dev/DSH-better-sidebar) |
 | 专业插件市场 | 精选、浏览、安装、更新及安装后 AI 审查；按需安装 `dsh-market-pro@1.0.0` | [DSH Market Pro](https://github.com/bruc3van/dsh-market-pro) |
 | 终端控 | 喜欢命令行，想要全屏交互终端 | [dsh-TUI](https://github.com/ccch1mneyyy/dsh-TUI) |
 | 搜索与生图 | 对话里搜网页、直接出图（官方已能看图，不必再装视觉插件） | [modsearch](https://github.com/liustack/modsearch) · [dsh-image-gen](https://github.com/shanliuling/dsh-image-gen) |
@@ -418,7 +418,7 @@ mindmap
 
 **作者维护**
 
-- **[dsh-desktop-pro](https://github.com/bruc3van/dsh-desktop-pro)** — DSH Desktop Pro：DeepSeek Harness 的专业版桌面客户端，主打企业级配置。个人装好就能用：窗口加载原汁原味的官方 Web UI，关窗任务照跑、常驻托盘随点随开，安装包自带官方运行时双击即用，首次启动自动订阅精选插件列表；企业场景由配套的开源管理服务端完成：IT 统一配置模型网关、插件订阅、Skill 和工具权限，员工公司账号登录即得，带用量额度与防篡改审计。支持 macOS、Windows、Linux。
+- **[DSMatrix](https://dsmatrix.app/)** — DeepSeek Harness 的开源桌面客户端与企业管理平台。个人装好就能用：窗口加载原汁原味的官方 Web UI，关窗任务照跑、常驻托盘随点随开，安装包自带官方运行时双击即用，首次启动自动订阅精选插件列表；企业场景由配套的开源管理服务端完成：IT 统一配置模型网关、插件订阅、Skill 和工具权限，员工公司账号登录即得，带用量额度与防篡改审计。支持 macOS、Windows、Linux。
 - **[DSH Market Pro](https://github.com/bruc3van/dsh-market-pro)** — DSH 插件市场专业版：精选真插件，集浏览、安装、更新及安装后 AI 安全审查于一体；通过 npm 数据包的 `market-catalog-v4.json` 读取完整已审核目录与订阅精选。
 - **[bruce-md2word](https://github.com/bruc3van/bruce-md2word)** — 面向 AI Agent 的 Markdown 转 Word 工具：中文排版、Mermaid 图表转图片、可编辑数学公式，同一份内容提供 Skill、独立 CLI 与 DSH 插件三种形态。（同见目录 [utilities 分册](./catalog/utilities.md)。）
 

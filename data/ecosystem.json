@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-09",
+  "updated_at": "2026-12-18",
   "title_zh": "DSH 生态项目",
   "title_en": "DSH Ecosystem",
   "categories": [
@@ -43,15 +43,16 @@
       "license": "AGPL-3.0"
     },
     {
-      "full_name": "bruc3van/dsh-desktop-pro",
+      "full_name": "bruc3van/dsmatrix",
+      "name": "DSMatrix",
       "category": "desktop",
       "role_zh": "企业桌面端",
       "role_en": "Enterprise Desktop",
       "summary_zh": "面向团队与企业场景的 DSH 桌面端：模型、插件、Skill 与工具权限统一下发，内置管理控制台、模型网关与防篡改审计，个人也可直接使用。",
       "summary_en": "Enterprise-ready DSH desktop client with unified model, plugin, skill, and permission governance, admin console, model gateway, and tamper-evident audit logs.",
       "platforms": ["Windows", "macOS", "Linux"],
-      "homepage": "https://bruc3van.com/dsh-desktop/",
-      "stars": 111,
+      "homepage": "https://dsmatrix.app/",
+      "stars": 114,
       "license": "Apache-2.0"
     },
     {
