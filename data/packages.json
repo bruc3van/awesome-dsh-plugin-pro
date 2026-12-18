@@ -244147,20 +244147,6 @@
       "install_mode": "manual",
       "manual_instructions": "DeepSeek Harness 用户请按 README 安装仓库中的 dsh-plugin 子目录，再按文档配置使用的 IM 客户端。"
     },
-    "emmettlu/tracefs": {
-      "packages": [
-        {
-          "profile": "web",
-          "source": "github:emmettlu/tracefs#path:/sdk/dsh",
-          "install": "https://github.com/emmettlu/tracefs#path:/sdk/dsh",
-          "command": "dsh plugin --profile web add \"github:emmettlu/tracefs#path:/sdk/dsh\""
-        }
-      ],
-      "status": "repo-fallback",
-      "verified_date": "2026-11-26",
-      "verified_via": "manifest@7c357be502b6",
-      "note": "README 未提供可用的安装命令；按已核验来源写入跟踪式目标，每日重新核验并把线上输出固定到精确版本或 commit。"
-    },
     "hesheng01/dsh-pele": {
       "packages": [
         {
@@ -274823,20 +274809,6 @@
           "source": "npm:@brody715/dsh-skincare",
           "command": "dsh plugin --profile web add @brody715/dsh-skincare",
           "install": "@brody715/dsh-skincare"
-        }
-      ],
-      "status": "readme-verified",
-      "verified_date": "2026-12-03",
-      "verified_via": "README@main",
-      "verified_by": "ci-auto"
-    },
-    "cccjdbvn/dsh-qq-bridge": {
-      "packages": [
-        {
-          "profile": "web",
-          "source": "github:cccjdbvn/dsh-qq-bridge",
-          "command": "dsh plugin --profile web add github:cccjdbvn/dsh-qq-bridge",
-          "install": "https://github.com/cccjdbvn/dsh-qq-bridge"
         }
       ],
       "status": "readme-verified",
@@ -342334,20 +342306,6 @@
       "verified_via": "manifest@package.json#dsh @main",
       "verified_by": "ci-auto"
     },
-    "dong-victor/dsh-better-sidebar-starter": {
-      "packages": [
-        {
-          "profile": "web",
-          "source": "github:dong-victor/dsh-better-sidebar-starter",
-          "command": "dsh plugin --profile web add github:dong-victor/dsh-better-sidebar-starter",
-          "install": "https://github.com/dong-victor/dsh-better-sidebar-starter"
-        }
-      ],
-      "status": "repo-fallback",
-      "verified_date": "2026-12-16",
-      "verified_via": "manifest@package.json#dsh @main",
-      "verified_by": "ci-auto"
-    },
     "dong-victor/dsh-subagent-readonly": {
       "packages": [
         {
@@ -351300,20 +351258,6 @@
       "verified_via": "README@main",
       "verified_by": "ci-auto"
     },
-    "fengmingdian-2/dsh-pdf-translator": {
-      "packages": [
-        {
-          "profile": "web",
-          "source": "npm:@accellwind/dsh-pdf-translator",
-          "command": "dsh plugin --profile web add @accellwind/dsh-pdf-translator",
-          "install": "@accellwind/dsh-pdf-translator"
-        }
-      ],
-      "status": "readme-verified",
-      "verified_date": "2026-12-17",
-      "verified_via": "README@main",
-      "verified_by": "ci-auto"
-    },
     "glass-jar-cc/dsh-progress-notifications": {
       "packages": [
         {
@@ -357204,6 +357148,62 @@
       "verified_date": "2026-12-18",
       "verified_via": "manifest@package.json + npm registry",
       "verified_by": "review"
+    },
+    "emmettlu/emtfs": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:emmettlu/emtfs#path:/sdk/dsh",
+          "install": "https://github.com/emmettlu/emtfs#path:/sdk/dsh",
+          "command": "dsh plugin --profile web add \"github:emmettlu/emtfs#path:/sdk/dsh\""
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-11-26",
+      "verified_via": "manifest@7c357be502b6",
+      "note": "README 未提供可用的安装命令；按已核验来源写入跟踪式目标，每日重新核验并把线上输出固定到精确版本或 commit。"
+    },
+    "cccjdbvn/dsh-bridge-to-world": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:cccjdbvn/dsh-bridge-to-world",
+          "command": "dsh plugin --profile web add github:cccjdbvn/dsh-bridge-to-world",
+          "install": "https://github.com/cccjdbvn/dsh-bridge-to-world"
+        }
+      ],
+      "status": "readme-verified",
+      "verified_date": "2026-12-03",
+      "verified_via": "README@main",
+      "verified_by": "ci-auto"
+    },
+    "dong-victor/dsh-starter": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:dong-victor/dsh-starter",
+          "command": "dsh plugin --profile web add github:dong-victor/dsh-starter",
+          "install": "https://github.com/dong-victor/dsh-starter"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-16",
+      "verified_via": "manifest@package.json#dsh @main",
+      "verified_by": "ci-auto"
+    },
+    "fengmingdian-2/reinventing-the-translation-wheel": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "npm:@accellwind/dsh-pdf-translator",
+          "command": "dsh plugin --profile web add @accellwind/dsh-pdf-translator",
+          "install": "@accellwind/dsh-pdf-translator"
+        }
+      ],
+      "status": "readme-verified",
+      "verified_date": "2026-12-17",
+      "verified_via": "README@main",
+      "verified_by": "ci-auto"
     }
   }
 }
