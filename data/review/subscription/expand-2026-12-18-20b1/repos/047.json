@@ -1,0 +1,66 @@
+{
+  "full_name": "Kiki-trouvaille/dsh-fresh-green-skin",
+  "originalPosition": 47,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 47,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-18T20:00:34.430Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "89d56e87bdca3349ac57d2ba228716cb166924de378adef3c838de44d6a1682e",
+      "url": "https://github.com/Kiki-trouvaille/dsh-fresh-green-skin/blob/16e93f5ea8e73ca7ff70cab4041090d8f3fab2db/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-fresh-green-skin",
+      "version": "1.9.1",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Kiki-trouvaille/dsh-fresh-green-skin",
+        "commit": "16e93f5ea8e73ca7ff70cab4041090d8f3fab2db"
+      },
+      "manifestSha256": "6a9459a654f6bf926de5b1c2d340344c30a799054c6916030bfa9d7d43a78843",
+      "manifestUrl": "https://github.com/Kiki-trouvaille/dsh-fresh-green-skin/blob/16e93f5ea8e73ca7ff70cab4041090d8f3fab2db/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-fresh-green-skin",
+        "versions": [
+          {
+            "version": "1.9.1",
+            "publishTimestamp": 1795149452,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Kiki-trouvaille/dsh-fresh-green-skin",
+              "commit": "16e93f5ea8e73ca7ff70cab4041090d8f3fab2db"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Kiki-trouvaille/dsh-fresh-green-skin",
+    "commit": "16e93f5ea8e73ca7ff70cab4041090d8f3fab2db",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-18T20:00:35.796Z"
+}

@@ -1,0 +1,66 @@
+{
+  "full_name": "LISHUANGXI1412/dsh-screen-capture",
+  "originalPosition": 104,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 104,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-18T20:00:51.684Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "2809c668b83127c169c71af947915987915f838ebe4e5256cec0ad3993a48778",
+      "url": "https://github.com/LISHUANGXI1412/dsh-screen-capture/blob/7f0a88e2a2b5858ffb4f712353eb11edf801ebbb/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-screen-capture",
+      "version": "0.6.2",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/LISHUANGXI1412/dsh-screen-capture",
+        "commit": "7f0a88e2a2b5858ffb4f712353eb11edf801ebbb"
+      },
+      "manifestSha256": "5453b7efba42e51122ff590156e01e2b1cb83c4fcc54a203a59bd9ae1cf3f542",
+      "manifestUrl": "https://github.com/LISHUANGXI1412/dsh-screen-capture/blob/7f0a88e2a2b5858ffb4f712353eb11edf801ebbb/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-screen-capture",
+        "versions": [
+          {
+            "version": "0.6.2",
+            "publishTimestamp": 1795869307,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/LISHUANGXI1412/dsh-screen-capture",
+              "commit": "7f0a88e2a2b5858ffb4f712353eb11edf801ebbb"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/LISHUANGXI1412/dsh-screen-capture",
+    "commit": "7f0a88e2a2b5858ffb4f712353eb11edf801ebbb",
+    "releaseTags": 2,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-18T20:00:52.928Z"
+}

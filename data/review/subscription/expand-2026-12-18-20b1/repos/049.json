@@ -1,0 +1,66 @@
+{
+  "full_name": "Kiol-V/dsh-agent-tool-filter",
+  "originalPosition": 49,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 49,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-18T20:00:35.770Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "f651486242a9a020cce90c7d8a2cb3dc0cf4d6b0d4bca4ca396acfb052bf6343",
+      "url": "https://github.com/Kiol-V/dsh-agent-tool-filter/blob/0179bd7736d06df50a31ace160cf451a6a5bbdf6/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-agent-tool-filter",
+      "version": "1.1.1",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Kiol-V/dsh-agent-tool-filter",
+        "commit": "0179bd7736d06df50a31ace160cf451a6a5bbdf6"
+      },
+      "manifestSha256": "a0709dfde85106ea535c23741aabaf239bc391284e6eb7372896980339264c78",
+      "manifestUrl": "https://github.com/Kiol-V/dsh-agent-tool-filter/blob/0179bd7736d06df50a31ace160cf451a6a5bbdf6/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-agent-tool-filter",
+        "versions": [
+          {
+            "version": "1.1.1",
+            "publishTimestamp": 1793022513,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Kiol-V/dsh-agent-tool-filter",
+              "commit": "0179bd7736d06df50a31ace160cf451a6a5bbdf6"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Kiol-V/dsh-agent-tool-filter",
+    "commit": "0179bd7736d06df50a31ace160cf451a6a5bbdf6",
+    "releaseTags": 4,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-18T20:00:37.170Z"
+}

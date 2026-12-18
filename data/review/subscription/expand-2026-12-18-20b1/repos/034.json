@@ -1,0 +1,69 @@
+{
+  "full_name": "Kendery/memory-plugin",
+  "originalPosition": 34,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 34,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-18T20:00:29.778Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "933f313560941429260be1c0151bdff224288d10a5b73f1d09378cfcdeb4af29",
+      "url": "https://github.com/Kendery/memory-plugin/blob/bc11e776f53101ffd0e08fe09ef1d7be7627511d/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@sunr/dsh-memory",
+      "version": "0.48.3",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Kendery/memory-plugin",
+        "commit": "bc11e776f53101ffd0e08fe09ef1d7be7627511d"
+      },
+      "manifestSha256": "cb2ee8890fb3e1868a3a61cd7a01110a60bc1a5f2d0e1c999ebc3ef263c5fa70",
+      "manifestUrl": "https://github.com/Kendery/memory-plugin/blob/bc11e776f53101ffd0e08fe09ef1d7be7627511d/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.0-rc.2",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "@sunr/dsh-memory",
+        "versions": [
+          {
+            "version": "0.48.3",
+            "publishTimestamp": 1796694475,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Kendery/memory-plugin",
+              "commit": "bc11e776f53101ffd0e08fe09ef1d7be7627511d"
+            },
+            "engines": {
+              "dsh": ">=0.2.0-rc.2"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Kendery/memory-plugin",
+    "commit": "bc11e776f53101ffd0e08fe09ef1d7be7627511d",
+    "releaseTags": 2,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-18T20:00:38.617Z"
+}

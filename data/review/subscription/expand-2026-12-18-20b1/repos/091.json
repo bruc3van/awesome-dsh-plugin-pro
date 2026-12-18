@@ -1,0 +1,81 @@
+{
+  "full_name": "LCubed101/dsh-ratio-screenshot",
+  "originalPosition": 91,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 91,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-18T20:00:47.756Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "7afdebca5c6ed64f81130409f852908b2448b0f206334062289f0aea296e9320",
+      "url": "https://github.com/LCubed101/dsh-ratio-screenshot/blob/27136c644c660bfe72915a30fa9f249aba66a9df/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "https://github.com/LCubed101/dsh-ratio-screenshot",
+          "command": "dsh plugin --profile desktop add github:LCubed101/dsh-ratio-screenshot",
+          "profile": "desktop"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-ratio-screenshot",
+      "version": "0.9.5",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/LCubed101/dsh-ratio-screenshot",
+        "commit": "27136c644c660bfe72915a30fa9f249aba66a9df"
+      },
+      "manifestSha256": "c305ba58eef90c99b827d467ce2ed8e31185f14a306f94549eae08e32cf49748",
+      "manifestUrl": "https://github.com/LCubed101/dsh-ratio-screenshot/blob/27136c644c660bfe72915a30fa9f249aba66a9df/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.2-rc.3",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-ratio-screenshot",
+        "versions": [
+          {
+            "version": "0.9.5",
+            "publishTimestamp": 1797144546,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/LCubed101/dsh-ratio-screenshot",
+              "commit": "27136c644c660bfe72915a30fa9f249aba66a9df"
+            },
+            "engines": {
+              "dsh": ">=0.2.2-rc.3"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "https://github.com/LCubed101/dsh-ratio-screenshot",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/LCubed101/dsh-ratio-screenshot",
+    "commit": "27136c644c660bfe72915a30fa9f249aba66a9df",
+    "releaseTags": 20,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-18T20:00:49.386Z"
+}

@@ -1,0 +1,69 @@
+{
+  "full_name": "GuyeQiuchen/dsh-whale-eye",
+  "originalPosition": 11,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 11,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-18T20:00:21.967Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "bba608dabb5c05d7b262ced5fafe88c59c6c335a08d90a6a4f6ef9f5f513e938",
+      "url": "https://github.com/GuyeQiuchen/dsh-whale-eye/blob/5fc608f72dd399ae39ee42be46d48e8741e0b8d8/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-whale-eye",
+      "version": "0.2.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/GuyeQiuchen/dsh-whale-eye",
+        "commit": "5fc608f72dd399ae39ee42be46d48e8741e0b8d8"
+      },
+      "manifestSha256": "76794135d191357cea7e874affe9d2dc71ba9578ad1938dadd26aa9b805dd29f",
+      "manifestUrl": "https://github.com/GuyeQiuchen/dsh-whale-eye/blob/5fc608f72dd399ae39ee42be46d48e8741e0b8d8/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.1-rc.2",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-whale-eye",
+        "versions": [
+          {
+            "version": "0.2.0",
+            "publishTimestamp": 1797518486,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/GuyeQiuchen/dsh-whale-eye",
+              "commit": "5fc608f72dd399ae39ee42be46d48e8741e0b8d8"
+            },
+            "engines": {
+              "dsh": ">=0.2.1-rc.2"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/GuyeQiuchen/dsh-whale-eye",
+    "commit": "5fc608f72dd399ae39ee42be46d48e8741e0b8d8",
+    "releaseTags": 2,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-18T20:00:23.268Z"
+}

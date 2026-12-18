@@ -1,0 +1,85 @@
+{
+  "full_name": "Laniakea5C/dsh-comfyui-canvas-control",
+  "originalPosition": 154,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 154,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-18T20:01:06.695Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "431b09f09bc2604126fb0f1747d73c00abb484c76b690fc0dc7f433dabfdebfe",
+      "url": "https://github.com/Laniakea5C/dsh-comfyui-canvas-control/blob/00327ab9a55a668655f54c6507b75740c9f0493c/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.zh.md",
+      "sha256": "09da706a449adc4d69eb101852663f24e289982a1420a12e629547a3ae9c63df",
+      "url": "https://github.com/Laniakea5C/dsh-comfyui-canvas-control/blob/00327ab9a55a668655f54c6507b75740c9f0493c/README.zh.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "mcp/README.md",
+      "sha256": "c31e0ad015cbf4b53dafbc5e9c2210e24d8d7c5724838aecfbe8f02bd5694d53",
+      "url": "https://github.com/Laniakea5C/dsh-comfyui-canvas-control/blob/00327ab9a55a668655f54c6507b75740c9f0493c/mcp/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-comfyui-canvas-control",
+      "version": "2.0.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Laniakea5C/dsh-comfyui-canvas-control",
+        "commit": "00327ab9a55a668655f54c6507b75740c9f0493c"
+      },
+      "manifestSha256": "5e42fb6039d1f356c341b960eb1486348ae4385f9a1f05b05b4b4aa422d538e3",
+      "manifestUrl": "https://github.com/Laniakea5C/dsh-comfyui-canvas-control/blob/00327ab9a55a668655f54c6507b75740c9f0493c/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": "^0.3.0-rc.2",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": false,
+      "plugin": {
+        "name": "dsh-comfyui-canvas-control",
+        "versions": [
+          {
+            "version": "2.0.0",
+            "publishTimestamp": 1797350049,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Laniakea5C/dsh-comfyui-canvas-control",
+              "commit": "00327ab9a55a668655f54c6507b75740c9f0493c"
+            },
+            "engines": {
+              "dsh": "^0.3.0-rc.2"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Laniakea5C/dsh-comfyui-canvas-control",
+    "commit": "00327ab9a55a668655f54c6507b75740c9f0493c",
+    "releaseTags": 4,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-18T20:01:08.549Z"
+}

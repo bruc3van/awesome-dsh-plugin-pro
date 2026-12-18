@@ -1,0 +1,77 @@
+{
+  "full_name": "Kongbaige010/dsh-conn-check",
+  "originalPosition": 60,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 60,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-18T20:00:38.853Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "c8e2666025a6e4e2d0bbaa7cb480c774685a6f1801d2d0bb88863145d9edb81a",
+      "url": "https://github.com/Kongbaige010/dsh-conn-check/blob/a24eda4e2b0d164cbc87a3937472833211aacc46/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README_en.md",
+      "sha256": "e1e24d7433552161a3b671622a6bdbe4e01d56fe9f8ab9bd01a1d8775f77b28f",
+      "url": "https://github.com/Kongbaige010/dsh-conn-check/blob/a24eda4e2b0d164cbc87a3937472833211aacc46/README_en.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-conn-check",
+      "version": "0.2.1",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Kongbaige010/dsh-conn-check",
+        "commit": "a24eda4e2b0d164cbc87a3937472833211aacc46"
+      },
+      "manifestSha256": "a1db7c6b166661fe890562332a27953a104ad3f725fb31583c853ef4b39b03ce",
+      "manifestUrl": "https://github.com/Kongbaige010/dsh-conn-check/blob/a24eda4e2b0d164cbc87a3937472833211aacc46/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.2-rc.1",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-conn-check",
+        "versions": [
+          {
+            "version": "0.2.1",
+            "publishTimestamp": 1795766769,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Kongbaige010/dsh-conn-check",
+              "commit": "a24eda4e2b0d164cbc87a3937472833211aacc46"
+            },
+            "engines": {
+              "dsh": ">=0.2.2-rc.1"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Kongbaige010/dsh-conn-check",
+    "commit": "a24eda4e2b0d164cbc87a3937472833211aacc46",
+    "releaseTags": 2,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-18T20:00:40.566Z"
+}

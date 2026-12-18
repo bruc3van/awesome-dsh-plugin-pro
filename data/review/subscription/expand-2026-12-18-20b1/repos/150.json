@@ -1,0 +1,125 @@
+{
+  "full_name": "LanFeng97/dsh-skill-groups",
+  "originalPosition": 150,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 150,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-18T20:01:05.284Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "635072e45b13553361264ed08f060056837c16431580db7933acaceb874e6bc0",
+      "url": "https://github.com/LanFeng97/dsh-skill-groups/blob/41375ce7c5ab8e7608b3557065e9fdd9b94a8374/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "@lanfeng97/dsh-skill-groups",
+          "command": "dsh plugin --profile desktop add @lanfeng97/dsh-skill-groups",
+          "profile": "desktop"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@lanfeng97/dsh-skill-groups",
+      "version": "0.1.11",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/LanFeng97/dsh-skill-groups",
+        "commit": "41375ce7c5ab8e7608b3557065e9fdd9b94a8374"
+      },
+      "manifestSha256": "5b14b8dda3dcd8af978f6d5a2e34e6c15326e8788a3441a2bc27539ff17ae2b5",
+      "manifestUrl": "https://github.com/LanFeng97/dsh-skill-groups/blob/41375ce7c5ab8e7608b3557065e9fdd9b94a8374/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "@lanfeng97/dsh-skill-groups",
+        "versions": [
+          {
+            "version": "0.1.11",
+            "publishTimestamp": 1796057178,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/LanFeng97/dsh-skill-groups",
+              "commit": "41375ce7c5ab8e7608b3557065e9fdd9b94a8374"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "target": "@lanfeng97/dsh-skill-groups",
+      "origin": "npm",
+      "name": "@lanfeng97/dsh-skill-groups",
+      "status": "eligible_metadata",
+      "plugin": {
+        "name": "@lanfeng97/dsh-skill-groups",
+        "title": "@lanfeng97/dsh-skill-groups",
+        "description": "DSH 的 skill 分组开关：按工作区启用/停用若干 skill 组，未启用的组不进模型目录，默认省下每次请求的目录 token。Per-workspace skill groups for DeepSeek Harness.",
+        "homepage": "https://github.com/LanFeng97/dsh-skill-groups#readme",
+        "repository": {
+          "url": "https://github.com/LanFeng97/dsh-skill-groups"
+        },
+        "metadata": {
+          "keywords": [
+            "dsh",
+            "deepseek-harness",
+            "deepseek",
+            "skill",
+            "skills",
+            "plugin",
+            "workspace"
+          ]
+        },
+        "versions": [
+          {
+            "version": "0.1.11",
+            "publishTimestamp": 1796057342,
+            "source": {
+              "type": "npm"
+            }
+          }
+        ]
+      },
+      "registrySha256": "0af22fe995a31ec573d1e17286e09fd00c65140df2c0323da425acc1db647d62",
+      "evidence": [
+        {
+          "name": "@lanfeng97/dsh-skill-groups",
+          "version": "0.1.11",
+          "tarball": "https://registry.npmjs.org/@lanfeng97/dsh-skill-groups/-/dsh-skill-groups-0.1.11.tgz",
+          "integrity": "sha512-uMe1UNs06pCkh7D3O3dNmUQC0e6x+ZUBHCaDvs4veNmefiubcWGYNeTwDkauyTk+CEnI3X+VmnGDHLiverqQIQ=="
+        }
+      ],
+      "diagnostics": [],
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "@lanfeng97/dsh-skill-groups",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/LanFeng97/dsh-skill-groups",
+    "commit": "41375ce7c5ab8e7608b3557065e9fdd9b94a8374",
+    "releaseTags": 2,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-18T20:01:07.110Z"
+}

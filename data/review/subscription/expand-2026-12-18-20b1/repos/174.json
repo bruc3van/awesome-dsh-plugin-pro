@@ -1,0 +1,77 @@
+{
+  "full_name": "Lee2277-t/dsh-subagent-bridge",
+  "originalPosition": 174,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 174,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-18T20:01:10.166Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "8235962461d12ae477c7b2c250299f124e3b92696d333f639cb8d2b727420c64",
+      "url": "https://github.com/Lee2277-t/dsh-subagent-bridge/blob/83b1d2364c59c5a98a93dd84ec7664b168e44fb3/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.zh-CN.md",
+      "sha256": "bedbeb9cb9eb34ab22b151028b59494d618d32e184afe12693e5918c0483f4fd",
+      "url": "https://github.com/Lee2277-t/dsh-subagent-bridge/blob/83b1d2364c59c5a98a93dd84ec7664b168e44fb3/README.zh-CN.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-subagent-bridge",
+      "version": "0.24.1",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Lee2277-t/dsh-subagent-bridge",
+        "commit": "83b1d2364c59c5a98a93dd84ec7664b168e44fb3"
+      },
+      "manifestSha256": "9e67c5c2fe4cdb68bb4a53184796e32a82e6500424c548cf19750abc9d194bc7",
+      "manifestUrl": "https://github.com/Lee2277-t/dsh-subagent-bridge/blob/83b1d2364c59c5a98a93dd84ec7664b168e44fb3/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": "^0.2.1-0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-subagent-bridge",
+        "versions": [
+          {
+            "version": "0.24.1",
+            "publishTimestamp": 1797172896,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Lee2277-t/dsh-subagent-bridge",
+              "commit": "83b1d2364c59c5a98a93dd84ec7664b168e44fb3"
+            },
+            "engines": {
+              "dsh": "^0.2.1-0"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Lee2277-t/dsh-subagent-bridge",
+    "commit": "83b1d2364c59c5a98a93dd84ec7664b168e44fb3",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-18T20:01:11.782Z"
+}

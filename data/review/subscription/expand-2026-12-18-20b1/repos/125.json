@@ -1,0 +1,50 @@
+{
+  "full_name": "LJH-snow/dsh-tool-redis",
+  "originalPosition": 125,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 125,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-18T20:00:58.031Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "6b5136f6c9957d9dfc0d20af1367ae74c90abb66435af563afa8819cdc150d16",
+      "url": "https://github.com/LJH-snow/dsh-tool-redis/blob/bf19aa91cf82600752e18415d9740612f0ce01ab/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.zh.md",
+      "sha256": "0d13961db6c3b2d33704aa37962728c96c00cf47e64833eabe888395bf7bd97e",
+      "url": "https://github.com/LJH-snow/dsh-tool-redis/blob/bf19aa91cf82600752e18415d9740612f0ce01ab/README.zh.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/LJH-snow/dsh-tool-redis",
+    "commit": "bf19aa91cf82600752e18415d9740612f0ce01ab",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "rootManifest": {
+    "name": "@libai168/dsh-tool-redis",
+    "version": "0.1.0",
+    "dsh": null,
+    "engines": {
+      "node": ">=22.19"
+    }
+  },
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-18T20:00:59.730Z"
+}

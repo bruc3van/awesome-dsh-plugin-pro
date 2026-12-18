@@ -1,0 +1,50 @@
+{
+  "full_name": "LJH-snow/dsh-tool-n8n",
+  "originalPosition": 124,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 124,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-18T20:00:57.297Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "6fea0317144eb4ea3e8747cc33e9e9d7d6db98af253d3880af220e89115a51ab",
+      "url": "https://github.com/LJH-snow/dsh-tool-n8n/blob/9a3f7ca0e6b2dbdf57d9dfeb96f78a87d312812a/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.zh.md",
+      "sha256": "cff6c6c86eb6b8ccaa82125b0fb9e635b4c00a11571690935b86e2a558393294",
+      "url": "https://github.com/LJH-snow/dsh-tool-n8n/blob/9a3f7ca0e6b2dbdf57d9dfeb96f78a87d312812a/README.zh.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/LJH-snow/dsh-tool-n8n",
+    "commit": "9a3f7ca0e6b2dbdf57d9dfeb96f78a87d312812a",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "rootManifest": {
+    "name": "@libai168/dsh-tool-n8n",
+    "version": "0.4.0",
+    "dsh": null,
+    "engines": {
+      "node": ">=22.19"
+    }
+  },
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-18T20:00:58.908Z"
+}

@@ -1,0 +1,77 @@
+{
+  "full_name": "Lavalx100/dsh-lerobot-dataset-inspector",
+  "originalPosition": 160,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 160,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-18T20:01:08.346Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "fd2021cde85ade0c48570dae217e378253393a2deffe1ec5a4b1c717fff1aee5",
+      "url": "https://github.com/Lavalx100/dsh-lerobot-dataset-inspector/blob/8c12649013e60cc57e810badcba2aacd3bddd46d/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    },
+    {
+      "path": "README.zh.md",
+      "sha256": "cd925c8822cfb677210ecb0adf0417fd1829b931cb73ff1279a8306aaabb5608",
+      "url": "https://github.com/Lavalx100/dsh-lerobot-dataset-inspector/blob/8c12649013e60cc57e810badcba2aacd3bddd46d/README.zh.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-lerobot-dataset-inspector",
+      "version": "0.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Lavalx100/dsh-lerobot-dataset-inspector",
+        "commit": "8c12649013e60cc57e810badcba2aacd3bddd46d"
+      },
+      "manifestSha256": "56a804639d65eb3402b9616b7eae6a11d161af9085de7b4d6ad0e6532b09d3b9",
+      "manifestUrl": "https://github.com/Lavalx100/dsh-lerobot-dataset-inspector/blob/8c12649013e60cc57e810badcba2aacd3bddd46d/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.2-alpha.2 <0.3.0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-lerobot-dataset-inspector",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1793181353,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Lavalx100/dsh-lerobot-dataset-inspector",
+              "commit": "8c12649013e60cc57e810badcba2aacd3bddd46d"
+            },
+            "engines": {
+              "dsh": ">=0.2.2-alpha.2 <0.3.0"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Lavalx100/dsh-lerobot-dataset-inspector",
+    "commit": "8c12649013e60cc57e810badcba2aacd3bddd46d",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-18T20:01:10.068Z"
+}

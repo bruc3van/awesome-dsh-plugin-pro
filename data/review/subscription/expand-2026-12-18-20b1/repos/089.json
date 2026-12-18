@@ -1,0 +1,50 @@
+{
+  "full_name": "LBM-OASIG/dsh-grok-bot",
+  "originalPosition": 89,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 89,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-18T20:00:47.621Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "838b71eecc50e1a3969751a543b7755aa347f7453972756e40ece7867f491ce4",
+      "url": "https://github.com/LBM-OASIG/dsh-grok-bot/blob/1e9098b9a252b389287e09e115c98651f071f539/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-grok-bot",
+      "version": "0.1.4",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/LBM-OASIG/dsh-grok-bot",
+        "commit": "1e9098b9a252b389287e09e115c98651f071f539"
+      },
+      "manifestSha256": "36b158035ab98a6c322f8d17b2212690f61ec2de934c59d9273227c3cd560253",
+      "manifestUrl": "https://github.com/LBM-OASIG/dsh-grok-bot/blob/1e9098b9a252b389287e09e115c98651f071f539/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/LBM-OASIG/dsh-grok-bot",
+    "commit": "1e9098b9a252b389287e09e115c98651f071f539",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "manual_install_review",
+  "finishedAt": "2026-12-18T20:00:48.960Z"
+}

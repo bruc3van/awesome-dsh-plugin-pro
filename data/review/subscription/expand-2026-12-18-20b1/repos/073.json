@@ -1,0 +1,67 @@
+{
+  "full_name": "KshineKX/the-herta-atelier",
+  "originalPosition": 73,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 73,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-18T20:00:42.548Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "a7732540b93a64cd6dc5cd2bb605258edcadee353efd51686438524c4ad87f00",
+      "url": "https://github.com/KshineKX/the-herta-atelier/blob/197291ae6ea0dee96da9e0b5bf36997faa8ec977/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-boot-animation",
+      "version": "0.4.0-beta.14",
+      "path": "packages/boot",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/KshineKX/the-herta-atelier",
+        "commit": "197291ae6ea0dee96da9e0b5bf36997faa8ec977",
+        "path": "packages/boot"
+      },
+      "manifestSha256": "eeaa3ed0027e4d4f7d68f1e3e2001329e6c6860edaee39933426467723ed3b54",
+      "manifestUrl": "https://github.com/KshineKX/the-herta-atelier/blob/197291ae6ea0dee96da9e0b5bf36997faa8ec977/packages/boot/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-herta-atelier",
+      "version": "0.4.0-beta.14",
+      "path": "packages/skin",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/KshineKX/the-herta-atelier",
+        "commit": "197291ae6ea0dee96da9e0b5bf36997faa8ec977",
+        "path": "packages/skin"
+      },
+      "manifestSha256": "14fab066d0ffdd7e1cbb545ce3b749579cb001cc43d149174e3cd6543ceb0b83",
+      "manifestUrl": "https://github.com/KshineKX/the-herta-atelier/blob/197291ae6ea0dee96da9e0b5bf36997faa8ec977/packages/skin/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/KshineKX/the-herta-atelier",
+    "commit": "197291ae6ea0dee96da9e0b5bf36997faa8ec977",
+    "releaseTags": 6,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-18T20:00:44.424Z"
+}

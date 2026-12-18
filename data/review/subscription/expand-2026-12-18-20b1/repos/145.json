@@ -1,0 +1,66 @@
+{
+  "full_name": "LZ-jun/dsh-session-porter",
+  "originalPosition": 145,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 145,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-18T20:01:03.941Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "f92a17671e886c9d5f2c6297c220ad846fa29f9040dcae63d0e11643abf2b4b0",
+      "url": "https://github.com/LZ-jun/dsh-session-porter/blob/2b8c3897ef3f97942298d0d69d227deb39a2941a/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-session-porter",
+      "version": "1.0.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/LZ-jun/dsh-session-porter",
+        "commit": "2b8c3897ef3f97942298d0d69d227deb39a2941a"
+      },
+      "manifestSha256": "9920b3b51f229bcb6e87160f955e15263fb5b7303ec300eb9303da5fcb16e66d",
+      "manifestUrl": "https://github.com/LZ-jun/dsh-session-porter/blob/2b8c3897ef3f97942298d0d69d227deb39a2941a/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-session-porter",
+        "versions": [
+          {
+            "version": "1.0.0",
+            "publishTimestamp": 1793385094,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/LZ-jun/dsh-session-porter",
+              "commit": "2b8c3897ef3f97942298d0d69d227deb39a2941a"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/LZ-jun/dsh-session-porter",
+    "commit": "2b8c3897ef3f97942298d0d69d227deb39a2941a",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-18T20:01:05.284Z"
+}

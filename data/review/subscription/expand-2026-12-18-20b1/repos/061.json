@@ -1,0 +1,77 @@
+{
+  "full_name": "KonnectSuite/dsh-arya-computer-use",
+  "originalPosition": 61,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 61,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-18T20:00:39.058Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "e64c62bba1737316398c69d258324e6e32a273f1f5081da761a0c0668104b150",
+      "url": "https://github.com/KonnectSuite/dsh-arya-computer-use/blob/4630dc28c00d91ecbb1fca9c73af91b5c0ffbcee/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.zh.md",
+      "sha256": "3506a3b87466e6cc069b4268c7501c1ea475ad736bc0589356b728950654a5fe",
+      "url": "https://github.com/KonnectSuite/dsh-arya-computer-use/blob/4630dc28c00d91ecbb1fca9c73af91b5c0ffbcee/README.zh.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@aryacode/dsh-plugin-arya-computer-use",
+      "version": "2.4.3",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/KonnectSuite/dsh-arya-computer-use",
+        "commit": "4630dc28c00d91ecbb1fca9c73af91b5c0ffbcee"
+      },
+      "manifestSha256": "915816a604025e8ec6c05176bb68503fa70c010f0bdd940c037aba42bea35a5f",
+      "manifestUrl": "https://github.com/KonnectSuite/dsh-arya-computer-use/blob/4630dc28c00d91ecbb1fca9c73af91b5c0ffbcee/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.1-rc.3 <0.4.0 || ^0.3.0-rc.2",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "@aryacode/dsh-plugin-arya-computer-use",
+        "versions": [
+          {
+            "version": "2.4.3",
+            "publishTimestamp": 1797616673,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/KonnectSuite/dsh-arya-computer-use",
+              "commit": "4630dc28c00d91ecbb1fca9c73af91b5c0ffbcee"
+            },
+            "engines": {
+              "dsh": ">=0.2.1-rc.3 <0.4.0 || ^0.3.0-rc.2"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/KonnectSuite/dsh-arya-computer-use",
+    "commit": "4630dc28c00d91ecbb1fca9c73af91b5c0ffbcee",
+    "releaseTags": 28,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-18T20:00:40.595Z"
+}

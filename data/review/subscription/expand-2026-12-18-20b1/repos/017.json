@@ -1,0 +1,97 @@
+{
+  "full_name": "KH2PO4-zzt/dsh-personal-context-injector",
+  "originalPosition": 17,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 17,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-18T20:00:24.006Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "c9c1999f33a498a8b992bdca3b2bec63719fe834e65918c92ddf785a4ca8769a",
+      "url": "https://github.com/KH2PO4-zzt/dsh-personal-context-injector/blob/9d358a22b0947d02b323d049d77a9f4dbd4aac66/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "https://github.com/KH2PO4-zzt/dsh-personal-context-injector",
+          "command": "dsh plugin add github:KH2PO4-zzt/dsh-personal-context-injector",
+          "profile": "default"
+        },
+        {
+          "install": "dsh-personal-context-injector",
+          "command": "dsh plugin add dsh-personal-context-injector",
+          "profile": "default"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-personal-context-injector",
+      "version": "1.0.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/KH2PO4-zzt/dsh-personal-context-injector",
+        "commit": "9d358a22b0947d02b323d049d77a9f4dbd4aac66"
+      },
+      "manifestSha256": "29aa0261adbb0bfe5ad43143e04e8c8673aa9f98c724ffa907e5f8d8075c36db",
+      "manifestUrl": "https://github.com/KH2PO4-zzt/dsh-personal-context-injector/blob/9d358a22b0947d02b323d049d77a9f4dbd4aac66/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": "^0.3.0-rc.2",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": false,
+      "plugin": {
+        "name": "dsh-personal-context-injector",
+        "versions": [
+          {
+            "version": "1.0.0",
+            "publishTimestamp": 1797505669,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/KH2PO4-zzt/dsh-personal-context-injector",
+              "commit": "9d358a22b0947d02b323d049d77a9f4dbd4aac66"
+            },
+            "engines": {
+              "dsh": "^0.3.0-rc.2"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "target": "dsh-personal-context-injector",
+      "origin": "npm",
+      "status": "source_not_found",
+      "reason": "npm registry 404"
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "https://github.com/KH2PO4-zzt/dsh-personal-context-injector",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    },
+    {
+      "code": "documented_target_not_mapped",
+      "target": "dsh-personal-context-injector",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/KH2PO4-zzt/dsh-personal-context-injector",
+    "commit": "9d358a22b0947d02b323d049d77a9f4dbd4aac66",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-18T20:00:25.408Z"
+}

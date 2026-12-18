@@ -1,0 +1,50 @@
+{
+  "full_name": "LBM-OASIG/dsh-skill-pin",
+  "originalPosition": 90,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 90,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-18T20:00:47.678Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "f14aba51af0c5516022239446c564c719ce9ed97d95b3647ca04e9fbb908497b",
+      "url": "https://github.com/LBM-OASIG/dsh-skill-pin/blob/991bcca4b2706fc12fcf84e194fa6fc76cf1be9c/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-skill-pin",
+      "version": "0.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/LBM-OASIG/dsh-skill-pin",
+        "commit": "991bcca4b2706fc12fcf84e194fa6fc76cf1be9c"
+      },
+      "manifestSha256": "a4b164d68403e859c0874f12bdedfbdcb52adaf735e4640c1a497e39a202d9ef",
+      "manifestUrl": "https://github.com/LBM-OASIG/dsh-skill-pin/blob/991bcca4b2706fc12fcf84e194fa6fc76cf1be9c/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/LBM-OASIG/dsh-skill-pin",
+    "commit": "991bcca4b2706fc12fcf84e194fa6fc76cf1be9c",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "manual_install_review",
+  "finishedAt": "2026-12-18T20:00:49.012Z"
+}

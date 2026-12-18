@@ -1,0 +1,69 @@
+{
+  "full_name": "Kifuca/dsh-deepsea-restart",
+  "originalPosition": 45,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 45,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-18T20:00:34.381Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "09051c703cd9d490da871beb612b64ff3eb5cd820ecdfad72e4cf5babd9d8940",
+      "url": "https://github.com/Kifuca/dsh-deepsea-restart/blob/af3e75acae3b4981187215fcd9e27a5bf49443c1/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-deepsea-restart",
+      "version": "0.1.3",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Kifuca/dsh-deepsea-restart",
+        "commit": "af3e75acae3b4981187215fcd9e27a5bf49443c1"
+      },
+      "manifestSha256": "5ca3859f5d2d48134352b174b19e082361ae09a1711dff2b442e467ee69ca4e9",
+      "manifestUrl": "https://github.com/Kifuca/dsh-deepsea-restart/blob/af3e75acae3b4981187215fcd9e27a5bf49443c1/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.1-rc.2 <0.3.0-0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-deepsea-restart",
+        "versions": [
+          {
+            "version": "0.1.3",
+            "publishTimestamp": 1796590560,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Kifuca/dsh-deepsea-restart",
+              "commit": "af3e75acae3b4981187215fcd9e27a5bf49443c1"
+            },
+            "engines": {
+              "dsh": ">=0.2.1-rc.2 <0.3.0-0"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Kifuca/dsh-deepsea-restart",
+    "commit": "af3e75acae3b4981187215fcd9e27a5bf49443c1",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-18T20:00:35.702Z"
+}

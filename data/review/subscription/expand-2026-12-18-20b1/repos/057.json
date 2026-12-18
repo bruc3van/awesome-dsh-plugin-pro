@@ -1,0 +1,58 @@
+{
+  "full_name": "Kochere/dsh-yijing",
+  "originalPosition": 57,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 57,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-18T20:00:38.039Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "ea0f6968eee498b38c55c002466de259163632d05043b9b604bc5798e9d3de56",
+      "url": "https://github.com/Kochere/dsh-yijing/blob/35c9150e0e0baed4905b304a11fe0d0b63170797/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.zh-CN.md",
+      "sha256": "dedce38d6236b08bdbe500d5c18c294afa82358ffdf038601eb622c2bb85216a",
+      "url": "https://github.com/Kochere/dsh-yijing/blob/35c9150e0e0baed4905b304a11fe0d0b63170797/README.zh-CN.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@local/dsh-yijing",
+      "version": "1.0.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Kochere/dsh-yijing",
+        "commit": "35c9150e0e0baed4905b304a11fe0d0b63170797"
+      },
+      "manifestSha256": "fb867648a19797089fad0fbda67cb22b2c7c250f8eb968d74d549176260074b7",
+      "manifestUrl": "https://github.com/Kochere/dsh-yijing/blob/35c9150e0e0baed4905b304a11fe0d0b63170797/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Kochere/dsh-yijing",
+    "commit": "35c9150e0e0baed4905b304a11fe0d0b63170797",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-18T20:00:39.696Z"
+}

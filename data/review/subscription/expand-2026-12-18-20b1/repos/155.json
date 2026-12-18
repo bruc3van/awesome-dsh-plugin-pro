@@ -1,0 +1,69 @@
+{
+  "full_name": "Lanjunyee/dsh-intelligence-check",
+  "originalPosition": 155,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 155,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-18T20:01:07.111Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "bc1d50450d5e8c1916e5e1d48b431a4f5665ff3d89e62f2792d01937dd6fdf70",
+      "url": "https://github.com/Lanjunyee/dsh-intelligence-check/blob/549c608e33f2f628ec006755e217d70b015e5c2b/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-intelligence-check",
+      "version": "0.3.4",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Lanjunyee/dsh-intelligence-check",
+        "commit": "549c608e33f2f628ec006755e217d70b015e5c2b"
+      },
+      "manifestSha256": "5fe232ce1bb218f0166d4a8eb26f49c508a13fa473d1e3b214cc56ffffcbebdc",
+      "manifestUrl": "https://github.com/Lanjunyee/dsh-intelligence-check/blob/549c608e33f2f628ec006755e217d70b015e5c2b/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.0 <0.3.0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-intelligence-check",
+        "versions": [
+          {
+            "version": "0.3.4",
+            "publishTimestamp": 1794293668,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Lanjunyee/dsh-intelligence-check",
+              "commit": "549c608e33f2f628ec006755e217d70b015e5c2b"
+            },
+            "engines": {
+              "dsh": ">=0.2.0 <0.3.0"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Lanjunyee/dsh-intelligence-check",
+    "commit": "549c608e33f2f628ec006755e217d70b015e5c2b",
+    "releaseTags": 4,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-18T20:01:08.460Z"
+}

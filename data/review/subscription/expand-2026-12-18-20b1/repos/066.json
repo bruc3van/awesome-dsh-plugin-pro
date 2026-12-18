@@ -1,0 +1,123 @@
+{
+  "full_name": "KouzakiUmi/dsh-guard",
+  "originalPosition": 66,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 66,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-18T20:00:40.567Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "2a9e2d6db1777d05a43dd6ca30485feadda53aa11acdfa2b64b5ac7635a175e6",
+      "url": "https://github.com/KouzakiUmi/dsh-guard/blob/464a40e0923c160bf45377c90cb3c40c6172ca08/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    },
+    {
+      "path": "packages/dsh-audit-rollback/README.zh.md",
+      "sha256": "acdc37c41d8515efde90e0c839329e7590f875a93846aa51a97f3213d4eb267e",
+      "url": "https://github.com/KouzakiUmi/dsh-guard/blob/464a40e0923c160bf45377c90cb3c40c6172ca08/packages/dsh-audit-rollback/README.zh.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "packages/dsh-auto-review-router/README.zh.md",
+      "sha256": "c547e61af5a05e8f8dac8d51256fc58601bf0483c84647438269c21aa236113a",
+      "url": "https://github.com/KouzakiUmi/dsh-guard/blob/464a40e0923c160bf45377c90cb3c40c6172ca08/packages/dsh-auto-review-router/README.zh.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-audit-rollback",
+      "version": "0.4.1",
+      "path": "packages/dsh-audit-rollback",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/KouzakiUmi/dsh-guard",
+        "commit": "464a40e0923c160bf45377c90cb3c40c6172ca08",
+        "path": "packages/dsh-audit-rollback"
+      },
+      "manifestSha256": "a2ab9622ab298343cb1378f65e4f1ce394780d1d5a89e23d12101903f497b6bf",
+      "manifestUrl": "https://github.com/KouzakiUmi/dsh-guard/blob/464a40e0923c160bf45377c90cb3c40c6172ca08/packages/dsh-audit-rollback/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.0-rc.1 <0.3.0-0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-audit-rollback",
+        "versions": [
+          {
+            "version": "0.4.1",
+            "publishTimestamp": 1792656477,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/KouzakiUmi/dsh-guard",
+              "commit": "464a40e0923c160bf45377c90cb3c40c6172ca08",
+              "path": "packages/dsh-audit-rollback"
+            },
+            "engines": {
+              "dsh": ">=0.2.0-rc.1 <0.3.0-0"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-auto-review-router",
+      "version": "0.4.1",
+      "path": "packages/dsh-auto-review-router",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/KouzakiUmi/dsh-guard",
+        "commit": "464a40e0923c160bf45377c90cb3c40c6172ca08",
+        "path": "packages/dsh-auto-review-router"
+      },
+      "manifestSha256": "9df9eb171d807239596e540c5886391e65d502af59052049c3f1b891d2f02cf0",
+      "manifestUrl": "https://github.com/KouzakiUmi/dsh-guard/blob/464a40e0923c160bf45377c90cb3c40c6172ca08/packages/dsh-auto-review-router/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.0-rc.1 <0.3.0-0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-auto-review-router",
+        "versions": [
+          {
+            "version": "0.4.1",
+            "publishTimestamp": 1792656477,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/KouzakiUmi/dsh-guard",
+              "commit": "464a40e0923c160bf45377c90cb3c40c6172ca08",
+              "path": "packages/dsh-auto-review-router"
+            },
+            "engines": {
+              "dsh": ">=0.2.0-rc.1 <0.3.0-0"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/KouzakiUmi/dsh-guard",
+    "commit": "464a40e0923c160bf45377c90cb3c40c6172ca08",
+    "releaseTags": 23,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-18T20:00:43.099Z"
+}

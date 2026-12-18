@@ -1,0 +1,58 @@
+{
+  "full_name": "KiriuKazurei/dsh-git-tree",
+  "originalPosition": 53,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 53,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-18T20:00:37.171Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "aa23ce6fd174aa954bb1bd4a2da31e0179676f9422f6669a2a8e93c56745bc83",
+      "url": "https://github.com/KiriuKazurei/dsh-git-tree/blob/69bab816e4bb43d5e83cf45e445374556fa6a07d/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.zh-CN.md",
+      "sha256": "137d841826ef20c811a2e3e8b685936e361959930ba94757749e7ddb037abae6",
+      "url": "https://github.com/KiriuKazurei/dsh-git-tree/blob/69bab816e4bb43d5e83cf45e445374556fa6a07d/README.zh-CN.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-git-tree",
+      "version": "0.1.5",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/KiriuKazurei/dsh-git-tree",
+        "commit": "69bab816e4bb43d5e83cf45e445374556fa6a07d"
+      },
+      "manifestSha256": "1a9ab5b757e38e4debef500e3b6e4c5a84c107a87d9b101c4ce043a5fc63c483",
+      "manifestUrl": "https://github.com/KiriuKazurei/dsh-git-tree/blob/69bab816e4bb43d5e83cf45e445374556fa6a07d/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/KiriuKazurei/dsh-git-tree",
+    "commit": "69bab816e4bb43d5e83cf45e445374556fa6a07d",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-18T20:00:38.794Z"
+}

@@ -1,0 +1,76 @@
+{
+  "full_name": "KhalilWong/dsh-plugin-touchline-football",
+  "originalPosition": 40,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 40,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-18T20:00:32.650Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "f90f2fe31cb6bb7820cc28d4c88b6d110ae2cfbbeb91d645f54070b4a2e57032",
+      "url": "https://github.com/KhalilWong/dsh-plugin-touchline-football/blob/39321cc8d2e209bd881b9eec80148dde0b4a13eb/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "plugin/README.md",
+      "sha256": "e1e2cb74f929c01ea02dcb96138534b8fc7d65e0ec55111b08c22deb7adf94e5",
+      "url": "https://github.com/KhalilWong/dsh-plugin-touchline-football/blob/39321cc8d2e209bd881b9eec80148dde0b4a13eb/plugin/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-plugin-touchline",
+      "version": "1.5.0",
+      "path": "plugin",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/KhalilWong/dsh-plugin-touchline-football",
+        "commit": "39321cc8d2e209bd881b9eec80148dde0b4a13eb",
+        "path": "plugin"
+      },
+      "manifestSha256": "70e85f186fe9cccf0ab776814099979cbede813761661c9cf69252c3b8cf1c33",
+      "manifestUrl": "https://github.com/KhalilWong/dsh-plugin-touchline-football/blob/39321cc8d2e209bd881b9eec80148dde0b4a13eb/plugin/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-plugin-touchline",
+        "versions": [
+          {
+            "version": "1.5.0",
+            "publishTimestamp": 1797336025,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/KhalilWong/dsh-plugin-touchline-football",
+              "commit": "39321cc8d2e209bd881b9eec80148dde0b4a13eb",
+              "path": "plugin"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/KhalilWong/dsh-plugin-touchline-football",
+    "commit": "39321cc8d2e209bd881b9eec80148dde0b4a13eb",
+    "releaseTags": 5,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-18T20:00:34.429Z"
+}

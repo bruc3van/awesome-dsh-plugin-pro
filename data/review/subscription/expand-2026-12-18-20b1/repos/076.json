@@ -1,0 +1,126 @@
+{
+  "full_name": "Kun-Fox/dsh-foxy-oopz",
+  "originalPosition": 76,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 76,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-18T20:00:43.100Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "8e2610b9939cf29b64363bdddfcf952900b13b62b759093c305485f8e6a70a6b",
+      "url": "https://github.com/Kun-Fox/dsh-foxy-oopz/blob/e6730b1be4f5223c0a39d51f0f7ff66e22add229/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "dsh-foxy-oopz",
+          "command": "dsh plugin --profile desktop add dsh-foxy-oopz",
+          "profile": "desktop"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-foxy-oopz",
+      "version": "0.1.22",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Kun-Fox/dsh-foxy-oopz",
+        "commit": "e6730b1be4f5223c0a39d51f0f7ff66e22add229"
+      },
+      "manifestSha256": "86ecd53d07e1d1b80b4f9739e14ba64d0a5ad7b422b5b7e51a246522a8570098",
+      "manifestUrl": "https://github.com/Kun-Fox/dsh-foxy-oopz/blob/e6730b1be4f5223c0a39d51f0f7ff66e22add229/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-foxy-oopz",
+        "versions": [
+          {
+            "version": "0.1.22",
+            "publishTimestamp": 1797452689,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Kun-Fox/dsh-foxy-oopz",
+              "commit": "e6730b1be4f5223c0a39d51f0f7ff66e22add229"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "target": "dsh-foxy-oopz",
+      "origin": "npm",
+      "name": "dsh-foxy-oopz",
+      "status": "eligible_metadata",
+      "plugin": {
+        "name": "dsh-foxy-oopz",
+        "title": "dsh-foxy-oopz",
+        "description": "Foxy OOPZ voice/text bridge for DeepSeek Harness: OOPZ messages, voice call context, DSH Speech, Edge TTS and GPT-SoVITS adapters.",
+        "author": "Kun-Fox",
+        "homepage": "https://github.com/Kun-Fox/dsh-foxy-oopz#readme",
+        "repository": {
+          "url": "https://github.com/Kun-Fox/dsh-foxy-oopz"
+        },
+        "metadata": {
+          "keywords": [
+            "dsh",
+            "foxy",
+            "oopz",
+            "voice",
+            "tts",
+            "stt",
+            "deepseek-harness"
+          ]
+        },
+        "versions": [
+          {
+            "version": "0.1.22",
+            "publishTimestamp": 1796498349,
+            "source": {
+              "type": "npm"
+            }
+          }
+        ]
+      },
+      "registrySha256": "24fb247bab586bd611c13a674c81b59bdc19c81cefcb6193d19132a9007702da",
+      "evidence": [
+        {
+          "name": "dsh-foxy-oopz",
+          "version": "0.1.22",
+          "tarball": "https://registry.npmjs.org/dsh-foxy-oopz/-/dsh-foxy-oopz-0.1.22.tgz",
+          "integrity": "sha512-0nqDpBhf2uKyizi6tblxEgE1HLytZmKL84PZkjBvGkEZ8Sb3EA30uvaAyzEIQKC6/rW3nliPzPM0RuG+OMB0gg=="
+        }
+      ],
+      "diagnostics": [],
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "dsh-foxy-oopz",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Kun-Fox/dsh-foxy-oopz",
+    "commit": "e6730b1be4f5223c0a39d51f0f7ff66e22add229",
+    "releaseTags": 16,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-18T20:00:44.521Z"
+}

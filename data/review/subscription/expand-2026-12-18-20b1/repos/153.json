@@ -1,0 +1,58 @@
+{
+  "full_name": "Langdex/dsh-keep-fit",
+  "originalPosition": 153,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 153,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-18T20:01:06.631Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "bfe129b2f683bb6f8df834d70ea7354b73c74733cc8dfdd1cf8c84c38002e451",
+      "url": "https://github.com/Langdex/dsh-keep-fit/blob/90ab2314d96e837ca001996b63cfc58eb3f0af4f/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.en.md",
+      "sha256": "35e253fd7b2b8f2e295340d13e9f3cd9371e3c1bc237c560ad8538f34dd84dce",
+      "url": "https://github.com/Langdex/dsh-keep-fit/blob/90ab2314d96e837ca001996b63cfc58eb3f0af4f/README.en.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@langdex/dsh-keep-fit",
+      "version": "1.2.2",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Langdex/dsh-keep-fit",
+        "commit": "90ab2314d96e837ca001996b63cfc58eb3f0af4f"
+      },
+      "manifestSha256": "ed3c5689b79e6ab4592f672719b90cd565ede60a7e81eba781b83662b0e03014",
+      "manifestUrl": "https://github.com/Langdex/dsh-keep-fit/blob/90ab2314d96e837ca001996b63cfc58eb3f0af4f/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Langdex/dsh-keep-fit",
+    "commit": "90ab2314d96e837ca001996b63cfc58eb3f0af4f",
+    "releaseTags": 6,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-18T20:01:08.250Z"
+}

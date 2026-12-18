@@ -1,0 +1,71 @@
+{
+  "full_name": "zongmanqiu/dsh-plugins",
+  "originalPosition": 5,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 5,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-18T20:00:14.378Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "ae7f3dc5b1e08b5a195a3aa4fd8cf414984b512940960a358f8fff53cd9e08c3",
+      "url": "https://github.com/zongmanqiu/dsh-plugins/blob/d2c342a9738a8c5a0d936f2c1c25fda3414cc8a2/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-chat-auto-width",
+      "version": "1.0.0",
+      "path": "plugins/dsh-chat-auto-width",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/zongmanqiu/dsh-plugins",
+        "commit": "d2c342a9738a8c5a0d936f2c1c25fda3414cc8a2",
+        "path": "plugins/dsh-chat-auto-width"
+      },
+      "manifestSha256": "7c111d58a29c7f4b887f8eaab94537b01830de8b78624425078ff962991a6a45",
+      "manifestUrl": "https://github.com/zongmanqiu/dsh-plugins/blob/d2c342a9738a8c5a0d936f2c1c25fda3414cc8a2/plugins/dsh-chat-auto-width/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": "^0.3.0-rc.2",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": false,
+      "plugin": {
+        "name": "dsh-chat-auto-width",
+        "versions": [
+          {
+            "version": "1.0.0",
+            "publishTimestamp": 1797582041,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/zongmanqiu/dsh-plugins",
+              "commit": "d2c342a9738a8c5a0d936f2c1c25fda3414cc8a2",
+              "path": "plugins/dsh-chat-auto-width"
+            },
+            "engines": {
+              "dsh": "^0.3.0-rc.2"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/zongmanqiu/dsh-plugins",
+    "commit": "d2c342a9738a8c5a0d936f2c1c25fda3414cc8a2",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-18T20:00:18.778Z"
+}

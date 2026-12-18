@@ -1,0 +1,66 @@
+{
+  "full_name": "Kseleven/dsh-pomodoro-timer",
+  "originalPosition": 72,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 72,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-18T20:00:42.484Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "7b3b490ba934f2cbe255fac13eba8e87ba99f10f7f61e276d0335e965e0d7af9",
+      "url": "https://github.com/Kseleven/dsh-pomodoro-timer/blob/fb8a458a0b8823fc5efb0821215e7c51d02085bd/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-pomodoro-card",
+      "version": "1.0.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Kseleven/dsh-pomodoro-timer",
+        "commit": "fb8a458a0b8823fc5efb0821215e7c51d02085bd"
+      },
+      "manifestSha256": "78de11d277a6daa22afe9103803b10bfc357548073861944364af3cdf65fa58d",
+      "manifestUrl": "https://github.com/Kseleven/dsh-pomodoro-timer/blob/fb8a458a0b8823fc5efb0821215e7c51d02085bd/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-pomodoro-card",
+        "versions": [
+          {
+            "version": "1.0.0",
+            "publishTimestamp": 1793266191,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Kseleven/dsh-pomodoro-timer",
+              "commit": "fb8a458a0b8823fc5efb0821215e7c51d02085bd"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Kseleven/dsh-pomodoro-timer",
+    "commit": "fb8a458a0b8823fc5efb0821215e7c51d02085bd",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-18T20:00:43.800Z"
+}

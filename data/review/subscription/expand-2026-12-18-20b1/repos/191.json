@@ -1,0 +1,57 @@
+{
+  "full_name": "Lenovo-Filez-AI/filez-cli-skill",
+  "originalPosition": 191,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 191,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-18T20:01:11.544Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@filez/filez-cli-dsh",
+      "version": "0.2.20",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Lenovo-Filez-AI/filez-cli-skill",
+        "commit": "46b6a962321dc5cfbf476870a7ca0a1cd8e5d6c5"
+      },
+      "manifestSha256": "f3f010c28c5455929e79939c6510cfc11fa7cf8df430657fffce6f23f26a3aad",
+      "manifestUrl": "https://github.com/Lenovo-Filez-AI/filez-cli-skill/blob/46b6a962321dc5cfbf476870a7ca0a1cd8e5d6c5/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "@filez/filez-cli-dsh",
+        "versions": [
+          {
+            "version": "0.2.20",
+            "publishTimestamp": 1797573558,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Lenovo-Filez-AI/filez-cli-skill",
+              "commit": "46b6a962321dc5cfbf476870a7ca0a1cd8e5d6c5"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Lenovo-Filez-AI/filez-cli-skill",
+    "commit": "46b6a962321dc5cfbf476870a7ca0a1cd8e5d6c5",
+    "releaseTags": 3,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-18T20:01:12.577Z"
+}

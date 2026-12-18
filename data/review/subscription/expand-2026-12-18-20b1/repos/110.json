@@ -1,0 +1,69 @@
+{
+  "full_name": "LIghtJUNction/dsh-rewind",
+  "originalPosition": 110,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 110,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-18T20:00:53.893Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "8bd08212fa36bbafe81be45139530eaacb6da7dafdc8d364c8da21fa6cbcd25b",
+      "url": "https://github.com/LIghtJUNction/dsh-rewind/blob/fedfeba098186860c93ac6d46a16e3283b9f4539/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@lightjunction/dsh-rewind",
+      "version": "0.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/LIghtJUNction/dsh-rewind",
+        "commit": "fedfeba098186860c93ac6d46a16e3283b9f4539"
+      },
+      "manifestSha256": "a0f46b0a123cd3eb566880fa792610ffa41354d90a858f17deaf3abb5b537ec3",
+      "manifestUrl": "https://github.com/LIghtJUNction/dsh-rewind/blob/fedfeba098186860c93ac6d46a16e3283b9f4539/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": "0.2.1-rc.2",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "@lightjunction/dsh-rewind",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1797188740,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/LIghtJUNction/dsh-rewind",
+              "commit": "fedfeba098186860c93ac6d46a16e3283b9f4539"
+            },
+            "engines": {
+              "dsh": "0.2.1-rc.2"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/LIghtJUNction/dsh-rewind",
+    "commit": "fedfeba098186860c93ac6d46a16e3283b9f4539",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-18T20:00:55.293Z"
+}

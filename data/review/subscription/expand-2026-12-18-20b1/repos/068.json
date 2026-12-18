@@ -1,0 +1,77 @@
+{
+  "full_name": "KrimsonSun/dsh-result-check",
+  "originalPosition": 68,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 68,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-18T20:00:41.026Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "4072551765fa55b7fba0cbf2a7795f6b54c92f12bf6c3f95e73c2f3b6208c920",
+      "url": "https://github.com/KrimsonSun/dsh-result-check/blob/88fd9faa1c56c70bb594f42465016f33918162cb/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    },
+    {
+      "path": "README.zh.md",
+      "sha256": "9b691a702373f203a3a31d4630ee136246f8b4de8b015897b89edc89dded09d4",
+      "url": "https://github.com/KrimsonSun/dsh-result-check/blob/88fd9faa1c56c70bb594f42465016f33918162cb/README.zh.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-result-check",
+      "version": "0.3.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/KrimsonSun/dsh-result-check",
+        "commit": "88fd9faa1c56c70bb594f42465016f33918162cb"
+      },
+      "manifestSha256": "f702c17e66f295925763ba72a043389487bf808df6842a10d465b89a6b456874",
+      "manifestUrl": "https://github.com/KrimsonSun/dsh-result-check/blob/88fd9faa1c56c70bb594f42465016f33918162cb/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.0 <0.3.0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-result-check",
+        "versions": [
+          {
+            "version": "0.3.0",
+            "publishTimestamp": 1793833467,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/KrimsonSun/dsh-result-check",
+              "commit": "88fd9faa1c56c70bb594f42465016f33918162cb"
+            },
+            "engines": {
+              "dsh": ">=0.2.0 <0.3.0"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/KrimsonSun/dsh-result-check",
+    "commit": "88fd9faa1c56c70bb594f42465016f33918162cb",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-18T20:00:42.683Z"
+}

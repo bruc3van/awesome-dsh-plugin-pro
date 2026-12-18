@@ -1,0 +1,66 @@
+{
+  "full_name": "LIEH-SAD/dsh-video-studio",
+  "originalPosition": 98,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 98,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-18T20:00:49.876Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "0999eb2db314591c85a2050aa6de9658af1c8f2c6682508e3646ca9635ba35d6",
+      "url": "https://github.com/LIEH-SAD/dsh-video-studio/blob/58d51faa7226d158a36d3a5b8d4e2723ccee7e32/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-video-studio",
+      "version": "0.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/LIEH-SAD/dsh-video-studio",
+        "commit": "58d51faa7226d158a36d3a5b8d4e2723ccee7e32"
+      },
+      "manifestSha256": "8381756a215f34e000eebbcbccffe15be94f8fcb3cafaf59614cb9b4d540b5e5",
+      "manifestUrl": "https://github.com/LIEH-SAD/dsh-video-studio/blob/58d51faa7226d158a36d3a5b8d4e2723ccee7e32/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-video-studio",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1795920318,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/LIEH-SAD/dsh-video-studio",
+              "commit": "58d51faa7226d158a36d3a5b8d4e2723ccee7e32"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/LIEH-SAD/dsh-video-studio",
+    "commit": "58d51faa7226d158a36d3a5b8d4e2723ccee7e32",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-18T20:00:51.113Z"
+}

@@ -1,0 +1,50 @@
+{
+  "full_name": "LAKSPROVI/dsh-tool-search",
+  "originalPosition": 85,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 85,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-18T20:00:46.018Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "1d67d743dd8324c723c9d55d1d0bb49ddee9cd91c71a31a536fd3cea1ac2b869",
+      "url": "https://github.com/LAKSPROVI/dsh-tool-search/blob/e06023da47b424952297d23411f37e5551aa7ed2/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.pt-BR.md",
+      "sha256": "0536f170dde0748614dea951382791804b21ff3d1ad7a4c5d2385e7c19b79777",
+      "url": "https://github.com/LAKSPROVI/dsh-tool-search/blob/e06023da47b424952297d23411f37e5551aa7ed2/README.pt-BR.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/LAKSPROVI/dsh-tool-search",
+    "commit": "e06023da47b424952297d23411f37e5551aa7ed2",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "rootManifest": {
+    "name": "dsh-tool-search",
+    "version": "0.1.0",
+    "dsh": null,
+    "engines": {
+      "node": "^22.19 || >=24"
+    }
+  },
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-18T20:00:47.755Z"
+}

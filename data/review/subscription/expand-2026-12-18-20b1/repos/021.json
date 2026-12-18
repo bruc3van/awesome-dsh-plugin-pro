@@ -1,0 +1,81 @@
+{
+  "full_name": "Kascox/dsh-toolkit-plan-goal",
+  "originalPosition": 21,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 21,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-18T20:00:25.409Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "2b01041abcebdc5b0ba4855d2c02a3b4d621a2a67d5b460f7cdc480e2a783e57",
+      "url": "https://github.com/Kascox/dsh-toolkit-plan-goal/blob/cf07990999ce1a9ce39480a8c3f1e2dd9f80503b/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "https://github.com/Kascox/dsh-toolkit-plan-goal",
+          "command": "dsh plugin --profile <profile> add github:Kascox/dsh-toolkit-plan-goal",
+          "profile": "default"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-toolkit-plan-goal",
+      "version": "0.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Kascox/dsh-toolkit-plan-goal",
+        "commit": "cf07990999ce1a9ce39480a8c3f1e2dd9f80503b"
+      },
+      "manifestSha256": "8f7bea9c93674173e0aa5b2981c2118289bd693c5c491410f78bc2a8d7cc552f",
+      "manifestUrl": "https://github.com/Kascox/dsh-toolkit-plan-goal/blob/cf07990999ce1a9ce39480a8c3f1e2dd9f80503b/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": "0.3.0-rc.2",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": false,
+      "plugin": {
+        "name": "dsh-toolkit-plan-goal",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1797509670,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Kascox/dsh-toolkit-plan-goal",
+              "commit": "cf07990999ce1a9ce39480a8c3f1e2dd9f80503b"
+            },
+            "engines": {
+              "dsh": "0.3.0-rc.2"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "https://github.com/Kascox/dsh-toolkit-plan-goal",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Kascox/dsh-toolkit-plan-goal",
+    "commit": "cf07990999ce1a9ce39480a8c3f1e2dd9f80503b",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-18T20:00:26.653Z"
+}

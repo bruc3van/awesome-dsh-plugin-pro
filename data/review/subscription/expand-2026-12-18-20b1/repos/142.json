@@ -1,0 +1,69 @@
+{
+  "full_name": "LXS652/dsh-supergroup",
+  "originalPosition": 142,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 142,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-18T20:01:03.221Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "9ad703fc3b431deeda46ed9de05482afdf34b952ae87071d95af9aee34401e18",
+      "url": "https://github.com/LXS652/dsh-supergroup/blob/45d930a35786fef0dd2a249d199d0f56f2fa18df/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-supergroup",
+      "version": "1.4.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/LXS652/dsh-supergroup",
+        "commit": "45d930a35786fef0dd2a249d199d0f56f2fa18df"
+      },
+      "manifestSha256": "291e629e6a06b1119d15dfbdf80bae79f6cbd627eabd7949470b6d29cd466a6e",
+      "manifestUrl": "https://github.com/LXS652/dsh-supergroup/blob/45d930a35786fef0dd2a249d199d0f56f2fa18df/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": "^0.3.0-rc.1",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": false,
+      "plugin": {
+        "name": "dsh-supergroup",
+        "versions": [
+          {
+            "version": "1.4.0",
+            "publishTimestamp": 1797179113,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/LXS652/dsh-supergroup",
+              "commit": "45d930a35786fef0dd2a249d199d0f56f2fa18df"
+            },
+            "engines": {
+              "dsh": "^0.3.0-rc.1"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/LXS652/dsh-supergroup",
+    "commit": "45d930a35786fef0dd2a249d199d0f56f2fa18df",
+    "releaseTags": 6,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-18T20:01:04.566Z"
+}

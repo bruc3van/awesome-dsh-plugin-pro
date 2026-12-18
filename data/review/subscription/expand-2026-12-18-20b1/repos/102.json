@@ -1,0 +1,160 @@
+{
+  "full_name": "LISHUANGXI1412/dsh-repo-stats",
+  "originalPosition": 102,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 102,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-18T20:00:50.765Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "d64da4eb9f8a510dfc298a42d799f3af10392a4fc433c1af9d11290532645594",
+      "url": "https://github.com/LISHUANGXI1412/dsh-repo-stats/blob/56e520fc32124410a55eeca1b2d8fb47eccf4e42/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "dsh-repo-stats",
+          "command": "dsh plugin add dsh-repo-stats",
+          "profile": "default"
+        }
+      ]
+    },
+    {
+      "path": "README.zh-CN.md",
+      "sha256": "9285833310476e26fe7d4c89f8e32f7fec5fefab3c5c071ba2697dbeac9c67bd",
+      "url": "https://github.com/LISHUANGXI1412/dsh-repo-stats/blob/56e520fc32124410a55eeca1b2d8fb47eccf4e42/README.zh-CN.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "dsh-repo-stats",
+          "command": "dsh plugin add dsh-repo-stats",
+          "profile": "default"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-repo-stats",
+      "version": "0.1.3",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/LISHUANGXI1412/dsh-repo-stats",
+        "commit": "56e520fc32124410a55eeca1b2d8fb47eccf4e42"
+      },
+      "manifestSha256": "5e2bdcf0f9c95a3a2034a88946542d8305f51f0eb34521ac16fed880e7d3efbd",
+      "manifestUrl": "https://github.com/LISHUANGXI1412/dsh-repo-stats/blob/56e520fc32124410a55eeca1b2d8fb47eccf4e42/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-repo-stats",
+        "versions": [
+          {
+            "version": "0.1.3",
+            "publishTimestamp": 1797262109,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/LISHUANGXI1412/dsh-repo-stats",
+              "commit": "56e520fc32124410a55eeca1b2d8fb47eccf4e42"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "target": "dsh-repo-stats",
+      "origin": "npm",
+      "name": "dsh-repo-stats",
+      "status": "eligible_metadata",
+      "plugin": {
+        "name": "dsh-repo-stats",
+        "title": {
+          "en": "Repo stats",
+          "zh": "仓库数据"
+        },
+        "description": {
+          "en": "npm downloads, GitHub stars and traffic for your own packages.",
+          "zh": "自己包的 npm 下载量与 GitHub star、流量。"
+        },
+        "author": "LISHUANGXI1412",
+        "homepage": "https://github.com/LISHUANGXI1412/dsh-repo-stats#readme",
+        "repository": {
+          "url": "https://github.com/LISHUANGXI1412/dsh-repo-stats"
+        },
+        "metadata": {
+          "keywords": [
+            "dsh",
+            "dsh-plugin",
+            "deepseek-harness",
+            "npm",
+            "github",
+            "downloads",
+            "stars",
+            "traffic",
+            "analytics"
+          ]
+        },
+        "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMiAzMiIgd2lkdGg9IjMyIiBoZWlnaHQ9IjMyIiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IlJlcG8gc3RhdHMiPjxyZWN0IHg9IjEiIHk9IjEiIHdpZHRoPSIzMCIgaGVpZ2h0PSIzMCIgcng9IjgiIGZpbGw9IiMwZjE3MmEiLz48cmVjdCB4PSI2IiB5PSIxOSIgd2lkdGg9IjQiIGhlaWdodD0iNyIgcng9IjEuNSIgZmlsbD0iIzMzNDE1NSIvPjxyZWN0IHg9IjEyIiB5PSIxNSIgd2lkdGg9IjQiIGhlaWdodD0iMTEiIHJ4PSIxLjUiIGZpbGw9IiMzOGJkZjgiLz48cmVjdCB4PSIxOCIgeT0iMTEiIHdpZHRoPSI0IiBoZWlnaHQ9IjE1IiByeD0iMS41IiBmaWxsPSIjMzhiZGY4Ii8+PHJlY3QgeD0iMjQiIHk9IjE3IiB3aWR0aD0iNCIgaGVpZ2h0PSI5IiByeD0iMS41IiBmaWxsPSIjMjJjNTVlIi8+PHBhdGggZD0iTTcgMTNsNi00IDUgMyA3LTUiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLXdpZHRoPSIxLjYiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxwYXRoIGQ9Ik0yMSA3aDR2NCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2Utd2lkdGg9IjEuNiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PC9zdmc+",
+        "versions": [
+          {
+            "version": "0.1.3",
+            "publishTimestamp": 1797262305,
+            "source": {
+              "type": "npm"
+            }
+          }
+        ]
+      },
+      "registrySha256": "5454723f446e2018d702bcf0f701bfcb56dcedcef6eedb40a7fc32536039316a",
+      "evidence": [
+        {
+          "name": "dsh-repo-stats",
+          "version": "0.1.3",
+          "tarball": "https://registry.npmjs.org/dsh-repo-stats/-/dsh-repo-stats-0.1.3.tgz",
+          "integrity": "sha512-CSpxu9hbhxQa/DpwLO2xaSAMvT6RyIRacY2yoM8FJOGc7H/gY3PbSJxYGf9h8hoeAmCLJRg6k9PvToNxptiZYQ=="
+        }
+      ],
+      "diagnostics": [
+        {
+          "name": "dsh-repo-stats",
+          "code": "icon_optimized",
+          "status": "info",
+          "reason": "内嵌 SVG 图标精简或转为不超过 72px 的 WebP",
+          "inputSha256": "0fba44555271191fe56b451ddfebdecc745e994fcef0b68579c4c236767f797b",
+          "outputSha256": "2a0ad61f3ae08ceb4e7c00f3ab985d3917f9846c91787d22289ebf8ebabe3991",
+          "inputBytes": 725,
+          "outputBytes": 693
+        }
+      ],
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "dsh-repo-stats",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/LISHUANGXI1412/dsh-repo-stats",
+    "commit": "56e520fc32124410a55eeca1b2d8fb47eccf4e42",
+    "releaseTags": 3,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-18T20:00:52.417Z"
+}

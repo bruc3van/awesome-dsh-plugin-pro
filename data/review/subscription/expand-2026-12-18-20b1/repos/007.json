@@ -1,0 +1,179 @@
+{
+  "full_name": "AstraCompute/dsh-plugins",
+  "originalPosition": 7,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 7,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-18T20:00:18.779Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "b8bbd9cd61b5f700a473c7defa3aa1cc62f6e6a3afdb1aa9c715130f847df136",
+      "url": "https://github.com/AstraCompute/dsh-plugins/blob/6bd2462e152e512cc05938b95ae89f95c4fd379c/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-file-tree",
+      "version": "1.0.0",
+      "path": "composer/dsh-file-tree",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/AstraCompute/dsh-plugins",
+        "commit": "6bd2462e152e512cc05938b95ae89f95c4fd379c",
+        "path": "composer/dsh-file-tree"
+      },
+      "manifestSha256": "c3159200bda96416d139d255aae21ed1b08c241785f77ae660ab98f6d833a2f2",
+      "manifestUrl": "https://github.com/AstraCompute/dsh-plugins/blob/6bd2462e152e512cc05938b95ae89f95c4fd379c/composer/dsh-file-tree/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-git-graph",
+      "version": "1.0.0",
+      "path": "composer/dsh-git-graph",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/AstraCompute/dsh-plugins",
+        "commit": "6bd2462e152e512cc05938b95ae89f95c4fd379c",
+        "path": "composer/dsh-git-graph"
+      },
+      "manifestSha256": "51099dd40668f93df9fab720b885b3aab0501d7b634bfa360e2837ca9e4e7b11",
+      "manifestUrl": "https://github.com/AstraCompute/dsh-plugins/blob/6bd2462e152e512cc05938b95ae89f95c4fd379c/composer/dsh-git-graph/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-github-explorer",
+      "version": "1.0.0",
+      "path": "composer/dsh-github-explorer",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/AstraCompute/dsh-plugins",
+        "commit": "6bd2462e152e512cc05938b95ae89f95c4fd379c",
+        "path": "composer/dsh-github-explorer"
+      },
+      "manifestSha256": "24950255271320b9443f3f9ced917868ecfff9390c59f556968f25238b76c3ba",
+      "manifestUrl": "https://github.com/AstraCompute/dsh-plugins/blob/6bd2462e152e512cc05938b95ae89f95c4fd379c/composer/dsh-github-explorer/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-queue-plus",
+      "version": "1.2.1",
+      "path": "composer/dsh-queue-plus",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/AstraCompute/dsh-plugins",
+        "commit": "6bd2462e152e512cc05938b95ae89f95c4fd379c",
+        "path": "composer/dsh-queue-plus"
+      },
+      "manifestSha256": "7c10dc3643bee3d3de6acb3d8ccb1eafabed1391bb33b3fcc9c512d5d6175d36",
+      "manifestUrl": "https://github.com/AstraCompute/dsh-plugins/blob/6bd2462e152e512cc05938b95ae89f95c4fd379c/composer/dsh-queue-plus/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-screenshot",
+      "version": "0.2.0",
+      "path": "composer/dsh-screenshot",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/AstraCompute/dsh-plugins",
+        "commit": "6bd2462e152e512cc05938b95ae89f95c4fd379c",
+        "path": "composer/dsh-screenshot"
+      },
+      "manifestSha256": "0b52622c16e95cfe3ea6e3148adcfb1a88636620493570824c395c1cb0db85ca",
+      "manifestUrl": "https://github.com/AstraCompute/dsh-plugins/blob/6bd2462e152e512cc05938b95ae89f95c4fd379c/composer/dsh-screenshot/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-usage-meter",
+      "version": "1.0.0",
+      "path": "composer/dsh-usage-meter",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/AstraCompute/dsh-plugins",
+        "commit": "6bd2462e152e512cc05938b95ae89f95c4fd379c",
+        "path": "composer/dsh-usage-meter"
+      },
+      "manifestSha256": "cbd8b874ef330efea234b7aad22ba665256ed6c3b2cad0bb7970ee57a4337387",
+      "manifestUrl": "https://github.com/AstraCompute/dsh-plugins/blob/6bd2462e152e512cc05938b95ae89f95c4fd379c/composer/dsh-usage-meter/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-developer-mode",
+      "version": "0.2.2",
+      "path": "presets/dsh-developer-mode",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/AstraCompute/dsh-plugins",
+        "commit": "6bd2462e152e512cc05938b95ae89f95c4fd379c",
+        "path": "presets/dsh-developer-mode"
+      },
+      "manifestSha256": "e9fe38b4943f887f89158d4bb3d6ae379b5c534640b510cda04580eae016bd98",
+      "manifestUrl": "https://github.com/AstraCompute/dsh-plugins/blob/6bd2462e152e512cc05938b95ae89f95c4fd379c/presets/dsh-developer-mode/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-file-edit-mode",
+      "version": "1.0.0",
+      "path": "presets/dsh-file-edit-mode",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/AstraCompute/dsh-plugins",
+        "commit": "6bd2462e152e512cc05938b95ae89f95c4fd379c",
+        "path": "presets/dsh-file-edit-mode"
+      },
+      "manifestSha256": "4bec6bc199d0fd99c658e429cec5b9e884d08864c18d561870dd04e5bc64029f",
+      "manifestUrl": "https://github.com/AstraCompute/dsh-plugins/blob/6bd2462e152e512cc05938b95ae89f95c4fd379c/presets/dsh-file-edit-mode/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-team-model",
+      "version": "1.0.0",
+      "path": "teams/dsh-team-model",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/AstraCompute/dsh-plugins",
+        "commit": "6bd2462e152e512cc05938b95ae89f95c4fd379c",
+        "path": "teams/dsh-team-model"
+      },
+      "manifestSha256": "5c21f53f6785163b5aaac4d91abb475ffc34d42910386aba4e226d641106746a",
+      "manifestUrl": "https://github.com/AstraCompute/dsh-plugins/blob/6bd2462e152e512cc05938b95ae89f95c4fd379c/teams/dsh-team-model/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/AstraCompute/dsh-plugins",
+    "commit": "6bd2462e152e512cc05938b95ae89f95c4fd379c",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-18T20:00:22.495Z"
+}

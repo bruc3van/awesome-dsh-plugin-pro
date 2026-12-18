@@ -1,0 +1,81 @@
+{
+  "full_name": "Lee2277-t/dsh-repo-audit",
+  "originalPosition": 171,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 171,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-18T20:01:10.050Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "727ba718b327a0d0d121deea4e328face9d24b12aa7543790b13d19431db34b7",
+      "url": "https://github.com/Lee2277-t/dsh-repo-audit/blob/0ec5c40ad6eb254e1cccd8e5679c80a92c3225fb/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "https://github.com/Lee2277-t/dsh-repo-audit",
+          "command": "dsh plugin add github:Lee2277-t/dsh-repo-audit",
+          "profile": "default"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@lee2277/dsh-repo-audit",
+      "version": "1.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Lee2277-t/dsh-repo-audit",
+        "commit": "0ec5c40ad6eb254e1cccd8e5679c80a92c3225fb"
+      },
+      "manifestSha256": "e8a891d7ff1cf2dc7930631281403ed2d3c1f54af00adbcd72d8b54529f5887e",
+      "manifestUrl": "https://github.com/Lee2277-t/dsh-repo-audit/blob/0ec5c40ad6eb254e1cccd8e5679c80a92c3225fb/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.1-0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "@lee2277/dsh-repo-audit",
+        "versions": [
+          {
+            "version": "1.1.0",
+            "publishTimestamp": 1797163625,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Lee2277-t/dsh-repo-audit",
+              "commit": "0ec5c40ad6eb254e1cccd8e5679c80a92c3225fb"
+            },
+            "engines": {
+              "dsh": ">=0.2.1-0"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "https://github.com/Lee2277-t/dsh-repo-audit",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Lee2277-t/dsh-repo-audit",
+    "commit": "0ec5c40ad6eb254e1cccd8e5679c80a92c3225fb",
+    "releaseTags": 2,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-18T20:01:11.462Z"
+}

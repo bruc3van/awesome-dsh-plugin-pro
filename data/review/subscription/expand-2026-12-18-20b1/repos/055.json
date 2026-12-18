@@ -1,0 +1,69 @@
+{
+  "full_name": "KissBlank/dsh-session-manager",
+  "originalPosition": 55,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 55,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-18T20:00:37.497Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "a7d125c7bc9c0e850ff98192f605bc67789aa475d49902a2cc080ae1cd1a09cf",
+      "url": "https://github.com/KissBlank/dsh-session-manager/blob/b976ca6bdaa90e71fb652003031d2019d19f43ac/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@kissblank/dsh-session-manager",
+      "version": "1.0.10",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/KissBlank/dsh-session-manager",
+        "commit": "b976ca6bdaa90e71fb652003031d2019d19f43ac"
+      },
+      "manifestSha256": "83ec369f70c66968e49f599e4d9435e108069bae131637df818ad2a8c0969f1a",
+      "manifestUrl": "https://github.com/KissBlank/dsh-session-manager/blob/b976ca6bdaa90e71fb652003031d2019d19f43ac/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.0-rc.1",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "@kissblank/dsh-session-manager",
+        "versions": [
+          {
+            "version": "1.0.10",
+            "publishTimestamp": 1797256755,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/KissBlank/dsh-session-manager",
+              "commit": "b976ca6bdaa90e71fb652003031d2019d19f43ac"
+            },
+            "engines": {
+              "dsh": ">=0.2.0-rc.1"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/KissBlank/dsh-session-manager",
+    "commit": "b976ca6bdaa90e71fb652003031d2019d19f43ac",
+    "releaseTags": 11,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-18T20:00:38.844Z"
+}

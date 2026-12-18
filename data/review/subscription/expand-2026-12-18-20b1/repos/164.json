@@ -1,0 +1,69 @@
+{
+  "full_name": "Ledas-as/-deep-seek-harness",
+  "originalPosition": 164,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 164,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-18T20:01:08.487Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "26ed272889cde154672e87cb6cda6e76003a49daa3dd8092228a95d3ee563072",
+      "url": "https://github.com/Ledas-as/-deep-seek-harness/blob/bc61a8d82a154e3e0ee17f79b10d1dc3c52f2627/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-memory-guard",
+      "version": "0.3.2",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Ledas-as/-deep-seek-harness",
+        "commit": "bc61a8d82a154e3e0ee17f79b10d1dc3c52f2627"
+      },
+      "manifestSha256": "81833823ba2c4d9e54fa047c995355ef50319ba57c42d2429921183e943e200c",
+      "manifestUrl": "https://github.com/Ledas-as/-deep-seek-harness/blob/bc61a8d82a154e3e0ee17f79b10d1dc3c52f2627/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": "0.2.1-rc.2 || 0.2.1-rc.3",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-memory-guard",
+        "versions": [
+          {
+            "version": "0.3.2",
+            "publishTimestamp": 1793113524,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Ledas-as/-deep-seek-harness",
+              "commit": "bc61a8d82a154e3e0ee17f79b10d1dc3c52f2627"
+            },
+            "engines": {
+              "dsh": "0.2.1-rc.2 || 0.2.1-rc.3"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Ledas-as/-deep-seek-harness",
+    "commit": "bc61a8d82a154e3e0ee17f79b10d1dc3c52f2627",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-18T20:01:09.869Z"
+}

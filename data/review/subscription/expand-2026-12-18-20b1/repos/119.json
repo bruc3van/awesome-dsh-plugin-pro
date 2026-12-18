@@ -1,0 +1,50 @@
+{
+  "full_name": "LJH-snow/dsh-tool-kubernetes",
+  "originalPosition": 119,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 119,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-18T20:00:56.309Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "41dac603687e66f44e900780c3c0d113dfaaf3f20972e377ccb6a048196a7bc7",
+      "url": "https://github.com/LJH-snow/dsh-tool-kubernetes/blob/b680507c281c60e704b136889721ccc63915b860/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.zh.md",
+      "sha256": "92a3eb96afc6a7ebb875a8c476019a20e5fc09e28e6d749923c1b7fb4043250e",
+      "url": "https://github.com/LJH-snow/dsh-tool-kubernetes/blob/b680507c281c60e704b136889721ccc63915b860/README.zh.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/LJH-snow/dsh-tool-kubernetes",
+    "commit": "b680507c281c60e704b136889721ccc63915b860",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "rootManifest": {
+    "name": "@libai168/dsh-tool-kubernetes",
+    "version": "0.2.0",
+    "dsh": null,
+    "engines": {
+      "node": ">=22.19"
+    }
+  },
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-18T20:00:58.031Z"
+}

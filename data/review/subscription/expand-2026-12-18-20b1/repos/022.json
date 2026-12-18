@@ -1,0 +1,81 @@
+{
+  "full_name": "Kascox/dsh-toolkit-session-export",
+  "originalPosition": 22,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 22,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-18T20:00:25.473Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "e72a1235c8059265eb3827297aa99f6a6200daac48c232da32ce115306417528",
+      "url": "https://github.com/Kascox/dsh-toolkit-session-export/blob/fd589a1433dae6a790a1d1ea73cbf6d72dd01e3c/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "https://github.com/Kascox/dsh-toolkit-session-export",
+          "command": "dsh plugin --profile <profile> add github:Kascox/dsh-toolkit-session-export",
+          "profile": "default"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-toolkit-session-export",
+      "version": "0.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Kascox/dsh-toolkit-session-export",
+        "commit": "fd589a1433dae6a790a1d1ea73cbf6d72dd01e3c"
+      },
+      "manifestSha256": "f66695250f8fdcccf535f0ba8079b7a53b16728877ae6ab6c5a4590ee1ac0a9d",
+      "manifestUrl": "https://github.com/Kascox/dsh-toolkit-session-export/blob/fd589a1433dae6a790a1d1ea73cbf6d72dd01e3c/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": "0.3.0-rc.2",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": false,
+      "plugin": {
+        "name": "dsh-toolkit-session-export",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1797509665,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Kascox/dsh-toolkit-session-export",
+              "commit": "fd589a1433dae6a790a1d1ea73cbf6d72dd01e3c"
+            },
+            "engines": {
+              "dsh": "0.3.0-rc.2"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "https://github.com/Kascox/dsh-toolkit-session-export",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Kascox/dsh-toolkit-session-export",
+    "commit": "fd589a1433dae6a790a1d1ea73cbf6d72dd01e3c",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-18T20:00:26.848Z"
+}

@@ -1,0 +1,50 @@
+{
+  "full_name": "L-Y-Zhing-01/dsh-writing-desk",
+  "originalPosition": 82,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 82,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-18T20:00:45.079Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "005844927a870fec312441b29419d5ad248d1b9e934a1c14dba396b5487f0568",
+      "url": "https://github.com/L-Y-Zhing-01/dsh-writing-desk/blob/5ee4908ac20df11bdec535bb6177d4b765a62e29/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-writing-desk",
+      "version": "0.6.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/L-Y-Zhing-01/dsh-writing-desk",
+        "commit": "5ee4908ac20df11bdec535bb6177d4b765a62e29"
+      },
+      "manifestSha256": "f7b712ddd1196c7f20271e47bcb4773d40345941cd90f10b1580613e35d779ce",
+      "manifestUrl": "https://github.com/L-Y-Zhing-01/dsh-writing-desk/blob/5ee4908ac20df11bdec535bb6177d4b765a62e29/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/L-Y-Zhing-01/dsh-writing-desk",
+    "commit": "5ee4908ac20df11bdec535bb6177d4b765a62e29",
+    "releaseTags": 2,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "manual_install_review",
+  "finishedAt": "2026-12-18T20:00:46.336Z"
+}

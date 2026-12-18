@@ -1,0 +1,50 @@
+{
+  "full_name": "LJH-snow/dsh-tool-context7",
+  "originalPosition": 115,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 115,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-18T20:00:55.293Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "bc01417bba3e6a5fad4b3b3622d48f9832a82d1d31d1fb9625b464bba26ed33d",
+      "url": "https://github.com/LJH-snow/dsh-tool-context7/blob/6114f0dc03b842dd9c1cc428daadc28e6de0b21e/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.zh.md",
+      "sha256": "a0f21c6430a19203c9b81e5944950e15ee81a0d3b084ad8e7e594a3933bf4290",
+      "url": "https://github.com/LJH-snow/dsh-tool-context7/blob/6114f0dc03b842dd9c1cc428daadc28e6de0b21e/README.zh.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/LJH-snow/dsh-tool-context7",
+    "commit": "6114f0dc03b842dd9c1cc428daadc28e6de0b21e",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "rootManifest": {
+    "name": "@libai168/dsh-tool-context7",
+    "version": "0.2.0",
+    "dsh": null,
+    "engines": {
+      "node": ">=22.19"
+    }
+  },
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-18T20:00:57.058Z"
+}

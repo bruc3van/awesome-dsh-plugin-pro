@@ -1,0 +1,81 @@
+{
+  "full_name": "Lee2277-t/dsh-aigc-label",
+  "originalPosition": 167,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 167,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-18T20:01:09.862Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "a905052bbcffcdf5115b275c3fd4d5d79461f73397e40de2973f5a101d681dd1",
+      "url": "https://github.com/Lee2277-t/dsh-aigc-label/blob/85ae21bc11b046cebce7953bc9c44d52c8058325/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "https://github.com/Lee2277-t/dsh-aigc-label",
+          "command": "dsh plugin add github:Lee2277-t/dsh-aigc-label",
+          "profile": "default"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-aigc-label",
+      "version": "1.4.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Lee2277-t/dsh-aigc-label",
+        "commit": "85ae21bc11b046cebce7953bc9c44d52c8058325"
+      },
+      "manifestSha256": "ea7e8f900037ea07d853b9dbccc1ba84931e3590a37c96c31eda7eaadb635013",
+      "manifestUrl": "https://github.com/Lee2277-t/dsh-aigc-label/blob/85ae21bc11b046cebce7953bc9c44d52c8058325/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.1-0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-aigc-label",
+        "versions": [
+          {
+            "version": "1.4.0",
+            "publishTimestamp": 1797163713,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Lee2277-t/dsh-aigc-label",
+              "commit": "85ae21bc11b046cebce7953bc9c44d52c8058325"
+            },
+            "engines": {
+              "dsh": ">=0.2.1-0"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "https://github.com/Lee2277-t/dsh-aigc-label",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Lee2277-t/dsh-aigc-label",
+    "commit": "85ae21bc11b046cebce7953bc9c44d52c8058325",
+    "releaseTags": 6,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-18T20:01:11.255Z"
+}

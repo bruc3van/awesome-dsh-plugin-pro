@@ -1,0 +1,50 @@
+{
+  "full_name": "LanceRingHong/mesh-memory",
+  "originalPosition": 151,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 151,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-18T20:01:05.452Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "ae68ee32ac4368a95301b644f51bbd500359dd18ee36f894e6ef4713379f2047",
+      "url": "https://github.com/LanceRingHong/mesh-memory/blob/3b54a1589d0d584c91f3157037a39778ea1ad564/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-mesh",
+      "version": "0.25.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/LanceRingHong/mesh-memory",
+        "commit": "3b54a1589d0d584c91f3157037a39778ea1ad564"
+      },
+      "manifestSha256": "c552eb14dc8c8d14cbedd1b479ffa1f7702a9129b74bcbb546ba64bd61ba9d84",
+      "manifestUrl": "https://github.com/LanceRingHong/mesh-memory/blob/3b54a1589d0d584c91f3157037a39778ea1ad564/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/LanceRingHong/mesh-memory",
+    "commit": "3b54a1589d0d584c91f3157037a39778ea1ad564",
+    "releaseTags": 36,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-18T20:01:06.694Z"
+}

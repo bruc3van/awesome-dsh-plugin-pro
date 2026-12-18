@@ -1,0 +1,50 @@
+{
+  "full_name": "LXinH3RT/dsh-deepseek-web",
+  "originalPosition": 143,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 143,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-18T20:01:03.249Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "6c17e20f246bccc4091718dbd58ef7be75f8f70d3e431faab1e5eef3b775a6a5",
+      "url": "https://github.com/LXinH3RT/dsh-deepseek-web/blob/baee72d693bac684804d97878dace76777cdfe60/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-deepseek-web",
+      "version": "2.2.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/LXinH3RT/dsh-deepseek-web",
+        "commit": "baee72d693bac684804d97878dace76777cdfe60"
+      },
+      "manifestSha256": "83c0d4b778579fc8154472834c172abf922b81248fe2286ff7f2140af4bb47d7",
+      "manifestUrl": "https://github.com/LXinH3RT/dsh-deepseek-web/blob/baee72d693bac684804d97878dace76777cdfe60/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/LXinH3RT/dsh-deepseek-web",
+    "commit": "baee72d693bac684804d97878dace76777cdfe60",
+    "releaseTags": 2,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "manual_install_review",
+  "finishedAt": "2026-12-18T20:01:04.545Z"
+}

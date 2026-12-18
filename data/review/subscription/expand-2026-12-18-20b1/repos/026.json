@@ -1,0 +1,165 @@
+{
+  "full_name": "KawaiiSparkle/dsh-newapi-pricing",
+  "originalPosition": 26,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 26,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-18T20:00:26.849Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "5f128d19e3df4fe4c915ffe1f0197f8f9475e056ee0e3c91f18b2a6359726e40",
+      "url": "https://github.com/KawaiiSparkle/dsh-newapi-pricing/blob/b1bb9a6f39a799490a3423f173a0c896d5392683/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "dsh-newapi-pricing",
+          "command": "dsh plugin --profile desktop add dsh-newapi-pricing",
+          "profile": "desktop"
+        },
+        {
+          "install": "https://github.com/KawaiiSparkle/dsh-newapi-pricing/releases/latest/download/dsh-newapi-pricing.tgz",
+          "command": "dsh plugin --profile desktop add https://github.com/KawaiiSparkle/dsh-newapi-pricing/releases/latest/download/dsh-newapi-pricing.tgz",
+          "profile": "desktop"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-newapi-pricing",
+      "version": "0.7.1",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/KawaiiSparkle/dsh-newapi-pricing",
+        "commit": "b1bb9a6f39a799490a3423f173a0c896d5392683"
+      },
+      "manifestSha256": "ddd104e85a09eefefe7443501a02c0932343a1e6121db15243bda68ef13f039c",
+      "manifestUrl": "https://github.com/KawaiiSparkle/dsh-newapi-pricing/blob/b1bb9a6f39a799490a3423f173a0c896d5392683/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.0-rc.2",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-newapi-pricing",
+        "versions": [
+          {
+            "version": "0.7.1",
+            "publishTimestamp": 1796992603,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/KawaiiSparkle/dsh-newapi-pricing",
+              "commit": "b1bb9a6f39a799490a3423f173a0c896d5392683"
+            },
+            "engines": {
+              "dsh": ">=0.2.0-rc.2"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "target": "dsh-newapi-pricing",
+      "origin": "npm",
+      "name": "dsh-newapi-pricing",
+      "status": "eligible_metadata",
+      "plugin": {
+        "name": "dsh-newapi-pricing",
+        "title": "dsh-newapi-pricing",
+        "description": "DeepSeek Harness (DSH) New-API 全功能控制台插件：中转站定价与24h可用率、11路官方榜单选型、模型验真防混流与免重启热同步配置 | New-API control plane, 11-benchmark advisor, identity check & hot DSH auto-config.",
+        "author": "KawaiiSparkle",
+        "homepage": "https://github.com/KawaiiSparkle/dsh-newapi-pricing#readme",
+        "repository": {
+          "url": "https://github.com/KawaiiSparkle/dsh-newapi-pricing"
+        },
+        "metadata": {
+          "keywords": [
+            "deepseek-harness",
+            "dsh",
+            "dsh-plugin",
+            "cordis",
+            "new-api",
+            "one-api",
+            "llm",
+            "llm-benchmark",
+            "ai-agents",
+            "pricing",
+            "model-selection",
+            "llm-pricing"
+          ]
+        },
+        "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJjdXJyZW50Q29sb3IiIHN0cm9rZS13aWR0aD0iMS44IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPjxyZWN0IHg9IjMiIHk9IjQiIHdpZHRoPSIxOCIgaGVpZ2h0PSIxNiIgcng9IjIuNSIvPjxwYXRoIGQ9Ik03IDloMTBNNyAxM2g2TTcgMTdoNCIvPjxjaXJjbGUgY3g9IjE3IiBjeT0iMTUiIHI9IjIuMiIvPjwvc3ZnPg==",
+        "versions": [
+          {
+            "version": "0.7.1",
+            "publishTimestamp": 1796932746,
+            "source": {
+              "type": "npm"
+            },
+            "engines": {
+              "dsh": ">=0.2.0-rc.2"
+            }
+          }
+        ]
+      },
+      "registrySha256": "5e044ff084ec5ff0be7709607ab2cde0c393086a6907f4e8ececfd7354727bb6",
+      "evidence": [
+        {
+          "name": "dsh-newapi-pricing",
+          "version": "0.7.1",
+          "tarball": "https://registry.npmjs.org/dsh-newapi-pricing/-/dsh-newapi-pricing-0.7.1.tgz",
+          "integrity": "sha512-Lp4md+7cp5LnUgGUP2hcFNjCI6Ymgf/Hg+YD8Fd1OZJ9tVAZItkkGbMMtScC2d7uGSpWsRM7b+x+FYv7wl7F6w=="
+        }
+      ],
+      "diagnostics": [
+        {
+          "name": "dsh-newapi-pricing",
+          "code": "icon_optimized",
+          "status": "info",
+          "reason": "内嵌 SVG 图标精简或转为不超过 72px 的 WebP",
+          "inputSha256": "2cf6197445e7e2b604b08f6397ee1e618f4c7ed1365bc6ec9cc8756eae8265bc",
+          "outputSha256": "157471cb966f64d671e8d391339c11f064cf23b4a59c2314a48c42b1072c4241",
+          "inputBytes": 294,
+          "outputBytes": 283
+        }
+      ],
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true
+    },
+    {
+      "target": "https://github.com/KawaiiSparkle/dsh-newapi-pricing/releases/latest/download/dsh-newapi-pricing.tgz",
+      "status": "unsupported_source",
+      "code": "unsupported_tarball",
+      "reason": "format-1 不支持直接 tarball 来源；需提供 npm 包或可核实的 Git 来源"
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "dsh-newapi-pricing",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    },
+    {
+      "code": "documented_target_not_mapped",
+      "target": "https://github.com/KawaiiSparkle/dsh-newapi-pricing/releases/latest/download/dsh-newapi-pricing.tgz",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/KawaiiSparkle/dsh-newapi-pricing",
+    "commit": "b1bb9a6f39a799490a3423f173a0c896d5392683",
+    "releaseTags": 2,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-18T20:00:28.472Z"
+}

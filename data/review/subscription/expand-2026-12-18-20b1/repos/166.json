@@ -1,0 +1,40 @@
+{
+  "full_name": "Lee2277-t/awesome-lee2277",
+  "originalPosition": 166,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 166,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-18T20:01:09.856Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "14adcb5b7a01a134ced3fbf9a5dcc8030e7e7903b784ea60fd073804a1e33717",
+      "url": "https://github.com/Lee2277-t/awesome-lee2277/blob/e186c0bb195325bcc57a7cbb4fcaa24ba6f8ffbe/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Lee2277-t/awesome-lee2277",
+    "commit": "e186c0bb195325bcc57a7cbb4fcaa24ba6f8ffbe",
+    "releaseTags": 2,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "rootManifest": {
+    "name": null,
+    "version": null,
+    "dsh": null,
+    "engines": null
+  },
+  "outcome": "manual_install_review",
+  "finishedAt": "2026-12-18T20:01:10.920Z"
+}

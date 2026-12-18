@@ -1,0 +1,69 @@
+{
+  "full_name": "LShang001/dsh-skill-budget",
+  "originalPosition": 135,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 135,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-18T20:01:01.205Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "e3bbcfd33a31fd34a8877e0a791b816dbf06c678c55c02c0ce44c2cdcc898395",
+      "url": "https://github.com/LShang001/dsh-skill-budget/blob/4976594ab0fc4152a58f9567a40bac0fb6d4c660/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "skill-budget",
+      "version": "0.8.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/LShang001/dsh-skill-budget",
+        "commit": "4976594ab0fc4152a58f9567a40bac0fb6d4c660"
+      },
+      "manifestSha256": "a2a4eed4de37e21e48c99604b1191a3f96bea54acdf3c71672117b20f8053708",
+      "manifestUrl": "https://github.com/LShang001/dsh-skill-budget/blob/4976594ab0fc4152a58f9567a40bac0fb6d4c660/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.2-rc.5 <0.3.0 || >=0.3.0-alpha.1 <0.4.0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "skill-budget",
+        "versions": [
+          {
+            "version": "0.8.0",
+            "publishTimestamp": 1797044506,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/LShang001/dsh-skill-budget",
+              "commit": "4976594ab0fc4152a58f9567a40bac0fb6d4c660"
+            },
+            "engines": {
+              "dsh": ">=0.2.2-rc.5 <0.3.0 || >=0.3.0-alpha.1 <0.4.0"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/LShang001/dsh-skill-budget",
+    "commit": "4976594ab0fc4152a58f9567a40bac0fb6d4c660",
+    "releaseTags": 2,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-18T20:01:02.603Z"
+}

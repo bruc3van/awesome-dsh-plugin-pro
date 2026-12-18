@@ -1,0 +1,66 @@
+{
+  "full_name": "Landau1994/dsh-yinji",
+  "originalPosition": 152,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 152,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-18T20:01:05.849Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "9e69b9b07a1398d6b46c82993c7f2bdb835b5470460f87ed60975a9de68add91",
+      "url": "https://github.com/Landau1994/dsh-yinji/blob/7fb302adfc58ec09e3801fc381d3d678b8b761c6/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-yinji",
+      "version": "0.2.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Landau1994/dsh-yinji",
+        "commit": "7fb302adfc58ec09e3801fc381d3d678b8b761c6"
+      },
+      "manifestSha256": "9c68351ce1a5845ab36debd5d19464ced15fda7ffab5c9aac3cbec8bc27c7de2",
+      "manifestUrl": "https://github.com/Landau1994/dsh-yinji/blob/7fb302adfc58ec09e3801fc381d3d678b8b761c6/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-yinji",
+        "versions": [
+          {
+            "version": "0.2.0",
+            "publishTimestamp": 1793694925,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Landau1994/dsh-yinji",
+              "commit": "7fb302adfc58ec09e3801fc381d3d678b8b761c6"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Landau1994/dsh-yinji",
+    "commit": "7fb302adfc58ec09e3801fc381d3d678b8b761c6",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-18T20:01:07.201Z"
+}

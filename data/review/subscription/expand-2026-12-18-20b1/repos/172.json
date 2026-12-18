@@ -1,0 +1,89 @@
+{
+  "full_name": "Lee2277-t/dsh-resolve",
+  "originalPosition": 172,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 172,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-18T20:01:10.069Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "e9fd67db8edab6fe0cb92f0a749b7fe393454149b04e025d67caddb440385998",
+      "url": "https://github.com/Lee2277-t/dsh-resolve/blob/6e99c6039ea6bd5c200c38db82919be3feafaa82/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "https://github.com/Lee2277-t/dsh-resolve",
+          "command": "dsh plugin --profile <profile> add github:Lee2277-t/dsh-resolve",
+          "profile": "default"
+        }
+      ]
+    },
+    {
+      "path": "README.en.md",
+      "sha256": "a4c96a88b3dc93a67a9826a28acd30de47b7fdd02b49930d4b58e616b17e2774",
+      "url": "https://github.com/Lee2277-t/dsh-resolve/blob/6e99c6039ea6bd5c200c38db82919be3feafaa82/README.en.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@lee2277/dsh-resolve",
+      "version": "0.2.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Lee2277-t/dsh-resolve",
+        "commit": "6e99c6039ea6bd5c200c38db82919be3feafaa82"
+      },
+      "manifestSha256": "64c6819e106e963ad5844d828640b8fc719b005f6646bd97ff91f2200ea8d68d",
+      "manifestUrl": "https://github.com/Lee2277-t/dsh-resolve/blob/6e99c6039ea6bd5c200c38db82919be3feafaa82/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=1.22.0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": false,
+      "plugin": {
+        "name": "@lee2277/dsh-resolve",
+        "versions": [
+          {
+            "version": "0.2.0",
+            "publishTimestamp": 1796834022,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Lee2277-t/dsh-resolve",
+              "commit": "6e99c6039ea6bd5c200c38db82919be3feafaa82"
+            },
+            "engines": {
+              "dsh": ">=1.22.0"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "https://github.com/Lee2277-t/dsh-resolve",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Lee2277-t/dsh-resolve",
+    "commit": "6e99c6039ea6bd5c200c38db82919be3feafaa82",
+    "releaseTags": 2,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-18T20:01:11.582Z"
+}

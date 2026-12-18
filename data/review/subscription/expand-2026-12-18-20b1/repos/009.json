@@ -1,0 +1,176 @@
+{
+  "full_name": "Gauss-long/dsh-chat-cleaner",
+  "originalPosition": 9,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 9,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-18T20:00:20.251Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "98d184f11fcb1ab81969bab407fe9d4cc6c4bef570b2010c7a6a10102f3122fb",
+      "url": "https://github.com/Gauss-long/dsh-chat-cleaner/blob/ce4c0311a659d6612fdc1481ccff266e5681a188/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "dsh-chat-cleaner",
+          "command": "dsh plugin --profile desktop add dsh-chat-cleaner",
+          "profile": "desktop"
+        },
+        {
+          "install": "https://github.com/Gauss-long/dsh-chat-cleaner",
+          "command": "dsh plugin --profile desktop add github:Gauss-long/dsh-chat-cleaner",
+          "profile": "desktop"
+        }
+      ]
+    },
+    {
+      "path": "README_ZH.md",
+      "sha256": "7ce907372145c6f2c3c5a0fa1ff7bd1abafefe82a290d549ec44ce280be0f162",
+      "url": "https://github.com/Gauss-long/dsh-chat-cleaner/blob/ce4c0311a659d6612fdc1481ccff266e5681a188/README_ZH.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "dsh-chat-cleaner",
+          "command": "dsh plugin --profile desktop add dsh-chat-cleaner",
+          "profile": "desktop"
+        },
+        {
+          "install": "https://github.com/Gauss-long/dsh-chat-cleaner",
+          "command": "dsh plugin --profile desktop add github:Gauss-long/dsh-chat-cleaner",
+          "profile": "desktop"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-chat-cleaner",
+      "version": "0.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Gauss-long/dsh-chat-cleaner",
+        "commit": "ce4c0311a659d6612fdc1481ccff266e5681a188"
+      },
+      "manifestSha256": "4af25d5e3a7ae9a03fa262f3239e4b22cf6fd36f28b68d61589e939d05ad17af",
+      "manifestUrl": "https://github.com/Gauss-long/dsh-chat-cleaner/blob/ce4c0311a659d6612fdc1481ccff266e5681a188/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.3.0-rc.1 <0.4.0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": false,
+      "plugin": {
+        "name": "dsh-chat-cleaner",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1797343540,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Gauss-long/dsh-chat-cleaner",
+              "commit": "ce4c0311a659d6612fdc1481ccff266e5681a188"
+            },
+            "engines": {
+              "dsh": ">=0.3.0-rc.1 <0.4.0"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "target": "dsh-chat-cleaner",
+      "origin": "npm",
+      "name": "dsh-chat-cleaner",
+      "status": "eligible_metadata",
+      "plugin": {
+        "name": "dsh-chat-cleaner",
+        "title": "dsh-chat-cleaner",
+        "description": "DeepSeek Harness (DSH) plugin to permanently delete conversations (moving beyond archive-only) with selective cleanup of uploaded attachments, generated files/folders, and bound workspaces.",
+        "author": "Gauss-long",
+        "homepage": "https://github.com/Gauss-long/dsh-chat-cleaner#readme",
+        "repository": {
+          "url": "https://github.com/Gauss-long/dsh-chat-cleaner"
+        },
+        "metadata": {
+          "keywords": [
+            "deepseek",
+            "deepseek-harness",
+            "harness",
+            "dsh",
+            "dsh-plugin",
+            "conversation",
+            "session",
+            "cleanup",
+            "delete",
+            "trash"
+          ]
+        },
+        "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjggMTI4IiBmaWxsPSJub25lIj48cmVjdCB4PSIxMiIgeT0iMTIiIHdpZHRoPSIxMDQiIGhlaWdodD0iMTA0IiByeD0iMjQiIGZpbGw9IiMxODE4MUIiIHN0cm9rZT0iIzNGM0Y0NiIgc3Ryb2tlLXdpZHRoPSIyIi8+PHBhdGggZD0iTTMyIDM2QzMyIDMwLjQ3NzIgMzYuNDc3MiAyNiA0MiAyNkg4NkM5MS41MjI4IDI2IDk2IDMwLjQ3NzIgOTYgMzZWNjhDOTYgNzMuNTIyOCA5MS41MjI4IDc4IDg2IDc4SDU2TDQwIDkwVjc4SDQyQzM2LjQ3NzIgNzggMzIgNzMuNTIyOCAzMiA2OFYzNloiIGZpbGw9IiMyNzI3MkEiIHN0cm9rZT0iIzYwQTVGQSIgc3Ryb2tlLXdpZHRoPSIzLjUiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48Y2lyY2xlIGN4PSI4OCIgY3k9Ijg0IiByPSIyMiIgZmlsbD0iI0RDMjYyNiIgc3Ryb2tlPSIjMTgxODFCIiBzdHJva2Utd2lkdGg9IjQiLz48cGF0aCBkPSJNODAgNzhIOTZNODQgNzhWNzVDODQgNzQuNDQ3NyA4NC40NDc3IDc0IDg1IDc0SDkxQzkxLjU1MjMgNzQgOTIgNzQuNDQ3NyA5MiA3NVY3OE04Mi41IDgxTDgzLjUgOTIuNUM4My41NCA5My4wNSA4NCA5My41IDg0LjU1IDkzLjVIOTEuNDVDOTIgOTMuNSA5Mi40NiA5My4wNSA5Mi41IDkyLjVMOTMuNSA4MSIgc3Ryb2tlPSIjRkZGRkZGIiBzdHJva2Utd2lkdGg9IjIuNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PC9zdmc+",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1797344657,
+            "source": {
+              "type": "npm"
+            },
+            "engines": {
+              "dsh": ">=0.3.0-rc.1 <0.4.0"
+            }
+          }
+        ]
+      },
+      "registrySha256": "1f4ee7247d429decfb1a47c38874942b16d70319bb4a6a20fdda6a761d6e84b2",
+      "evidence": [
+        {
+          "name": "dsh-chat-cleaner",
+          "version": "0.1.0",
+          "tarball": "https://registry.npmjs.org/dsh-chat-cleaner/-/dsh-chat-cleaner-0.1.0.tgz",
+          "integrity": "sha512-7f99G1pQMxtXzZwFx6tfcoTFvG+QFDpbU+0sSAhUeLQskpx2TMgQ70wo4IJ6PdHZNlXkx+4rLstD9EHAB0Ctow=="
+        }
+      ],
+      "diagnostics": [
+        {
+          "name": "dsh-chat-cleaner",
+          "code": "icon_optimized",
+          "status": "info",
+          "reason": "内嵌 SVG 图标精简或转为不超过 72px 的 WebP",
+          "inputSha256": "a334382e4bda697b8aa38ae4483d3b9ebb2b21a480b0b674b5d05223449a48fb",
+          "outputSha256": "a7035b12280cb7d5557c66554e64ac79819868e611bef36b8bf1a5bcdc0c14c3",
+          "inputBytes": 776,
+          "outputBytes": 762
+        }
+      ],
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": false
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "dsh-chat-cleaner",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    },
+    {
+      "code": "documented_target_not_mapped",
+      "target": "https://github.com/Gauss-long/dsh-chat-cleaner",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Gauss-long/dsh-chat-cleaner",
+    "commit": "ce4c0311a659d6612fdc1481ccff266e5681a188",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-18T20:00:22.272Z"
+}

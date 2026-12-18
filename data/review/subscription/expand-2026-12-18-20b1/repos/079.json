@@ -1,0 +1,50 @@
+{
+  "full_name": "KunWu1980/dsh-books-plugin",
+  "originalPosition": 79,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 79,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-18T20:00:44.081Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "335984cd2dbb25acc6a180690328425549abba1715de51b7d97f6e298371faa4",
+      "url": "https://github.com/KunWu1980/dsh-books-plugin/blob/4e70052f2232cdd0f5734376808bdbcc292d1219/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-books-plugin",
+      "version": "1.3.2",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/KunWu1980/dsh-books-plugin",
+        "commit": "4e70052f2232cdd0f5734376808bdbcc292d1219"
+      },
+      "manifestSha256": "a94cb80fc0538111440e6e2c6e1f55b0b493f447898f38f2f754beef5677e8c2",
+      "manifestUrl": "https://github.com/KunWu1980/dsh-books-plugin/blob/4e70052f2232cdd0f5734376808bdbcc292d1219/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/KunWu1980/dsh-books-plugin",
+    "commit": "4e70052f2232cdd0f5734376808bdbcc292d1219",
+    "releaseTags": 2,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-18T20:00:45.338Z"
+}

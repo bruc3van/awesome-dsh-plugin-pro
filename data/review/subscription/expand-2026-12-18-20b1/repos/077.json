@@ -1,0 +1,66 @@
+{
+  "full_name": "Kun-Fox/dsh-foxy-weibo",
+  "originalPosition": 77,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 77,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-18T20:00:43.801Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "075ad89623023116d9c5a0e2ab17dca5d96f3860b81cc73c7b31301afbfd4f4b",
+      "url": "https://github.com/Kun-Fox/dsh-foxy-weibo/blob/6a4ede0bb676aefa165735d8ad95cabc5b1f98c6/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-foxy-weibo",
+      "version": "0.3.22",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Kun-Fox/dsh-foxy-weibo",
+        "commit": "6a4ede0bb676aefa165735d8ad95cabc5b1f98c6"
+      },
+      "manifestSha256": "a2445a19e76a5c0746ace9c16a23cb2d649a731d927be049ed9d43535ef1aa79",
+      "manifestUrl": "https://github.com/Kun-Fox/dsh-foxy-weibo/blob/6a4ede0bb676aefa165735d8ad95cabc5b1f98c6/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-foxy-weibo",
+        "versions": [
+          {
+            "version": "0.3.22",
+            "publishTimestamp": 1797452688,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Kun-Fox/dsh-foxy-weibo",
+              "commit": "6a4ede0bb676aefa165735d8ad95cabc5b1f98c6"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Kun-Fox/dsh-foxy-weibo",
+    "commit": "6a4ede0bb676aefa165735d8ad95cabc5b1f98c6",
+    "releaseTags": 24,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-18T20:00:45.078Z"
+}

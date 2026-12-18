@@ -1,0 +1,81 @@
+{
+  "full_name": "Kascox/dsh-toolkit-contract-dashboard",
+  "originalPosition": 19,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 19,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-18T20:00:24.706Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "0f693fa80f947724600c8854df263077e04082c31e19ae64a0e85bf15472091a",
+      "url": "https://github.com/Kascox/dsh-toolkit-contract-dashboard/blob/f2c6df79b2dd536d00e4ee12f7b9847049ce0fb8/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "https://github.com/Kascox/dsh-toolkit-contract-dashboard",
+          "command": "dsh plugin --profile <profile> add github:Kascox/dsh-toolkit-contract-dashboard",
+          "profile": "default"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-toolkit-contract-dashboard",
+      "version": "0.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Kascox/dsh-toolkit-contract-dashboard",
+        "commit": "f2c6df79b2dd536d00e4ee12f7b9847049ce0fb8"
+      },
+      "manifestSha256": "c3fde3c03d0c845fee3c9b9129e8190787afc4ac4f06051190586c9e06540b92",
+      "manifestUrl": "https://github.com/Kascox/dsh-toolkit-contract-dashboard/blob/f2c6df79b2dd536d00e4ee12f7b9847049ce0fb8/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": "0.3.0-rc.2",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": false,
+      "plugin": {
+        "name": "dsh-toolkit-contract-dashboard",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1797509685,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Kascox/dsh-toolkit-contract-dashboard",
+              "commit": "f2c6df79b2dd536d00e4ee12f7b9847049ce0fb8"
+            },
+            "engines": {
+              "dsh": "0.3.0-rc.2"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "https://github.com/Kascox/dsh-toolkit-contract-dashboard",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Kascox/dsh-toolkit-contract-dashboard",
+    "commit": "f2c6df79b2dd536d00e4ee12f7b9847049ce0fb8",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-18T20:00:26.138Z"
+}

@@ -1,0 +1,50 @@
+{
+  "full_name": "LJH-snow/dsh-tool-memory",
+  "originalPosition": 120,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 120,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-18T20:00:56.954Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "b70e419745776a97a42c91b6b1a5b81c0138c3b3383d76a9f937326091baac11",
+      "url": "https://github.com/LJH-snow/dsh-tool-memory/blob/653fca8f2eed357c70d9086a03a7937a8e6374a1/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.zh.md",
+      "sha256": "8b9149670bf57e3f1bb665b884d5170d8bd0c22ad9c00386c7d13e3f43aca333",
+      "url": "https://github.com/LJH-snow/dsh-tool-memory/blob/653fca8f2eed357c70d9086a03a7937a8e6374a1/README.zh.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/LJH-snow/dsh-tool-memory",
+    "commit": "653fca8f2eed357c70d9086a03a7937a8e6374a1",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "rootManifest": {
+    "name": "@libai168/dsh-tool-memory",
+    "version": "0.1.0",
+    "dsh": null,
+    "engines": {
+      "node": ">=22.19"
+    }
+  },
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-18T20:01:01.824Z"
+}

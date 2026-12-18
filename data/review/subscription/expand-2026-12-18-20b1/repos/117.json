@@ -1,0 +1,50 @@
+{
+  "full_name": "LJH-snow/dsh-tool-firecrawl",
+  "originalPosition": 117,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 117,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-18T20:00:55.560Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "63f04317be1ca68f47e02f3381d7f9006b3c73254be5e914b0619125df4f2da7",
+      "url": "https://github.com/LJH-snow/dsh-tool-firecrawl/blob/f180406f1de3cd344ea1e9c2deffce68d67fb746/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.zh.md",
+      "sha256": "6452e0798b05ee29b0359083dc4cca2f5d322b6d30eb857011b7d32647453433",
+      "url": "https://github.com/LJH-snow/dsh-tool-firecrawl/blob/f180406f1de3cd344ea1e9c2deffce68d67fb746/README.zh.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/LJH-snow/dsh-tool-firecrawl",
+    "commit": "f180406f1de3cd344ea1e9c2deffce68d67fb746",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "rootManifest": {
+    "name": "@libai168/dsh-tool-firecrawl",
+    "version": "0.2.0",
+    "dsh": null,
+    "engines": {
+      "node": ">=22.19"
+    }
+  },
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-18T20:00:57.297Z"
+}

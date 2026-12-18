@@ -1,0 +1,50 @@
+{
+  "full_name": "LJH-snow/dsh-tool-browser",
+  "originalPosition": 113,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 113,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-18T20:00:54.036Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "d2d394fbed40b44187571284842a222abc0b0680cdd912555594b5d97333da06",
+      "url": "https://github.com/LJH-snow/dsh-tool-browser/blob/6fddee7c82c66a69b0a8a43338bb34e0b3c133bb/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.zh.md",
+      "sha256": "9a7599530b7630eadcbcbcaec308ce8a80eefedd31c29e85f17fc60899ebc2f2",
+      "url": "https://github.com/LJH-snow/dsh-tool-browser/blob/6fddee7c82c66a69b0a8a43338bb34e0b3c133bb/README.zh.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/LJH-snow/dsh-tool-browser",
+    "commit": "6fddee7c82c66a69b0a8a43338bb34e0b3c133bb",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "rootManifest": {
+    "name": "@libai168/dsh-tool-browser",
+    "version": "0.1.0",
+    "dsh": null,
+    "engines": {
+      "node": ">=22.19"
+    }
+  },
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-18T20:00:55.559Z"
+}

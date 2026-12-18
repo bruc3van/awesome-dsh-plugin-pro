@@ -1,0 +1,50 @@
+{
+  "full_name": "LJH-snow/dsh-tool-stripe",
+  "originalPosition": 126,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 126,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-18T20:00:58.651Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "35045b4485d69a9c55b14dbedff01dce8b40c706a40bb4c424704cff9368e735",
+      "url": "https://github.com/LJH-snow/dsh-tool-stripe/blob/0cada8f7b63673cf9688725bac6cacc200e95fc5/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.zh.md",
+      "sha256": "03cc2dd87ed70bd80cb0c889ab0f4705909139430b4359c8b810157ba5f8725e",
+      "url": "https://github.com/LJH-snow/dsh-tool-stripe/blob/0cada8f7b63673cf9688725bac6cacc200e95fc5/README.zh.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/LJH-snow/dsh-tool-stripe",
+    "commit": "0cada8f7b63673cf9688725bac6cacc200e95fc5",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "rootManifest": {
+    "name": "@libai168/dsh-tool-stripe",
+    "version": "0.3.0",
+    "dsh": null,
+    "engines": {
+      "node": ">=22.19"
+    }
+  },
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-18T20:01:00.208Z"
+}

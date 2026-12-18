@@ -1,0 +1,50 @@
+{
+  "full_name": "LJH-snow/dsh-tool-microsoft-365",
+  "originalPosition": 121,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 121,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-18T20:00:57.059Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "81b20f2cbbf0497b3e73a5f2812c2f5bdc62541cde4b4e59d98443567213da35",
+      "url": "https://github.com/LJH-snow/dsh-tool-microsoft-365/blob/aea8239af091726db6cb007e199ebf83cd6b5aae/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.zh.md",
+      "sha256": "6a5418e1fc1f755a2309f37bdac18ce4a5c2c6a92e9785951a274cec21f94598",
+      "url": "https://github.com/LJH-snow/dsh-tool-microsoft-365/blob/aea8239af091726db6cb007e199ebf83cd6b5aae/README.zh.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/LJH-snow/dsh-tool-microsoft-365",
+    "commit": "aea8239af091726db6cb007e199ebf83cd6b5aae",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "rootManifest": {
+    "name": "@libai168/dsh-tool-microsoft-365",
+    "version": "0.1.0",
+    "dsh": null,
+    "engines": {
+      "node": ">=22.19"
+    }
+  },
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-18T20:00:58.651Z"
+}

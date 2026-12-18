@@ -1,0 +1,69 @@
+{
+  "full_name": "JXY001A/dsh-learning-tutor",
+  "originalPosition": 15,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 15,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-18T20:00:23.270Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "cfe3f4f50214baf066d8731c33462b82e30675fcfebd83a0a1d21f0d99a674ae",
+      "url": "https://github.com/JXY001A/dsh-learning-tutor/blob/09acdfd74781699b5a6a072adadbe81a700182e0/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-learning-tutor",
+      "version": "0.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/JXY001A/dsh-learning-tutor",
+        "commit": "09acdfd74781699b5a6a072adadbe81a700182e0"
+      },
+      "manifestSha256": "a0bae95ee915d6548ab003c9d26ade4d0a5725e7830b021fd91269488c795a9c",
+      "manifestUrl": "https://github.com/JXY001A/dsh-learning-tutor/blob/09acdfd74781699b5a6a072adadbe81a700182e0/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": "^0.3.0-rc.3",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": false,
+      "plugin": {
+        "name": "dsh-learning-tutor",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1797479066,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/JXY001A/dsh-learning-tutor",
+              "commit": "09acdfd74781699b5a6a072adadbe81a700182e0"
+            },
+            "engines": {
+              "dsh": "^0.3.0-rc.3"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/JXY001A/dsh-learning-tutor",
+    "commit": "09acdfd74781699b5a6a072adadbe81a700182e0",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-18T20:00:24.705Z"
+}

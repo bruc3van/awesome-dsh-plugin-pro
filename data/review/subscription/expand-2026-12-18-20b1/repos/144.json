@@ -1,0 +1,77 @@
+{
+  "full_name": "LXinH3RT/dsh-readme",
+  "originalPosition": 144,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 144,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-18T20:01:03.495Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "e9ec8bc3b5d0fb4b601e4ebf48e38a6a792b993d1510170d84c1815482c2a95f",
+      "url": "https://github.com/LXinH3RT/dsh-readme/blob/56f62b439b44d05fab77cc73d6d944fee7234994/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    },
+    {
+      "path": "README.zh.md",
+      "sha256": "86c81a52cce3e3a65002cb581dd8bae4bd5c7bf0f4b6d162355bb3e3dac81a30",
+      "url": "https://github.com/LXinH3RT/dsh-readme/blob/56f62b439b44d05fab77cc73d6d944fee7234994/README.zh.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-readme",
+      "version": "0.2.1",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/LXinH3RT/dsh-readme",
+        "commit": "56f62b439b44d05fab77cc73d6d944fee7234994"
+      },
+      "manifestSha256": "5c8a9b6bead74a0d1cbf76e4f8ed72485863469f1d5138ad9cf409dceb07db2d",
+      "manifestUrl": "https://github.com/LXinH3RT/dsh-readme/blob/56f62b439b44d05fab77cc73d6d944fee7234994/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.1.7-rc.2",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-readme",
+        "versions": [
+          {
+            "version": "0.2.1",
+            "publishTimestamp": 1793951813,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/LXinH3RT/dsh-readme",
+              "commit": "56f62b439b44d05fab77cc73d6d944fee7234994"
+            },
+            "engines": {
+              "dsh": ">=0.1.7-rc.2"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/LXinH3RT/dsh-readme",
+    "commit": "56f62b439b44d05fab77cc73d6d944fee7234994",
+    "releaseTags": 4,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-18T20:01:05.151Z"
+}

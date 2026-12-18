@@ -1,0 +1,50 @@
+{
+  "full_name": "LJH-snow/dsh-tool-cloudflare",
+  "originalPosition": 114,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 114,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-18T20:00:54.628Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "84a4ac52d519450aaffd609749e39f225378604332a820ca9a474286d6655f85",
+      "url": "https://github.com/LJH-snow/dsh-tool-cloudflare/blob/a5e041694a4b2cde434cd9318d9ac8b9c5b1edfb/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.zh.md",
+      "sha256": "4177b519f85fbf6b1a2d972ffb977773bbb70ad490d98c23e377e0893fc4a644",
+      "url": "https://github.com/LJH-snow/dsh-tool-cloudflare/blob/a5e041694a4b2cde434cd9318d9ac8b9c5b1edfb/README.zh.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/LJH-snow/dsh-tool-cloudflare",
+    "commit": "a5e041694a4b2cde434cd9318d9ac8b9c5b1edfb",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "rootManifest": {
+    "name": "@libai168/dsh-tool-cloudflare",
+    "version": "0.2.0",
+    "dsh": null,
+    "engines": {
+      "node": ">=22.19"
+    }
+  },
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-18T20:00:56.308Z"
+}

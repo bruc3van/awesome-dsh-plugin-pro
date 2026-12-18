@@ -1,0 +1,69 @@
+{
+  "full_name": "KitlingKittyRabbit/dsh-whale-watch",
+  "originalPosition": 56,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 56,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-18T20:00:37.910Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "a5e529ecb55e8de14e19f2d4bd269c5552c0268d7047c0688d6e289219b1e05c",
+      "url": "https://github.com/KitlingKittyRabbit/dsh-whale-watch/blob/61edac6ea0bd0283bf8773cc375fc753f7eb79d2/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-dafeiyu-patrol",
+      "version": "0.9.4",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/KitlingKittyRabbit/dsh-whale-watch",
+        "commit": "61edac6ea0bd0283bf8773cc375fc753f7eb79d2"
+      },
+      "manifestSha256": "8106eaeaab7843ef9b17b3c24244571e3fdda1cdaaa8c127d3a292bbe673e5b3",
+      "manifestUrl": "https://github.com/KitlingKittyRabbit/dsh-whale-watch/blob/61edac6ea0bd0283bf8773cc375fc753f7eb79d2/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": "0.2.0-rc.2 || 0.2.1-rc.5 || 0.2.2-rc.1",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-dafeiyu-patrol",
+        "versions": [
+          {
+            "version": "0.9.4",
+            "publishTimestamp": 1794312355,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/KitlingKittyRabbit/dsh-whale-watch",
+              "commit": "61edac6ea0bd0283bf8773cc375fc753f7eb79d2"
+            },
+            "engines": {
+              "dsh": "0.2.0-rc.2 || 0.2.1-rc.5 || 0.2.2-rc.1"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/KitlingKittyRabbit/dsh-whale-watch",
+    "commit": "61edac6ea0bd0283bf8773cc375fc753f7eb79d2",
+    "releaseTags": 9,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-18T20:00:39.395Z"
+}

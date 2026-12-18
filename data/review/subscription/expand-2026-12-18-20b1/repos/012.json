@@ -1,0 +1,169 @@
+{
+  "full_name": "Haoming0311/dsh-deferred-approvals",
+  "originalPosition": 12,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 12,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-18T20:00:22.272Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "fb9fabbd5ef1c35a017be7dff77842b22654d713e48279768ed5813810217833",
+      "url": "https://github.com/Haoming0311/dsh-deferred-approvals/blob/6355a286667b206d82bb53ae50ff0dd963f59aaa/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "dsh-deferred-approvals",
+          "command": "dsh plugin --profile web add dsh-deferred-approvals",
+          "profile": "web"
+        }
+      ]
+    },
+    {
+      "path": "README.en.md",
+      "sha256": "70ae66e5c4b01ca1e33c37b4ec3f4db5b5a7ef45b13220e6477faf88935565e7",
+      "url": "https://github.com/Haoming0311/dsh-deferred-approvals/blob/6355a286667b206d82bb53ae50ff0dd963f59aaa/README.en.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "https://github.com/Haoming0311/dsh-deferred-approvals",
+          "command": "dsh plugin --profile web add github:Haoming0311/dsh-deferred-approvals",
+          "profile": "web"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-deferred-approvals",
+      "version": "0.4.7",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Haoming0311/dsh-deferred-approvals",
+        "commit": "6355a286667b206d82bb53ae50ff0dd963f59aaa"
+      },
+      "manifestSha256": "006dfb6b75b8ec2c7285523b50c424701aa19124ae9dcafe448646cc7af3925d",
+      "manifestUrl": "https://github.com/Haoming0311/dsh-deferred-approvals/blob/6355a286667b206d82bb53ae50ff0dd963f59aaa/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.1-0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-deferred-approvals",
+        "versions": [
+          {
+            "version": "0.4.7",
+            "publishTimestamp": 1797555405,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Haoming0311/dsh-deferred-approvals",
+              "commit": "6355a286667b206d82bb53ae50ff0dd963f59aaa"
+            },
+            "engines": {
+              "dsh": ">=0.2.1-0"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "target": "dsh-deferred-approvals",
+      "origin": "npm",
+      "name": "dsh-deferred-approvals",
+      "status": "eligible_metadata",
+      "plugin": {
+        "name": "dsh-deferred-approvals",
+        "title": {
+          "en": "Deferred Approvals",
+          "zh": "非阻塞审批"
+        },
+        "description": {
+          "en": "Pending approvals stay answerable while the model keeps working; approve later, retry the original call, and allow same-class requests for this conversation.",
+          "zh": "审批请求挂起后模型继续干活：待办随时可批，批准后可重试原调用，并支持本对话同类放行。"
+        },
+        "homepage": "https://github.com/Haoming0311/dsh-deferred-approvals#readme",
+        "repository": {
+          "url": "https://github.com/Haoming0311/dsh-deferred-approvals"
+        },
+        "metadata": {
+          "keywords": [
+            "dsh",
+            "dsh-plugin",
+            "deepseek-harness",
+            "approval",
+            "permission",
+            "non-blocking",
+            "questions",
+            "preset"
+          ]
+        },
+        "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCIgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0Ij48cmVjdCB4PSI0IiB5PSI0IiB3aWR0aD0iNTYiIGhlaWdodD0iNTYiIHJ4PSIxNCIgZmlsbD0iIzFmM2E1ZiIvPjxwYXRoIGQ9Ik0zMiAxNGwxMyA1djExYzAgOS01LjYgMTYuNC0xMyAxOS03LjQtMi42LTEzLTEwLTEzLTE5VjE5bDEzLTV6IiBmaWxsPSIjZjBiNDI5Ii8+PGNpcmNsZSBjeD0iMzIiIGN5PSIzMCIgcj0iOC41IiBmaWxsPSIjMWYzYTVmIi8+PHBhdGggZD0iTTMyIDI0LjV2Nmw0IDIuNCIgc3Ryb2tlPSIjZjBiNDI5IiBzdHJva2Utd2lkdGg9IjIuNiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBmaWxsPSJub25lIi8+PC9zdmc+",
+        "versions": [
+          {
+            "version": "0.4.7",
+            "publishTimestamp": 1797555685,
+            "source": {
+              "type": "npm"
+            },
+            "engines": {
+              "dsh": ">=0.2.1-0"
+            }
+          }
+        ]
+      },
+      "registrySha256": "59cad7da2e3fee849d5a48b720b08ea8f6792395038a16d0bf01e1011afbcb98",
+      "evidence": [
+        {
+          "name": "dsh-deferred-approvals",
+          "version": "0.4.7",
+          "tarball": "https://registry.npmjs.org/dsh-deferred-approvals/-/dsh-deferred-approvals-0.4.7.tgz",
+          "integrity": "sha512-UxtbGJwM5ooOMqKptupOz3eLpUkphGLNysZ+1dzvs/o6SfnDEmrcMYGpq/tpAHW0UXImPgq1id/C/hMHf/l1rg=="
+        }
+      ],
+      "diagnostics": [
+        {
+          "name": "dsh-deferred-approvals",
+          "code": "icon_optimized",
+          "status": "info",
+          "reason": "内嵌 SVG 图标精简或转为不超过 72px 的 WebP",
+          "inputSha256": "513e90c837782aad2100feff060ab49ee661b48777bbe014feb95bf47056daf2",
+          "outputSha256": "5bc84699dc249b541076e9298d604e3fc4b2971c4c27dfd2f475f372b22a5a05",
+          "inputBytes": 404,
+          "outputBytes": 390
+        }
+      ],
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "dsh-deferred-approvals",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    },
+    {
+      "code": "documented_target_not_mapped",
+      "target": "https://github.com/Haoming0311/dsh-deferred-approvals",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Haoming0311/dsh-deferred-approvals",
+    "commit": "6355a286667b206d82bb53ae50ff0dd963f59aaa",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-18T20:00:24.005Z"
+}

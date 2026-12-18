@@ -1,0 +1,66 @@
+{
+  "full_name": "LLL-lyh0/dsh-accelerator",
+  "originalPosition": 127,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 127,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-18T20:00:58.676Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "a4eb8b5340e75117dd52384a40cf396a080a1e26b9acda27d678b60cf4811088",
+      "url": "https://github.com/LLL-lyh0/dsh-accelerator/blob/082d01022de8a4414d6aa9e33117a81a3ce433fc/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-accelerator",
+      "version": "0.3.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/LLL-lyh0/dsh-accelerator",
+        "commit": "082d01022de8a4414d6aa9e33117a81a3ce433fc"
+      },
+      "manifestSha256": "83bf43a33e6ceca1f1d22d1fb586798ff52d656be6ae1a5986de3599a8b09514",
+      "manifestUrl": "https://github.com/LLL-lyh0/dsh-accelerator/blob/082d01022de8a4414d6aa9e33117a81a3ce433fc/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-accelerator",
+        "versions": [
+          {
+            "version": "0.3.0",
+            "publishTimestamp": 1796720688,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/LLL-lyh0/dsh-accelerator",
+              "commit": "082d01022de8a4414d6aa9e33117a81a3ce433fc"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/LLL-lyh0/dsh-accelerator",
+    "commit": "082d01022de8a4414d6aa9e33117a81a3ce433fc",
+    "releaseTags": 3,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-18T20:01:00.080Z"
+}

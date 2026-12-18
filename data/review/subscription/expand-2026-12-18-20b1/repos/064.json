@@ -1,0 +1,69 @@
+{
+  "full_name": "KostyaLin514/dsh-requirement-panel",
+  "originalPosition": 64,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 64,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-18T20:00:39.956Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "8179f5e4d54703a3056ef8ef40d939e8c44189286daedb9c6bbc6d432e30e029",
+      "url": "https://github.com/KostyaLin514/dsh-requirement-panel/blob/7399c3f2fb04ac656aabdc6a02d454d16d0da38d/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-requirement-panel",
+      "version": "1.0.1",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/KostyaLin514/dsh-requirement-panel",
+        "commit": "7399c3f2fb04ac656aabdc6a02d454d16d0da38d"
+      },
+      "manifestSha256": "d5aad4801f375b8a957a0757f05b0d37ef147086459cbd8246a2c097fe8d5b0d",
+      "manifestUrl": "https://github.com/KostyaLin514/dsh-requirement-panel/blob/7399c3f2fb04ac656aabdc6a02d454d16d0da38d/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.2-rc.5",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-requirement-panel",
+        "versions": [
+          {
+            "version": "1.0.1",
+            "publishTimestamp": 1796610274,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/KostyaLin514/dsh-requirement-panel",
+              "commit": "7399c3f2fb04ac656aabdc6a02d454d16d0da38d"
+            },
+            "engines": {
+              "dsh": ">=0.2.2-rc.5"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/KostyaLin514/dsh-requirement-panel",
+    "commit": "7399c3f2fb04ac656aabdc6a02d454d16d0da38d",
+    "releaseTags": 2,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-18T20:00:41.305Z"
+}

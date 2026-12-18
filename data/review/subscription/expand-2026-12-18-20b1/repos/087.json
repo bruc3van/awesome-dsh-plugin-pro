@@ -1,0 +1,68 @@
+{
+  "full_name": "LBL667/dsh-image-engine",
+  "originalPosition": 87,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 87,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-18T20:00:46.726Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "2afa3934240241e05a0e97fd2d395b87631a5078a0577e5821ad24409747fbbc",
+      "url": "https://github.com/LBL667/dsh-image-engine/blob/f8e19f7d0fc847b558977786d71abb338917adbf/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "dsh-image-engine",
+          "command": "dsh plugin add dsh-image-engine",
+          "profile": "default"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-image-engine",
+      "version": "0.2.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/LBL667/dsh-image-engine",
+        "commit": "f8e19f7d0fc847b558977786d71abb338917adbf"
+      },
+      "manifestSha256": "9fb55b3ccfe84942f2ff1f0d0dc337092facf2ef9d8751df15eeca324f818634",
+      "manifestUrl": "https://github.com/LBL667/dsh-image-engine/blob/f8e19f7d0fc847b558977786d71abb338917adbf/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    },
+    {
+      "target": "dsh-image-engine",
+      "origin": "npm",
+      "status": "source_not_found",
+      "reason": "npm registry 404"
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "dsh-image-engine",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/LBL667/dsh-image-engine",
+    "commit": "f8e19f7d0fc847b558977786d71abb338917adbf",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-18T20:00:48.144Z"
+}

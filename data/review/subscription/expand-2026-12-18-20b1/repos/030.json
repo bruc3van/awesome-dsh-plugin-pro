@@ -1,0 +1,66 @@
+{
+  "full_name": "Kehong-Chen/dsh-handoff",
+  "originalPosition": 30,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 30,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-18T20:00:28.473Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "8c124f8654ae3dbb430b5d950919a34dcb6f8376f4e925c83b3afe349b2e84d6",
+      "url": "https://github.com/Kehong-Chen/dsh-handoff/blob/53ae7b6b99e93c57e0f054038e675ebbf66ff98b/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-handoff",
+      "version": "0.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Kehong-Chen/dsh-handoff",
+        "commit": "53ae7b6b99e93c57e0f054038e675ebbf66ff98b"
+      },
+      "manifestSha256": "2df77d3278a5134437ac7512067c83402795ef46e62f18dc71513ce2a265c8e1",
+      "manifestUrl": "https://github.com/Kehong-Chen/dsh-handoff/blob/53ae7b6b99e93c57e0f054038e675ebbf66ff98b/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-handoff",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1794657398,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Kehong-Chen/dsh-handoff",
+              "commit": "53ae7b6b99e93c57e0f054038e675ebbf66ff98b"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Kehong-Chen/dsh-handoff",
+    "commit": "53ae7b6b99e93c57e0f054038e675ebbf66ff98b",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-18T20:00:29.776Z"
+}

@@ -1,0 +1,50 @@
+{
+  "full_name": "LJH-snow/dsh-tool-mongodb",
+  "originalPosition": 122,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 122,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-18T20:00:57.119Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "847311e2337ba3bd8b6ae094cacb7dd86b1e99a178a6b7604798e6708da7fa0c",
+      "url": "https://github.com/LJH-snow/dsh-tool-mongodb/blob/7bc72805bcfc8c81d4b9165cb59d5b4641b7d21e/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.zh.md",
+      "sha256": "14ce0002539c4678820df75ab35e497acc766b74b9f9531e3732d55724dc4392",
+      "url": "https://github.com/LJH-snow/dsh-tool-mongodb/blob/7bc72805bcfc8c81d4b9165cb59d5b4641b7d21e/README.zh.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/LJH-snow/dsh-tool-mongodb",
+    "commit": "7bc72805bcfc8c81d4b9165cb59d5b4641b7d21e",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "rootManifest": {
+    "name": "@libai168/dsh-tool-mongodb",
+    "version": "0.2.0",
+    "dsh": null,
+    "engines": {
+      "node": ">=22.19"
+    }
+  },
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-18T20:00:58.676Z"
+}

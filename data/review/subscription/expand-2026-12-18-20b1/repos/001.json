@@ -1,0 +1,619 @@
+{
+  "full_name": "123passenger321/dsh-project-agent",
+  "originalPosition": 1,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 1,
+  "batch": 1,
+  "stargazers_count": 2,
+  "startedAt": "2026-12-18T20:00:14.364Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "03ce6d0281672aa2fe6da891b61146ed4f96da564ce0424c5828870accdbb98d",
+      "url": "https://github.com/123passenger321/dsh-project-agent/blob/56425a3c4c6278bcd65c1d91f7c1993c7073a7ba/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "preset/README.md",
+      "sha256": "9fb686cd4db483d86d3fd66aea78120b29b25ec356fb5dcb0ad31463d15c7be6",
+      "url": "https://github.com/123passenger321/dsh-project-agent/blob/56425a3c4c6278bcd65c1d91f7c1993c7073a7ba/preset/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "forge-github-win-fix/README.md",
+      "sha256": "70802ba7ea2d734c4fc453b1fc535cb626493ab041a871f9feb6205d188337e6",
+      "url": "https://github.com/123passenger321/dsh-project-agent/blob/56425a3c4c6278bcd65c1d91f7c1993c7073a7ba/forge-github-win-fix/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "plugins/README.md",
+      "sha256": "d132fd922f869b20784d9b153856c421fc9cc88c5a813646276e9dad42f64b32",
+      "url": "https://github.com/123passenger321/dsh-project-agent/blob/56425a3c4c6278bcd65c1d91f7c1993c7073a7ba/plugins/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@local/dsh-forge-github-win",
+      "version": "0.1.0",
+      "path": "forge-github-win-fix",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/123passenger321/dsh-project-agent",
+        "commit": "56425a3c4c6278bcd65c1d91f7c1993c7073a7ba",
+        "path": "forge-github-win-fix"
+      },
+      "manifestSha256": "d5e8c01ad54394fd29d872d8b20a4f849233679ee98c1334900adf96c463fe45",
+      "manifestUrl": "https://github.com/123passenger321/dsh-project-agent/blob/56425a3c4c6278bcd65c1d91f7c1993c7073a7ba/forge-github-win-fix/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "@local/dsh-aside",
+      "version": "0.1.1",
+      "path": "plugins/aside",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/123passenger321/dsh-project-agent",
+        "commit": "56425a3c4c6278bcd65c1d91f7c1993c7073a7ba",
+        "path": "plugins/aside"
+      },
+      "manifestSha256": "ceedfdd5936a2b482d72e92ecd474b85f36399ddb8a27a5b1ad3f52706501313",
+      "manifestUrl": "https://github.com/123passenger321/dsh-project-agent/blob/56425a3c4c6278bcd65c1d91f7c1993c7073a7ba/plugins/aside/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "@local/dsh-bsb-right-only",
+      "version": "0.1.0",
+      "path": "plugins/bsb-right-only",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/123passenger321/dsh-project-agent",
+        "commit": "56425a3c4c6278bcd65c1d91f7c1993c7073a7ba",
+        "path": "plugins/bsb-right-only"
+      },
+      "manifestSha256": "6ebf5605aee12d3896b01c42a7409313d42d7963071e1c26eaba3f673da97062",
+      "manifestUrl": "https://github.com/123passenger321/dsh-project-agent/blob/56425a3c4c6278bcd65c1d91f7c1993c7073a7ba/plugins/bsb-right-only/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "@local/dsh-bugfix-guard",
+      "version": "0.2.1",
+      "path": "plugins/bugfix-guard",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/123passenger321/dsh-project-agent",
+        "commit": "56425a3c4c6278bcd65c1d91f7c1993c7073a7ba",
+        "path": "plugins/bugfix-guard"
+      },
+      "manifestSha256": "20f29ac4f26b3a862609bb9996104aa1bb3480e2bda1b638e15cffd78a46355e",
+      "manifestUrl": "https://github.com/123passenger321/dsh-project-agent/blob/56425a3c4c6278bcd65c1d91f7c1993c7073a7ba/plugins/bugfix-guard/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "@local/dsh-capability-guard",
+      "version": "0.1.0",
+      "path": "plugins/capability-guard",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/123passenger321/dsh-project-agent",
+        "commit": "56425a3c4c6278bcd65c1d91f7c1993c7073a7ba",
+        "path": "plugins/capability-guard"
+      },
+      "manifestSha256": "3e6e31e96b2da57e62ecbf8975fe91c998bdc64556ff8336a8145506125241ab",
+      "manifestUrl": "https://github.com/123passenger321/dsh-project-agent/blob/56425a3c4c6278bcd65c1d91f7c1993c7073a7ba/plugins/capability-guard/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "@local/dsh-clm-lite4",
+      "version": "0.4.0",
+      "path": "plugins/clm-lite",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/123passenger321/dsh-project-agent",
+        "commit": "56425a3c4c6278bcd65c1d91f7c1993c7073a7ba",
+        "path": "plugins/clm-lite"
+      },
+      "manifestSha256": "71af23f9c1580181ea3595762401ba60605d183ca77b8984d88ac9132e785662",
+      "manifestUrl": "https://github.com/123passenger321/dsh-project-agent/blob/56425a3c4c6278bcd65c1d91f7c1993c7073a7ba/plugins/clm-lite/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "@local/dsh-command-labels-zh",
+      "version": "0.2.0",
+      "path": "plugins/command-labels-zh",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/123passenger321/dsh-project-agent",
+        "commit": "56425a3c4c6278bcd65c1d91f7c1993c7073a7ba",
+        "path": "plugins/command-labels-zh"
+      },
+      "manifestSha256": "df2710e9c6f00f08811540f5f96a6be8bd1eaa124e02b8cb5ed307ce4ef3398d",
+      "manifestUrl": "https://github.com/123passenger321/dsh-project-agent/blob/56425a3c4c6278bcd65c1d91f7c1993c7073a7ba/plugins/command-labels-zh/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "@local/dsh-command-skill-toggles",
+      "version": "0.2.0",
+      "path": "plugins/command-skill-toggles",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/123passenger321/dsh-project-agent",
+        "commit": "56425a3c4c6278bcd65c1d91f7c1993c7073a7ba",
+        "path": "plugins/command-skill-toggles"
+      },
+      "manifestSha256": "079852fc9ce1e87fb7132dd4d4ec87a43ef395397678941816634e9fb7d1057e",
+      "manifestUrl": "https://github.com/123passenger321/dsh-project-agent/blob/56425a3c4c6278bcd65c1d91f7c1993c7073a7ba/plugins/command-skill-toggles/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "@local/context-packer",
+      "version": "1.0.0",
+      "path": "plugins/context-packer",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/123passenger321/dsh-project-agent",
+        "commit": "56425a3c4c6278bcd65c1d91f7c1993c7073a7ba",
+        "path": "plugins/context-packer"
+      },
+      "manifestSha256": "253ab79dbbd70709797c59e9dd730924537eb7262125dc9fc3ab5a74e76b866f",
+      "manifestUrl": "https://github.com/123passenger321/dsh-project-agent/blob/56425a3c4c6278bcd65c1d91f7c1993c7073a7ba/plugins/context-packer/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "@local/dsh-contract-guard",
+      "version": "0.1.0",
+      "path": "plugins/contract-guard",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/123passenger321/dsh-project-agent",
+        "commit": "56425a3c4c6278bcd65c1d91f7c1993c7073a7ba",
+        "path": "plugins/contract-guard"
+      },
+      "manifestSha256": "c1104f52422186d3d4764bb8664a5d73d035a417df49d1a9838375431e347ca9",
+      "manifestUrl": "https://github.com/123passenger321/dsh-project-agent/blob/56425a3c4c6278bcd65c1d91f7c1993c7073a7ba/plugins/contract-guard/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "@local/dsh-cost-saver3",
+      "version": "0.1.0",
+      "path": "plugins/cost-saver",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/123passenger321/dsh-project-agent",
+        "commit": "56425a3c4c6278bcd65c1d91f7c1993c7073a7ba",
+        "path": "plugins/cost-saver"
+      },
+      "manifestSha256": "b88ce4aa83b06e0146f6eec21d4a4909fa119dc2e189cd89880c267aa3d23cec",
+      "manifestUrl": "https://github.com/123passenger321/dsh-project-agent/blob/56425a3c4c6278bcd65c1d91f7c1993c7073a7ba/plugins/cost-saver/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "@local/cowork",
+      "version": "0.3.3",
+      "path": "plugins/cowork",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/123passenger321/dsh-project-agent",
+        "commit": "56425a3c4c6278bcd65c1d91f7c1993c7073a7ba",
+        "path": "plugins/cowork"
+      },
+      "manifestSha256": "6a866dd6e054998afd5d74e044ca13d9836dbff3586f058a142f6f3d604d7c4a",
+      "manifestUrl": "https://github.com/123passenger321/dsh-project-agent/blob/56425a3c4c6278bcd65c1d91f7c1993c7073a7ba/plugins/cowork/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "@local/dsh-draft-keep",
+      "version": "0.1.0",
+      "path": "plugins/draft-keep",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/123passenger321/dsh-project-agent",
+        "commit": "56425a3c4c6278bcd65c1d91f7c1993c7073a7ba",
+        "path": "plugins/draft-keep"
+      },
+      "manifestSha256": "fdc3e6d9b0f8d5177353a7c3cbfd9c6b667751852bd72678a75e13e6343c4b9e",
+      "manifestUrl": "https://github.com/123passenger321/dsh-project-agent/blob/56425a3c4c6278bcd65c1d91f7c1993c7073a7ba/plugins/draft-keep/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "@local/dsh-github-downloader",
+      "version": "1.3.0",
+      "path": "plugins/github-downloader",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/123passenger321/dsh-project-agent",
+        "commit": "56425a3c4c6278bcd65c1d91f7c1993c7073a7ba",
+        "path": "plugins/github-downloader"
+      },
+      "manifestSha256": "5acc9d1ab124d1b1d0e818661c1607aad3ba0ebecd0450f8330848f60212064d",
+      "manifestUrl": "https://github.com/123passenger321/dsh-project-agent/blob/56425a3c4c6278bcd65c1d91f7c1993c7073a7ba/plugins/github-downloader/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "@local/dsh-glossary",
+      "version": "0.2.1",
+      "path": "plugins/glossary",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/123passenger321/dsh-project-agent",
+        "commit": "56425a3c4c6278bcd65c1d91f7c1993c7073a7ba",
+        "path": "plugins/glossary"
+      },
+      "manifestSha256": "24aadf21994365df8357a18b30d27d40c0e01e8de41ea3b11bf40c27208446d8",
+      "manifestUrl": "https://github.com/123passenger321/dsh-project-agent/blob/56425a3c4c6278bcd65c1d91f7c1993c7073a7ba/plugins/glossary/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "@local/dsh-insight-radar",
+      "version": "1.4.3",
+      "path": "plugins/insight-radar",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/123passenger321/dsh-project-agent",
+        "commit": "56425a3c4c6278bcd65c1d91f7c1993c7073a7ba",
+        "path": "plugins/insight-radar"
+      },
+      "manifestSha256": "608772f7843bebfdfb66efcd919439fbe587bf21bccb4fd2350f0848c9d4a87b",
+      "manifestUrl": "https://github.com/123passenger321/dsh-project-agent/blob/56425a3c4c6278bcd65c1d91f7c1993c7073a7ba/plugins/insight-radar/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "@local/dsh-multi-command",
+      "version": "0.1.0",
+      "path": "plugins/multi-command",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/123passenger321/dsh-project-agent",
+        "commit": "56425a3c4c6278bcd65c1d91f7c1993c7073a7ba",
+        "path": "plugins/multi-command"
+      },
+      "manifestSha256": "ec2463666413962a50b2b0c773dae9ed4a0bade7dd04e6f3dc71728873873624",
+      "manifestUrl": "https://github.com/123passenger321/dsh-project-agent/blob/56425a3c4c6278bcd65c1d91f7c1993c7073a7ba/plugins/multi-command/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "@local/dsh-notebook",
+      "version": "1.1.0",
+      "path": "plugins/notebook",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/123passenger321/dsh-project-agent",
+        "commit": "56425a3c4c6278bcd65c1d91f7c1993c7073a7ba",
+        "path": "plugins/notebook"
+      },
+      "manifestSha256": "7f3738fe3ecce95ef6cef4ce4e4d149e90bf3038d68799e8da1aa01bcc7bbc4e",
+      "manifestUrl": "https://github.com/123passenger321/dsh-project-agent/blob/56425a3c4c6278bcd65c1d91f7c1993c7073a7ba/plugins/notebook/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "@local/dsh-ouroboros-skill",
+      "version": "0.1.0",
+      "path": "plugins/ouroboros-skill",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/123passenger321/dsh-project-agent",
+        "commit": "56425a3c4c6278bcd65c1d91f7c1993c7073a7ba",
+        "path": "plugins/ouroboros-skill"
+      },
+      "manifestSha256": "cf19ff156481e233af230a540686ad990432125bd097572a89167dfb633d5add",
+      "manifestUrl": "https://github.com/123passenger321/dsh-project-agent/blob/56425a3c4c6278bcd65c1d91f7c1993c7073a7ba/plugins/ouroboros-skill/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "@local/dsh-peak-valley",
+      "version": "1.0.0",
+      "path": "plugins/peak-valley",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/123passenger321/dsh-project-agent",
+        "commit": "56425a3c4c6278bcd65c1d91f7c1993c7073a7ba",
+        "path": "plugins/peak-valley"
+      },
+      "manifestSha256": "4e9dda877eca6a7d7f8e11f9db91ed9c7d881fe82144ed1c22bc31e0fd402015",
+      "manifestUrl": "https://github.com/123passenger321/dsh-project-agent/blob/56425a3c4c6278bcd65c1d91f7c1993c7073a7ba/plugins/peak-valley/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "@local/plugin-scout",
+      "version": "1.0.0",
+      "path": "plugins/plugin-scout",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/123passenger321/dsh-project-agent",
+        "commit": "56425a3c4c6278bcd65c1d91f7c1993c7073a7ba",
+        "path": "plugins/plugin-scout"
+      },
+      "manifestSha256": "212c62fd24bc696ff71b1e5f2d6c58a87a8c83254999bd877d4b6d5537d4be02",
+      "manifestUrl": "https://github.com/123passenger321/dsh-project-agent/blob/56425a3c4c6278bcd65c1d91f7c1993c7073a7ba/plugins/plugin-scout/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "@local/dsh-preview-browser",
+      "version": "0.1.0",
+      "path": "plugins/preview-browser",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/123passenger321/dsh-project-agent",
+        "commit": "56425a3c4c6278bcd65c1d91f7c1993c7073a7ba",
+        "path": "plugins/preview-browser"
+      },
+      "manifestSha256": "8284d17032c1dfef59a695e9f8810e98f10a7251362dfc59bbf580cf0ded3df7",
+      "manifestUrl": "https://github.com/123passenger321/dsh-project-agent/blob/56425a3c4c6278bcd65c1d91f7c1993c7073a7ba/plugins/preview-browser/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "@local/dsh-prompt-optimizer",
+      "version": "1.1.0",
+      "path": "plugins/prompt-optimizer",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/123passenger321/dsh-project-agent",
+        "commit": "56425a3c4c6278bcd65c1d91f7c1993c7073a7ba",
+        "path": "plugins/prompt-optimizer"
+      },
+      "manifestSha256": "3ea11bd78662eb792978334c37f955ff0758655cfc8c297836383359e2ebb444",
+      "manifestUrl": "https://github.com/123passenger321/dsh-project-agent/blob/56425a3c4c6278bcd65c1d91f7c1993c7073a7ba/plugins/prompt-optimizer/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "@local/promptbridge",
+      "version": "1.0.0",
+      "path": "plugins/promptbridge/dsh-plugin",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/123passenger321/dsh-project-agent",
+        "commit": "56425a3c4c6278bcd65c1d91f7c1993c7073a7ba",
+        "path": "plugins/promptbridge/dsh-plugin"
+      },
+      "manifestSha256": "9b02a9eed2b097f36190203f083a08e78b0973c3e3c6062562540d765081426a",
+      "manifestUrl": "https://github.com/123passenger321/dsh-project-agent/blob/56425a3c4c6278bcd65c1d91f7c1993c7073a7ba/plugins/promptbridge/dsh-plugin/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "@local/dsh-resume-guard",
+      "version": "0.1.2",
+      "path": "plugins/resume-guard",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/123passenger321/dsh-project-agent",
+        "commit": "56425a3c4c6278bcd65c1d91f7c1993c7073a7ba",
+        "path": "plugins/resume-guard"
+      },
+      "manifestSha256": "2197a0eca2ff53e0f68f2db18a289b99fc2a178830b1118777612aeb6e2e95c6",
+      "manifestUrl": "https://github.com/123passenger321/dsh-project-agent/blob/56425a3c4c6278bcd65c1d91f7c1993c7073a7ba/plugins/resume-guard/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "@local/dsh-session-doctor",
+      "version": "0.1.0",
+      "path": "plugins/session-doctor",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/123passenger321/dsh-project-agent",
+        "commit": "56425a3c4c6278bcd65c1d91f7c1993c7073a7ba",
+        "path": "plugins/session-doctor"
+      },
+      "manifestSha256": "d8af847d4829bcf141cb72683798b750d1a0bd4fb87ef4526ea8602eedbe1934",
+      "manifestUrl": "https://github.com/123passenger321/dsh-project-agent/blob/56425a3c4c6278bcd65c1d91f7c1993c7073a7ba/plugins/session-doctor/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "@local/dsh-session-query",
+      "version": "0.1.0",
+      "path": "plugins/session-query",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/123passenger321/dsh-project-agent",
+        "commit": "56425a3c4c6278bcd65c1d91f7c1993c7073a7ba",
+        "path": "plugins/session-query"
+      },
+      "manifestSha256": "73cbf78946c3dd08779cc26c6ccfd264bd24834991e5beee819423754030be3f",
+      "manifestUrl": "https://github.com/123passenger321/dsh-project-agent/blob/56425a3c4c6278bcd65c1d91f7c1993c7073a7ba/plugins/session-query/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "@local/dsh-session-search",
+      "version": "0.7.0",
+      "path": "plugins/session-search",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/123passenger321/dsh-project-agent",
+        "commit": "56425a3c4c6278bcd65c1d91f7c1993c7073a7ba",
+        "path": "plugins/session-search"
+      },
+      "manifestSha256": "92185f4112387b7028c92606660051dfd4589c279752dcb780309db1a5ed7ab5",
+      "manifestUrl": "https://github.com/123passenger321/dsh-project-agent/blob/56425a3c4c6278bcd65c1d91f7c1993c7073a7ba/plugins/session-search/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "@local/dsh-slash-advance",
+      "version": "0.1.0",
+      "path": "plugins/slash-advance",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/123passenger321/dsh-project-agent",
+        "commit": "56425a3c4c6278bcd65c1d91f7c1993c7073a7ba",
+        "path": "plugins/slash-advance"
+      },
+      "manifestSha256": "0ddf2557b99c25e9861c0b75ee9dd2665bc7e8026be7c2101c0706f6cb44c542",
+      "manifestUrl": "https://github.com/123passenger321/dsh-project-agent/blob/56425a3c4c6278bcd65c1d91f7c1993c7073a7ba/plugins/slash-advance/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "@local/dsh-slash-stack",
+      "version": "0.1.0",
+      "path": "plugins/slash-stack",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/123passenger321/dsh-project-agent",
+        "commit": "56425a3c4c6278bcd65c1d91f7c1993c7073a7ba",
+        "path": "plugins/slash-stack"
+      },
+      "manifestSha256": "0f3c68e0b6d2a8f27cf142ea312da63e8fffc72c337bbe6ae46cefdd7fb1ab0d",
+      "manifestUrl": "https://github.com/123passenger321/dsh-project-agent/blob/56425a3c4c6278bcd65c1d91f7c1993c7073a7ba/plugins/slash-stack/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "@local/dsh-stuck-guard",
+      "version": "0.2.2",
+      "path": "plugins/stuck-guard",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/123passenger321/dsh-project-agent",
+        "commit": "56425a3c4c6278bcd65c1d91f7c1993c7073a7ba",
+        "path": "plugins/stuck-guard"
+      },
+      "manifestSha256": "68a41851eb3208c03e323fbeb7f7f4c6e59bfcac01af8ae10db6993fbf672732",
+      "manifestUrl": "https://github.com/123passenger321/dsh-project-agent/blob/56425a3c4c6278bcd65c1d91f7c1993c7073a7ba/plugins/stuck-guard/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "@local/dsh-tab-tearoff",
+      "version": "0.1.0",
+      "path": "plugins/tab-tearoff",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/123passenger321/dsh-project-agent",
+        "commit": "56425a3c4c6278bcd65c1d91f7c1993c7073a7ba",
+        "path": "plugins/tab-tearoff"
+      },
+      "manifestSha256": "c10a6f584095848395179e4aae63640ee77d832ecbb87d2e0cad72f6e29f2a46",
+      "manifestUrl": "https://github.com/123passenger321/dsh-project-agent/blob/56425a3c4c6278bcd65c1d91f7c1993c7073a7ba/plugins/tab-tearoff/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "@local/dsh-token-lean",
+      "version": "0.1.0",
+      "path": "plugins/token-lean",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/123passenger321/dsh-project-agent",
+        "commit": "56425a3c4c6278bcd65c1d91f7c1993c7073a7ba",
+        "path": "plugins/token-lean"
+      },
+      "manifestSha256": "6236f4bc72494dc0673bd61312328bf70dfa8c6fcc04901306848d7c96199729",
+      "manifestUrl": "https://github.com/123passenger321/dsh-project-agent/blob/56425a3c4c6278bcd65c1d91f7c1993c7073a7ba/plugins/token-lean/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "@local/xiaotie",
+      "version": "0.1.0",
+      "path": "plugins/xiaotie/plugin",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/123passenger321/dsh-project-agent",
+        "commit": "56425a3c4c6278bcd65c1d91f7c1993c7073a7ba",
+        "path": "plugins/xiaotie/plugin"
+      },
+      "manifestSha256": "311b19e0306d2a531b19bb631a0fd40816ccfb7d63ed3823236930be86a92003",
+      "manifestUrl": "https://github.com/123passenger321/dsh-project-agent/blob/56425a3c4c6278bcd65c1d91f7c1993c7073a7ba/plugins/xiaotie/plugin/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "@local/dsh-project-agent",
+      "version": "0.1.0",
+      "path": "preset",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/123passenger321/dsh-project-agent",
+        "commit": "56425a3c4c6278bcd65c1d91f7c1993c7073a7ba",
+        "path": "preset"
+      },
+      "manifestSha256": "42d0bd97f9fc8b4065ff98f094edc227d9ced75e4d665090421ed00876e4c948",
+      "manifestUrl": "https://github.com/123passenger321/dsh-project-agent/blob/56425a3c4c6278bcd65c1d91f7c1993c7073a7ba/preset/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/123passenger321/dsh-project-agent",
+    "commit": "56425a3c4c6278bcd65c1d91f7c1993c7073a7ba",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-18T20:00:28.339Z"
+}
