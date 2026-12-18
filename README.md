@@ -46,48 +46,48 @@
 ## 🗺️ 生态全景
 
 <!-- dsh:panorama:start -->
-截至 2026-12-17 共收录 **35869** 个经核实的仓库。它们长这样：
+截至 2026-12-17 共收录 **36287** 个经核实的仓库。它们长这样：
 
 ```mermaid
 mindmap
-  root((DSH 插件生态 35869))
-    界面与体验 · 8928
+  root((DSH 插件生态 36287))
+    界面与体验 · 9016
       用量与计费面板
       侧边栏工作台
       皮肤与桌面宠物
       通知与输入增强
-    Agent 自动化与工作流 · 5979
+    Agent 自动化与工作流 · 6040
       会话与上下文管理
       定时循环与事件唤醒
       审批、预算与检查点
-    开发者工具 · 5664
+    开发者工具 · 5730
       Git 与 diff
       模型网关与密钥
       调试与诊断
-    实用工具与其他 · 3987
+    实用工具与其他 · 4081
       文件与编码
       格式转换
-    知识与研究 · 2465
+    知识与研究 · 2491
       知识库与跨会话记忆
       深度研究
       学术与数学
-    设计媒体与视觉 · 2456
+    设计媒体与视觉 · 2484
       图片理解与 OCR
       设计画布与 UI 还原
       语音合成与识别
-    集成与分享 · 2112
+    集成与分享 · 2147
       会话导入与分享
       远程访问
       IM 与外部集成
-    生态与资源 · 1939
+    生态与资源 · 1945
       插件市场与注册表
       技能库与插件管家
       开发模板与脚手架
-    网页与浏览器 · 1185
+    网页与浏览器 · 1186
       浏览器桥接与页面操作
       网页搜索与引用
       归档与网页取证
-    多 Agent 编排协作 · 1154
+    多 Agent 编排协作 · 1167
       子代理与编排看板
       舰队与团队协作
       角色分工与任务验收
@@ -117,7 +117,7 @@ mindmap
 
 ### 🖥️ 桌面与终端
 
-- **想要独立的桌面客户端**，而不是浏览器标签页：[DSH Desktop Pro](https://github.com/bruc3van/dsh-desktop-pro) —— DeepSeek Harness 的专业版桌面客户端，主打企业级配置：个人装好就能用，窗口加载原汁原味的官方 Web UI，关闭窗口任务照跑、常驻托盘随点随开；安装包自带官方运行时，双击即用，不用装 Node.js、也不用敲命令，首次启动自动订阅本清单的精选插件列表，在「发现」页浏览和按需安装。放进公司用也合适：IT 部署开源管理服务端（或只放一份配置文件），统一配置模型网关、插件订阅、Skill 和工具权限，员工用公司账号登录即得，带用量额度与防篡改审计。支持 macOS、Windows、Linux 三大平台；安全上逐层加固——窗口沙箱、导航锁定、更新链路校验、权限最小化。
+- **想要独立的桌面客户端**，而不是浏览器标签页：[DSMatrix](https://dsmatrix.app/) —— DeepSeek Harness 的专业版桌面客户端，主打企业级配置：个人装好就能用，窗口加载原汁原味的官方 Web UI，关闭窗口任务照跑、常驻托盘随点随开；安装包自带官方运行时，双击即用，不用装 Node.js、也不用敲命令，首次启动自动订阅本清单的精选插件列表，在「发现」页浏览和按需安装。放进公司用也合适：IT 部署开源管理服务端（或只放一份配置文件），统一配置模型网关、插件订阅、Skill 和工具权限，员工用公司账号登录即得，带用量额度与防篡改审计。支持 macOS、Windows、Linux 三大平台；安全上逐层加固——窗口沙箱、导航锁定、更新链路校验、权限最小化。
 - **想在终端里用 Claude Code 风格界面**：[dsh-TUI](https://github.com/ccch1mneyyy/dsh-TUI) —— 全屏交互终端：状态行、思考流展开、上下文/TPS 仪表。
 - **想在 Windows 上少折腾终端**：[dsh-ops](https://github.com/T-Auto/dsh-ops) —— Windows 提效套装：可选自带 Bash 接管反复报错的内置终端，配原生 Rust 低 token 读取工具，提升 token 效率。
 - **想在安卓手机上本地跑 DSH**：[dsh-mobile-apk](https://github.com/kelai141/dsh-mobile-apk) —— 安卓壳 APK：WebView UI + 内嵌 Termux 运行时、SAF 目录桥、保活服务与看门狗。只想用手机遥控电脑上已在跑的 DSH，见下方 [dsh-pocket](https://github.com/shaobeichen/dsh-pocket)。
@@ -125,7 +125,7 @@ mindmap
 
 | | | |
 | :---: | :---: | :---: |
-| <a href="https://github.com/bruc3van/dsh-desktop-pro"><img src="https://github.com/bruc3van/dsh-desktop-pro/raw/main/docs/images/dsh-desktop-home.png" alt="DSH Desktop Pro · 客户端" width="280"></a><br>[DSH Desktop Pro](https://github.com/bruc3van/dsh-desktop-pro) | <a href="https://github.com/bruc3van/dsh-desktop-pro"><img src="https://raw.githubusercontent.com/bruc3van/dsh-desktop-pro/main/docs/images/console-overview.png" alt="DSH Desktop Pro · 管理控制台" width="280"></a><br>[DSH Desktop Pro](https://github.com/bruc3van/dsh-desktop-pro) | <a href="https://github.com/ccch1mneyyy/dsh-TUI"><img src="https://raw.githubusercontent.com/ccch1mneyyy/dsh-TUI/main/screenshots/social-preview.png" alt="dsh-TUI" width="280"></a><br>[dsh-TUI](https://github.com/ccch1mneyyy/dsh-TUI) |
+| <a href="https://dsmatrix.app/"><img src="https://raw.githubusercontent.com/bruc3van/dsmatrix/main/docs/images/dsmatrix-home.png" alt="DSMatrix · 客户端" width="280"></a><br>[DSMatrix](https://dsmatrix.app/) | <a href="https://dsmatrix.app/"><img src="https://raw.githubusercontent.com/bruc3van/dsmatrix/main/docs/images/console-overview.png" alt="DSMatrix · 管理控制台" width="280"></a><br>[DSMatrix](https://dsmatrix.app/) | <a href="https://github.com/ccch1mneyyy/dsh-TUI"><img src="https://raw.githubusercontent.com/ccch1mneyyy/dsh-TUI/main/screenshots/social-preview.png" alt="dsh-TUI" width="280"></a><br>[dsh-TUI](https://github.com/ccch1mneyyy/dsh-TUI) |
 | <a href="https://github.com/T-Auto/dsh-ops"><img src="https://raw.githubusercontent.com/T-Auto/dsh-ops/main/docs/assets/462/row-page.jpg" alt="dsh-ops" width="280"></a><br>[dsh-ops](https://github.com/T-Auto/dsh-ops) | <a href="https://github.com/tw93/Mole"><img src="https://raw.githubusercontent.com/tw93/Mole/main/docs/img/big-mole.png" alt="Mole · 电脑清理工具" width="280"></a><br>[Mole](https://github.com/tw93/Mole) | |
 
 ### 🧰 界面与工作台
@@ -277,7 +277,7 @@ mindmap
 
 | 套装 | 适合 | 组合 |
 | --- | --- | --- |
-| 日常体验 | 第一次装插件：先装桌面客户端，再把侧边栏变成工作台 | [DSH Desktop Pro](https://github.com/bruc3van/dsh-desktop-pro) · [DSH-better-sidebar](https://github.com/omdsh-dev/DSH-better-sidebar) |
+| 日常体验 | 第一次装插件：先装桌面客户端，再把侧边栏变成工作台 | [DSMatrix](https://dsmatrix.app/) · [DSH-better-sidebar](https://github.com/omdsh-dev/DSH-better-sidebar) |
 | 专业插件市场 | 精选、浏览、安装、更新及安装后 AI 审查；按需安装 `dsh-market-pro@1.0.0` | [DSH Market Pro](https://github.com/bruc3van/dsh-market-pro) |
 | 终端控 | 喜欢命令行，想要全屏交互终端 | [dsh-TUI](https://github.com/ccch1mneyyy/dsh-TUI) |
 | 搜索与生图 | 对话里搜网页、直接出图（官方已能看图，不必再装视觉插件） | [modsearch](https://github.com/liustack/modsearch) · [dsh-image-gen](https://github.com/shanliuling/dsh-image-gen) |
@@ -355,14 +355,14 @@ mindmap
 近期筛选收录的新项目，不定期更新：
 
 | 项目 | 简介 | 创建日期 |
-| [caseclose/dsh-whip-supervisor](https://github.com/caseclose/dsh-whip-supervisor) | 在主模型持续调用工具而未输出文字时，由监督模型向主会话发送提示。 | 2026-12-16 |
-| [Dawncoral/wallaby-memory](https://github.com/Dawncoral/wallaby-memory) | 以 Markdown 保存项目长期记忆，通过 MCP 检索，新记录由人工审批。 | 2026-09-13 |
-| [finogeeks/finsafe](https://github.com/finogeeks/finsafe) | 为 Windows 和 macOS 上的 DSH 提供操作系统级沙箱及文件访问策略。采用自定义产品许可证。 | 2026-05-08 |
-| [Kraionix/dsh-workspace-view-tools](https://github.com/Kraionix/dsh-workspace-view-tools) | 通过只读工具改进工作区侧栏的文件浏览与内容查看，让用户不用离开宿主就能核对工作区。 | 2026-12-15 |
-| [alen-hh/dsh-markdown-notes](https://github.com/alen-hh/dsh-markdown-notes) | 在右侧栏编辑与预览 Markdown 便笺，把笔记引用入对话或导出为文本文件。 | 2026-12-15 |
-| [Bswy-shuchi/dsh-attention-notify](https://github.com/Bswy-shuchi/dsh-attention-notify) | 在 Windows 上为每张待确认卡单独发送系统通知，点击通知会回到发起确认的会话。 | 2026-12-16 |
-| [gallonp/dsh-ov-observatory](https://github.com/gallonp/dsh-ov-observatory) | 在宿主中只读浏览 OpenViking 的多层虚拟文件系统，查看资源分组及被动工程指标。 | 2026-12-16 |
-| [Haoming0311/dsh-timebox](https://github.com/Haoming0311/dsh-timebox) | 在输入框为任务设置可交付的时间预算，促使智能体按剩余时间调整计划并在时限内产出。 | 2026-12-16 |
+| [Kirakila7/dsh-oceandive](https://github.com/Kirakila7/dsh-oceandive) | 把语音与屏幕桌面代理接到 DSH：本地安全门、引导标注，并可复用现有桌面订阅。 | 2026-12-16 |
+| [Sai-suki/dsh-helm](https://github.com/Sai-suki/dsh-helm) | 把本机 DSH 会话接到自托管中继，用手机查看任务、追加指令、停止运行并回答确认。 | 2026-12-17 |
+| [ihero3/dsh-image-video](https://github.com/ihero3/dsh-image-video) | 在对话中调用文生图、文生视频、语音合成与语音克隆，结果下载到本地。 | 2026-08-20 |
+| [kinganyi/dsh-superfish](https://github.com/kinganyi/dsh-superfish) | 把对话产出沉淀为语料记忆与知识库，并用带岗位纪律的 AI 军团推进项目。 | 2026-12-16 |
+| [wuyuanjiang1/dsh-widget](https://github.com/wuyuanjiang1/dsh-widget) | 在对话里嵌入可交互图：函数曲线、思维导图、电路示意与三维模型。 | 2026-12-11 |
+| [CheeseAgent/dsh-whale-office](https://github.com/CheeseAgent/dsh-whale-office) | 无边框像素鲸鱼办公室桌宠：六工位实时显示会话状态、子代理小鲸与节日主题。 | 2026-12-17 |
+| [luckyzhou666/dsh-voiceover](https://github.com/luckyzhou666/dsh-voiceover) | 强制每步先写可见旁白再调工具，完成后折叠过程行，只留干净最终汇报。 | 2026-12-15 |
+| [Sunset-Bound/dsh-workbuddy-trae-hub](https://github.com/Sunset-Bound/dsh-workbuddy-trae-hub) | 在渠道中心统一管理 WorkBuddy 与 Trae 多账号，查看额度并做流式性能监控。 | 2026-12-13 |
 
 
 ## 📣 作者自荐
@@ -370,7 +370,6 @@ mindmap
 插件作者按 [CONTRIBUTING](./CONTRIBUTING.md#作者自荐--self-promotion) 规范自行提交的推荐位：**不经编辑部审核，也不代表质量或安全背书**，安装前请自行评估（见下方「使用与安全」）。本区最多保留 30 条，区满后先进先出；条目若被上方[精选推荐](#-精选推荐)收录，会从本区移除、不占名额。首页只展示**最近 10 条**，完整列表见 [SHOWCASE.md](./SHOWCASE.md)。
 
 <!-- dsh:showcase:start -->
-- **[dsh-agent-roster](https://github.com/dsh-agent-roster/dsh-agent-roster)**（[@dsh-agent-roster](https://github.com/dsh-agent-roster) · 2026-11-27）— 把多 Agent 团队写成可评审、可版本化的档案文件：每个成员的人设、模型与工具边界定义在 `roster.yaml` 里，建团前后都能核对真正跑起来的团队（逐字段比 `team.json`，「漂移 / 被覆盖 / 无证据」三档分开报）；跑偏了可以把运行值回写档案或整队换代，队长人设是活文件、每步重读。适合团队一多就没人记得清「谁用什么模型、边界是什么」的场景；npm 包 `@stofone/dsh-agent-roster`。
 - **[dsh-plugin-vibefather](https://github.com/liyupi/vibefather)**（[@liyupi](https://github.com/liyupi) · 2026-11-26）— 为 DSH 接入 VibeFather 网站模板库：同时挂载远程 MCP 服务（6 个只读工具：search_templates / get_template / get_prompt / get_design_md / list_tags / get_source，无需 API Key）与内置 Agent Skill，直接检索并按原版提示词和 DESIGN.md 构建 320+ 原创网站模板；npm：`dsh-plugin-vibefather`。
 - **[dsh-deepcanary](https://github.com/Oscar-Williams/dsh-deepcanary)**（[@Oscar-Williams](https://github.com/Oscar-Williams) · 2026-12-01）— 面向 DeepSeek Harness 的原生任务收件箱、实时 SSE 通知与离席 Webhook 提醒插件：按 C0–C3 区分阻塞审批/提问、连续工具失败与常规动态，接入原生主面板、底栏快速预览抽屉、侧边栏会话状态点与右键菜单，支持 IANA 时区免打扰、每小时打断预算，以及向飞书/钉钉/企业微信/Bark/ntfy/通用 JSON 延迟推送脱敏元数据；全本地隐私边界，npm 包：dsh-deepcanary。
 - **[dsh-zen-remote](https://github.com/KyoMio/dsh-zen-remote)**（[@KyoMio](https://github.com/KyoMio) · 2026-12-06）— 面向 DeepSeek Harness 的免公网 IP 手机远程控制 PWA 与多机加密互联插件（支持官方托管网关、Docker 自建开源网关 `gateway-server` 及自建反代直连）：触控打磨的手机 PWA 支持 Web Push 提醒与 7 天免重登，Peer 模式通过 `zr-net://` 邀请链实现局域网直连、UDP STUN 打洞与 X25519 + AES-256-GCM 盲转发兜底，桌面侧边栏可接管最多 8 台主机与 `dsh-better-sidebar` 等插件面板，MIT 开源，npm 包：`dsh-zen-remote`，文档：[zen-remote.com](https://zen-remote.com/)。
@@ -380,6 +379,7 @@ mindmap
 - **[dsh-story-weaver](https://github.com/hldz-top/dsh-story-weaver)**（[@hldz-top](https://github.com/hldz-top) · 2026-12-09）— 独立长篇小说六环节创作插件：在原生设置页为设定、规划、正文、正文润色、评审与连续性分别绑定模型与思考强度；支持白话故事大纲与过审自动暂停确认、去 AI 味审校、分层记忆与断点续跑，并一键生成带人物关系网与零 Token 节奏诊断的离线互动 HTML 阅读档案（npm：`dsh-story-weaver`）。
 - **[MetaOnticVideo](https://github.com/wxsimon2022/dsh-metaontic-video)**（[@wxsimon2022](https://github.com/wxsimon2022) · 2026-12-15）— 在 DeepSeek Harness 中用文字或图片制作最长 5 分钟的视频。先审核脚本、分镜和费用预估，再逐段预览、续拍并在本机合并。也支持文生图和单图修改（npm：`dsh-metaontic-video`）。
 - **[wallaby-memory](https://github.com/Dawncoral/wallaby-memory)**（[@Dawncoral](https://github.com/Dawncoral) · 2026-12-15）— 纯 Markdown 的项目长期记忆，npm 包即 DSH 插件包：在项目里跑一次 `npx wallaby-memory init`，再 `dsh plugin --profile web add wallaby-memory`，dsh 就为它所在的文件夹启动 Memory MCP 服务；智能体每次开工经它读 MEMORY.md 和 NOW.md，新事实先进 PROPOSALS.md，等人批准。不装数据库，服务本身不调用任何模型，需要 Python 3.9 或更新版本。[LongMemEval-S 单次读取测试](https://github.com/Dawncoral/wallaby-memory/tree/main/extras/benchmarks/longmemeval)首轮 482/500（96.4%，作答 Claude Opus 5.5、评分 Kimi K3.1 Pro）。
+- **[FinShield](https://github.com/finogeeks/finsafe)**（[@finogeeks](https://github.com/finogeeks) · 2026-12-17）— 为 Windows 和 macOS 上的 DSH（DeepSeek Harness）桌面版提供操作系统级沙箱，按规则限制任务进程对文件和系统资源的访问。例如，可将资料目录设为只读、输出目录设为可写，让智能体读取资料、生成摘要，同时禁止覆盖或删除原件。npm 包：`@finogeeks2026/finshield-dsh`；使用自定义产品许可证（`LICENSE.rtf`）。
 <!-- dsh:showcase:end -->
 
 [查看全部 30 条自荐 →](./SHOWCASE.md)
@@ -394,7 +394,7 @@ mindmap
 - **市场数据（npm feed）：** [awesome-dsh-plugin-feed](https://www.npmjs.com/package/awesome-dsh-plugin-feed) 发布 `market-catalog-v4.json`（schema 4 紧凑目录：含安装状态与映射、官方订阅及编辑精选）和 `packages.json`（安装映射源）；由 `scripts/safe-market-catalog.mjs` 投影、`publish-npm-feed.mjs` 打包，国内经 npmmirror 镜像分发。schema 3 已下线。字段见下游的[消费协议](https://github.com/bruc3van/dsh-market-pro/blob/master/docs/market-json-spec.md)。
 - **中文默认，中英双语：** 普通用户可以直接理解，英文读者也有独立入口。
 
-截至 2026-12-17，全量目录收录 **35869** 个仓库、**46** 种主要语言；其中 **33056** 个声明了许可证，**35398** 个未归档且未禁用（目录随审核合并更新，最新统计以 [CATALOG.md](./CATALOG.md) 为准）。
+截至 2026-12-17，全量目录收录 **36287** 个仓库、**46** 种主要语言；其中 **33432** 个声明了许可证，**35812** 个未归档且未禁用（目录随审核合并更新，最新统计以 [CATALOG.md](./CATALOG.md) 为准）。
 
 ## ⚠️ 使用与安全
 
@@ -418,7 +418,7 @@ mindmap
 
 **作者维护**
 
-- **[dsh-desktop-pro](https://github.com/bruc3van/dsh-desktop-pro)** — DSH Desktop Pro：DeepSeek Harness 的专业版桌面客户端，主打企业级配置。个人装好就能用：窗口加载原汁原味的官方 Web UI，关窗任务照跑、常驻托盘随点随开，安装包自带官方运行时双击即用，首次启动自动订阅精选插件列表；企业场景由配套的开源管理服务端完成：IT 统一配置模型网关、插件订阅、Skill 和工具权限，员工公司账号登录即得，带用量额度与防篡改审计。支持 macOS、Windows、Linux。
+- **[DSMatrix](https://dsmatrix.app/)** — DeepSeek Harness 的开源桌面客户端与企业管理平台。个人装好就能用：窗口加载原汁原味的官方 Web UI，关窗任务照跑、常驻托盘随点随开，安装包自带官方运行时双击即用，首次启动自动订阅精选插件列表；企业场景由配套的开源管理服务端完成：IT 统一配置模型网关、插件订阅、Skill 和工具权限，员工公司账号登录即得，带用量额度与防篡改审计。支持 macOS、Windows、Linux。
 - **[DSH Market Pro](https://github.com/bruc3van/dsh-market-pro)** — DSH 插件市场专业版：精选真插件，集浏览、安装、更新及安装后 AI 安全审查于一体；通过 npm 数据包的 `market-catalog-v4.json` 读取完整已审核目录与订阅精选。
 - **[bruce-md2word](https://github.com/bruc3van/bruce-md2word)** — 面向 AI Agent 的 Markdown 转 Word 工具：中文排版、Mermaid 图表转图片、可编辑数学公式，同一份内容提供 Skill、独立 CLI 与 DSH 插件三种形态。（同见目录 [utilities 分册](./catalog/utilities.md)。）
 

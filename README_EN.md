@@ -46,48 +46,48 @@ No extra plugin required — add the curated index directly to DSH's built-in Di
 ## 🗺️ Ecosystem at a glance
 
 <!-- dsh:panorama:start -->
-As of 2026-12-17 the catalog lists **35,869** verified repositories. Here is the shape of it:
+As of 2026-12-17 the catalog lists **36,287** verified repositories. Here is the shape of it:
 
 ```mermaid
 mindmap
-  root((DSH ecosystem 35869))
-    UI and experience · 8928
+  root((DSH ecosystem 36287))
+    UI and experience · 9016
       Usage and billing panels
       Sidebar workbenches
       Skins and desktop pets
       Notifications and input
-    Agents automation workflows · 5979
+    Agents automation workflows · 6040
       Session and context management
       Scheduled loops and event wakeups
       Approval budget and checkpoints
-    Developer tools · 5664
+    Developer tools · 5730
       Git and diff
       Model gateways and keys
       Debugging and diagnostics
-    Utilities and more · 3987
+    Utilities and more · 4081
       Files and encodings
       Format conversion
-    Knowledge and research · 2465
+    Knowledge and research · 2491
       Knowledge bases and cross-session memory
       Deep research
       Academia and math
-    Design media and vision · 2456
+    Design media and vision · 2484
       Image understanding and OCR
       Design canvas and UI restoration
       Speech synthesis and recognition
-    Integrations and sharing · 2112
+    Integrations and sharing · 2147
       Chat import and sharing
       Remote access
       IM and external integrations
-    Ecosystem and resources · 1939
+    Ecosystem and resources · 1945
       Plugin markets and registries
       Skill libraries and plugin managers
       Templates and scaffolds
-    Web and browser · 1185
+    Web and browser · 1186
       Browser bridge and page control
       Web search with citations
       Archiving and web forensics
-    Multi-agent orchestration · 1154
+    Multi-agent orchestration · 1167
       Subagents and orchestration boards
       Fleets and agent teams
       Role division and acceptance checks
@@ -117,7 +117,7 @@ To browse every project in a category, see [CATALOG.md](./CATALOG.md) — the ca
 
 ### 🖥️ Desktop & terminal
 
-- **Want a standalone desktop client** instead of a browser tab: [DSH Desktop Pro](https://github.com/bruc3van/dsh-desktop-pro) — a professional DeepSeek Harness desktop client built around organization-wide configuration. For personal use it works out of the box: the window loads the authentic official Web UI, closing the window doesn't stop your task — it stays resident in the tray until you open it again — and the installer bundles the official runtime, so you just double-click to launch, no Node.js, no commands to type; on first launch it subscribes to this list's curated plugin index, ready to browse and install from the Discover page. In a company it goes further: IT deploys the open-source management server (or places a single configuration file) to set up the model gateway, plugin subscriptions, skills and tool permissions once, and employees sign in with their company account — with usage limits and a tamper-evident audit log. It runs on macOS, Windows, and Linux alike; security is hardened layer by layer — window sandboxing, navigation locking, a verified update chain, and least privilege.
+- **Want a standalone desktop client** instead of a browser tab: [DSMatrix](https://dsmatrix.app/en/) — a professional DeepSeek Harness desktop client built around organization-wide configuration. For personal use it works out of the box: the window loads the authentic official Web UI, closing the window doesn't stop your task — it stays resident in the tray until you open it again — and the installer bundles the official runtime, so you just double-click to launch, no Node.js, no commands to type; on first launch it subscribes to this list's curated plugin index, ready to browse and install from the Discover page. In a company it goes further: IT deploys the open-source management server (or places a single configuration file) to set up the model gateway, plugin subscriptions, skills and tool permissions once, and employees sign in with their company account — with usage limits and a tamper-evident audit log. It runs on macOS, Windows, and Linux alike; security is hardened layer by layer — window sandboxing, navigation locking, a verified update chain, and least privilege.
 - **Want a Claude Code-style terminal UI**: [dsh-TUI](https://github.com/ccch1mneyyy/dsh-TUI) — Full-screen interactive terminal with a live status line, thought streaming, and context/TPS gauges.
 - **Want fewer terminal headaches on Windows**: [dsh-ops](https://github.com/T-Auto/dsh-ops) — A Windows productivity kit: an optional bundled Bash takes over the error-prone built-in terminal, with native Rust low-token readers for token efficiency.
 - **Want to run DSH locally on an Android phone**: [dsh-mobile-apk](https://github.com/kelai141/dsh-mobile-apk) — An Android APK shell: WebView UI + embedded Termux runtime, SAF directory bridge, keep-alive service, and watchdog. To remote-control DSH already running on your computer, see [dsh-pocket](https://github.com/shaobeichen/dsh-pocket) below.
@@ -125,7 +125,7 @@ To browse every project in a category, see [CATALOG.md](./CATALOG.md) — the ca
 
 | | | |
 | :---: | :---: | :---: |
-| <a href="https://github.com/bruc3van/dsh-desktop-pro"><img src="https://github.com/bruc3van/dsh-desktop-pro/raw/main/docs/images/dsh-desktop-home.png" alt="DSH Desktop Pro · client" width="280"></a><br>[DSH Desktop Pro](https://github.com/bruc3van/dsh-desktop-pro) | <a href="https://github.com/bruc3van/dsh-desktop-pro"><img src="https://raw.githubusercontent.com/bruc3van/dsh-desktop-pro/main/docs/images/console-overview.png" alt="DSH Desktop Pro · management console" width="280"></a><br>[DSH Desktop Pro](https://github.com/bruc3van/dsh-desktop-pro) | <a href="https://github.com/ccch1mneyyy/dsh-TUI"><img src="https://raw.githubusercontent.com/ccch1mneyyy/dsh-TUI/main/screenshots/social-preview.png" alt="dsh-TUI" width="280"></a><br>[dsh-TUI](https://github.com/ccch1mneyyy/dsh-TUI) |
+| <a href="https://dsmatrix.app/en/"><img src="https://raw.githubusercontent.com/bruc3van/dsmatrix/main/docs/images/dsmatrix-home.png" alt="DSMatrix · client" width="280"></a><br>[DSMatrix](https://dsmatrix.app/en/) | <a href="https://dsmatrix.app/en/"><img src="https://raw.githubusercontent.com/bruc3van/dsmatrix/main/docs/images/console-overview-en.png" alt="DSMatrix · management console" width="280"></a><br>[DSMatrix](https://dsmatrix.app/en/) | <a href="https://github.com/ccch1mneyyy/dsh-TUI"><img src="https://raw.githubusercontent.com/ccch1mneyyy/dsh-TUI/main/screenshots/social-preview.png" alt="dsh-TUI" width="280"></a><br>[dsh-TUI](https://github.com/ccch1mneyyy/dsh-TUI) |
 | <a href="https://github.com/T-Auto/dsh-ops"><img src="https://raw.githubusercontent.com/T-Auto/dsh-ops/main/docs/assets/462/row-page.jpg" alt="dsh-ops" width="280"></a><br>[dsh-ops](https://github.com/T-Auto/dsh-ops) | <a href="https://github.com/tw93/Mole"><img src="https://raw.githubusercontent.com/tw93/Mole/main/docs/img/big-mole.png" alt="Mole · computer cleanup" width="280"></a><br>[Mole](https://github.com/tw93/Mole) | |
 
 ### 🧰 Interface workbenches
@@ -277,7 +277,7 @@ You do not need to install everything. Start with the kit closest to the problem
 
 | Kit | For | Combination |
 | --- | --- | --- |
-| Everyday experience | First install: start with the desktop client, then turn the sidebar into a workbench | [DSH Desktop Pro](https://github.com/bruc3van/dsh-desktop-pro) · [DSH-better-sidebar](https://github.com/omdsh-dev/DSH-better-sidebar) |
+| Everyday experience | First install: start with the desktop client, then turn the sidebar into a workbench | [DSMatrix](https://dsmatrix.app/en/) · [DSH-better-sidebar](https://github.com/omdsh-dev/DSH-better-sidebar) |
 | Pro plugin marketplace | Curated picks, browsing, installation, updates, and post-install AI review; install `dsh-market-pro@1.0.0` on demand | [DSH Market Pro](https://github.com/bruc3van/dsh-market-pro) |
 | Terminal lover | Command-line fans who want a full-screen terminal | [dsh-TUI](https://github.com/ccch1mneyyy/dsh-TUI) |
 | Search & image gen | Search the web in-chat and generate images (official models already see images; no vision plugin required) | [modsearch](https://github.com/liustack/modsearch) · [dsh-image-gen](https://github.com/shanliuling/dsh-image-gen) |
@@ -355,14 +355,14 @@ Community popularity by stars, from the 2026-12-17 snapshot. Repositories riding
 Screened recent projects, updated from time to time:
 
 | Project | Description | Created |
-| [caseclose/dsh-whip-supervisor](https://github.com/caseclose/dsh-whip-supervisor) | Uses a supervisor model to send a notice when the main model keeps calling tools without writing to the user. | 2026-12-16 |
-| [Dawncoral/wallaby-memory](https://github.com/Dawncoral/wallaby-memory) | Stores project memory in Markdown, retrieves it through MCP, and queues new records for human approval. | 2026-09-13 |
-| [finogeeks/finsafe](https://github.com/finogeeks/finsafe) | Adds OS-level sandboxing and file access policies to DSH on Windows and macOS under a custom product license. | 2026-05-08 |
-| [Kraionix/dsh-workspace-view-tools](https://github.com/Kraionix/dsh-workspace-view-tools) | Adds read-only file browsing and inspection to the workspace sidebar. | 2026-12-15 |
-| [alen-hh/dsh-markdown-notes](https://github.com/alen-hh/dsh-markdown-notes) | Edit and preview Markdown notes, then reference or export them. | 2026-12-15 |
-| [Bswy-shuchi/dsh-attention-notify](https://github.com/Bswy-shuchi/dsh-attention-notify) | Sends Windows notifications for review prompts and links back to the corresponding chat. | 2026-12-16 |
-| [gallonp/dsh-ov-observatory](https://github.com/gallonp/dsh-ov-observatory) | Provides a read-only view of OpenViking resources and operational metrics. | 2026-12-16 |
-| [Haoming0311/dsh-timebox](https://github.com/Haoming0311/dsh-timebox) | Sets a task time budget so the assistant can plan around the deadline. | 2026-12-16 |
+| [Kirakila7/dsh-oceandive](https://github.com/Kirakila7/dsh-oceandive) | Connects a voice-and-screen desktop agent to DSH with a local safety gate, guided labeling, and reuse of an existing desktop subscription. | 2026-12-16 |
+| [Sai-suki/dsh-helm](https://github.com/Sai-suki/dsh-helm) | Relays the local DSH session to a self-hosted hub so a phone can view tasks, add instructions, stop a run, and answer confirmations. | 2026-12-17 |
+| [ihero3/dsh-image-video](https://github.com/ihero3/dsh-image-video) | Calls text-to-image, text-to-video, speech synthesis, and voice cloning from chat, then downloads the results locally. | 2026-08-20 |
+| [kinganyi/dsh-superfish](https://github.com/kinganyi/dsh-superfish) | Turns chat output into corpus memory and a knowledge vault, then runs a role-disciplined AI team with humans in the loop. | 2026-12-16 |
+| [wuyuanjiang1/dsh-widget](https://github.com/wuyuanjiang1/dsh-widget) | Embeds interactive figures in chat: function curves, mind maps, circuit sketches, and 3D models that update as you drag sliders. | 2026-12-11 |
+| [CheeseAgent/dsh-whale-office](https://github.com/CheeseAgent/dsh-whale-office) | A borderless pixel whale-office desktop pet with six desks showing session status, baby-whale subagents, and holiday themes. | 2026-12-17 |
+| [luckyzhou666/dsh-voiceover](https://github.com/luckyzhou666/dsh-voiceover) | Forces a visible narrator line before each tool call, then folds the process rows so only the final report stays. | 2026-12-15 |
+| [Sunset-Bound/dsh-workbuddy-trae-hub](https://github.com/Sunset-Bound/dsh-workbuddy-trae-hub) | A channel hub for WorkBuddy and Trae accounts: login quotas, models, streaming performance, and session scheduling. | 2026-12-13 |
 
 
 ## 📣 Author showcase
@@ -370,7 +370,6 @@ Screened recent projects, updated from time to time:
 Self-submitted recommendations from plugin authors, following the [contributing rules](./CONTRIBUTING.md#作者自荐--self-promotion). **These entries are not editorially reviewed and carry no quality or security endorsement** — evaluate them yourself before installing (see Usage & safety below). At most 30 entries are kept — first in, first out; entries promoted to the [Featured picks](#-featured-picks) above are removed from this section without using a slot. The home page shows only the **10 most recent entries**; the complete list lives in [SHOWCASE.md](./SHOWCASE.md).
 
 <!-- dsh:showcase:start -->
-- **[dsh-agent-roster](https://github.com/dsh-agent-roster/dsh-agent-roster)** ([@dsh-agent-roster](https://github.com/dsh-agent-roster) · 2026-11-27) — Defines a multi-agent team as reviewed, versioned files: each member's persona, model and tool boundary live in `roster.yaml`, and the team that actually runs can be checked field by field against `team.json`, with drift, overridden values and values the runtime does not carry reported separately. When a team drifts you can write the runtime values back into the roster or hand over to a new generation, and the captain persona stays a live file re-read on every step. For teams big enough that nobody remembers who runs which model with which boundary. npm package: `@stofone/dsh-agent-roster`.
 - **[dsh-plugin-vibefather](https://github.com/liyupi/vibefather)** ([@liyupi](https://github.com/liyupi) · 2026-11-26) — Connects the VibeFather website template library to DSH: mounts both the remote MCP server (6 read-only tools: search_templates, get_template, get_prompt, get_design_md, list_tags, get_source; no API key) and a bundled Agent Skill to search and build 320+ original templates with DESIGN.md; npm: `dsh-plugin-vibefather`.
 - **[dsh-deepcanary](https://github.com/Oscar-Williams/dsh-deepcanary)** ([@Oscar-Williams](https://github.com/Oscar-Williams) · 2026-12-01) — Native task inbox, real-time SSE alerts, and away-from-desk webhook escalation for DeepSeek Harness: classifies C0–C3 signals across blocking approvals/questions, repeated tool failures, and routine completions; integrates via a native main panel, quick-peek drawer, sidebar session status dots, and right-click context menu; supports IANA time-zone quiet hours, hourly interrupt budgets, and delayed metadata-only webhooks to Feishu, DingTalk, WeCom, Bark, ntfy, or Generic JSON while keeping prompts and credentials local; npm: dsh-deepcanary.
 - **[dsh-zen-remote](https://github.com/KyoMio/dsh-zen-remote)** ([@KyoMio](https://github.com/KyoMio) · 2026-12-06) — Mobile-friendly PWA remote control and end-to-end encrypted multi-machine mesh plugin for DeepSeek Harness (works with the hosted gateway, self-hosted Docker `gateway-server`, or direct reverse-proxy mode without workstation public IPs): portrait touch PWA with timely Web Push alerts and 7-day iOS persistence, bidirectional Peer networking via `zr-net://` links (LAN direct, UDP STUN hole-punching, X25519 + AES-256-GCM relay fallback with Ed25519 TOFU), and cross-PC sidebar mounting for up to 8 hosts including `dsh-better-sidebar` plugin bridge and headless CLI wizard; MIT, npm: `dsh-zen-remote`, docs: [zen-remote.com/en](https://zen-remote.com/en).
@@ -380,6 +379,7 @@ Self-submitted recommendations from plugin authors, following the [contributing 
 - **[dsh-story-weaver](https://github.com/hldz-top/dsh-story-weaver)** ([@hldz-top](https://github.com/hldz-top) · 2026-12-09) — Independent six-stage novel-writing engine for DSH: route separate models and reasoning efforts across settings, planning, body, voice polish, review, and continuity; features plain-language outlines with outline-approval pause checkpoints, anti-AI-tone review, tiered continuity memory, resumable runs, and an offline interactive HTML reading archive with a character relationship graph and zero-token pacing diagnostics (npm: `dsh-story-weaver`).
 - **[MetaOnticVideo](https://github.com/wxsimon2022/dsh-metaontic-video)** ([@wxsimon2022](https://github.com/wxsimon2022) · 2026-12-15) — Create videos up to five minutes long from text or images in DeepSeek Harness. Review the script, storyboard and estimated cost, then preview each segment and merge the clips locally. Also supports image generation and editing (npm: `dsh-metaontic-video`).
 - **[wallaby-memory](https://github.com/Dawncoral/wallaby-memory)** ([@Dawncoral](https://github.com/Dawncoral) · 2026-12-15) — Plain-Markdown long-term memory for a project, and the npm package is a DSH plugin bundle: run `npx wallaby-memory init` in the project, and `dsh plugin --profile web add wallaby-memory` starts the Memory MCP server for the folder dsh runs in. Agents begin each session by reading MEMORY.md and NOW.md through it, and new facts wait in PROPOSALS.md until a person approves them. No database. The server calls no model and needs Python 3.9 or newer. Scored 482/500 (96.4%) on the first pass of [one LongMemEval-S read-only benchmark run](https://github.com/Dawncoral/wallaby-memory/tree/main/extras/benchmarks/longmemeval), with Claude Opus 5.5 reading and Kimi K3.1 Pro judging.
+- **[FinShield](https://github.com/finogeeks/finsafe)** ([@finogeeks](https://github.com/finogeeks) · 2026-12-17) — OS-enforced sandboxing for DSH (DeepSeek Harness) Desktop on Windows and macOS. Rules restrict task processes from accessing files and system resources. For example, a read-only source folder and a writable output folder let agents read documents and write summaries while blocking overwrites or deletion of the originals. npm package: `@finogeeks2026/finshield-dsh`; custom product license: `LICENSE.rtf`.
 <!-- dsh:showcase:end -->
 
 [See all 30 showcase entries →](./SHOWCASE.md)
@@ -394,7 +394,7 @@ Self-submitted recommendations from plugin authors, following the [contributing 
 - **Market data (npm feed):** [awesome-dsh-plugin-feed](https://www.npmjs.com/package/awesome-dsh-plugin-feed) publishes `market-catalog-v4.json` (schema 4 compact catalog with install status and mappings, the subscription, and editorial picks) and `packages.json` (the install-mapping source). It is projected by `scripts/safe-market-catalog.mjs`, packaged by `publish-npm-feed.mjs`, and mirrored through npmmirror. Schema 3 has been retired. See the [consumer specification](https://github.com/bruc3van/dsh-market-pro/blob/master/docs/market-json-spec.md).
 - **Chinese by default, bilingual:** native readability for the main audience, with a dedicated English entry point.
 
-As of 2026-12-17, the catalog lists **35,869** repositories across **46** primary languages; **33,056** declare a license and **35,398** are neither archived nor disabled (the catalog updates after each review merge — see [CATALOG.md](./CATALOG.md) for current numbers).
+As of 2026-12-17, the catalog lists **36,287** repositories across **46** primary languages; **33,432** declare a license and **35,812** are neither archived nor disabled (the catalog updates after each review merge — see [CATALOG.md](./CATALOG.md) for current numbers).
 
 ## ⚠️ Usage & safety
 
@@ -418,7 +418,7 @@ See [CONTRIBUTING.md](./CONTRIBUTING.md) for details.
 
 **Maintained by the author**
 
-- **[dsh-desktop-pro](https://github.com/bruc3van/dsh-desktop-pro)** — DSH Desktop Pro: a professional DeepSeek Harness desktop client built around organization-wide configuration. For personal use it works out of the box: the window loads the authentic official Web UI, closing the window doesn't stop your task — it stays resident in the tray until you open it again — and the installer bundles the official runtime, so you just double-click to launch; on first launch it subscribes to a curated plugin index. In a company, IT configures the model gateway, plugin subscriptions, skills and tool permissions once through the open-source management server, and employees sign in with their company account — with usage limits and a tamper-evident audit log. Runs on macOS, Windows, and Linux.
+- **[DSMatrix](https://dsmatrix.app/en/)** — An open-source DeepSeek Harness desktop client and enterprise management platform. For personal use it works out of the box: the window loads the authentic official Web UI, closing the window doesn't stop your task — it stays resident in the tray until you open it again — and the installer bundles the official runtime, so you just double-click to launch; on first launch it subscribes to a curated plugin index. In a company, IT configures the model gateway, plugin subscriptions, skills and tool permissions once through the open-source management server, and employees sign in with their company account — with usage limits and a tamper-evident audit log. Runs on macOS, Windows, and Linux.
 - **[DSH Market Pro](https://github.com/bruc3van/dsh-market-pro)** — curated plugin browsing, installation, updates, and optional post-install AI review. It consumes the complete reviewed catalog and subscription picks in the npm feed's `market-catalog-v4.json`.
 - **[bruce-md2word](https://github.com/bruc3van/bruce-md2word)** — a Markdown-to-Word tool built for AI agents: Chinese typography, Mermaid diagrams rendered to images and editable math formulas, shipped in three forms — a Skill, a standalone CLI and a DSH plugin. (Also listed in the [utilities volume](./catalog/utilities.md) of this catalog.)
 

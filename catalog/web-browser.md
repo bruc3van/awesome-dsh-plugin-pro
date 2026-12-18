@@ -4,9 +4,9 @@ DSH 插件全量目录的「网页与浏览器（A–M）」分册 / The "Web & 
 
 [← 目录总览 / Catalog index](../CATALOG.md) · [中文首页](../README.md) · [English home](../README_EN.md) · [Star Top 200](../TOP200.md) · [JSON data](../data/repositories.json)
 
-- 本册收录 / Entries in this volume: **665**
+- 本册收录 / Entries in this volume: **666**
 - 快照日期 / Snapshot date: **2026-12-17 UTC**
-- 最近人工复核 / Last review merge: **2026-12-17**
+- 最近人工复核 / Last review merge: **2026-12-18**
 
 | Project | Description | Language | Stars | License | Updated |
 | --- | --- | --- | ---: | --- | --- |
@@ -397,6 +397,7 @@ DSH 插件全量目录的「网页与浏览器（A–M）」分册 / The "Web & 
 | [Astral-Yang/dsh-plugin-link-resolver](https://github.com/Astral-Yang/dsh-plugin-link-resolver) | DeepSeek Harness 插件：B站 / 抖音 / 小红书 / 微博 / X / YouTube 链接一步解析、下载并交付到 Web 或 IM，模型只负责播报结果。 | TypeScript | 0 | AGPL-3.0 | 2026-11-18 |
 | [auggie246/dsh-synthetic-web-search](https://github.com/auggie246/dsh-synthetic-web-search) | Deepseek Harness plugin to use synthetic.new web search instead of built-in Deepseek web search | JavaScript | 0 | MIT | 2026-09-30 |
 | [Aurora-Lucas/dsh-chrome-browser](https://github.com/Aurora-Lucas/dsh-chrome-browser) | DeepSeek Harness plugin: a model-facing \`chrome\` tool that drives the installed Google Chrome over CDP — screenshots returned as images, DOM/text/eval, console &amp; network diagnostics, real input events. Runs in the Host, so no per-call approval and no bash sandbox limits. | JavaScript | 0 | MIT | 2026-10-12 |
+| [awecsfgvs/dsh-zanao-market](https://github.com/awecsfgvs/dsh-zanao-market) | DSH 插件 · 刷赞噢校园集市：读帖挑重点写日报，回帖默认只落草稿（autoReply 默认关，五道硬闸） | JavaScript | 0 | MIT | 2026-12-17 |
 | [ayakadaisuki/dsh-free-search-lite](https://github.com/ayakadaisuki/dsh-free-search-lite) | Key-free Chinese/English web search and static webpage text extraction for DeepSeek Harness. Two native tools; no browser, Python or MCP subprocess. | JavaScript | 0 | MIT | 2026-11-05 |
 | [baiger01/dsh-browser-annotations](https://github.com/baiger01/dsh-browser-annotations) | 浏览器注释 · 点选 DSH 桌面浏览器中的网页元素，将截图和反馈带进对话草稿。 | JavaScript | 0 | — | 2026-11-25 |
 | [baigo8/dsh-page-annotate](https://github.com/baigo8/dsh-page-annotate) | DSH page annotate 网页标注插件，用于页面批注、元素标记 | JavaScript | 0 | MIT | 2026-10-23 |
