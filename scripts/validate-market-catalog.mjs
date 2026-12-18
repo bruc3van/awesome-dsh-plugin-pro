@@ -122,13 +122,15 @@ if (catalog.ecosystem !== undefined) {
           }
         }
         if (!Number.isSafeInteger(entry?.stars) || entry.stars < 0) errors.push(`${where}: stars must be a non-negative integer`);
-        if (entry?.homepage !== undefined) {
-          let validHomepage = false;
+        for (const field of ['homepage', 'icon']) {
+          const value = entry?.[field];
+          if (value === undefined) continue;
+          let valid = false;
           try {
-            const parsedUrl = new URL(entry.homepage);
-            validHomepage = parsedUrl.protocol === 'https:' && parsedUrl.hostname !== '' && !parsedUrl.username && !parsedUrl.password;
+            const parsedUrl = new URL(value);
+            valid = typeof value === 'string' && parsedUrl.protocol === 'https:' && parsedUrl.hostname !== '' && !parsedUrl.username && !parsedUrl.password;
           } catch {}
-          if (!validHomepage) errors.push(`${where}: homepage must be a valid https URL`);
+          if (!valid) errors.push(`${where}: ${field} must be a valid https URL`);
         }
         if (entry?.pushed_at !== undefined && !/^\d{4}-\d{2}-\d{2}$/.test(String(entry.pushed_at))) {
           errors.push(`${where}: pushed_at must be YYYY-MM-DD`);

@@ -84,8 +84,12 @@ function ecosystemBlockFor(ecosystem, snapshotRepos) {
     const license = cleanText(snapshot?.license, 40) || cleanText(entry?.license, 40)
     const language = cleanText(snapshot?.language, 40) || cleanText(entry?.language, 40)
     const pushedAt = approvedDayOf(snapshot?.pushed_at) || approvedDayOf(entry?.pushed_at)
-    if (typeof entry?.homepage === 'string' && entry.homepage.trim() !== '' && !safeHttpsUrl(entry.homepage)) {
+    if (typeof entry.homepage === 'string' && entry.homepage.trim() !== '' && !safeHttpsUrl(entry.homepage)) {
       throw new Error(`ecosystem entry ${fullName} has invalid https homepage ${JSON.stringify(entry.homepage)}`)
+    }
+    const icon = safeHttpsUrl(entry.icon)
+    if (entry.icon !== undefined && !icon) {
+      throw new Error(`ecosystem entry ${fullName} has invalid https icon ${JSON.stringify(entry.icon)}`)
     }
     // Live repo stats come from the daily snapshot, while an explicit curated homepage wins so entries can deep-link product docs.
     const homepage = safeHttpsUrl(entry?.homepage) || safeHttpsUrl(snapshot?.homepage)
@@ -117,6 +121,7 @@ function ecosystemBlockFor(ecosystem, snapshotRepos) {
       ...(language ? { language } : {}),
       ...(pushedAt ? { pushed_at: pushedAt } : {}),
       ...(homepage ? { homepage } : {}),
+      ...(icon ? { icon } : {}),
       ...(platforms.length > 0 ? { platforms } : {}),
       ...(archived ? { archived: true } : {}),
       ...(disabled ? { disabled: true } : {}),

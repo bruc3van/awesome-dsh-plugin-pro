@@ -184,11 +184,12 @@ test('ecosystem block is hydrated from snapshot metadata and preserved in schema
   assert.ok(dsmatrix)
   assert.equal(dsmatrix.name, 'DSMatrix')
   assert.equal(dsmatrix.homepage, 'https://dsmatrix.app/')
+  assert.equal(dsmatrix.icon, 'https://cdn.jsdelivr.net/gh/bruc3van/dsmatrix@v2.0.0/resources/icon-app.png')
   assert.ok(bySlug.has('anywhere-labs/dsh-desktop'))
   assert.ok(bySlug.has('skymecode/deepseek-harness-for-vscode'))
 })
 
-test('ecosystem builder rejects invalid categories, duplicate slugs, bad homepages, and invalid notices', async () => {
+test('ecosystem builder rejects invalid categories, duplicate slugs, bad homepages, unsafe icons, and invalid notices', async () => {
   const [state, packages, indexRaw, report] = await Promise.all([
     loadState(), readFile(new URL('data/packages.json', root), 'utf8').then(JSON.parse),
     readFile(new URL('data/dsh-market-index.json', root), 'utf8'),
@@ -223,6 +224,10 @@ test('ecosystem builder rejects invalid categories, duplicate slugs, bad homepag
     ...baseEco,
     entries: [{ ...baseEntry, homepage: 'http://insecure.example.com' }],
   }), /invalid https homepage/)
+  assert.throws(() => buildSafeMarketCatalog(state, packages, index, report, indexRaw, null, null, {
+    ...baseEco,
+    entries: [{ ...baseEntry, icon: 'https://user@example.com/icon.png' }],
+  }), /invalid https icon/)
   assert.throws(() => buildSafeMarketCatalog(state, packages, index, report, indexRaw, null, null, {
     ...baseEco,
     entries: [{ ...baseEntry, notice: { level: 'danger', zh: 'x', en: 'y' } }],
