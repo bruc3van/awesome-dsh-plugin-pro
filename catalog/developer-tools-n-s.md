@@ -4,9 +4,9 @@ DSH 插件全量目录的「开发者工具（N–S）」分册 / The "Developer
 
 [← 目录总览 / Catalog index](../CATALOG.md) · [中文首页](../README.md) · [English home](../README_EN.md) · [Star Top 200](../TOP200.md) · [JSON data](../data/repositories.json)
 
-- 本册收录 / Entries in this volume: **1014**
+- 本册收录 / Entries in this volume: **1019**
 - 快照日期 / Snapshot date: **2026-12-18 UTC**
-- 最近人工复核 / Last review merge: **2026-12-18**
+- 最近人工复核 / Last review merge: **2026-12-19**
 
 | Project | Description | Language | Stars | License | Updated |
 | --- | --- | --- | ---: | --- | --- |
@@ -266,9 +266,13 @@ DSH 插件全量目录的「开发者工具（N–S）」分册 / The "Developer
 | [PenguinAndy/dsh-ezcommit-plugin](https://github.com/PenguinAndy/dsh-ezcommit-plugin) | One-click Git commit plugin for DSH: the session model splits workspace changes into reviewed Conventional Commits batches, with built-in sensitive-file filtering. | JavaScript | 2 | MIT | 2026-09-12 |
 | [pengzhou267-ai/dsh-coding-plans](https://github.com/pengzhou267-ai/dsh-coding-plans) | Use multiple coding-plan subscriptions (ChatGPT/Codex, Claude, Gemini, …) inside DeepSeek Harness via native OAuth LLM adapters. | TypeScript | 2 | Apache-2.0 | 2026-09-12 |
 | [PerryLink/dsh-decision-record](https://github.com/PerryLink/dsh-decision-record) | Turn a DeepSeek Harness session into an architecture decision record. | JavaScript | 2 | MIT | 2026-12-01 |
+| [PerryLink/dsh-forge-azure](https://github.com/PerryLink/dsh-forge-azure) | Azure DevOps Repos forge provider for DeepSeek Harness 0.3.x (ForgeProvider plugin) | JavaScript | 2 | MIT | 2026-12-18 |
+| [PerryLink/dsh-forge-bitbucket](https://github.com/PerryLink/dsh-forge-bitbucket) | Bitbucket Cloud forge provider for DeepSeek Harness 0.3.x (ForgeProvider plugin) | JavaScript | 2 | MIT | 2026-12-18 |
+| [PerryLink/dsh-forge-gitee](https://github.com/PerryLink/dsh-forge-gitee) | Gitee (gitee.com) ForgeProvider for the DeepSeek Harness experimental forge registry. | JavaScript | 2 | MIT | 2026-12-18 |
 | [PerryLink/dsh-install-audit](https://github.com/PerryLink/dsh-install-audit) | Audit a DeepSeek Harness plugin before install: install hooks, permissions and patch diffs. | JavaScript | 2 | MIT | 2026-12-01 |
 | [PerryLink/dsh-install-ledger](https://github.com/PerryLink/dsh-install-ledger) | Install and upgrade provenance ledger for DeepSeek Harness profiles. | JavaScript | 2 | MIT | 2026-12-01 |
 | [PerryLink/dsh-review-lenses](https://github.com/PerryLink/dsh-review-lenses) | SQL migration and secret-leak review lenses for DeepSeek Harness. | JavaScript | 2 | MIT | 2026-12-18 |
+| [PerryLink/perrylink-dsh-suite](https://github.com/PerryLink/perrylink-dsh-suite) | PerryLink DSH Suite — 59 Host-only plugins for DeepSeek Harness (batches 1–4). Independent community project, not affiliated with DeepSeek. | JavaScript | 2 | Apache-2.0 | 2026-12-18 |
 | [PerseusNana7mi/dsh-model-kit](https://github.com/PerseusNana7mi/dsh-model-kit) | DeepSeek Harness 模型参数补全、导入与编辑插件，支持 USD/CNY 原币种定价。 | TypeScript | 2 | MIT | 2026-11-09 |
 | [peterwangze/dsh-reasoning-level](https://github.com/peterwangze/dsh-reasoning-level) | DSH (DeepSeek Harness) plugin: unified default reasoning level (thinking effort) for all models — per-model defaults with capability probing, live call statistics, one-command install via dsh plugin | JavaScript | 2 | — | 2026-11-11 |
 | [ph4310822/dsh-x402-wallet](https://github.com/ph4310822/dsh-x402-wallet) | x402 Payment wallet plugin for DeepSeek Harness | HTML | 2 | MIT | 2026-09-12 |
@@ -650,6 +654,7 @@ DSH 插件全量目录的「开发者工具（N–S）」分册 / The "Developer
 | [Paurika1113/dsh-opencode-live](https://github.com/Paurika1113/dsh-opencode-live) | DSH route for OpenCode Go and Zen: live model roster, per-model wire protocol, and capacities from the official models.dev catalogue. | JavaScript | 0 | MIT | 2026-11-08 |
 | [Payel-git-ol/use-opencode-local-provider](https://github.com/Payel-git-ol/use-opencode-local-provider) | dsh plugin: use the opencode local server (OpenCode Zen client channel) as an OpenAI-compatible provider | JavaScript | 0 | MIT | 2026-08-29 |
 | [pcysanji/opencode-manage](https://github.com/pcysanji/opencode-manage) | DSH 插件：会话标签行加一页「Go 余额」，一卡一号同时看多个 OpenCode Go 账号的 5 小时 / 周 / 月额度，支持自动刷新、三档用量通知，以及「OpenCode Go 自动」路由后台换 key。 | JavaScript | 0 | MIT | 2026-11-19 |
+| [pdkst/dsh-connect-agentrouter](https://github.com/pdkst/dsh-connect-agentrouter) | 把 AgentRouter（agentrouter.org）接进 DeepSeek Harness：登录领每日额度、自动获取模型 Key，并注册成 LLM 供应商（请求失败自动重试 5 次）。 | JavaScript | 0 | MIT | 2026-12-18 |
 | [pei-lin-001/dsh-ollama-cloud](https://github.com/pei-lin-001/dsh-ollama-cloud) | Ollama Cloud for DeepSeek Harness: one API key, auto-pulled model catalog, real thinking levels, hosted web tools, and 5h/7d quota + token usage UI | JavaScript | 0 | MIT | 2026-10-19 |
 | [pelucoola/dsh-plugin-remote-ssh](https://github.com/pelucoola/dsh-plugin-remote-ssh) | DSH plugin: control remote hosts over SSH (agent tools + Settings host manager, connection reuse, adaptive timeouts) | JavaScript | 0 | MIT | 2026-11-02 |
 | [peng456/dsh-project-deck](https://github.com/peng456/dsh-project-deck) | DeepSeek Harness plugin: a project deck for your repos — registry, dashboard, scheduled WeChat reports, auto-discovery, multi-node scanning. | Python | 0 | MIT | 2026-11-05 |

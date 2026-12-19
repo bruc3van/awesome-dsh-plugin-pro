@@ -46,48 +46,48 @@
 ## 🗺️ 生态全景
 
 <!-- dsh:panorama:start -->
-截至 2026-12-18 共收录 **36259** 个经核实的仓库。它们长这样：
+截至 2026-12-18 共收录 **36579** 个经核实的仓库。它们长这样：
 
 ```mermaid
 mindmap
-  root((DSH 插件生态 36259))
-    界面与体验 · 9007
+  root((DSH 插件生态 36579))
+    界面与体验 · 9100
       用量与计费面板
       侧边栏工作台
       皮肤与桌面宠物
       通知与输入增强
-    Agent 自动化与工作流 · 6036
+    Agent 自动化与工作流 · 6081
       会话与上下文管理
       定时循环与事件唤醒
       审批、预算与检查点
-    开发者工具 · 5725
+    开发者工具 · 5777
       Git 与 diff
       模型网关与密钥
       调试与诊断
-    实用工具与其他 · 4081
+    实用工具与其他 · 4107
       文件与编码
       格式转换
-    知识与研究 · 2491
+    知识与研究 · 2510
       知识库与跨会话记忆
       深度研究
       学术与数学
-    设计媒体与视觉 · 2482
+    设计媒体与视觉 · 2504
       图片理解与 OCR
       设计画布与 UI 还原
       语音合成与识别
-    集成与分享 · 2147
+    集成与分享 · 2182
       会话导入与分享
       远程访问
       IM 与外部集成
-    生态与资源 · 1940
+    生态与资源 · 1943
       插件市场与注册表
       技能库与插件管家
       开发模板与脚手架
-    网页与浏览器 · 1185
+    网页与浏览器 · 1194
       浏览器桥接与页面操作
       网页搜索与引用
       归档与网页取证
-    多 Agent 编排协作 · 1165
+    多 Agent 编排协作 · 1181
       子代理与编排看板
       舰队与团队协作
       角色分工与任务验收
@@ -355,14 +355,15 @@ mindmap
 近期筛选收录的新项目，不定期更新：
 
 | 项目 | 简介 | 创建日期 |
-| [Kirakila7/dsh-oceandive](https://github.com/Kirakila7/dsh-oceandive) | 把语音与屏幕桌面代理接到 DSH：本地安全门、引导标注，并可复用现有桌面订阅。 | 2026-12-16 |
-| [Sai-suki/dsh-helm](https://github.com/Sai-suki/dsh-helm) | 把本机 DSH 会话接到自托管中继，用手机查看任务、追加指令、停止运行并回答确认。 | 2026-12-17 |
-| [ihero3/dsh-image-video](https://github.com/ihero3/dsh-image-video) | 在对话中调用文生图、文生视频、语音合成与语音克隆，结果下载到本地。 | 2026-08-20 |
-| [kinganyi/dsh-superfish](https://github.com/kinganyi/dsh-superfish) | 把对话产出沉淀为语料记忆与知识库，并用带岗位纪律的 AI 军团推进项目。 | 2026-12-16 |
-| [wuyuanjiang1/dsh-widget](https://github.com/wuyuanjiang1/dsh-widget) | 在对话里嵌入可交互图：函数曲线、思维导图、电路示意与三维模型。 | 2026-12-11 |
-| [CheeseAgent/dsh-whale-office](https://github.com/CheeseAgent/dsh-whale-office) | 无边框像素鲸鱼办公室桌宠：六工位实时显示会话状态、子代理小鲸与节日主题。 | 2026-12-17 |
-| [luckyzhou666/dsh-voiceover](https://github.com/luckyzhou666/dsh-voiceover) | 强制每步先写可见旁白再调工具，完成后折叠过程行，只留干净最终汇报。 | 2026-12-15 |
-| [Sunset-Bound/dsh-workbuddy-trae-hub](https://github.com/Sunset-Bound/dsh-workbuddy-trae-hub) | 在渠道中心统一管理 WorkBuddy 与 Trae 多账号，查看额度并做流式性能监控。 | 2026-12-13 |
+| --- | --- | --- |
+| [1521036689/dsh-acp-outbound](https://github.com/1521036689/dsh-acp-outbound) | 通过 ACP 连接远端智能体，在主会话显示生成文本与工具进度并委派任务。 | 2026-12-18 |
+| [185183/dsh-chunk-downloader](https://github.com/185183/dsh-chunk-downloader) | 将下载文件拆分为多个 HTTP 分片并发传输，支持失败重试和续传。 | 2026-12-18 |
+| [alexqingfu/dsh-book-reader](https://github.com/alexqingfu/dsh-book-reader) | 导入本地图书并按章节阅读，支持选段提问、记录笔记和导出阅读记录。 | 2026-12-18 |
+| [PerryLink/dsh-forge-azure](https://github.com/PerryLink/dsh-forge-azure) | 接入 Azure DevOps Repos，为代码评审界面提供仓库和拉取请求操作。 | 2026-12-18 |
+| [TyroKeki/dsh-agent-radar](https://github.com/TyroKeki/dsh-agent-radar) | 在侧栏和全局面板实时查看主代理与子代理的任务树、运行状态和工具活动。 | 2026-12-18 |
+| [pengivy-yan/dsh-pdf-translate](https://github.com/pengivy-yan/dsh-pdf-translate) | 在 PDF 预览中选取文字并调用小牛翻译，支持侧栏阅读、译文编辑和复制。 | 2026-12-18 |
+| [wayblink/dsh-feishu-sync](https://github.com/wayblink/dsh-feishu-sync) | 同步飞书群消息到本地 SQLite，并在右侧栏浏览和搜索聊天记录。 | 2026-12-18 |
+| [Urbaniron618/dsh-inspiration-wall](https://github.com/Urbaniron618/dsh-inspiration-wall) | 通过便签墙收集和整理灵感，支持快捷速记、标签归档和提示词生成。 | 2026-12-18 |
 
 
 ## 📣 作者自荐
@@ -394,7 +395,7 @@ mindmap
 - **市场数据（npm feed）：** [awesome-dsh-plugin-feed](https://www.npmjs.com/package/awesome-dsh-plugin-feed) 发布 `market-catalog-v4.json`（schema 4 紧凑目录：含安装状态与映射、官方订阅及编辑精选）和 `packages.json`（安装映射源）；由 `scripts/safe-market-catalog.mjs` 投影、`publish-npm-feed.mjs` 打包，国内经 npmmirror 镜像分发。schema 3 已下线。字段见下游的[消费协议](https://github.com/bruc3van/dsh-market-pro/blob/master/docs/market-json-spec.md)。
 - **中文默认，中英双语：** 普通用户可以直接理解，英文读者也有独立入口。
 
-截至 2026-12-18，全量目录收录 **36259** 个仓库、**46** 种主要语言；其中 **33412** 个声明了许可证，**35784** 个未归档且未禁用（目录随审核合并更新，最新统计以 [CATALOG.md](./CATALOG.md) 为准）。
+截至 2026-12-18，全量目录收录 **36579** 个仓库、**46** 种主要语言；其中 **33698** 个声明了许可证，**36103** 个未归档且未禁用（目录随审核合并更新，最新统计以 [CATALOG.md](./CATALOG.md) 为准）。
 
 ## ⚠️ 使用与安全
 
