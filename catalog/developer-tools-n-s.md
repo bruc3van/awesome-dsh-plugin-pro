@@ -4,12 +4,13 @@ DSH 插件全量目录的「开发者工具（N–S）」分册 / The "Developer
 
 [← 目录总览 / Catalog index](../CATALOG.md) · [中文首页](../README.md) · [English home](../README_EN.md) · [Star Top 200](../TOP200.md) · [JSON data](../data/repositories.json)
 
-- 本册收录 / Entries in this volume: **1019**
+- 本册收录 / Entries in this volume: **1020**
 - 快照日期 / Snapshot date: **2026-12-18 UTC**
 - 最近人工复核 / Last review merge: **2026-12-19**
 
 | Project | Description | Language | Stars | License | Updated |
 | --- | --- | --- | ---: | --- | --- |
+| [superdesigndev/treg](https://github.com/superdesigndev/treg) | 为 DSH 提供 Treg 技能和远程 MCP 工具，可搜索并调用第三方 API。启用 MCP 需配置 TREG_TOKEN。 | Python | 11063 | NOASSERTION | 2026-12-18 |
 | [syncable-dev/memtrace-public](https://github.com/syncable-dev/memtrace-public) | Structural memory for AI coding agents. Bi-temporal graph, MCP-native, zero LLM calls. Cursor · Claude Code · Codex · DeepSeek Harness · Hermes · VS Code · Windsurf. | Python | 516 | NOASSERTION | 2026-12-15 |
 | [oneclickvirt/oneclickvirt](https://github.com/oneclickvirt/oneclickvirt) | Universal Virtualization Management Platform   可扩展的通用虚拟化管理平台，支持 Proxmox VE / LXD (GPU) / Incus (GPU) / Docker / Podman / Containerd / Qemu / Kubevirt | Go | 391 | GPL-3.0 | 2026-12-18 |
 | [scarletkc/Hatoba](https://github.com/scarletkc/Hatoba) | Open-source desktop SSH client with an AI assistant and end-to-end encrypted sync through your own Cloudflare account or server | Rust | 289 | MIT | 2026-12-18 |

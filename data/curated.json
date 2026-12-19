@@ -22893,6 +22893,7 @@
     "shuhe-ya/dsh-turn-compaction": "agents-workflows",
     "staryjie/dsh-do-what": "ui-experience",
     "sukuangllp/dsh-bookmarks-dsh030": "ui-experience",
+    "superdesigndev/treg": "developer-tools",
     "supertiny99/dsh-changelog-viewer": "ecosystem-resources",
     "supertiny99/dsh-plugin-guardian": "ecosystem-resources",
     "supertiny99/dsh-profile-launcher": "ecosystem-resources",
@@ -24732,7 +24733,8 @@
     "quanxin-star/Quanxin-s-repo": "DSH 情绪与情感插件：会话级情绪与跨会话情感账本，每轮注入系统提示底色",
     "Yiwan-star/dsh-register-patrol": "语域巡检：按规则挑出对话里不像人说的话，逐条给出理由与修改建议，只建议一处，不改写原文。",
     "ViboAnko/dsh-tz-switch": "Windows 时区切换插件：面板逐行列出时区实时时间与 UTC 偏移，点击整行切换系统时区，可搜索全部 144 个 Windows 时区、拖拽排序，侧栏带实时小钟。",
-    "wxsimon2022/dsh-metaontic-content": "辅助自媒体选题、写稿和改编短视频口播稿，经用户确认后将定稿同步至指定微信公众号的草稿箱。"
+    "wxsimon2022/dsh-metaontic-content": "辅助自媒体选题、写稿和改编短视频口播稿，经用户确认后将定稿同步至指定微信公众号的草稿箱。",
+    "superdesigndev/treg": "为 DSH 提供 Treg 技能和远程 MCP 工具，可搜索并调用第三方 API。启用 MCP 需配置 TREG_TOKEN。"
   },
   "leaderboard_exclusions": {
     "091022yyj/deepseek-harness-desktop": "Kept out of the star board: a desktop shell/launcher/client, not an installable DSH plugin. Stays in the catalog.",
@@ -25781,6 +25783,7 @@
     "quseit-ai/dsh-bundle-qbuilder": "Kept out of the star board: a Quseit SaaS skill store / skill mall rather than a rankable catalog plugin. Stays in the catalog.",
     "xiaocxiaohai666/dsh-prompt-board": "Kept out of the star board: prompt-layer NSFW unlock / jailbreak LoRA documentation for ComfyUI image generation. Stays in the catalog.",
     "tencentmusic/modus": "Kept out of the star board: stars accrued as Tencent Music's general-purpose Modus coding-agent platform (uv tool install openmodus; Claude Code/Codex/Cursor/CodeBuddy), not the DSH adapter under integrations/dsh. Stays in the catalog.",
+    "superdesigndev/treg": "Stars reflect the general-purpose Treg tool registry and proxy. Its installable treg-dsh bundle stays in the catalog and market.",
     "lfengfeng87-source/dsh-plugin-library": "The market cannot include another market: plugin library aggregates external indexes and provides search and installation commands.",
     "late-in-autumn/dsh-portable": "A portable DSH host distribution and installer that generates launchers for configured profiles.",
     "cctbcai2025-cloud/dsh-upgrade-sentinel": "Automatically installs the market-excluded free-model package by default during compatibility maintenance.",
@@ -26867,7 +26870,6 @@
     "sunchaokun/PPT-Design-Skill": "Not a DSH plugin — a generic PPT-design skill for OpenCode/Claude Code/Codex with no DSH install path.",
     "SUONSUN9527/deepseek-harness-flow-arrange": "Not a DSH plugin — a fork/distribution of the DeepSeek Harness platform itself.",
     "superdesigndev/superdesign-skill": "Not a DSH plugin — a design skill for Claude Code/Cursor and 70+ other agents.",
-    "superdesigndev/treg": "Not a DSH plugin — a generic agent-tool registry/proxy ('OpenRouter for tools').",
     "SuperJJ007/papermachine": "Not a DSH plugin — a standalone data-analysis desktop app (its own installers and micromamba env) built on the DSH Desktop codebase, calling the DeepSeek API directly.",
     "Susan6548/deepseek-harness-mobile": "Not a DSH plugin — a same-day repost of sorsama/deepseek-harness-mobile under a throwaway account; repost-network copy.",
     "Sutera-Diffusus/Sutera-Diffusus": "Not a DSH plugin: a personal GitHub profile showcasing separate software projects.",

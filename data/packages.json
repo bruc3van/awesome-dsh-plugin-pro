@@ -361072,6 +361072,19 @@
       "verified_via": "review",
       "verified_by": "review"
     },
+    "superdesigndev/treg": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:superdesigndev/treg",
+          "command": "dsh plugin --profile web add github:superdesigndev/treg",
+          "install": "https://github.com/superdesigndev/treg"
+        }
+      ],
+      "status": "install-verified",
+      "verified_date": "2026-12-19",
+      "verified_via": "GitHub 1e02e39ef165d935f78286aa5da07a2a5a56db3a · treg-dsh 0.33.0 · DSH 0.3.0-rc.4 Web 安装与配置合成"
+    },
     "zongmanqiu/dsh-plugins": {
       "packages": [
         {
