@@ -1,0 +1,50 @@
+{
+  "full_name": "Lion-1209/aurora-studio",
+  "originalPosition": 84,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 84,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-19T19:16:10.597Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "f85d86e01f1722e44ad367bdfeefff8d45fa03e645cd452b6f1c58674725668a",
+      "url": "https://github.com/Lion-1209/aurora-studio/blob/6019a1d6cddb8766d8d38674d31ba69d0588b8b8/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@local/aurora-studio",
+      "version": "1.4.2",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Lion-1209/aurora-studio",
+        "commit": "6019a1d6cddb8766d8d38674d31ba69d0588b8b8"
+      },
+      "manifestSha256": "22d47b025082aee9d02eb155a136c895f8da6761f6e8451c41081d05192af567",
+      "manifestUrl": "https://github.com/Lion-1209/aurora-studio/blob/6019a1d6cddb8766d8d38674d31ba69d0588b8b8/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Lion-1209/aurora-studio",
+    "commit": "6019a1d6cddb8766d8d38674d31ba69d0588b8b8",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-19T19:16:11.855Z"
+}

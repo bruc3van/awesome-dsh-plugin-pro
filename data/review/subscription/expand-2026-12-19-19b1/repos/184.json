@@ -1,0 +1,101 @@
+{
+  "full_name": "MCviseron/dsh-qqbot-bridge",
+  "originalPosition": 184,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 184,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-19T19:16:36.292Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "68d3b86f69b8fd4dcf5a5c220a69276c91b20bf5e188b76d7ad49e003e206de5",
+      "url": "https://github.com/MCviseron/dsh-qqbot-bridge/blob/a31ed92b87532ad080fa2fc5aa00f30d4caef95f/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-qq-bridge",
+      "version": "0.2.1",
+      "path": "fap/legacy/plugin",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/MCviseron/dsh-qqbot-bridge",
+        "commit": "a31ed92b87532ad080fa2fc5aa00f30d4caef95f",
+        "path": "fap/legacy/plugin"
+      },
+      "manifestSha256": "00e558614760fbd60b8a11a137c083c4ec5dfb2e5e00004d8071adbebb1c7f5e",
+      "manifestUrl": "https://github.com/MCviseron/dsh-qqbot-bridge/blob/a31ed92b87532ad080fa2fc5aa00f30d4caef95f/fap/legacy/plugin/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-qq-bridge",
+        "versions": [
+          {
+            "version": "0.2.1",
+            "publishTimestamp": 1797698508,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/MCviseron/dsh-qqbot-bridge",
+              "commit": "a31ed92b87532ad080fa2fc5aa00f30d4caef95f",
+              "path": "fap/legacy/plugin"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-qq-bridge",
+      "version": "0.7.2",
+      "path": "plugin",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/MCviseron/dsh-qqbot-bridge",
+        "commit": "a31ed92b87532ad080fa2fc5aa00f30d4caef95f",
+        "path": "plugin"
+      },
+      "manifestSha256": "4380b4452871c5cc6aadfa14ab46a647098f1a4f656281eddd88d16302a0b948",
+      "manifestUrl": "https://github.com/MCviseron/dsh-qqbot-bridge/blob/a31ed92b87532ad080fa2fc5aa00f30d4caef95f/plugin/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-qq-bridge",
+        "versions": [
+          {
+            "version": "0.7.2",
+            "publishTimestamp": 1797698508,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/MCviseron/dsh-qqbot-bridge",
+              "commit": "a31ed92b87532ad080fa2fc5aa00f30d4caef95f",
+              "path": "plugin"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/MCviseron/dsh-qqbot-bridge",
+    "commit": "a31ed92b87532ad080fa2fc5aa00f30d4caef95f",
+    "releaseTags": 60,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-19T19:16:37.906Z"
+}

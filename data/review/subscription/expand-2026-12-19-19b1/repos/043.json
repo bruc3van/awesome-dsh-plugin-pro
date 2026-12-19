@@ -1,0 +1,74 @@
+{
+  "full_name": "LeoGoat2004/dsh-memorax-qq-bridge",
+  "originalPosition": 43,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 43,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-19T19:15:59.448Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "95b84f0af47b56081ab65ebccaf6203b0abfb7d55281e7ec74f87266b7b84877",
+      "url": "https://github.com/LeoGoat2004/dsh-memorax-qq-bridge/blob/ff01de41f5fafec9305d5ad0e4b5584c2b2eff66/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    },
+    {
+      "path": "README.zh.md",
+      "sha256": "ef570c45613d9aa749e05d946d812abb87b91a19abd9418cd7591d3b0131fa29",
+      "url": "https://github.com/LeoGoat2004/dsh-memorax-qq-bridge/blob/ff01de41f5fafec9305d5ad0e4b5584c2b2eff66/README.zh.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@memorax-hackathon/dsh-memorax-qq-bridge",
+      "version": "0.2.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/LeoGoat2004/dsh-memorax-qq-bridge",
+        "commit": "ff01de41f5fafec9305d5ad0e4b5584c2b2eff66"
+      },
+      "manifestSha256": "bb16e8c6ee4ac01b96a9dfd1a37b413d8e363f91fe058deace8579fea2aaa79b",
+      "manifestUrl": "https://github.com/LeoGoat2004/dsh-memorax-qq-bridge/blob/ff01de41f5fafec9305d5ad0e4b5584c2b2eff66/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "@memorax-hackathon/dsh-memorax-qq-bridge",
+        "versions": [
+          {
+            "version": "0.2.0",
+            "publishTimestamp": 1797605221,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/LeoGoat2004/dsh-memorax-qq-bridge",
+              "commit": "ff01de41f5fafec9305d5ad0e4b5584c2b2eff66"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/LeoGoat2004/dsh-memorax-qq-bridge",
+    "commit": "ff01de41f5fafec9305d5ad0e4b5584c2b2eff66",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-19T19:16:00.930Z"
+}

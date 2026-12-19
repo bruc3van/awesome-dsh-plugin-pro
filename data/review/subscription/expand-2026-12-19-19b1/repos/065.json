@@ -1,0 +1,66 @@
+{
+  "full_name": "LilisTech/dsh-sidebar-quote",
+  "originalPosition": 65,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 65,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-19T19:16:05.834Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "b01f0edb8c04429037b241ab5a1b8a9440f1154ddf5d4f3d59de31de4ad07140",
+      "url": "https://github.com/LilisTech/dsh-sidebar-quote/blob/344182512a62295b66c451a34cb3e6bb3c32af00/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@lozin-lilis/dsh-sidebar-quote",
+      "version": "0.1.3-beta",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/LilisTech/dsh-sidebar-quote",
+        "commit": "344182512a62295b66c451a34cb3e6bb3c32af00"
+      },
+      "manifestSha256": "49d1c942d70d95f61d4f83bf789b99147ef47da2495c92bc8a1c6bab38b0313b",
+      "manifestUrl": "https://github.com/LilisTech/dsh-sidebar-quote/blob/344182512a62295b66c451a34cb3e6bb3c32af00/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "@lozin-lilis/dsh-sidebar-quote",
+        "versions": [
+          {
+            "version": "0.1.3-beta",
+            "publishTimestamp": 1796577736,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/LilisTech/dsh-sidebar-quote",
+              "commit": "344182512a62295b66c451a34cb3e6bb3c32af00"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/LilisTech/dsh-sidebar-quote",
+    "commit": "344182512a62295b66c451a34cb3e6bb3c32af00",
+    "releaseTags": 3,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-19T19:16:07.258Z"
+}

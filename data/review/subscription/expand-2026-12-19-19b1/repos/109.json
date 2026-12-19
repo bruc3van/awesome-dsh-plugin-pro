@@ -1,0 +1,66 @@
+{
+  "full_name": "LokiBendi-Dev/dsh-n8n",
+  "originalPosition": 109,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 109,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-19T19:16:17.248Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "693466948537296da82d1e9aab8bd01f1f2b18d25081b658eef6c914dd0e9acd",
+      "url": "https://github.com/LokiBendi-Dev/dsh-n8n/blob/0d68bfc909ff188debaf38168a5129732a29d312/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-n8n",
+      "version": "1.0.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/LokiBendi-Dev/dsh-n8n",
+        "commit": "0d68bfc909ff188debaf38168a5129732a29d312"
+      },
+      "manifestSha256": "a4fd5f2d73f6739a0a7325f231c0c18b66c791a81622ef4158474dadaa8688de",
+      "manifestUrl": "https://github.com/LokiBendi-Dev/dsh-n8n/blob/0d68bfc909ff188debaf38168a5129732a29d312/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-n8n",
+        "versions": [
+          {
+            "version": "1.0.0",
+            "publishTimestamp": 1796402471,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/LokiBendi-Dev/dsh-n8n",
+              "commit": "0d68bfc909ff188debaf38168a5129732a29d312"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/LokiBendi-Dev/dsh-n8n",
+    "commit": "0d68bfc909ff188debaf38168a5129732a29d312",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-19T19:16:18.509Z"
+}

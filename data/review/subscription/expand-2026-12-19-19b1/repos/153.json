@@ -1,0 +1,95 @@
+{
+  "full_name": "Luys521/dsh-plugin-everything",
+  "originalPosition": 153,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 153,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-19T19:16:28.031Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "1fb361a19f089da5c5601f0a7607666b1be4e8d08dbe8ada47fe13cc9eb995e2",
+      "url": "https://github.com/Luys521/dsh-plugin-everything/blob/21a895078d313e9c2a07be9edea27c8c3cc04c75/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "https://github.com/Luys521/dsh-plugin-everything",
+          "command": "dsh plugin --profile web add github:Luys521/dsh-plugin-everything",
+          "profile": "web"
+        }
+      ]
+    },
+    {
+      "path": "README.zh.md",
+      "sha256": "55f1cbb0720d2a926d3308e8568e60e52970b34e126120845b7554333768ee81",
+      "url": "https://github.com/Luys521/dsh-plugin-everything/blob/21a895078d313e9c2a07be9edea27c8c3cc04c75/README.zh.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "https://github.com/Luys521/dsh-plugin-everything",
+          "command": "dsh plugin --profile web add github:Luys521/dsh-plugin-everything",
+          "profile": "web"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-plugin-everything",
+      "version": "1.3.2",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Luys521/dsh-plugin-everything",
+        "commit": "21a895078d313e9c2a07be9edea27c8c3cc04c75"
+      },
+      "manifestSha256": "e81a624c5d5f00379c6e75161069fe21756b03b34f495eaef198910961cf601c",
+      "manifestUrl": "https://github.com/Luys521/dsh-plugin-everything/blob/21a895078d313e9c2a07be9edea27c8c3cc04c75/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": "^0.3.0-rc.2",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": false,
+      "plugin": {
+        "name": "dsh-plugin-everything",
+        "versions": [
+          {
+            "version": "1.3.2",
+            "publishTimestamp": 1797582073,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Luys521/dsh-plugin-everything",
+              "commit": "21a895078d313e9c2a07be9edea27c8c3cc04c75"
+            },
+            "engines": {
+              "dsh": "^0.3.0-rc.2"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "https://github.com/Luys521/dsh-plugin-everything",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Luys521/dsh-plugin-everything",
+    "commit": "21a895078d313e9c2a07be9edea27c8c3cc04c75",
+    "releaseTags": 7,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-19T19:16:29.648Z"
+}

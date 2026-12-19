@@ -1,0 +1,113 @@
+{
+  "full_name": "M1nesy111/dsh-important-turns",
+  "originalPosition": 175,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 175,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-19T19:16:34.111Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "a21ce9d4bc12910d62a2b8f7735b0a91e0f4af6e2d20a6e7bcd26a4375ab333b",
+      "url": "https://github.com/M1nesy111/dsh-important-turns/blob/c866448aeee60a6cb5a2e464824a6e3cbe90d9f5/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "https://github.com/M1nesy111/dsh-important-turns",
+          "command": "dsh plugin --profile desktop add github:M1nesy111/dsh-important-turns",
+          "profile": "desktop"
+        },
+        {
+          "install": "https://github.com/M1nesy111/dsh-important-turns/releases/latest/download/dsh-important-turns-0.2.3.tgz",
+          "command": "dsh plugin --profile desktop add https://github.com/M1nesy111/dsh-important-turns/releases/latest/download/dsh-important-turns-0.2.3.tgz",
+          "profile": "desktop"
+        }
+      ]
+    },
+    {
+      "path": "README.zh.md",
+      "sha256": "fc8f71b7b71855152953c1402388bb9035615a6380fbd7f610034c5ee2299683",
+      "url": "https://github.com/M1nesy111/dsh-important-turns/blob/c866448aeee60a6cb5a2e464824a6e3cbe90d9f5/README.zh.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "https://github.com/M1nesy111/dsh-important-turns",
+          "command": "dsh plugin --profile desktop add github:M1nesy111/dsh-important-turns",
+          "profile": "desktop"
+        },
+        {
+          "install": "https://github.com/M1nesy111/dsh-important-turns/releases/latest/download/dsh-important-turns-0.2.3.tgz",
+          "command": "dsh plugin --profile desktop add https://github.com/M1nesy111/dsh-important-turns/releases/latest/download/dsh-important-turns-0.2.3.tgz",
+          "profile": "desktop"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-important-turns",
+      "version": "0.2.3",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/M1nesy111/dsh-important-turns",
+        "commit": "c866448aeee60a6cb5a2e464824a6e3cbe90d9f5"
+      },
+      "manifestSha256": "84d2f6ba8d85a2cfd37417f07ea5817873ec00645fc103a0efcb7839aca67256",
+      "manifestUrl": "https://github.com/M1nesy111/dsh-important-turns/blob/c866448aeee60a6cb5a2e464824a6e3cbe90d9f5/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-important-turns",
+        "versions": [
+          {
+            "version": "0.2.3",
+            "publishTimestamp": 1795922018,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/M1nesy111/dsh-important-turns",
+              "commit": "c866448aeee60a6cb5a2e464824a6e3cbe90d9f5"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "target": "https://github.com/M1nesy111/dsh-important-turns/releases/latest/download/dsh-important-turns-0.2.3.tgz",
+      "status": "unsupported_source",
+      "code": "unsupported_tarball",
+      "reason": "format-1 不支持直接 tarball 来源；需提供 npm 包或可核实的 Git 来源"
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "https://github.com/M1nesy111/dsh-important-turns",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    },
+    {
+      "code": "documented_target_not_mapped",
+      "target": "https://github.com/M1nesy111/dsh-important-turns/releases/latest/download/dsh-important-turns-0.2.3.tgz",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/M1nesy111/dsh-important-turns",
+    "commit": "c866448aeee60a6cb5a2e464824a6e3cbe90d9f5",
+    "releaseTags": 5,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-19T19:16:35.564Z"
+}

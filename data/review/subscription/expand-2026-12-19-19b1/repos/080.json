@@ -1,0 +1,50 @@
+{
+  "full_name": "Link-h1j/dsh-image-canvas",
+  "originalPosition": 80,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 80,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-19T19:16:09.818Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "771caf0457ac851e8e534e52167913acb21662ca753c76330e9a206a273220f5",
+      "url": "https://github.com/Link-h1j/dsh-image-canvas/blob/f3aa759f1f54ecb8253df7f06da5d7bcfb9a8578/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-image-canvas",
+      "version": "0.6.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Link-h1j/dsh-image-canvas",
+        "commit": "f3aa759f1f54ecb8253df7f06da5d7bcfb9a8578"
+      },
+      "manifestSha256": "83d10dd0c3b93db92b51ca12bdbaf8eebb7102aacb6f0d49b6f6bb15d5113625",
+      "manifestUrl": "https://github.com/Link-h1j/dsh-image-canvas/blob/f3aa759f1f54ecb8253df7f06da5d7bcfb9a8578/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Link-h1j/dsh-image-canvas",
+    "commit": "f3aa759f1f54ecb8253df7f06da5d7bcfb9a8578",
+    "releaseTags": 2,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-19T19:16:11.065Z"
+}

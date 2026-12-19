@@ -1,0 +1,82 @@
+{
+  "full_name": "Lee2277-t/pbip-forge",
+  "originalPosition": 28,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 28,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-19T19:15:55.014Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "5327e9c39d71085ee87621d0438577db0761deab8a65fb0d1d596c3d2225f7c3",
+      "url": "https://github.com/Lee2277-t/pbip-forge/blob/11f64c1b662762a3542e2ca129c017f322c728b7/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    },
+    {
+      "path": "README.en.md",
+      "sha256": "5115f0ae40db93873e88839f29e66b9a2bcc62e6e7d430fd64bb7804762d33f0",
+      "url": "https://github.com/Lee2277-t/pbip-forge/blob/11f64c1b662762a3542e2ca129c017f322c728b7/README.en.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    },
+    {
+      "path": "examples/quickstart/README.md",
+      "sha256": "0b7313e12371919ed4df08a8523368c622dd5c26c4d7b34439f48572b766ad5d",
+      "url": "https://github.com/Lee2277-t/pbip-forge/blob/11f64c1b662762a3542e2ca129c017f322c728b7/examples/quickstart/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "pbip-forge",
+      "version": "1.3.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Lee2277-t/pbip-forge",
+        "commit": "11f64c1b662762a3542e2ca129c017f322c728b7"
+      },
+      "manifestSha256": "3920864e4864d4cc257807a9743db29acae3ae7214e31201743a9c47e34bacb8",
+      "manifestUrl": "https://github.com/Lee2277-t/pbip-forge/blob/11f64c1b662762a3542e2ca129c017f322c728b7/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "pbip-forge",
+        "versions": [
+          {
+            "version": "1.3.0",
+            "publishTimestamp": 1796827679,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Lee2277-t/pbip-forge",
+              "commit": "11f64c1b662762a3542e2ca129c017f322c728b7"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Lee2277-t/pbip-forge",
+    "commit": "11f64c1b662762a3542e2ca129c017f322c728b7",
+    "releaseTags": 3,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-19T19:15:56.848Z"
+}

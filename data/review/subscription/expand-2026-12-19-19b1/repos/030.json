@@ -1,0 +1,58 @@
+{
+  "full_name": "LeeLizuoLiu/rice-patrol",
+  "originalPosition": 30,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 30,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-19T19:15:55.394Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "a2d9c23cd9347cb7c9a361a4d6b5eca09a5c48bbc0397f260d296d195b713e81",
+      "url": "https://github.com/LeeLizuoLiu/rice-patrol/blob/c63cb856002267c5f66bd6571dfa8b2a2386550c/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.zh-CN.md",
+      "sha256": "8570556fc528392158931108300e6e08a7d803658d8f10eeec707f2149e41a44",
+      "url": "https://github.com/LeeLizuoLiu/rice-patrol/blob/c63cb856002267c5f66bd6571dfa8b2a2386550c/README.zh-CN.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-rice-patrol",
+      "version": "0.2.11-desktopcompat.1",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/LeeLizuoLiu/rice-patrol",
+        "commit": "c63cb856002267c5f66bd6571dfa8b2a2386550c"
+      },
+      "manifestSha256": "820bdc780ee6de63626a8cfb6ac044a34aae67de42eb02f0c4ef92f0a3d7fa08",
+      "manifestUrl": "https://github.com/LeeLizuoLiu/rice-patrol/blob/c63cb856002267c5f66bd6571dfa8b2a2386550c/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/LeeLizuoLiu/rice-patrol",
+    "commit": "c63cb856002267c5f66bd6571dfa8b2a2386550c",
+    "releaseTags": 16,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-19T19:15:57.100Z"
+}

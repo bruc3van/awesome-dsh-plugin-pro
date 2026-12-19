@@ -1,0 +1,66 @@
+{
+  "full_name": "Lzm1645/dsh-miloco",
+  "originalPosition": 165,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 165,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-19T19:16:31.915Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "e596383ff65b08984ca5f8cf1e8d2d2a7c4cc22de172c4c45936cfefd9411926",
+      "url": "https://github.com/Lzm1645/dsh-miloco/blob/e29a0676bd3ea9431d90067702c738d3d463b793/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-miloco",
+      "version": "0.1.5",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Lzm1645/dsh-miloco",
+        "commit": "e29a0676bd3ea9431d90067702c738d3d463b793"
+      },
+      "manifestSha256": "91ee5e29ad2da1f62106ff652fb8bb665e8ec630a1d3c11948ea5e5a2563c319",
+      "manifestUrl": "https://github.com/Lzm1645/dsh-miloco/blob/e29a0676bd3ea9431d90067702c738d3d463b793/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-miloco",
+        "versions": [
+          {
+            "version": "0.1.5",
+            "publishTimestamp": 1795422901,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Lzm1645/dsh-miloco",
+              "commit": "e29a0676bd3ea9431d90067702c738d3d463b793"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Lzm1645/dsh-miloco",
+    "commit": "e29a0676bd3ea9431d90067702c738d3d463b793",
+    "releaseTags": 6,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-19T19:16:33.214Z"
+}

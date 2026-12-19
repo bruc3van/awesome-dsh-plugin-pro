@@ -1,0 +1,66 @@
+{
+  "full_name": "Lcxy0316/dsh-comfyui-studio",
+  "originalPosition": 22,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 22,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-19T19:15:53.294Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "fef77f9cc36e6e3001b5a1de81b511fb4570d1fc71d7f2a58cd1121e0b022be3",
+      "url": "https://github.com/Lcxy0316/dsh-comfyui-studio/blob/f112f1c2adb625e550b90703561eae0af3e48f81/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-comfyui-studio",
+      "version": "0.2.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Lcxy0316/dsh-comfyui-studio",
+        "commit": "f112f1c2adb625e550b90703561eae0af3e48f81"
+      },
+      "manifestSha256": "c528afbaa600f255ea3256cd5eb631d019f5bbea7741f4a7cb254cf06a6e2fec",
+      "manifestUrl": "https://github.com/Lcxy0316/dsh-comfyui-studio/blob/f112f1c2adb625e550b90703561eae0af3e48f81/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-comfyui-studio",
+        "versions": [
+          {
+            "version": "0.2.0",
+            "publishTimestamp": 1793895779,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Lcxy0316/dsh-comfyui-studio",
+              "commit": "f112f1c2adb625e550b90703561eae0af3e48f81"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Lcxy0316/dsh-comfyui-studio",
+    "commit": "f112f1c2adb625e550b90703561eae0af3e48f81",
+    "releaseTags": 2,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-19T19:15:54.528Z"
+}

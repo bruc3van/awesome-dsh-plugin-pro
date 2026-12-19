@@ -1,0 +1,69 @@
+{
+  "full_name": "LegifyX/dsh-peak-router",
+  "originalPosition": 34,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 34,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-19T19:15:56.873Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "23c8f305b62ffd015ae780badeedbd3658e43a48e0eefffd161d66c6a7b86beb",
+      "url": "https://github.com/LegifyX/dsh-peak-router/blob/7074d19bd1f0991778e79f0ae922de51e91e4650/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-peak-router",
+      "version": "0.1.1",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/LegifyX/dsh-peak-router",
+        "commit": "7074d19bd1f0991778e79f0ae922de51e91e4650"
+      },
+      "manifestSha256": "9aaf569fb7196f1d66a8b4e922116905d910177a8a7ba5c873e5d9a047ce4ac4",
+      "manifestUrl": "https://github.com/LegifyX/dsh-peak-router/blob/7074d19bd1f0991778e79f0ae922de51e91e4650/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.2-rc.1",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-peak-router",
+        "versions": [
+          {
+            "version": "0.1.1",
+            "publishTimestamp": 1795175570,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/LegifyX/dsh-peak-router",
+              "commit": "7074d19bd1f0991778e79f0ae922de51e91e4650"
+            },
+            "engines": {
+              "dsh": ">=0.2.2-rc.1"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/LegifyX/dsh-peak-router",
+    "commit": "7074d19bd1f0991778e79f0ae922de51e91e4650",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-19T19:15:58.256Z"
+}

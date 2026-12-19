@@ -1,0 +1,59 @@
+{
+  "full_name": "KristoffLiu/dsh-advisor",
+  "originalPosition": 14,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 14,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-19T19:15:50.260Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "c5d3c221bceb12bb78e4579aac0583d900495b5728a7f2bba0568684969c83af",
+      "url": "https://github.com/KristoffLiu/dsh-advisor/blob/4db4b54a975fdba295d6402884aee57cf447d7bc/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.en.md",
+      "sha256": "6bd5e0f241b76e2e4fe6f7130f55e30f5636f91b49019ffae64cc64c75d82a31",
+      "url": "https://github.com/KristoffLiu/dsh-advisor/blob/4db4b54a975fdba295d6402884aee57cf447d7bc/README.en.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-advisor",
+      "version": "0.8.17",
+      "path": "plugin",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/KristoffLiu/dsh-advisor",
+        "commit": "4db4b54a975fdba295d6402884aee57cf447d7bc",
+        "path": "plugin"
+      },
+      "manifestSha256": "6df99af5fb8046507dcfba4c0e2de9de71f263a86fa44344b8ba4f21bb0d5def",
+      "manifestUrl": "https://github.com/KristoffLiu/dsh-advisor/blob/4db4b54a975fdba295d6402884aee57cf447d7bc/plugin/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/KristoffLiu/dsh-advisor",
+    "commit": "4db4b54a975fdba295d6402884aee57cf447d7bc",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-19T19:15:51.839Z"
+}

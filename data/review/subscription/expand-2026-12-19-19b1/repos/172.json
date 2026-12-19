@@ -1,0 +1,69 @@
+{
+  "full_name": "M0Yun/dsh-computer-control",
+  "originalPosition": 172,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 172,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-19T19:16:33.455Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "38f2c968c012873cd929fb7f110ed20ecc1c861f932bf3442a206e390003383e",
+      "url": "https://github.com/M0Yun/dsh-computer-control/blob/21a5b35804478d2c06865ec9dbca63082685b902/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-computer-control",
+      "version": "0.8.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/M0Yun/dsh-computer-control",
+        "commit": "21a5b35804478d2c06865ec9dbca63082685b902"
+      },
+      "manifestSha256": "8a6ca418545ce10e462dcd32f3673007fd8e3678a4f778079d39e434772ea2d1",
+      "manifestUrl": "https://github.com/M0Yun/dsh-computer-control/blob/21a5b35804478d2c06865ec9dbca63082685b902/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-computer-control",
+        "versions": [
+          {
+            "version": "0.8.0",
+            "publishTimestamp": 1796127692,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/M0Yun/dsh-computer-control",
+              "commit": "21a5b35804478d2c06865ec9dbca63082685b902"
+            },
+            "engines": {
+              "dsh": ">=0.2.0"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/M0Yun/dsh-computer-control",
+    "commit": "21a5b35804478d2c06865ec9dbca63082685b902",
+    "releaseTags": 36,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-19T19:16:34.683Z"
+}

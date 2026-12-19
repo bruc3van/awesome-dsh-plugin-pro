@@ -1,0 +1,186 @@
+{
+  "full_name": "Luoqiaocong/dsh-dialect",
+  "originalPosition": 147,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 147,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-19T19:16:26.415Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "dcbcc837fa562a1f393a6a56fba83eb379236b8f7e9f9beb47d1d579121c3884",
+      "url": "https://github.com/Luoqiaocong/dsh-dialect/blob/d79209406b562311d77d5ad89e3a40dce1435a82/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "dsh-dialect",
+          "command": "dsh plugin --profile web add dsh-dialect",
+          "profile": "web"
+        },
+        {
+          "install": "dsh-dialect",
+          "command": "dsh plugin --profile desktop add dsh-dialect",
+          "profile": "desktop"
+        },
+        {
+          "install": "https://github.com/Luoqiaocong/dsh-dialect",
+          "command": "dsh plugin --profile web add github:Luoqiaocong/dsh-dialect",
+          "profile": "web"
+        }
+      ]
+    },
+    {
+      "path": "README.en.md",
+      "sha256": "e6473813b48f8a61b28c2a11835069d12a74b98dd86ce73bfa312fae191c0817",
+      "url": "https://github.com/Luoqiaocong/dsh-dialect/blob/d79209406b562311d77d5ad89e3a40dce1435a82/README.en.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "dsh-dialect",
+          "command": "dsh plugin --profile web add dsh-dialect",
+          "profile": "web"
+        },
+        {
+          "install": "dsh-dialect",
+          "command": "dsh plugin --profile desktop add dsh-dialect",
+          "profile": "desktop"
+        },
+        {
+          "install": "https://github.com/Luoqiaocong/dsh-dialect",
+          "command": "dsh plugin --profile web add github:Luoqiaocong/dsh-dialect",
+          "profile": "web"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-dialect",
+      "version": "0.3.0-beta.4",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Luoqiaocong/dsh-dialect",
+        "commit": "d79209406b562311d77d5ad89e3a40dce1435a82"
+      },
+      "manifestSha256": "f6a14ef99e1f7d8283b2aac769909749d7da6fcdd3da5b799c0b7ae5124f16b0",
+      "manifestUrl": "https://github.com/Luoqiaocong/dsh-dialect/blob/d79209406b562311d77d5ad89e3a40dce1435a82/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-dialect",
+        "versions": [
+          {
+            "version": "0.3.0-beta.4",
+            "publishTimestamp": 1795354678,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Luoqiaocong/dsh-dialect",
+              "commit": "d79209406b562311d77d5ad89e3a40dce1435a82"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "target": "dsh-dialect",
+      "origin": "npm",
+      "name": "dsh-dialect",
+      "status": "eligible_metadata",
+      "plugin": {
+        "name": "dsh-dialect",
+        "title": {
+          "en": "Dialect spice",
+          "zh": "方言彩蛋"
+        },
+        "description": {
+          "en": "Full configuration in Settings and a per-session shortcut beside the composer; five frequency steps with warning colors for high and max.",
+          "zh": "设置页做完整配置，对话输入框旁按会话快捷切换；五档频率，高和极高有警示配色。"
+        },
+        "author": "Luoqiaocong",
+        "homepage": "https://github.com/Luoqiaocong/dsh-dialect#readme",
+        "repository": {
+          "url": "https://github.com/Luoqiaocong/dsh-dialect"
+        },
+        "metadata": {
+          "keywords": [
+            "dsh",
+            "deepseek-harness",
+            "dsh-plugin",
+            "dialect",
+            "dialect-spice",
+            "方言",
+            "东北话",
+            "天津话",
+            "北京话",
+            "粤语"
+          ]
+        },
+        "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCIgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IkRpYWxlY3Qgc3BpY2UiPjxyZWN0IHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgcng9IjE0IiBmaWxsPSIjRkZGMkVCIi8+PHBhdGggZD0iTTEwIDE1LjVBNS41IDUuNSAwIDAgMSAxNS41IDEwaDMzYTUuNSA1LjUgMCAwIDEgNS41IDUuNXYxOWE1LjUgNS41IDAgMCAxLTUuNSA1LjVIMzEuNWwtMTAgOC43VjQwaC02QTUuNSA1LjUgMCAwIDEgMTAgMzQuNXoiIGZpbGw9IiNFNDU3MkUiLz48cGF0aCBkPSJNMTkgMjFoMjJNMTkgMjhoMTUiIHN0cm9rZT0iI0ZGRjJFQiIgc3Ryb2tlLXdpZHRoPSIzLjYiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxwYXRoIGQ9Ik00NS41IDQwLjVjNC41IDIuMiA2LjYgNy40IDQgMTItMi42IDQuNi05IDUuOC0xMy4yIDIuNS0zLjQtMi43LTMuNy03LjctLjctMTAuNyAyLjItMi4yIDUuNy0yLjQgNy43LS4zIDEuNyAxLjggMS4xIDQuNC0xIDUuMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjRDkyRDIwIiBzdHJva2Utd2lkdGg9IjQuNiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PHBhdGggZD0iTTQ1IDQxYzEuMi0zIDQtNC42IDctNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjM0Y4RjVCIiBzdHJva2Utd2lkdGg9IjMuMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PC9zdmc+",
+        "versions": [
+          {
+            "version": "0.2.4",
+            "publishTimestamp": 1795190492,
+            "source": {
+              "type": "npm"
+            }
+          }
+        ]
+      },
+      "registrySha256": "b04289a36214d72b1c5f3aa9229fb0f0baf26a23a0bfc1b68f74defbec554a81",
+      "evidence": [
+        {
+          "name": "dsh-dialect",
+          "version": "0.2.4",
+          "tarball": "https://registry.npmjs.org/dsh-dialect/-/dsh-dialect-0.2.4.tgz",
+          "integrity": "sha512-LBfKE8GQlujo2cr+PS+7WM2X8HijSfY1YH6LB2o4nUL4tnwJTFLumSPa/sQL1oPqMn/zKN0VM8bpPl/rrh4Wrw=="
+        }
+      ],
+      "diagnostics": [
+        {
+          "name": "dsh-dialect",
+          "code": "icon_optimized",
+          "status": "info",
+          "reason": "内嵌 SVG 图标精简或转为不超过 72px 的 WebP",
+          "inputSha256": "cb4a4bd36accb11e6ff9a8dce7b5d9ae05f869d1e3c2f5ad545f3d1868ad672a",
+          "outputSha256": "4682ec7acf6958b12e373cf34aa1a20b6a370339c58bbf2ff04d32735af2f490",
+          "inputBytes": 746,
+          "outputBytes": 729
+        }
+      ],
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "dsh-dialect",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    },
+    {
+      "code": "documented_target_not_mapped",
+      "target": "https://github.com/Luoqiaocong/dsh-dialect",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Luoqiaocong/dsh-dialect",
+    "commit": "d79209406b562311d77d5ad89e3a40dce1435a82",
+    "releaseTags": 5,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-19T19:16:28.030Z"
+}

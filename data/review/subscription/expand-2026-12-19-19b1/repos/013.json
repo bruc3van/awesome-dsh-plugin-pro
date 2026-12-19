@@ -1,0 +1,166 @@
+{
+  "full_name": "Konata9/dsh-terminal-toggle",
+  "originalPosition": 13,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 13,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-19T19:15:50.128Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "b4839333ca06e563fd9d21f1a65eec3928836f32da67c8b3515976deb784bdaf",
+      "url": "https://github.com/Konata9/dsh-terminal-toggle/blob/8f700dd32e03998c1ff605cfc50ab1f26af21612/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "@konata9/dsh-terminal-toggle",
+          "command": "dsh plugin --profile desktop add @konata9/dsh-terminal-toggle",
+          "profile": "desktop"
+        },
+        {
+          "install": "https://github.com/Konata9/dsh-terminal-toggle",
+          "command": "dsh plugin --profile desktop add github:Konata9/dsh-terminal-toggle",
+          "profile": "desktop"
+        }
+      ]
+    },
+    {
+      "path": "README.zh.md",
+      "sha256": "d7f6fbbc25f15c9852eebcb3ef1303dfba04891619be5e129fb71bb08817fc52",
+      "url": "https://github.com/Konata9/dsh-terminal-toggle/blob/8f700dd32e03998c1ff605cfc50ab1f26af21612/README.zh.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "@konata9/dsh-terminal-toggle",
+          "command": "dsh plugin --profile desktop add @konata9/dsh-terminal-toggle",
+          "profile": "desktop"
+        },
+        {
+          "install": "https://github.com/Konata9/dsh-terminal-toggle",
+          "command": "dsh plugin --profile desktop add github:Konata9/dsh-terminal-toggle",
+          "profile": "desktop"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@konata9/dsh-terminal-toggle",
+      "version": "0.1.2",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Konata9/dsh-terminal-toggle",
+        "commit": "8f700dd32e03998c1ff605cfc50ab1f26af21612"
+      },
+      "manifestSha256": "f2d88ff008df57c80e49dea2f0fe2943ecd4ef4893c3b00bbbc5c7ec02a911da",
+      "manifestUrl": "https://github.com/Konata9/dsh-terminal-toggle/blob/8f700dd32e03998c1ff605cfc50ab1f26af21612/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": "^0.3.0-rc.2",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": false,
+      "plugin": {
+        "name": "@konata9/dsh-terminal-toggle",
+        "versions": [
+          {
+            "version": "0.1.2",
+            "publishTimestamp": 1797650933,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Konata9/dsh-terminal-toggle",
+              "commit": "8f700dd32e03998c1ff605cfc50ab1f26af21612"
+            },
+            "engines": {
+              "dsh": "^0.3.0-rc.2"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "target": "@konata9/dsh-terminal-toggle",
+      "origin": "npm",
+      "name": "@konata9/dsh-terminal-toggle",
+      "status": "eligible_metadata",
+      "plugin": {
+        "name": "@konata9/dsh-terminal-toggle",
+        "title": {
+          "en": "dsh-terminal-toggle",
+          "zh": "dsh-terminal-toggle"
+        },
+        "description": {
+          "en": "Toggle the terminal with Cmd/Ctrl+J as a floating panel at the bottom of the window, spanning the conversation column like the VS Code panel toggle. The panel keeps one tab per terminal, lets you create and close terminals, switch tabs, and show two terminals side by side. Closing the panel slides it out of sight while its shells keep running. Shortcuts: Toggle terminal (Cmd/Ctrl+J), New terminal tab (Ctrl+Shift+`), and Toggle terminal split (Ctrl+Shift+5); the two new keys use Control on macOS. Rebind any of them in Settings -> General -> Edit shortcuts; Web ships all three commands unbound. This plugin adds only the bottom panel: DSH's native right sidebar, its terminal, tabs, and shortcuts are not part of this plugin and are left unchanged. Prewarm terminal (off by default) starts one hidden terminal for the session on screen so the first open is faster. The interface language follows DSH by default and can be overridden (Follow DSH / 中文 / English) in Plugins -> dsh-terminal-toggle -> Configure. Requires DSH 0.3.x. The bottom panel is a floating overlay: it does not push the conversation up and leaves the side menus uncovered.",
+          "zh": "用 Cmd/Ctrl+J 把终端切换为贴在窗口底部、与对话栏同宽的悬浮面板，类似 VS Code 的面板开关。面板内每个终端各占一个标签，可新建、关闭终端，点击标签切换，并左右并排显示两个终端。关闭面板时向下滑出并隐藏（shell 继续运行）。快捷键：切换终端（⌘/Ctrl+J）、新建终端标签（Ctrl+Shift+`）、切换终端分屏（Ctrl+Shift+5）；后两者在 macOS 上使用 Control。可在 设置 -> 通用 -> 编辑快捷键 中重新绑定；Web 端三个命令默认均无绑定。本插件只新增这个底部面板：DSH 原生右侧栏及其终端、标签和快捷键不属于本插件，也不会被本插件改动。预热终端（默认关闭）会为当前屏幕上的会话预先启动一个隐藏终端，让首次打开更快。界面语言默认跟随 DSH，也可在 插件 -> dsh-terminal-toggle -> Configure 中覆盖（Follow DSH / 中文 / English）。需要 DSH 0.3.x。底部面板是浮层，不会把对话区往上推，也不会遮挡左右菜单。"
+        },
+        "author": "Konata9",
+        "homepage": "https://github.com/Konata9/dsh-terminal-toggle#readme",
+        "repository": {
+          "url": "https://github.com/Konata9/dsh-terminal-toggle"
+        },
+        "metadata": {
+          "keywords": [
+            "deepseek-harness",
+            "dsh",
+            "dsh-plugin",
+            "terminal",
+            "shortcut"
+          ]
+        },
+        "icon": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMzYiIGhlaWdodD0iMzYiIHZpZXdCb3g9IjAgMCAzNiAzNiIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cGF0aCBkPSJNOCAxMUwxNC42IDE3LjZDMTQuNjggMTcuNjggMTQuNjggMTcuODEgMTQuNiAxNy44OUw4IDI0LjUiIHN0cm9rZT0iIzY3OUVGRSIgc3Ryb2tlLXdpZHRoPSIzLjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxwYXRoIGQ9Ik0xNy41IDI0LjVIMjMuNSIgc3Ryb2tlPSIjNjc5RUZFIiBzdHJva2Utd2lkdGg9IjMuMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PHBhdGggZD0iTTI3IDEyVjI0IiBzdHJva2U9IiM2NzlFRkUiIHN0cm9rZS13aWR0aD0iMi40IiBzdHJva2UtbGluZWNhcD0icm91bmQiIG9wYWNpdHk9IjAuNTUiLz48cGF0aCBkPSJNMjQuNCAxNC42TDI3IDEyTDI5LjYgMTQuNiIgc3Ryb2tlPSIjNjc5RUZFIiBzdHJva2Utd2lkdGg9IjIuNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBvcGFjaXR5PSIwLjU1Ii8+PHBhdGggZD0iTTI0LjQgMjEuNEwyNyAyNEwyOS42IDIxLjQiIHN0cm9rZT0iIzY3OUVGRSIgc3Ryb2tlLXdpZHRoPSIyLjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgb3BhY2l0eT0iMC41NSIvPjwvc3ZnPgo=",
+        "versions": [
+          {
+            "version": "0.1.2",
+            "publishTimestamp": 1797651043,
+            "source": {
+              "type": "npm"
+            },
+            "engines": {
+              "dsh": "^0.3.0-rc.2"
+            }
+          }
+        ]
+      },
+      "registrySha256": "470f67efb5e6d156847f32a8b83e1128ab27eae8892cf51a0e8ee10db805f7b4",
+      "evidence": [
+        {
+          "name": "@konata9/dsh-terminal-toggle",
+          "version": "0.1.2",
+          "tarball": "https://registry.npmjs.org/@konata9/dsh-terminal-toggle/-/dsh-terminal-toggle-0.1.2.tgz",
+          "integrity": "sha512-HXpuoJWiy5aHg+udszA7le/XvFpjVtfO+auB8gFfw6XLv23zGP4JM2tKs0l90epH2g8P6TktrZuFrEi22sr8MA=="
+        }
+      ],
+      "diagnostics": [],
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": false
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "@konata9/dsh-terminal-toggle",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    },
+    {
+      "code": "documented_target_not_mapped",
+      "target": "https://github.com/Konata9/dsh-terminal-toggle",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Konata9/dsh-terminal-toggle",
+    "commit": "8f700dd32e03998c1ff605cfc50ab1f26af21612",
+    "releaseTags": 2,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-19T19:15:52.308Z"
+}

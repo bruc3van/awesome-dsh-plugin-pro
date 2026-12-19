@@ -1,0 +1,66 @@
+{
+  "full_name": "LilJoeIJOYU/dsh-session-delete",
+  "originalPosition": 64,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 64,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-19T19:16:05.829Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "f6dc3823a0af8c49ce1b02cbea9637e04aeb362f6e64912fe5de5f9f03a0ce5b",
+      "url": "https://github.com/LilJoeIJOYU/dsh-session-delete/blob/591804ddcce52b2547b55d32b924641487838320/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-session-delete",
+      "version": "0.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/LilJoeIJOYU/dsh-session-delete",
+        "commit": "591804ddcce52b2547b55d32b924641487838320"
+      },
+      "manifestSha256": "254a8a9e5bb57cbae5a9e906833150d919ad39e1a8c96b4f0efe1a4c609f1e1d",
+      "manifestUrl": "https://github.com/LilJoeIJOYU/dsh-session-delete/blob/591804ddcce52b2547b55d32b924641487838320/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-session-delete",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1791988560,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/LilJoeIJOYU/dsh-session-delete",
+              "commit": "591804ddcce52b2547b55d32b924641487838320"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/LilJoeIJOYU/dsh-session-delete",
+    "commit": "591804ddcce52b2547b55d32b924641487838320",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-19T19:16:07.224Z"
+}

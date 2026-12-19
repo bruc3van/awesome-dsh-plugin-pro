@@ -1,0 +1,58 @@
+{
+  "full_name": "Lino-min/dsh-better-conversations",
+  "originalPosition": 83,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 83,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-19T19:16:10.275Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "92728e06cdfa835c5b2c09a68bb4e4179998e79290114780d1c4b498105cb78c",
+      "url": "https://github.com/Lino-min/dsh-better-conversations/blob/b337adb5a81433aa8dc75e7acee996366916dc27/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.zh.md",
+      "sha256": "6ef392355f2972de855b08654c6b426830dda5cb20415dbcaf10ea17040aa7d2",
+      "url": "https://github.com/Lino-min/dsh-better-conversations/blob/b337adb5a81433aa8dc75e7acee996366916dc27/README.zh.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-better-conversations",
+      "version": "1.0.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Lino-min/dsh-better-conversations",
+        "commit": "b337adb5a81433aa8dc75e7acee996366916dc27"
+      },
+      "manifestSha256": "7c8a55ef19030e8075a15b9dba7db3466db2e1acd1f036a00e7af32b4761855c",
+      "manifestUrl": "https://github.com/Lino-min/dsh-better-conversations/blob/b337adb5a81433aa8dc75e7acee996366916dc27/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Lino-min/dsh-better-conversations",
+    "commit": "b337adb5a81433aa8dc75e7acee996366916dc27",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-19T19:16:11.749Z"
+}

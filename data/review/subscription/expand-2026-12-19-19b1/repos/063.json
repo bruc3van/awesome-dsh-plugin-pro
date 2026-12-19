@@ -1,0 +1,78 @@
+{
+  "full_name": "Like6666666666/dsh-voice-plugin",
+  "originalPosition": 63,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 63,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-19T19:16:05.566Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "edfd4f75fe25b24bad07c0eb95fb3239b7e71c1a781487a6c30b885470beaf2e",
+      "url": "https://github.com/Like6666666666/dsh-voice-plugin/blob/b19271929d1e28b537b4987117c670273fff2af1/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "https://github.com/Like6666666666/dsh-voice-plugin",
+          "command": "dsh plugin --profile desktop add github:Like6666666666/dsh-voice-plugin",
+          "profile": "desktop"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-voice-plugin",
+      "version": "1.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Like6666666666/dsh-voice-plugin",
+        "commit": "b19271929d1e28b537b4987117c670273fff2af1"
+      },
+      "manifestSha256": "de2ec500676e68ce39edc56b1b0efb0d7d7fb9c394adc61e7c63864b4d3c35aa",
+      "manifestUrl": "https://github.com/Like6666666666/dsh-voice-plugin/blob/b19271929d1e28b537b4987117c670273fff2af1/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-voice-plugin",
+        "versions": [
+          {
+            "version": "1.1.0",
+            "publishTimestamp": 1796692915,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Like6666666666/dsh-voice-plugin",
+              "commit": "b19271929d1e28b537b4987117c670273fff2af1"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "https://github.com/Like6666666666/dsh-voice-plugin",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Like6666666666/dsh-voice-plugin",
+    "commit": "b19271929d1e28b537b4987117c670273fff2af1",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-19T19:16:06.949Z"
+}

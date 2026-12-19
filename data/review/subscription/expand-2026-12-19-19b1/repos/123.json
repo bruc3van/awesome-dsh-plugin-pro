@@ -1,0 +1,69 @@
+{
+  "full_name": "LowProfile666/dsh-workbench",
+  "originalPosition": 123,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 123,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-19T19:16:20.875Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "4c56b6748bf0fd17af5528c72956c12b34fa0b8de8b8f4e911dad000a35a9bb5",
+      "url": "https://github.com/LowProfile666/dsh-workbench/blob/54f00811d2e02057a9a9e8896b57dce70adf4204/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@lowprofile666/dsh-workbench",
+      "version": "2.0.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/LowProfile666/dsh-workbench",
+        "commit": "54f00811d2e02057a9a9e8896b57dce70adf4204"
+      },
+      "manifestSha256": "28cba05be90766844d1cc21fb0c1b7210f3c0597a07c06657dd124e09f84fc9a",
+      "manifestUrl": "https://github.com/LowProfile666/dsh-workbench/blob/54f00811d2e02057a9a9e8896b57dce70adf4204/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": "^0.3.0-rc.2",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": false,
+      "plugin": {
+        "name": "@lowprofile666/dsh-workbench",
+        "versions": [
+          {
+            "version": "2.0.0",
+            "publishTimestamp": 1797576150,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/LowProfile666/dsh-workbench",
+              "commit": "54f00811d2e02057a9a9e8896b57dce70adf4204"
+            },
+            "engines": {
+              "dsh": "^0.3.0-rc.2"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/LowProfile666/dsh-workbench",
+    "commit": "54f00811d2e02057a9a9e8896b57dce70adf4204",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-19T19:16:22.085Z"
+}

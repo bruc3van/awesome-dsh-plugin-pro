@@ -1,0 +1,84 @@
+{
+  "full_name": "Lanxi-you/dsh-circadian",
+  "originalPosition": 18,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 18,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-19T19:15:51.852Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "819f2f3ba67c7c7800360462916f3e29461a79bbc854917a69d0046d82c1c70f",
+      "url": "https://github.com/Lanxi-you/dsh-circadian/blob/2d3b88fe2a573f7cf7eea9ef8e4d35b756d8b92b/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "dsh-circadian",
+          "command": "dsh plugin --profile desktop add dsh-circadian",
+          "profile": "desktop"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-circadian",
+      "version": "1.1.7",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Lanxi-you/dsh-circadian",
+        "commit": "2d3b88fe2a573f7cf7eea9ef8e4d35b756d8b92b"
+      },
+      "manifestSha256": "50884b5a9f1b13281d16e0414aca10e1c6c8b6c954f5b63e8e73ca1e8b550412",
+      "manifestUrl": "https://github.com/Lanxi-you/dsh-circadian/blob/2d3b88fe2a573f7cf7eea9ef8e4d35b756d8b92b/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-circadian",
+        "versions": [
+          {
+            "version": "1.1.7",
+            "publishTimestamp": 1795879422,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Lanxi-you/dsh-circadian",
+              "commit": "2d3b88fe2a573f7cf7eea9ef8e4d35b756d8b92b"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "target": "dsh-circadian",
+      "origin": "npm",
+      "status": "source_not_found",
+      "reason": "npm registry 404"
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "dsh-circadian",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Lanxi-you/dsh-circadian",
+    "commit": "2d3b88fe2a573f7cf7eea9ef8e4d35b756d8b92b",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-19T19:15:53.428Z"
+}

@@ -1,0 +1,69 @@
+{
+  "full_name": "MHTG001/dsh-xiaoyu-go",
+  "originalPosition": 190,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 190,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-19T19:16:37.728Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "416eda7c82c3927a2d0a63b4e865157efd2c79852bad7bc55c3ff324a2574d77",
+      "url": "https://github.com/MHTG001/dsh-xiaoyu-go/blob/a02e4ca8b2575644a94209425710849c5b83cc73/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-xiaoyu-go",
+      "version": "1.0.1",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/MHTG001/dsh-xiaoyu-go",
+        "commit": "a02e4ca8b2575644a94209425710849c5b83cc73"
+      },
+      "manifestSha256": "8c1b4a02df3a00ac81e2ca1da72c066e4e2358cedafcbad1f10c10c7aec62620",
+      "manifestUrl": "https://github.com/MHTG001/dsh-xiaoyu-go/blob/a02e4ca8b2575644a94209425710849c5b83cc73/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": "0.2.2-rc.1",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-xiaoyu-go",
+        "versions": [
+          {
+            "version": "1.0.1",
+            "publishTimestamp": 1795339853,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/MHTG001/dsh-xiaoyu-go",
+              "commit": "a02e4ca8b2575644a94209425710849c5b83cc73"
+            },
+            "engines": {
+              "dsh": "0.2.2-rc.1"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/MHTG001/dsh-xiaoyu-go",
+    "commit": "a02e4ca8b2575644a94209425710849c5b83cc73",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-19T19:16:39.065Z"
+}

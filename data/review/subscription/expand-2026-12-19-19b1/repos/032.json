@@ -1,0 +1,77 @@
+{
+  "full_name": "LeeonDaa/dsh-pr-northstar",
+  "originalPosition": 32,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 32,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-19T19:15:56.264Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "ab39a9180151dac50062895087cf80f80c1836d94270af3a436b586358d06e9a",
+      "url": "https://github.com/LeeonDaa/dsh-pr-northstar/blob/6d5c202ae4144108222fdd9d074a62385ffed79d/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.zh.md",
+      "sha256": "55adaecbb50697b260ab58fa8062df568b54f2befbaccdd5a73f9f7136226c98",
+      "url": "https://github.com/LeeonDaa/dsh-pr-northstar/blob/6d5c202ae4144108222fdd9d074a62385ffed79d/README.zh.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-pr-northstar",
+      "version": "0.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/LeeonDaa/dsh-pr-northstar",
+        "commit": "6d5c202ae4144108222fdd9d074a62385ffed79d"
+      },
+      "manifestSha256": "c4c007bb96e1b468ae377d6a9554241b5b0c9f04f595f9cf4c27243a1de4bd82",
+      "manifestUrl": "https://github.com/LeeonDaa/dsh-pr-northstar/blob/6d5c202ae4144108222fdd9d074a62385ffed79d/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.2-rc.3 <0.3.0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-pr-northstar",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1796287932,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/LeeonDaa/dsh-pr-northstar",
+              "commit": "6d5c202ae4144108222fdd9d074a62385ffed79d"
+            },
+            "engines": {
+              "dsh": ">=0.2.2-rc.3 <0.3.0"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/LeeonDaa/dsh-pr-northstar",
+    "commit": "6d5c202ae4144108222fdd9d074a62385ffed79d",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-19T19:15:57.848Z"
+}

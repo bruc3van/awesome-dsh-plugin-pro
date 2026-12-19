@@ -1,0 +1,149 @@
+{
+  "full_name": "LiuQhahah/dsh-approval-radar",
+  "originalPosition": 95,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 95,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-19T19:16:13.765Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "540516c68d9ffbad9daf055423da2d88a505377a9c4ae88a7b321177499e16d5",
+      "url": "https://github.com/LiuQhahah/dsh-approval-radar/blob/5ee5c78e401331e6e90675e28926f1a52da25db1/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "dsh-approval-radar",
+          "command": "dsh plugin --profile web add dsh-approval-radar",
+          "profile": "web"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-approval-radar",
+      "version": "0.3.1",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/LiuQhahah/dsh-approval-radar",
+        "commit": "5ee5c78e401331e6e90675e28926f1a52da25db1"
+      },
+      "manifestSha256": "81e4e19ecc93a3f2f640efb6e0c72a95a11ca5867c6bb7cada26494eb9a4bcf2",
+      "manifestUrl": "https://github.com/LiuQhahah/dsh-approval-radar/blob/5ee5c78e401331e6e90675e28926f1a52da25db1/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.2-rc.5 <0.4.0-0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-approval-radar",
+        "versions": [
+          {
+            "version": "0.3.1",
+            "publishTimestamp": 1797304182,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/LiuQhahah/dsh-approval-radar",
+              "commit": "5ee5c78e401331e6e90675e28926f1a52da25db1"
+            },
+            "engines": {
+              "dsh": ">=0.2.2-rc.5 <0.4.0-0"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "target": "dsh-approval-radar",
+      "origin": "npm",
+      "name": "dsh-approval-radar",
+      "status": "eligible_metadata",
+      "plugin": {
+        "name": "dsh-approval-radar",
+        "title": {
+          "en": "Approval radar",
+          "zh": "审批雷达"
+        },
+        "description": {
+          "en": "Lists every session that is waiting for you, right inside the page, and every session that finished while you were looking elsewhere. A pill on the right edge shows both counts and opens the list, where the finished entries can be dismissed in one click (this only hides them from this radar; the sidebar keeps its finished dots, and a Session that runs again is announced afresh); the tab title carries the same counts as a ⚠/✓ prefix; and ⇧⌘J jumps to the next waiting session. Picking a row switches to that session, and for an approval it also puts keyboard focus on the card, so Enter approves and Esc rejects without another click. Reads only the session status the page already holds, so it needs no notification permission and keeps working while the window is focused. It cannot decide an approval for you; a request that arrived before this tab connected appears only after a reload, and a session that finished before this tab was open is not marked.",
+          "zh": "在页面里列出每一个正在等你的会话，以及每一个你不在时跑完的会话。右侧胶囊同时显示两个数量，点开是分组列表，「已完成」那组可以一键全部忽略（只隐藏本雷达的提醒，侧栏的完成标记不受影响，会话重新跑起来后下次完成会照常提醒）；浏览器标签标题带同样的 ⚠/✓ 前缀；⇧⌘J 跳到下一个等待中的会话。点列表里的一条会切到那个会话；如果是待审批，还会把键盘焦点放到审批卡片上，落地后 Enter 通过、Esc 拒绝，不用再点一次。只读页面已有的会话状态，所以不需要通知权限，窗口有焦点时也照常工作。它不能替你裁决审批；如果某个请求在这个标签页连上之前就发出了，需要刷新才能看到；在这个标签页打开之前就跑完的会话也不会被标出来。"
+        },
+        "author": "Qiang Liu",
+        "homepage": "https://github.com/LiuQhahah/dsh-approval-radar#readme",
+        "repository": {
+          "url": "https://github.com/LiuQhahah/dsh-approval-radar"
+        },
+        "metadata": {
+          "keywords": [
+            "dsh",
+            "dsh-plugin",
+            "deepseek-harness",
+            "approval",
+            "session",
+            "navigation"
+          ]
+        },
+        "icon": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMzYiIGhlaWdodD0iMzYiIHZpZXdCb3g9IjAgMCAzNiAzNiIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48ZyBzdHJva2U9IiNFMDg3MkIiIHN0cm9rZS13aWR0aD0iMi4xIiBzdHJva2UtbGluZWNhcD0icm91bmQiIGZpbGw9Im5vbmUiPjxwYXRoIGQ9Ik0xNy4xOSAxMy4xOUE2LjggNi44IDAgMCAwIDE3LjE5IDIyLjgxIiAvPjxwYXRoIGQ9Ik0xNS4yMSAxMS4yMUE5LjYgOS42IDAgMCAwIDE1LjIxIDI0Ljc5IiBvcGFjaXR5PSIwLjYiIC8+PHBhdGggZD0iTTEzLjIzIDkuMjNBMTIuNCAxMi40IDAgMCAwIDEzLjIzIDI2Ljc3IiBvcGFjaXR5PSIwLjMyIiAvPjwvZz48Y2lyY2xlIGN4PSIyMiIgY3k9IjE4IiByPSI1LjQiIGZpbGw9IiNFMDg3MkIiIC8+PC9zdmc+",
+        "versions": [
+          {
+            "version": "0.3.1",
+            "publishTimestamp": 1797304726,
+            "source": {
+              "type": "npm"
+            },
+            "engines": {
+              "dsh": ">=0.2.2-rc.5 <0.4.0-0"
+            }
+          }
+        ]
+      },
+      "registrySha256": "cea0ab5477a507312c96400c8f8dd611d3902d9fd7b5c70defb0f8df2d573db7",
+      "evidence": [
+        {
+          "name": "dsh-approval-radar",
+          "version": "0.3.1",
+          "tarball": "https://registry.npmjs.org/dsh-approval-radar/-/dsh-approval-radar-0.3.1.tgz",
+          "integrity": "sha512-xSbQeVAhQvVByik0lQpsgl2wdv6nk4XI7u/CcXzHAezNTJ2VuL2Yqf/EdswYgI10SUAVmvy5JcsDC7Fls9xEeQ=="
+        }
+      ],
+      "diagnostics": [
+        {
+          "name": "dsh-approval-radar",
+          "code": "icon_optimized",
+          "status": "info",
+          "reason": "内嵌 SVG 图标精简或转为不超过 72px 的 WebP",
+          "inputSha256": "dc9fe4cb389332a7756ff2331316eec749cbf8c0649ab97d6e6c7b87d6752514",
+          "outputSha256": "3c85add3c891dc99cc7db41b9376038e4864bcd7d88e3b08059b462d2372924a",
+          "inputBytes": 437,
+          "outputBytes": 411
+        }
+      ],
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "dsh-approval-radar",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/LiuQhahah/dsh-approval-radar",
+    "commit": "5ee5c78e401331e6e90675e28926f1a52da25db1",
+    "releaseTags": 3,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-19T19:16:15.171Z"
+}

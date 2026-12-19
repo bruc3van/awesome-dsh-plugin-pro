@@ -1,0 +1,77 @@
+{
+  "full_name": "LeeonDaa/dsh-ssh-guard",
+  "originalPosition": 33,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 33,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-19T19:15:56.848Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "fa87fd830a59323c6a812155794f461cfdd2fd5e0b7758a543753d0b2e82fd84",
+      "url": "https://github.com/LeeonDaa/dsh-ssh-guard/blob/dbcd0c9757bddaa1b5ed00c0597bfccc2ec34e46/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.en.md",
+      "sha256": "ee6ec2b82d37480e6d87894ab7fd4c6470bf9676cd768f5d6ed950ab4d6f21b3",
+      "url": "https://github.com/LeeonDaa/dsh-ssh-guard/blob/dbcd0c9757bddaa1b5ed00c0597bfccc2ec34e46/README.en.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-ssh-guard",
+      "version": "0.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/LeeonDaa/dsh-ssh-guard",
+        "commit": "dbcd0c9757bddaa1b5ed00c0597bfccc2ec34e46"
+      },
+      "manifestSha256": "5618c65200c343d0c5509d225bcac878fbd0566e3ac3c9b548f9cd72c0353cd0",
+      "manifestUrl": "https://github.com/LeeonDaa/dsh-ssh-guard/blob/dbcd0c9757bddaa1b5ed00c0597bfccc2ec34e46/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.3-alpha.2 <0.3.0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": false,
+      "plugin": {
+        "name": "dsh-ssh-guard",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1796288636,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/LeeonDaa/dsh-ssh-guard",
+              "commit": "dbcd0c9757bddaa1b5ed00c0597bfccc2ec34e46"
+            },
+            "engines": {
+              "dsh": ">=0.2.3-alpha.2 <0.3.0"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/LeeonDaa/dsh-ssh-guard",
+    "commit": "dbcd0c9757bddaa1b5ed00c0597bfccc2ec34e46",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-19T19:15:58.418Z"
+}

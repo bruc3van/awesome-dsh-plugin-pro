@@ -1,0 +1,59 @@
+{
+  "full_name": "LeeKai233/dsh-whale-picks",
+  "originalPosition": 29,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 29,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-19T19:15:55.030Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "94c24e2270cb33f6b4a78c1234fb3d23c83b68a2c9a8274d693c544d44d77aed",
+      "url": "https://github.com/LeeKai233/dsh-whale-picks/blob/050eb6ccb5fee3c1291155a4c0bbd9f6b813fca9/README.md",
+      "ambiguous": true,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.zh.md",
+      "sha256": "bdc682750701465b4628f037f49c1d4b2af02fd60059384624502afe596d41ce",
+      "url": "https://github.com/LeeKai233/dsh-whale-picks/blob/050eb6ccb5fee3c1291155a4c0bbd9f6b813fca9/README.zh.md",
+      "ambiguous": true,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "{{PLUGIN_NAME}}",
+      "version": "0.1.0",
+      "path": "templates/plugin",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/LeeKai233/dsh-whale-picks",
+        "commit": "050eb6ccb5fee3c1291155a4c0bbd9f6b813fca9",
+        "path": "templates/plugin"
+      },
+      "manifestSha256": "3cb80fd51ebf5453393860a743d10ec15fd1e01612b5fbc73c3973a2c7fa5a01",
+      "manifestUrl": "https://github.com/LeeKai233/dsh-whale-picks/blob/050eb6ccb5fee3c1291155a4c0bbd9f6b813fca9/templates/plugin/package.json",
+      "status": "invalid_manifest",
+      "reason": "$.plugins[0].name must be a valid npm package name"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/LeeKai233/dsh-whale-picks",
+    "commit": "050eb6ccb5fee3c1291155a4c0bbd9f6b813fca9",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-19T19:15:56.870Z"
+}

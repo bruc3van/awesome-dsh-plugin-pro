@@ -1,0 +1,77 @@
+{
+  "full_name": "Lumos-789/guster",
+  "originalPosition": 142,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 142,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-19T19:16:24.900Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "6c9914eff7a2d28698a997ceeece19baee9566a7d6f6ab28dada43b620660a71",
+      "url": "https://github.com/Lumos-789/guster/blob/2804f679f342fff62daffc51223c4d42d3769ed1/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    },
+    {
+      "path": "README_CN.md",
+      "sha256": "3d1c53b6cc5d5040afeef6bcdd9fef52d6058ebb9e78381bd70ffd8ced0ea089",
+      "url": "https://github.com/Lumos-789/guster/blob/2804f679f342fff62daffc51223c4d42d3769ed1/README_CN.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "guster",
+      "version": "0.11.1",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Lumos-789/guster",
+        "commit": "2804f679f342fff62daffc51223c4d42d3769ed1"
+      },
+      "manifestSha256": "d5e79e02b2167e6a0518dfc0b956ebec32d863d8d19862c5aa1ba0aa3bfa53a8",
+      "manifestUrl": "https://github.com/Lumos-789/guster/blob/2804f679f342fff62daffc51223c4d42d3769ed1/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.1-rc.2 <0.3.0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "guster",
+        "versions": [
+          {
+            "version": "0.11.1",
+            "publishTimestamp": 1797325152,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Lumos-789/guster",
+              "commit": "2804f679f342fff62daffc51223c4d42d3769ed1"
+            },
+            "engines": {
+              "dsh": ">=0.2.1-rc.2 <0.3.0"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Lumos-789/guster",
+    "commit": "2804f679f342fff62daffc51223c4d42d3769ed1",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-19T19:16:26.474Z"
+}

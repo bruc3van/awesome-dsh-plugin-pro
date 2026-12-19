@@ -1,0 +1,50 @@
+{
+  "full_name": "M0rningBreeze/dsh-selection-followup",
+  "originalPosition": 174,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 174,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-19T19:16:33.948Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "a81d59b7cbd94c07a430c89eee0065fcc11d7ed01e187410786d273391836058",
+      "url": "https://github.com/M0rningBreeze/dsh-selection-followup/blob/45829223cc2db1e6c43835e042b6fe8c66a2bb9f/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@local/selection-followup",
+      "version": "1.5.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/M0rningBreeze/dsh-selection-followup",
+        "commit": "45829223cc2db1e6c43835e042b6fe8c66a2bb9f"
+      },
+      "manifestSha256": "6e00b4fcc64ddfff0541767c814510c9562d96ae60d23fefab8bbb5a8b40dece",
+      "manifestUrl": "https://github.com/M0rningBreeze/dsh-selection-followup/blob/45829223cc2db1e6c43835e042b6fe8c66a2bb9f/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/M0rningBreeze/dsh-selection-followup",
+    "commit": "45829223cc2db1e6c43835e042b6fe8c66a2bb9f",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "manual_install_review",
+  "finishedAt": "2026-12-19T19:16:35.124Z"
+}

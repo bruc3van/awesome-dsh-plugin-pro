@@ -1,0 +1,50 @@
+{
+  "full_name": "LiuCrane/dsh-easy-balance",
+  "originalPosition": 91,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 91,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-19T19:16:12.430Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "6be84a1c65a952f83d4b583bfa1da9c615d4cd2c9316a0918bdfe65fe36eb027",
+      "url": "https://github.com/LiuCrane/dsh-easy-balance/blob/0e25bd0b65fd4588dc3654617bbd57964103b04c/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-easy-balance",
+      "version": "1.0.1",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/LiuCrane/dsh-easy-balance",
+        "commit": "0e25bd0b65fd4588dc3654617bbd57964103b04c"
+      },
+      "manifestSha256": "bbb59533cee7709f89a2be26137376869dc911abf69b2cc674fd9f1d9163094b",
+      "manifestUrl": "https://github.com/LiuCrane/dsh-easy-balance/blob/0e25bd0b65fd4588dc3654617bbd57964103b04c/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/LiuCrane/dsh-easy-balance",
+    "commit": "0e25bd0b65fd4588dc3654617bbd57964103b04c",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "manual_install_review",
+  "finishedAt": "2026-12-19T19:16:13.760Z"
+}

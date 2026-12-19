@@ -1,58 +1,74 @@
 {
-  "generated_at": "2026-12-18T20:01:22.309Z",
+  "generated_at": "2026-12-19T19:16:49.486Z",
   "min_stars": 0,
   "scanned": 0,
   "scan_review": 0,
-  "carried_forward": 7,
+  "carried_forward": 9,
   "applied": [],
   "review": [
     {
-      "slug": "123passenger321/dsh-project-agent",
+      "slug": "PerryLink/perrylink-dsh-suite",
       "stars": 2,
-      "reason": "no install command extracted; no package.json",
-      "hint": "",
+      "reason": "no install command extracted; package.json declares no dsh bundle",
+      "hint": "dsh plugin --profile <profile> add ./packages/dsh-egress",
       "candidates": []
     },
     {
-      "slug": "LukeYzb/dsh-planbox-dyb",
-      "stars": 1,
-      "reason": "no install command extracted; no package.json",
-      "hint": "",
-      "candidates": []
-    },
-    {
-      "slug": "masic123/dsh-plugins",
-      "stars": 1,
-      "reason": "no install command extracted; no package.json",
-      "hint": "",
-      "candidates": []
-    },
-    {
-      "slug": "zongmanqiu/dsh-plugins",
-      "stars": 1,
-      "reason": "no install command extracted; no package.json",
-      "hint": "",
-      "candidates": []
-    },
-    {
-      "slug": "AstraCompute/dsh-plugins",
+      "slug": "AI4Alpha/ai2e-auth",
       "stars": 0,
-      "reason": "no install command extracted; no package.json",
-      "hint": "",
-      "candidates": []
-    },
-    {
-      "slug": "cnzhihao/dsh-ar-workbench",
-      "stars": 0,
-      "reason": "no install command extracted; no package.json",
-      "hint": "",
-      "candidates": []
+      "reason": "unsupported source url:https://github.com/AI4Alpha/ai2e-auth/releases/download/v0.1.0/ai2e-auth-0.1.0.tgz; package.json declares no dsh bundle",
+      "hint": "dsh plugin add https://github.com/AI4Alpha/ai2e-auth/releases/download/v0.1.0/ai2e-auth-0.1.0.tgz",
+      "candidates": [
+        "url:https://github.com/AI4Alpha/ai2e-auth/releases/download/v0.1.0/ai2e-auth-0.1.0.tgz"
+      ]
     },
     {
       "slug": "flyhye/dsh-gateway",
       "stars": 0,
       "reason": "no install command extracted; no package.json",
       "hint": "",
+      "candidates": []
+    },
+    {
+      "slug": "francischen2026/dsh-zhanlu",
+      "stars": 0,
+      "reason": "no install command extracted; no package.json",
+      "hint": "",
+      "candidates": []
+    },
+    {
+      "slug": "FrankZhangIronly/xsh-bridge-mcp",
+      "stars": 0,
+      "reason": "no install command extracted; no package.json",
+      "hint": "",
+      "candidates": []
+    },
+    {
+      "slug": "frederico-kluser/dsh-plugin-dev-agent-skill",
+      "stars": 0,
+      "reason": "no install command extracted; no package.json",
+      "hint": "",
+      "candidates": []
+    },
+    {
+      "slug": "fredgeoO/creative-matrix",
+      "stars": 0,
+      "reason": "no install command extracted; no package.json",
+      "hint": "",
+      "candidates": []
+    },
+    {
+      "slug": "fredgeoO/dsh-screenshot",
+      "stars": 0,
+      "reason": "no install command extracted; no package.json",
+      "hint": "",
+      "candidates": []
+    },
+    {
+      "slug": "Fuheshka/dsh-ru-locale",
+      "stars": 0,
+      "reason": "no install command extracted; no package.json",
+      "hint": "dsh plugin add /путь/к/dsh-locale-ru/pkg",
       "candidates": []
     }
   ]

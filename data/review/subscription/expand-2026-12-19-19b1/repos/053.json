@@ -1,0 +1,66 @@
+{
+  "full_name": "Liaoyun666/dsh-android-portability",
+  "originalPosition": 53,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 53,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-19T19:16:02.278Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "ad109c02181a759fcfab3074c366cfba83796123274a62ff262d52db51467298",
+      "url": "https://github.com/Liaoyun666/dsh-android-portability/blob/57f5ec0d01ca662ee2cf27188916e2e18d1c09ae/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-android-portability",
+      "version": "1.0.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Liaoyun666/dsh-android-portability",
+        "commit": "57f5ec0d01ca662ee2cf27188916e2e18d1c09ae"
+      },
+      "manifestSha256": "bd40c931b88101eddad17f0e13e263a69ad4c696c2af43812f1103c9765fd8ac",
+      "manifestUrl": "https://github.com/Liaoyun666/dsh-android-portability/blob/57f5ec0d01ca662ee2cf27188916e2e18d1c09ae/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-android-portability",
+        "versions": [
+          {
+            "version": "1.0.0",
+            "publishTimestamp": 1792926716,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Liaoyun666/dsh-android-portability",
+              "commit": "57f5ec0d01ca662ee2cf27188916e2e18d1c09ae"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Liaoyun666/dsh-android-portability",
+    "commit": "57f5ec0d01ca662ee2cf27188916e2e18d1c09ae",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-19T19:16:03.474Z"
+}

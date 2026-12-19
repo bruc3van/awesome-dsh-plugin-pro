@@ -1,0 +1,66 @@
+{
+  "full_name": "MCJF28/dsh-visual-card",
+  "originalPosition": 182,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 182,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-19T19:16:35.767Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "08f0606f27f64f3dc376d33ae899c601577db36f938a378d1ff0b015fce45b45",
+      "url": "https://github.com/MCJF28/dsh-visual-card/blob/de8257c600c76a99fc385d7c2e63ca0642251549/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-visual-card",
+      "version": "1.0.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/MCJF28/dsh-visual-card",
+        "commit": "de8257c600c76a99fc385d7c2e63ca0642251549"
+      },
+      "manifestSha256": "f69020be43afb642316c6779fd781baaf1e50b3bfad842a8a4a3fca821170f32",
+      "manifestUrl": "https://github.com/MCJF28/dsh-visual-card/blob/de8257c600c76a99fc385d7c2e63ca0642251549/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-visual-card",
+        "versions": [
+          {
+            "version": "1.0.0",
+            "publishTimestamp": 1792291510,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/MCJF28/dsh-visual-card",
+              "commit": "de8257c600c76a99fc385d7c2e63ca0642251549"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/MCJF28/dsh-visual-card",
+    "commit": "de8257c600c76a99fc385d7c2e63ca0642251549",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-19T19:16:37.144Z"
+}

@@ -1,0 +1,66 @@
+{
+  "full_name": "MIrrorQ0/dsh-gemini-video",
+  "originalPosition": 191,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 191,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-19T19:16:37.907Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "a4fccf4b064a76f653082f171768ec679da1d94daa3dbcd04881cd1bce40df63",
+      "url": "https://github.com/MIrrorQ0/dsh-gemini-video/blob/6137503233ec62f3c66a8b6b71d7c7ad31d783af/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-gemini-video",
+      "version": "1.0.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/MIrrorQ0/dsh-gemini-video",
+        "commit": "6137503233ec62f3c66a8b6b71d7c7ad31d783af"
+      },
+      "manifestSha256": "20c457dd89eb40915e4fa0c65a629eb220c80a373086c5553f60a95ca68657c7",
+      "manifestUrl": "https://github.com/MIrrorQ0/dsh-gemini-video/blob/6137503233ec62f3c66a8b6b71d7c7ad31d783af/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-gemini-video",
+        "versions": [
+          {
+            "version": "1.0.0",
+            "publishTimestamp": 1795896168,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/MIrrorQ0/dsh-gemini-video",
+              "commit": "6137503233ec62f3c66a8b6b71d7c7ad31d783af"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/MIrrorQ0/dsh-gemini-video",
+    "commit": "6137503233ec62f3c66a8b6b71d7c7ad31d783af",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-19T19:16:39.208Z"
+}

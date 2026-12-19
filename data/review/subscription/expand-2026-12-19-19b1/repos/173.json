@@ -1,0 +1,50 @@
+{
+  "full_name": "M0Yun/dsh-skills-card",
+  "originalPosition": 173,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 173,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-19T19:16:33.743Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "723a54807901a4fc699e4a16106f8c4bd7c0116885f06851921a1f1da0caff6f",
+      "url": "https://github.com/M0Yun/dsh-skills-card/blob/2e872bf142d38e92bd95d8836adce2b6e8b9b5cc/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@local/skills-card",
+      "version": "1.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/M0Yun/dsh-skills-card",
+        "commit": "2e872bf142d38e92bd95d8836adce2b6e8b9b5cc"
+      },
+      "manifestSha256": "adfb10025a22d1f6228bc9ca55196272e598ea66c8f42eb25fa3d4c29541c03e",
+      "manifestUrl": "https://github.com/M0Yun/dsh-skills-card/blob/2e872bf142d38e92bd95d8836adce2b6e8b9b5cc/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/M0Yun/dsh-skills-card",
+    "commit": "2e872bf142d38e92bd95d8836adce2b6e8b9b5cc",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "manual_install_review",
+  "finishedAt": "2026-12-19T19:16:34.973Z"
+}

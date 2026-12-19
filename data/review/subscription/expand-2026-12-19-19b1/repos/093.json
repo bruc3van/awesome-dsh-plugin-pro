@@ -1,0 +1,66 @@
+{
+  "full_name": "LiuHongXuMaritime/dsh-nebula-spectrum",
+  "originalPosition": 93,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 93,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-19T19:16:12.924Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "a376a520dfee02bc3e77460488e43d9938a75b6d448daddea2f0ec6d0a4abb03",
+      "url": "https://github.com/LiuHongXuMaritime/dsh-nebula-spectrum/blob/084d077163edd64d56b7d94df2f9190ae79cda8a/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@local/dsh-nebula-spectrum",
+      "version": "0.3.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/LiuHongXuMaritime/dsh-nebula-spectrum",
+        "commit": "084d077163edd64d56b7d94df2f9190ae79cda8a"
+      },
+      "manifestSha256": "b3e39e4dba486349852d47ca7ecb98a80ce7f1fc6ce8f7a87bc2775444fc5b1f",
+      "manifestUrl": "https://github.com/LiuHongXuMaritime/dsh-nebula-spectrum/blob/084d077163edd64d56b7d94df2f9190ae79cda8a/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "@local/dsh-nebula-spectrum",
+        "versions": [
+          {
+            "version": "0.3.0",
+            "publishTimestamp": 1795236790,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/LiuHongXuMaritime/dsh-nebula-spectrum",
+              "commit": "084d077163edd64d56b7d94df2f9190ae79cda8a"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/LiuHongXuMaritime/dsh-nebula-spectrum",
+    "commit": "084d077163edd64d56b7d94df2f9190ae79cda8a",
+    "releaseTags": 3,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-19T19:16:14.168Z"
+}

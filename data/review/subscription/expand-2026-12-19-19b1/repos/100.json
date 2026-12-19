@@ -1,0 +1,162 @@
+{
+  "full_name": "Lixxcn/dsh-memrepo",
+  "originalPosition": 100,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 100,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-19T19:16:15.172Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "5c162b3b5334209af24cf0a05b9a4bfec352870093c67e375f75d830fb26a0e9",
+      "url": "https://github.com/Lixxcn/dsh-memrepo/blob/d3735b90689c0fff1f9fd8b6c60aeac616eae8a2/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "https://github.com/Lixxcn/dsh-memrepo",
+          "command": "dsh plugin --profile desktop add github:Lixxcn/dsh-memrepo",
+          "profile": "desktop"
+        },
+        {
+          "install": "dsh-memrepo",
+          "command": "dsh plugin --profile desktop add dsh-memrepo",
+          "profile": "desktop"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-memrepo",
+      "version": "0.6.1",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Lixxcn/dsh-memrepo",
+        "commit": "d3735b90689c0fff1f9fd8b6c60aeac616eae8a2"
+      },
+      "manifestSha256": "32a10bdc42d1f952e4ff0c4f6d44e546faa55c7467490522d54a888e0ae6321c",
+      "manifestUrl": "https://github.com/Lixxcn/dsh-memrepo/blob/d3735b90689c0fff1f9fd8b6c60aeac616eae8a2/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": "^0.3.0-rc.3",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": false,
+      "plugin": {
+        "name": "dsh-memrepo",
+        "versions": [
+          {
+            "version": "0.6.1",
+            "publishTimestamp": 1797701073,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Lixxcn/dsh-memrepo",
+              "commit": "d3735b90689c0fff1f9fd8b6c60aeac616eae8a2"
+            },
+            "engines": {
+              "dsh": "^0.3.0-rc.3"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "target": "dsh-memrepo",
+      "origin": "npm",
+      "name": "dsh-memrepo",
+      "status": "eligible_metadata",
+      "plugin": {
+        "name": "dsh-memrepo",
+        "title": {
+          "en": "Memory repo",
+          "zh": "记忆仓"
+        },
+        "description": {
+          "en": "Personal long-term memory as a Git-synced Markdown repository: background clone, timed and after-write sync, a generated INDEX.md, and the memrepo skill for agents to read and write on demand. The Memory repo sidebar entry and settings page let you view, filter, edit and delete memories and configure the repository, with /memrepo status | sync commands. Set repository (owner/repo or URL) in the plugin config; with it empty, memory stays local.",
+          "zh": "用 Git 同步一份 Markdown 个人长期记忆：后台 clone、定时/写入后同步、自动生成 INDEX.md，并注册 memrepo 技能让智能体按需读写。侧边栏「记忆仓」页面或设置页「记忆仓」可查看、筛选、编辑、删除记忆并填写仓库设置，另有 /memrepo status 与 /memrepo sync 命令。需要在插件配置里填写 repository（owner/repo 或 URL）；留空时只在本地保存。"
+        },
+        "author": "Lixxcn",
+        "homepage": "https://github.com/Lixxcn/dsh-memrepo#readme",
+        "repository": {
+          "url": "https://github.com/Lixxcn/dsh-memrepo"
+        },
+        "metadata": {
+          "keywords": [
+            "deepseek-harness",
+            "dsh",
+            "dsh-plugin",
+            "memrepo",
+            "memory",
+            "skills",
+            "git-sync",
+            "共享记忆",
+            "记忆仓"
+          ]
+        },
+        "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzNiIgaGVpZ2h0PSIzNiIgdmlld0JveD0iMCAwIDM2IDM2IiBmaWxsPSJub25lIj48cmVjdCB4PSI4LjYiIHk9IjgiIHdpZHRoPSIxNS40IiBoZWlnaHQ9IjIxLjQiIHJ4PSI0LjYiIGZpbGw9IiMxRUE5OUIiIHRyYW5zZm9ybT0icm90YXRlKC0xMSAxNi4zIDE4LjcpIi8+PHJlY3QgeD0iMTIuNCIgeT0iNi40IiB3aWR0aD0iMTcuNiIgaGVpZ2h0PSIyMy42IiByeD0iNS4yIiBmaWxsPSIjNEQ2QkZFIi8+PHBhdGggZD0iTTIxLjIgMTAuMTVRMjIuMDUgMTQuNzUgMjYuNjUgMTUuNlEyMi4wNSAxNi40NSAyMS4yIDIxLjA1UTIwLjM1IDE2LjQ1IDE1Ljc1IDE1LjZRMjAuMzUgMTQuNzUgMjEuMiAxMC4xNVoiIGZpbGw9IiNGRkZGRkYiLz48cGF0aCBkPSJNMTcuMiAyMi42aDcuOE0xNy4yIDI2LjJoNS4xIiBzdHJva2U9IiNGRkZGRkYiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBvcGFjaXR5PSIuOTIiLz48L3N2Zz4=",
+        "versions": [
+          {
+            "version": "0.6.1",
+            "publishTimestamp": 1797701158,
+            "source": {
+              "type": "npm"
+            },
+            "engines": {
+              "dsh": "^0.3.0-rc.3"
+            }
+          }
+        ]
+      },
+      "registrySha256": "3ce2b2e5faf11969630a1448e5fcc117b13deb9edeadb8a86a77f019f2840415",
+      "evidence": [
+        {
+          "name": "dsh-memrepo",
+          "version": "0.6.1",
+          "tarball": "https://registry.npmjs.org/dsh-memrepo/-/dsh-memrepo-0.6.1.tgz",
+          "integrity": "sha512-tMTA+EuhR3MONExcTF34SasHuHlyr6aRXSx75J1jZmXCE9tfrfmjO8HYozaF9yOcFg827oVDNhm6BGO6Ee+5jA=="
+        }
+      ],
+      "diagnostics": [
+        {
+          "name": "dsh-memrepo",
+          "code": "icon_optimized",
+          "status": "info",
+          "reason": "内嵌 SVG 图标精简或转为不超过 72px 的 WebP",
+          "inputSha256": "0f35077dbcddaa4bb2b7dca547b47977b12bca802bf2daea6869a90bee932132",
+          "outputSha256": "646ab65a8003347033eadbff0d1065c381066ff6e9c604edeb19466023d96cd7",
+          "inputBytes": 538,
+          "outputBytes": 524
+        }
+      ],
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": false
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "https://github.com/Lixxcn/dsh-memrepo",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    },
+    {
+      "code": "documented_target_not_mapped",
+      "target": "dsh-memrepo",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Lixxcn/dsh-memrepo",
+    "commit": "d3735b90689c0fff1f9fd8b6c60aeac616eae8a2",
+    "releaseTags": 9,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-19T19:16:16.650Z"
+}

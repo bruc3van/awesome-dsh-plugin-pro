@@ -1,0 +1,62 @@
+{
+  "full_name": "Kerwin75631591/dsh-auto-continue-quota",
+  "originalPosition": 12,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 12,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-19T19:15:50.104Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "c6662487597bd3801d881a575bf31e6d8c7b205fe05253bec066ed18bb5a7f51",
+      "url": "https://github.com/Kerwin75631591/dsh-auto-continue-quota/blob/cde1cfef0fb8e218e3c8e8de6e4a15472c0bc9da/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "https://github.com/Kerwin75631591/dsh-auto-continue-quota",
+          "command": "dsh plugin --profile desktop add github:Kerwin75631591/dsh-auto-continue-quota",
+          "profile": "desktop"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-auto-continue-quota",
+      "version": "1.0.3",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Kerwin75631591/dsh-auto-continue-quota",
+        "commit": "cde1cfef0fb8e218e3c8e8de6e4a15472c0bc9da"
+      },
+      "manifestSha256": "9ea9ec86472b1ab789a4786d83dea32e5bbf9fd1620af6aa2a58820265217a28",
+      "manifestUrl": "https://github.com/Kerwin75631591/dsh-auto-continue-quota/blob/cde1cfef0fb8e218e3c8e8de6e4a15472c0bc9da/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "https://github.com/Kerwin75631591/dsh-auto-continue-quota",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Kerwin75631591/dsh-auto-continue-quota",
+    "commit": "cde1cfef0fb8e218e3c8e8de6e4a15472c0bc9da",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-19T19:15:51.464Z"
+}

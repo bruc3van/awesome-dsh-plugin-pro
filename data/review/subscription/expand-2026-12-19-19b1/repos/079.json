@@ -1,0 +1,126 @@
+{
+  "full_name": "Linianfan/dsh-skills-guard",
+  "originalPosition": 79,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 79,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-19T19:16:09.311Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "c587bbf7d7ec07a3eba763d2360c36ddea3a8658a06143c6ba386189dd9058b1",
+      "url": "https://github.com/Linianfan/dsh-skills-guard/blob/9f931d903b1f7087f11264527e9db4c777fb18d8/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "dsh-skills-guard",
+          "command": "dsh plugin --profile desktop add dsh-skills-guard",
+          "profile": "desktop"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-skills-guard",
+      "version": "1.0.1",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Linianfan/dsh-skills-guard",
+        "commit": "9f931d903b1f7087f11264527e9db4c777fb18d8"
+      },
+      "manifestSha256": "77bf545943800ef844ccb19dba49dadbf884228f199d73710983d8d236efc3ad",
+      "manifestUrl": "https://github.com/Linianfan/dsh-skills-guard/blob/9f931d903b1f7087f11264527e9db4c777fb18d8/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-skills-guard",
+        "versions": [
+          {
+            "version": "1.0.1",
+            "publishTimestamp": 1797490825,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Linianfan/dsh-skills-guard",
+              "commit": "9f931d903b1f7087f11264527e9db4c777fb18d8"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "target": "dsh-skills-guard",
+      "origin": "npm",
+      "name": "dsh-skills-guard",
+      "status": "eligible_metadata",
+      "plugin": {
+        "name": "dsh-skills-guard",
+        "title": "dsh-skills-guard",
+        "description": "Skill and plugin trigger router, progressive compact loader, and dynamic unload lifecycle guard for DeepSeek Harness (dsh).",
+        "homepage": "https://github.com/Linianfan/dsh-skills-guard#readme",
+        "repository": {
+          "url": "https://github.com/Linianfan/dsh-skills-guard"
+        },
+        "metadata": {
+          "keywords": [
+            "deepseek-harness",
+            "dsh",
+            "dsh-plugin",
+            "cordis-plugin",
+            "skills",
+            "routing",
+            "token-optimization",
+            "kv-cache"
+          ]
+        },
+        "versions": [
+          {
+            "version": "1.0.1",
+            "publishTimestamp": 1797491515,
+            "source": {
+              "type": "npm"
+            }
+          }
+        ]
+      },
+      "registrySha256": "c55a66612fbc4857f23007be92a6fa440c20f2de634bd134ea5d5bda15140fa6",
+      "evidence": [
+        {
+          "name": "dsh-skills-guard",
+          "version": "1.0.1",
+          "tarball": "https://registry.npmjs.org/dsh-skills-guard/-/dsh-skills-guard-1.0.1.tgz",
+          "integrity": "sha512-/zmgg1Bprn4df0jIBRa3EHpQa/LjCSoh87el6F/C6m5laWvyiseEYcsAurHKKVwNW+KxqJhlJjK1Di6M9IRg/w=="
+        }
+      ],
+      "diagnostics": [],
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "dsh-skills-guard",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Linianfan/dsh-skills-guard",
+    "commit": "9f931d903b1f7087f11264527e9db4c777fb18d8",
+    "releaseTags": 2,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-19T19:16:10.743Z"
+}

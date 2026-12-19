@@ -1,0 +1,69 @@
+{
+  "full_name": "MR1ZK/dsh-quick-setup",
+  "originalPosition": 198,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 198,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-19T19:16:39.845Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "a181dcdd3e9c2007fe6975decc73a00f081c4f7d939852621a9d32a5c53955f9",
+      "url": "https://github.com/MR1ZK/dsh-quick-setup/blob/04ebf0582e4add4c71a959e4020381e38980b446/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-quick-setup",
+      "version": "0.4.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/MR1ZK/dsh-quick-setup",
+        "commit": "04ebf0582e4add4c71a959e4020381e38980b446"
+      },
+      "manifestSha256": "7cd13f97f60e7dfb83be55c87afcd04310ce5a6c3c1a7117f0c5b84d5b7a2040",
+      "manifestUrl": "https://github.com/MR1ZK/dsh-quick-setup/blob/04ebf0582e4add4c71a959e4020381e38980b446/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.1-rc.2 <0.3.0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-quick-setup",
+        "versions": [
+          {
+            "version": "0.4.0",
+            "publishTimestamp": 1794057569,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/MR1ZK/dsh-quick-setup",
+              "commit": "04ebf0582e4add4c71a959e4020381e38980b446"
+            },
+            "engines": {
+              "dsh": ">=0.2.1-rc.2 <0.3.0"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/MR1ZK/dsh-quick-setup",
+    "commit": "04ebf0582e4add4c71a959e4020381e38980b446",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-19T19:16:41.170Z"
+}

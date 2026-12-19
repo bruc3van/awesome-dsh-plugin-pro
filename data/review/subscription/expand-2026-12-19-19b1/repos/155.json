@@ -1,0 +1,147 @@
+{
+  "full_name": "Lvxiongyi/dsh-rmb-cost",
+  "originalPosition": 155,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 155,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-19T19:16:28.569Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "1fabf843fbff7c3e25d194a3e84b1aac4953df48375be6dcc8a09ccfc8a8bb42",
+      "url": "https://github.com/Lvxiongyi/dsh-rmb-cost/blob/f20b2b489a1299a99afb2ff8da1d6ea291f907a4/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "git+https://github.com/Lvxiongyi/dsh-rmb-cost.git#1da16af51d29a796d905f7dbdd63701c5690a885&path:/dsh-rmb-cost",
+          "command": "npx @deepseek-ai/dsh plugin --profile web add \"git+https://github.com/Lvxiongyi/dsh-rmb-cost.git#1da16af51d29a796d905f7dbdd63701c5690a885&path:/dsh-rmb-cost\"",
+          "profile": "web"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@local/dsh-rmb-cost",
+      "version": "0.5.0",
+      "path": "dsh-rmb-cost",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Lvxiongyi/dsh-rmb-cost",
+        "commit": "f20b2b489a1299a99afb2ff8da1d6ea291f907a4",
+        "path": "dsh-rmb-cost"
+      },
+      "manifestSha256": "04fbaeeef7b5bc1822451fda090fdc888cf8da13ad1ff0c4545291c0d923ea75",
+      "manifestUrl": "https://github.com/Lvxiongyi/dsh-rmb-cost/blob/f20b2b489a1299a99afb2ff8da1d6ea291f907a4/dsh-rmb-cost/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": "^0.3.0-rc.3",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": false,
+      "plugin": {
+        "name": "@local/dsh-rmb-cost",
+        "versions": [
+          {
+            "version": "0.5.0",
+            "publishTimestamp": 1797563223,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Lvxiongyi/dsh-rmb-cost",
+              "commit": "f20b2b489a1299a99afb2ff8da1d6ea291f907a4",
+              "path": "dsh-rmb-cost"
+            },
+            "engines": {
+              "dsh": "^0.3.0-rc.3"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "target": "git+https://github.com/Lvxiongyi/dsh-rmb-cost.git#1da16af51d29a796d905f7dbdd63701c5690a885&path:/dsh-rmb-cost",
+      "origin": "git_target",
+      "name": "@local/dsh-rmb-cost",
+      "status": "eligible_metadata",
+      "plugin": {
+        "name": "@local/dsh-rmb-cost",
+        "title": {
+          "en": "RMB cost estimate",
+          "zh": "人民币费用估算"
+        },
+        "description": {
+          "en": "Shows an estimated CNY cost for this conversation below the composer; click it for a per-turn breakdown dialog with each turn's summary, badged model and reasoning level, amount and token details, and click a turn to jump there. Each turn's action row also shows that turn's estimate and the same model label. DeepSeek list prices with peak/off-peak periods; amounts use two decimals. An estimate, not a platform bill.",
+          "zh": "在对话输入框下方显示本会话按 DeepSeek 官方刊例价估算的人民币花费；点击金额打开分轮统计弹窗（逐轮摘要、带 badge 的模型与推理等级、金额和 token 明细，点轮次可跳到对话中的该轮）。每轮操作栏末尾也显示本轮估算值和同一模型标签。区分峰时与闲时，金额保留两位小数。仅为估算，不是平台账单。"
+        },
+        "author": "游小熊",
+        "homepage": "https://github.com/Lvxiongyi/dsh-rmb-cost#readme",
+        "repository": {
+          "url": "https://github.com/Lvxiongyi/dsh-rmb-cost"
+        },
+        "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzNiIgaGVpZ2h0PSIzNiIgdmlld0JveD0iMCAwIDM2IDM2Ij48Y2lyY2xlIGN4PSIxOCIgY3k9IjE4IiByPSIxMS41IiBmaWxsPSJub25lIiBzdHJva2U9IiMyYjdhNmIiIHN0cm9rZS13aWR0aD0iMi4yIi8+PHBhdGggZD0iTTEyLjYgMTAuOCBMMTggMTguNiBMMjMuNCAxMC44IiBmaWxsPSJub25lIiBzdHJva2U9IiMyYjdhNmIiIHN0cm9rZS13aWR0aD0iMi4yIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cGF0aCBkPSJNMTggMTguNiBMMTggMjYuNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMmI3YTZiIiBzdHJva2Utd2lkdGg9IjIuMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PHBhdGggZD0iTTEzLjQgMTkuOCBIMjIuNiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMmI3YTZiIiBzdHJva2Utd2lkdGg9IjIuMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PHBhdGggZD0iTTEzLjQgMjMuMiBIMjIuNiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMmI3YTZiIiBzdHJva2Utd2lkdGg9IjIuMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PC9zdmc+",
+        "versions": [
+          {
+            "version": "0.5.0",
+            "publishTimestamp": 1797500057,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Lvxiongyi/dsh-rmb-cost",
+              "commit": "1da16af51d29a796d905f7dbdd63701c5690a885",
+              "path": "dsh-rmb-cost"
+            },
+            "engines": {
+              "dsh": "^0.3.0-rc.3"
+            }
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "path": "dsh-rmb-cost",
+          "commit": "1da16af51d29a796d905f7dbdd63701c5690a885",
+          "name": "@local/dsh-rmb-cost",
+          "version": "0.5.0",
+          "url": "https://github.com/Lvxiongyi/dsh-rmb-cost",
+          "manifestSha256": "04fbaeeef7b5bc1822451fda090fdc888cf8da13ad1ff0c4545291c0d923ea75",
+          "publishTimestamp": 1797500057
+        }
+      ]
+    },
+    {
+      "target": "git+https://github.com/Lvxiongyi/dsh-rmb-cost.git#1da16af51d29a796d905f7dbdd63701c5690a885&path:/dsh-rmb-cost",
+      "origin": "git_target",
+      "path": "dsh-rmb-cost",
+      "commit": "1da16af51d29a796d905f7dbdd63701c5690a885",
+      "name": "@local/dsh-rmb-cost",
+      "version": "0.5.0",
+      "code": "icon_optimized",
+      "status": "invalid_manifest",
+      "reason": "内嵌 SVG 图标精简或转为不超过 72px 的 WebP",
+      "inputSha256": "f90e87a1dae814cb309f92afa84c2981725537fb4d4a7843636f6ad91d727aa8",
+      "outputSha256": "6451aac0b3a075f27c37f9f196d51637264de52a0d76fd75de3a79856b273d7a",
+      "inputBytes": 623,
+      "outputBytes": 606
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "git+https://github.com/Lvxiongyi/dsh-rmb-cost.git#1da16af51d29a796d905f7dbdd63701c5690a885&path:/dsh-rmb-cost",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Lvxiongyi/dsh-rmb-cost",
+    "commit": "f20b2b489a1299a99afb2ff8da1d6ea291f907a4",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-19T19:16:31.290Z"
+}

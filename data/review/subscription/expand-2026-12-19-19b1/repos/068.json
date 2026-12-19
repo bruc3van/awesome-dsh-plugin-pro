@@ -1,0 +1,154 @@
+{
+  "full_name": "LinLVEO/dsh-perf",
+  "originalPosition": 68,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 68,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-19T19:16:06.950Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "c271046354dbb2c6aa91ff40875f0e576be9b56ddad70aa2dc150eefc1b513b5",
+      "url": "https://github.com/LinLVEO/dsh-perf/blob/e4564bc66e66c144c1f58af87fb59fa195dd4119/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "@linlveo/dsh-perf",
+          "command": "dsh plugin add @linlveo/dsh-perf",
+          "profile": "default"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@linlveo/dsh-perf",
+      "version": "0.2.5",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/LinLVEO/dsh-perf",
+        "commit": "e4564bc66e66c144c1f58af87fb59fa195dd4119"
+      },
+      "manifestSha256": "8dfd2fd9b53d8f8fc4b3f8f5544dc07cf54f436c7c0346acb711860261fa8492",
+      "manifestUrl": "https://github.com/LinLVEO/dsh-perf/blob/e4564bc66e66c144c1f58af87fb59fa195dd4119/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.0 <0.3.0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "@linlveo/dsh-perf",
+        "versions": [
+          {
+            "version": "0.2.5",
+            "publishTimestamp": 1796073189,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/LinLVEO/dsh-perf",
+              "commit": "e4564bc66e66c144c1f58af87fb59fa195dd4119"
+            },
+            "engines": {
+              "dsh": ">=0.2.0 <0.3.0"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "target": "@linlveo/dsh-perf",
+      "origin": "npm",
+      "name": "@linlveo/dsh-perf",
+      "status": "eligible_metadata",
+      "plugin": {
+        "name": "@linlveo/dsh-perf",
+        "title": {
+          "en": "Performance probe",
+          "zh": "性能侦测台"
+        },
+        "description": {
+          "en": "Samples process and host CPU, memory, event-loop latency, handle counts and timer drift, then breaks each turn into tool time plus model/wait time and ranks every tool by p50/p99/max with failure counts. The UI is one bottom status bar (ds / main-thread / mem / el p99 / tools / machine / pwr) plus a link to a self-hosted panel; agent tools (perf_*) and GET|POST /perf/* return the same numbers.",
+          "zh": "采样进程与全机 CPU、内存、事件循环延迟、句柄数与定时器漂移，并把每一轮拆成「工具耗时 + 模型/等待耗时」，同时按 p50/p99/最大值与失败次数给每个工具排名。界面是窗口底栏一行状态条（ds / main-thread / mem / el p99 / tools / machine / pwr）加「自托管面板」链接；agent 用 perf_* 工具、脚本用 GET|POST /perf/* 拿的是同一份数字。"
+        },
+        "author": "LinLVEO",
+        "homepage": "https://github.com/LinLVEO/dsh-perf",
+        "repository": {
+          "url": "https://github.com/LinLVEO/dsh-perf"
+        },
+        "metadata": {
+          "keywords": [
+            "dsh",
+            "dsh-plugin",
+            "deepseek-harness",
+            "deepseek-harness-plugin",
+            "performance",
+            "profiling",
+            "profiler",
+            "windows",
+            "native",
+            "零依赖",
+            "性能"
+          ]
+        },
+        "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNTYgMjU2IiB3aWR0aD0iMjU2IiBoZWlnaHQ9IjI1NiIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJQZXJmb3JtYW5jZSBwcm9iZSI+PGRlZnM+PGxpbmVhckdyYWRpZW50IGlkPSJiZyIgeDE9IjAiIHkxPSIwIiB4Mj0iMSIgeTI9IjEiPjxzdG9wIG9mZnNldD0iMCIgc3RvcC1jb2xvcj0iIzEyMjAzYSIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iIzBiMmUyYSIvPjwvbGluZWFyR3JhZGllbnQ+PGxpbmVhckdyYWRpZW50IGlkPSJsaW5lIiB4MT0iMCIgeTE9IjEiIHgyPSIxIiB5Mj0iMCI+PHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjNGM4ZGZmIi8+PHN0b3Agb2Zmc2V0PSIwLjU1IiBzdG9wLWNvbG9yPSIjMzlkMGE2Ii8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjZDI5OTIyIi8+PC9saW5lYXJHcmFkaWVudD48L2RlZnM+PHJlY3QgeD0iOCIgeT0iOCIgd2lkdGg9IjI0MCIgaGVpZ2h0PSIyNDAiIHJ4PSI1MiIgZmlsbD0idXJsKCNiZykiLz48ZyBzdHJva2U9IiMyYjNhNTUiIHN0cm9rZS13aWR0aD0iMyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBvcGFjaXR5PSIwLjg1Ij48bGluZSB4MT0iNDQiIHkxPSIxODgiIHgyPSIyMTIiIHkyPSIxODgiLz48bGluZSB4MT0iNDQiIHkxPSIxNDgiIHgyPSIyMTIiIHkyPSIxNDgiIHN0cm9rZS1vcGFjaXR5PSIwLjU1Ii8+PGxpbmUgeDE9IjQ0IiB5MT0iMTA4IiB4Mj0iMjEyIiB5Mj0iMTA4IiBzdHJva2Utb3BhY2l0eT0iMC4zNSIvPjxsaW5lIHgxPSI0NCIgeTE9IjY4IiB4Mj0iMjEyIiB5Mj0iNjgiIHN0cm9rZS1vcGFjaXR5PSIwLjIiLz48L2c+PHBhdGggZD0iTTQ0IDE2OCBMNzQgMTY4IEw4NiAxMTIgTDEwMCAxNzYgTDExNiAxMzIgTDEzMCAxNjggTDE1MiAxNjggTDE2NCA5MiBMMTgwIDE2OCBMMjEyIDE2OCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ1cmwoI2xpbmUpIiBzdHJva2Utd2lkdGg9IjkiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxjaXJjbGUgY3g9IjE2NCIgY3k9IjkyIiByPSIxMCIgZmlsbD0iIzM5ZDBhNiIvPjxjaXJjbGUgY3g9IjE2NCIgY3k9IjkyIiByPSIxOSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMzlkMGE2IiBzdHJva2Utd2lkdGg9IjMiIG9wYWNpdHk9IjAuNDUiLz48ZyBmaWxsPSIjNGM4ZGZmIiBvcGFjaXR5PSIwLjkiPjxyZWN0IHg9IjE5NiIgeT0iMTk2IiB3aWR0aD0iOCIgaGVpZ2h0PSIxNCIgcng9IjMiLz48cmVjdCB4PSIyMDgiIHk9IjE5MiIgd2lkdGg9IjgiIGhlaWdodD0iMTgiIHJ4PSIzIiBvcGFjaXR5PSIwLjciLz48L2c+PC9zdmc+",
+        "versions": [
+          {
+            "version": "0.2.5",
+            "publishTimestamp": 1796072476,
+            "source": {
+              "type": "npm"
+            },
+            "engines": {
+              "dsh": ">=0.2.0 <0.3.0"
+            }
+          }
+        ]
+      },
+      "registrySha256": "a7e4db4dd9b1c26b02b47c7e9676deea5974dec3676635789f9b8738182c4d0e",
+      "evidence": [
+        {
+          "name": "@linlveo/dsh-perf",
+          "version": "0.2.5",
+          "tarball": "https://registry.npmjs.org/@linlveo/dsh-perf/-/dsh-perf-0.2.5.tgz",
+          "integrity": "sha512-thQP96eide98jQchE6fHLAbzZEDRmfKWuGt4kWSiT22Keg11VUUTSKS1DCt3gILhhtORLGwwbhbJ5mc13M8eBQ=="
+        }
+      ],
+      "diagnostics": [
+        {
+          "name": "@linlveo/dsh-perf",
+          "code": "icon_optimized",
+          "status": "info",
+          "reason": "内嵌 SVG 图标精简或转为不超过 72px 的 WebP",
+          "inputSha256": "830295c9d07bb925ecd55f000ef7ecd5fb7c6576b56a43f783ed103cda7327b1",
+          "outputSha256": "de86791aa030a35a09dadc7b16f142ce6f123b4ef0644f1e54e501d7cb65b47c",
+          "inputBytes": 1478,
+          "outputBytes": 1353
+        }
+      ],
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "@linlveo/dsh-perf",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/LinLVEO/dsh-perf",
+    "commit": "e4564bc66e66c144c1f58af87fb59fa195dd4119",
+    "releaseTags": 4,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-19T19:16:08.798Z"
+}

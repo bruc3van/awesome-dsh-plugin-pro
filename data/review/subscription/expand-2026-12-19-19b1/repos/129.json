@@ -1,0 +1,66 @@
+{
+  "full_name": "Lucifer-xD/zadloop-ultimate-toolkit",
+  "originalPosition": 129,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 129,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-19T19:16:22.086Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "765362dea650f7bf1207e4cbf51c7793643df21376a67a033756759621a8babf",
+      "url": "https://github.com/Lucifer-xD/zadloop-ultimate-toolkit/blob/1c8916a6c94b7d1e5b22c5fe79643b5d7afdfe52/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-zadloop-ultimate-toolkit",
+      "version": "2.0.2",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Lucifer-xD/zadloop-ultimate-toolkit",
+        "commit": "1c8916a6c94b7d1e5b22c5fe79643b5d7afdfe52"
+      },
+      "manifestSha256": "e249ff65906b0b75ee84838da6acb59bc8276dd055b7f79f085d591bb28ffdce",
+      "manifestUrl": "https://github.com/Lucifer-xD/zadloop-ultimate-toolkit/blob/1c8916a6c94b7d1e5b22c5fe79643b5d7afdfe52/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-zadloop-ultimate-toolkit",
+        "versions": [
+          {
+            "version": "2.0.2",
+            "publishTimestamp": 1791990220,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Lucifer-xD/zadloop-ultimate-toolkit",
+              "commit": "1c8916a6c94b7d1e5b22c5fe79643b5d7afdfe52"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Lucifer-xD/zadloop-ultimate-toolkit",
+    "commit": "1c8916a6c94b7d1e5b22c5fe79643b5d7afdfe52",
+    "releaseTags": 16,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-19T19:16:23.412Z"
+}

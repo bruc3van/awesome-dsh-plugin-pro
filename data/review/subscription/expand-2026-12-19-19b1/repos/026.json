@@ -1,0 +1,95 @@
+{
+  "full_name": "Lee2277-t/dsh-skill-index",
+  "originalPosition": 26,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 26,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-19T19:15:54.266Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "650cbdca96a166651a46609d626946a8b3f88d5599c0b3d90c58bd8813eb7549",
+      "url": "https://github.com/Lee2277-t/dsh-skill-index/blob/53ca2feba44a9366f9464d20556d42915a88c8d1/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "https://github.com/Lee2277-t/dsh-skill-index",
+          "command": "dsh plugin add github:Lee2277-t/dsh-skill-index",
+          "profile": "default"
+        }
+      ]
+    },
+    {
+      "path": "README.en.md",
+      "sha256": "7432b317c305ca91e6c6e22fc20f09207ce58ae41f3b3004886ccf6f7451ddec",
+      "url": "https://github.com/Lee2277-t/dsh-skill-index/blob/53ca2feba44a9366f9464d20556d42915a88c8d1/README.en.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "https://github.com/Lee2277-t/dsh-skill-index",
+          "command": "dsh plugin add github:Lee2277-t/dsh-skill-index",
+          "profile": "default"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-skill-index",
+      "version": "1.6.19",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Lee2277-t/dsh-skill-index",
+        "commit": "53ca2feba44a9366f9464d20556d42915a88c8d1"
+      },
+      "manifestSha256": "d02b57d8071f4773b95b5d28ed5b94f127b448cfda30d0af42a6e3ff6535311b",
+      "manifestUrl": "https://github.com/Lee2277-t/dsh-skill-index/blob/53ca2feba44a9366f9464d20556d42915a88c8d1/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.1-0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-skill-index",
+        "versions": [
+          {
+            "version": "1.6.19",
+            "publishTimestamp": 1796832753,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Lee2277-t/dsh-skill-index",
+              "commit": "53ca2feba44a9366f9464d20556d42915a88c8d1"
+            },
+            "engines": {
+              "dsh": ">=0.2.1-0"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "https://github.com/Lee2277-t/dsh-skill-index",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Lee2277-t/dsh-skill-index",
+    "commit": "53ca2feba44a9366f9464d20556d42915a88c8d1",
+    "releaseTags": 24,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-19T19:15:55.784Z"
+}

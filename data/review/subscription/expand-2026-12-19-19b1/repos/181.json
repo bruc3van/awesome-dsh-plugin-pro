@@ -1,0 +1,66 @@
+{
+  "full_name": "MCJF28/dsh-memory-system-prompt",
+  "originalPosition": 181,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 181,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-19T19:16:35.565Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "76d558b3e487216cc920d39312b196dfd102db1f01033f350dd617a8f065f00f",
+      "url": "https://github.com/MCJF28/dsh-memory-system-prompt/blob/b76b471f44a42f7574fdb2ca990e32c88ff2f8b4/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-memory-system-prompt",
+      "version": "1.0.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/MCJF28/dsh-memory-system-prompt",
+        "commit": "b76b471f44a42f7574fdb2ca990e32c88ff2f8b4"
+      },
+      "manifestSha256": "386b3266c20e204603cb0f8308da3b3e33f914057357dab1f370d777d09ed80e",
+      "manifestUrl": "https://github.com/MCJF28/dsh-memory-system-prompt/blob/b76b471f44a42f7574fdb2ca990e32c88ff2f8b4/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-memory-system-prompt",
+        "versions": [
+          {
+            "version": "1.0.0",
+            "publishTimestamp": 1792291504,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/MCJF28/dsh-memory-system-prompt",
+              "commit": "b76b471f44a42f7574fdb2ca990e32c88ff2f8b4"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/MCJF28/dsh-memory-system-prompt",
+    "commit": "b76b471f44a42f7574fdb2ca990e32c88ff2f8b4",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-19T19:16:36.881Z"
+}

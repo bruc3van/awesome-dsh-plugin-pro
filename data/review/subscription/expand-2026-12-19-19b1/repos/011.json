@@ -1,0 +1,64 @@
+{
+  "full_name": "Johnetordoff/osf-open",
+  "originalPosition": 11,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 11,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-19T19:15:49.922Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "fe104b30499e462d5089991cf8678ebd362c14b75c1566dff6ca916965ba0c8c",
+      "url": "https://github.com/Johnetordoff/osf-open/blob/8079b57c635b82d3f92202da0f913bbb60b5cc01/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "study-ledger/README.md",
+      "sha256": "87b6f97b9f94e74ffe2ef017f5883aa893a8e21571faf87b8181b7e141c88d00",
+      "url": "https://github.com/Johnetordoff/osf-open/blob/8079b57c635b82d3f92202da0f913bbb60b5cc01/study-ledger/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "addons/zenodo/README.md",
+      "sha256": "aae8e5a005ee677b784b374e2796780d317de421459df6d8b95c923f4b1938a5",
+      "url": "https://github.com/Johnetordoff/osf-open/blob/8079b57c635b82d3f92202da0f913bbb60b5cc01/addons/zenodo/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "analytics/README.md",
+      "sha256": "c340d882c854a778a2057c69c2706cb7ad643ec92f3f0a8ee6812f9f2b5dcf1a",
+      "url": "https://github.com/Johnetordoff/osf-open/blob/8079b57c635b82d3f92202da0f913bbb60b5cc01/analytics/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Johnetordoff/osf-open",
+    "commit": "8079b57c635b82d3f92202da0f913bbb60b5cc01",
+    "releaseTags": 5,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "rootManifest": {
+    "name": null,
+    "version": null,
+    "dsh": null,
+    "engines": null
+  },
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-19T19:15:51.851Z"
+}

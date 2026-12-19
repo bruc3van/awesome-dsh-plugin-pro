@@ -1,0 +1,50 @@
+{
+  "full_name": "JiangFanGao/dsh-api-quota",
+  "originalPosition": 9,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 9,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-19T19:15:48.776Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "f0bb5c2fd6a0f4344b7382aafb132afb2a47e41e0cf108259574fda584a58696",
+      "url": "https://github.com/JiangFanGao/dsh-api-quota/blob/ea5e598b9177fae4bb42cb48a8a7b4e91f4a645f/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@local/dsh-api-quota",
+      "version": "0.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/JiangFanGao/dsh-api-quota",
+        "commit": "ea5e598b9177fae4bb42cb48a8a7b4e91f4a645f"
+      },
+      "manifestSha256": "d378b63f16169f85ae8c988ffa5d5bda9c2945d86055f079fe3e21aeaa5eea32",
+      "manifestUrl": "https://github.com/JiangFanGao/dsh-api-quota/blob/ea5e598b9177fae4bb42cb48a8a7b4e91f4a645f/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/JiangFanGao/dsh-api-quota",
+    "commit": "ea5e598b9177fae4bb42cb48a8a7b4e91f4a645f",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-19T19:15:50.117Z"
+}

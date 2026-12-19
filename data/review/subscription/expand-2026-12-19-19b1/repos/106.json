@@ -1,0 +1,81 @@
+{
+  "full_name": "LohriX/dsh-memo",
+  "originalPosition": 106,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 106,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-19T19:16:16.721Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "ffaa89cb9844dab746b6877ff1bf13b8681657e64a06590737ce6d6c4b2ce41c",
+      "url": "https://github.com/LohriX/dsh-memo/blob/50dd28f2adf18cf1ff3c91bef69dcd39415e050a/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "https://github.com/LohriX/dsh-memo",
+          "command": "dsh plugin --profile desktop add github:LohriX/dsh-memo",
+          "profile": "desktop"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-memo",
+      "version": "0.2.1",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/LohriX/dsh-memo",
+        "commit": "50dd28f2adf18cf1ff3c91bef69dcd39415e050a"
+      },
+      "manifestSha256": "ece595ece689fd37d9351cfb8287850c141f4032479a3402c8698aded72f118f",
+      "manifestUrl": "https://github.com/LohriX/dsh-memo/blob/50dd28f2adf18cf1ff3c91bef69dcd39415e050a/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.3.0-rc.1",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": false,
+      "plugin": {
+        "name": "dsh-memo",
+        "versions": [
+          {
+            "version": "0.2.1",
+            "publishTimestamp": 1797264453,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/LohriX/dsh-memo",
+              "commit": "50dd28f2adf18cf1ff3c91bef69dcd39415e050a"
+            },
+            "engines": {
+              "dsh": ">=0.3.0-rc.1"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "https://github.com/LohriX/dsh-memo",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/LohriX/dsh-memo",
+    "commit": "50dd28f2adf18cf1ff3c91bef69dcd39415e050a",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-19T19:16:18.030Z"
+}

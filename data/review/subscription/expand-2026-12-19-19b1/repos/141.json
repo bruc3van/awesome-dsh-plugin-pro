@@ -1,0 +1,77 @@
+{
+  "full_name": "Lumos-789/galadon",
+  "originalPosition": 141,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 141,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-19T19:16:24.880Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "5bbb0ee0c750f4a1f884fb92f847fc2612d4eee9d93beee30f707d85288ef55f",
+      "url": "https://github.com/Lumos-789/galadon/blob/b9bc0b402f83bf2eb153df59b49d7ba2fd267486/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    },
+    {
+      "path": "README_CN.md",
+      "sha256": "bbb0733bbcfee417187f8bd2c70c218b729afabe05c674d870257b3b2b203f6e",
+      "url": "https://github.com/Lumos-789/galadon/blob/b9bc0b402f83bf2eb153df59b49d7ba2fd267486/README_CN.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "galadon",
+      "version": "0.3.10",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Lumos-789/galadon",
+        "commit": "b9bc0b402f83bf2eb153df59b49d7ba2fd267486"
+      },
+      "manifestSha256": "530bfee696fa9a9cfb2990080341df1564a2951b012af75896bb111aadec68e0",
+      "manifestUrl": "https://github.com/Lumos-789/galadon/blob/b9bc0b402f83bf2eb153df59b49d7ba2fd267486/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.1-rc.2 <0.3.0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "galadon",
+        "versions": [
+          {
+            "version": "0.3.10",
+            "publishTimestamp": 1797325152,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Lumos-789/galadon",
+              "commit": "b9bc0b402f83bf2eb153df59b49d7ba2fd267486"
+            },
+            "engines": {
+              "dsh": ">=0.2.1-rc.2 <0.3.0"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Lumos-789/galadon",
+    "commit": "b9bc0b402f83bf2eb153df59b49d7ba2fd267486",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-19T19:16:26.414Z"
+}

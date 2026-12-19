@@ -1,0 +1,50 @@
+{
+  "full_name": "LemRic1117/dsh-download-dashboard",
+  "originalPosition": 36,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 36,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-19T19:15:57.428Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "ed7e2ccafcc12f3980e76b32885acee8c50d621ba5cebdf13ca28eb3b771cb6d",
+      "url": "https://github.com/LemRic1117/dsh-download-dashboard/blob/5284f9a429768d0c5dbd37bb452e2b080d11b611/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-download-dashboard",
+      "version": "1.0.1",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/LemRic1117/dsh-download-dashboard",
+        "commit": "5284f9a429768d0c5dbd37bb452e2b080d11b611"
+      },
+      "manifestSha256": "2d26f1c368c38d2d20df451b383584f0de1211bf2b9c6336e5fec24300b8445c",
+      "manifestUrl": "https://github.com/LemRic1117/dsh-download-dashboard/blob/5284f9a429768d0c5dbd37bb452e2b080d11b611/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/LemRic1117/dsh-download-dashboard",
+    "commit": "5284f9a429768d0c5dbd37bb452e2b080d11b611",
+    "releaseTags": 2,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-19T19:15:58.878Z"
+}

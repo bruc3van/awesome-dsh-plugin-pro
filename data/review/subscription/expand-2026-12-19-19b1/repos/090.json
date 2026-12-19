@@ -1,0 +1,50 @@
+{
+  "full_name": "LittleAlety/dsh-chatgpt-codex",
+  "originalPosition": 90,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 90,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-19T19:16:11.855Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "be89e44db6581e48070fe3f8ceedc761a518e83bbdd327fc73403d1e2b5aa129",
+      "url": "https://github.com/LittleAlety/dsh-chatgpt-codex/blob/f22a930699112aeea5e2b6009ede30ee37b4789d/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-chatgpt-codex",
+      "version": "1.0.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/LittleAlety/dsh-chatgpt-codex",
+        "commit": "f22a930699112aeea5e2b6009ede30ee37b4789d"
+      },
+      "manifestSha256": "c578c944101d5a35eb02a67f2bb653befd757253a3d7f14701a6b01ec3a128f2",
+      "manifestUrl": "https://github.com/LittleAlety/dsh-chatgpt-codex/blob/f22a930699112aeea5e2b6009ede30ee37b4789d/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/LittleAlety/dsh-chatgpt-codex",
+    "commit": "f22a930699112aeea5e2b6009ede30ee37b4789d",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-19T19:16:13.047Z"
+}

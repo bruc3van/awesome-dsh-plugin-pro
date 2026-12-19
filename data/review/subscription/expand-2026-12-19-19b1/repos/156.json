@@ -1,0 +1,50 @@
+{
+  "full_name": "Lyoko-Jeremie/dsh-ts-ls",
+  "originalPosition": 156,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 156,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-19T19:16:28.800Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "c030a74b7a2a62bbc4bc18570f50ae024606178b96ea22be90063ce7460ced5a",
+      "url": "https://github.com/Lyoko-Jeremie/dsh-ts-ls/blob/41f5df0e0ac7264cc6ee2f29f63fca93ba1173b6/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@local/dsh-ts-ls",
+      "version": "0.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Lyoko-Jeremie/dsh-ts-ls",
+        "commit": "41f5df0e0ac7264cc6ee2f29f63fca93ba1173b6"
+      },
+      "manifestSha256": "bfd87ae1e9d78ba02e0ba206cc1246b8f2b71ec46193e39219a4ab8092283b76",
+      "manifestUrl": "https://github.com/Lyoko-Jeremie/dsh-ts-ls/blob/41f5df0e0ac7264cc6ee2f29f63fca93ba1173b6/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Lyoko-Jeremie/dsh-ts-ls",
+    "commit": "41f5df0e0ac7264cc6ee2f29f63fca93ba1173b6",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-19T19:16:30.172Z"
+}

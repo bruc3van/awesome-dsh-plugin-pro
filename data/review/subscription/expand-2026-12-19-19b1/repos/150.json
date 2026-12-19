@@ -1,0 +1,69 @@
+{
+  "full_name": "Lutra23/dsh-design-symposium",
+  "originalPosition": 150,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 150,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-19T19:16:27.287Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "6cde4ec21129960ff531e42238679eb05dd082627e217af09215d05d6b21b5a6",
+      "url": "https://github.com/Lutra23/dsh-design-symposium/blob/c9819453e62cdfed04fa64d3f00ed37f5c3d4401/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-design-symposium",
+      "version": "0.5.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Lutra23/dsh-design-symposium",
+        "commit": "c9819453e62cdfed04fa64d3f00ed37f5c3d4401"
+      },
+      "manifestSha256": "f1fe2d09a363477f2d3ad9af3637a9c8f42b52154991982b6015489e11cfccb5",
+      "manifestUrl": "https://github.com/Lutra23/dsh-design-symposium/blob/c9819453e62cdfed04fa64d3f00ed37f5c3d4401/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.0-rc.1 <0.3.0-0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-design-symposium",
+        "versions": [
+          {
+            "version": "0.5.0",
+            "publishTimestamp": 1793261157,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Lutra23/dsh-design-symposium",
+              "commit": "c9819453e62cdfed04fa64d3f00ed37f5c3d4401"
+            },
+            "engines": {
+              "dsh": ">=0.2.0-rc.1 <0.3.0-0"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Lutra23/dsh-design-symposium",
+    "commit": "c9819453e62cdfed04fa64d3f00ed37f5c3d4401",
+    "releaseTags": 3,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-19T19:16:28.568Z"
+}

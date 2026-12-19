@@ -1,0 +1,79 @@
+{
+  "full_name": "Mr-cjf/cohub",
+  "originalPosition": 2,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 2,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-19T19:15:46.522Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "ae9ecd13714f4a127aa078cd3aab230fc61a99796f838ca2a51c1a8bcbddf040",
+      "url": "https://github.com/Mr-cjf/cohub/blob/a431a1b3383d2ae27407aba4dead275c91286b5d/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "packages/cohub-settings/README.md",
+      "sha256": "58641f232a4565fd8a32b6254cba5122712a421594223b724e3e3a461722515d",
+      "url": "https://github.com/Mr-cjf/cohub/blob/a431a1b3383d2ae27407aba4dead275c91286b5d/packages/cohub-settings/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-cohub",
+      "version": "0.13.38",
+      "path": "packages/dsh-cohub",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Mr-cjf/cohub",
+        "commit": "a431a1b3383d2ae27407aba4dead275c91286b5d",
+        "path": "packages/dsh-cohub"
+      },
+      "manifestSha256": "2e973297f4fac0eea3d3eb16cbb44a414cf47aabb49fc955fd50035fe9b0a027",
+      "manifestUrl": "https://github.com/Mr-cjf/cohub/blob/a431a1b3383d2ae27407aba4dead275c91286b5d/packages/dsh-cohub/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": "^0.2.2-rc.1 || ^0.3.0-rc.2",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-cohub",
+        "versions": [
+          {
+            "version": "0.13.38",
+            "publishTimestamp": 1797395466,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Mr-cjf/cohub",
+              "commit": "a431a1b3383d2ae27407aba4dead275c91286b5d",
+              "path": "packages/dsh-cohub"
+            },
+            "engines": {
+              "dsh": "^0.2.2-rc.1 || ^0.3.0-rc.2"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Mr-cjf/cohub",
+    "commit": "a431a1b3383d2ae27407aba4dead275c91286b5d",
+    "releaseTags": 91,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-19T19:15:50.258Z"
+}

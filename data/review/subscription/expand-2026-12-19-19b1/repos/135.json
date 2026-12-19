@@ -1,0 +1,66 @@
+{
+  "full_name": "Lumid0uce/dsh-acp-window-guard",
+  "originalPosition": 135,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 135,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-19T19:16:23.621Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "ba5882348317524850a3a38b1ce2b8b187d536294a3fbf1a666a3ea3a30aaa36",
+      "url": "https://github.com/Lumid0uce/dsh-acp-window-guard/blob/57ed0ed8ad8c8d26fc6fd399e17e151916961e32/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-acp-window-guard",
+      "version": "0.3.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Lumid0uce/dsh-acp-window-guard",
+        "commit": "57ed0ed8ad8c8d26fc6fd399e17e151916961e32"
+      },
+      "manifestSha256": "dda57b00cbbbb8e86e8f11ab5d042e01c908317ed5038c35abdc798c57faac41",
+      "manifestUrl": "https://github.com/Lumid0uce/dsh-acp-window-guard/blob/57ed0ed8ad8c8d26fc6fd399e17e151916961e32/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-acp-window-guard",
+        "versions": [
+          {
+            "version": "0.3.0",
+            "publishTimestamp": 1794222204,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Lumid0uce/dsh-acp-window-guard",
+              "commit": "57ed0ed8ad8c8d26fc6fd399e17e151916961e32"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Lumid0uce/dsh-acp-window-guard",
+    "commit": "57ed0ed8ad8c8d26fc6fd399e17e151916961e32",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-19T19:16:24.757Z"
+}

@@ -1,0 +1,50 @@
+{
+  "full_name": "Lindemellis/dsh-tavern-preset-roles",
+  "originalPosition": 70,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 70,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-19T19:16:07.259Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "dd1e65ac85e72331e1a20e8e5d92cd26042477b234b0e540ad6bb4229e483571",
+      "url": "https://github.com/Lindemellis/dsh-tavern-preset-roles/blob/9447c15d902d25a9bc945cae0f3fae8f5d045b6e/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-tavern-preset-roles",
+      "version": "0.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Lindemellis/dsh-tavern-preset-roles",
+        "commit": "9447c15d902d25a9bc945cae0f3fae8f5d045b6e"
+      },
+      "manifestSha256": "de95836625fddd2cb85aa3c5a016987293a5246c492430e8edc78fa02fd42f03",
+      "manifestUrl": "https://github.com/Lindemellis/dsh-tavern-preset-roles/blob/9447c15d902d25a9bc945cae0f3fae8f5d045b6e/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Lindemellis/dsh-tavern-preset-roles",
+    "commit": "9447c15d902d25a9bc945cae0f3fae8f5d045b6e",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-19T19:16:08.526Z"
+}

@@ -1,0 +1,66 @@
+{
+  "full_name": "Lawrencezeng818/dsh-plugin-bwm-friend",
+  "originalPosition": 21,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 21,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-19T19:15:52.835Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "d54fa43407f820483cc83d36aa6bc1e518b824e3b89ee4dacdf3fc3623eedd89",
+      "url": "https://github.com/Lawrencezeng818/dsh-plugin-bwm-friend/blob/87afc1a087a6f4e1eb85ee176359d4e06adbd730/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-plugin-bwm-friend",
+      "version": "0.8.51",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Lawrencezeng818/dsh-plugin-bwm-friend",
+        "commit": "87afc1a087a6f4e1eb85ee176359d4e06adbd730"
+      },
+      "manifestSha256": "7f2ca3d4580198ad23e62e08f50311fefcd53b8960207e0e03f69743cdc69e1c",
+      "manifestUrl": "https://github.com/Lawrencezeng818/dsh-plugin-bwm-friend/blob/87afc1a087a6f4e1eb85ee176359d4e06adbd730/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-plugin-bwm-friend",
+        "versions": [
+          {
+            "version": "0.8.51",
+            "publishTimestamp": 1795686469,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Lawrencezeng818/dsh-plugin-bwm-friend",
+              "commit": "87afc1a087a6f4e1eb85ee176359d4e06adbd730"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Lawrencezeng818/dsh-plugin-bwm-friend",
+    "commit": "87afc1a087a6f4e1eb85ee176359d4e06adbd730",
+    "releaseTags": 15,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-19T19:15:54.165Z"
+}

@@ -1,0 +1,259 @@
+{
+  "full_name": "Lieakks/dsh-plugins",
+  "originalPosition": 58,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 58,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-19T19:16:03.476Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "c13ed99cd6f5cf5c60d0b9c4af75b44da0dc8f732f753af6ab3368d729ed2ad0",
+      "url": "https://github.com/Lieakks/dsh-plugins/blob/189549133daeae0dfe7cc827c6cd4ca45a1ceef6/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "dsh-project-workbench/README.md",
+      "sha256": "c76455a1ae16de84b4d5c82cbe90cc7b6a20862e8de5480b1ae77f71ec68ff30",
+      "url": "https://github.com/Lieakks/dsh-plugins/blob/189549133daeae0dfe7cc827c6cd4ca45a1ceef6/dsh-project-workbench/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@lieakks/dsh-account-balance",
+      "version": "1.0.3",
+      "path": "dsh-account-balance",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Lieakks/dsh-plugins",
+        "commit": "189549133daeae0dfe7cc827c6cd4ca45a1ceef6",
+        "path": "dsh-account-balance"
+      },
+      "manifestSha256": "5b60e8b060c8392caa3541950fa4bfb1f6d306a93404827088d1ccdc92f3225a",
+      "manifestUrl": "https://github.com/Lieakks/dsh-plugins/blob/189549133daeae0dfe7cc827c6cd4ca45a1ceef6/dsh-account-balance/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.2-rc.5 <0.3.1-0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "@lieakks/dsh-account-balance",
+        "versions": [
+          {
+            "version": "1.0.3",
+            "publishTimestamp": 1797523715,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Lieakks/dsh-plugins",
+              "commit": "189549133daeae0dfe7cc827c6cd4ca45a1ceef6",
+              "path": "dsh-account-balance"
+            },
+            "engines": {
+              "dsh": ">=0.2.2-rc.5 <0.3.1-0"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "@lieakks/dsh-markdown-editor",
+      "version": "1.1.4",
+      "path": "dsh-markdown-editor",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Lieakks/dsh-plugins",
+        "commit": "189549133daeae0dfe7cc827c6cd4ca45a1ceef6",
+        "path": "dsh-markdown-editor"
+      },
+      "manifestSha256": "51b9316d1918ca9aeedf4927a3d2e4f39327d2ede06818cc2a283bad67e6ca33",
+      "manifestUrl": "https://github.com/Lieakks/dsh-plugins/blob/189549133daeae0dfe7cc827c6cd4ca45a1ceef6/dsh-markdown-editor/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.2-rc.5 <0.3.1-0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "@lieakks/dsh-markdown-editor",
+        "versions": [
+          {
+            "version": "1.1.4",
+            "publishTimestamp": 1797523715,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Lieakks/dsh-plugins",
+              "commit": "189549133daeae0dfe7cc827c6cd4ca45a1ceef6",
+              "path": "dsh-markdown-editor"
+            },
+            "engines": {
+              "dsh": ">=0.2.2-rc.5 <0.3.1-0"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "@lieakks/dsh-plugin-input-polish",
+      "version": "1.0.2",
+      "path": "dsh-plugin-input-polish",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Lieakks/dsh-plugins",
+        "commit": "189549133daeae0dfe7cc827c6cd4ca45a1ceef6",
+        "path": "dsh-plugin-input-polish"
+      },
+      "manifestSha256": "919f9cfe5428d26eaa842bfcc29ab4ec45cd4860e0d38ca6ace2f17b0f274535",
+      "manifestUrl": "https://github.com/Lieakks/dsh-plugins/blob/189549133daeae0dfe7cc827c6cd4ca45a1ceef6/dsh-plugin-input-polish/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.2-rc.5 <0.3.1-0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "@lieakks/dsh-plugin-input-polish",
+        "versions": [
+          {
+            "version": "1.0.2",
+            "publishTimestamp": 1797523715,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Lieakks/dsh-plugins",
+              "commit": "189549133daeae0dfe7cc827c6cd4ca45a1ceef6",
+              "path": "dsh-plugin-input-polish"
+            },
+            "engines": {
+              "dsh": ">=0.2.2-rc.5 <0.3.1-0"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "@lieakks/dsh-project-workbench",
+      "version": "1.2.0",
+      "path": "dsh-project-workbench",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Lieakks/dsh-plugins",
+        "commit": "189549133daeae0dfe7cc827c6cd4ca45a1ceef6",
+        "path": "dsh-project-workbench"
+      },
+      "manifestSha256": "0b4c6a0f03a62e972bf7ad4028d8b680ee21212e322675135f07d8954365e8a0",
+      "manifestUrl": "https://github.com/Lieakks/dsh-plugins/blob/189549133daeae0dfe7cc827c6cd4ca45a1ceef6/dsh-project-workbench/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.3.0-rc.2 <0.3.1-0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": false,
+      "plugin": {
+        "name": "@lieakks/dsh-project-workbench",
+        "versions": [
+          {
+            "version": "1.2.0",
+            "publishTimestamp": 1797523715,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Lieakks/dsh-plugins",
+              "commit": "189549133daeae0dfe7cc827c6cd4ca45a1ceef6",
+              "path": "dsh-project-workbench"
+            },
+            "engines": {
+              "dsh": ">=0.3.0-rc.2 <0.3.1-0"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "@lieakks/dsh-quota-meter",
+      "version": "1.1.0",
+      "path": "dsh-quota-meter",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Lieakks/dsh-plugins",
+        "commit": "189549133daeae0dfe7cc827c6cd4ca45a1ceef6",
+        "path": "dsh-quota-meter"
+      },
+      "manifestSha256": "674acfebfcc9c1ad5cebbdd1eb87b8318fb89a39162052edc6e8fee61724941b",
+      "manifestUrl": "https://github.com/Lieakks/dsh-plugins/blob/189549133daeae0dfe7cc827c6cd4ca45a1ceef6/dsh-quota-meter/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.3.0-rc.2 <0.3.1-0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": false,
+      "plugin": {
+        "name": "@lieakks/dsh-quota-meter",
+        "versions": [
+          {
+            "version": "1.1.0",
+            "publishTimestamp": 1797523715,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Lieakks/dsh-plugins",
+              "commit": "189549133daeae0dfe7cc827c6cd4ca45a1ceef6",
+              "path": "dsh-quota-meter"
+            },
+            "engines": {
+              "dsh": ">=0.3.0-rc.2 <0.3.1-0"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "@lieakks/dsh-skins",
+      "version": "1.0.4",
+      "path": "dsh-skins",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Lieakks/dsh-plugins",
+        "commit": "189549133daeae0dfe7cc827c6cd4ca45a1ceef6",
+        "path": "dsh-skins"
+      },
+      "manifestSha256": "a0f81b29bd0acfc3fbfcb1aa878259ce9ea3d172c70b51f174eafe02c6bc8da0",
+      "manifestUrl": "https://github.com/Lieakks/dsh-plugins/blob/189549133daeae0dfe7cc827c6cd4ca45a1ceef6/dsh-skins/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.2-rc.5 <0.3.1-0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "@lieakks/dsh-skins",
+        "versions": [
+          {
+            "version": "1.0.4",
+            "publishTimestamp": 1797523715,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Lieakks/dsh-plugins",
+              "commit": "189549133daeae0dfe7cc827c6cd4ca45a1ceef6",
+              "path": "dsh-skins"
+            },
+            "engines": {
+              "dsh": ">=0.2.2-rc.5 <0.3.1-0"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Lieakks/dsh-plugins",
+    "commit": "189549133daeae0dfe7cc827c6cd4ca45a1ceef6",
+    "releaseTags": 30,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-19T19:16:06.384Z"
+}

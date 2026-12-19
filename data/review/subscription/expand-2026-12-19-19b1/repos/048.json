@@ -1,0 +1,50 @@
+{
+  "full_name": "Lexllo312/dsh-just-relax",
+  "originalPosition": 48,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 48,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-19T19:16:00.995Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "0ed5a92e686508ce2d4b0d5af7801d2a7124c062964a344e45760fe9491a73f2",
+      "url": "https://github.com/Lexllo312/dsh-just-relax/blob/de0f09f7db9747da97b977f669c8c33213e2fa47/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-just-relax",
+      "version": "1.0.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Lexllo312/dsh-just-relax",
+        "commit": "de0f09f7db9747da97b977f669c8c33213e2fa47"
+      },
+      "manifestSha256": "774688dad966a0b6b52c79fd1270d5b222c1cbba237af13f9546d915c43d46bf",
+      "manifestUrl": "https://github.com/Lexllo312/dsh-just-relax/blob/de0f09f7db9747da97b977f669c8c33213e2fa47/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Lexllo312/dsh-just-relax",
+    "commit": "de0f09f7db9747da97b977f669c8c33213e2fa47",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-19T19:16:02.278Z"
+}

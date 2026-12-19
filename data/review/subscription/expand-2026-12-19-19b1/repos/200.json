@@ -1,0 +1,69 @@
+{
+  "full_name": "MT3166/dsh-workspace-only",
+  "originalPosition": 200,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 200,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-19T19:16:40.311Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "88c4a26091779d98fd56793eff242f35cf488c06bfde6b51432320fe7c06c038",
+      "url": "https://github.com/MT3166/dsh-workspace-only/blob/f00310c4c239f6ff9f650ac463453695980fb00d/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-workspace-only",
+      "version": "0.2.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/MT3166/dsh-workspace-only",
+        "commit": "f00310c4c239f6ff9f650ac463453695980fb00d"
+      },
+      "manifestSha256": "12c50b203496bd55e81727903ea54c103853cc88b6cf9b2506e5d2f39de535fc",
+      "manifestUrl": "https://github.com/MT3166/dsh-workspace-only/blob/f00310c4c239f6ff9f650ac463453695980fb00d/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.1-rc.5",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-workspace-only",
+        "versions": [
+          {
+            "version": "0.2.0",
+            "publishTimestamp": 1797170166,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/MT3166/dsh-workspace-only",
+              "commit": "f00310c4c239f6ff9f650ac463453695980fb00d"
+            },
+            "engines": {
+              "dsh": ">=0.2.1-rc.5"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/MT3166/dsh-workspace-only",
+    "commit": "f00310c4c239f6ff9f650ac463453695980fb00d",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-19T19:16:41.526Z"
+}

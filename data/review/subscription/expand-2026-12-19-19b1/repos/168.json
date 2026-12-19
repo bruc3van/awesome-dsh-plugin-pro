@@ -1,0 +1,66 @@
+{
+  "full_name": "M-eang/dsh-lab",
+  "originalPosition": 168,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 168,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-19T19:16:32.730Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "ce9c250e551f5b7c32778a7b54d2d6cc5c866a440f544d19c755f07c6abc67d0",
+      "url": "https://github.com/M-eang/dsh-lab/blob/7dada28b005f592017e1a998a551f68aceaf7071/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-lab",
+      "version": "1.0.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/M-eang/dsh-lab",
+        "commit": "7dada28b005f592017e1a998a551f68aceaf7071"
+      },
+      "manifestSha256": "14107cf3c1df45cda8e88431cd9d83a1676bc02edfcf4a4806c5d1467b1a306d",
+      "manifestUrl": "https://github.com/M-eang/dsh-lab/blob/7dada28b005f592017e1a998a551f68aceaf7071/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-lab",
+        "versions": [
+          {
+            "version": "1.0.0",
+            "publishTimestamp": 1794657402,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/M-eang/dsh-lab",
+              "commit": "7dada28b005f592017e1a998a551f68aceaf7071"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/M-eang/dsh-lab",
+    "commit": "7dada28b005f592017e1a998a551f68aceaf7071",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-19T19:16:33.947Z"
+}

@@ -1,0 +1,95 @@
+{
+  "full_name": "Lee2277-t/dsh-zip-verify",
+  "originalPosition": 27,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 27,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-19T19:15:54.528Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "05ca387922e11f5037f6176403878741d6f72f723582ccfa80294eb8255b14f3",
+      "url": "https://github.com/Lee2277-t/dsh-zip-verify/blob/4eeb9082d4bd68e2a398e6937583a1c876f14f2f/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "https://github.com/Lee2277-t/dsh-zip-verify",
+          "command": "dsh plugin add github:Lee2277-t/dsh-zip-verify",
+          "profile": "default"
+        }
+      ]
+    },
+    {
+      "path": "README.en.md",
+      "sha256": "5c285b1cf978918d3c6a12356c673af8bc442e15206bd5147888beb326b45249",
+      "url": "https://github.com/Lee2277-t/dsh-zip-verify/blob/4eeb9082d4bd68e2a398e6937583a1c876f14f2f/README.en.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "https://github.com/Lee2277-t/dsh-zip-verify",
+          "command": "dsh plugin add github:Lee2277-t/dsh-zip-verify",
+          "profile": "default"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-zip-verify",
+      "version": "1.0.1",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Lee2277-t/dsh-zip-verify",
+        "commit": "4eeb9082d4bd68e2a398e6937583a1c876f14f2f"
+      },
+      "manifestSha256": "a2373bef9361cb2ecaf044af3f5a7591bffffe0df115c75c9788c657845a15cc",
+      "manifestUrl": "https://github.com/Lee2277-t/dsh-zip-verify/blob/4eeb9082d4bd68e2a398e6937583a1c876f14f2f/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.1-0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-zip-verify",
+        "versions": [
+          {
+            "version": "1.0.1",
+            "publishTimestamp": 1797172658,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Lee2277-t/dsh-zip-verify",
+              "commit": "4eeb9082d4bd68e2a398e6937583a1c876f14f2f"
+            },
+            "engines": {
+              "dsh": ">=0.2.1-0"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "https://github.com/Lee2277-t/dsh-zip-verify",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Lee2277-t/dsh-zip-verify",
+    "commit": "4eeb9082d4bd68e2a398e6937583a1c876f14f2f",
+    "releaseTags": 2,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-19T19:15:56.264Z"
+}

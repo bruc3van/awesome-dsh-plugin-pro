@@ -1,0 +1,50 @@
+{
+  "full_name": "LoveRoujiamo/dsh-pdf-workbench",
+  "originalPosition": 120,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 120,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-19T19:16:20.624Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "7cc2ae9a3a0688a5f28fa20befad273f249613d6bea40bb237df3a6a8a53910c",
+      "url": "https://github.com/LoveRoujiamo/dsh-pdf-workbench/blob/4a40676ec6af472454889aa395b90cb4e72b3492/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@local/pdf-workbench",
+      "version": "1.3.2",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/LoveRoujiamo/dsh-pdf-workbench",
+        "commit": "4a40676ec6af472454889aa395b90cb4e72b3492"
+      },
+      "manifestSha256": "5b6e2d0984f97489cf13b64dec142ca86a1f6d04e228c924df71e78c8e430a4f",
+      "manifestUrl": "https://github.com/LoveRoujiamo/dsh-pdf-workbench/blob/4a40676ec6af472454889aa395b90cb4e72b3492/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/LoveRoujiamo/dsh-pdf-workbench",
+    "commit": "4a40676ec6af472454889aa395b90cb4e72b3492",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-19T19:16:21.852Z"
+}

@@ -1,0 +1,66 @@
+{
+  "full_name": "M-eang/dsh-stt-qwen",
+  "originalPosition": 170,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 170,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-19T19:16:33.215Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "a072f5c9c3c30ed2ffbcdd73082a44b9951181de3587ed0d0ccb249a4f16f4c0",
+      "url": "https://github.com/M-eang/dsh-stt-qwen/blob/346b5c53dc37d49277d0a589adaefcee7d57ebcc/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-stt-qwen",
+      "version": "1.0.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/M-eang/dsh-stt-qwen",
+        "commit": "346b5c53dc37d49277d0a589adaefcee7d57ebcc"
+      },
+      "manifestSha256": "7b60cea48b46955cb1d7a8a5848c9a9a3a28c9221e743293c4abe297c797678a",
+      "manifestUrl": "https://github.com/M-eang/dsh-stt-qwen/blob/346b5c53dc37d49277d0a589adaefcee7d57ebcc/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-stt-qwen",
+        "versions": [
+          {
+            "version": "1.0.0",
+            "publishTimestamp": 1794657417,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/M-eang/dsh-stt-qwen",
+              "commit": "346b5c53dc37d49277d0a589adaefcee7d57ebcc"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/M-eang/dsh-stt-qwen",
+    "commit": "346b5c53dc37d49277d0a589adaefcee7d57ebcc",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-19T19:16:34.514Z"
+}

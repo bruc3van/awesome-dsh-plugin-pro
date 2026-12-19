@@ -1,0 +1,69 @@
+{
+  "full_name": "Lumos-789/VoiceTranser",
+  "originalPosition": 139,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 139,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-19T19:16:24.831Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "f10b7aa614e52a15a01fa6e1816f9322c1cf7329b8dc2da15c27d29ee31cc4e3",
+      "url": "https://github.com/Lumos-789/VoiceTranser/blob/c017fe593c13b9ffef119ca36961fc0f2c1c2552/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "voicetranser",
+      "version": "1.0.4",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Lumos-789/VoiceTranser",
+        "commit": "c017fe593c13b9ffef119ca36961fc0f2c1c2552"
+      },
+      "manifestSha256": "1aef9295e26b57a96895ab57f17c81cd29ee25b5c31a5a831b6ebc0a3724795b",
+      "manifestUrl": "https://github.com/Lumos-789/VoiceTranser/blob/c017fe593c13b9ffef119ca36961fc0f2c1c2552/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.1-rc.2 <0.3.0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "voicetranser",
+        "versions": [
+          {
+            "version": "1.0.4",
+            "publishTimestamp": 1794456276,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Lumos-789/VoiceTranser",
+              "commit": "c017fe593c13b9ffef119ca36961fc0f2c1c2552"
+            },
+            "engines": {
+              "dsh": ">=0.2.1-rc.2 <0.3.0"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Lumos-789/VoiceTranser",
+    "commit": "c017fe593c13b9ffef119ca36961fc0f2c1c2552",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-19T19:16:26.063Z"
+}

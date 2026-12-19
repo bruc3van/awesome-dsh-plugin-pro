@@ -1,0 +1,58 @@
+{
+  "full_name": "Lopncod/dsh-cost-meter",
+  "originalPosition": 113,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 113,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-19T19:16:18.089Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "72d0bb871175676f72133238b90d5e633ed479df4094b13b8a40060f8c78f010",
+      "url": "https://github.com/Lopncod/dsh-cost-meter/blob/becee1546fc1da0a0c5eb1a06a9e71a19539a995/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.en.md",
+      "sha256": "6895f1c14c501d7a7609dd7c9c21ae7cf1db90467a3bf9fc216fd4bf7d4c3d1f",
+      "url": "https://github.com/Lopncod/dsh-cost-meter/blob/becee1546fc1da0a0c5eb1a06a9e71a19539a995/README.en.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@local/dsh-cost-meter",
+      "version": "1.0.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Lopncod/dsh-cost-meter",
+        "commit": "becee1546fc1da0a0c5eb1a06a9e71a19539a995"
+      },
+      "manifestSha256": "5661b1722f03dc835885ee9464f6b910df484dae95d22a2f5f122783568e503e",
+      "manifestUrl": "https://github.com/Lopncod/dsh-cost-meter/blob/becee1546fc1da0a0c5eb1a06a9e71a19539a995/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Lopncod/dsh-cost-meter",
+    "commit": "becee1546fc1da0a0c5eb1a06a9e71a19539a995",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-19T19:16:19.584Z"
+}

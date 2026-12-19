@@ -1,0 +1,66 @@
+{
+  "full_name": "Lzm1645/dsh-email",
+  "originalPosition": 164,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 164,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-19T19:16:31.545Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "15b0e22b02d68785d23d39b438a851c77409c77833272b27ed6d26488da7e18c",
+      "url": "https://github.com/Lzm1645/dsh-email/blob/3705b4f52d855c2fc9e132b45fc99c3a08739649/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-email",
+      "version": "0.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Lzm1645/dsh-email",
+        "commit": "3705b4f52d855c2fc9e132b45fc99c3a08739649"
+      },
+      "manifestSha256": "b0e4f64f9a51e7ffc89ba1c82a79d3fdc0b1c1a9aa31495876ffa4eed8fb1165",
+      "manifestUrl": "https://github.com/Lzm1645/dsh-email/blob/3705b4f52d855c2fc9e132b45fc99c3a08739649/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-email",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1795050962,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Lzm1645/dsh-email",
+              "commit": "3705b4f52d855c2fc9e132b45fc99c3a08739649"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Lzm1645/dsh-email",
+    "commit": "3705b4f52d855c2fc9e132b45fc99c3a08739649",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-19T19:16:32.730Z"
+}

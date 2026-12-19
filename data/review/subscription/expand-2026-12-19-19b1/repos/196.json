@@ -1,0 +1,67 @@
+{
+  "full_name": "MPFF0104/dsh-plugin-dev-mpff",
+  "originalPosition": 196,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 196,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-19T19:16:39.208Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "caea711d4fe781c92e1b7b13b7ef517c83453109170b62dad99aabfb4a4ffc9b",
+      "url": "https://github.com/MPFF0104/dsh-plugin-dev-mpff/blob/d9143c84923ceb9b698776926f84a85dd1e40cad/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@local/my-plugin",
+      "version": "1.0.0",
+      "path": "dsh-plugin-dev-mpff/templates/frontend",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/MPFF0104/dsh-plugin-dev-mpff",
+        "commit": "d9143c84923ceb9b698776926f84a85dd1e40cad",
+        "path": "dsh-plugin-dev-mpff/templates/frontend"
+      },
+      "manifestSha256": "950645c33fdf16a991f38fdd48854b16f60683360f7954f639cb8b68d7e945b9",
+      "manifestUrl": "https://github.com/MPFF0104/dsh-plugin-dev-mpff/blob/d9143c84923ceb9b698776926f84a85dd1e40cad/dsh-plugin-dev-mpff/templates/frontend/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "@local/my-plugin",
+      "version": "1.0.0",
+      "path": "dsh-plugin-dev-mpff/templates/host-only",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/MPFF0104/dsh-plugin-dev-mpff",
+        "commit": "d9143c84923ceb9b698776926f84a85dd1e40cad",
+        "path": "dsh-plugin-dev-mpff/templates/host-only"
+      },
+      "manifestSha256": "36698c207ee49e9e85cd58d618ca82faad4b9ec0aee650efacbe42c97426b51d",
+      "manifestUrl": "https://github.com/MPFF0104/dsh-plugin-dev-mpff/blob/d9143c84923ceb9b698776926f84a85dd1e40cad/dsh-plugin-dev-mpff/templates/host-only/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/MPFF0104/dsh-plugin-dev-mpff",
+    "commit": "d9143c84923ceb9b698776926f84a85dd1e40cad",
+    "releaseTags": 4,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-19T19:16:40.764Z"
+}

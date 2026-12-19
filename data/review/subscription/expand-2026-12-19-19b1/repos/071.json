@@ -1,0 +1,178 @@
+{
+  "full_name": "LingBrian/dsh-commandcode-subscription",
+  "originalPosition": 71,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 71,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-19T19:16:07.302Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "ae0388d163687e456187ee32645d7f120e1338a9203e254ce3b332409460075c",
+      "url": "https://github.com/LingBrian/dsh-commandcode-subscription/blob/6858fb3320a4a3148b9342530439ce7fd9ca65a9/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "https://github.com/LingBrian/dsh-commandcode-subscription",
+          "command": "dsh plugin --profile desktop add github:LingBrian/dsh-commandcode-subscription",
+          "profile": "desktop"
+        },
+        {
+          "install": "dsh-commandcode-subscription@0.1.14",
+          "command": "dsh plugin --profile desktop add dsh-commandcode-subscription@0.1.14",
+          "profile": "desktop"
+        },
+        {
+          "install": "dsh-commandcode-subscription@0.1.14",
+          "command": "dsh plugin --profile web add dsh-commandcode-subscription@0.1.14",
+          "profile": "web"
+        }
+      ]
+    },
+    {
+      "path": "README.en.md",
+      "sha256": "613607202b2144be7704af1b871d19c34a58aabf4a8faa1fc624a97996e2d134",
+      "url": "https://github.com/LingBrian/dsh-commandcode-subscription/blob/6858fb3320a4a3148b9342530439ce7fd9ca65a9/README.en.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "https://github.com/LingBrian/dsh-commandcode-subscription",
+          "command": "dsh plugin --profile desktop add github:LingBrian/dsh-commandcode-subscription",
+          "profile": "desktop"
+        },
+        {
+          "install": "dsh-commandcode-subscription@0.1.14",
+          "command": "dsh plugin --profile desktop add dsh-commandcode-subscription@0.1.14",
+          "profile": "desktop"
+        },
+        {
+          "install": "dsh-commandcode-subscription@0.1.14",
+          "command": "dsh plugin --profile web add dsh-commandcode-subscription@0.1.14",
+          "profile": "web"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-commandcode-subscription",
+      "version": "0.1.14",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/LingBrian/dsh-commandcode-subscription",
+        "commit": "6858fb3320a4a3148b9342530439ce7fd9ca65a9"
+      },
+      "manifestSha256": "18147754f813dd862e109b4d0335b7e720d78117473bb33a41157a3be6198e2e",
+      "manifestUrl": "https://github.com/LingBrian/dsh-commandcode-subscription/blob/6858fb3320a4a3148b9342530439ce7fd9ca65a9/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": "0.2.1-rc.5 || 0.2.2-rc.1",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-commandcode-subscription",
+        "versions": [
+          {
+            "version": "0.1.14",
+            "publishTimestamp": 1795608176,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/LingBrian/dsh-commandcode-subscription",
+              "commit": "6858fb3320a4a3148b9342530439ce7fd9ca65a9"
+            },
+            "engines": {
+              "dsh": "0.2.1-rc.5 || 0.2.2-rc.1"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "target": "dsh-commandcode-subscription@0.1.14",
+      "origin": "npm",
+      "name": "dsh-commandcode-subscription",
+      "status": "eligible_metadata",
+      "plugin": {
+        "name": "dsh-commandcode-subscription",
+        "title": {
+          "en": "Command Code Go",
+          "zh": "Command Code Go"
+        },
+        "description": {
+          "en": "Use Command Code Go models in DSH. Requires your own Command Code API key; experimental native NDJSON streaming.",
+          "zh": "在 DSH 中使用 Command Code Go 模型。需自行配置 Command Code API Key；原生 NDJSON 流式接入（实验性）。"
+        },
+        "homepage": "https://github.com/LingBrian/dsh-commandcode-subscription",
+        "repository": {
+          "url": "https://github.com/LingBrian/dsh-commandcode-subscription"
+        },
+        "metadata": {
+          "keywords": [
+            "deepseek-harness",
+            "dsh-plugin",
+            "commandcode",
+            "command-code",
+            "commandcode-go",
+            "llm",
+            "multi-account",
+            "usage-tracking",
+            "vision-models"
+          ]
+        },
+        "versions": [
+          {
+            "version": "0.1.14",
+            "publishTimestamp": 1795608251,
+            "source": {
+              "type": "npm"
+            },
+            "engines": {
+              "dsh": "0.2.1-rc.5 || 0.2.2-rc.1"
+            }
+          }
+        ]
+      },
+      "registrySha256": "ef8e40e5ff3119eef384814b3800b894946eca689decbbe73695480e165b39e9",
+      "evidence": [
+        {
+          "name": "dsh-commandcode-subscription",
+          "version": "0.1.14",
+          "tarball": "https://registry.npmjs.org/dsh-commandcode-subscription/-/dsh-commandcode-subscription-0.1.14.tgz",
+          "integrity": "sha512-LrjpjpJIKi6jXwM1LBOZEYP/T/0oLrgr2x+3z7R31zbGAMOpIdmk3PjHhS4jHXxM3K0DrJHTnTkfj+dRmQt+vw=="
+        }
+      ],
+      "diagnostics": [],
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "https://github.com/LingBrian/dsh-commandcode-subscription",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    },
+    {
+      "code": "documented_target_not_mapped",
+      "target": "dsh-commandcode-subscription@0.1.14",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/LingBrian/dsh-commandcode-subscription",
+    "commit": "6858fb3320a4a3148b9342530439ce7fd9ca65a9",
+    "releaseTags": 11,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-19T19:16:09.082Z"
+}

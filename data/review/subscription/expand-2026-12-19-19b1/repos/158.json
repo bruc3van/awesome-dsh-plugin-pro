@@ -1,0 +1,151 @@
+{
+  "full_name": "Lyrrrecoral/dsh-resource-platform",
+  "originalPosition": 158,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 158,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-19T19:16:29.649Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "c334b249bcecdec2bc26dcfaf7c6716e676bb02eaff1d740ba71e51269fb8f88",
+      "url": "https://github.com/Lyrrrecoral/dsh-resource-platform/blob/98acd9506524198b69e49660890a9e50423b0eb9/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    },
+    {
+      "path": "README.zh.md",
+      "sha256": "d077e425ee4561f1edca334d65024f7073af4f415c15ab7ae4340bb41b661a5e",
+      "url": "https://github.com/Lyrrrecoral/dsh-resource-platform/blob/98acd9506524198b69e49660890a9e50423b0eb9/README.zh.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "hardware-guard",
+      "version": "1.0.2",
+      "path": "packages/hardware-guard",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Lyrrrecoral/dsh-resource-platform",
+        "commit": "98acd9506524198b69e49660890a9e50423b0eb9",
+        "path": "packages/hardware-guard"
+      },
+      "manifestSha256": "3fd6f5e0b3410ff2e70bd7e4f8d6096771fe65d81c8a9e9930e7c8bd0af9c3da",
+      "manifestUrl": "https://github.com/Lyrrrecoral/dsh-resource-platform/blob/98acd9506524198b69e49660890a9e50423b0eb9/packages/hardware-guard/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.0-rc.2 <0.4.0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "hardware-guard",
+        "versions": [
+          {
+            "version": "1.0.2",
+            "publishTimestamp": 1797186214,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Lyrrrecoral/dsh-resource-platform",
+              "commit": "98acd9506524198b69e49660890a9e50423b0eb9",
+              "path": "packages/hardware-guard"
+            },
+            "engines": {
+              "dsh": ">=0.2.0-rc.2 <0.4.0"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "resource-allocation",
+      "version": "1.0.5",
+      "path": "packages/resource-allocation",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Lyrrrecoral/dsh-resource-platform",
+        "commit": "98acd9506524198b69e49660890a9e50423b0eb9",
+        "path": "packages/resource-allocation"
+      },
+      "manifestSha256": "80b9555ffb0ce6e156bcdef89e32eb813bcaf58d0dc668c3f762b9481b7ce535",
+      "manifestUrl": "https://github.com/Lyrrrecoral/dsh-resource-platform/blob/98acd9506524198b69e49660890a9e50423b0eb9/packages/resource-allocation/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.0-rc.2 <0.4.0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "resource-allocation",
+        "versions": [
+          {
+            "version": "1.0.5",
+            "publishTimestamp": 1797186214,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Lyrrrecoral/dsh-resource-platform",
+              "commit": "98acd9506524198b69e49660890a9e50423b0eb9",
+              "path": "packages/resource-allocation"
+            },
+            "engines": {
+              "dsh": ">=0.2.0-rc.2 <0.4.0"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "resource-allocation-ui",
+      "version": "1.0.6",
+      "path": "packages/resource-allocation-ui",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Lyrrrecoral/dsh-resource-platform",
+        "commit": "98acd9506524198b69e49660890a9e50423b0eb9",
+        "path": "packages/resource-allocation-ui"
+      },
+      "manifestSha256": "35ffe9e0c523c278ab922ba57c180a2e74c64222ef644e0c6d26393cb5f73a15",
+      "manifestUrl": "https://github.com/Lyrrrecoral/dsh-resource-platform/blob/98acd9506524198b69e49660890a9e50423b0eb9/packages/resource-allocation-ui/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.0-rc.2 <0.4.0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "resource-allocation-ui",
+        "versions": [
+          {
+            "version": "1.0.6",
+            "publishTimestamp": 1797186214,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Lyrrrecoral/dsh-resource-platform",
+              "commit": "98acd9506524198b69e49660890a9e50423b0eb9",
+              "path": "packages/resource-allocation-ui"
+            },
+            "engines": {
+              "dsh": ">=0.2.0-rc.2 <0.4.0"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Lyrrrecoral/dsh-resource-platform",
+    "commit": "98acd9506524198b69e49660890a9e50423b0eb9",
+    "releaseTags": 2,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-19T19:16:31.914Z"
+}

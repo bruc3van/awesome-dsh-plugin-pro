@@ -1,0 +1,58 @@
+{
+  "full_name": "Lingwuxin/dsh-audio-rail",
+  "originalPosition": 78,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 78,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-19T19:16:09.086Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "1e1b5b376a48c39b9c52f1e83a16c56ccb60eb12596af9eee5fda16dc87626a3",
+      "url": "https://github.com/Lingwuxin/dsh-audio-rail/blob/f9ee105ad6177cd78d02296593c9a256334cc785/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    },
+    {
+      "path": "README.en.md",
+      "sha256": "844cc461b9a7d8b19068774e70ea7ee21bfceaea66237f007d5319c792a36294",
+      "url": "https://github.com/Lingwuxin/dsh-audio-rail/blob/f9ee105ad6177cd78d02296593c9a256334cc785/README.en.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@local/dsh-audio-rail",
+      "version": "1.0.1",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Lingwuxin/dsh-audio-rail",
+        "commit": "f9ee105ad6177cd78d02296593c9a256334cc785"
+      },
+      "manifestSha256": "07a4760eef570ee14c2a536ccb8f33497c048ebdc87d75eea29213b4fc404243",
+      "manifestUrl": "https://github.com/Lingwuxin/dsh-audio-rail/blob/f9ee105ad6177cd78d02296593c9a256334cc785/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Lingwuxin/dsh-audio-rail",
+    "commit": "f9ee105ad6177cd78d02296593c9a256334cc785",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "manual_install_review",
+  "finishedAt": "2026-12-19T19:16:10.596Z"
+}

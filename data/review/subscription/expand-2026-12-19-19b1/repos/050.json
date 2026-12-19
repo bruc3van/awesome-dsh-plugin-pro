@@ -1,0 +1,77 @@
+{
+  "full_name": "LiFePO2/dsh-handoff-hub",
+  "originalPosition": 50,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 50,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-19T19:16:01.665Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "4f2cc7a52713237956351a244a97c61ba8b45e58555ec86aea25c5b21d80341e",
+      "url": "https://github.com/LiFePO2/dsh-handoff-hub/blob/c7fe22628934bc9f3f0d5ac9c423e0c25cafeb75/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.zh.md",
+      "sha256": "950c701147b1174af88ec30292a252b6abb065982821cacb1b2ff63c50785798",
+      "url": "https://github.com/LiFePO2/dsh-handoff-hub/blob/c7fe22628934bc9f3f0d5ac9c423e0c25cafeb75/README.zh.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-handoff-hub",
+      "version": "1.2.4",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/LiFePO2/dsh-handoff-hub",
+        "commit": "c7fe22628934bc9f3f0d5ac9c423e0c25cafeb75"
+      },
+      "manifestSha256": "03d724696a1354eccba57240e7ea0b8571ce33e4c67ba45ef5eff4013783bd3f",
+      "manifestUrl": "https://github.com/LiFePO2/dsh-handoff-hub/blob/c7fe22628934bc9f3f0d5ac9c423e0c25cafeb75/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.2-rc.1 <0.3.0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-handoff-hub",
+        "versions": [
+          {
+            "version": "1.2.4",
+            "publishTimestamp": 1795083255,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/LiFePO2/dsh-handoff-hub",
+              "commit": "c7fe22628934bc9f3f0d5ac9c423e0c25cafeb75"
+            },
+            "engines": {
+              "dsh": ">=0.2.2-rc.1 <0.3.0"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/LiFePO2/dsh-handoff-hub",
+    "commit": "c7fe22628934bc9f3f0d5ac9c423e0c25cafeb75",
+    "releaseTags": 3,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-19T19:16:03.271Z"
+}

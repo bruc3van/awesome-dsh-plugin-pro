@@ -1,0 +1,74 @@
+{
+  "full_name": "Lenovo-Filez-AI/filez-box-mcp",
+  "originalPosition": 41,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 41,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-19T19:15:58.879Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "f1640249d9a300f318dfcdfaba64cf06416b7563216bb0430028384aa95e0fa8",
+      "url": "https://github.com/Lenovo-Filez-AI/filez-box-mcp/blob/4bfcf03f5e3c108b5aa0034513a56a19f9c583e0/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README_EN.md",
+      "sha256": "4158a1fbd91960d6bff6a2752c99be9de63cad85df6a8d5fd955b03a59d512ef",
+      "url": "https://github.com/Lenovo-Filez-AI/filez-box-mcp/blob/4bfcf03f5e3c108b5aa0034513a56a19f9c583e0/README_EN.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@filez/filez-box-mcp-dsh",
+      "version": "1.0.6",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Lenovo-Filez-AI/filez-box-mcp",
+        "commit": "4bfcf03f5e3c108b5aa0034513a56a19f9c583e0"
+      },
+      "manifestSha256": "cfb839748bd1987f53fe8dda7841d89c9a1692cfcfc61765439a1f6173f2e474",
+      "manifestUrl": "https://github.com/Lenovo-Filez-AI/filez-box-mcp/blob/4bfcf03f5e3c108b5aa0034513a56a19f9c583e0/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "@filez/filez-box-mcp-dsh",
+        "versions": [
+          {
+            "version": "1.0.6",
+            "publishTimestamp": 1797573558,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Lenovo-Filez-AI/filez-box-mcp",
+              "commit": "4bfcf03f5e3c108b5aa0034513a56a19f9c583e0"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Lenovo-Filez-AI/filez-box-mcp",
+    "commit": "4bfcf03f5e3c108b5aa0034513a56a19f9c583e0",
+    "releaseTags": 3,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-19T19:16:00.410Z"
+}
