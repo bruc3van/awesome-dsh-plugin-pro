@@ -34901,20 +34901,6 @@
       "verified_via": "review",
       "verified_by": "review"
     },
-    "jingyu-er/dsh-stm32": {
-      "packages": [
-        {
-          "profile": "desktop",
-          "source": "npm:dsh-stm32",
-          "command": "dsh plugin --profile desktop add dsh-stm32",
-          "install": "dsh-stm32"
-        }
-      ],
-      "status": "readme-verified",
-      "verified_date": "2026-11-18",
-      "verified_via": "review",
-      "verified_by": "review"
-    },
     "jkrandom-sudo/dsh-plugin-audit": {
       "packages": [
         {
@@ -243110,20 +243096,6 @@
       "verified_via": "manifest@package.json (npm repository match) @main",
       "verified_by": "ci-auto"
     },
-    "perrylink/dsh-research-suite": {
-      "packages": [
-        {
-          "profile": "web",
-          "source": "npm:dsh-research-suite-plugin",
-          "command": "dsh plugin --profile web add dsh-research-suite-plugin",
-          "install": "dsh-research-suite-plugin"
-        }
-      ],
-      "status": "repo-fallback",
-      "verified_date": "2026-11-26",
-      "verified_via": "manifest@package.json (npm repository match) @main",
-      "verified_by": "ci-auto"
-    },
     "perrylink/dsh-rfq-compare": {
       "packages": [
         {
@@ -299825,20 +299797,6 @@
       "verified_via": "manifest@package.json#dsh @main",
       "verified_by": "ci-auto"
     },
-    "lime634/dsh-scribe": {
-      "packages": [
-        {
-          "profile": "web",
-          "source": "github:lime634/dsh-scribe",
-          "command": "dsh plugin --profile web add github:lime634/dsh-scribe",
-          "install": "https://github.com/lime634/dsh-scribe"
-        }
-      ],
-      "status": "repo-fallback",
-      "verified_date": "2026-12-11",
-      "verified_via": "manifest@package.json#dsh @main",
-      "verified_by": "ci-auto"
-    },
     "linyu19872008/rocky-mem-dsh": {
       "packages": [
         {
@@ -301957,19 +301915,6 @@
       "verified_date": "2026-12-11",
       "verified_via": "manifest@a7f9eafc671d",
       "note": "README 未提供可用的安装命令；按已核验来源写入跟踪式目标，每日重新核验并把线上输出固定到精确版本或 commit。"
-    },
-    "swrabbit/dsh-keeper": {
-      "packages": [
-        {
-          "profile": "web",
-          "source": "npm:dsh-keeper-plugin",
-          "install": "dsh-keeper-plugin",
-          "command": "dsh plugin --profile web add dsh-keeper-plugin"
-        }
-      ],
-      "status": "readme-verified",
-      "verified_date": "2026-12-11",
-      "verified_via": "README + npm registry"
     },
     "sysusicily/dsh-skill-mcp-hub": {
       "packages": [
@@ -332432,20 +332377,6 @@
       "verified_via": "manifest@package.json#dsh @main",
       "verified_by": "ci-auto"
     },
-    "ddt2501/dsh-doubao-memory": {
-      "packages": [
-        {
-          "profile": "web",
-          "source": "github:ddt2501/dsh-doubao-memory",
-          "command": "dsh plugin --profile web add github:ddt2501/dsh-doubao-memory",
-          "install": "https://github.com/ddt2501/dsh-doubao-memory"
-        }
-      ],
-      "status": "repo-fallback",
-      "verified_date": "2026-12-15",
-      "verified_via": "manifest@package.json#dsh @main",
-      "verified_by": "ci-auto"
-    },
     "ddtomtom/dsh-plugin-manager": {
       "packages": [
         {
@@ -337651,20 +337582,6 @@
           "source": "github:eternalfight/dsh-aux-judge",
           "command": "dsh plugin --profile web add github:eternalfight/dsh-aux-judge",
           "install": "https://github.com/eternalfight/dsh-aux-judge"
-        }
-      ],
-      "status": "repo-fallback",
-      "verified_date": "2026-12-16",
-      "verified_via": "manifest@package.json#dsh @main",
-      "verified_by": "ci-auto"
-    },
-    "feverzhong/dsh-persona-workbench": {
-      "packages": [
-        {
-          "profile": "web",
-          "source": "github:feverzhong/dsh-persona-workbench",
-          "command": "dsh plugin --profile web add github:feverzhong/dsh-persona-workbench",
-          "install": "https://github.com/feverzhong/dsh-persona-workbench"
         }
       ],
       "status": "repo-fallback",
@@ -353899,20 +353816,6 @@
       "verified_via": "README@main",
       "verified_by": "ci-auto"
     },
-    "liang040602/dsh-quota-pulse": {
-      "packages": [
-        {
-          "profile": "web",
-          "source": "github:liang040602/dsh-quota-pulse",
-          "command": "dsh plugin --profile web add github:liang040602/dsh-quota-pulse",
-          "install": "https://github.com/liang040602/dsh-quota-pulse"
-        }
-      ],
-      "status": "readme-verified",
-      "verified_date": "2026-12-17",
-      "verified_via": "README@main",
-      "verified_by": "ci-auto"
-    },
     "lingf/dsh-conversation-overview": {
       "packages": [
         {
@@ -361112,6 +361015,103 @@
       "verified_date": "2026-12-19",
       "verified_via": "review",
       "verified_by": "review"
+    },
+    "jingyu-er/dsh-firmware": {
+      "packages": [
+        {
+          "profile": "desktop",
+          "source": "npm:dsh-stm32",
+          "command": "dsh plugin --profile desktop add dsh-stm32",
+          "install": "dsh-stm32"
+        }
+      ],
+      "status": "readme-verified",
+      "verified_date": "2026-11-18",
+      "verified_via": "review",
+      "verified_by": "review"
+    },
+    "perrylink/dsh-research-pack": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "npm:dsh-research-suite-plugin",
+          "command": "dsh plugin --profile web add dsh-research-suite-plugin",
+          "install": "dsh-research-suite-plugin"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-11-26",
+      "verified_via": "manifest@package.json (npm repository match) @main",
+      "verified_by": "ci-auto"
+    },
+    "swrabbit/dsh-omni-keeper": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "npm:dsh-keeper-plugin",
+          "install": "dsh-keeper-plugin",
+          "command": "dsh plugin --profile web add dsh-keeper-plugin"
+        }
+      ],
+      "status": "readme-verified",
+      "verified_date": "2026-12-11",
+      "verified_via": "README + npm registry"
+    },
+    "ddt2501/dsh-arupa": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:ddt2501/dsh-arupa",
+          "command": "dsh plugin --profile web add github:ddt2501/dsh-arupa",
+          "install": "https://github.com/ddt2501/dsh-arupa"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-15",
+      "verified_via": "manifest@package.json#dsh @main",
+      "verified_by": "ci-auto"
+    },
+    "lime634/dsh-cobweb": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:Lime634/dsh-cobweb",
+          "command": "dsh plugin --profile web add github:Lime634/dsh-cobweb",
+          "install": "https://github.com/Lime634/dsh-cobweb"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-11",
+      "verified_via": "manifest@package.json#dsh @main",
+      "verified_by": "ci-auto"
+    },
+    "feverzhong/dsh-plugin-persona-workbench": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:feverZHONG/dsh-plugin-persona-workbench",
+          "command": "dsh plugin --profile web add github:feverZHONG/dsh-plugin-persona-workbench",
+          "install": "https://github.com/feverZHONG/dsh-plugin-persona-workbench"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-16",
+      "verified_via": "manifest@package.json#dsh @main",
+      "verified_by": "ci-auto"
+    },
+    "liang040602/dsh-usage-query": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:liang040602/dsh-usage-query",
+          "command": "dsh plugin --profile web add github:liang040602/dsh-usage-query",
+          "install": "https://github.com/liang040602/dsh-usage-query"
+        }
+      ],
+      "status": "readme-verified",
+      "verified_date": "2026-12-17",
+      "verified_via": "README@main",
+      "verified_by": "ci-auto"
     }
   }
 }

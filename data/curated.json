@@ -2229,7 +2229,6 @@
     "JingHao-Leon/dsh-daily-digest": "web-browser",
     "jingmei2/dsh-session-bin": "agents-workflows",
     "jingyi0605/Codingns4DSH": "developer-tools",
-    "JingYu-er/dsh-stm32": "developer-tools",
     "JingzeChen/dsh-beacon": "multi-agents",
     "JinPLu/dsh-plugin-discussion-intent": "agents-workflows",
     "Jinsong-Zhou/safe-find-dsh-plugins": "ecosystem-resources",
@@ -2998,8 +2997,6 @@
     "meme-dog/dsh-plugin-finder": "ecosystem-resources",
     "memorax-ai/dsh-render-engine": "ui-experience",
     "men-qingzheng/dsh-bili-creator": "integrations-sharing",
-    "menghuanshiguang/bilibili-downloader-dsh": "media-vision",
-    "menghuanshiguang/dsh-sunder": "agents-workflows",
     "Mengnan578/dsh-typora-links": "ui-experience",
     "Mengshang-spec/dsh-plugin-trustlens": "ecosystem-resources",
     "Mengshang-spec/dsh-third-party-api-balance-wallet": "developer-tools",
@@ -3447,7 +3444,6 @@
     "pbwheel/dsh-workbuddy-expert": "agents-workflows",
     "pcmxiao/dsh-douyin-bridge": "integrations-sharing",
     "pcysanji/dsh-context-ruler": "ui-experience",
-    "peach0x33a/dsh-autofill-model-metadata": "developer-tools",
     "pearjelly/dsh-heros": "agents-workflows",
     "Pegasus02/dsh-siri": "integrations-sharing",
     "pekeyTeam/dsh-AGE": "ui-experience",
@@ -3738,7 +3734,6 @@
     "ryanxie113/dsh-solpi": "agents-workflows",
     "ryanyujazz-dev/dsh-plugins": "ecosystem-resources",
     "Rycar1/dsh-for-wsl": "developer-tools",
-    "Rycbartbad/dsh-key-manager": "developer-tools",
     "RyensX/dsh-message-fold": "ui-experience",
     "RyensX/dsh-message-navigation": "ui-experience",
     "Ryuu-64/dsh-answered-questions": "ui-experience",
@@ -4131,7 +4126,6 @@
     "sweatybear12138/dsh-collection": "ui-experience",
     "sweven-tears/dsh-ghCLI-manager": "developer-tools",
     "swiftdo/dsh-hotspot": "web-browser",
-    "swrabbit/dsh-keeper": "agents-workflows",
     "Sxuan-Coder/dsh-user-prompt": "agents-workflows",
     "sxwer001/dsh-context-control": "agents-workflows",
     "sybolization/agent-jit": "agents-workflows",
@@ -5876,7 +5870,6 @@
     "fatatalia/dsh-dreaming": "knowledge-research",
     "Junkrat9527/dsh-autovision": "media-vision",
     "Renji004/dsh-omni-vision": "media-vision",
-    "xing666173/dsh-bridge-preview": "ui-experience",
     "rain02333z-spec/dsh-plugin-sidebar-manager": "ecosystem-resources",
     "geguanming/dsh-office-plugin": "ui-experience",
     "wanghj040530/dsh-swarm": "multi-agents",
@@ -9125,7 +9118,6 @@
     "ltfysl/dsh-plugin-sync": "ecosystem-resources",
     "Burns1028/moa-plus": "multi-agents",
     "easyzoom/dsh-aixterm": "developer-tools",
-    "zhirai-tech/dsh-token-manager": "agents-workflows",
     "FORGE-131/dsh-lan-pair": "integrations-sharing",
     "anbulang/dsh-connect-teleagent": "developer-tools",
     "vaniawang/dsh-trigger-hub": "agents-workflows",
@@ -9139,7 +9131,6 @@
     "says693/dsh-artplayer": "media-vision",
     "PerryLink/dsh-github-bot": "agents-workflows",
     "LUOZIR/dsh-git-graph-view": "developer-tools",
-    "corvus-dsh/dsh-graft-slice": "agents-workflows",
     "zz0-0/dsh-tab-indicator": "ui-experience",
     "Sad-Jack/dsh-resource-monitor": "utilities",
     "light-cheng/DSH-Mem0": "knowledge-research",
@@ -10660,7 +10651,6 @@
     "Eternalloveone/dsh-palm": "integrations-sharing",
     "ethanrise/dsh-cua-linux": "agents-workflows",
     "ethanweave/dsh-connect-workbuddy": "developer-tools",
-    "EthanYoQ/Invoice-Downloader": "utilities",
     "EthanZhu-07/capability-value-test": "developer-tools",
     "Ethereal-ljq/dsh-prompt-toolkit": "agents-workflows",
     "Ethereal-ljq/dsh-qqbot-buddy": "integrations-sharing",
@@ -11437,7 +11427,6 @@
     "jihaoran222/dsh-violet-heart": "agents-workflows",
     "JimChen-g/dsh-action-outbox": "agents-workflows",
     "jinchenwu1220/dsh-edit-rerun": "agents-workflows",
-    "jing-hy/dsh-unified-market": "ecosystem-resources",
     "jing-qifeng/dsh-quit-delete": "agents-workflows",
     "Jing494/agentic-env-presets": "agents-workflows",
     "jingyingruodi/dsh-headless-display": "agents-workflows",
@@ -14896,7 +14885,6 @@
     "llyy-t/multisim-toolkit": "agents-workflows",
     "localSummer/dsh-group-chat": "multi-agents",
     "lu123bing/dsh-wordcraft": "utilities",
-    "lw24-1936/dsh-memweave": "knowledge-research",
     "lysforge/dsh-lamplit": "knowledge-research",
     "maimaiqwe/prompt-enhancer": "agents-workflows",
     "mkoalade/dsh-icloud-sync": "integrations-sharing",
@@ -15299,7 +15287,6 @@
     "Justin-Mai/dsh-stock-view": "utilities",
     "jiangshirong/dsh-plugin-ui-zoom": "ui-experience",
     "AzusaKe/dsh-bafx": "ui-experience",
-    "Mgeeeeee/dsh-ui-personalization": "ui-experience",
     "lzpway-jpg/dsh-plugin-brand-custom": "ui-experience",
     "nydsg/dsh-mindmap": "ui-experience",
     "D-Robotics/dsh-plugin-rdk": "developer-tools",
@@ -16752,7 +16739,6 @@
     "sharewiner/dsh-model-management": "developer-tools",
     "x102201/dsh-helper": "ecosystem-resources",
     "qinshige/dsh-performance-guard": "developer-tools",
-    "huanxingyunmo/dsh-inform": "ui-experience",
     "DobyChao/dsh-workspace-enhancement": "developer-tools",
     "entireyu/dsh-webui-plus": "ui-experience",
     "oksure/dsh-mobile-comfort": "ui-experience",
@@ -17281,7 +17267,6 @@
     "LiHuan02/dsh-access": "developer-tools",
     "Ln1m/dsh-side-tasks": "agents-workflows",
     "MARUIZEWUDI/dsh-chatbox-compat": "agents-workflows",
-    "MuChen969/dsh-magpie": "developer-tools",
     "NoNshiranai/dshX": "ui-experience",
     "Nowyousee1/agentloom": "ecosystem-resources",
     "Player-MINEPIG/dsh-message-console": "integrations-sharing",
@@ -17378,7 +17363,6 @@
     "SolidiFact/dsh-session-list-cache": "developer-tools",
     "TYWIM/dsh-plugin-moyu": "utilities",
     "W-aPoint/dsh-plugin-permission-notify": "agents-workflows",
-    "Xuduxiu/DSH": "ecosystem-resources",
     "XuezuoYS/dsh-IamDeepSeekV4ga": "agents-workflows",
     "ZCasual/dsh-context-diet": "agents-workflows",
     "aa2246740/dsh-creator-mode-plus": "agents-workflows",
@@ -20497,7 +20481,6 @@
     "Skylloolo/dsh-openkodo-provider": "developer-tools",
     "somebody-else-again/multicrawl-plugin": "web-browser",
     "Squid-2000/dsh-session-workspace-cleanup": "utilities",
-    "StarKnight1994/dsh-session-groups": "ui-experience",
     "starpickerr/dsh-alcor-secretary": "utilities",
     "starpickerr/dsh-fudan-elearning": "utilities",
     "successfu1/dsh-tool-ocr": "media-vision",
@@ -21750,7 +21733,6 @@
     "OriginInsturment/dsh-mod-studio": "utilities",
     "0-OsealO-0/dsh-deck-studio": "media-vision",
     "3n-after/dsh-plugin-option-wheel-sidebar": "ui-experience",
-    "Ainxin-1/dsh-local-models": "developer-tools",
     "AronRolstonAlex/dsh-iamtheboss": "multi-agents",
     "cell-xy/dsh-milvus-cn-improve": "knowledge-research",
     "DDNdles/dsh-usage": "ui-experience",
@@ -21824,7 +21806,6 @@
     "laraveladmin-cn/dsh-files-workbench": "ui-experience",
     "lastkimi/dsh-janus": "agents-workflows",
     "Leviathan916/dah-Go-go-Soul": "utilities",
-    "Lime634/dsh-scribe": "knowledge-research",
     "lingda-ai/dsh-desktop": "ecosystem-resources",
     "linkalkallin2003/dsh-pet-look": "ui-experience",
     "liudawei889977-lang/dsh-habit-memory": "knowledge-research",
@@ -21906,7 +21887,6 @@
     "sakurazaka/dsh-anima-fovenda": "knowledge-research",
     "shinji00222/collective-intelligence": "knowledge-research",
     "Elon241/dsh-team-default-on": "multi-agents",
-    "amazon-yu/dsh-skill-link-sentinel": "developer-tools",
     "czlovelyq/plugscan": "ecosystem-resources",
     "RadahnsHorse/dsh-p5-bots": "multi-agents",
     "RadahnsHorse/dsh-p5-theme": "ui-experience",
@@ -22756,7 +22736,6 @@
     "KO-Good-code/dot": "knowledge-research",
     "Kopchan/chadAI-plugins": "developer-tools",
     "Lee2277-t/dsh-project-tools": "developer-tools",
-    "Lewis973/dsh-self-quiz": "knowledge-research",
     "Lipeinh/dsh-auto-shutdown": "utilities",
     "LohriX/dsh-memo": "ui-experience",
     "MT3166/dsh-workspace-only": "agents-workflows",
@@ -23187,7 +23166,6 @@
     "erkanguven/dsh-session-wipe": "agents-workflows",
     "erkanguven/dsh-urnetwork-proxy": "integrations-sharing",
     "eternalfight/dsh-aux-judge": "agents-workflows",
-    "feverZHONG/dsh-persona-workbench": "ui-experience",
     "ff0724/dsh-hakimi-theme": "ui-experience",
     "flying-viber/dsh-fast-office": "utilities",
     "flywhale-666/dsh-pixelnova": "ui-experience",
@@ -23692,7 +23670,6 @@
     "eomecon/rhizome": "agents-workflows",
     "KillIsLeakedLove/smoother-dsh": "ui-experience",
     "nk6tnyvw2z-pixel/dsh-raccoon-connect": "developer-tools",
-    "SpeakingBottle/dsh-super-agent": "agents-workflows",
     "xiong356/dsh-glass": "ui-experience",
     "1207627875/dsh-deepseek-usage": "ui-experience",
     "74sharlock/dsh-soul-shaper": "agents-workflows",
@@ -23784,7 +23761,6 @@
     "kingcharleslzy-ai/deepfall": "agents-workflows",
     "kukafeiii/dsh-powerhub": "ui-experience",
     "lczment/dsh-theme-endfield": "ui-experience",
-    "liang040602/dsh-quota-pulse": "ui-experience",
     "LISHUANGXI1412/dsh-toolgate": "agents-workflows",
     "liuhange789/dsh-first-run": "ecosystem-resources",
     "liuhanyang0929-ui/dsh-remaining-balance": "ui-experience",
@@ -23922,7 +23898,6 @@
     "Lendo527/dsh-usage-radar": "utilities",
     "LinXueyuanStdio/dsh-invest": "utilities",
     "Lionad-Morotar/dsh-worktree-include": "developer-tools",
-    "Lixxcn/dsh-shared-memory-sync": "knowledge-research",
     "LukeYzb/dsh-search-switch-dyb": "ui-experience",
     "Luo16-MIKU/dsh-startup-screen-miku": "ui-experience",
     "MGHTprog/dsh-touchbar-companion": "ui-experience",
@@ -24041,7 +24016,6 @@
     "flyx1412/dsh-watermark-ai": "media-vision",
     "fyx123fyx/dsh-restart-button": "ui-experience",
     "geniusbabyboyrobot-lab/dsh-auto-proxy": "developer-tools",
-    "gifts1912/ArchLens": "developer-tools",
     "gifts1912/ClaimDiff": "developer-tools",
     "gifts1912/markdown-mindmap-inkmap": "knowledge-research",
     "gifts1912/PactPulse": "developer-tools",
@@ -24504,7 +24478,6 @@
     "ralphtchua/dsh-browser": "web-browser",
     "rewin123/dsh-memorix-pulse": "agents-workflows",
     "Smazinge/dsh-quark-backup": "integrations-sharing",
-    "st4awber/dsh-workspace-archive": "agents-workflows",
     "TokaiTeio150/dynamic-subagent-model-routing": "multi-agents",
     "wangxichengwei/dsh-execution-atlas": "agents-workflows",
     "wangxule/dsh-blender-anything": "media-vision",
@@ -24575,7 +24548,18 @@
     "Sara-Chen111/dsh-uiux-reference": "media-vision",
     "ShihaoYin-ui/dsh-welcome-antigravity": "ui-experience",
     "Molikailoveu/xianyu-im-assistant": "integrations-sharing",
-    "PerryLink/perrylink-dsh-suite": "developer-tools"
+    "PerryLink/perrylink-dsh-suite": "developer-tools",
+    "JingYu-er/dsh-firmware": "developer-tools",
+    "swrabbit/dsh-omni-keeper": "agents-workflows",
+    "Xuduxiu/G0NP-EVZP-29SF-QE3A_xLab-DSH": "ecosystem-resources",
+    "Lime634/dsh-cobweb": "knowledge-research",
+    "feverZHONG/dsh-plugin-persona-workbench": "ui-experience",
+    "liang040602/dsh-usage-query": "ui-experience",
+    "Lixxcn/dsh-memrepo": "knowledge-research",
+    "gifts1912/codebase-architecture-code-graph-dependency-impact-analysis-archlens": "developer-tools",
+    "st4awber/dsh-project-folders": "agents-workflows",
+    "0x33a/dsh-autofill-model-metadata": "developer-tools",
+    "ZHIRAI-Labs/dsh-token-manager": "agents-workflows"
   },
   "description_overrides": {
     "43456-awa/dsh-notepad": "钉在 DeepSeek Harness Web GUI 的常驻记事本插件，可拖动、可固定。",
@@ -60653,19 +60637,6 @@
         "死活训练"
       ]
     },
-    "lime634/dsh-scribe": {
-      "s": "把会话与文档蒸馏成带逐字引文的知识包，概念不可变、确定性落盘，右侧面板按段续跑，召回只注入极小库指针",
-      "k": [
-        "知识蒸馏",
-        "知识库",
-        "OKF",
-        "逐字引文",
-        "knowledge base",
-        "context engineering",
-        "笔记",
-        "文献"
-      ]
-    },
     "lll-lyh0/dsh-accelerator": {
       "s": "回环 MITM 代理加 hosts 引导加节点池优选治 SNI 阻断，按域名竞速选路，可指定进程接管或转发外部上游",
       "k": [
@@ -74511,19 +74482,6 @@
         "DeepSeek Harness"
       ]
     },
-    "feverzhong/dsh-persona-workbench": {
-      "s": "角色人设工作台：扁平化界面、分组编辑、AI 一键导入（多文件追加、过滤无关内容、字段不重复）、动态上下文与导入导出",
-      "k": [
-        "persona-workbench",
-        "persona",
-        "workbench",
-        "主题",
-        "上下文",
-        "文件",
-        "界面",
-        "插件"
-      ]
-    },
     "ff0724/dsh-hakimi-theme": {
       "s": "DSH的哈基米主题插件,非常可爱，提供对应功能并增强日常使用体验",
       "k": [
@@ -80532,15 +80490,6 @@
         "Endfield"
       ]
     },
-    "liang040602/dsh-quota-pulse": {
-      "s": "在输入框上方展示当前模型服务的账户余额或编程套餐额度，便于会话中查看用量。",
-      "k": [
-        "额度提示",
-        "账户余额",
-        "输入栏",
-        "coding quota"
-      ]
-    },
     "lishuangxi1412/dsh-toolgate": {
       "s": "针对单个会话选择要注入的外部插件工具，并展示这些工具描述占用的令牌数量。",
       "k": [
@@ -81800,17 +81749,6 @@
         "Git"
       ]
     },
-    "lixxcn/dsh-shared-memory-sync": {
-      "s": "用Git同步一份Markdown长期记忆仓库，注册技能供智能体读写，并提供只读记忆页。",
-      "k": [
-        "长期记忆",
-        "Git同步",
-        "shared-memory",
-        "Markdown",
-        "记忆",
-        "sync"
-      ]
-    },
     "lukeyzb/dsh-search-switch-dyb": {
       "s": "对话界面四项可关开关：当前会话查找、模糊@候选、拖拽输入框高度、决策按钮左对齐。",
       "k": [
@@ -83010,16 +82948,6 @@
         "Clash Verge",
         "auto-proxy",
         "直连"
-      ]
-    },
-    "gifts1912/archlens": {
-      "s": "在本地绘制多语言代码依赖图，分析重构影响范围、循环依赖与分层违规。",
-      "k": [
-        "依赖图",
-        "impact analysis",
-        "循环依赖",
-        "codebase graph",
-        "重构"
       ]
     },
     "gifts1912/claimdiff": {
@@ -87376,15 +87304,6 @@
         "backup"
       ]
     },
-    "st4awber/dsh-workspace-archive": {
-      "s": "提供工作区归档预设，按项目文件夹整理文档、代码和临时文件。",
-      "k": [
-        "工作区",
-        "归档",
-        "workspace",
-        "preset"
-      ]
-    },
     "tokaiteio150/dynamic-subagent-model-routing": {
       "s": "根据可用模型目录维护子代理模型选择和任务分发权限。",
       "k": [
@@ -88004,6 +87923,71 @@
         "developer tools",
         "软件清单",
         "egress"
+      ]
+    },
+    "lime634/dsh-cobweb": {
+      "s": "把会话与文档蒸馏成带逐字引文的知识包，概念不可变、确定性落盘，右侧面板按段续跑，召回只注入极小库指针",
+      "k": [
+        "知识蒸馏",
+        "知识库",
+        "OKF",
+        "逐字引文",
+        "knowledge base",
+        "context engineering",
+        "笔记",
+        "文献"
+      ]
+    },
+    "feverzhong/dsh-plugin-persona-workbench": {
+      "s": "角色人设工作台：扁平化界面、分组编辑、AI 一键导入（多文件追加、过滤无关内容、字段不重复）、动态上下文与导入导出",
+      "k": [
+        "persona-workbench",
+        "persona",
+        "workbench",
+        "主题",
+        "上下文",
+        "文件",
+        "界面",
+        "插件"
+      ]
+    },
+    "liang040602/dsh-usage-query": {
+      "s": "在输入框上方展示当前模型服务的账户余额或编程套餐额度，便于会话中查看用量。",
+      "k": [
+        "额度提示",
+        "账户余额",
+        "输入栏",
+        "coding quota"
+      ]
+    },
+    "lixxcn/dsh-memrepo": {
+      "s": "用Git同步一份Markdown长期记忆仓库，注册技能供智能体读写，并提供只读记忆页。",
+      "k": [
+        "长期记忆",
+        "Git同步",
+        "shared-memory",
+        "Markdown",
+        "记忆",
+        "sync"
+      ]
+    },
+    "gifts1912/codebase-architecture-code-graph-dependency-impact-analysis-archlens": {
+      "s": "在本地绘制多语言代码依赖图，分析重构影响范围、循环依赖与分层违规。",
+      "k": [
+        "依赖图",
+        "impact analysis",
+        "循环依赖",
+        "codebase graph",
+        "重构"
+      ]
+    },
+    "st4awber/dsh-project-folders": {
+      "s": "提供工作区归档预设，按项目文件夹整理文档、代码和临时文件。",
+      "k": [
+        "工作区",
+        "归档",
+        "workspace",
+        "preset"
       ]
     }
   }
