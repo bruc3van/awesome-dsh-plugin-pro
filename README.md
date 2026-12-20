@@ -46,48 +46,48 @@
 ## 🗺️ 生态全景
 
 <!-- dsh:panorama:start -->
-截至 2026-12-19 共收录 **36552** 个经核实的仓库。它们长这样：
+截至 2026-12-19 共收录 **36894** 个经核实的仓库。它们长这样：
 
 ```mermaid
 mindmap
-  root((DSH 插件生态 36552))
-    界面与体验 · 9090
+  root((DSH 插件生态 36894))
+    界面与体验 · 9183
       用量与计费面板
       侧边栏工作台
       皮肤与桌面宠物
       通知与输入增强
-    Agent 自动化与工作流 · 6075
+    Agent 自动化与工作流 · 6135
       会话与上下文管理
       定时循环与事件唤醒
       审批、预算与检查点
-    开发者工具 · 5773
+    开发者工具 · 5820
       Git 与 diff
       模型网关与密钥
       调试与诊断
-    实用工具与其他 · 4106
+    实用工具与其他 · 4137
       文件与编码
       格式转换
-    知识与研究 · 2506
+    知识与研究 · 2533
       知识库与跨会话记忆
       深度研究
       学术与数学
-    设计媒体与视觉 · 2502
+    设计媒体与视觉 · 2532
       图片理解与 OCR
       设计画布与 UI 还原
       语音合成与识别
-    集成与分享 · 2182
+    集成与分享 · 2194
       会话导入与分享
       远程访问
       IM 与外部集成
-    生态与资源 · 1941
+    生态与资源 · 1950
       插件市场与注册表
       技能库与插件管家
       开发模板与脚手架
-    网页与浏览器 · 1195
+    网页与浏览器 · 1213
       浏览器桥接与页面操作
       网页搜索与引用
       归档与网页取证
-    多 Agent 编排协作 · 1182
+    多 Agent 编排协作 · 1197
       子代理与编排看板
       舰队与团队协作
       角色分工与任务验收
@@ -356,14 +356,14 @@ mindmap
 
 | 项目 | 简介 | 创建日期 |
 | --- | --- | --- |
-| [1521036689/dsh-acp-outbound](https://github.com/1521036689/dsh-acp-outbound) | 通过 ACP 连接远端智能体，在主会话显示生成文本与工具进度并委派任务。 | 2026-12-18 |
-| [185183/dsh-chunk-downloader](https://github.com/185183/dsh-chunk-downloader) | 将下载文件拆分为多个 HTTP 分片并发传输，支持失败重试和续传。 | 2026-12-18 |
-| [alexqingfu/dsh-book-reader](https://github.com/alexqingfu/dsh-book-reader) | 导入本地图书并按章节阅读，支持选段提问、记录笔记和导出阅读记录。 | 2026-12-18 |
-| [PerryLink/dsh-forge-azure](https://github.com/PerryLink/dsh-forge-azure) | 接入 Azure DevOps Repos，为代码评审界面提供仓库和拉取请求操作。 | 2026-12-18 |
-| [TyroKeki/dsh-agent-radar](https://github.com/TyroKeki/dsh-agent-radar) | 在侧栏和全局面板实时查看主代理与子代理的任务树、运行状态和工具活动。 | 2026-12-18 |
-| [pengivy-yan/dsh-pdf-translate](https://github.com/pengivy-yan/dsh-pdf-translate) | 在 PDF 预览中选取文字并调用小牛翻译，支持侧栏阅读、译文编辑和复制。 | 2026-12-18 |
-| [wayblink/dsh-feishu-sync](https://github.com/wayblink/dsh-feishu-sync) | 同步飞书群消息到本地 SQLite，并在右侧栏浏览和搜索聊天记录。 | 2026-12-18 |
-| [Urbaniron618/dsh-inspiration-wall](https://github.com/Urbaniron618/dsh-inspiration-wall) | 通过便签墙收集和整理灵感，支持快捷速记、标签归档和提示词生成。 | 2026-12-18 |
+| [gtt116/enikk](https://github.com/gtt116/enikk) | 把 Windows 桌面操作接入 DSH：枚举窗口、截图观察并执行点击、键盘和滚轮等鼠标键盘自动化 | 2026-06-03 |
+| [yangxu52/dsh-niu-shell](https://github.com/yangxu52/dsh-niu-shell) | 为 DSH 提供 Windows 原生 niu Bash 工具，内置 Niubash 运行时，并沿用宿主的沙箱与审批。 | 2026-12-16 |
+| [JialeHao/dsh-built-in-browser](https://github.com/JialeHao/dsh-built-in-browser) | 让 DSH 的 Agent 操作桌面端右侧栏内置浏览器：打开网页、读取快照、点击输入、滚动与本地截图，可设逐次确认。 | 2026-12-16 |
+| [ldgopy/dsh-short-drama](https://github.com/ldgopy/dsh-short-drama) | 在对话里规划分镜并用 MiniMax H3 生成连续短剧，跨镜复用角色与音色，本地加字幕剪辑成片。 | 2026-12-18 |
+| [ldgopy/dsh-takecheck](https://github.com/ldgopy/dsh-takecheck) | 在 DSH 里对照原稿审片，识别口播错读、字幕、黑屏定格与画面异常并按时间码定位复听。 | 2026-12-19 |
+| [nakinashi/dsh-mikan](https://github.com/nakinashi/dsh-mikan) | 追番与媒体库插件：浏览当季新番、按字幕组订阅、多源搜索资源、确认后下载，并整理媒体库、嵌入字幕封面。 | 2026-12-18 |
+| [hollow-flow/dsh-auto-thinking](https://github.com/hollow-flow/dsh-auto-thinking) | 按任务复杂度自动选择并锁定模型的推理强度，兼顾 KV cache，可在模型列表加入 Auto 档并附带可选多协议代理。 | 2026-12-18 |
+| [GreyRaphael/dsh-auth](https://github.com/GreyRaphael/dsh-auth) | 给 DSH Web 加单密码远程访问门：本机免密，可在设置页改密码与允许主机，登录 Cookie 跨重启并支持吊销。 | 2026-12-19 |
 
 
 ## 📣 作者自荐
@@ -395,7 +395,7 @@ mindmap
 - **市场数据（npm feed）：** [awesome-dsh-plugin-feed](https://www.npmjs.com/package/awesome-dsh-plugin-feed) 发布 `market-catalog-v4.json`（schema 4 紧凑目录：含安装状态与映射、官方订阅及编辑精选）和 `packages.json`（安装映射源）；由 `scripts/safe-market-catalog.mjs` 投影、`publish-npm-feed.mjs` 打包，国内经 npmmirror 镜像分发。schema 3 已下线。字段见下游的[消费协议](https://github.com/bruc3van/dsh-market-pro/blob/master/docs/market-json-spec.md)。
 - **中文默认，中英双语：** 普通用户可以直接理解，英文读者也有独立入口。
 
-截至 2026-12-19，全量目录收录 **36552** 个仓库、**46** 种主要语言；其中 **33679** 个声明了许可证，**36068** 个未归档且未禁用（目录随审核合并更新，最新统计以 [CATALOG.md](./CATALOG.md) 为准）。
+截至 2026-12-19，全量目录收录 **36894** 个仓库、**46** 种主要语言；其中 **33987** 个声明了许可证，**36410** 个未归档且未禁用（目录随审核合并更新，最新统计以 [CATALOG.md](./CATALOG.md) 为准）。
 
 ## ⚠️ 使用与安全
 

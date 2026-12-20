@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-17",
+  "updated_at": "2026-12-20",
   "entries": {
     "daha1216/dsh-adult-tension": {
       "reason": "Agent Skill（原生 SKILL）：`skill/adult-tension/` 含 SKILL.md + references + 运行时，安装方式是把该目录复制进 ~/.dsh/skills/，没有 cordis 插件或 dsh bundle 清单",
@@ -877,6 +877,14 @@
     "firehuzi/scalpel-downloadx": {
       "reason": "独立下载基础工具，README 提供 Python/应用安装，无可安装的 DSH 插件包。",
       "date": "2026-12-17"
+    },
+    "frankzhangironly/xsh-bridge-mcp": {
+      "reason": "Xshell MCP server + 可选 .zcode-plugin PreToolUse hook；没有 DSH bundle（无 package.json dsh 字段 / cordis.patch.yml），README 也未给出 dsh plugin add 的安装目标，只能按 MCP server 配置。",
+      "date": "2026-12-20"
+    },
+    "frederico-kluser/dsh-plugin-dev-agent-skill": {
+      "reason": "仅是一份 agent skill（SKILL.md + docs/examples），README 只说明 symlink 进 agent skills 目录；无 DSH 插件清单与 dsh plugin 安装路径。",
+      "date": "2026-12-20"
     }
   }
 }
