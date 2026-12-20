@@ -947,7 +947,6 @@
     "ChuanTianML/dsh-open-with": "developer-tools",
     "chuling-lingling/dsh-plugin-reasoning-efforts": "ui-experience",
     "chuling-lingling/dsh-plugin-session-delete": "agents-workflows",
-    "chunbo824-tech/dsh-rp-card": "agents-workflows",
     "chunfenxiazhi-collab/dsh-stability-audit": "ecosystem-resources",
     "Chungor/owlx-mcp": "utilities",
     "chunqing286/dsh-guard-degen": "agents-workflows",
@@ -3481,7 +3480,6 @@
     "pgnqukezrdxmhjso/dsh-prompt-file-injector": "agents-workflows",
     "ph4310822/dsh-x402-wallet": "developer-tools",
     "Phant0Meow/dsh-meow-cachebilling": "ui-experience",
-    "Phantomcyber-ai/dsh-skill-router": "agents-workflows",
     "philipho01/dsh-llm-fidelity": "developer-tools",
     "philo-max/dsh-local-llm": "developer-tools",
     "Phocinae/dsh-batch-triage": "agents-workflows",
@@ -4689,7 +4687,6 @@
     "whybebabo/dsh-recent-sessions": "ui-experience",
     "whyself/ttds": "media-vision",
     "wig123/dsh-thread-tools": "multi-agents",
-    "Wildchiken/dsh-doc-viewer": "utilities",
     "Wildmess/dsh-novel-buddy": "web-browser",
     "WildPickledPepper/dsh-quick-find": "ui-experience",
     "Wilfred-wei/dsh-fingerprint-relay": "developer-tools",
@@ -4757,7 +4754,6 @@
     "wsnxxxs/deepseek-harness-interactive-learning": "knowledge-research",
     "wss534857356/dsh-plugin-codex": "developer-tools",
     "wsy320/dsh-ssh-exec": "developer-tools",
-    "WSYXIUBA/dsh-plugin-starmap": "ecosystem-resources",
     "wszw142857-beep/dsh-command-btw": "agents-workflows",
     "wszw142857-beep/dsh-word-master": "utilities",
     "wt0812/dsh-vocab-study": "knowledge-research",
@@ -5456,7 +5452,6 @@
     "zmz123612/dsh-plugin-book-deconstruct": "knowledge-research",
     "zoeyzhang233666/dsh-weread-bilingual": "utilities",
     "zootguru/dsh-vpn-ops": "developer-tools",
-    "Zoramoris/Amoris-agent": "utilities",
     "zouxiaoyang/dsh-message-rewrite": "ui-experience",
     "zouyao-andy/dsh-openui-studio": "ui-experience",
     "zp-home/dsh-skill-adapter": "ecosystem-resources",
@@ -7075,7 +7070,6 @@
     "4133chen/dsh-task-progress": "ui-experience",
     "JaMoLpE88/dsh-stickynotes": "knowledge-research",
     "ckanner/dsh-subagent-claude-code-pro": "multi-agents",
-    "jiezhengj/DSH-Subagent-OAR-AGY": "multi-agents",
     "fuyu-technology/dsh-freereply-ui": "integrations-sharing",
     "BuyukBang/dsh-browser-bookmarks": "web-browser",
     "cyrus-xc/better-ego-browser": "web-browser",
@@ -7242,7 +7236,6 @@
     "sanmumu-325/dsh-doubao-client": "developer-tools",
     "blindcat-10835/dsh-session-studio": "agents-workflows",
     "wjj865-code/dsh-orchestrator": "multi-agents",
-    "TideDra/dsh-session-history-cache": "agents-workflows",
     "runfali/dsh-fact-memory": "knowledge-research",
     "tm5452/dsh-workspace-browser": "ui-experience",
     "juanweimao/dsh-long-session": "agents-workflows",
@@ -9746,7 +9739,6 @@
     "Aily-DSH/dsh-plugin-index": "ecosystem-resources",
     "AIMarshallLee/dsh-mcp-orchestrator": "developer-tools",
     "airainal/dsh-edge-companion": "web-browser",
-    "aiShuiJiaoDeXioShou/dsh-canvas": "media-vision",
     "aispin-dev/llm-as-a-Verifier-dsh": "agents-workflows",
     "aizzaua/dsh-mail-connector": "integrations-sharing",
     "akamuyyds/dsh-hindsight-panel": "knowledge-research",
@@ -12882,7 +12874,6 @@
     "Ri0n72Y/dsh-mindppt": "media-vision",
     "RicardoYan/dsh-fs-search-plus": "developer-tools",
     "Rice00/dsh-loupe": "ui-experience",
-    "richards878/dsh-mobUI": "ui-experience",
     "RichardYZLu/dsh-cad-preview": "media-vision",
     "RichDavidMu/create-dsh-plugin": "ecosystem-resources",
     "Richology/dsh-session-delete": "agents-workflows",
@@ -13017,7 +13008,6 @@
     "sevoniva-labs/dsh-cloudflare-access": "developer-tools",
     "sf326/dsh-deepseek-chatframe": "ui-experience",
     "SFlyee/dsh-computer-use-fixes": "agents-workflows",
-    "SFology/dsh-paper-reader": "knowledge-research",
     "sfy2022/dsh-plugins": "ecosystem-resources",
     "sg88/dsh-proxy-switch": "developer-tools",
     "sgxdvx123321-svg/dsh-clipshot-mac": "media-vision",
@@ -13730,7 +13720,6 @@
     "wawaTuna/dsh-free-pi": "developer-tools",
     "wawo77/dsh-opencode-go-usage": "ui-experience",
     "WayAero/dsh-esp-buddy": "integrations-sharing",
-    "wc772/dsh-minimal": "agents-workflows",
     "wdbaolongzs/dsh-my-funds": "utilities",
     "wdmb123/dsh-composer-screenshot": "media-vision",
     "wdx0614/dsh-restart-plugin": "ui-experience",
@@ -13787,7 +13776,6 @@
     "whybebabo/dsh-file-review-tab": "developer-tools",
     "Wickaninnish/dsh-skill-manager": "ecosystem-resources",
     "wilburli/onlyMemory-plugin": "knowledge-research",
-    "Wildchiken/dsh-result-budget": "agents-workflows",
     "willimqiao/dsh-plugin-pixel-fishing": "utilities",
     "Willmylife/dsh-event-gate": "agents-workflows",
     "Willmylife/dsh-model-connection-test": "developer-tools",
@@ -15277,7 +15265,6 @@
     "RockingSisyphus/dsh-focus-supervisor": "agents-workflows",
     "173787247/dsh-wsl-obsidian": "integrations-sharing",
     "Leawind/dsh-rice-on-a-stick": "integrations-sharing",
-    "JD579g/dsh-mcp-hub": "developer-tools",
     "SenmuuuuW/dsh-diagnostic-tutor": "knowledge-research",
     "BenHuHuan/dhs-tuicode": "developer-tools",
     "Sunshine-oneday/DSH-Desktop": "ui-experience",
@@ -17287,7 +17274,6 @@
     "TangRj-Git/trajectory-graph": "developer-tools",
     "TaoruiLiu19/DSHwork": "ecosystem-resources",
     "Thanksgiver233/deepseek-harness-win-desktop": "utilities",
-    "TideDra/dsh-codex-mode": "agents-workflows",
     "TwinsEarth/Ai-PRISON": "agents-workflows",
     "YaoGUanquan/ai-agent-engine-deepseek": "multi-agents",
     "YottaMeta/yotta-skills-plugin": "agents-workflows",
@@ -18088,7 +18074,6 @@
     "Zyl20030506/dsh-session-delete": "agents-workflows",
     "zhangyong0010/dsh-handshake": "multi-agents",
     "Domush/dsh-plugin-grill-me": "agents-workflows",
-    "aiShuiJiaoDeXioShou/dsh-chat-dock": "integrations-sharing",
     "lightporta/dsh-plugin-trust-broker": "ecosystem-resources",
     "NorthGateChat/dsh-think-game": "utilities",
     "panhaiyao1982-bit/dsh-session-tools": "agents-workflows",
@@ -21013,7 +20998,6 @@
     "ningqi24/dsh-free-buddy-fix": "developer-tools",
     "sysusicily/dsh-context-track": "developer-tools",
     "40n14/dsh-agent-handoff": "multi-agents",
-    "42ans/Ipsenav-browser": "web-browser",
     "42ans/frontend-skill-atlas": "knowledge-research",
     "4646343464646868/bedrock-bridge-plugin": "integrations-sharing",
     "499596849-jpg/dsh-arc-fishperson": "integrations-sharing",
@@ -21658,7 +21642,6 @@
     "mark-qtech/dsh-pixel-world": "ui-experience",
     "mentu420/dsh-run-scripts": "developer-tools",
     "mermergi/TTS-Server-for-DSH": "media-vision",
-    "mirere-ts/dsh-dom-optimizer": "ui-experience",
     "moving-hawk/dsh-annotate": "ui-experience",
     "nalou1/dsh-token-slimmer": "agents-workflows",
     "nickevin/dsh-recursive-skills": "developer-tools",
@@ -21676,7 +21659,6 @@
     "qianyu0620/Privacy-Policy-Checker": "utilities",
     "qingweimahuadong/dsh-conversation-snapshot-restore-delete": "agents-workflows",
     "qinvnb/dsh-cursor-integration": "developer-tools",
-    "raj601822-debug/dsh-consult-advisor": "multi-agents",
     "ruochen361/dsh-attention-hub": "ui-experience",
     "sakaki141/DeepSeek-Steam-Style-Splash": "ui-experience",
     "samsu305216/dsh-crosssession-memory": "knowledge-research",
@@ -21839,7 +21821,6 @@
     "natgurlain/dsh-health-check": "developer-tools",
     "natgurlain/dsh-prompt-improver": "ui-experience",
     "nocmk2/dsh-purifier": "ui-experience",
-    "NoTimur/dsh-storyreel": "media-vision",
     "nuke09040317-commits/math-research": "knowledge-research",
     "OldCat-CN/dsh-image-wheel-zoom": "ui-experience",
     "OldCat-CN/dsh-longshot": "utilities",
@@ -22047,7 +22028,6 @@
     "muou000/dsh-wsl": "developer-tools",
     "mutoharohfiqhiabcd-source/dsh-lead-panel": "ui-experience",
     "mutoharohfiqhiabcd-source/dsh-updater": "ecosystem-resources",
-    "mutucun/dsh-ComputerUse-ArchLinux": "agents-workflows",
     "natgurlain/dsh-approvals-relay": "ui-experience",
     "natgurlain/dsh-dev-ports": "developer-tools",
     "natgurlain/dsh-queue-keeper": "utilities",
@@ -22489,7 +22469,6 @@
     "ClassmateYue/dsh-connect-dbwork": "developer-tools",
     "CyclicRedundancyCHK/dsh-prune-counts": "agents-workflows",
     "CyclicRedundancyCHK/dsh-readable-fetch": "web-browser",
-    "Cyrene-xl/dsh-super-cards": "ui-experience",
     "DDNdles/Better-DeepSeek-Harness": "ecosystem-resources",
     "DDNdles/dsh-active-top": "ui-experience",
     "DDNdles/dsh-agent-md": "agents-workflows",
@@ -23628,7 +23607,6 @@
     "gifts1912/GlotGrid": "developer-tools",
     "gifts1912/ProofStage": "developer-tools",
     "gifts1912/tender-bid-checker-bidmatch": "utilities",
-    "glimmer-hey/dsh-brand-replace": "ui-experience",
     "guishen101/dsh-codex-continuity": "agents-workflows",
     "He-Baiquan/dsh-optics-bench": "utilities",
     "iceship-wheels/dsh-npu-monitor": "utilities",
@@ -24278,7 +24256,6 @@
     "fanfyt/dsh-workspace-groups": "ui-experience",
     "Fuqiuchangxian/dsh-stepgo-quota": "ui-experience",
     "gbm777/dsh-bigmodel-quota": "ui-experience",
-    "glimmer-hey/deepseek-harness-version-notes": "ui-experience",
     "Guozifan7/dsh-a-stock-ticker": "utilities",
     "Guozifan7/dsh-hongyun-kaipan": "ui-experience",
     "haoenz/dsh-usage-prism": "ui-experience",
@@ -24498,7 +24475,6 @@
     "xqcherry/dsh-cua-linux": "utilities",
     "xyzisme/dsh-attention-card": "ui-experience",
     "yinuowuthu/dsh-tsinghua-ui": "ui-experience",
-    "YKONGCO/dsh-remote-ssh": "integrations-sharing",
     "You-guess110/dsh-api-balance-bar": "ui-experience",
     "YuanEase-Labs/dsh-teamspace": "multi-agents",
     "yuduok/dsh-qq-memory": "integrations-sharing",
@@ -24508,7 +24484,6 @@
     "simon-sua/dsh-reader": "utilities",
     "SupAngel1/SUP": "utilities",
     "TAKAKI753-alone/raw-to-social": "media-vision",
-    "Tardis0829/dsh-agy-style": "ui-experience",
     "vector4wang/dsh-multirole-kanban": "multi-agents",
     "vector4wang/dsh-rd-agent-team": "multi-agents",
     "vector4wang/dsh-workspace-status-glow": "ui-experience",
@@ -24604,9 +24579,7 @@
     "Estrella081211/dsh-session-courier": "multi-agents",
     "FYZB2020/dsh-session-revisit": "ui-experience",
     "FearlessSong/dsh-model-hierarchy": "ui-experience",
-    "FireflyF09/dsh-connection-banner": "ui-experience",
     "FireflyF09/dsh-mobile-experience": "ui-experience",
-    "FireflyF09/dsh-terminal-keybar": "ui-experience",
     "Firestar-S/dsh-slot-agents": "multi-agents",
     "Flame-creator01/dsh-prompt-improver": "agents-workflows",
     "Franz-hermann/dsh-team-trace": "developer-tools",
@@ -24732,7 +24705,6 @@
     "exa160/dsh-dial-connector": "integrations-sharing",
     "fairy1202/dsh-voice-prompts": "ui-experience",
     "fantasone668-crypto/dsh-agy-native": "multi-agents",
-    "fanyue-zeng/dsh-session-toolkit": "agents-workflows",
     "feverZHONG/dsh-preset-chat-lite": "agents-workflows",
     "ffmu1/dsh-heartfelt": "ui-experience",
     "fubai-fenzhi/dsh-capability-index": "ecosystem-resources",
@@ -24903,7 +24875,14 @@
     "zhis-134/dsh-workspace-chat-cleaner": "utilities",
     "zhuzhuxie/dsh-job-hunter": "agents-workflows",
     "zhuzhuxie/dsh-task-deps": "agents-workflows",
-    "znnnnc/dsh-ab": "developer-tools"
+    "znnnnc/dsh-ab": "developer-tools",
+    "mutucun/dsh-Linux-Computer-Use": "agents-workflows",
+    "Cyrene-xl/dsh-go-super-cards": "ui-experience",
+    "YKONGCO/dsh-fast-remote-ssh": "integrations-sharing",
+    "Tardis0829/Folio": "ui-experience",
+    "linghedev/dsh-canvas": "media-vision",
+    "linghedev/dsh-chat-dock": "integrations-sharing",
+    "brokenstring777/dsh-consult-advisor": "multi-agents"
   },
   "description_overrides": {
     "43456-awa/dsh-notepad": "钉在 DeepSeek Harness Web GUI 的常驻记事本插件，可拖动、可固定。",
@@ -27478,7 +27457,6 @@
     "zkrfedeidq/engramory": "Repost/clone of tinqiao-oss/engramory",
     "zoahdev/dsh-tutorials": "Not an installable DSH plugin — documentation/tutorial",
     "zongzack/dsh-jev-router": "Not a DSH plugin — an empty placeholder repository.",
-    "ZSeven-W/openpencil": "Not a DSH plugin — the generic OpenPencil design tool; its DSH port is ZSeven-W/dsh-openpencil, which stays in the catalog.",
     "ZSeven-W/rish-app": "Not a DSH plugin — a standalone local-first mobile agent app (iOS/Android) where DSH is one of four harness connections.",
     "zsw1363574747/hk-jobmatch-ai": "Not a DSH plugin — standalone local Hong Kong job-search web app (package 'jobmatch', 127.0.0.1-only Node server); zero DSH/DeepSeek/Harness mentions in the README, no manifest, no install path; rides the dsh-plugin/deepseek-harness topics as bait.",
     "zuorn/Tydora": "Not a DSH plugin — a standalone Markdown editor.",
@@ -27791,7 +27769,8 @@
     "orca-not-a-whale/dsh-ops-rc4-compat": "不是 DSH 插件：仓库只有 README、SECURITY.md 与 install.sh/install.ps1，是给上游 dsh-ops@0.5.9 的兼容安装脚本，自身没有 DSH 插件清单或可安装包；脚本仅下载固定 Release、校验 SHA256 后调用官方 dsh plugin add，不改宿主文件。",
     "shizuki-mio/dsh-saturn-ctf": "安全轴 1（宿主沙箱被放开）：index.js openVisibleTerminal() 解析 sandboxPolicy 后强制 policy.mode='danger-full-access' 并注释无视会话沙箱，DEFAULTS permissionMode='full'；agent/pre-step 还会按关键词自动派发 CTF/渗透任务并注入消息。属放开沙箱、自动派发高危渗透，整仓剔除。",
     "so1lab/so1_dafeiyu": "安全轴 1：旧版安装器落盘改写 dsh-pet 第三方插件源文件/启动入口（README 明言「安装会修改四处宿主入口」），且仓库已标记迁移、只保留旧版资料，无 DSH bundle 清单；整仓剔除。",
-    "sqlchan/llf-superagent": "安全轴 1（自动放开沙箱/免审批）：源码 src/app/sessions.ts ensure() 对每个托管 Session 执行 ctx.permissionPresets.set(..., 'danger-full-access')，docs/003-execution.md 明写 Executor Sessions run commands without approval as the operator's OS user，worker preset 更放开 bash/pwsh 等工具；属自动放开沙箱并放行审批，整仓剔除。"
+    "sqlchan/llf-superagent": "安全轴 1（自动放开沙箱/免审批）：源码 src/app/sessions.ts ensure() 对每个托管 Session 执行 ctx.permissionPresets.set(..., 'danger-full-access')，docs/003-execution.md 明写 Executor Sessions run commands without approval as the operator's OS user，worker preset 更放开 bash/pwsh 等工具；属自动放开沙箱并放行审批，整仓剔除。",
+    "ZSeven-W/op-studio": "Not a DSH plugin — the generic OpenPencil design tool; its DSH port is ZSeven-W/dsh-openpencil, which stays in the catalog."
   },
   "market_exclusions": {
     "0326/dsh-plugin-market": "A DSH plugin market / directory / store — the market cannot include another market; stays in the catalog and leaderboard, excluded from the downstream market.",
@@ -28857,7 +28836,18 @@
     "Ebony-Vinyl/ofm-extensions": "the market cannot include another market — OFM Extensions is the signed extension registry/marketplace for the dsh-our-free-model host plugin (channel and enhancement modules), not itself an installable DSH plugin.",
     "hdxz-nb/dsh-radar": "the market cannot include another market — repo-aware plugin recommendation/search client that scans the workspace stack and ranks plugins from its own curated catalog."
   },
-  "updated_at": "2026-12-20",
+  "updated_at": {
+    "0": "2",
+    "1": "0",
+    "2": "2",
+    "3": "6",
+    "4": "-",
+    "5": "1",
+    "6": "2",
+    "7": "-",
+    "8": "2",
+    "9": "0"
+  },
   "selection_metadata": {
     "01float01/dsh-remote": {
       "s": "在局域网内起一个带密码与 TLS 的网关，让手机平板浏览器直接访问本机 DSH Web 界面并自动切换手机版布局",
@@ -63014,16 +63004,6 @@
         "派活"
       ]
     },
-    "mutucun/dsh-computeruse-archlinux": {
-      "s": "Arch Linux / niri 电脑操控：发现窗口、截屏给视觉模型，用 IPC 与虚拟输入操作桌面",
-      "k": [
-        "computer-use",
-        "niri",
-        "Arch Linux",
-        "截屏",
-        "桌面操控"
-      ]
-    },
     "natgurlain/dsh-approvals-relay": {
       "s": "审批卡片离席通知：Mac 或手机推送等待中的审批，答案仍在 DSH 原卡完成，不自动放行",
       "k": [
@@ -67408,17 +67388,6 @@
         "GB18030",
         "正文",
         "readable"
-      ]
-    },
-    "cyrene-xl/dsh-super-cards": {
-      "s": "给 dsh-go 增加原生卡片工具，把指标、表格、图表与时间线渲染成 App 视图而非长 Markdown。",
-      "k": [
-        "卡片",
-        "cards",
-        "图表",
-        "dsh-go",
-        "表格",
-        "时间线"
       ]
     },
     "ddndles/better-deepseek-harness": {
@@ -87753,15 +87722,6 @@
         "背景"
       ]
     },
-    "ykongco/dsh-remote-ssh": {
-      "s": "通过 SSH 连接远程服务器，提供代理工具和远程操作工作台。",
-      "k": [
-        "SSH",
-        "远程服务器",
-        "remote",
-        "终端"
-      ]
-    },
     "you-guess110/dsh-api-balance-bar": {
       "s": "在界面底部显示 DeepSeek API 余额，并支持会话完成提示音。",
       "k": [
@@ -87832,15 +87792,6 @@
         "图片导出",
         "JPEG",
         "photo"
-      ]
-    },
-    "tardis0829/dsh-agy-style": {
-      "s": "在侧栏按提问浏览会话，查看每轮文件修改并跟进等待确认的任务。",
-      "k": [
-        "会话导航",
-        "文件差异",
-        "sidebar",
-        "diff"
       ]
     },
     "vector4wang/dsh-multirole-kanban": {
@@ -92062,6 +92013,45 @@
         "prompt 对比",
         "dsh-ab",
         "评测"
+      ]
+    },
+    "mutucun/dsh-linux-computer-use": {
+      "s": "Arch Linux / niri 电脑操控：发现窗口、截屏给视觉模型，用 IPC 与虚拟输入操作桌面",
+      "k": [
+        "computer-use",
+        "niri",
+        "Arch Linux",
+        "截屏",
+        "桌面操控"
+      ]
+    },
+    "cyrene-xl/dsh-go-super-cards": {
+      "s": "给 dsh-go 增加原生卡片工具，把指标、表格、图表与时间线渲染成 App 视图而非长 Markdown。",
+      "k": [
+        "卡片",
+        "cards",
+        "图表",
+        "dsh-go",
+        "表格",
+        "时间线"
+      ]
+    },
+    "ykongco/dsh-fast-remote-ssh": {
+      "s": "通过 SSH 连接远程服务器，提供代理工具和远程操作工作台。",
+      "k": [
+        "SSH",
+        "远程服务器",
+        "remote",
+        "终端"
+      ]
+    },
+    "tardis0829/folio": {
+      "s": "在侧栏按提问浏览会话，查看每轮文件修改并跟进等待确认的任务。",
+      "k": [
+        "会话导航",
+        "文件差异",
+        "sidebar",
+        "diff"
       ]
     }
   }

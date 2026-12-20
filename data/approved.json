@@ -34019,7 +34019,6 @@
   "muou000/dsh-wsl": "2026-12-11",
   "mutoharohfiqhiabcd-source/dsh-lead-panel": "2026-12-11",
   "mutoharohfiqhiabcd-source/dsh-updater": "2026-12-11",
-  "mutucun/dsh-ComputerUse-ArchLinux": "2026-12-11",
   "natgurlain/dsh-approvals-relay": "2026-12-11",
   "natgurlain/dsh-dev-ports": "2026-12-11",
   "natgurlain/dsh-queue-keeper": "2026-12-11",
@@ -34464,7 +34463,6 @@
   "ClassmateYue/dsh-connect-dbwork": "2026-12-14",
   "CyclicRedundancyCHK/dsh-prune-counts": "2026-12-14",
   "CyclicRedundancyCHK/dsh-readable-fetch": "2026-12-14",
-  "Cyrene-xl/dsh-super-cards": "2026-12-14",
   "DDNdles/Better-DeepSeek-Harness": "2026-12-14",
   "DDNdles/dsh-active-top": "2026-12-14",
   "DDNdles/dsh-agent-md": "2026-12-14",
@@ -36494,7 +36492,6 @@
   "xqcherry/dsh-cua-linux": "2026-12-19",
   "xyzisme/dsh-attention-card": "2026-12-19",
   "yinuowuthu/dsh-tsinghua-ui": "2026-12-19",
-  "YKONGCO/dsh-remote-ssh": "2026-12-19",
   "You-guess110/dsh-api-balance-bar": "2026-12-19",
   "YuanEase-Labs/dsh-teamspace": "2026-12-19",
   "yuduok/dsh-qq-memory": "2026-12-19",
@@ -36504,7 +36501,6 @@
   "simon-sua/dsh-reader": "2026-12-19",
   "SupAngel1/SUP": "2026-12-19",
   "TAKAKI753-alone/raw-to-social": "2026-12-19",
-  "Tardis0829/dsh-agy-style": "2026-12-19",
   "vector4wang/dsh-multirole-kanban": "2026-12-19",
   "vector4wang/dsh-rd-agent-team": "2026-12-19",
   "vector4wang/dsh-workspace-status-glow": "2026-12-19",
@@ -36904,5 +36900,9 @@
   "zhis-134/dsh-workspace-chat-cleaner": "2026-12-20",
   "zhuzhuxie/dsh-job-hunter": "2026-12-20",
   "zhuzhuxie/dsh-task-deps": "2026-12-20",
-  "znnnnc/dsh-ab": "2026-12-20"
+  "znnnnc/dsh-ab": "2026-12-20",
+  "mutucun/dsh-Linux-Computer-Use": "2026-12-11",
+  "Cyrene-xl/dsh-go-super-cards": "2026-12-14",
+  "YKONGCO/dsh-fast-remote-ssh": "2026-12-19",
+  "Tardis0829/Folio": "2026-12-19"
 }
