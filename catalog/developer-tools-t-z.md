@@ -4,9 +4,9 @@ DSH 插件全量目录的「开发者工具（T–Z）」分册 / The "Developer
 
 [← 目录总览 / Catalog index](../CATALOG.md) · [中文首页](../README.md) · [English home](../README_EN.md) · [Star Top 200](../TOP200.md) · [JSON data](../data/repositories.json)
 
-- 本册收录 / Entries in this volume: **1400**
+- 本册收录 / Entries in this volume: **1403**
 - 快照日期 / Snapshot date: **2026-12-20 UTC**
-- 最近人工复核 / Last review merge: **2026-12-20**
+- 最近人工复核 / Last review merge: **2026-12-21**
 
 | Project | Description | Language | Stars | License | Updated |
 | --- | --- | --- | ---: | --- | --- |
@@ -282,6 +282,7 @@ DSH 插件全量目录的「开发者工具（T–Z）」分册 / The "Developer
 | [wwewtech/numes-deepseek-harness](https://github.com/wwewtech/numes-deepseek-harness) | Free Numes models in DeepSeek Harness: hard zero-cost route (:free + max_price guards), never-give-up retries (5s to 5m), auto-discovery. Zero-dependency local proxy. | JavaScript | 2 | MIT | 2026-12-06 |
 | [wzxzhuxi/dsh-MT](https://github.com/wzxzhuxi/dsh-MT) | 基于vim哲学设计的dsh的终端会话管理器;A terminal session manager for dsh, designed with Vim philosophy. | Rust | 2 | — | 2026-09-05 |
 | [xiaohj233/dsh-keepalive](https://github.com/xiaohj233/dsh-keepalive) | Opt-in detached watchdog for the DSH Web process with snapshot-checked repair and explicit patch restoration. | JavaScript | 2 | MIT | 2026-09-12 |
+| [XiaoluoFoxington/dsh-deft-sapiens](https://github.com/XiaoluoFoxington/dsh-deft-sapiens) | 能工智人（Deft Sapiens）：用网页 AI 的免费对话，通过手令和粘贴循环驱动 DeepSeek Harness 的 DSH Web 插件。 | JavaScript | 2 | MIT | 2026-12-20 |
 | [xiaoluoli45/dsh-code-explainer](https://github.com/xiaoluoli45/dsh-code-explainer) | 把 agent 执行的代码、命令和文件修改翻译成非程序员能看懂的中文解释（DeepSeek Harness 插件） | JavaScript | 2 | MIT | 2026-11-18 |
 | [xiaoso456/dsh-run-config](https://github.com/xiaoso456/dsh-run-config) | Run configuration management for DeepSeek Harness (DSH) — IDEA-style run control for the web GUI: reusable LLM prompts and background commands, one click to launch. | TypeScript | 2 | MIT | 2026-10-17 |
 | [xingyingyuzhui/dsh-corn-bench](https://github.com/xingyingyuzhui/dsh-corn-bench) | DSH plugin: Corn bench — Keil debug and Modbus HMI in the session view | JavaScript | 2 | NOASSERTION | 2026-10-31 |
@@ -943,6 +944,7 @@ DSH 插件全量目录的「开发者工具（T–Z）」分册 / The "Developer
 | [whb1534347091-netizen/dsh-official-batch-updater](https://github.com/whb1534347091-netizen/dsh-official-batch-updater) | 在 DeepSeek Harness 官方插件页「刷新」旁添加「一键更新」按钮，支持勾选批量更新 \| Selectable one-click batch updater beside Refresh on DSH's official Plugins page | JavaScript | 0 | MIT | 2026-12-15 |
 | [WhitePlusMS/dsh-redis](https://github.com/WhitePlusMS/dsh-redis) | A Redis workspace for DeepSeek Harness with connection management, data browsing, search, and conversation tools. | TypeScript | 0 | MIT | 2026-11-16 |
 | [whiteS18/dsh-terminal-button](https://github.com/whiteS18/dsh-terminal-button) | Embedded terminal plugin for DeepSeek Harness. | JavaScript | 0 | MIT | 2026-10-20 |
+| [whitsats/kaggle-shim](https://github.com/whitsats/kaggle-shim) | Zero-dependency pure Node.js Kaggle Model Proxy plugin for DeepSeek Harness (DSH): auto-registers Kaggle provider &amp; renews 2h proxy tokens | JavaScript | 0 | NOASSERTION | 2026-12-20 |
 | [whoiszzj/dsh-opencodego](https://github.com/whoiszzj/dsh-opencodego) | 在DSH中支持opencode支持GO订阅，包括模型获取以及能力设置、请求头自适应等 | JavaScript | 0 | — | 2026-09-29 |
 | [why3316-g/why-dsh-security-check](https://github.com/why3316-g/why-dsh-security-check) | Read-only, offline security check-up for DeepSeek Harness: network and remote-access exposure, plugin sources, plaintext keys and PII, sandbox and approvals, prompt-injection entry points. Redacted Markdown report graded high/medium/low. | Python | 0 | MIT | 2026-11-24 |
 | [wikiiizhao/dsh-visual-trace](https://github.com/wikiiizhao/dsh-visual-trace) | Cross-surface plain-language trajectory visualization and review for DeepSeek Harness. | TypeScript | 0 | MIT | 2026-08-15 |
@@ -1264,6 +1266,7 @@ DSH 插件全量目录的「开发者工具（T–Z）」分册 / The "Developer
 | [yukimiracle/dsh-vision-capability](https://github.com/yukimiracle/dsh-vision-capability) | DSH plugin · prove which models really read images, then declare vision support per model (图片能力检测) | JavaScript | 0 | MIT | 2026-11-03 |
 | [yuloop/dsh-secret-vault](https://github.com/yuloop/dsh-secret-vault) | DSH plugin: hand secrets to the agent without them entering the context | JavaScript | 0 | MIT | 2026-10-28 |
 | [YumenoSayuri/dsh-reasoning-efforts](https://github.com/YumenoSayuri/dsh-reasoning-efforts) | 给第三方 provider 的模型按关键词自动挂上思考强度档位（off/low/medium/high/max），新增模型后无需手动配置 | JavaScript | 0 | MIT | 2026-10-24 |
+| [YunSheng-T/dsh-ddd-tool](https://github.com/YunSheng-T/dsh-ddd-tool) | DSH DDD modeler: YAML domain model, visual explorer, git tag diff and evidence-backed modeling | JavaScript | 0 | — | 2026-12-20 |
 | [yunxingwoo/dsh-workbuddy](https://github.com/yunxingwoo/dsh-workbuddy) | DeepSeek Harness 插件：把 WorkBuddy（国内版/国际版）账号接入模型选择器，提供账号池、模型勾选、积分倍率、每日签到与只读积分胶囊 | JavaScript | 0 | MIT | 2026-10-22 |
 | [yushuosun/dsh-cost-governor](https://github.com/yushuosun/dsh-cost-governor) | Cost governance &amp; budget enforcement for DeepSeek Harness: per-model token-cost accounting, multi-provider pricing, budget warn thresholds, and a usage dashboard. | TypeScript | 0 | MIT | 2026-09-09 |
 | [yutatsukahara36/dsh-abliterator](https://github.com/yutatsukahara36/dsh-abliterator) | Abliterator.ai provider for DeepSeek Harness (dsh): abliterated Kimi K3.1 Pro and DeepSeek V4.1 Flash, bring your own API key. | — | 0 | MIT | 2026-12-15 |

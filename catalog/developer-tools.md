@@ -4,9 +4,9 @@ DSH 插件全量目录的「开发者工具（A–F）」分册 / The "Developer
 
 [← 目录总览 / Catalog index](../CATALOG.md) · [中文首页](../README.md) · [English home](../README_EN.md) · [Star Top 200](../TOP200.md) · [JSON data](../data/repositories.json)
 
-- 本册收录 / Entries in this volume: **1630**
+- 本册收录 / Entries in this volume: **1640**
 - 快照日期 / Snapshot date: **2026-12-20 UTC**
-- 最近人工复核 / Last review merge: **2026-12-20**
+- 最近人工复核 / Last review merge: **2026-12-21**
 
 | Project | Description | Language | Stars | License | Updated |
 | --- | --- | --- | ---: | --- | --- |
@@ -114,6 +114,7 @@ DSH 插件全量目录的「开发者工具（A–F）」分册 / The "Developer
 | [dushudou/dsh-rea](https://github.com/dushudou/dsh-rea) | DeepSeek Harness (DSH) bundle that registers the REA (Reverse Engineer Anything) MCP server as mcp__rea__* tools — third-party adapter | JavaScript | 11 | MIT | 2026-12-17 |
 | [01NGVI-QINGYI/dsh-mistral-pro](https://github.com/01NGVI-QINGYI/dsh-mistral-pro) | 在 DeepSeek Harness 中接入 Mistral 订阅，提供模型路由、多账号故障切换和输入框额度面板。 | JavaScript | 10 | MIT | 2026-12-03 |
 | [AdonisSheldon/dsh-openai-oauth](https://github.com/AdonisSheldon/dsh-openai-oauth) | Use ChatGPT OAuth and OpenAI Codex models in DeepSeek Harness—no API key or Codex CLI required. | TypeScript | 10 | MIT | 2026-11-04 |
+| [agent-shells/powershell-skills](https://github.com/agent-shells/powershell-skills) | PowerShell skills and guardrails for reliable Windows command execution by AI agents, with Codex and Claude Code adapters. | PowerShell | 10 | MIT | 2026-12-20 |
 | [BJ1919810/dsh-rea](https://github.com/BJ1919810/dsh-rea) | One DSH plugin switch for REA: the REA MCP server (207 reverse-engineering tools) and REA's three workflow skills, enabled and disabled together. | JavaScript | 10 | MIT | 2026-12-14 |
 | [chengzhi43/dsh-file](https://github.com/chengzhi43/dsh-file) | A VS Code-style file manager plugin for DeepSeek Harness Web / DeepSeek Harness 的 VS Code 风格文件管理器插件 | TypeScript | 10 | MIT | 2026-10-31 |
 | [creght-dev/skills](https://github.com/creght-dev/skills) | Codex and agent skills for Cregh. | JavaScript | 10 | MIT | 2026-11-02 |
@@ -469,6 +470,7 @@ DSH 插件全量目录的「开发者工具（A–F）」分册 / The "Developer
 | [fzuleo/dsh-github-reuse](https://github.com/fzuleo/dsh-github-reuse) | DSH 插件：让 agent 先检索 GitHub 开源项目，再用成熟实现拼装功能（零克隆、不占磁盘） | JavaScript | 2 | MIT | 2026-11-16 |
 | [040822/dsh-gzip](https://github.com/040822/dsh-gzip) | dsh-gzip插件：压缩API响应，降低带宽占用，解决低速网络下历史加载失败问题 | JavaScript | 1 | MIT | 2026-09-12 |
 | [097794/dsh-mcp-manager](https://github.com/097794/dsh-mcp-manager) | Manage MCP servers inside DeepSeek Harness: list, add, edit, remove, test, and switch them on or off per session. | JavaScript | 1 | MIT | 2026-11-03 |
+| [0disoft/dsh-peak-guard](https://github.com/0disoft/dsh-peak-guard) | Planned DeepSeek Harness plugin for peak pricing alerts and optional chat input blocking. | JavaScript | 1 | — | 2026-12-20 |
 | [0xHertz/dsh-old-system-2-mcp](https://github.com/0xHertz/dsh-old-system-2-mcp) | tools for connecting with MCP server by login page. work with https://github.com/0xHertz/Spring-Boot-MCP-Starter | JavaScript | 1 | — | 2026-11-23 |
 | [1020252969/dsh-dev-runner](https://github.com/1020252969/dsh-dev-runner) | One-click start for a whole dev stack: discover projects and their run commands, orchestrate a backend plus any frontends, follow every log from the right sidebar. | JavaScript | 1 | MIT | 2026-11-11 |
 | [1052326311/dsh-instruction-audit](https://github.com/1052326311/dsh-instruction-audit) | Privacy-minimal instruction provenance receipts for DeepSeek Harness | TypeScript | 1 | MIT | 2026-08-14 |
@@ -984,6 +986,7 @@ DSH 插件全量目录的「开发者工具（A–F）」分册 / The "Developer
 | [albertgranados/dsh-run](https://github.com/albertgranados/dsh-run) | DeepSeek Harness web plugin: a Session-header split button that runs npm scripts from the workspace's package.json (default: dev, else start, else the first declared). | JavaScript | 0 | MIT | 2026-09-17 |
 | [albertgranados/dsh-run-environment](https://github.com/albertgranados/dsh-run-environment) | DeepSeek Harness plugin: run the project you have open, from the harness you are already in. Detects how a workspace is meant to be run (Node.js today, adapters for more) and runs it from the Session header. | JavaScript | 0 | MIT | 2026-09-18 |
 | [alebgl77/dsh-plugin-otel-genai](https://github.com/alebgl77/dsh-plugin-otel-genai) | OpenTelemetry GenAI metrics for DeepSeek Harness: token usage and step latency per provider and model, exported over OTLP for Grafana and Prometheus | TypeScript | 0 | MIT | 2026-11-01 |
+| [AleksRoyal/dsh-gigachat](https://github.com/AleksRoyal/dsh-gigachat) | GigaChat models for DeepSeek Harness (DSH): Cloud.ru Foundation Models and Sber GigaChat API, keys on the plugin page | TypeScript | 0 | MIT | 2026-12-19 |
 | [alex-dsh-plugin/open-in-vscode](https://github.com/alex-dsh-plugin/open-in-vscode) | DeepSeek Harness (dsh) Web 插件：工作区一键打开 VSCode，对话内文件路径点击跳转 VSCode（支持 文件:行:列） | JavaScript | 0 | MIT | 2026-09-15 |
 | [Alex-zry-2333/dsh-sae](https://github.com/Alex-zry-2333/dsh-sae) | dsh-sae | TypeScript | 0 | — | 2026-08-17 |
 | [alexey-marochkin/dsh-chatgpt-codex](https://github.com/alexey-marochkin/dsh-chatgpt-codex) | Подписка ChatGPT в DeepSeek Harness: модели аккаунта, остатки лимитов и доступные сбросы. Плагин Developer OS. | JavaScript | 0 | MIT | 2026-11-22 |
@@ -1008,6 +1011,7 @@ DSH 插件全量目录的「开发者工具（A–F）」分册 / The "Developer
 | [Amouren7/dsh-model-switch](https://github.com/Amouren7/dsh-model-switch) | DSH Cordis 插件 — 按任务类型自动切换模型（设计/复查→deepseek-v4-pro，日常执行→deepseek-v4-flash） | JavaScript | 0 | — | 2026-08-14 |
 | [amwangfan/dsh-privacy-guard](https://github.com/amwangfan/dsh-privacy-guard) | DSH 隐私保护插件：本地凭据脱敏网关的控制面板 —— 状态与审计看板、泄密探测沙箱、豁免白名单、加密密钥管理、凭据保护模型入口与部署控制。Control panel for a local credential-redaction gateway in DeepSeek Harness. | JavaScript | 0 | NOASSERTION | 2026-11-04 |
 | [amzingluo/dsh-py-runner](https://github.com/amzingluo/dsh-py-runner) | VSCode-style Python run/debug console for the DeepSeek Harness (DSH) sidebar: open a .py file, hit Run or Debug, watch the output stream live. | JavaScript | 0 | MIT | 2026-11-15 |
+| [An-Little-Grey/dsh-bash-as-root](https://github.com/An-Little-Grey/dsh-bash-as-root) | Root-only bash execution that asks the user for approval and a password on every call. | JavaScript | 0 | MIT | 2026-12-20 |
 | [analystsandeep/Chatgpt-DSH](https://github.com/analystsandeep/Chatgpt-DSH) | DSH plugin: use ChatGPT Plus/Pro subscription models in DeepSeek Harness via OAuth, no API key. | JavaScript | 0 | MIT | 2026-10-16 |
 | [andrepontesmelo/dsh-model-router](https://github.com/andrepontesmelo/dsh-model-router) | DSH plugin: virtual model ids backed by pluggable routing algorithms (priority, round-robin) over real provider candidates, with transparent failover. | JavaScript | 0 | MIT | 2026-10-12 |
 | [AndrewGPU/dsh-codex-cli-native](https://github.com/AndrewGPU/dsh-codex-cli-native) | 独立路由 codex-cli-native。DSH 通过标准输入输出调用本机官方 codex app-server，把对话、图片/附件与 DSH 工具调用交给本机 Codex CLI 处理；鉴权、配置与模型请求完全由 Codex CLI 自身完成（支持 ChatGPT 订阅、官方 API Key 及第三方 sub2api 等自定义 model_provider）。 | JavaScript | 0 | MIT | 2026-12-11 |
@@ -1031,6 +1035,7 @@ DSH 插件全量目录的「开发者工具（A–F）」分册 / The "Developer
 | [apcamargo/dsh-claude-subscription](https://github.com/apcamargo/dsh-claude-subscription) | A DeepSeek Harness plugin to use Claude models through Claude subscriptions | JavaScript | 0 | MIT | 2026-11-11 |
 | [apcamargo/dsh-marimo](https://github.com/apcamargo/dsh-marimo) | Work with a coding agent in a live marimo notebook through DeepSeek Harness | JavaScript | 0 | NOASSERTION | 2026-11-25 |
 | [AppsGanin/dsh-qwen-subscription](https://github.com/AppsGanin/dsh-qwen-subscription) | Qwen (qwen.ai) subscription as a DeepSeek Harness LLM provider: OAuth device-flow sign-in, account pool with failover, quota visibility, localized settings card. | JavaScript | 0 | MIT | 2026-11-26 |
+| [Aragamiz/agyfast4dsh](https://github.com/Aragamiz/agyfast4dsh) | 把agyfast引入并适配dsh。通过合并多种编辑搜索和调用为单次本地调用，并在会话启动时一次性注入 &lt;50 ms 的工作区快照，显著降低任务耗时、Token 折算额度与上传流量——仅基于官方扩展接口运行，不修改客户端程序，不影响上下文。 | TypeScript | 0 | MIT | 2026-12-20 |
 | [Archerkattri/dsh-account-hub](https://github.com/Archerkattri/dsh-account-hub) | Account manager for DeepSeek Harness: headless CLIProxyAPI lifecycle, OAuth subscription sign-in, 5-hour/weekly quota, and rotation. | JavaScript | 0 | MIT | 2026-11-26 |
 | [ARCJ137442/dsh-plugin-custom-provider-raw-key](https://github.com/ARCJ137442/dsh-plugin-custom-provider-raw-key) | 自定义设置，提供商token，不限制sk-前缀 | JavaScript | 0 | MIT | 2026-09-12 |
 | [arcxya09/dsh-ssh-compute](https://github.com/arcxya09/dsh-ssh-compute) | DeepSeek Harness plugin: run compute-heavy work on remote SSH servers | JavaScript | 0 | MIT | 2026-11-15 |
@@ -1173,6 +1178,7 @@ DSH 插件全量目录的「开发者工具（A–F）」分册 / The "Developer
 | [Bryan-cmf/dsh-infra-bootstrap](https://github.com/Bryan-cmf/dsh-infra-bootstrap) | DSH-Plugin: minimal infrastructure entry - infra_status/infra_bootstrap probes for the mounted agent-infrastructure stack. | TypeScript | 0 | MIT | 2026-08-15 |
 | [Bryan-cmf/dsh-infra-observability](https://github.com/Bryan-cmf/dsh-infra-observability) | DSH-Plugin: structural observability layer - real tool/skill usage recording (tools/result), skill-catalog audit, watchdog. No model self-reporting. | TypeScript | 0 | MIT | 2026-09-12 |
 | [buguoshixc/dsh-doctor](https://github.com/buguoshixc/dsh-doctor) | AI Code Doctor for DeepSeek Harness: zero-dependency judge core (doctor_judge/doctor_gate) + 「诊断模式」 agent preset + Socratic skill. MIT. | Python | 0 | MIT | 2026-11-05 |
+| [BullModel/dsh-plugin-bullmodel](https://github.com/BullModel/dsh-plugin-bullmodel) | BullModel multi-model provider and live token pricing tools for DeepSeek Harness (dsh-plugin) | JavaScript | 0 | MIT | 2026-12-20 |
 | [ButterHost69/dsh-login-gateway](https://github.com/ButterHost69/dsh-login-gateway) | DeepSeek Harness (dsh) plugin: username, password and TOTP login front door for the Web UI, for tunneled or public deployments. | TypeScript | 0 | MIT | 2026-10-21 |
 | [bycall/dsh-engineer-tools](https://github.com/bycall/dsh-engineer-tools) | Engineering work-tools for DeepSeek Harness: a scoped git runner and a package-manager (npm/pnpm/yarn/bun) runner with structured output, plus an easy template to add more tools. | JavaScript | 0 | MIT | 2026-09-29 |
 | [C163q/dsh-bili-upstream-proxy-patch](https://github.com/C163q/dsh-bili-upstream-proxy-patch) | \[CODING WITH AI\] A DeepSeek Harness plugin that lets billion-context use your shell’s proxy settings for model requests in auto mode. | JavaScript | 0 | MIT | 2026-12-02 |
@@ -1187,6 +1193,7 @@ DSH 插件全量目录的「开发者工具（A–F）」分册 / The "Developer
 | [caprimoon/dsh-mcp-settings](https://github.com/caprimoon/dsh-mcp-settings) | MCP servers page in Settings for DeepSeek Harness: list, add, edit, enable, probe, restart and delete the servers of @deepseek-ai/dsh-mcp-manager, with every write persisted to the active profile patch. | JavaScript | 0 | MIT | 2026-11-19 |
 | [capxh73/dsh-plugin-herdr-win](https://github.com/capxh73/dsh-plugin-herdr-win) | Herdr control-plane plugin for DeepSeek Harness — native Windows adaptation of NAMEWTA/dsh-plugin-herdr (named-pipe transport, tasklist probing, PowerShell/CMD installer guidance) | JavaScript | 0 | MIT | 2026-11-09 |
 | [cardclown/dsh-sims-agent](https://github.com/cardclown/dsh-sims-agent) | DSH SIMS 单工具助手：连接配置、凭据管理与用户模板（开发候选） | JavaScript | 0 | MIT | 2026-09-13 |
+| [CarryChang/dsh-prd-studio](https://github.com/CarryChang/dsh-prd-studio) | DSH 插件:把原始需求转成可量化的信号规则,自动生成用例与 bench 脚本,记录仿真/实测数据,失败后给出基于证据的修订,人工批准后建版本并跑回归 · DeepSeek Harness plugin: trace requirements to executable bench tests and reviewed regression runs. | TypeScript | 0 | — | 2026-12-20 |
 | [catfish1277-png/dsh-magpie-bridge](https://github.com/catfish1277-png/dsh-magpie-bridge) | 用于 DeepSeek Harness 的 Magpie 桥接插件。自动发现本机 Magpie 网关，同步聊天模型，接入 Codex 与 Gemini 生图并自动配置工作台。 | JavaScript | 0 | MIT | 2026-11-11 |
 | [catoxide/dsh-worktree-board](https://github.com/catoxide/dsh-worktree-board) | Worktree board for DeepSeek Harness: see every checkout of a repository in the right sidebar, judge ahead/behind by real content instead of commit count, and merge with an explicit strategy. | JavaScript | 0 | MIT | 2026-12-09 |
 | [cauthy12/dsh-runs-log](https://github.com/cauthy12/dsh-runs-log) | Append-only run log for DeepSeek Harness: one tool call, one Markdown table row, no shell. | JavaScript | 0 | MIT | 2026-11-24 |
@@ -1314,6 +1321,7 @@ DSH 插件全量目录的「开发者工具（A–F）」分册 / The "Developer
 | [Darkhe55/dsh-plugin-models-fingerprint](https://github.com/Darkhe55/dsh-plugin-models-fingerprint) | 用于监控和诊断接入厂商的模型是否发生指纹变动，提示可能存在的不稳定路由情况。 | JavaScript | 0 | — | 2026-11-13 |
 | [DarkLineX/DSHSpeed](https://github.com/DarkLineX/DSHSpeed) | DSH (DeepSeek Harness) 时间审计插件：把每个回合的墙钟拆成模型往返 / 工具执行 / 宿主间隙，并把模型往返拆成首 token 等待、思考流、工具参数流、正文流。附 pwsh 解析失败、会话日志多帧 zstd、工具截断等取证报告。 | JavaScript | 0 | — | 2026-11-18 |
 | [darkmagic-ai/dsh-guard](https://github.com/darkmagic-ai/dsh-guard) | DSH (DeepSeek Harness) security guard plugin: blocks/asks on dangerous commands &amp; sensitive paths, redacts secrets in tool output, local JSONL audit log + guard_report. DSH 安全护栏插件。 | JavaScript | 0 | MIT | 2026-11-05 |
+| [data-ai-platform/dsh-semantic-layer](https://github.com/data-ai-platform/dsh-semantic-layer) | Semantic Layer for DeepSeek Harness (DSH) — AI-powered data analysis, Text-to-SQL, business metrics, semantic modeling and read-only database queries. AI 数据分析语义层，支持自然语言问数、指标管理与多数据库查询。 | JavaScript | 0 | — | 2026-12-20 |
 | [Data338/dsh-mcp-defer](https://github.com/Data338/dsh-mcp-defer) | Defer MCP tool schemas in DeepSeek Harness — a corrected approach using ctx.tools.restrict() instead of the system-prompt rewrite that current DSH discards. | JavaScript | 0 | MIT | 2026-12-10 |
 | [datawork-technology/dsh-cyber-redteam](https://github.com/datawork-technology/dsh-cyber-redteam) | CyberOps runtime for DeepSeek Harness: opt-in masked /cyber and /cyber-2 routes, each on its own loopback port with its own token, plus a Red Team toggle. | JavaScript | 0 | MIT | 2026-11-10 |
 | [David-Martinez-worldexecute/dsh-multi-workspace](https://github.com/David-Martinez-worldexecute/dsh-multi-workspace) | DSH plugin: declarative writable-root fence for the agent — per-capability roots, audit log, in-chat panel (DeepSeek Harness / Cordis) | JavaScript | 0 | MIT | 2026-11-21 |
@@ -1428,6 +1436,7 @@ DSH 插件全量目录的「开发者工具（A–F）」分册 / The "Developer
 | [DreamAlone666/dsh-gemini-native](https://github.com/DreamAlone666/dsh-gemini-native) | DSH + Gemini，原生 parts、服务端搜索、XHigh 推理、抗降智汉化提示词 | JavaScript | 0 | MIT | 2026-11-21 |
 | [DreamInsight24/dsh-sensitive-data-guard](https://github.com/DreamInsight24/dsh-sensitive-data-guard) | 敏感数据守卫（Sensitive Data Guard）：DSH 区域感知、fail-closed 的删除门禁——工作区不保护、.dsh 静默备份、敏感区删除先备份再由用户手动确认 | JavaScript | 0 | MIT | 2026-11-06 |
 | [DreamZhongJu/dsh-smart-model-router](https://github.com/DreamZhongJu/dsh-smart-model-router) | A configurable Smart Model Router bundle for DeepSeek Harness (DSH). | TypeScript | 0 | MIT | 2026-08-24 |
+| [Dreftian/dsh-antigravity](https://github.com/Dreftian/dsh-antigravity) | Antigravity y Google AI Studio como proveedor de modelos con panel lateral para DeepSeek Harness | JavaScript | 0 | MIT | 2026-12-20 |
 | [drindr/dsh-rerun](https://github.com/drindr/dsh-rerun) | embed Rerun into DSH | TypeScript | 0 | — | 2026-08-17 |
 | [drm-nz/dsh-model-advanced](https://github.com/drm-nz/dsh-model-advanced) | Per-model default reasoning effort and image handoff for text-only models. A DeepSeek Harness plugin. | JavaScript | 0 | MIT | 2026-11-11 |
 | [drm-nz/dsh-redact](https://github.com/drm-nz/dsh-redact) | Redacts secrets from tool output before it reaches the model or the session log. A DeepSeek Harness plugin. | JavaScript | 0 | MIT | 2026-11-01 |
@@ -1590,6 +1599,7 @@ DSH 插件全量目录的「开发者工具（A–F）」分册 / The "Developer
 | [fengbinmov/dsh-git-panel](https://github.com/fengbinmov/dsh-git-panel) | DSH Web GUI 的 Git 面板插件：在会话界面的标签栏里，紧挨「对话 / 轨迹」再加一个 Git 页， 用来完成日常的查看改动、暂存、提交、看 diff、翻历史、切分支和推拉。 | TypeScript | 0 | MIT | 2026-11-10 |
 | [fenghuanfun/dsh-workspace](https://github.com/fenghuanfun/dsh-workspace) | 给一个工作区追加额外的 源目录 | JavaScript | 0 | MIT | 2026-11-16 |
 | [fengpei666/dsh-card-panel](https://github.com/fengpei666/dsh-card-panel) | DSH 无限量日卡面板：粘贴中转站发货信息即可写入模型配置，实时显示用量、到期倒计时与官方价对比，并一键修复上下文窗口截断 | JavaScript | 0 | MIT | 2026-11-14 |
+| [fengxiao868/dsh-oidebug](https://github.com/fengxiao868/dsh-oidebug) | OI/C++ debugging plugin for DeepSeek Harness: AI debugging page, oi_inspect/oi_judge/oi_stress tools, built-in toolchain installer and local web workbench | JavaScript | 0 | MIT | 2026-12-20 |
 | [fengxiforcy/dsh-surrogate-guard](https://github.com/fengxiforcy/dsh-surrogate-guard) | Neutralize lone UTF-16 surrogates in tool results before they reach the session log — prevents permanent 400 INVALID_REQUEST. | JavaScript | 0 | MIT | 2026-11-05 |
 | [fengyufengzi/dsh-local-diagnostics](https://github.com/fengyufengzi/dsh-local-diagnostics) | Privacy-first in-memory diagnostics for DeepSeek Harness | TypeScript | 0 | MIT | 2026-08-17 |
 | [ferrisching/dsh-reakit](https://github.com/ferrisching/dsh-reakit) | Batteries-included REA integration for DeepSeek Harness: managed Node/REA runtime, 255 tools with automatic per-task selection, seamless off/manual/auto switching, and forward-only runtime upgrades. | JavaScript | 0 | MIT | 2026-11-24 |

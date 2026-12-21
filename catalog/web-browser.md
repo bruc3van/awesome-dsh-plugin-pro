@@ -4,9 +4,9 @@ DSH 插件全量目录的「网页与浏览器（A–M）」分册 / The "Web & 
 
 [← 目录总览 / Catalog index](../CATALOG.md) · [中文首页](../README.md) · [English home](../README_EN.md) · [Star Top 200](../TOP200.md) · [JSON data](../data/repositories.json)
 
-- 本册收录 / Entries in this volume: **682**
+- 本册收录 / Entries in this volume: **687**
 - 快照日期 / Snapshot date: **2026-12-20 UTC**
-- 最近人工复核 / Last review merge: **2026-12-20**
+- 最近人工复核 / Last review merge: **2026-12-21**
 
 | Project | Description | Language | Stars | License | Updated |
 | --- | --- | --- | ---: | --- | --- |
@@ -219,6 +219,7 @@ DSH 插件全量目录的「网页与浏览器（A–M）」分册 / The "Web & 
 | [173787247/dsh-wsl-playwright](https://github.com/173787247/dsh-wsl-playwright) | Headless Playwright fetch (title + body text) in WSL. | JavaScript | 1 | MIT | 2026-11-12 |
 | [1bailan/dsh-plugin-boss-zhipin](https://github.com/1bailan/dsh-plugin-boss-zhipin) | DeepSeek Harness plugin: BOSS鐩磋仒 automated job application skill (profile-driven screening, Kimi WebBridge, resumable runs, HTML reports). | Python | 1 | MIT | 2026-11-20 |
 | [3309602454/dsh-edge-pilot](https://github.com/3309602454/dsh-edge-pilot) | Drive the system Microsoft Edge from DeepSeek Harness: observe, click, type, scroll, screenshot, save-as, download, and replay saved skills. | JavaScript | 1 | MIT | 2026-11-30 |
+| [42ans/dsh-plugin-ipsenav-browser](https://github.com/42ans/dsh-plugin-ipsenav-browser) | Ipsenav 的 DeepSeek Harness 适配插件：注册 14 个 ipsenav_* 工具，经核心驱动真实 Chromium，并在 Linux x64 可选 Firefox；包含设置页、分章手册与 skills。 | JavaScript | 1 | GPL-3.0 | 2026-12-20 |
 | [7gzgn/dsh-douyin-publish](https://github.com/7gzgn/dsh-douyin-publish) | Take a local video all the way to a Douyin creator post: open the upload page, trigger the picker, hand the file over with verification, fill the title, set visibility - then stop before publishing unless explicitly told to publish. | JavaScript | 1 | MIT | 2026-11-05 |
 | [81502063-dev/dsh-3min](https://github.com/81502063-dev/dsh-3min) | 新闻三分钟 · DSH 编稿工作台：按《互联网新闻信息稿源单位名单》抓取、三轴打分、编稿、成稿导出 | JavaScript | 1 | MIT | 2026-11-23 |
 | [a1435473620/dsh-web-search-nokey](https://github.com/a1435473620/dsh-web-search-nokey) | 给 dsh 免费搜索能力：多站点搜索，包括俄罗斯搜索。Keyless web_search for DeepSeek Harness. | JavaScript | 1 | MIT | 2026-10-29 |
@@ -367,6 +368,7 @@ DSH 插件全量目录的「网页与浏览器（A–M）」分册 / The "Web & 
 | [1710782766/dsh-browser-verify](https://github.com/1710782766/dsh-browser-verify) | Browser verification for DeepSeek Harness — open, mock, assert, screenshot in a few tool calls, screenshots auto-project into the model context | TypeScript | 0 | Apache-2.0 | 2026-09-29 |
 | [2102CHEN/dsh-xhs-insight](https://github.com/2102CHEN/dsh-xhs-insight) | Reads your own Xiaohongshu bookmarks through your logged-in Chrome (titles, bodies, likes, comments), filters by keyword, then analyses them with the DSH model or a tool-using child agent. Data stays on this machine. | JavaScript | 0 | MIT | 2026-11-27 |
 | [2332239652/dsh-bilibili-retrieval](https://github.com/2332239652/dsh-bilibili-retrieval) | DSH plugin: read into Bilibili videos — search, pinned creator comments, full descriptions, subtitles in slices with time anchors, and real frame sampling. Zero runtime dependencies. | JavaScript | 0 | MIT | 2026-11-02 |
+| [28yao/dsh-ego-browser-tools](https://github.com/28yao/dsh-ego-browser-tools) | DeepSeek Harness plugin: native browser tools for the official ego lite app (batched actions, compact snapshots, screenshots, downloads). | JavaScript | 0 | MIT | 2026-12-20 |
 | [2kiss/dsh-browser-search](https://github.com/2kiss/dsh-browser-search) | Google search and page screenshots for DeepSeek Harness on Windows, in installed Firefox or Microsoft Edge. | JavaScript | 0 | MIT | 2026-12-19 |
 | [379385796-sys/dsh-environment-packer](https://github.com/379385796-sys/dsh-environment-packer) | Verified offline full-environment backup for DSH, written as a structured folder a target Agent reads and restores from natural language. v0.7.6: no standalone restorer, no ZIP archive caps, API keys are never stored. | JavaScript | 0 | MIT | 2026-12-08 |
 | [439436269-ctrl/dsh-search](https://github.com/439436269-ctrl/dsh-search) | Structured web search, page fetch and one-call research for DeepSeek Harness, powered by the official DeepSeek Search/Fetch API. | JavaScript | 0 | MIT | 2026-11-07 |
@@ -615,6 +617,9 @@ DSH 插件全量目录的「网页与浏览器（A–M）」分册 / The "Web & 
 | [lefinite/dsh-contextbridge](https://github.com/lefinite/dsh-contextbridge) | DeepSeek Harness 桌面插件：在内置浏览器中连续标注网页元素，把备注和元素上下文作为会话草稿卡片。 | JavaScript | 0 | MIT | 2026-12-01 |
 | [lemonhall/dsh-rss-dock](https://github.com/lemonhall/dsh-rss-dock) | DSH 右侧栏 RSS 阅读器：订阅源在配置里，未读/收藏双向状态，Agent 也能读（rss_panel 工具）。 | JavaScript | 0 | NOASSERTION | 2026-10-06 |
 | [leolee9086/dsh-tool-websearch](https://github.com/leolee9086/dsh-tool-websearch) | DSH metasearch plugin: 200+ engines, no API key | JavaScript | 0 | MIT | 2026-10-08 |
+| [Lh1314-China/douyin-tide](https://github.com/Lh1314-China/douyin-tide) | 抖音潮（douyin-tide）—— 把抖音接进 DeepSeek Harness：搜索、作品详情、评论、博主、发现流、CDP 图文/视频发布（默认干跑）、巡检历史/记忆/日记、风控熔断与会话唤醒；专用 Edge profile + 端口 9344，零 npm 依赖。 | JavaScript | 0 | MIT | 2026-12-20 |
+| [Lh1314-China/kuaishou-tide](https://github.com/Lh1314-China/kuaishou-tide) | 快手潮（kuaishou-tide）—— 把快手接进 DeepSeek Harness：热榜、搜索、作品、评论、博主、面板扫码登录、图文发布（真机校准，首次可能需手机号验证）、赞/取消赞/评论互动（真机校准，默认关）、巡检历史/记忆/日记、模型线路、风控熔断与会话唤醒；专用 Edge profile + 端口 9345，零 npm 依赖。 | JavaScript | 0 | MIT | 2026-12-20 |
+| [Lh1314-China/toutiao-tide](https://github.com/Lh1314-China/toutiao-tide) | 头条潮 —— 把今日头条接进 DSH：热榜、搜索、文章/微头条/视频详情与评论、微头条与文章（单图/三图封面）CDP 真实发布（干跑默认）、文章/内容/视频页点赞收藏评论与楼中楼、巡检/记忆/日记与月归档、模型智能、风控熔断、负责会话唤醒；专用 Edge profile，零 npm 依赖 | JavaScript | 0 | MIT | 2026-12-20 |
 | [Lh1314-China/weibo-tide](https://github.com/Lh1314-China/weibo-tide) | 微博潮 —— 把微博 H5 接口接进 DSH：热搜、热门流、详情、评论、用户、点赞、收藏、私信、关注、发博；支持自动巡检、历史墙、记忆、日记与月报归档、运行日志、评论区守护与回复复核、模型线路自动发现/跟随宿主默认、风控熔断、面板扫码登录、总闸/静默时段与负责会话唤醒 | JavaScript | 0 | MIT | 2026-12-19 |
 | [Lh1314-China/xiaohongshu-tide](https://github.com/Lh1314-China/xiaohongshu-tide) | 小红书潮 —— 把小红书接进 DSH：搜索、笔记、评论、博主、发现流、图文笔记 CDP 发布（默认干跑）、评论/点赞/收藏（CDP，默认关）、巡检历史/记忆/日记、模型线路自动发现、风控熔断、总闸/静默时段与负责会话唤醒；专用 Edge profile，零 npm 依赖 | JavaScript | 0 | MIT | 2026-12-20 |
 | [Lh1314-China/zhihu-tide](https://github.com/Lh1314-China/zhihu-tide) | 知乎潮 —— 把知乎接进 DSH：热榜、热搜词、知乎日报、搜索、问题与回答、评论、用户与登录态（面板内扫码登录）；支持专用 Edge profile（CDP）读页与发文章/想法（2026-12-19 登录态实测）、写操作干跑默认与确认闸门、自动巡检、历史墙、记忆、日记与月报归档、运行日志、风控熔断、模型线路自动发现、自动发布（API / DSH 会话）与邀请回答、负责会话唤醒 | JavaScript | 0 | MIT | 2026-12-19 |

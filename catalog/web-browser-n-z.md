@@ -4,9 +4,9 @@ DSH 插件全量目录的「网页与浏览器（N–Z）」分册 / The "Web & 
 
 [← 目录总览 / Catalog index](../CATALOG.md) · [中文首页](../README.md) · [English home](../README_EN.md) · [Star Top 200](../TOP200.md) · [JSON data](../data/repositories.json)
 
-- 本册收录 / Entries in this volume: **530**
+- 本册收录 / Entries in this volume: **533**
 - 快照日期 / Snapshot date: **2026-12-20 UTC**
-- 最近人工复核 / Last review merge: **2026-12-20**
+- 最近人工复核 / Last review merge: **2026-12-21**
 
 | Project | Description | Language | Stars | License | Updated |
 | --- | --- | --- | ---: | --- | --- |
@@ -201,7 +201,9 @@ DSH 插件全量目录的「网页与浏览器（N–Z）」分册 / The "Web & 
 | [swiftdo/dsh-hotspot](https://github.com/swiftdo/dsh-hotspot) | DeepSeek Harness (DSH) 插件：热点采集、去重、确定性打分与草稿落地，支持侧边栏入口与控制面板 | JavaScript | 1 | — | 2026-11-06 |
 | [tanf1ng/dsh-tool-hackernews](https://github.com/tanf1ng/dsh-tool-hackernews) | Hacker News tool suite (hn_top_stories, hn_search, hn_item) for DeepSeek Harness agents | JavaScript | 1 | MIT | 2026-08-14 |
 | [tang-123-1/dsh-web-scout](https://github.com/tang-123-1/dsh-web-scout) | 给 DeepSeek Harness 的联网检索插件：46 个平台、热搜榜、证据包、MCP 服务。 | JavaScript | 1 | MIT | 2026-11-16 |
+| [Tbiny/bili-browsing](https://github.com/Tbiny/bili-browsing) | 刷 B 站：MCP 搜索 + 抽帧总览图 + 语音转写 + Agent Skill，让 DSH / MCP 客户端自主观看 B 站视频并写小结 | JavaScript | 1 | MIT | 2026-12-20 |
 | [ThzxxArt/dsh-search-tools](https://github.com/ThzxxArt/dsh-search-tools) | 为 DeepSeek Harness 提供可插拔的网页搜索与正文抓取：支持 SearXNG 搜索、Readability 正文提取，全部在 Web 设置页完成配置。 | TypeScript | 1 | MIT | 2026-10-25 |
+| [tlz111/wechat-creator](https://github.com/tlz111/wechat-creator) | A DeepSeek Harness skill plugin that turns WeChat article links into original public-diary posts, with fetching, covers, and DOCX/HTML/Markdown packaging. | Python | 1 | MIT | 2026-12-20 |
 | [tuanzhanghao/dsh-bili-mini](https://github.com/tuanzhanghao/dsh-bili-mini) | 在 DSH 侧边栏看 B 站：支持推荐流、1080P、弹幕、扫码登录与历史同步。不消耗 Token。 | JavaScript | 1 | MIT | 2026-11-17 |
 | [tuanzi0v0/dsh-search-picture](https://github.com/tuanzi0v0/dsh-search-picture) | 一款用于DSH的插件，可以直接使用DSH搜索并下载图片 | JavaScript | 1 | MIT | 2026-11-30 |
 | [vacum972/dsh-page-translate](https://github.com/vacum972/dsh-page-translate) | DSH 右侧边栏浏览器的沉浸式双语网页翻译：原文保留、译文插入其下，支持整站自动翻译、滚动续翻与引擎切换 | JavaScript | 1 | MIT | 2026-12-15 |
@@ -512,6 +514,7 @@ DSH 插件全量目录的「网页与浏览器（N–Z）」分册 / The "Web & 
 | [yueyexiayu/dsh-sousuo](https://github.com/yueyexiayu/dsh-sousuo) | DSH desktop search provider: AnySearch with rotating API keys on HTTP 402 | JavaScript | 0 | MIT | 2026-11-10 |
 | [yunweizhao26/dsh-browser-use-skill](https://github.com/yunweizhao26/dsh-browser-use-skill) | Browser Use agent skill for DeepSeek Harness: drive a real Chrome over CDP from a persistent Python REPL. PowerShell-ready, token-budgeted, safe for parallel agents. | PowerShell | 0 | MIT | 2026-11-18 |
 | [YuZtArt/dsh-plugin-background-browser](https://github.com/YuZtArt/dsh-plugin-background-browser) | DeepSeek Harness 后台浏览器插件：Playwright MCP 自动操作、会话隔离、侧栏共享交互，AI 操作优先。适配 DSH 0.1.5-rc.2，中文文档。 | TypeScript | 0 | MIT | 2026-09-16 |
+| [yvaine2007/dsh-free-mini-search](https://github.com/yvaine2007/dsh-free-mini-search) | Minimal keyless web search and fetch for DeepSeek Harness: Bing / DuckDuckGo / SearXNG / AnySearch with fallback and cooldown, direct fetch with SSRF-safe DNS. | JavaScript | 0 | MIT | 2026-12-20 |
 | [ywy-cyber/dsh-free-web-search](https://github.com/ywy-cyber/dsh-free-web-search) | Keyless web search provider for DeepSeek Harness (dsh): Bing, Firecrawl and Exa with language-aware failover. No API key, no billing. | JavaScript | 0 | MIT | 2026-11-13 |
 | [yzyz2022/dsh-conversation-browser](https://github.com/yzyz2022/dsh-conversation-browser) | Per-conversation Chrome/Edge automation for DSH over CDP: each conversation gets an on-demand isolated profile, debug port and marker tab, with eight cdp_* tools for batch steps, saved scripts, page JS, screenshots, pixel/DOM/JS assertions and conversation-scoped tabs. Failed CDP calls are logged to cdp-errors/ incidents for AI analysis. | JavaScript | 0 | MIT | 2026-12-16 |
 | [Z123M/dsh-chrome-suite](https://github.com/Z123M/dsh-chrome-suite) | Chrome browser tools for DeepSeek Harness: page snapshots, real clicks and typing, screenshots, tab control, downloads and DevTools Console/Network, with a pause gate and configurable action allowlists. | JavaScript | 0 | MIT | 2026-11-27 |
