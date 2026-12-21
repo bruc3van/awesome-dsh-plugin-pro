@@ -1,0 +1,50 @@
+{
+  "full_name": "MYTPONS/dsh-project-memory",
+  "originalPosition": 93,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 93,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-21T01:40:08.040Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "247eed7ab3c34eb0b3c321592cfd91ff259ea86928be76e08479cf3097bcf0f3",
+      "url": "https://github.com/MYTPONS/dsh-project-memory/blob/6d6764e915146567b28c5dc2709090fbb7f762b6/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-project-memory",
+      "version": "1.0.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/MYTPONS/dsh-project-memory",
+        "commit": "6d6764e915146567b28c5dc2709090fbb7f762b6"
+      },
+      "manifestSha256": "33e9ff0ea9b1edeea5c7121085b22c1e748859185fdcf5d9d0f10b1bf48173c5",
+      "manifestUrl": "https://github.com/MYTPONS/dsh-project-memory/blob/6d6764e915146567b28c5dc2709090fbb7f762b6/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/MYTPONS/dsh-project-memory",
+    "commit": "6d6764e915146567b28c5dc2709090fbb7f762b6",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "manual_install_review",
+  "finishedAt": "2026-12-21T01:40:09.964Z"
+}

@@ -1,0 +1,50 @@
+{
+  "full_name": "MYTPONS/dsh-backup",
+  "originalPosition": 91,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 91,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-21T01:40:06.505Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "e2878d697f33c82be6bb3b52ff250048fba7ccc3a6517e02841a78cc8552e26b",
+      "url": "https://github.com/MYTPONS/dsh-backup/blob/f5b08fafd52199b9983258c6a4d618e167b565f0/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-backup",
+      "version": "1.0.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/MYTPONS/dsh-backup",
+        "commit": "f5b08fafd52199b9983258c6a4d618e167b565f0"
+      },
+      "manifestSha256": "e116b6f563cbdaaa82cbd27806a52975553dc210b78c5ee56854757ded2318e5",
+      "manifestUrl": "https://github.com/MYTPONS/dsh-backup/blob/f5b08fafd52199b9983258c6a4d618e167b565f0/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/MYTPONS/dsh-backup",
+    "commit": "f5b08fafd52199b9983258c6a4d618e167b565f0",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "manual_install_review",
+  "finishedAt": "2026-12-21T01:40:08.539Z"
+}

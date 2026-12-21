@@ -1,0 +1,50 @@
+{
+  "full_name": "LIUnw/dsh-vibe-coding-workframe",
+  "originalPosition": 69,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 69,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-21T01:39:58.181Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "2b8f1ed626e13600905d4cc73e619d81ce4a4a089f81106ca4e32df91ca73b26",
+      "url": "https://github.com/LIUnw/dsh-vibe-coding-workframe/blob/cf1e9779aa88bc8cb7f76187a01ff6cf776a6196/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "vibe-coding-workframe",
+      "version": "1.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/LIUnw/dsh-vibe-coding-workframe",
+        "commit": "cf1e9779aa88bc8cb7f76187a01ff6cf776a6196"
+      },
+      "manifestSha256": "5c9779b0a363216a88001fd8f69426b57ed895136492bfee85559c2a7a1fece3",
+      "manifestUrl": "https://github.com/LIUnw/dsh-vibe-coding-workframe/blob/cf1e9779aa88bc8cb7f76187a01ff6cf776a6196/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/LIUnw/dsh-vibe-coding-workframe",
+    "commit": "cf1e9779aa88bc8cb7f76187a01ff6cf776a6196",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-21T01:40:00.226Z"
+}

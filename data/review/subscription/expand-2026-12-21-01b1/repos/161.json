@@ -1,0 +1,77 @@
+{
+  "full_name": "MeirinRuan/dsh-workspace-drop",
+  "originalPosition": 161,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 161,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-21T01:40:32.589Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "d0e35b956c1c7fbad79392a4062b25171a9070fc79248fbf510a04ba31facc3f",
+      "url": "https://github.com/MeirinRuan/dsh-workspace-drop/blob/2ef3577dd7eceb98e844fa9b5710abcb41ba73d7/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.zh.md",
+      "sha256": "d2e437dda6e88475d934cb48a49f612112ba8bbbc6e8e674b768934d2470c9d7",
+      "url": "https://github.com/MeirinRuan/dsh-workspace-drop/blob/2ef3577dd7eceb98e844fa9b5710abcb41ba73d7/README.zh.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-workspace-drop",
+      "version": "0.1.2",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/MeirinRuan/dsh-workspace-drop",
+        "commit": "2ef3577dd7eceb98e844fa9b5710abcb41ba73d7"
+      },
+      "manifestSha256": "2a25c251f7af9ed8ebf5171916796871768084dabfc281e105c357a82d306ab7",
+      "manifestUrl": "https://github.com/MeirinRuan/dsh-workspace-drop/blob/2ef3577dd7eceb98e844fa9b5710abcb41ba73d7/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": "^0.2.3-alpha.2 || >=0.3.0-0 <0.4.0-0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": false,
+      "plugin": {
+        "name": "dsh-workspace-drop",
+        "versions": [
+          {
+            "version": "0.1.2",
+            "publishTimestamp": 1797053517,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/MeirinRuan/dsh-workspace-drop",
+              "commit": "2ef3577dd7eceb98e844fa9b5710abcb41ba73d7"
+            },
+            "engines": {
+              "dsh": "^0.2.3-alpha.2 || >=0.3.0-0 <0.4.0-0"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/MeirinRuan/dsh-workspace-drop",
+    "commit": "2ef3577dd7eceb98e844fa9b5710abcb41ba73d7",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-21T01:40:34.964Z"
+}

@@ -1,0 +1,50 @@
+{
+  "full_name": "Cherzing/dsh-grove-theme",
+  "originalPosition": 18,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 18,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-21T01:39:38.537Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "773d66535ae77a0d89e4271a2be3f8a57b34e29b777189ab532d3d2b1e726a21",
+      "url": "https://github.com/Cherzing/dsh-grove-theme/blob/836c4e326e5a0b140b974b9ab2239415ad708d8f/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@local/grove-theme",
+      "version": "0.2.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Cherzing/dsh-grove-theme",
+        "commit": "836c4e326e5a0b140b974b9ab2239415ad708d8f"
+      },
+      "manifestSha256": "3d23896101c78ac7f07164e6bac06d193154fd58eff9765638adccd24d0c4077",
+      "manifestUrl": "https://github.com/Cherzing/dsh-grove-theme/blob/836c4e326e5a0b140b974b9ab2239415ad708d8f/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Cherzing/dsh-grove-theme",
+    "commit": "836c4e326e5a0b140b974b9ab2239415ad708d8f",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-21T01:39:40.483Z"
+}

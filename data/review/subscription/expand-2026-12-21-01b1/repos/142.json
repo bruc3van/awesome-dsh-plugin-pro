@@ -1,0 +1,74 @@
+{
+  "full_name": "Matrevi/awesome-tdx-finance-toolbox",
+  "originalPosition": 142,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 142,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-21T01:40:24.876Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "13534805a7c5adcd0d20f44e81faa352da286c0529387d0f07de90d06bab27a2",
+      "url": "https://github.com/Matrevi/awesome-tdx-finance-toolbox/blob/53444f4f89080cc5eb4e73ce5dc8392054b5c5e4/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    },
+    {
+      "path": "README.zh-CN.md",
+      "sha256": "75f3d3daf8e3d7f2512bec4586800be8c5f4f96e3e0c09144615cd07f63d3235",
+      "url": "https://github.com/Matrevi/awesome-tdx-finance-toolbox/blob/53444f4f89080cc5eb4e73ce5dc8392054b5c5e4/README.zh-CN.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    },
+    {
+      "path": "tests/hosts/README.md",
+      "sha256": "c6406e7e407b9b1b4d358a6bef299b00ec52754de5717142f8548168537860c6",
+      "url": "https://github.com/Matrevi/awesome-tdx-finance-toolbox/blob/53444f4f89080cc5eb4e73ce5dc8392054b5c5e4/tests/hosts/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    },
+    {
+      "path": "tests/README.md",
+      "sha256": "7f39b7c229a35291b11662b631807457053174e43862f9470516b0290fe2754b",
+      "url": "https://github.com/Matrevi/awesome-tdx-finance-toolbox/blob/53444f4f89080cc5eb4e73ce5dc8392054b5c5e4/tests/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-tdx-finance-toolbox",
+      "path": "adapters/dsh",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Matrevi/awesome-tdx-finance-toolbox",
+        "commit": "53444f4f89080cc5eb4e73ce5dc8392054b5c5e4",
+        "path": "adapters/dsh"
+      },
+      "manifestSha256": "11e8a818750b9c5125f5989ec707c0640f57db67cab5f13a7ee439f51c5548a5",
+      "manifestUrl": "https://github.com/Matrevi/awesome-tdx-finance-toolbox/blob/53444f4f89080cc5eb4e73ce5dc8392054b5c5e4/adapters/dsh/package.json",
+      "status": "invalid_manifest",
+      "reason": "$.plugins[0].versions[0].version must be a string with a non-whitespace character"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Matrevi/awesome-tdx-finance-toolbox",
+    "commit": "53444f4f89080cc5eb4e73ce5dc8392054b5c5e4",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "manual_install_review",
+  "finishedAt": "2026-12-21T01:40:28.464Z"
+}

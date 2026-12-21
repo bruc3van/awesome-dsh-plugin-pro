@@ -1,0 +1,69 @@
+{
+  "full_name": "DevourerM/Deepseek-harness-issue-list",
+  "originalPosition": 30,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 30,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-21T01:39:43.418Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "3edc46d78749a3d2f2a63328e754cfe2bf000228256b396e26c0a936624cf840",
+      "url": "https://github.com/DevourerM/Deepseek-harness-issue-list/blob/018b00018035f4ff1679a739adc11ee48d9c4ed4/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-project-issues",
+      "version": "0.2.1",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/DevourerM/Deepseek-harness-issue-list",
+        "commit": "018b00018035f4ff1679a739adc11ee48d9c4ed4"
+      },
+      "manifestSha256": "6aa4b13ec4b133b8c643657f701ec3b34c3bf737ab694182f72ee5bed6f99fdd",
+      "manifestUrl": "https://github.com/DevourerM/Deepseek-harness-issue-list/blob/018b00018035f4ff1679a739adc11ee48d9c4ed4/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": "^0.3.0-rc.4",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": false,
+      "plugin": {
+        "name": "dsh-project-issues",
+        "versions": [
+          {
+            "version": "0.2.1",
+            "publishTimestamp": 1797724387,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/DevourerM/Deepseek-harness-issue-list",
+              "commit": "018b00018035f4ff1679a739adc11ee48d9c4ed4"
+            },
+            "engines": {
+              "dsh": "^0.3.0-rc.4"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/DevourerM/Deepseek-harness-issue-list",
+    "commit": "018b00018035f4ff1679a739adc11ee48d9c4ed4",
+    "releaseTags": 3,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-21T01:39:45.270Z"
+}

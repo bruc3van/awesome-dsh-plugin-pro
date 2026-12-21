@@ -1,0 +1,69 @@
+{
+  "full_name": "Making-acid/dsh-approval-preflight",
+  "originalPosition": 131,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 131,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-21T01:40:20.730Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "ac125521ffede787e2e67f0c8a902a28a9b58b8af8e4bada1399e6cc71a025b9",
+      "url": "https://github.com/Making-acid/dsh-approval-preflight/blob/d916405673bc975d74a12bdd432fbbd2c234324e/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-approval-preflight",
+      "version": "2.1.4",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Making-acid/dsh-approval-preflight",
+        "commit": "d916405673bc975d74a12bdd432fbbd2c234324e"
+      },
+      "manifestSha256": "88a5955b167242d935ff5644431c0193ea44ed845685216c3d5871dd033c1d35",
+      "manifestUrl": "https://github.com/Making-acid/dsh-approval-preflight/blob/d916405673bc975d74a12bdd432fbbd2c234324e/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.0-rc.2 <0.3.0-0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-approval-preflight",
+        "versions": [
+          {
+            "version": "2.1.4",
+            "publishTimestamp": 1797529662,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Making-acid/dsh-approval-preflight",
+              "commit": "d916405673bc975d74a12bdd432fbbd2c234324e"
+            },
+            "engines": {
+              "dsh": ">=0.2.0-rc.2 <0.3.0-0"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Making-acid/dsh-approval-preflight",
+    "commit": "d916405673bc975d74a12bdd432fbbd2c234324e",
+    "releaseTags": 2,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-21T01:40:22.761Z"
+}

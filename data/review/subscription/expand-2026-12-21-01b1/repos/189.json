@@ -1,0 +1,78 @@
+{
+  "full_name": "MeliodasYa/dsh-paper-desk",
+  "originalPosition": 189,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 189,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-21T01:40:42.094Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "99c69b3efc084f8ae5ebb20442d0ba76bcdf51208c4eaff3ed39befdba746cd6",
+      "url": "https://github.com/MeliodasYa/dsh-paper-desk/blob/64f7fb8d34f13cb16eaa8433e3dc728b504a56ed/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "https://github.com/MeliodasYa/dsh-paper-desk",
+          "command": "dsh plugin --profile web add github:MeliodasYa/dsh-paper-desk",
+          "profile": "web"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-paper-desk",
+      "version": "0.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/MeliodasYa/dsh-paper-desk",
+        "commit": "64f7fb8d34f13cb16eaa8433e3dc728b504a56ed"
+      },
+      "manifestSha256": "f4d7e10d1d27b812e0452865079991821af67e99ea747a5fc839a265af817ddd",
+      "manifestUrl": "https://github.com/MeliodasYa/dsh-paper-desk/blob/64f7fb8d34f13cb16eaa8433e3dc728b504a56ed/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-paper-desk",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1796645599,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/MeliodasYa/dsh-paper-desk",
+              "commit": "64f7fb8d34f13cb16eaa8433e3dc728b504a56ed"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "https://github.com/MeliodasYa/dsh-paper-desk",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/MeliodasYa/dsh-paper-desk",
+    "commit": "64f7fb8d34f13cb16eaa8433e3dc728b504a56ed",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-21T01:40:43.928Z"
+}

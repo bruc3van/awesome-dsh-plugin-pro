@@ -1,0 +1,77 @@
+{
+  "full_name": "MacilyDots/dsh-turn-chime",
+  "originalPosition": 105,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 105,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-21T01:40:11.898Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "2f5fa86ffa4696cc4658bc04f02ebd793189c7831b9e14caee789c640e2e07e1",
+      "url": "https://github.com/MacilyDots/dsh-turn-chime/blob/cf03e947f67f60e925e2c6bf329dc73d251fff78/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.zh-CN.md",
+      "sha256": "595522439d49ff146d570eac92009d23c2cff3bc60fe946db44520bc5606b72d",
+      "url": "https://github.com/MacilyDots/dsh-turn-chime/blob/cf03e947f67f60e925e2c6bf329dc73d251fff78/README.zh-CN.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-turn-chime",
+      "version": "0.2.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/MacilyDots/dsh-turn-chime",
+        "commit": "cf03e947f67f60e925e2c6bf329dc73d251fff78"
+      },
+      "manifestSha256": "c4be112044ff15dcab81e50e05206684364d699d37a18f34b08a90fbcec5900f",
+      "manifestUrl": "https://github.com/MacilyDots/dsh-turn-chime/blob/cf03e947f67f60e925e2c6bf329dc73d251fff78/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.2-rc.1 <0.3.0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-turn-chime",
+        "versions": [
+          {
+            "version": "0.2.0",
+            "publishTimestamp": 1795332075,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/MacilyDots/dsh-turn-chime",
+              "commit": "cf03e947f67f60e925e2c6bf329dc73d251fff78"
+            },
+            "engines": {
+              "dsh": ">=0.2.2-rc.1 <0.3.0"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/MacilyDots/dsh-turn-chime",
+    "commit": "cf03e947f67f60e925e2c6bf329dc73d251fff78",
+    "releaseTags": 2,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-21T01:40:14.302Z"
+}

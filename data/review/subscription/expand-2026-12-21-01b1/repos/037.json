@@ -1,0 +1,94 @@
+{
+  "full_name": "Estrella081211/dsh-session-courier",
+  "originalPosition": 37,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 37,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-21T01:39:47.099Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "ee9dcfb8c264c11e144c300260fcc49123ed1fa63cbc5c0126cfb3a0ea3a623c",
+      "url": "https://github.com/Estrella081211/dsh-session-courier/blob/e7ab4594c24b0758cf5c69d3bd402895f27edcc0/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "https://github.com/Estrella081211/dsh-session-courier",
+          "command": "dsh plugin add github:Estrella081211/dsh-session-courier",
+          "profile": "default"
+        },
+        {
+          "install": "dsh-session-courier",
+          "command": "dsh plugin add dsh-session-courier",
+          "profile": "default"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-session-courier",
+      "version": "0.2.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Estrella081211/dsh-session-courier",
+        "commit": "e7ab4594c24b0758cf5c69d3bd402895f27edcc0"
+      },
+      "manifestSha256": "52ccc31576581bb4e988900bd248b1ffa86c3aa7cd35eaa897ef0609da11fb89",
+      "manifestUrl": "https://github.com/Estrella081211/dsh-session-courier/blob/e7ab4594c24b0758cf5c69d3bd402895f27edcc0/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-session-courier",
+        "versions": [
+          {
+            "version": "0.2.0",
+            "publishTimestamp": 1797662640,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Estrella081211/dsh-session-courier",
+              "commit": "e7ab4594c24b0758cf5c69d3bd402895f27edcc0"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "target": "dsh-session-courier",
+      "origin": "npm",
+      "status": "source_not_found",
+      "reason": "npm registry 404"
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "https://github.com/Estrella081211/dsh-session-courier",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    },
+    {
+      "code": "documented_target_not_mapped",
+      "target": "dsh-session-courier",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Estrella081211/dsh-session-courier",
+    "commit": "e7ab4594c24b0758cf5c69d3bd402895f27edcc0",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-21T01:39:49.128Z"
+}

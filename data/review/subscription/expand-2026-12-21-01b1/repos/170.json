@@ -1,0 +1,66 @@
+{
+  "full_name": "MeliodasYa/dsh-deserialize-guard",
+  "originalPosition": 170,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 170,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-21T01:40:35.956Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "0de4ea40c87c8e6f0f99055a5bf95e75a94ce3b3a81e2428485215fb28cc205e",
+      "url": "https://github.com/MeliodasYa/dsh-deserialize-guard/blob/c5dedc0a58f1c1acd392465b42c2f08e3267630d/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-deserialize-guard",
+      "version": "0.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/MeliodasYa/dsh-deserialize-guard",
+        "commit": "c5dedc0a58f1c1acd392465b42c2f08e3267630d"
+      },
+      "manifestSha256": "0e7d9a65166960ca837bee5d56e1e865f426c72a7a78bcaf57247b027fceb59e",
+      "manifestUrl": "https://github.com/MeliodasYa/dsh-deserialize-guard/blob/c5dedc0a58f1c1acd392465b42c2f08e3267630d/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-deserialize-guard",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1797492638,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/MeliodasYa/dsh-deserialize-guard",
+              "commit": "c5dedc0a58f1c1acd392465b42c2f08e3267630d"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/MeliodasYa/dsh-deserialize-guard",
+    "commit": "c5dedc0a58f1c1acd392465b42c2f08e3267630d",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-21T01:40:37.851Z"
+}

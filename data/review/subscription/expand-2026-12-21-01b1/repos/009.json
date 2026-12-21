@@ -1,0 +1,103 @@
+{
+  "full_name": "lyh20073/orca-intelligent-ui",
+  "originalPosition": 9,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 9,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-21T01:39:31.724Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "acccb666396ccd45336f34a4b4d49f268d2afad26d10f03702580083c51a2218",
+      "url": "https://github.com/lyh20073/orca-intelligent-ui/blob/d80a6caf9ed73679f775a2729694319d500b9a6f/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    },
+    {
+      "path": "README.zh-CN.md",
+      "sha256": "9681f8357ec95cfc165fd49be880a4c7a82196391a24137916d451f82fa0eb0e",
+      "url": "https://github.com/lyh20073/orca-intelligent-ui/blob/d80a6caf9ed73679f775a2729694319d500b9a6f/README.zh-CN.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    },
+    {
+      "path": "dsh/README.md",
+      "sha256": "d7333a4c5582ae5ecc485815cb266d84ac3394f2c6f74cbe5cde3bc2049fa410",
+      "url": "https://github.com/lyh20073/orca-intelligent-ui/blob/d80a6caf9ed73679f775a2729694319d500b9a6f/dsh/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-intelligent-ui",
+      "version": "4.4.0",
+      "path": "dsh",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/lyh20073/orca-intelligent-ui",
+        "commit": "d80a6caf9ed73679f775a2729694319d500b9a6f",
+        "path": "dsh"
+      },
+      "manifestSha256": "5686184fb2e57804e539a5b27fd9cdf1d6e99c7f67b30a86193109c2f639d023",
+      "manifestUrl": "https://github.com/lyh20073/orca-intelligent-ui/blob/d80a6caf9ed73679f775a2729694319d500b9a6f/dsh/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-intelligent-ui",
+      "version": "4.4.0",
+      "path": "packages/dsh-intelligent-ui",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/lyh20073/orca-intelligent-ui",
+        "commit": "d80a6caf9ed73679f775a2729694319d500b9a6f",
+        "path": "packages/dsh-intelligent-ui"
+      },
+      "manifestSha256": "d7fbef53ec269f15bd2ee0e21579a660188cf008f48ceaf43e5a2ef9ac3ba133",
+      "manifestUrl": "https://github.com/lyh20073/orca-intelligent-ui/blob/d80a6caf9ed73679f775a2729694319d500b9a6f/packages/dsh-intelligent-ui/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.2-rc.2 <0.4.0-0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-intelligent-ui",
+        "versions": [
+          {
+            "version": "4.4.0",
+            "publishTimestamp": 1797801584,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/lyh20073/orca-intelligent-ui",
+              "commit": "d80a6caf9ed73679f775a2729694319d500b9a6f",
+              "path": "packages/dsh-intelligent-ui"
+            },
+            "engines": {
+              "dsh": ">=0.2.2-rc.2 <0.4.0-0"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/lyh20073/orca-intelligent-ui",
+    "commit": "d80a6caf9ed73679f775a2729694319d500b9a6f",
+    "releaseTags": 14,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-21T01:39:35.792Z"
+}

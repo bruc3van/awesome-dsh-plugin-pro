@@ -1,0 +1,163 @@
+{
+  "full_name": "Leesheng-999/dsh-tap-choice",
+  "originalPosition": 71,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 71,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-21T01:39:59.287Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "9eb244bcbaa0c3e6ea18e320ee426ff54ed9f3fc9120a2760594e5fda7b88882",
+      "url": "https://github.com/Leesheng-999/dsh-tap-choice/blob/42a27a2d813f4a31d2fb1d94755b5247ff5d1317/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "dsh-tap-choice",
+          "command": "dsh plugin --profile web add dsh-tap-choice",
+          "profile": "web"
+        }
+      ]
+    },
+    {
+      "path": "README.zh.md",
+      "sha256": "1335d2da788fc0045ab4cf8ccd7f811973339ea9458298e1a156f80337d09af7",
+      "url": "https://github.com/Leesheng-999/dsh-tap-choice/blob/42a27a2d813f4a31d2fb1d94755b5247ff5d1317/README.zh.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "dsh-tap-choice",
+          "command": "dsh plugin --profile web add dsh-tap-choice",
+          "profile": "web"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-tap-choice",
+      "version": "1.2.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Leesheng-999/dsh-tap-choice",
+        "commit": "42a27a2d813f4a31d2fb1d94755b5247ff5d1317"
+      },
+      "manifestSha256": "287c0160ca7a2ca0c14ef8701405a264612e09b6b845b3596687f8b64756a00d",
+      "manifestUrl": "https://github.com/Leesheng-999/dsh-tap-choice/blob/42a27a2d813f4a31d2fb1d94755b5247ff5d1317/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.2-rc.5 <0.3.0-0 || >=0.3.0-rc.3 <0.4.0-0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-tap-choice",
+        "versions": [
+          {
+            "version": "1.2.0",
+            "publishTimestamp": 1797668494,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Leesheng-999/dsh-tap-choice",
+              "commit": "42a27a2d813f4a31d2fb1d94755b5247ff5d1317"
+            },
+            "engines": {
+              "dsh": ">=0.2.2-rc.5 <0.3.0-0 || >=0.3.0-rc.3 <0.4.0-0"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "target": "dsh-tap-choice",
+      "origin": "npm",
+      "name": "dsh-tap-choice",
+      "status": "eligible_metadata",
+      "plugin": {
+        "name": "dsh-tap-choice",
+        "title": {
+          "en": "Tap Choice",
+          "zh": "點選項"
+        },
+        "description": {
+          "en": "A choice fence becomes big tappable buttons; a tap writes the sentence into the composer and never sends it for you. The bundled tap-choice skill tells the model when to offer them.",
+          "zh": "把 choice 區塊變成可點的大按鈕：點一下只把那句話放進輸入區，不會替你送出；內建 tap-choice skill，模型知道什麼時候該給選項。"
+        },
+        "homepage": "https://github.com/Leesheng-999/dsh-tap-choice#readme",
+        "repository": {
+          "url": "https://github.com/Leesheng-999/dsh-tap-choice"
+        },
+        "metadata": {
+          "keywords": [
+            "dsh-plugin",
+            "deepseek-harness",
+            "dsh",
+            "choice",
+            "buttons",
+            "skill",
+            "composer"
+          ]
+        },
+        "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCIgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IlRhcHBhYmxlIGNob2ljZSBidXR0b25zIj48cmVjdCB4PSI0IiB5PSI3IiB3aWR0aD0iNTYiIGhlaWdodD0iMTUiIHJ4PSI3LjUiIGZpbGw9IiM0ZjdmZjAiLz48Y2lyY2xlIGN4PSIxNiIgY3k9IjE0LjUiIHI9IjMuMiIgZmlsbD0iI2ZmZmZmZiIgb3BhY2l0eT0iMC45NSIvPjxyZWN0IHg9IjI1IiB5PSIxMi42IiB3aWR0aD0iMjYiIGhlaWdodD0iMy44IiByeD0iMS45IiBmaWxsPSIjZmZmZmZmIiBvcGFjaXR5PSIwLjkiLz48cmVjdCB4PSI0IiB5PSIyNSIgd2lkdGg9IjU2IiBoZWlnaHQ9IjE1IiByeD0iNy41IiBmaWxsPSJub25lIiBzdHJva2U9IiM5NmEwYjIiIHN0cm9rZS13aWR0aD0iMi42Ii8+PGNpcmNsZSBjeD0iMTYiIGN5PSIzMi41IiByPSIzLjIiIGZpbGw9IiM5NmEwYjIiLz48cmVjdCB4PSIyNSIgeT0iMzAuNiIgd2lkdGg9IjIwIiBoZWlnaHQ9IjMuOCIgcng9IjEuOSIgZmlsbD0iIzk2YTBiMiIvPjxyZWN0IHg9IjQiIHk9IjQzIiB3aWR0aD0iNTYiIGhlaWdodD0iMTUiIHJ4PSI3LjUiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzk2YTBiMiIgc3Ryb2tlLXdpZHRoPSIyLjYiLz48Y2lyY2xlIGN4PSIxNiIgY3k9IjUwLjUiIHI9IjMuMiIgZmlsbD0iIzk2YTBiMiIvPjxyZWN0IHg9IjI1IiB5PSI0OC42IiB3aWR0aD0iMjMiIGhlaWdodD0iMy44IiByeD0iMS45IiBmaWxsPSIjOTZhMGIyIi8+PC9zdmc+",
+        "versions": [
+          {
+            "version": "1.2.0",
+            "publishTimestamp": 1797667256,
+            "source": {
+              "type": "npm"
+            },
+            "engines": {
+              "dsh": ">=0.2.2-rc.5 <0.3.0-0 || >=0.3.0-rc.3 <0.4.0-0"
+            }
+          }
+        ]
+      },
+      "registrySha256": "5fba22a14c149e4d2681d1c0d3ed38d3d6a098013a69d29a626edf93d3058d76",
+      "evidence": [
+        {
+          "name": "dsh-tap-choice",
+          "version": "1.2.0",
+          "tarball": "https://registry.npmjs.org/dsh-tap-choice/-/dsh-tap-choice-1.2.0.tgz",
+          "integrity": "sha512-FVqdIVjyzXEWHZ6b7Ze589q8L20UfGIG4hHGslorD7h8izO7kfjKJaYcqoBjlhICISHgtRfIqSO+jHq4LU+e6Q=="
+        }
+      ],
+      "diagnostics": [
+        {
+          "name": "dsh-tap-choice",
+          "code": "icon_optimized",
+          "status": "info",
+          "reason": "内嵌 SVG 图标精简或转为不超过 72px 的 WebP",
+          "inputSha256": "fd90b7d5939cb6afe72ea458f3d20b7b8d4fadab14d1d56363f42ed2d660a8be",
+          "outputSha256": "ef351a66600b4c7cd1d8028a6d0116e9257c770de587aa4986fdd14fb68b8abe",
+          "inputBytes": 824,
+          "outputBytes": 795
+        }
+      ],
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "dsh-tap-choice",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Leesheng-999/dsh-tap-choice",
+    "commit": "42a27a2d813f4a31d2fb1d94755b5247ff5d1317",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-21T01:40:01.859Z"
+}

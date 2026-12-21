@@ -1,0 +1,66 @@
+{
+  "full_name": "InformationDS/dsh-claude-threads",
+  "originalPosition": 57,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 57,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-21T01:39:54.041Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "c9dd143fa6b5f84c5b0cbe82d9abe3a6199f5ffe04d82b6081c219ffc5b7de08",
+      "url": "https://github.com/InformationDS/dsh-claude-threads/blob/306200a4f8551fcfa60742632db42196fe96463f/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.en.md",
+      "sha256": "7f64f6008069c34345f0976e5f5e5dfd3c901af2c9dcf51ce055d7c0a74d08ce",
+      "url": "https://github.com/InformationDS/dsh-claude-threads/blob/306200a4f8551fcfa60742632db42196fe96463f/README.en.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "docs/README.md",
+      "sha256": "04371ae1587c1e21df51b966569699915d29ae756175d74ce652465b4d25e710",
+      "url": "https://github.com/InformationDS/dsh-claude-threads/blob/306200a4f8551fcfa60742632db42196fe96463f/docs/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@local/claude-coordinate",
+      "version": "1.0.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/InformationDS/dsh-claude-threads",
+        "commit": "306200a4f8551fcfa60742632db42196fe96463f"
+      },
+      "manifestSha256": "0871aae9d14a89869a1d1a486306614997b2f25f9decd75ee6404a3933a49e23",
+      "manifestUrl": "https://github.com/InformationDS/dsh-claude-threads/blob/306200a4f8551fcfa60742632db42196fe96463f/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/InformationDS/dsh-claude-threads",
+    "commit": "306200a4f8551fcfa60742632db42196fe96463f",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-21T01:39:56.939Z"
+}

@@ -1,0 +1,66 @@
+{
+  "full_name": "Makesupper/dsh-plugin-whale",
+  "originalPosition": 129,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 129,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-21T01:40:20.292Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "6635fbe965bc703e72a1e5e7a2e3c3655d46cf9851ad6d550cdd49c517ee0f32",
+      "url": "https://github.com/Makesupper/dsh-plugin-whale/blob/7c11374812b61ca4d6a4ae395b8ca66a2bee2fb9/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-plugin-whale",
+      "version": "0.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Makesupper/dsh-plugin-whale",
+        "commit": "7c11374812b61ca4d6a4ae395b8ca66a2bee2fb9"
+      },
+      "manifestSha256": "0afddd08618755517b5c58dfe4b33a5b5367e53a07d0d00a4bf0039b36dce015",
+      "manifestUrl": "https://github.com/Makesupper/dsh-plugin-whale/blob/7c11374812b61ca4d6a4ae395b8ca66a2bee2fb9/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-plugin-whale",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1793715672,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Makesupper/dsh-plugin-whale",
+              "commit": "7c11374812b61ca4d6a4ae395b8ca66a2bee2fb9"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Makesupper/dsh-plugin-whale",
+    "commit": "7c11374812b61ca4d6a4ae395b8ca66a2bee2fb9",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-21T01:40:22.308Z"
+}

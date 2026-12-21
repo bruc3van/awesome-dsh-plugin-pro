@@ -1,0 +1,74 @@
+{
+  "full_name": "LunaVeL-Li/dsh-balance",
+  "originalPosition": 85,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 85,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-21T01:40:04.402Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "4a2d71b49df6f30af8ed46e9b9909f5f9fce13d7bd070bb4dcfd461540c91330",
+      "url": "https://github.com/LunaVeL-Li/dsh-balance/blob/3179873499474c61b9fbb8f1b028623195aa1ce4/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    },
+    {
+      "path": "README.en.md",
+      "sha256": "1176d4ed60ddc740a763c5ba4dd82ca47a373a4a09974f21868fb2c13bb599ec",
+      "url": "https://github.com/LunaVeL-Li/dsh-balance/blob/3179873499474c61b9fbb8f1b028623195aa1ce4/README.en.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-balance",
+      "version": "0.1.3",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/LunaVeL-Li/dsh-balance",
+        "commit": "3179873499474c61b9fbb8f1b028623195aa1ce4"
+      },
+      "manifestSha256": "52e4701725c0db96a03300d556b895127b8fe16ec8610033f73341caf4631158",
+      "manifestUrl": "https://github.com/LunaVeL-Li/dsh-balance/blob/3179873499474c61b9fbb8f1b028623195aa1ce4/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-balance",
+        "versions": [
+          {
+            "version": "0.1.3",
+            "publishTimestamp": 1797753908,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/LunaVeL-Li/dsh-balance",
+              "commit": "3179873499474c61b9fbb8f1b028623195aa1ce4"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/LunaVeL-Li/dsh-balance",
+    "commit": "3179873499474c61b9fbb8f1b028623195aa1ce4",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-21T01:40:06.736Z"
+}

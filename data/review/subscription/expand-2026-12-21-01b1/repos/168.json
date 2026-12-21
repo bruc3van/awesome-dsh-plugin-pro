@@ -1,0 +1,66 @@
+{
+  "full_name": "MeliodasYa/dsh-cycle-breaker",
+  "originalPosition": 168,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 168,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-21T01:40:35.443Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "660dc414dddb3475fba0bea944ea4037c080782739a123016d5931fd395b7efe",
+      "url": "https://github.com/MeliodasYa/dsh-cycle-breaker/blob/1aea6d67a74ff19c4fb6a6cb9f64871c00689431/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-cycle-breaker",
+      "version": "0.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/MeliodasYa/dsh-cycle-breaker",
+        "commit": "1aea6d67a74ff19c4fb6a6cb9f64871c00689431"
+      },
+      "manifestSha256": "6ca631f0eae8d663b0974662704f4dccc8cdfb9d39bcd1e91f843ee210ec8b1a",
+      "manifestUrl": "https://github.com/MeliodasYa/dsh-cycle-breaker/blob/1aea6d67a74ff19c4fb6a6cb9f64871c00689431/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-cycle-breaker",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1797483781,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/MeliodasYa/dsh-cycle-breaker",
+              "commit": "1aea6d67a74ff19c4fb6a6cb9f64871c00689431"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/MeliodasYa/dsh-cycle-breaker",
+    "commit": "1aea6d67a74ff19c4fb6a6cb9f64871c00689431",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-21T01:40:37.455Z"
+}

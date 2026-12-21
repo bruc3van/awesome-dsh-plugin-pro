@@ -1,0 +1,50 @@
+{
+  "full_name": "Icms99/dsh-loaded-skills",
+  "originalPosition": 56,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 56,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-21T01:39:53.832Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "f484657eb18b330c7cbdf7355fcbb174e2e300fbc2b331bdb0f6af49c6a7cdb0",
+      "url": "https://github.com/Icms99/dsh-loaded-skills/blob/1ff2ad9421443ad7e1766c82c027ff461f08369d/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@local/dsh-loaded-skills",
+      "version": "1.0.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Icms99/dsh-loaded-skills",
+        "commit": "1ff2ad9421443ad7e1766c82c027ff461f08369d"
+      },
+      "manifestSha256": "491ac8d29a2825b191cc7d8f504cf043f8c1021bca17817a36760fbc2d19b687",
+      "manifestUrl": "https://github.com/Icms99/dsh-loaded-skills/blob/1ff2ad9421443ad7e1766c82c027ff461f08369d/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Icms99/dsh-loaded-skills",
+    "commit": "1ff2ad9421443ad7e1766c82c027ff461f08369d",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-21T01:39:55.776Z"
+}

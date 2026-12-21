@@ -1,0 +1,81 @@
+{
+  "full_name": "MaHongang/dsh-paste-to-file",
+  "originalPosition": 98,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 98,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-21T01:40:08.833Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "533ee02f498d17b168056e95ab8fe0d7c885b66fd78a5c18429d2b90ca2866fc",
+      "url": "https://github.com/MaHongang/dsh-paste-to-file/blob/b753fe664f84a54ddadccf913220e0db912a1c4b/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "git+https://github.com/MaHongang/dsh-paste-to-file.git",
+          "command": "dsh plugin add \"git+https://github.com/MaHongang/dsh-paste-to-file.git\"",
+          "profile": "default"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-paste-to-file",
+      "version": "1.0.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/MaHongang/dsh-paste-to-file",
+        "commit": "b753fe664f84a54ddadccf913220e0db912a1c4b"
+      },
+      "manifestSha256": "ce5fae21ccd6e8d89c4e97f9777ec600ad770ad5cfdb7fbc5148755bf12d5950",
+      "manifestUrl": "https://github.com/MaHongang/dsh-paste-to-file/blob/b753fe664f84a54ddadccf913220e0db912a1c4b/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.2-rc.5",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-paste-to-file",
+        "versions": [
+          {
+            "version": "1.0.0",
+            "publishTimestamp": 1795246142,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/MaHongang/dsh-paste-to-file",
+              "commit": "b753fe664f84a54ddadccf913220e0db912a1c4b"
+            },
+            "engines": {
+              "dsh": ">=0.2.2-rc.5"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "git+https://github.com/MaHongang/dsh-paste-to-file.git",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/MaHongang/dsh-paste-to-file",
+    "commit": "b753fe664f84a54ddadccf913220e0db912a1c4b",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-21T01:40:10.777Z"
+}

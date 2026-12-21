@@ -1,0 +1,69 @@
+{
+  "full_name": "Lokkie-s-Org/dsh-avs-toolkit",
+  "originalPosition": 83,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 83,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-21T01:40:03.801Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "7b981781313d102a758998b85926434c051a61709d1da7d5affd6c847f826129",
+      "url": "https://github.com/Lokkie-s-Org/dsh-avs-toolkit/blob/9d56baab367097d2cdea4439593d992f19d93b77/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@lokkie-s-org/dsh-avs-toolkit",
+      "version": "0.2.2",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Lokkie-s-Org/dsh-avs-toolkit",
+        "commit": "9d56baab367097d2cdea4439593d992f19d93b77"
+      },
+      "manifestSha256": "fb7389cb592b892c17a58b9e6063d842096a1c0fb46120bf9666f1c9d66584b0",
+      "manifestUrl": "https://github.com/Lokkie-s-Org/dsh-avs-toolkit/blob/9d56baab367097d2cdea4439593d992f19d93b77/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": "0.3.0-rc.4",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": false,
+      "plugin": {
+        "name": "@lokkie-s-org/dsh-avs-toolkit",
+        "versions": [
+          {
+            "version": "0.2.2",
+            "publishTimestamp": 1797743566,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Lokkie-s-Org/dsh-avs-toolkit",
+              "commit": "9d56baab367097d2cdea4439593d992f19d93b77"
+            },
+            "engines": {
+              "dsh": "0.3.0-rc.4"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Lokkie-s-Org/dsh-avs-toolkit",
+    "commit": "9d56baab367097d2cdea4439593d992f19d93b77",
+    "releaseTags": 5,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-21T01:40:05.825Z"
+}

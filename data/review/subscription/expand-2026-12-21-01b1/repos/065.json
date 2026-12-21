@@ -1,0 +1,58 @@
+{
+  "full_name": "KevM06/dsh-reminisce",
+  "originalPosition": 65,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 65,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-21T01:39:56.940Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "441a893c02a473d1b81c1ee09b79b4d18fe95ef051ea428bb93288a61541fd71",
+      "url": "https://github.com/KevM06/dsh-reminisce/blob/f5f4bb726ec2b67682de8b55c4661508fb61794a/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    },
+    {
+      "path": "adapters/whale01/README.md",
+      "sha256": "b585dfba12a0f9cf765422e7c38bfd6c56d347d29248481aa9d1c898ad6102a8",
+      "url": "https://github.com/KevM06/dsh-reminisce/blob/f5f4bb726ec2b67682de8b55c4661508fb61794a/adapters/whale01/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-reminisce",
+      "version": "0.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/KevM06/dsh-reminisce",
+        "commit": "f5f4bb726ec2b67682de8b55c4661508fb61794a"
+      },
+      "manifestSha256": "ef90775faec0b678f2ee192e4963352a914dad3803bfbf311c677b591467d555",
+      "manifestUrl": "https://github.com/KevM06/dsh-reminisce/blob/f5f4bb726ec2b67682de8b55c4661508fb61794a/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/KevM06/dsh-reminisce",
+    "commit": "f5f4bb726ec2b67682de8b55c4661508fb61794a",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "manual_install_review",
+  "finishedAt": "2026-12-21T01:39:59.287Z"
+}

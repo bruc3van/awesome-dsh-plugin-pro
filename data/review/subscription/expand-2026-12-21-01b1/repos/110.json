@@ -1,0 +1,50 @@
+{
+  "full_name": "MadeSpark/dsh-context-preserve",
+  "originalPosition": 110,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 110,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-21T01:40:13.490Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "e3d6ce09179cbce9b397d3c8e653355db0bc7bbf1a4fb87698159d1f11c7493f",
+      "url": "https://github.com/MadeSpark/dsh-context-preserve/blob/137591a1374267a8ef5d71706308cc2e75899cfb/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@local/dsh-context-preserve",
+      "version": "1.0.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/MadeSpark/dsh-context-preserve",
+        "commit": "137591a1374267a8ef5d71706308cc2e75899cfb"
+      },
+      "manifestSha256": "ef06d2cf3a4a8f58b4e4cf405334d710cce08cd38e76296b43dc7cdc77b463cc",
+      "manifestUrl": "https://github.com/MadeSpark/dsh-context-preserve/blob/137591a1374267a8ef5d71706308cc2e75899cfb/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/MadeSpark/dsh-context-preserve",
+    "commit": "137591a1374267a8ef5d71706308cc2e75899cfb",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-21T01:40:15.469Z"
+}

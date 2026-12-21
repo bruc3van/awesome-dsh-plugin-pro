@@ -1,0 +1,58 @@
+{
+  "full_name": "D0man-0/dsh-plugin-system-monitor",
+  "originalPosition": 26,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 26,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-21T01:39:41.570Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "37793a8d7c9e309a8f724219c3f21311ce6e85bdb31ae0cafdbd24de42ffd2a4",
+      "url": "https://github.com/D0man-0/dsh-plugin-system-monitor/blob/16dc00b4d7cfd5e4192a543a402d5709889448d6/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    },
+    {
+      "path": "README.ru.md",
+      "sha256": "b9f59cfb729bd95fa497947f16b746958bcc210a2fbbf203dd95f7cfd95c511d",
+      "url": "https://github.com/D0man-0/dsh-plugin-system-monitor/blob/16dc00b4d7cfd5e4192a543a402d5709889448d6/README.ru.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@local/dsh-system-monitor",
+      "version": "1.3.2",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/D0man-0/dsh-plugin-system-monitor",
+        "commit": "16dc00b4d7cfd5e4192a543a402d5709889448d6"
+      },
+      "manifestSha256": "2c06e0622fa5cbc377e2ad2f5116084a540455f75cbb2896b99f3b2df3f16b20",
+      "manifestUrl": "https://github.com/D0man-0/dsh-plugin-system-monitor/blob/16dc00b4d7cfd5e4192a543a402d5709889448d6/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/D0man-0/dsh-plugin-system-monitor",
+    "commit": "16dc00b4d7cfd5e4192a543a402d5709889448d6",
+    "releaseTags": 5,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "manual_install_review",
+  "finishedAt": "2026-12-21T01:39:43.900Z"
+}

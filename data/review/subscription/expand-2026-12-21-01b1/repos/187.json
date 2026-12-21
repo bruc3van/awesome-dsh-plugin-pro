@@ -1,0 +1,66 @@
+{
+  "full_name": "MeliodasYa/dsh-oom-shield",
+  "originalPosition": 187,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 187,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-21T01:40:41.392Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "24e9f5998bda52ec62c39d35ca94328c78e1bd2147d135d2ddb3fac81e779499",
+      "url": "https://github.com/MeliodasYa/dsh-oom-shield/blob/5c7b4ea248391a342411f2bab603c44189727a10/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-oom-shield",
+      "version": "0.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/MeliodasYa/dsh-oom-shield",
+        "commit": "5c7b4ea248391a342411f2bab603c44189727a10"
+      },
+      "manifestSha256": "d82bd9e6cec3db8bfe04ef404c23e7b305136f26282e227c9749ced906e871a3",
+      "manifestUrl": "https://github.com/MeliodasYa/dsh-oom-shield/blob/5c7b4ea248391a342411f2bab603c44189727a10/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-oom-shield",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1797487386,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/MeliodasYa/dsh-oom-shield",
+              "commit": "5c7b4ea248391a342411f2bab603c44189727a10"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/MeliodasYa/dsh-oom-shield",
+    "commit": "5c7b4ea248391a342411f2bab603c44189727a10",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-21T01:40:43.243Z"
+}

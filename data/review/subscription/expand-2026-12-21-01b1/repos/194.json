@@ -1,0 +1,66 @@
+{
+  "full_name": "MeliodasYa/dsh-sri-shield",
+  "originalPosition": 194,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 194,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-21T01:40:43.741Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "bae531671721b859b3b70be83189cf91a78ba6a7f811c7e39c74c7e41804467c",
+      "url": "https://github.com/MeliodasYa/dsh-sri-shield/blob/91ab04124586e2b3153e9cb66853df4014cce224/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-sri-shield",
+      "version": "0.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/MeliodasYa/dsh-sri-shield",
+        "commit": "91ab04124586e2b3153e9cb66853df4014cce224"
+      },
+      "manifestSha256": "357e2b7fa249bf9596824ef184d22ce16e676eca33f5ae30525ce9ba42cb693e",
+      "manifestUrl": "https://github.com/MeliodasYa/dsh-sri-shield/blob/91ab04124586e2b3153e9cb66853df4014cce224/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-sri-shield",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1797607459,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/MeliodasYa/dsh-sri-shield",
+              "commit": "91ab04124586e2b3153e9cb66853df4014cce224"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/MeliodasYa/dsh-sri-shield",
+    "commit": "91ab04124586e2b3153e9cb66853df4014cce224",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-21T01:40:45.639Z"
+}

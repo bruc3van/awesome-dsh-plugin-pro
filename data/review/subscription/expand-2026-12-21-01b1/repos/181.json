@@ -1,0 +1,66 @@
+{
+  "full_name": "MeliodasYa/dsh-lock-doctor",
+  "originalPosition": 181,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 181,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-21T01:40:39.421Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "78fdcdd4f759d75ada86ebbca525e5c2782217dba5d509cc4f9f8aca32b8b157",
+      "url": "https://github.com/MeliodasYa/dsh-lock-doctor/blob/5f1d48dfa3a6afdf88405c3ecc5fe8f0ce31e928/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-lock-doctor",
+      "version": "0.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/MeliodasYa/dsh-lock-doctor",
+        "commit": "5f1d48dfa3a6afdf88405c3ecc5fe8f0ce31e928"
+      },
+      "manifestSha256": "58fbff5591c19660b969ed4b2e4387c09647173047dca9604632a0c816c4c934",
+      "manifestUrl": "https://github.com/MeliodasYa/dsh-lock-doctor/blob/5f1d48dfa3a6afdf88405c3ecc5fe8f0ce31e928/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-lock-doctor",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1797607445,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/MeliodasYa/dsh-lock-doctor",
+              "commit": "5f1d48dfa3a6afdf88405c3ecc5fe8f0ce31e928"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/MeliodasYa/dsh-lock-doctor",
+    "commit": "5f1d48dfa3a6afdf88405c3ecc5fe8f0ce31e928",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-21T01:40:41.352Z"
+}

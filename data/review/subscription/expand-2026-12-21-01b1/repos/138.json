@@ -1,0 +1,97 @@
+{
+  "full_name": "MarsZone/dsh-attachment-anchors",
+  "originalPosition": 138,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 138,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-21T01:40:22.761Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "d65b8733d7d99be28e87ebee2f16b35ea24aa73e1de33ebcfd6b0015ca23ae7f",
+      "url": "https://github.com/MarsZone/dsh-attachment-anchors/blob/dbaebcd4ebe74b63e328ffabab393adcd7bbb858/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "https://github.com/MarsZone/dsh-attachment-anchors",
+          "command": "dsh plugin --profile <profile> add github:MarsZone/dsh-attachment-anchors",
+          "profile": "default"
+        },
+        {
+          "install": "dsh-attachment-anchors",
+          "command": "dsh plugin --profile <profile> add dsh-attachment-anchors",
+          "profile": "default"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-attachment-anchors",
+      "version": "0.2.1",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/MarsZone/dsh-attachment-anchors",
+        "commit": "dbaebcd4ebe74b63e328ffabab393adcd7bbb858"
+      },
+      "manifestSha256": "18033490238db1af4ded7132711b84ba0fe02614a6631aa6edd708f55a318893",
+      "manifestUrl": "https://github.com/MarsZone/dsh-attachment-anchors/blob/dbaebcd4ebe74b63e328ffabab393adcd7bbb858/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.2-rc.1 <0.3.0-0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-attachment-anchors",
+        "versions": [
+          {
+            "version": "0.2.1",
+            "publishTimestamp": 1796344989,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/MarsZone/dsh-attachment-anchors",
+              "commit": "dbaebcd4ebe74b63e328ffabab393adcd7bbb858"
+            },
+            "engines": {
+              "dsh": ">=0.2.2-rc.1 <0.3.0-0"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "target": "dsh-attachment-anchors",
+      "origin": "npm",
+      "status": "source_not_found",
+      "reason": "npm registry 404"
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "https://github.com/MarsZone/dsh-attachment-anchors",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    },
+    {
+      "code": "documented_target_not_mapped",
+      "target": "dsh-attachment-anchors",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/MarsZone/dsh-attachment-anchors",
+    "commit": "dbaebcd4ebe74b63e328ffabab393adcd7bbb858",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-21T01:40:24.876Z"
+}

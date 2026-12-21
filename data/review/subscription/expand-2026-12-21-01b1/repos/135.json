@@ -1,0 +1,23 @@
+{
+  "full_name": "MarecGents/dsh-tool-ocr",
+  "originalPosition": 135,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 135,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-21T01:40:22.441Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [],
+  "candidates": [],
+  "mappingFindings": [],
+  "errors": [
+    {
+      "stage": "repository",
+      "reason": "https://github.com/MarecGents/dsh-tool-ocr: no HEAD commit"
+    }
+  ],
+  "outcome": "retry_required",
+  "finishedAt": "2026-12-21T01:40:22.751Z"
+}

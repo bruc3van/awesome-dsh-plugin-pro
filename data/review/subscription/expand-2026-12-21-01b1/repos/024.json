@@ -1,0 +1,74 @@
+{
+  "full_name": "D0man-0/dsh-plugin-mcp-gate",
+  "originalPosition": 24,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 24,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-21T01:39:40.976Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "030607e4650c622e4b3c587de75ea8953cdee710ce3934f2c97e99c320d93ce3",
+      "url": "https://github.com/D0man-0/dsh-plugin-mcp-gate/blob/dc5c95626c7c62bc07c2b85c3a872da246dad7f6/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.ru.md",
+      "sha256": "9b90ef080d091c09770521dbd75a1a2e7dbcf0912d5a27f218916ae8875f0b85",
+      "url": "https://github.com/D0man-0/dsh-plugin-mcp-gate/blob/dc5c95626c7c62bc07c2b85c3a872da246dad7f6/README.ru.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-plugin-mcp-gate",
+      "version": "1.0.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/D0man-0/dsh-plugin-mcp-gate",
+        "commit": "dc5c95626c7c62bc07c2b85c3a872da246dad7f6"
+      },
+      "manifestSha256": "4ed6f1b2cf1da6e34ae89a56fd4090e8d5d82fd0252771c94a801e30b70cf6ca",
+      "manifestUrl": "https://github.com/D0man-0/dsh-plugin-mcp-gate/blob/dc5c95626c7c62bc07c2b85c3a872da246dad7f6/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-plugin-mcp-gate",
+        "versions": [
+          {
+            "version": "1.0.0",
+            "publishTimestamp": 1797702196,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/D0man-0/dsh-plugin-mcp-gate",
+              "commit": "dc5c95626c7c62bc07c2b85c3a872da246dad7f6"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/D0man-0/dsh-plugin-mcp-gate",
+    "commit": "dc5c95626c7c62bc07c2b85c3a872da246dad7f6",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-21T01:39:43.287Z"
+}

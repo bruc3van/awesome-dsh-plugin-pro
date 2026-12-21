@@ -1,0 +1,85 @@
+{
+  "full_name": "MagnoStud10/mcp-retriever",
+  "originalPosition": 123,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 123,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-21T01:40:18.282Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "487350206a617bfb824f6f729c2bfdc7b128e15d744bf78530db8958269c0350",
+      "url": "https://github.com/MagnoStud10/mcp-retriever/blob/6d784646f3edc86f0a9c1d994a859bb121f3335b/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README-es.md",
+      "sha256": "36c60ec6743f6d3388e7dc2b66df45a8d38c4da5cd726c0326776e757b3416b0",
+      "url": "https://github.com/MagnoStud10/mcp-retriever/blob/6d784646f3edc86f0a9c1d994a859bb121f3335b/README-es.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README-zh.md",
+      "sha256": "6be4037cdd2b1e535ce4cae5103c43104c405d66d7d8a97772afd3653ad634f5",
+      "url": "https://github.com/MagnoStud10/mcp-retriever/blob/6d784646f3edc86f0a9c1d994a859bb121f3335b/README-zh.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@magnostud10/mcp-retriever",
+      "version": "1.0.1",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/MagnoStud10/mcp-retriever",
+        "commit": "6d784646f3edc86f0a9c1d994a859bb121f3335b"
+      },
+      "manifestSha256": "cac1259f432f534fd1056b0f10062ead29919fe8f96957c7501daf64de0ffc68",
+      "manifestUrl": "https://github.com/MagnoStud10/mcp-retriever/blob/6d784646f3edc86f0a9c1d994a859bb121f3335b/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": "^0.3.0-rc.4",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": false,
+      "plugin": {
+        "name": "@magnostud10/mcp-retriever",
+        "versions": [
+          {
+            "version": "1.0.1",
+            "publishTimestamp": 1797789095,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/MagnoStud10/mcp-retriever",
+              "commit": "6d784646f3edc86f0a9c1d994a859bb121f3335b"
+            },
+            "engines": {
+              "dsh": "^0.3.0-rc.4"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/MagnoStud10/mcp-retriever",
+    "commit": "6d784646f3edc86f0a9c1d994a859bb121f3335b",
+    "releaseTags": 2,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-21T01:40:21.068Z"
+}

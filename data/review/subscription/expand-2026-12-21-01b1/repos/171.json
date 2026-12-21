@@ -1,0 +1,78 @@
+{
+  "full_name": "MeliodasYa/dsh-diff-guard",
+  "originalPosition": 171,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 171,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-21T01:40:36.283Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "4940d96a8c2f16a729d490da27818404869bfb561cc7d1dcc0810bae9f6c62a7",
+      "url": "https://github.com/MeliodasYa/dsh-diff-guard/blob/59ca9a148130cb58325861a8c8b686a16dbf13fc/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "https://github.com/MeliodasYa/dsh-diff-guard",
+          "command": "dsh plugin --profile web add github:MeliodasYa/dsh-diff-guard",
+          "profile": "web"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-diff-guard",
+      "version": "0.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/MeliodasYa/dsh-diff-guard",
+        "commit": "59ca9a148130cb58325861a8c8b686a16dbf13fc"
+      },
+      "manifestSha256": "2f5b328eed6c5ba5bf80c95fe461d8b867e83a0937f14a4101a93baa6957a010",
+      "manifestUrl": "https://github.com/MeliodasYa/dsh-diff-guard/blob/59ca9a148130cb58325861a8c8b686a16dbf13fc/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-diff-guard",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1796645598,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/MeliodasYa/dsh-diff-guard",
+              "commit": "59ca9a148130cb58325861a8c8b686a16dbf13fc"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "https://github.com/MeliodasYa/dsh-diff-guard",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/MeliodasYa/dsh-diff-guard",
+    "commit": "59ca9a148130cb58325861a8c8b686a16dbf13fc",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-21T01:40:38.238Z"
+}

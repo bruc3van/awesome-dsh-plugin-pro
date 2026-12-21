@@ -1,0 +1,58 @@
+{
+  "full_name": "Me-Maped/dsh-ask",
+  "originalPosition": 153,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 153,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-21T01:40:29.139Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "685dccf3ab758c44e6e5ba43827b9fe9887a30acc012012ba2f4b91e75126ef0",
+      "url": "https://github.com/Me-Maped/dsh-ask/blob/e917441998fbeaf883319f9f6c99d4be574d8fb0/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    },
+    {
+      "path": "README.en.md",
+      "sha256": "e8e57ffb46a92aa751c51d10d2d54de9610ba96e6c8b1f0cc4f6f63536395f89",
+      "url": "https://github.com/Me-Maped/dsh-ask/blob/e917441998fbeaf883319f9f6c99d4be574d8fb0/README.en.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@dsh-local/dsh-ask",
+      "version": "0.3.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Me-Maped/dsh-ask",
+        "commit": "e917441998fbeaf883319f9f6c99d4be574d8fb0"
+      },
+      "manifestSha256": "edbee39c459d124654556bd318484ca03d93e935ee0d76fa21ef91ae62f2e319",
+      "manifestUrl": "https://github.com/Me-Maped/dsh-ask/blob/e917441998fbeaf883319f9f6c99d4be574d8fb0/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Me-Maped/dsh-ask",
+    "commit": "e917441998fbeaf883319f9f6c99d4be574d8fb0",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "manual_install_review",
+  "finishedAt": "2026-12-21T01:40:31.598Z"
+}

@@ -1,0 +1,196 @@
+{
+  "full_name": "Dynesshely/Deepseek-Harness-Plus",
+  "originalPosition": 8,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 8,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-21T01:39:31.615Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "3b5443b2927a68b515bd43c58782e51590ab2b2e9c7edf525bf07aa5c04e59a3",
+      "url": "https://github.com/Dynesshely/Deepseek-Harness-Plus/blob/d1a536ea655d8063f41c379034a078364b99b9b3/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "packages/dsh-plugin-wakatime/README.md",
+      "sha256": "6a0af6ded8134497706dd96503070f3bb3f4d0b280d23d3d5959bb61372114bf",
+      "url": "https://github.com/Dynesshely/Deepseek-Harness-Plus/blob/d1a536ea655d8063f41c379034a078364b99b9b3/packages/dsh-plugin-wakatime/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "packages/dsh-plugin-portara/README.md",
+      "sha256": "1e4cbfc6534069aa99363680164fece7a61d25fb1df1523b9bd18195e8ba0cc5",
+      "url": "https://github.com/Dynesshely/Deepseek-Harness-Plus/blob/d1a536ea655d8063f41c379034a078364b99b9b3/packages/dsh-plugin-portara/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "packages/dsh-plugin-notify/session-notifier/README.md",
+      "sha256": "8f5274b42930d5a87569398fb7cf15c981aa86142daeaec6e10c6c108f53a4fa",
+      "url": "https://github.com/Dynesshely/Deepseek-Harness-Plus/blob/d1a536ea655d8063f41c379034a078364b99b9b3/packages/dsh-plugin-notify/session-notifier/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "packages/dsh-plugin-btw/README.md",
+      "sha256": "8e38a6e36ee33bbf1aa983a12fb3c47dcb117bc4188e754a65763f6309c8b468",
+      "url": "https://github.com/Dynesshely/Deepseek-Harness-Plus/blob/d1a536ea655d8063f41c379034a078364b99b9b3/packages/dsh-plugin-btw/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    },
+    {
+      "path": "packages/dsh-plugin-dragable/README.md",
+      "sha256": "76aae290cadb80d7dcb40abcbbde1ed9ca9cdaea7dc8ffd3923948079cd4493e",
+      "url": "https://github.com/Dynesshely/Deepseek-Harness-Plus/blob/d1a536ea655d8063f41c379034a078364b99b9b3/packages/dsh-plugin-dragable/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "packages/dsh-plugin-endurance/README.md",
+      "sha256": "c8da580d86e2ab202cf5bd104af6e7b2457bb1c5cc419e064b07eef2dd843a6c",
+      "url": "https://github.com/Dynesshely/Deepseek-Harness-Plus/blob/d1a536ea655d8063f41c379034a078364b99b9b3/packages/dsh-plugin-endurance/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-plugin-btw",
+      "version": "0.1.1",
+      "path": "packages/dsh-plugin-btw",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Dynesshely/Deepseek-Harness-Plus",
+        "commit": "d1a536ea655d8063f41c379034a078364b99b9b3",
+        "path": "packages/dsh-plugin-btw"
+      },
+      "manifestSha256": "60b59a5ca6821174c5d322bbea02701d83ad18e80a380e31319f664b582f82d7",
+      "manifestUrl": "https://github.com/Dynesshely/Deepseek-Harness-Plus/blob/d1a536ea655d8063f41c379034a078364b99b9b3/packages/dsh-plugin-btw/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-plugin-dragable",
+      "version": "0.1.0",
+      "path": "packages/dsh-plugin-dragable",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Dynesshely/Deepseek-Harness-Plus",
+        "commit": "d1a536ea655d8063f41c379034a078364b99b9b3",
+        "path": "packages/dsh-plugin-dragable"
+      },
+      "manifestSha256": "092388529be4e189b1bfb82767663803bf2b63ce2de551b304f8b87ec040e152",
+      "manifestUrl": "https://github.com/Dynesshely/Deepseek-Harness-Plus/blob/d1a536ea655d8063f41c379034a078364b99b9b3/packages/dsh-plugin-dragable/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-plugin-endurance",
+      "version": "0.1.1",
+      "path": "packages/dsh-plugin-endurance",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Dynesshely/Deepseek-Harness-Plus",
+        "commit": "d1a536ea655d8063f41c379034a078364b99b9b3",
+        "path": "packages/dsh-plugin-endurance"
+      },
+      "manifestSha256": "6d989fd56d834d27e38ebdffdb6d88e0f31ab4a2ed023191de951bf16fc190b9",
+      "manifestUrl": "https://github.com/Dynesshely/Deepseek-Harness-Plus/blob/d1a536ea655d8063f41c379034a078364b99b9b3/packages/dsh-plugin-endurance/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-session-notifier",
+      "version": "1.3.0",
+      "path": "packages/dsh-plugin-notify/session-notifier",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Dynesshely/Deepseek-Harness-Plus",
+        "commit": "d1a536ea655d8063f41c379034a078364b99b9b3",
+        "path": "packages/dsh-plugin-notify/session-notifier"
+      },
+      "manifestSha256": "8473cc293d7ac54ff99654ed9aa742142351615cc1dbeeb30e13ea3aed434e16",
+      "manifestUrl": "https://github.com/Dynesshely/Deepseek-Harness-Plus/blob/d1a536ea655d8063f41c379034a078364b99b9b3/packages/dsh-plugin-notify/session-notifier/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-plugin-portara",
+      "version": "0.1.1",
+      "path": "packages/dsh-plugin-portara",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Dynesshely/Deepseek-Harness-Plus",
+        "commit": "d1a536ea655d8063f41c379034a078364b99b9b3",
+        "path": "packages/dsh-plugin-portara"
+      },
+      "manifestSha256": "7b3f3fc5c2afc622bec8cf43db83b1e9d7a693997bb56a038e200d88ce3fcb9b",
+      "manifestUrl": "https://github.com/Dynesshely/Deepseek-Harness-Plus/blob/d1a536ea655d8063f41c379034a078364b99b9b3/packages/dsh-plugin-portara/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-plugin-wakatime",
+      "version": "0.2.0",
+      "path": "packages/dsh-plugin-wakatime",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Dynesshely/Deepseek-Harness-Plus",
+        "commit": "d1a536ea655d8063f41c379034a078364b99b9b3",
+        "path": "packages/dsh-plugin-wakatime"
+      },
+      "manifestSha256": "ee987c1d6bf4d0ddd4664d7a54477e0bc1092fce9ea29cfea5860fecce16a2ac",
+      "manifestUrl": "https://github.com/Dynesshely/Deepseek-Harness-Plus/blob/d1a536ea655d8063f41c379034a078364b99b9b3/packages/dsh-plugin-wakatime/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-plugin-wakatime",
+        "versions": [
+          {
+            "version": "0.2.0",
+            "publishTimestamp": 1797675578,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Dynesshely/Deepseek-Harness-Plus",
+              "commit": "d1a536ea655d8063f41c379034a078364b99b9b3",
+              "path": "packages/dsh-plugin-wakatime"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Dynesshely/Deepseek-Harness-Plus",
+    "commit": "d1a536ea655d8063f41c379034a078364b99b9b3",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-21T01:39:38.969Z"
+}

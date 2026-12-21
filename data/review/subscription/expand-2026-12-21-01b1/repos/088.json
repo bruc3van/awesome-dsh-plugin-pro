@@ -1,0 +1,165 @@
+{
+  "full_name": "MUYU46548/dsh-fangcun",
+  "originalPosition": 88,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 88,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-21T01:40:05.828Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "c0d9656375ed732a915044d5ebdaa5fc0059b3723d0e37fbe8882ee806b0ed23",
+      "url": "https://github.com/MUYU46548/dsh-fangcun/blob/afa1388ded102fafcb83422a5fab153b8b733b13/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "dsh-fangcun@0.3.0",
+          "command": "dsh plugin --profile desktop add dsh-fangcun@0.3.0",
+          "profile": "desktop"
+        },
+        {
+          "install": "https://github.com/MUYU46548/dsh-fangcun/releases/download/v0.3.0/dsh-fangcun-0.3.0.tgz",
+          "command": "dsh plugin --profile desktop add https://github.com/MUYU46548/dsh-fangcun/releases/download/v0.3.0/dsh-fangcun-0.3.0.tgz",
+          "profile": "desktop"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-fangcun",
+      "version": "0.7.30",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/MUYU46548/dsh-fangcun",
+        "commit": "afa1388ded102fafcb83422a5fab153b8b733b13"
+      },
+      "manifestSha256": "e55c17e7faa1dae937495469891905b02a8605f8d66ab0b715ff9b448ef9d689",
+      "manifestUrl": "https://github.com/MUYU46548/dsh-fangcun/blob/afa1388ded102fafcb83422a5fab153b8b733b13/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.1-rc.2",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-fangcun",
+        "versions": [
+          {
+            "version": "0.7.30",
+            "publishTimestamp": 1797432426,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/MUYU46548/dsh-fangcun",
+              "commit": "afa1388ded102fafcb83422a5fab153b8b733b13"
+            },
+            "engines": {
+              "dsh": ">=0.2.1-rc.2"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "target": "dsh-fangcun@0.3.0",
+      "origin": "npm",
+      "name": "dsh-fangcun",
+      "status": "eligible_metadata",
+      "plugin": {
+        "name": "dsh-fangcun",
+        "title": {
+          "en": "Fangcun task board",
+          "zh": "方寸任务看板"
+        },
+        "description": {
+          "en": "Show Fangcun (tegula) todos inside DSH and report this session's token usage back to the Fangcun ledger.",
+          "zh": "在 DSH 里看方寸待办，并把本会话的 token 用量报回方寸账本。"
+        },
+        "author": "MUYU46548",
+        "homepage": "https://github.com/MUYU46548/dsh-fangcun#readme",
+        "repository": {
+          "url": "https://github.com/MUYU46548/dsh-fangcun"
+        },
+        "metadata": {
+          "keywords": [
+            "dsh",
+            "dsh-plugin",
+            "deepseek-harness",
+            "fangcun",
+            "tegula",
+            "task-board"
+          ]
+        },
+        "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJGYW5nY3VuIHRhc2sgYm9hcmQiPjxyZWN0IHg9IjIiIHk9IjIiIHdpZHRoPSI2MCIgaGVpZ2h0PSI2MCIgcng9IjE0IiBmaWxsPSIjMkY2RkVEIi8+PHBhdGggZD0iTTE2IDIwaDI0TTE2IDMyaDMyTTE2IDQ0aDE4IiBzdHJva2U9IiNmZmZmZmYiIHN0cm9rZS13aWR0aD0iNSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBvcGFjaXR5PSIwLjkiLz48Y2lyY2xlIGN4PSI0NiIgY3k9IjQ0IiByPSI5IiBmaWxsPSIjMzRDNzU5Ii8+PHBhdGggZD0iTTQyIDQ0LjRsMi44IDIuNiA1LjQtNS42IiBzdHJva2U9IiNmZmZmZmYiIHN0cm9rZS13aWR0aD0iMyIgZmlsbD0ibm9uZSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PC9zdmc+",
+        "versions": [
+          {
+            "version": "0.3.0",
+            "publishTimestamp": 1794039649,
+            "source": {
+              "type": "npm"
+            },
+            "engines": {
+              "dsh": ">=0.2.1-rc.2 <0.3.0"
+            }
+          }
+        ]
+      },
+      "registrySha256": "6ff992a18ff00830787f59376b963d098f292f165fbeb115a8c81f30f2172110",
+      "evidence": [
+        {
+          "name": "dsh-fangcun",
+          "version": "0.3.0",
+          "tarball": "https://registry.npmjs.org/dsh-fangcun/-/dsh-fangcun-0.3.0.tgz",
+          "integrity": "sha512-58c/9hjNK74R3uq1qoCb3TIsoLmcY4DIAz9B36zNWUNl0a6VHxil8u9g7Qd3ZOsgtiJFWSjFM/LBEdw5ZuRw1w=="
+        }
+      ],
+      "diagnostics": [
+        {
+          "name": "dsh-fangcun",
+          "code": "icon_optimized",
+          "status": "info",
+          "reason": "内嵌 SVG 图标精简或转为不超过 72px 的 WebP",
+          "inputSha256": "4f44630f058a9b14c43d8ee83f1c00645f2b164f83d0c299f256b3dd6a190159",
+          "outputSha256": "e8bf349228b1f033acc7f0fbd4149bda0f18c3d1cc17d02821a1d34ca41c9d7e",
+          "inputBytes": 479,
+          "outputBytes": 459
+        }
+      ],
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true
+    },
+    {
+      "target": "https://github.com/MUYU46548/dsh-fangcun/releases/download/v0.3.0/dsh-fangcun-0.3.0.tgz",
+      "status": "unsupported_source",
+      "code": "unsupported_tarball",
+      "reason": "format-1 不支持直接 tarball 来源；需提供 npm 包或可核实的 Git 来源"
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "dsh-fangcun@0.3.0",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    },
+    {
+      "code": "documented_target_not_mapped",
+      "target": "https://github.com/MUYU46548/dsh-fangcun/releases/download/v0.3.0/dsh-fangcun-0.3.0.tgz",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/MUYU46548/dsh-fangcun",
+    "commit": "afa1388ded102fafcb83422a5fab153b8b733b13",
+    "releaseTags": 17,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-21T01:40:08.131Z"
+}

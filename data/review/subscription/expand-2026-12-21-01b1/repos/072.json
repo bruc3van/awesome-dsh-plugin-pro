@@ -1,0 +1,69 @@
+{
+  "full_name": "Leibnizzzcode/dsh-bailice-persona",
+  "originalPosition": 72,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 72,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-21T01:39:59.802Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "5824878f009dbdb4bb008c5731cefd8bed48c680020cea716edfed0aefac4f2f",
+      "url": "https://github.com/Leibnizzzcode/dsh-bailice-persona/blob/6e8209a61303bfd84d23f2729c2ca68ef8da825c/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-bailice-persona",
+      "version": "2.0.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Leibnizzzcode/dsh-bailice-persona",
+        "commit": "6e8209a61303bfd84d23f2729c2ca68ef8da825c"
+      },
+      "manifestSha256": "bcf5b596adb7b03fe6771ec5ce577cebd611f63d16e8439144237abceef49340",
+      "manifestUrl": "https://github.com/Leibnizzzcode/dsh-bailice-persona/blob/6e8209a61303bfd84d23f2729c2ca68ef8da825c/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": "^0.3.0-rc.4",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": false,
+      "plugin": {
+        "name": "dsh-bailice-persona",
+        "versions": [
+          {
+            "version": "2.0.0",
+            "publishTimestamp": 1797776186,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Leibnizzzcode/dsh-bailice-persona",
+              "commit": "6e8209a61303bfd84d23f2729c2ca68ef8da825c"
+            },
+            "engines": {
+              "dsh": "^0.3.0-rc.4"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Leibnizzzcode/dsh-bailice-persona",
+    "commit": "6e8209a61303bfd84d23f2729c2ca68ef8da825c",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-21T01:40:01.736Z"
+}

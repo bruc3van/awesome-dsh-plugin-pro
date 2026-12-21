@@ -1,0 +1,66 @@
+{
+  "full_name": "MeliodasYa/dsh-migration-guard",
+  "originalPosition": 184,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 184,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-21T01:40:40.291Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "6b8fa66eab06e40c4a90550e66a97518afebd465db10f391fb675741f6586e5d",
+      "url": "https://github.com/MeliodasYa/dsh-migration-guard/blob/d6e4c77bfbdcf9fe5a2aced00d642c69e95c02d2/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-migration-guard",
+      "version": "0.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/MeliodasYa/dsh-migration-guard",
+        "commit": "d6e4c77bfbdcf9fe5a2aced00d642c69e95c02d2"
+      },
+      "manifestSha256": "d1351fc51c2621c69a06af8b303e7863dbcb9cdae22e007dc1bcc76f459a1dd7",
+      "manifestUrl": "https://github.com/MeliodasYa/dsh-migration-guard/blob/d6e4c77bfbdcf9fe5a2aced00d642c69e95c02d2/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-migration-guard",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1797483768,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/MeliodasYa/dsh-migration-guard",
+              "commit": "d6e4c77bfbdcf9fe5a2aced00d642c69e95c02d2"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/MeliodasYa/dsh-migration-guard",
+    "commit": "d6e4c77bfbdcf9fe5a2aced00d642c69e95c02d2",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-21T01:40:42.145Z"
+}

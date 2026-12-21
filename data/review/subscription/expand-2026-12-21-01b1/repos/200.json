@@ -1,0 +1,66 @@
+{
+  "full_name": "MeliodasYa/dsh-ts-soundness",
+  "originalPosition": 200,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 200,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-21T01:40:45.640Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "27b6932d9fdd2beb4645d0cff098f7891783e248a08c52b98e2c8fdff3f9aec6",
+      "url": "https://github.com/MeliodasYa/dsh-ts-soundness/blob/abdf0d40b4916680d8d8f158770b31f524114a73/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-ts-soundness",
+      "version": "0.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/MeliodasYa/dsh-ts-soundness",
+        "commit": "abdf0d40b4916680d8d8f158770b31f524114a73"
+      },
+      "manifestSha256": "78d0f64a176ba26d346b280ab45a357a6d73297e87e4c8d4b16dbfccc05f0c69",
+      "manifestUrl": "https://github.com/MeliodasYa/dsh-ts-soundness/blob/abdf0d40b4916680d8d8f158770b31f524114a73/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-ts-soundness",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1797487433,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/MeliodasYa/dsh-ts-soundness",
+              "commit": "abdf0d40b4916680d8d8f158770b31f524114a73"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/MeliodasYa/dsh-ts-soundness",
+    "commit": "abdf0d40b4916680d8d8f158770b31f524114a73",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-21T01:40:47.527Z"
+}

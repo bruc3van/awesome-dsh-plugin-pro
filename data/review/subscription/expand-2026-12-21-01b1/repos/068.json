@@ -1,0 +1,50 @@
+{
+  "full_name": "LIEH-SAD/dsh-mcpublish-studio",
+  "originalPosition": 68,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 68,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-21T01:39:57.822Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "c20e1ffe81838f0b9449242294b7f15ae7e94741189cbd0a927deeb4ed367218",
+      "url": "https://github.com/LIEH-SAD/dsh-mcpublish-studio/blob/ec672a13155b422ada5e27feb033d4ed5c75bffe/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-mcpublish-studio",
+      "version": "0.2.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/LIEH-SAD/dsh-mcpublish-studio",
+        "commit": "ec672a13155b422ada5e27feb033d4ed5c75bffe"
+      },
+      "manifestSha256": "3243f0f2327301462026ff3d52b7d187efe679cd24c9682db6185fe79b32bc4f",
+      "manifestUrl": "https://github.com/LIEH-SAD/dsh-mcpublish-studio/blob/ec672a13155b422ada5e27feb033d4ed5c75bffe/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/LIEH-SAD/dsh-mcpublish-studio",
+    "commit": "ec672a13155b422ada5e27feb033d4ed5c75bffe",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-21T01:39:59.801Z"
+}

@@ -1,0 +1,50 @@
+{
+  "full_name": "CoffeeSociaty/dsh-kling-ai",
+  "originalPosition": 20,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 20,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-21T01:39:38.970Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "b9314d9a825337dad3406c4c431d794436386c586ee3f7dd808b338159945218",
+      "url": "https://github.com/CoffeeSociaty/dsh-kling-ai/blob/5868f3e25417afed68e0c91c5e1ea4f0a892d652/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "kling-ai-deepseek-harness",
+      "version": "1.2.4",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/CoffeeSociaty/dsh-kling-ai",
+        "commit": "5868f3e25417afed68e0c91c5e1ea4f0a892d652"
+      },
+      "manifestSha256": "4bae8c37f21905234dd3bc01f503c114768c32a9e5c55c86ee5af7c49f52cb1e",
+      "manifestUrl": "https://github.com/CoffeeSociaty/dsh-kling-ai/blob/5868f3e25417afed68e0c91c5e1ea4f0a892d652/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/CoffeeSociaty/dsh-kling-ai",
+    "commit": "5868f3e25417afed68e0c91c5e1ea4f0a892d652",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-21T01:39:40.976Z"
+}

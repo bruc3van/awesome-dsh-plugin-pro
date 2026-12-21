@@ -1,0 +1,154 @@
+{
+  "full_name": "Laitao-s/dsh-wushan-physics-plugin",
+  "originalPosition": 70,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 70,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-21T01:39:58.449Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "41dde3205bedd88d05c38f17fd8a1b11915f70d7ff4ac504be5ec3fa0289180c",
+      "url": "https://github.com/Laitao-s/dsh-wushan-physics-plugin/blob/3f74a8ddf2bbab99ce9b083c3cc788386aeab8bf/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "https://github.com/Laitao-s/dsh-wushan-physics-plugin#v1.7.1",
+          "command": "dsh plugin add github:Laitao-s/dsh-wushan-physics-plugin#v1.7.1",
+          "profile": "default"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-wushan-physics-plugin",
+      "version": "1.7.1",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Laitao-s/dsh-wushan-physics-plugin",
+        "commit": "3f74a8ddf2bbab99ce9b083c3cc788386aeab8bf"
+      },
+      "manifestSha256": "c4f918d71b272575f6813e18f8b6465441eee0696a92adf2ce9952121d4a1454",
+      "manifestUrl": "https://github.com/Laitao-s/dsh-wushan-physics-plugin/blob/3f74a8ddf2bbab99ce9b083c3cc788386aeab8bf/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": "^0.3.0-rc.1",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": false,
+      "plugin": {
+        "name": "dsh-wushan-physics-plugin",
+        "versions": [
+          {
+            "version": "1.7.1",
+            "publishTimestamp": 1797775123,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Laitao-s/dsh-wushan-physics-plugin",
+              "commit": "3f74a8ddf2bbab99ce9b083c3cc788386aeab8bf"
+            },
+            "engines": {
+              "dsh": "^0.3.0-rc.1"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "target": "https://github.com/Laitao-s/dsh-wushan-physics-plugin#v1.7.1",
+      "origin": "git_target",
+      "name": "dsh-wushan-physics-plugin",
+      "status": "eligible_metadata",
+      "plugin": {
+        "name": "dsh-wushan-physics-plugin",
+        "title": {
+          "en": "Physics Model Builder",
+          "zh": "物理模型建构"
+        },
+        "description": {
+          "en": "Turn a high-school physics problem into an interactive 3D lesson with the Wushan Physics Lab template.",
+          "zh": "用物山吾行模板，把一道高中物理题搭成可操作的三维互动课件。"
+        },
+        "author": "物山吾行",
+        "homepage": "https://github.com/Laitao-s/dsh-wushan-physics-plugin#readme",
+        "repository": {
+          "url": "https://github.com/Laitao-s/dsh-wushan-physics-plugin"
+        },
+        "metadata": {
+          "keywords": [
+            "dsh",
+            "dsh-plugin",
+            "physics",
+            "threejs",
+            "education",
+            "skill"
+          ]
+        },
+        "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzNiAzNiIgZmlsbD0ibm9uZSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNNS41IDI1LjUgTDE0LjUgOS41IEwzMC41IDI1LjUgWiIgc3Ryb2tlPSJjdXJyZW50Q29sb3IiIHN0cm9rZS13aWR0aD0iMS43IiBmaWxsPSJjb2xvci1taXgoaW4gc3JnYiwgY3VycmVudENvbG9yIDklLCB0cmFuc3BhcmVudCkiLz48cGF0aCBkPSJNMTggMy41IFYzMi41IiBzdHJva2U9IiNjNzlhNDQiIHN0cm9rZS13aWR0aD0iMS42IiBzdHJva2UtZGFzaGFycmF5PSIyLjIgMi42Ii8+PHBhdGggZD0iTTguNSAyOS41IEgyNy41IiBzdHJva2U9ImN1cnJlbnRDb2xvciIgc3Ryb2tlLXdpZHRoPSIxLjQiIG9wYWNpdHk9Ii41NSIvPjxjaXJjbGUgY3g9IjE4IiBjeT0iMTkuMiIgcj0iMy4xIiBmaWxsPSJub25lIiBzdHJva2U9ImN1cnJlbnRDb2xvciIgc3Ryb2tlLXdpZHRoPSIxLjciLz48Y2lyY2xlIGN4PSIxOCIgY3k9IjE5LjIiIHI9IjEiIGZpbGw9IiNjNzlhNDQiIHN0cm9rZT0ibm9uZSIvPjwvc3ZnPg==",
+        "versions": [
+          {
+            "version": "1.7.1",
+            "publishTimestamp": 1797775123,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Laitao-s/dsh-wushan-physics-plugin",
+              "commit": "3f74a8ddf2bbab99ce9b083c3cc788386aeab8bf"
+            },
+            "engines": {
+              "dsh": "^0.3.0-rc.1"
+            }
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "path": "",
+          "commit": "3f74a8ddf2bbab99ce9b083c3cc788386aeab8bf",
+          "name": "dsh-wushan-physics-plugin",
+          "version": "1.7.1",
+          "url": "https://github.com/Laitao-s/dsh-wushan-physics-plugin",
+          "manifestSha256": "c4f918d71b272575f6813e18f8b6465441eee0696a92adf2ce9952121d4a1454",
+          "publishTimestamp": 1797775123
+        }
+      ]
+    },
+    {
+      "target": "https://github.com/Laitao-s/dsh-wushan-physics-plugin#v1.7.1",
+      "origin": "git_target",
+      "path": "",
+      "commit": "3f74a8ddf2bbab99ce9b083c3cc788386aeab8bf",
+      "name": "dsh-wushan-physics-plugin",
+      "version": "1.7.1",
+      "code": "icon_optimized",
+      "status": "invalid_manifest",
+      "reason": "内嵌 SVG 图标精简或转为不超过 72px 的 WebP",
+      "inputSha256": "44aab521e35e728634635e8352bcf304eb76ca2c3c5c39235f862c5177077a0d",
+      "outputSha256": "d5d991e91838b653af1ca4f522765d1a34550109ff9b4af2363caf77010966c4",
+      "inputBytes": 603,
+      "outputBytes": 586
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "https://github.com/Laitao-s/dsh-wushan-physics-plugin#v1.7.1",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Laitao-s/dsh-wushan-physics-plugin",
+    "commit": "3f74a8ddf2bbab99ce9b083c3cc788386aeab8bf",
+    "releaseTags": 3,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-21T01:40:03.138Z"
+}

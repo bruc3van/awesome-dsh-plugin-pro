@@ -1,0 +1,66 @@
+{
+  "full_name": "MeliodasYa/dsh-pkce-guard",
+  "originalPosition": 191,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 191,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-21T01:40:42.581Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "9465cc43dd72a6bb8ba3c02eb9ef15a96c765d476f12df3ee3aec0d52b42c700",
+      "url": "https://github.com/MeliodasYa/dsh-pkce-guard/blob/8cbb10af010f95a48105e94ebc540ac31baac9c9/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-pkce-guard",
+      "version": "0.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/MeliodasYa/dsh-pkce-guard",
+        "commit": "8cbb10af010f95a48105e94ebc540ac31baac9c9"
+      },
+      "manifestSha256": "b6605c5059a9fa235c9c8b217afbbe3381dc5589c0d14e229a3fefd4cb8e74ed",
+      "manifestUrl": "https://github.com/MeliodasYa/dsh-pkce-guard/blob/8cbb10af010f95a48105e94ebc540ac31baac9c9/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-pkce-guard",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1797609005,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/MeliodasYa/dsh-pkce-guard",
+              "commit": "8cbb10af010f95a48105e94ebc540ac31baac9c9"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/MeliodasYa/dsh-pkce-guard",
+    "commit": "8cbb10af010f95a48105e94ebc540ac31baac9c9",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-21T01:40:44.512Z"
+}

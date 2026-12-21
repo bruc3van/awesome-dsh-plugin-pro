@@ -1,0 +1,373 @@
+{
+  "full_name": "loopx-project/loopx",
+  "originalPosition": 1,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 1,
+  "batch": 1,
+  "stargazers_count": 6880,
+  "startedAt": "2026-12-21T01:39:28.857Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "c4734b7d6bce855a2749a6fbd601e5d5d47f8c3b29bd4417fe87b887794707ba",
+      "url": "https://github.com/loopx-project/loopx/blob/64e8c31ab31c0e7e275d9704439446b218cf75e2/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.zh-CN.md",
+      "sha256": "dfc1bd01aaea73d364dba398a47cec02ad3feb8867e23045e8e6bfb6a223d3c0",
+      "url": "https://github.com/loopx-project/loopx/blob/64e8c31ab31c0e7e275d9704439446b218cf75e2/README.zh-CN.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.ja.md",
+      "sha256": "c7399c5d6bc6b1e4c3cbe100e89e86b04d9d723f7a0162f2bc10bbbd418936a0",
+      "url": "https://github.com/loopx-project/loopx/blob/64e8c31ab31c0e7e275d9704439446b218cf75e2/README.ja.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "apps/workbench/README.md",
+      "sha256": "75e327dee3f900e644dcb7a1e61bc40987fc9cb9458ced6d0f34f2ddf038d0af",
+      "url": "https://github.com/loopx-project/loopx/blob/64e8c31ab31c0e7e275d9704439446b218cf75e2/apps/workbench/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "docs/product/use-cases/cross-runtime/README.md",
+      "sha256": "ab3326d78c564b110f865c512882fc379f586274427f5e5544d98ad4707b403f",
+      "url": "https://github.com/loopx-project/loopx/blob/64e8c31ab31c0e7e275d9704439446b218cf75e2/docs/product/use-cases/cross-runtime/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "loopx/capabilities/decision_context/README.md",
+      "sha256": "80ad06a339904be07e7192807cad6cff7f120e01056d3f1e45bf7042b398f3fe",
+      "url": "https://github.com/loopx-project/loopx/blob/64e8c31ab31c0e7e275d9704439446b218cf75e2/loopx/capabilities/decision_context/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "loopx/capabilities/reward_memory/README.md",
+      "sha256": "629ab8a2752e104f45d7bb58f4cd0db5537782206a91aa9370184fecd1f28d75",
+      "url": "https://github.com/loopx-project/loopx/blob/64e8c31ab31c0e7e275d9704439446b218cf75e2/loopx/capabilities/reward_memory/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "examples/collaboration-delivery/README.md",
+      "sha256": "216db46da1cd975e91009179ada7587cbede1ceeb5d0e12384d635de04f1a084",
+      "url": "https://github.com/loopx-project/loopx/blob/64e8c31ab31c0e7e275d9704439446b218cf75e2/examples/collaboration-delivery/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "apps/desktop/loopx-control-plane/README.md",
+      "sha256": "69e2ae859c25f88f2082186eb95493c0e8763a4bd0147dcee8108d518732da0d",
+      "url": "https://github.com/loopx-project/loopx/blob/64e8c31ab31c0e7e275d9704439446b218cf75e2/apps/desktop/loopx-control-plane/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "demo/workspace/README.md",
+      "sha256": "45a7b99db83e797138dc549af0d936ae44d3b9ed4dbd5b4f0f954142dfbedcdc",
+      "url": "https://github.com/loopx-project/loopx/blob/64e8c31ab31c0e7e275d9704439446b218cf75e2/demo/workspace/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "packages/dsh-loopx-plugin/README.md",
+      "sha256": "38e08ff969fe966f7ac4501288c2d4102ac834ae7abda8aaeaa82717d68946e8",
+      "url": "https://github.com/loopx-project/loopx/blob/64e8c31ab31c0e7e275d9704439446b218cf75e2/packages/dsh-loopx-plugin/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "https://github.com/loopx-project/loopx/releases/download/dsh-loopx-plugin-v0.1.1-beta.9/dsh-loopx-plugin-0.1.1-beta.9.tgz",
+          "command": "dsh plugin --profile web add \"https://github.com/loopx-project/loopx/releases/download/dsh-loopx-plugin-v0.1.1-beta.9/dsh-loopx-plugin-0.1.1-beta.9.tgz\"",
+          "profile": "web"
+        },
+        {
+          "install": "https://github.com/loopx-project/loopx/releases/download/dsh-loopx-plugin-v0.1.1-beta.8/dsh-loopx-plugin-0.1.1-beta.8.tgz",
+          "command": "dsh plugin --profile web add https://github.com/loopx-project/loopx/releases/download/dsh-loopx-plugin-v0.1.1-beta.8/dsh-loopx-plugin-0.1.1-beta.8.tgz",
+          "profile": "web"
+        }
+      ]
+    },
+    {
+      "path": "loopx/hosts/dsh/README.md",
+      "sha256": "4cf32e1a0fd87186643682ec8ceb45fda23a789bb0e0edfc7968a9102d992c81",
+      "url": "https://github.com/loopx-project/loopx/blob/64e8c31ab31c0e7e275d9704439446b218cf75e2/loopx/hosts/dsh/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "loopx/hosts/claude_goal_mode/README.md",
+      "sha256": "0ec9d630e369714b3099464f182e13a9077f29f616cd8b94f5deaace11c86824",
+      "url": "https://github.com/loopx-project/loopx/blob/64e8c31ab31c0e7e275d9704439446b218cf75e2/loopx/hosts/claude_goal_mode/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "loopx/hosts/kunluncode_goal_mode/README.md",
+      "sha256": "04349f3fc1a4473dd85a34bc323617b48df51f3562ee8adf5a79f00e704ab04a",
+      "url": "https://github.com/loopx-project/loopx/blob/64e8c31ab31c0e7e275d9704439446b218cf75e2/loopx/hosts/kunluncode_goal_mode/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "loopx/hosts/kiro_cli/README.md",
+      "sha256": "3ec2052f0230d7f9f96c0185ad26c88408628b90813091c9b434ae0ba141b871",
+      "url": "https://github.com/loopx-project/loopx/blob/64e8c31ab31c0e7e275d9704439446b218cf75e2/loopx/hosts/kiro_cli/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "benchmark/LHTB/studies/five-arm-gpt56sol-max/README.md",
+      "sha256": "a59eead01399f138b52d92ffdcbf008ce148cd01d1979343299e56ade76eea3c",
+      "url": "https://github.com/loopx-project/loopx/blob/64e8c31ab31c0e7e275d9704439446b218cf75e2/benchmark/LHTB/studies/five-arm-gpt56sol-max/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "loopx/capabilities/issue_fix/README.md",
+      "sha256": "0f5eaa58a7f019b2d33ac590bfd4cfa96fd94adce50a124794ea4c4a083eca9c",
+      "url": "https://github.com/loopx-project/loopx/blob/64e8c31ab31c0e7e275d9704439446b218cf75e2/loopx/capabilities/issue_fix/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "docs/showcases/README.md",
+      "sha256": "7d4921eefeb8dc299015d06cce6df98195600f6b41051b9a00bb8d4167e3ce32",
+      "url": "https://github.com/loopx-project/loopx/blob/64e8c31ab31c0e7e275d9704439446b218cf75e2/docs/showcases/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "loopx/capabilities/change_quality/README.md",
+      "sha256": "180b5a377bd38c66a9de42ad1234927ac881af5d048e00505ab6007a1c510f35",
+      "url": "https://github.com/loopx-project/loopx/blob/64e8c31ab31c0e7e275d9704439446b218cf75e2/loopx/capabilities/change_quality/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "loopx/capabilities/progress_review/README.md",
+      "sha256": "4fd8ede8deb886c127d4ac933b89bd7fe3c263c8d9c8965e919160fe2ab4889c",
+      "url": "https://github.com/loopx-project/loopx/blob/64e8c31ab31c0e7e275d9704439446b218cf75e2/loopx/capabilities/progress_review/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "loopx/capabilities/integration_branch/README.md",
+      "sha256": "c02e2e77e0c2ce0a7b3a6e3c118692f484b7ea7e4be83f6309035cd796f85dfb",
+      "url": "https://github.com/loopx-project/loopx/blob/64e8c31ab31c0e7e275d9704439446b218cf75e2/loopx/capabilities/integration_branch/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "loopx/capabilities/explore/README.md",
+      "sha256": "66248d9db6fb648b5bd9e917c86a534fda56e5299fcece45b6a825c33e51f0ae",
+      "url": "https://github.com/loopx-project/loopx/blob/64e8c31ab31c0e7e275d9704439446b218cf75e2/loopx/capabilities/explore/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "loopx/capabilities/periodic_report/README.md",
+      "sha256": "bb0153a549238110128cce8f3e130e19f897157bd84094497385dcae52501788",
+      "url": "https://github.com/loopx-project/loopx/blob/64e8c31ab31c0e7e275d9704439446b218cf75e2/loopx/capabilities/periodic_report/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "loopx/capabilities/README.md",
+      "sha256": "dc3482f84d1052cff15f4d38429a2cdc991f6785860adc59f81f019d1fb6c250",
+      "url": "https://github.com/loopx-project/loopx/blob/64e8c31ab31c0e7e275d9704439446b218cf75e2/loopx/capabilities/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "packages/loopx-core/README.md",
+      "sha256": "d55d1af88277622f8f1417fdc66f0f85b8f4e7f3beae167432efe5680b9bcaac",
+      "url": "https://github.com/loopx-project/loopx/blob/64e8c31ab31c0e7e275d9704439446b218cf75e2/packages/loopx-core/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "deprecated/dashboard/README.md",
+      "sha256": "da290dc08e2f4a0e2f100b2bcc4bf2e54e41a2107802d459e17819ac299029f9",
+      "url": "https://github.com/loopx-project/loopx/blob/64e8c31ab31c0e7e275d9704439446b218cf75e2/deprecated/dashboard/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "docs/README.md",
+      "sha256": "275344d5311de4552bae0c97d0f0a8297888d225ff5abd2af290cd02676f16ff",
+      "url": "https://github.com/loopx-project/loopx/blob/64e8c31ab31c0e7e275d9704439446b218cf75e2/docs/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "docs/operations/README.md",
+      "sha256": "bdfc7910eeefa2b345be2305611d21bbcd211dc423adc07d20c07fba9809a164",
+      "url": "https://github.com/loopx-project/loopx/blob/64e8c31ab31c0e7e275d9704439446b218cf75e2/docs/operations/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "docs/concepts/README.md",
+      "sha256": "fc6e35f1ad4f3b2698d607c1252591143c022ac319a762d16433ff1053661801",
+      "url": "https://github.com/loopx-project/loopx/blob/64e8c31ab31c0e7e275d9704439446b218cf75e2/docs/concepts/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "docs/product/foundations/README.md",
+      "sha256": "2e0ec373457858240e5e049a4c2dcc3f6e427c23a79713558b6a2cbccdbc73a0",
+      "url": "https://github.com/loopx-project/loopx/blob/64e8c31ab31c0e7e275d9704439446b218cf75e2/docs/product/foundations/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "docs/integrations/README.md",
+      "sha256": "ca3a712b3cfc4e4610c6ca8d3f83c1b2e15c2e210b13e7703a75a60025eb00fc",
+      "url": "https://github.com/loopx-project/loopx/blob/64e8c31ab31c0e7e275d9704439446b218cf75e2/docs/integrations/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "docs/development/README.md",
+      "sha256": "60a6bfa3bbd341fe9b302b5ddbc1a122b805b5ab28cbbc4417a568c632dbd16f",
+      "url": "https://github.com/loopx-project/loopx/blob/64e8c31ab31c0e7e275d9704439446b218cf75e2/docs/development/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "docs/reference/README.md",
+      "sha256": "7d67f7e3b348cfc0d7112867c3bed991232a8c267e9bc6d819e9761ce81519e1",
+      "url": "https://github.com/loopx-project/loopx/blob/64e8c31ab31c0e7e275d9704439446b218cf75e2/docs/reference/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "docs/development/control-plane-course/README.md",
+      "sha256": "f624b4a401d0a2b76a34f37e2dd64a598cabfd2d06e180a682a65dee2985e5a4",
+      "url": "https://github.com/loopx-project/loopx/blob/64e8c31ab31c0e7e275d9704439446b218cf75e2/docs/development/control-plane-course/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-loopx-plugin",
+      "version": "0.1.1-beta.9",
+      "path": "packages/dsh-loopx-plugin",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/loopx-project/loopx",
+        "commit": "64e8c31ab31c0e7e275d9704439446b218cf75e2",
+        "path": "packages/dsh-loopx-plugin"
+      },
+      "manifestSha256": "5c947626e448e5d155e6f1407355c90c0330b55245ba776b2241071e0e079b9f",
+      "manifestUrl": "https://github.com/loopx-project/loopx/blob/64e8c31ab31c0e7e275d9704439446b218cf75e2/packages/dsh-loopx-plugin/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.1.5-rc.1 <0.2.0-0 || >=0.1.7-rc.2 <0.1.7 || >=0.2.0-rc.2 <0.2.1-0 || >=0.2.1-rc.1 <0.2.1 || >=0.2.2-rc.1 <0.2.2 || >=0.3.0-rc.4 <0.3.0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-loopx-plugin",
+        "versions": [
+          {
+            "version": "0.1.1-beta.9",
+            "publishTimestamp": 1797816667,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/loopx-project/loopx",
+              "commit": "64e8c31ab31c0e7e275d9704439446b218cf75e2",
+              "path": "packages/dsh-loopx-plugin"
+            },
+            "engines": {
+              "dsh": ">=0.1.5-rc.1 <0.2.0-0 || >=0.1.7-rc.2 <0.1.7 || >=0.2.0-rc.2 <0.2.1-0 || >=0.2.1-rc.1 <0.2.1 || >=0.2.2-rc.1 <0.2.2 || >=0.3.0-rc.4 <0.3.0"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "target": "https://github.com/loopx-project/loopx/releases/download/dsh-loopx-plugin-v0.1.1-beta.9/dsh-loopx-plugin-0.1.1-beta.9.tgz",
+      "status": "unsupported_source",
+      "code": "unsupported_tarball",
+      "reason": "format-1 不支持直接 tarball 来源；需提供 npm 包或可核实的 Git 来源"
+    },
+    {
+      "target": "https://github.com/loopx-project/loopx/releases/download/dsh-loopx-plugin-v0.1.1-beta.8/dsh-loopx-plugin-0.1.1-beta.8.tgz",
+      "status": "unsupported_source",
+      "code": "unsupported_tarball",
+      "reason": "format-1 不支持直接 tarball 来源；需提供 npm 包或可核实的 Git 来源"
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "https://github.com/loopx-project/loopx/releases/download/dsh-loopx-plugin-v0.1.1-beta.9/dsh-loopx-plugin-0.1.1-beta.9.tgz",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    },
+    {
+      "code": "documented_target_not_mapped",
+      "target": "https://github.com/loopx-project/loopx/releases/download/dsh-loopx-plugin-v0.1.1-beta.8/dsh-loopx-plugin-0.1.1-beta.8.tgz",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/loopx-project/loopx",
+    "commit": "64e8c31ab31c0e7e275d9704439446b218cf75e2",
+    "releaseTags": 1952,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [
+    "README link scan capped at 40 paths; remaining links require review",
+    "README link scan capped at 40 paths; remaining links require review",
+    "README link scan capped at 40 paths; remaining links require review"
+  ],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-21T01:39:48.293Z"
+}

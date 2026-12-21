@@ -1,0 +1,81 @@
+{
+  "full_name": "CX7799SR/dsh-plugin-freemind",
+  "originalPosition": 16,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 16,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-21T01:39:37.776Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "7d1bb020b9ca70b53290ef3612f4e679c19281a7ab9e295fc99aa2da0b4c194f",
+      "url": "https://github.com/CX7799SR/dsh-plugin-freemind/blob/cfbd85f3308aac11720ba982b6206a899219ff00/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "https://github.com/CX7799SR/dsh-plugin-freemind",
+          "command": "dsh plugin --profile desktop add github:CX7799SR/dsh-plugin-freemind",
+          "profile": "desktop"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-plugin-freemind",
+      "version": "0.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/CX7799SR/dsh-plugin-freemind",
+        "commit": "cfbd85f3308aac11720ba982b6206a899219ff00"
+      },
+      "manifestSha256": "90ab09a2eef8de81746d7e91c1559b3d06fe62c1b0b7db6f3f0049fbe6d2fb22",
+      "manifestUrl": "https://github.com/CX7799SR/dsh-plugin-freemind/blob/cfbd85f3308aac11720ba982b6206a899219ff00/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": "0.3.0-rc.4",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": false,
+      "plugin": {
+        "name": "dsh-plugin-freemind",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1797778511,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/CX7799SR/dsh-plugin-freemind",
+              "commit": "cfbd85f3308aac11720ba982b6206a899219ff00"
+            },
+            "engines": {
+              "dsh": "0.3.0-rc.4"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "https://github.com/CX7799SR/dsh-plugin-freemind",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/CX7799SR/dsh-plugin-freemind",
+    "commit": "cfbd85f3308aac11720ba982b6206a899219ff00",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-21T01:39:39.736Z"
+}

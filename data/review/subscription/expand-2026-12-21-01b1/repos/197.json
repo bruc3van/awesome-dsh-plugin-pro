@@ -1,0 +1,66 @@
+{
+  "full_name": "MeliodasYa/dsh-terraform-hardener",
+  "originalPosition": 197,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 197,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-21T01:40:44.514Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "2ed34b61a3c111de966b27d4918c116e30a835ecc7375ecfea776480ea9c4636",
+      "url": "https://github.com/MeliodasYa/dsh-terraform-hardener/blob/4e54bfca4b64a95f8fa75d4744d42e3080a4db0d/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-terraform-hardener",
+      "version": "0.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/MeliodasYa/dsh-terraform-hardener",
+        "commit": "4e54bfca4b64a95f8fa75d4744d42e3080a4db0d"
+      },
+      "manifestSha256": "c401d685f7bced50edbb969ac660f6148731e0ef3258049cff3503485637f85e",
+      "manifestUrl": "https://github.com/MeliodasYa/dsh-terraform-hardener/blob/4e54bfca4b64a95f8fa75d4744d42e3080a4db0d/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-terraform-hardener",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1797609007,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/MeliodasYa/dsh-terraform-hardener",
+              "commit": "4e54bfca4b64a95f8fa75d4744d42e3080a4db0d"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/MeliodasYa/dsh-terraform-hardener",
+    "commit": "4e54bfca4b64a95f8fa75d4744d42e3080a4db0d",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-21T01:40:46.381Z"
+}

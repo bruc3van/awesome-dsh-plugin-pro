@@ -1,0 +1,143 @@
+{
+  "full_name": "Flame-creator01/dsh-prompt-improver",
+  "originalPosition": 42,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 42,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-21T01:39:48.294Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "5f35cf898cf6cfd0fd0c61568fc8e0657f92a01a3f24d3802c11d2629f806510",
+      "url": "https://github.com/Flame-creator01/dsh-prompt-improver/blob/d5104cb7f186eef75d1bf3fda034b8f10aabda42/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "@flame-creator01/dsh-prompt-improver",
+          "command": "dsh plugin --profile desktop add @flame-creator01/dsh-prompt-improver",
+          "profile": "desktop"
+        }
+      ]
+    },
+    {
+      "path": "README.en.md",
+      "sha256": "c927665736709876a874f544a09d8c641cebb1cd4ed9baa6a0a3b5affb301905",
+      "url": "https://github.com/Flame-creator01/dsh-prompt-improver/blob/d5104cb7f186eef75d1bf3fda034b8f10aabda42/README.en.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "@flame-creator01/dsh-prompt-improver",
+          "command": "dsh plugin --profile desktop add @flame-creator01/dsh-prompt-improver",
+          "profile": "desktop"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@flame-creator01/dsh-prompt-improver",
+      "version": "1.0.4",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Flame-creator01/dsh-prompt-improver",
+        "commit": "d5104cb7f186eef75d1bf3fda034b8f10aabda42"
+      },
+      "manifestSha256": "ade2607c11779bdb563a2745a2ae54ea9e9de00376f71cc2822b717c276e5170",
+      "manifestUrl": "https://github.com/Flame-creator01/dsh-prompt-improver/blob/d5104cb7f186eef75d1bf3fda034b8f10aabda42/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    },
+    {
+      "target": "@flame-creator01/dsh-prompt-improver",
+      "origin": "npm",
+      "name": "@flame-creator01/dsh-prompt-improver",
+      "status": "eligible_metadata",
+      "plugin": {
+        "name": "@flame-creator01/dsh-prompt-improver",
+        "title": {
+          "en": "Improve prompt",
+          "zh": "优化提示词"
+        },
+        "description": {
+          "en": "Adds an “Improve prompt” button to the composer tool row, left of send. Rewrite mode and intensity are selected inside the result panel. Intensity is the dial for over-rewriting: Standard is the default, Light makes minimal necessary edits with a tight length budget, and Thorough fully expands. Rewrites use the current session model and inject rules and technique cards from a prompt-craft library distilled from public docs (9 principles, 8 modes, 22 technique cards, 17 sources). The comparison panel shows character counts, model, mode, intensity with its target and techniques used, and warns with the ratio when the result exceeds the target. Replace, retry or cancel, with one undo after replacing. It only edits the draft and never sends or changes sent messages.",
+          "zh": "在输入框工具行（发送键左侧）加一枚「优化提示词」按钮；改写模式与改写强度在结果面板里选择。强度是控制“改得过头”的旋钮：默认标准，轻改只做最小必要改动并限制篇幅，深化才充分展开。改写由当前会话模型完成，按模式与强度从提示词资料库（整理自公开文档：9 条原则、8 个模式、22 张技巧卡、17 个来源）注入规则与技巧卡。对比面板显示字数变化、模型、模式、强度与目标字数、运用的技巧；超出目标会提示改动偏大并显示倍率。可替换草稿、重试或取消，替换后可撤销。只改草稿，不会自动发送或修改已发送消息。"
+        },
+        "author": "Flame-creator01",
+        "homepage": "https://github.com/Flame-creator01/dsh-prompt-improver#readme",
+        "repository": {
+          "url": "https://github.com/Flame-creator01/dsh-prompt-improver"
+        },
+        "metadata": {
+          "keywords": [
+            "dsh-plugin",
+            "deepseek-harness",
+            "prompt-optimizer",
+            "prompt-engineering",
+            "cordis"
+          ]
+        },
+        "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzNiIgaGVpZ2h0PSIzNiIgdmlld0JveD0iMCAwIDM2IDM2Ij48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9InBvLXNwYXJrIiB4MT0iMCIgeTE9IjAiIHgyPSIxIiB5Mj0iMSI+PHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjNWI3Y2ZhIi8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjOGE1Y2Y2Ii8+PC9saW5lYXJHcmFkaWVudD48L2RlZnM+PHBhdGggZD0iTTEwLjUgNi41aDE1QTUuNSA1LjUgMCAwIDEgMzEgMTJ2Ny41YTUuNSA1LjUgMCAwIDEtNS41IDUuNWgtOC4ybC01LjYgNC4yYS45LjkgMCAwIDEtMS40LS43VjI1aC0uM0E1LjUgNS41IDAgMCAxIDQuNSAxOS41VjEyYTUuNSA1LjUgMCAwIDEgNi01LjV6IiBmaWxsPSJub25lIiBzdHJva2U9InVybCgjcG8tc3BhcmspIiBzdHJva2Utd2lkdGg9IjIuMSIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxwYXRoIGQ9Ik0xNS4yIDEwLjNsMS4zNSAzLjU1IDMuNTUgMS4zNS0zLjU1IDEuMzVMMTUuMiAyMC4xbC0xLjM1LTMuNTUtMy41NS0xLjM1IDMuNTUtMS4zNXoiIGZpbGw9InVybCgjcG8tc3BhcmspIi8+PHBhdGggZD0iTTIzLjEgMTQuOWwuNzIgMS43OCAxLjc4LjcyLTEuNzguNzItLjcyIDEuNzgtLjcyLTEuNzgtMS43OC0uNzIgMS43OC0uNzJ6IiBmaWxsPSIjZjVhNTI0Ii8+PC9zdmc+",
+        "versions": [
+          {
+            "version": "1.0.4",
+            "publishTimestamp": 1797651453,
+            "source": {
+              "type": "npm"
+            },
+            "engines": {
+              "dsh": "^0.3.0-rc.2"
+            }
+          }
+        ]
+      },
+      "registrySha256": "01207c35ef75e8b458a094b7ae5ce1619a84fc7fe269e0ee65081ed0367009bb",
+      "evidence": [
+        {
+          "name": "@flame-creator01/dsh-prompt-improver",
+          "version": "1.0.4",
+          "tarball": "https://registry.npmjs.org/@flame-creator01/dsh-prompt-improver/-/dsh-prompt-improver-1.0.4.tgz",
+          "integrity": "sha512-LrywUQtZcy/9kNKI7gct5qcGCnWqGT/HWxUM092y7uZkhvNDPmsa36MKUnjiuilrEzh578acwcubMVuRvxMINA=="
+        }
+      ],
+      "diagnostics": [
+        {
+          "name": "@flame-creator01/dsh-prompt-improver",
+          "code": "icon_optimized",
+          "status": "info",
+          "reason": "内嵌 SVG 图标精简或转为不超过 72px 的 WebP",
+          "inputSha256": "6967975dadecb74840437228cbc749d83ce2c51ee22938af61ccc82d9ac3d037",
+          "outputSha256": "92fa0c0b969ca0847e5c52953fd86170d47a80121b5a4cb037c93c37d9449630",
+          "inputBytes": 829,
+          "outputBytes": 705
+        }
+      ],
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": false
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "@flame-creator01/dsh-prompt-improver",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Flame-creator01/dsh-prompt-improver",
+    "commit": "d5104cb7f186eef75d1bf3fda034b8f10aabda42",
+    "releaseTags": 2,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-21T01:39:51.230Z"
+}

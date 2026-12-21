@@ -1,0 +1,58 @@
+{
+  "full_name": "MarkTina/dsh-activity-heat",
+  "originalPosition": 137,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 137,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-21T01:40:22.751Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "292a1e18bc9a35bc2901ffc9015478984ad9266dcc236d39ea9fa1ae107a941c",
+      "url": "https://github.com/MarkTina/dsh-activity-heat/blob/38e46ba9d1dff783bb22cf7a9d5821c2b2800f21/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.zh.md",
+      "sha256": "9b4a9b7c59559e66a67be9917d9d3084d8894b81eb0d1cdf0ec216a81b8a9a0a",
+      "url": "https://github.com/MarkTina/dsh-activity-heat/blob/38e46ba9d1dff783bb22cf7a9d5821c2b2800f21/README.zh.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@local/activity-heat",
+      "version": "0.16.2",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/MarkTina/dsh-activity-heat",
+        "commit": "38e46ba9d1dff783bb22cf7a9d5821c2b2800f21"
+      },
+      "manifestSha256": "c95bd15b49999a234a5637f5d8216d3430dec460e862924fda17f61f2aa2706e",
+      "manifestUrl": "https://github.com/MarkTina/dsh-activity-heat/blob/38e46ba9d1dff783bb22cf7a9d5821c2b2800f21/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/MarkTina/dsh-activity-heat",
+    "commit": "38e46ba9d1dff783bb22cf7a9d5821c2b2800f21",
+    "releaseTags": 6,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-21T01:40:25.223Z"
+}

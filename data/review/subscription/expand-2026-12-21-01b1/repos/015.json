@@ -1,0 +1,71 @@
+{
+  "full_name": "Asti-Z/dsh-plugins",
+  "originalPosition": 15,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 15,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-21T01:39:36.098Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "1841560da8fc98626cd6e4a4e52cc5f0ad2c8093e17473e3e3d94ca6bec91644",
+      "url": "https://github.com/Asti-Z/dsh-plugins/blob/bb3bb52b9e4ffac27e66621149bfe08ed56b1d91/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-memory-bank",
+      "version": "0.1.0",
+      "path": "packages/dsh-memory-bank",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Asti-Z/dsh-plugins",
+        "commit": "bb3bb52b9e4ffac27e66621149bfe08ed56b1d91",
+        "path": "packages/dsh-memory-bank"
+      },
+      "manifestSha256": "f2c9a4a4ebf07875c5d4dd84e26ecdddcedb0a199cb4be12aa8ff35337ef76a1",
+      "manifestUrl": "https://github.com/Asti-Z/dsh-plugins/blob/bb3bb52b9e4ffac27e66621149bfe08ed56b1d91/packages/dsh-memory-bank/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.2-rc.5",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-memory-bank",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1797702053,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Asti-Z/dsh-plugins",
+              "commit": "bb3bb52b9e4ffac27e66621149bfe08ed56b1d91",
+              "path": "packages/dsh-memory-bank"
+            },
+            "engines": {
+              "dsh": ">=0.2.2-rc.5"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Asti-Z/dsh-plugins",
+    "commit": "bb3bb52b9e4ffac27e66621149bfe08ed56b1d91",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-21T01:39:38.776Z"
+}

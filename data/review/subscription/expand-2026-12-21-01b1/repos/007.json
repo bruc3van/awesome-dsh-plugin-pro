@@ -1,0 +1,71 @@
+{
+  "full_name": "1122438/We-Plugin3",
+  "originalPosition": 7,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 7,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-21T01:39:31.176Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "c3758118d8f0ebfb90ee87529a74c6ea49b7c7f28cebce55dd6ebead793f67ec",
+      "url": "https://github.com/1122438/We-Plugin3/blob/fc674322b1a41253a49e930946b197b63b0625d0/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-session-recycle-bin",
+      "version": "1.0.0",
+      "path": "dsh-session-recycle-bin",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/1122438/We-Plugin3",
+        "commit": "fc674322b1a41253a49e930946b197b63b0625d0",
+        "path": "dsh-session-recycle-bin"
+      },
+      "manifestSha256": "f15aa678ef247740e479038733ebb21738c6b92264e79610fddfcbd4abd998e6",
+      "manifestUrl": "https://github.com/1122438/We-Plugin3/blob/fc674322b1a41253a49e930946b197b63b0625d0/dsh-session-recycle-bin/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": "^0.3.0-rc.4",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": false,
+      "plugin": {
+        "name": "dsh-session-recycle-bin",
+        "versions": [
+          {
+            "version": "1.0.0",
+            "publishTimestamp": 1797781454,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/1122438/We-Plugin3",
+              "commit": "fc674322b1a41253a49e930946b197b63b0625d0",
+              "path": "dsh-session-recycle-bin"
+            },
+            "engines": {
+              "dsh": "^0.3.0-rc.4"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/1122438/We-Plugin3",
+    "commit": "fc674322b1a41253a49e930946b197b63b0625d0",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-21T01:39:33.599Z"
+}

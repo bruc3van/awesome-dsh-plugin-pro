@@ -1,0 +1,171 @@
+{
+  "full_name": "Lh1314-China/weibo-tide",
+  "originalPosition": 78,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 78,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-21T01:40:02.165Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "cadbef08f59042e391ed888dff8dfaa150e7d34941200281607498e07a8c401f",
+      "url": "https://github.com/Lh1314-China/weibo-tide/blob/217cc43839935990847c1e8725e3b35dd3016e4b/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "weibo-tide@latest",
+          "command": "dsh plugin --profile <你的 profile> add weibo-tide@latest",
+          "profile": "default"
+        },
+        {
+          "install": "https://github.com/Lh1314-China/weibo-tide",
+          "command": "dsh plugin --profile <你的 profile> add github:Lh1314-China/weibo-tide",
+          "profile": "default"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "weibo-tide",
+      "version": "0.5.2",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Lh1314-China/weibo-tide",
+        "commit": "217cc43839935990847c1e8725e3b35dd3016e4b"
+      },
+      "manifestSha256": "f1e09893012c7732d30281790cf676f53ed367bcf7b2fe85f20ea2fa2c33a687",
+      "manifestUrl": "https://github.com/Lh1314-China/weibo-tide/blob/217cc43839935990847c1e8725e3b35dd3016e4b/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.1-rc.2 <0.5.0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "weibo-tide",
+        "versions": [
+          {
+            "version": "0.5.2",
+            "publishTimestamp": 1797689193,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Lh1314-China/weibo-tide",
+              "commit": "217cc43839935990847c1e8725e3b35dd3016e4b"
+            },
+            "engines": {
+              "dsh": ">=0.2.1-rc.2 <0.5.0"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "target": "weibo-tide@latest",
+      "origin": "npm",
+      "name": "weibo-tide",
+      "status": "eligible_metadata",
+      "plugin": {
+        "name": "weibo-tide",
+        "title": {
+          "en": "Weibo tide",
+          "zh": "微博潮"
+        },
+        "description": {
+          "en": "Brings Weibo into DSH: hot search, trending feed, posts, comments, profiles, likes, favorites, posting, DMs and follows. v0.2 adds a history wall, memory, diary, comment-section guard and reasoned like bookkeeping; v0.3 adds model intelligence; v0.4 adds in-panel QR login, local model key storage, master pause/quiet hours and a wake channel for the responsible session; v0.5.0 adds automatic model route discovery with host-default following, risk circuit breaker and favorites, monthly diary archive, run log and reply verification.",
+          "zh": "把微博 H5 接口接进 DSH：热搜、热门流、详情、评论、用户、点赞、收藏、发博、私信、关注；v0.2 新增历史墙、记忆、日记、评论区守护与带理由的点赞记账；v0.3 接模型智能；v0.4 新增面板扫码登录、本地模型密钥、总闸/静默时段与负责会话唤醒通道；v0.5.0 新增模型线路自动发现/跟随宿主默认、风控熔断与收藏、日报按月归档、运行日志与评论复核。"
+        },
+        "author": "Lh1314-China",
+        "homepage": "https://github.com/Lh1314-China/weibo-tide#readme",
+        "repository": {
+          "url": "https://github.com/Lh1314-China/weibo-tide"
+        },
+        "metadata": {
+          "keywords": [
+            "dsh",
+            "dsh-plugin",
+            "deepseek-harness",
+            "weibo",
+            "weibo-api",
+            "hot-search",
+            "feed",
+            "comment",
+            "dm",
+            "patrol",
+            "auto-run",
+            "comment-guard",
+            "diary",
+            "memory",
+            "ai",
+            "llm",
+            "qwen",
+            "zhipu"
+          ]
+        },
+        "icon": "data:image/webp;base64,UklGRp4EAABXRUJQVlA4IJIEAACwFACdASpIAEgAPpU8mUgloyKhK5jteLASiWIAxRI42f6O3+aCU4a/56NdvpdyECp/c1+eCGnjmoeVT6xXT5cIPLSGP+O+fqqRXGFmoGgSQxAza7p/PxerrZyxvzE4Pb3D+8onNwQ8FVCAHVof5jZiDDeDgnI44Wl5EcoqAYF+gbiFfe8p1o01qtZrFS8ouZHre7+hVesE63m+FPCSY+vGcXX6L2VisYH3KxMS8QAA/v12cxND9C87yWuflPuJILIenjJg+HCOf1Asb2/QqfXKz9qV82Ffz3kd4G24utasuPLo4wJN/x0loOA7IuROyXz2RIvbnj2VRghKQctcIBGuU5stzjFQaUhLWSyM9Ky+AtK7RwkVV/rxra3v8pRPmJF6iW9/u4gCYVoZlQfA9CcpLxkMMjPHBuFTtHxmiotdqGxtaihQEdWyP0+f7p92hS1KXVc6L4AzhH1zKqupfadngWeAPHBGpmpxE4cN60cmryRIia7zVb7au7ViOAusoCqz8EJKlxV+h5Nf4grv2BQADNhp+GoPPZ4hhvNSxffK30osDpfOG0ZJ62CIgCfqjx+Co9gvaXE78NY61ewN+pkw4oVSji3TX8Px7O7vNUgX3n1Q3UTHf78wer72wG/zkf1bhpAr4G6JSwl+fT1xNf+L7eFMXK4v9nfNJFApI7+oq3N8+iJsiZUA5uH1dngpgkBhatJDoDqbAbm8wmlsQ7N5jw2GcS6UY6QQIR3h65OKObd+BKlFgpL4+JJtVQ2a4Lob74BIDY2SbVyW43tNVS9qf6yg8eP4IF5frsq2XDJcKGALc3E+eCMadTTXFDAlairTDy9yhBqxwbVQJN0KqF0kp1j+aUlRkHWGIn/utBkVk27WwUyfo4Vs/9UTtFQPtHUSWUPkxbnvLB74/+kq7QNxnTEQTlisX+74GchocE5rZN/PUd36/HYdx6aahTRLYd84yFZkxfR+Z7YaEOTSfWb3u88rPT9TGZ1SgCPdt+KQcn7ArMEdCHFe0rtJogxl5bmnNzESYk1Hcsx/bV7FGKZY5X8P5oHXnVYGv0+mtvCm4qgP6Wkdjs/5UEv3usN7T+B12TR/V1Ns/SLjyooBw3iigsbCJwXbqn6x0xACtUlWmiR1NloByuwsi2T3YiB7SEJVSbERt1ORpblJXpIu64ae28wB2xbioykeQpsMMIS9GQqAApqlj6YQ/mW42GzjozQhqTlg4hV62moVzGlqwOAcxTSJY3ZQGxxeDO0mNbsKtL5w57195b9bwos7dj8EKF+4JrrgamdxYdryExYMVKoeWvHjs3QugslFDw5KICIz45Pi2XseY5mPPiUGwB35ZcehtycyLdH0TKb35mhwt3wI7kqe5haqgq90NXGT7BvCDx6j3cNaJq5v2eeirr8yN0IRx8rTuABXXxIMmksG2jaGS/vDIjdca26SuaCeb1LxDvxkdu8jIyLz98PlteLpg8+FO2Z1fqYDEqx+Or0l4sqJO00pDaKdPd/ghC9qGjQjuMPnqC5O6qgx/6hpOoS5dbT9JsDQbMh4nCTjcrdKl/DCUAA=",
+        "versions": [
+          {
+            "version": "0.5.2",
+            "publishTimestamp": 1797689528,
+            "source": {
+              "type": "npm"
+            },
+            "engines": {
+              "dsh": ">=0.2.1-rc.2 <0.5.0"
+            }
+          }
+        ]
+      },
+      "registrySha256": "8621100eda801c7dd4430d838951bde07c678c16466be7798c34e60ee5c021b3",
+      "evidence": [
+        {
+          "name": "weibo-tide",
+          "version": "0.5.2",
+          "tarball": "https://registry.npmjs.org/weibo-tide/-/weibo-tide-0.5.2.tgz",
+          "integrity": "sha512-ffsq3aK2PnrHxjqVSdO2YCs2U5/tuaHBM9F/GzWwom3bIUtSuWxtWtRBOfUtUxws6sxqCS8xw+gVBLx2TLhl+g=="
+        }
+      ],
+      "diagnostics": [
+        {
+          "name": "weibo-tide",
+          "code": "icon_optimized",
+          "status": "info",
+          "reason": "包内原始图标压缩为不超过 72px 的 WebP 后内联",
+          "inputSha256": "29f14980fc6818d4e28a49616b37b6e311afb8aef1c3680fefa2bc1f21695ea4",
+          "outputSha256": "3f7dded4ab441d6394c0304fd7fd35b607a905ce01ce0d610ce8adb109c4204f",
+          "inputBytes": 64247,
+          "outputBytes": 1190
+        }
+      ],
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "weibo-tide@latest",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    },
+    {
+      "code": "documented_target_not_mapped",
+      "target": "https://github.com/Lh1314-China/weibo-tide",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Lh1314-China/weibo-tide",
+    "commit": "217cc43839935990847c1e8725e3b35dd3016e4b",
+    "releaseTags": 5,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-21T01:40:04.334Z"
+}

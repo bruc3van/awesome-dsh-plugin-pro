@@ -1,0 +1,51 @@
+{
+  "full_name": "song-110/src-studio",
+  "originalPosition": 5,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 5,
+  "batch": 1,
+  "stargazers_count": 2,
+  "startedAt": "2026-12-21T01:39:28.874Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "7f2ac98c34d0165c5e8891435443abc54665043b72e849a70e272a667e3fd509",
+      "url": "https://github.com/song-110/src-studio/blob/90e558d034feb6f5a652edc2d5dd4c0f28697dcd/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@local/src-studio",
+      "version": "0.1.0",
+      "path": "dsh-plugins/src-studio",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/song-110/src-studio",
+        "commit": "90e558d034feb6f5a652edc2d5dd4c0f28697dcd",
+        "path": "dsh-plugins/src-studio"
+      },
+      "manifestSha256": "aca2cdb5164a59f8cc4f652afd7c7e8eef8e6244c82bca35f5837ed161c318db",
+      "manifestUrl": "https://github.com/song-110/src-studio/blob/90e558d034feb6f5a652edc2d5dd4c0f28697dcd/dsh-plugins/src-studio/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/song-110/src-studio",
+    "commit": "90e558d034feb6f5a652edc2d5dd4c0f28697dcd",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-21T01:39:31.175Z"
+}

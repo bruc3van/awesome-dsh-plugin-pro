@@ -1,0 +1,77 @@
+{
+  "full_name": "Lincoln-cn/dsh-jcodeindex",
+  "originalPosition": 82,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 82,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-21T01:40:03.618Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "f4dcf9f0a33bc57d33d4ad35796e99fa541ba748bbd4962f2f78f339274d80ab",
+      "url": "https://github.com/Lincoln-cn/dsh-jcodeindex/blob/d04845f52622d82e8bfb4909337e419067375f9a/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.zh.md",
+      "sha256": "295594483503cec65694c8015f8e5ea46fc865f036357a81c9bbd9f190f7f63c",
+      "url": "https://github.com/Lincoln-cn/dsh-jcodeindex/blob/d04845f52622d82e8bfb4909337e419067375f9a/README.zh.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-jcodeindex",
+      "version": "0.8.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Lincoln-cn/dsh-jcodeindex",
+        "commit": "d04845f52622d82e8bfb4909337e419067375f9a"
+      },
+      "manifestSha256": "b551ae1c429e946cf781e23661427e1452497d7e84f9edc82a7a7eec0899cb79",
+      "manifestUrl": "https://github.com/Lincoln-cn/dsh-jcodeindex/blob/d04845f52622d82e8bfb4909337e419067375f9a/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.3.0-rc.4",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": false,
+      "plugin": {
+        "name": "dsh-jcodeindex",
+        "versions": [
+          {
+            "version": "0.8.0",
+            "publishTimestamp": 1797767482,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Lincoln-cn/dsh-jcodeindex",
+              "commit": "d04845f52622d82e8bfb4909337e419067375f9a"
+            },
+            "engines": {
+              "dsh": ">=0.3.0-rc.4"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Lincoln-cn/dsh-jcodeindex",
+    "commit": "d04845f52622d82e8bfb4909337e419067375f9a",
+    "releaseTags": 19,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-21T01:40:05.949Z"
+}

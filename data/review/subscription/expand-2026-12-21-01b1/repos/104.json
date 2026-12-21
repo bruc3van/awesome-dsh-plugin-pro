@@ -1,0 +1,77 @@
+{
+  "full_name": "MacilyDots/dsh-image-count-guard",
+  "originalPosition": 104,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 104,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-21T01:40:11.029Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "297c2fdd38d490aa95d35cc6cf0c0fa47fbb87592ba19a976b4a5603be2bc4ad",
+      "url": "https://github.com/MacilyDots/dsh-image-count-guard/blob/60006e3e69ed2edf152886220e790202f3a9596e/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.zh-CN.md",
+      "sha256": "3edcbe9dd688e66c684ab92336ef632bd94f8d94858a2f2995281329c0343fb4",
+      "url": "https://github.com/MacilyDots/dsh-image-count-guard/blob/60006e3e69ed2edf152886220e790202f3a9596e/README.zh-CN.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-image-count-guard",
+      "version": "0.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/MacilyDots/dsh-image-count-guard",
+        "commit": "60006e3e69ed2edf152886220e790202f3a9596e"
+      },
+      "manifestSha256": "8577ffef32516c513c69c1471e2b5807ccddf40e0dd228f76a768d4e1e200d6d",
+      "manifestUrl": "https://github.com/MacilyDots/dsh-image-count-guard/blob/60006e3e69ed2edf152886220e790202f3a9596e/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.2-rc.1 <0.3.0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-image-count-guard",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1795330279,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/MacilyDots/dsh-image-count-guard",
+              "commit": "60006e3e69ed2edf152886220e790202f3a9596e"
+            },
+            "engines": {
+              "dsh": ">=0.2.2-rc.1 <0.3.0"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/MacilyDots/dsh-image-count-guard",
+    "commit": "60006e3e69ed2edf152886220e790202f3a9596e",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-21T01:40:13.489Z"
+}

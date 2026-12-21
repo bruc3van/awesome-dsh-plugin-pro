@@ -1,0 +1,50 @@
+{
+  "full_name": "MadeSpark/dsh-workspace-migrate",
+  "originalPosition": 115,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 115,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-21T01:40:14.895Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "b59b9e490caf59c3b19411907c9e7e8d7773b517c2f70a6f530313763a3a758f",
+      "url": "https://github.com/MadeSpark/dsh-workspace-migrate/blob/9e2c72bf2fde859bb5e9d59b7fe00e1e451b9d08/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@local/dsh-workspace-migrate",
+      "version": "1.0.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/MadeSpark/dsh-workspace-migrate",
+        "commit": "9e2c72bf2fde859bb5e9d59b7fe00e1e451b9d08"
+      },
+      "manifestSha256": "29dd6927058168138b70be23d4b591c4dc9305781234730ccb59ce4330c26de8",
+      "manifestUrl": "https://github.com/MadeSpark/dsh-workspace-migrate/blob/9e2c72bf2fde859bb5e9d59b7fe00e1e451b9d08/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/MadeSpark/dsh-workspace-migrate",
+    "commit": "9e2c72bf2fde859bb5e9d59b7fe00e1e451b9d08",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-21T01:40:16.770Z"
+}

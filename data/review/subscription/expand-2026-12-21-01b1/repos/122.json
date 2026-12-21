@@ -1,0 +1,85 @@
+{
+  "full_name": "MagnoStud10/magpie-routing",
+  "originalPosition": 122,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 122,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-21T01:40:17.480Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "2f7ebcf0d10f8547ecd8643cb7a53059643e627fe31dfece3ddf42f1633d4ba2",
+      "url": "https://github.com/MagnoStud10/magpie-routing/blob/9bb4c3da0dd58652de184286740191ce1ae57f32/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README-es.md",
+      "sha256": "454b518ac025d2858f2dc61bee6124e0f67d81f8af793bc85497504ed6c46130",
+      "url": "https://github.com/MagnoStud10/magpie-routing/blob/9bb4c3da0dd58652de184286740191ce1ae57f32/README-es.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README-zh.md",
+      "sha256": "dc2eeb0cebc88cb3c564626fe5dc93f2c317164d6253957f0edc726de8fa7b44",
+      "url": "https://github.com/MagnoStud10/magpie-routing/blob/9bb4c3da0dd58652de184286740191ce1ae57f32/README-zh.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@magnostud10/magpie-routing",
+      "version": "1.0.2",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/MagnoStud10/magpie-routing",
+        "commit": "9bb4c3da0dd58652de184286740191ce1ae57f32"
+      },
+      "manifestSha256": "e1bd099966dcdb04b7144fb0e73b808b372e2753b7d4ab0fc1465e6b7ca19ed1",
+      "manifestUrl": "https://github.com/MagnoStud10/magpie-routing/blob/9bb4c3da0dd58652de184286740191ce1ae57f32/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": "^0.3.0-rc.4",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": false,
+      "plugin": {
+        "name": "@magnostud10/magpie-routing",
+        "versions": [
+          {
+            "version": "1.0.2",
+            "publishTimestamp": 1797657640,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/MagnoStud10/magpie-routing",
+              "commit": "9bb4c3da0dd58652de184286740191ce1ae57f32"
+            },
+            "engines": {
+              "dsh": "^0.3.0-rc.4"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/MagnoStud10/magpie-routing",
+    "commit": "9bb4c3da0dd58652de184286740191ce1ae57f32",
+    "releaseTags": 3,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-21T01:40:20.267Z"
+}

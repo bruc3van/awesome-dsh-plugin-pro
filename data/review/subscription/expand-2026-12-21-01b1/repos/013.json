@@ -1,0 +1,67 @@
+{
+  "full_name": "2kiss/dsh-browser-search",
+  "originalPosition": 13,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 13,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-21T01:39:35.788Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "e27d30297b632b20c4529177cf676ea126f70e7c5492e704203e3d43668d425c",
+      "url": "https://github.com/2kiss/dsh-browser-search/blob/c6282ac58d66ccf2bb25012e04b347486ec2e7e7/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "plugins/browser-search/README.md",
+      "sha256": "6e64ab082669d44e3bded4d39d870df41723270198a9de3d2f2589b5adf30af4",
+      "url": "https://github.com/2kiss/dsh-browser-search/blob/c6282ac58d66ccf2bb25012e04b347486ec2e7e7/plugins/browser-search/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "plugins/browser-search/README.ru.md",
+      "sha256": "8f78d1082739c8639a32bfbbdd36a36666c5be0c4c49d8e2110afed17d597185",
+      "url": "https://github.com/2kiss/dsh-browser-search/blob/c6282ac58d66ccf2bb25012e04b347486ec2e7e7/plugins/browser-search/README.ru.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@local/dsh-browser-search",
+      "version": "0.3.0-alpha.7",
+      "path": "plugins/browser-search",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/2kiss/dsh-browser-search",
+        "commit": "c6282ac58d66ccf2bb25012e04b347486ec2e7e7",
+        "path": "plugins/browser-search"
+      },
+      "manifestSha256": "ef3e562178abcb7a248ae07be56e3e9e978a201735d17c57913303ebb43ceb36",
+      "manifestUrl": "https://github.com/2kiss/dsh-browser-search/blob/c6282ac58d66ccf2bb25012e04b347486ec2e7e7/plugins/browser-search/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/2kiss/dsh-browser-search",
+    "commit": "c6282ac58d66ccf2bb25012e04b347486ec2e7e7",
+    "releaseTags": 3,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-21T01:39:38.533Z"
+}

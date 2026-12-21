@@ -1,0 +1,69 @@
+{
+  "full_name": "Lh1314-China/douyin-tide",
+  "originalPosition": 75,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 75,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-21T01:40:00.226Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "cadc1326e0c592e1753b8cac124400c7772ac41e8cf627c271f8d543e9fdaaa2",
+      "url": "https://github.com/Lh1314-China/douyin-tide/blob/5a1befd9801cf302dcefd9f456cfb59b629152c8/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "douyin-tide",
+      "version": "0.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Lh1314-China/douyin-tide",
+        "commit": "5a1befd9801cf302dcefd9f456cfb59b629152c8"
+      },
+      "manifestSha256": "e33f66fb6df3559f15039ee73281e6a9709b3e7d00591f9a44db3da21bc5d5d7",
+      "manifestUrl": "https://github.com/Lh1314-China/douyin-tide/blob/5a1befd9801cf302dcefd9f456cfb59b629152c8/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.1-rc.2 <0.5.0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "douyin-tide",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1797759704,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Lh1314-China/douyin-tide",
+              "commit": "5a1befd9801cf302dcefd9f456cfb59b629152c8"
+            },
+            "engines": {
+              "dsh": ">=0.2.1-rc.2 <0.5.0"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Lh1314-China/douyin-tide",
+    "commit": "5a1befd9801cf302dcefd9f456cfb59b629152c8",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-21T01:40:02.336Z"
+}

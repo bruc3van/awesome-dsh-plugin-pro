@@ -1,0 +1,162 @@
+{
+  "full_name": "Lh1314-China/zhihu-tide",
+  "originalPosition": 80,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 80,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-21T01:40:02.337Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "5c5f3a9dee5c11b3b22cfbbfaab524987046e4e9580f042a5069790342b14218",
+      "url": "https://github.com/Lh1314-China/zhihu-tide/blob/48ce6a53507e5e6f5b9e56770c4dedd5958a0ee4/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "zhihu-tide",
+          "command": "dsh plugin --profile <你的 profile> add zhihu-tide",
+          "profile": "default"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "zhihu-tide",
+      "version": "0.2.1",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Lh1314-China/zhihu-tide",
+        "commit": "48ce6a53507e5e6f5b9e56770c4dedd5958a0ee4"
+      },
+      "manifestSha256": "6717c6a383fe8c7e9463132e7488cf78a42b8c2862319ae2cd9716ddd6d05e3a",
+      "manifestUrl": "https://github.com/Lh1314-China/zhihu-tide/blob/48ce6a53507e5e6f5b9e56770c4dedd5958a0ee4/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.1-rc.2 <0.5.0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "zhihu-tide",
+        "versions": [
+          {
+            "version": "0.2.1",
+            "publishTimestamp": 1797689344,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Lh1314-China/zhihu-tide",
+              "commit": "48ce6a53507e5e6f5b9e56770c4dedd5958a0ee4"
+            },
+            "engines": {
+              "dsh": ">=0.2.1-rc.2 <0.5.0"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "target": "zhihu-tide",
+      "origin": "npm",
+      "name": "zhihu-tide",
+      "status": "eligible_metadata",
+      "plugin": {
+        "name": "zhihu-tide",
+        "title": {
+          "en": "Zhihu Tide",
+          "zh": "知乎潮"
+        },
+        "description": {
+          "en": "Brings Zhihu into DSH: hot list, trending searches, Zhihu Daily, search, questions and answers, comments, profiles and login state (in-panel QR sign-in via a dedicated Edge profile); dedicated Edge profile (CDP) for page reads, in-page fetch / DOM fallback and article/pin writing (dry-run by default), auto patrol with auto like/favorite, auto publishing (post/article/thought via API model or a DSH session) and auto-accepting answer invites with a short single-paragraph reply (off by default), history wall, memory, diary with monthly archive, run log, risk circuit breaker, model route discovery (keys bound to providers) and a wake channel for a responsible session.",
+          "zh": "把知乎接进 DSH：热榜、热搜词、知乎日报、搜索、问题与回答、评论、用户、登录态（面板内扫码登录 + 专用 Edge profile）；支持专用 Edge profile（CDP）读页、页面内 fetch/DOM 兜底与写文章/想法（干跑默认）、自动巡检与自动赞同/收藏、自动发布（帖子/文章/感想；API 模型或 DSH 会话两种模式）、自动接受邀请并简短回答（默认全关）、历史墙、记忆、日记与月报归档、运行日志、风控熔断、模型线路自动发现（密钥绑定 provider）与负责会话唤醒通道。"
+        },
+        "author": "Lh1314-China",
+        "homepage": "https://github.com/Lh1314-China/zhihu-tide#readme",
+        "repository": {
+          "url": "https://github.com/Lh1314-China/zhihu-tide"
+        },
+        "metadata": {
+          "keywords": [
+            "dsh",
+            "dsh-plugin",
+            "deepseek-harness",
+            "zhihu",
+            "zhihu-api",
+            "hot-list",
+            "answer",
+            "article",
+            "comment",
+            "cdp",
+            "patrol",
+            "auto-run",
+            "diary",
+            "memory",
+            "wake",
+            "ai",
+            "llm",
+            "auto-write",
+            "invites"
+          ]
+        },
+        "icon": "data:image/webp;base64,UklGRpoFAABXRUJQVlA4II4FAAAQGQCdASpIAEgAPpVGmkmlpCIhKlgK0LASiWYAwn3vVf6NUXjotIe3C53JvVd9/mKEjHCeNSjG5KWCI6/SK0U/V3sFqNbCDadQ7lRy8Y0u6dw1Ns6SQS1gfTYjuwNdzKJBmnJqxXc8T5Ekt24cT+J8AvSYtRKE7TEjAuMsCjog5wneZbWu1pqfLREpDL+W814mL3AOwySOHVXg9H3J1PNp721RvGTU6R6wJSlkVxGC2BwdVSX9IaeHrmXrFHqVeZRPN5qhmsgIYWZIsfV+5u65GAD+/v/zlBp6R2paXD3XPlU4iQcKjwgx1BwrQVE1HD1YYnA2fbOAXE0uRpznpoFZ0/N2g80im0w+S8M4482ZuPtrED6wvZ7ELXlzv6Z+ep0cBahEciVpU1pFcNEnerl9/CUm8Of4c0aQErWPA3OwA6OpnK1CNj7CH+kdYOiGX/Hw0/oJ01q5Ft1h68zkxhVVo4ag9KFwwvVbmiED0OycNaA9nZPDJJ4DlnBP/8OmngjHO81azWOK1Xwx/PJdThW5W73/qD9ogblq3Re5XEJFnr8MJQekSj5cpz2JnREphXKBSmbi9XjMxvs+A/vF1B/75QjsfGfQygcua3ap8+7WS22FD1F+JK61y5q/sKYlRfy4oZSCjCRbyqYHHEB3t7D94lSBMAs5+TEO+HHy/Ommi+vf28g/kH7Cmjx+dfJAvpPIGh9cNLuA6Q/tXRZtrjQPHDx65DeBvSteV9x8qFDmgk4WGsSLu7QSnBLkoy7/5HtzeMpXRz0yOMPqsONNYlkbfa/augLZR8agjw41V3L9TqoaS3renMsiMoj3XuLHSXzrrJ7SL9FY48upTNnmFl50Md6JURbMWyHMNIhIKHrLPFaJ2vZ/MvdLZUwmVHmygLXXEuO2HyzgUccUq3M3oSKzaRvkVfPLPA/xy8f+hDD/7mUC+FOq5S+qFW00Idcwm1K9UOqbldH4UOEdGUcpjXEEJaE60+jb3bF9KV9/kAmCCqf+0Z6pBtb84Dy3gMzGnDJmyJKJttLUjjkOtwklGPzMsJLj+1TaouQVWxS8rLJZf+hiBkMAfu1YuGIzSrg/41tazmk7TJpvTCLztTJBgq7g15VxcgSSzsLB6AJ2GKJQNb/tvCJXzw4qs5e2GDXTBqscq7LN2yhN/kc8eCePFVQ5Vlxa2SLmqvkoUKOt2Ldzs4jaGN7Y+Lc3JDebeqOJGZe6JSfzvGFpnO9lG6H/zv5oPdFUk+tPjs8RPTmWzOCQ2zt7MG6Iz20EaIRdvOwjaZBylTAEG1LLnlpfSIXAOQrR9f7b4/G+yoaWNHTz79qNPAqRXqg3/f1w4XbDNCH8jh/Ru2PLrv+GXcaCIHprIdNnp3xKAJgCexdZPbipOR8hPP/bFI5MXcKDROYjzGhy9+XhEitV+DoskamLtY8MatChYmGG4YaqyxOGMZ8185C4PNFEWxJ8pbwueQZfpIEG5xvLetU9PEPAJP737H4a2B65UAvy2KaSqLq/4+8+66oK1+p4zZxRrG70EUr6Wr/S+PI0yllPV7zr0L0pnyRpvYYqR6xmeSBUJtWd2gsW/6l/TZcnPeI74qkurtqntkYJsO1FNAfVG+H8ne2biHHnzyb4ECJXc7DXE6aMxdjWbsCBKHXl+yueWeKiDkrE+l1xljouTlW+/sJBOodmf157edgra7xvJ49bfKJgszEMnowQgLuJREs80jDm27xwf3FXzxcLfsrUOeHIaAPGobX462tBDpbQQCXNp/1wWu1V5Q5cCpgJgUQJNfyFw2Rk8eIhJP/6g9ocoyOtfEiQBt1qycAOE3df4y4bByIOBDK+gBP8bni40iEsJeOhV48BfavIkOJPKwZot7m9oqfRhKkFhVzHVZkRj4MfUN9spiyAAAA=",
+        "versions": [
+          {
+            "version": "0.2.1",
+            "publishTimestamp": 1797689535,
+            "source": {
+              "type": "npm"
+            },
+            "engines": {
+              "dsh": ">=0.2.1-rc.2 <0.5.0"
+            }
+          }
+        ]
+      },
+      "registrySha256": "2ad136b59600d12dcd5b9a15ac3ab3716f2af7a96e18c6dee9b86a9a7f4d0b71",
+      "evidence": [
+        {
+          "name": "zhihu-tide",
+          "version": "0.2.1",
+          "tarball": "https://registry.npmjs.org/zhihu-tide/-/zhihu-tide-0.2.1.tgz",
+          "integrity": "sha512-2nsyn5KiHbITf/qQgpQ38q0N1X9W//g1UPKGl70raM74mQuHX0OIC3tjTniiy/HozwJFKVom5qYStZsL//WW2A=="
+        }
+      ],
+      "diagnostics": [
+        {
+          "name": "zhihu-tide",
+          "code": "icon_optimized",
+          "status": "info",
+          "reason": "包内原始图标压缩为不超过 72px 的 WebP 后内联",
+          "inputSha256": "664fd19d761c7c19834203cac8544cf96fde49fb74a09ffeb3da25d96ce7fc29",
+          "outputSha256": "da68ac853b00cbc9e84551cd27c29fd89bf56e907a90b2a3c45e1df79be7f9db",
+          "inputBytes": 78670,
+          "outputBytes": 1442
+        }
+      ],
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "zhihu-tide",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Lh1314-China/zhihu-tide",
+    "commit": "48ce6a53507e5e6f5b9e56770c4dedd5958a0ee4",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-21T01:40:04.526Z"
+}

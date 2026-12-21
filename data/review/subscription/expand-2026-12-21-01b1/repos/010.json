@@ -1,0 +1,79 @@
+{
+  "full_name": "yuanmaster-long/bubble-isle",
+  "originalPosition": 10,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 10,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-21T01:39:33.417Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "095e04570041cc2b5be15cbd8e4663c6a9f5adec26d67eb06fa103e7cb4a836c",
+      "url": "https://github.com/yuanmaster-long/bubble-isle/blob/5598ba42a07bd4313181d17be15b042d6166efb3/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.en.md",
+      "sha256": "b80578e12b6d0bcff5b188cf9752d2023bce6d125d140a2c87cd283b136733b4",
+      "url": "https://github.com/yuanmaster-long/bubble-isle/blob/5598ba42a07bd4313181d17be15b042d6166efb3/README.en.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-tongyan-zero",
+      "version": "0.1.2",
+      "path": "dsh-tongyan-zero",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/yuanmaster-long/bubble-isle",
+        "commit": "5598ba42a07bd4313181d17be15b042d6166efb3",
+        "path": "dsh-tongyan-zero"
+      },
+      "manifestSha256": "5af004cbdd1461f249b53eaae27a4c68a2f3a542497b018c5f8693235a252974",
+      "manifestUrl": "https://github.com/yuanmaster-long/bubble-isle/blob/5598ba42a07bd4313181d17be15b042d6166efb3/dsh-tongyan-zero/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.3",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": false,
+      "plugin": {
+        "name": "dsh-tongyan-zero",
+        "versions": [
+          {
+            "version": "0.1.2",
+            "publishTimestamp": 1797764740,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/yuanmaster-long/bubble-isle",
+              "commit": "5598ba42a07bd4313181d17be15b042d6166efb3",
+              "path": "dsh-tongyan-zero"
+            },
+            "engines": {
+              "dsh": ">=0.2.3"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/yuanmaster-long/bubble-isle",
+    "commit": "5598ba42a07bd4313181d17be15b042d6166efb3",
+    "releaseTags": 3,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-21T01:39:35.787Z"
+}

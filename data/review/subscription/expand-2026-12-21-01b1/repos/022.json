@@ -1,0 +1,77 @@
+{
+  "full_name": "D0man-0/dsh-plugin-background-console",
+  "originalPosition": 22,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 22,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-21T01:39:40.484Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "ada0afc5b20efd1ebb2d2f7644926e1c7174c88086d8b83b110b4cf3687f5e13",
+      "url": "https://github.com/D0man-0/dsh-plugin-background-console/blob/3e4adca7f2b8191723bb0c77130336974d4c1c24/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.ru.md",
+      "sha256": "cf43c21a8becb8e96b855597539961502aee4566f055aee41827c3156a497b88",
+      "url": "https://github.com/D0man-0/dsh-plugin-background-console/blob/3e4adca7f2b8191723bb0c77130336974d4c1c24/README.ru.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-plugin-background-console",
+      "version": "1.0.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/D0man-0/dsh-plugin-background-console",
+        "commit": "3e4adca7f2b8191723bb0c77130336974d4c1c24"
+      },
+      "manifestSha256": "68ce2e2178c2e683d42ad942baa6898e5eb4464bbe0af4f944c844c50cb120a6",
+      "manifestUrl": "https://github.com/D0man-0/dsh-plugin-background-console/blob/3e4adca7f2b8191723bb0c77130336974d4c1c24/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.2-rc.2",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-plugin-background-console",
+        "versions": [
+          {
+            "version": "1.0.0",
+            "publishTimestamp": 1797702043,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/D0man-0/dsh-plugin-background-console",
+              "commit": "3e4adca7f2b8191723bb0c77130336974d4c1c24"
+            },
+            "engines": {
+              "dsh": ">=0.2.2-rc.2"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/D0man-0/dsh-plugin-background-console",
+    "commit": "3e4adca7f2b8191723bb0c77130336974d4c1c24",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-21T01:39:42.918Z"
+}

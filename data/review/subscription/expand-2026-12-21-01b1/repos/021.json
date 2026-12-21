@@ -1,0 +1,69 @@
+{
+  "full_name": "CoolWind-NightRain/dsh-usage-bookkeep-widget",
+  "originalPosition": 21,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 21,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-21T01:39:39.737Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "041a7841f5f8cf5fcc06b0cc5912b5445c436dd70703f9d40bfaf0904ada69be",
+      "url": "https://github.com/CoolWind-NightRain/dsh-usage-bookkeep-widget/blob/4575fec39868335b4fda586b9db440528be0f5a5/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-usage-bookkeep-widget",
+      "version": "0.3.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/CoolWind-NightRain/dsh-usage-bookkeep-widget",
+        "commit": "4575fec39868335b4fda586b9db440528be0f5a5"
+      },
+      "manifestSha256": "d55244b5da412e158fbb0652b4be619637e9dc43671cf2ff1b18497ee42819b2",
+      "manifestUrl": "https://github.com/CoolWind-NightRain/dsh-usage-bookkeep-widget/blob/4575fec39868335b4fda586b9db440528be0f5a5/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.0-rc.1 <0.4.0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-usage-bookkeep-widget",
+        "versions": [
+          {
+            "version": "0.3.0",
+            "publishTimestamp": 1797711345,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/CoolWind-NightRain/dsh-usage-bookkeep-widget",
+              "commit": "4575fec39868335b4fda586b9db440528be0f5a5"
+            },
+            "engines": {
+              "dsh": ">=0.2.0-rc.1 <0.4.0"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/CoolWind-NightRain/dsh-usage-bookkeep-widget",
+    "commit": "4575fec39868335b4fda586b9db440528be0f5a5",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-21T01:39:41.569Z"
+}

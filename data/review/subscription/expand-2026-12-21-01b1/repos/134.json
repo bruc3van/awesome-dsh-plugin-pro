@@ -1,0 +1,66 @@
+{
+  "full_name": "MarchLiu/dsh-farm",
+  "originalPosition": 134,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 134,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-21T01:40:22.309Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "1903d9b6dd554e83ac871f2e6eb82dcce7a71d67530bfd269319f506c06c10d7",
+      "url": "https://github.com/MarchLiu/dsh-farm/blob/ad330a4677017c1524f6b4e7ef120ab289d9b4ea/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-farm",
+      "version": "0.2.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/MarchLiu/dsh-farm",
+        "commit": "ad330a4677017c1524f6b4e7ef120ab289d9b4ea"
+      },
+      "manifestSha256": "3587886d89f91857c14d33bbb140c46adb2be36068781791b057c7d386a6dea1",
+      "manifestUrl": "https://github.com/MarchLiu/dsh-farm/blob/ad330a4677017c1524f6b4e7ef120ab289d9b4ea/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-farm",
+        "versions": [
+          {
+            "version": "0.2.0",
+            "publishTimestamp": 1792501214,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/MarchLiu/dsh-farm",
+              "commit": "ad330a4677017c1524f6b4e7ef120ab289d9b4ea"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/MarchLiu/dsh-farm",
+    "commit": "ad330a4677017c1524f6b4e7ef120ab289d9b4ea",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-21T01:40:24.412Z"
+}

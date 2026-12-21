@@ -1,0 +1,66 @@
+{
+  "full_name": "MeliodasYa/dsh-k8s-hardener",
+  "originalPosition": 180,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 180,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-21T01:40:39.397Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "148a72a98dac35d16c3caa02fd719565c9cebaeec823556df426a8f1bb75ed1d",
+      "url": "https://github.com/MeliodasYa/dsh-k8s-hardener/blob/5f333450f33c1a8268e82a0d2c7c86512617b505/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-k8s-hardener",
+      "version": "0.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/MeliodasYa/dsh-k8s-hardener",
+        "commit": "5f333450f33c1a8268e82a0d2c7c86512617b505"
+      },
+      "manifestSha256": "65b83e19e501c41caf83cd20939e15f0b7b05ef2323de3fc27df3672771fe7bf",
+      "manifestUrl": "https://github.com/MeliodasYa/dsh-k8s-hardener/blob/5f333450f33c1a8268e82a0d2c7c86512617b505/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-k8s-hardener",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1797607402,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/MeliodasYa/dsh-k8s-hardener",
+              "commit": "5f333450f33c1a8268e82a0d2c7c86512617b505"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/MeliodasYa/dsh-k8s-hardener",
+    "commit": "5f333450f33c1a8268e82a0d2c7c86512617b505",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-21T01:40:41.392Z"
+}

@@ -1,0 +1,81 @@
+{
+  "full_name": "Fernweh2026/soup-manifest",
+  "originalPosition": 40,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 40,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-21T01:39:47.688Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "5cdec37c9ee77e2e49f0141738598c9852160f8fb4f77380d1bef0e6ab088ee3",
+      "url": "https://github.com/Fernweh2026/soup-manifest/blob/01837ca19d23f988e963780f8e69fdbcc23539c3/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "https://github.com/Fernweh2026/soup-manifest",
+          "command": "dsh plugin --profile web add github:Fernweh2026/soup-manifest",
+          "profile": "web"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-soup-manifest",
+      "version": "1.0.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Fernweh2026/soup-manifest",
+        "commit": "01837ca19d23f988e963780f8e69fdbcc23539c3"
+      },
+      "manifestSha256": "d7ad16d674770d687d872114443092bb731d8eaa956f2c0da7f493b04520fc48",
+      "manifestUrl": "https://github.com/Fernweh2026/soup-manifest/blob/01837ca19d23f988e963780f8e69fdbcc23539c3/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.1.0-rc.1 <0.2.0 || >=0.2.0-rc.1 <0.3.0-0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-soup-manifest",
+        "versions": [
+          {
+            "version": "1.0.0",
+            "publishTimestamp": 1797713942,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Fernweh2026/soup-manifest",
+              "commit": "01837ca19d23f988e963780f8e69fdbcc23539c3"
+            },
+            "engines": {
+              "dsh": ">=0.1.0-rc.1 <0.2.0 || >=0.2.0-rc.1 <0.3.0-0"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "https://github.com/Fernweh2026/soup-manifest",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Fernweh2026/soup-manifest",
+    "commit": "01837ca19d23f988e963780f8e69fdbcc23539c3",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-21T01:39:49.580Z"
+}

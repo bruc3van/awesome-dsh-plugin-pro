@@ -1,0 +1,58 @@
+{
+  "full_name": "Hyna-hla/DSH-DELETE",
+  "originalPosition": 53,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 53,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-21T01:39:53.253Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "7807d2386f08f685ea3b8db88127e90d8f5276f6c0efb43b4d54132dcd4a7e02",
+      "url": "https://github.com/Hyna-hla/DSH-DELETE/blob/73e5c22ddf8eae49557ac9a76635cfddb667465d/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.zh.md",
+      "sha256": "5bece3a60f2817b29f9051b94c529350e63f9d9c2b64388570055a8ad08fcd1f",
+      "url": "https://github.com/Hyna-hla/DSH-DELETE/blob/73e5c22ddf8eae49557ac9a76635cfddb667465d/README.zh.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-delete",
+      "version": "0.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Hyna-hla/DSH-DELETE",
+        "commit": "73e5c22ddf8eae49557ac9a76635cfddb667465d"
+      },
+      "manifestSha256": "e45a457b455032c4d8bc561f0d2ae5b3c1d2ba5e71c5fd9d4fe3f1a6b07f0e6a",
+      "manifestUrl": "https://github.com/Hyna-hla/DSH-DELETE/blob/73e5c22ddf8eae49557ac9a76635cfddb667465d/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Hyna-hla/DSH-DELETE",
+    "commit": "73e5c22ddf8eae49557ac9a76635cfddb667465d",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-21T01:39:55.560Z"
+}

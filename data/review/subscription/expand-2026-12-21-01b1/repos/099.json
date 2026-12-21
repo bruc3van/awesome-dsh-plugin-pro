@@ -1,0 +1,66 @@
+{
+  "full_name": "MaT580/dsh-multi-router",
+  "originalPosition": 99,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 99,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-21T01:40:09.964Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "584b01ca3b2d3eb0f991430a01b9ce2a2bdb54fd983830c839cc49f47453c584",
+      "url": "https://github.com/MaT580/dsh-multi-router/blob/c4664969c08ceed72c24d0692b744394b40e7809/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-multi-router",
+      "version": "0.5.10",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/MaT580/dsh-multi-router",
+        "commit": "c4664969c08ceed72c24d0692b744394b40e7809"
+      },
+      "manifestSha256": "f0fd04d4f7e83dc8b699374d219310acebc2a78ae02be2dabeab7e09a6ac2fd9",
+      "manifestUrl": "https://github.com/MaT580/dsh-multi-router/blob/c4664969c08ceed72c24d0692b744394b40e7809/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-multi-router",
+        "versions": [
+          {
+            "version": "0.5.10",
+            "publishTimestamp": 1797688558,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/MaT580/dsh-multi-router",
+              "commit": "c4664969c08ceed72c24d0692b744394b40e7809"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/MaT580/dsh-multi-router",
+    "commit": "c4664969c08ceed72c24d0692b744394b40e7809",
+    "releaseTags": 2,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-21T01:40:11.898Z"
+}

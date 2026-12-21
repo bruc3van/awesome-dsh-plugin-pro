@@ -1,74 +1,80 @@
 {
-  "generated_at": "2026-12-19T19:16:49.486Z",
+  "generated_at": "2026-12-21T01:40:49.719Z",
   "min_stars": 0,
   "scanned": 0,
   "scan_review": 0,
-  "carried_forward": 9,
+  "carried_forward": 10,
   "applied": [],
   "review": [
     {
-      "slug": "PerryLink/perrylink-dsh-suite",
-      "stars": 2,
-      "reason": "no install command extracted; package.json declares no dsh bundle",
-      "hint": "dsh plugin --profile <profile> add ./packages/dsh-egress",
+      "slug": "MaloneTalk/DataAgent",
+      "stars": 87,
+      "reason": "no install command extracted; no package.json",
+      "hint": "",
       "candidates": []
     },
     {
-      "slug": "AI4Alpha/ai2e-auth",
+      "slug": "rui93989663-arch/Codex-MCP-Center",
+      "stars": 2,
+      "reason": "no install command extracted; no package.json",
+      "hint": "",
+      "candidates": []
+    },
+    {
+      "slug": "song-110/src-studio",
+      "stars": 2,
+      "reason": "no install command extracted; no package.json",
+      "hint": "",
+      "candidates": []
+    },
+    {
+      "slug": "1122438/We-Plugin3",
+      "stars": 1,
+      "reason": "no install command extracted; package.json declares no dsh bundle",
+      "hint": "dsh plugin --profile <profile> add ./We-Plugin3/dsh-session-recycle-bin",
+      "candidates": []
+    },
+    {
+      "slug": "yuanmaster-long/bubble-isle",
+      "stars": 1,
+      "reason": "no install command extracted; no package.json",
+      "hint": "",
+      "candidates": []
+    },
+    {
+      "slug": "1chuxian1/embedded-agent-dsh",
       "stars": 0,
-      "reason": "unsupported source url:https://github.com/AI4Alpha/ai2e-auth/releases/download/v0.1.0/ai2e-auth-0.1.0.tgz; package.json declares no dsh bundle",
-      "hint": "dsh plugin add https://github.com/AI4Alpha/ai2e-auth/releases/download/v0.1.0/ai2e-auth-0.1.0.tgz",
+      "reason": "npm package dsh-plugin-embedded-agent does not exist; no package.json",
+      "hint": "dsh plugin add <tgz>",
       "candidates": [
-        "url:https://github.com/AI4Alpha/ai2e-auth/releases/download/v0.1.0/ai2e-auth-0.1.0.tgz"
+        "npm:dsh-plugin-embedded-agent"
       ]
     },
     {
-      "slug": "flyhye/dsh-gateway",
+      "slug": "2kiss/dsh-browser-search",
       "stars": 0,
       "reason": "no install command extracted; no package.json",
       "hint": "",
       "candidates": []
     },
     {
-      "slug": "francischen2026/dsh-zhanlu",
+      "slug": "aA111111aa28/nightvoyage",
       "stars": 0,
       "reason": "no install command extracted; no package.json",
       "hint": "",
       "candidates": []
     },
     {
-      "slug": "FrankZhangIronly/xsh-bridge-mcp",
+      "slug": "aidea-labs/dsh-365",
+      "stars": 0,
+      "reason": "README unreachable on main",
+      "hint": ""
+    },
+    {
+      "slug": "Aression/dsh-obsidian-workspace",
       "stars": 0,
       "reason": "no install command extracted; no package.json",
       "hint": "",
-      "candidates": []
-    },
-    {
-      "slug": "frederico-kluser/dsh-plugin-dev-agent-skill",
-      "stars": 0,
-      "reason": "no install command extracted; no package.json",
-      "hint": "",
-      "candidates": []
-    },
-    {
-      "slug": "fredgeoO/creative-matrix",
-      "stars": 0,
-      "reason": "no install command extracted; no package.json",
-      "hint": "",
-      "candidates": []
-    },
-    {
-      "slug": "fredgeoO/dsh-screenshot",
-      "stars": 0,
-      "reason": "no install command extracted; no package.json",
-      "hint": "",
-      "candidates": []
-    },
-    {
-      "slug": "Fuheshka/dsh-ru-locale",
-      "stars": 0,
-      "reason": "no install command extracted; no package.json",
-      "hint": "dsh plugin add /путь/к/dsh-locale-ru/pkg",
       "candidates": []
     }
   ]

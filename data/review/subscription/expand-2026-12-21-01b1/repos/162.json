@@ -1,0 +1,77 @@
+{
+  "full_name": "MeirinRuan/dsh-workspace-name-wrap",
+  "originalPosition": 162,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 162,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-21T01:40:33.081Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "f4c1206110c7face59667a2e72f75c68a2c95cda9915dfb4ad82e811e07df2d4",
+      "url": "https://github.com/MeirinRuan/dsh-workspace-name-wrap/blob/ba078009862dd8f8272737ebcfd4227abc07ed98/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.zh.md",
+      "sha256": "f4c83c1ed214fd0b0b1bbc413159f258a97281f57dd24c73c8ee46262e42a57d",
+      "url": "https://github.com/MeirinRuan/dsh-workspace-name-wrap/blob/ba078009862dd8f8272737ebcfd4227abc07ed98/README.zh.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-workspace-name-wrap",
+      "version": "1.0.1",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/MeirinRuan/dsh-workspace-name-wrap",
+        "commit": "ba078009862dd8f8272737ebcfd4227abc07ed98"
+      },
+      "manifestSha256": "1f31855c8b5e96852edd21884ed35b29874f99d53f1ef232c91c8e2a593073c9",
+      "manifestUrl": "https://github.com/MeirinRuan/dsh-workspace-name-wrap/blob/ba078009862dd8f8272737ebcfd4227abc07ed98/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": "0.2.2-rc.1 || 0.2.3-alpha.4 || >=0.3.0-0 <0.4.0-0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-workspace-name-wrap",
+        "versions": [
+          {
+            "version": "1.0.1",
+            "publishTimestamp": 1797053524,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/MeirinRuan/dsh-workspace-name-wrap",
+              "commit": "ba078009862dd8f8272737ebcfd4227abc07ed98"
+            },
+            "engines": {
+              "dsh": "0.2.2-rc.1 || 0.2.3-alpha.4 || >=0.3.0-0 <0.4.0-0"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/MeirinRuan/dsh-workspace-name-wrap",
+    "commit": "ba078009862dd8f8272737ebcfd4227abc07ed98",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-21T01:40:35.443Z"
+}
