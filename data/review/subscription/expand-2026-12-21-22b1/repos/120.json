@@ -1,0 +1,175 @@
+{
+  "full_name": "MrLiushimin/dsh-resource-nav",
+  "originalPosition": 120,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 120,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-21T22:46:12.820Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "d5a9994fb29ad6d1957305ad8130f7e16a7f16fbe0fc67222e01743ac35de9e6",
+      "url": "https://github.com/MrLiushimin/dsh-resource-nav/blob/ebd309963b2a580729d1dcd76855cd8e90349f99/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "dsh-resource-nav",
+          "command": "dsh plugin --profile desktop add dsh-resource-nav",
+          "profile": "desktop"
+        },
+        {
+          "install": "dsh-resource-nav",
+          "command": "dsh plugin --profile web add dsh-resource-nav",
+          "profile": "web"
+        }
+      ]
+    },
+    {
+      "path": "README_EN.md",
+      "sha256": "8220e1a798bd1456200b0d19c035ce8acd8302367836ee209d7af232a50d8802",
+      "url": "https://github.com/MrLiushimin/dsh-resource-nav/blob/ebd309963b2a580729d1dcd76855cd8e90349f99/README_EN.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "dsh-resource-nav",
+          "command": "dsh plugin --profile desktop add dsh-resource-nav",
+          "profile": "desktop"
+        },
+        {
+          "install": "dsh-resource-nav",
+          "command": "dsh plugin --profile web add dsh-resource-nav",
+          "profile": "web"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-resource-nav",
+      "version": "1.0.10",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/MrLiushimin/dsh-resource-nav",
+        "commit": "ebd309963b2a580729d1dcd76855cd8e90349f99"
+      },
+      "manifestSha256": "ea2fd76724a02d354555684dd72390864ef2cce0655f4710bada765107058bb1",
+      "manifestUrl": "https://github.com/MrLiushimin/dsh-resource-nav/blob/ebd309963b2a580729d1dcd76855cd8e90349f99/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.1-rc.5 <0.4.0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-resource-nav",
+        "versions": [
+          {
+            "version": "1.0.10",
+            "publishTimestamp": 1797346615,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/MrLiushimin/dsh-resource-nav",
+              "commit": "ebd309963b2a580729d1dcd76855cd8e90349f99"
+            },
+            "engines": {
+              "dsh": ">=0.2.1-rc.5 <0.4.0"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "target": "dsh-resource-nav",
+      "origin": "npm",
+      "name": "dsh-resource-nav",
+      "status": "eligible_metadata",
+      "plugin": {
+        "name": "dsh-resource-nav",
+        "title": {
+          "en": "Resource navigation",
+          "zh": "资源导航"
+        },
+        "description": {
+          "en": "A permanent sidebar entry that collects URLs, files, folders, apps, text snippets and commands into one infinitely nestable group tree, so a project folder, a reference site and a start script are one click away instead of one window switch away. Click a group in the left column to filter, click a resource card to open or copy it, drag cards and groups to reorder or re-file them, and use the search box at the top to match titles, paths, notes and tags. Every item can name its own opener — pick from the apps installed on this machine — instead of being stuck with the system default. A new library starts with eight ordinary groups (Projects, Tools, Bookmarks bar, Directories, Files, Text, Frequently used sites, Spare); they can be deleted, and \"Restore default groups\" only adds the missing ones without editing a group you already changed. Import/export covers a full backup, an export of just the groups and items you tick, a per-row skip/overwrite/rename import preview, and bookmark import read straight from Chrome, Edge or Brave profiles — or export back out to a bookmarks HTML file. Interface language follows DSH or can be fixed to Chinese or English. Limits: it indexes titles, paths, notes and tags only, never file contents, so there is no full-text search; it never deletes, renames or moves files, it only opens them; app items are platform-dependent and Linux has no installed-app scan. Everything stays local — no network calls, no telemetry, no model requests. It reads its own state.json, the asset folder beside it, and a browser's Bookmarks file only when you explicitly start a bookmark import; turning the bundle off leaves all of those untouched and only removes the sidebar entry.",
+          "zh": "侧栏常驻的一个入口：把网址、文件、文件夹、应用、文本片段和命令收进一棵可无限嵌套的分组树，项目目录、参考网站、启动脚本都变成点一下就开，不必再切窗口。左栏点分组筛选，右侧点卡片打开或复制，卡片和分组都能拖着改顺序或换分组，顶部搜索框匹配标题、路径、备注和标签。每个条目都能单独指定用哪个程序打开——从本机真正装了的应用里挑，不必死守系统默认。新库自带八个普通分组（项目、工具、书签栏、目录、文件、文本、常用网站、备用），可以删；「还原默认分组」只补缺的那几个，不会改你已经动过的分组。导入导出支持全量备份、只勾选一部分导出、逐条（跳过／覆盖／改名新增）预览后再导入，以及直接从 Chrome、Edge、Brave 的 profile 读浏览器书签，或反过来导出成书签 HTML。界面语言默认跟随 DSH，也可以固定成中文或 English。限制：只索引标题、路径、备注和标签，不读文件内容，所以没有全文搜索；不删不改名不移动文件，只负责打开；应用条目依赖平台，Linux 没有已安装应用扫描。一切都在本机——不发网络请求、不埋点、不调模型；它只读自己的 state.json、旁边的 assets 目录，以及你明确点了导入浏览器书签时的那份 Bookmarks 文件。关掉这个插件，这些文件一个字节都不动，只是侧栏入口消失。"
+        },
+        "author": "MrLiushimin",
+        "homepage": "https://github.com/MrLiushimin/dsh-resource-nav#readme",
+        "repository": {
+          "url": "https://github.com/MrLiushimin/dsh-resource-nav"
+        },
+        "metadata": {
+          "keywords": [
+            "dsh",
+            "deepseek-harness",
+            "dsh-plugin",
+            "workbench",
+            "bookmarks",
+            "resource-manager",
+            "launcher",
+            "open-with"
+          ]
+        },
+        "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCIgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IlJlc291cmNlIG5hdmlnYXRpb24iPjxyZWN0IHg9IjQiIHk9IjgiIHdpZHRoPSI1NiIgaGVpZ2h0PSI0OCIgcng9IjciIGZpbGw9IiMxZjVmOGIiLz48cmVjdCB4PSIxMiIgeT0iMTciIHdpZHRoPSIxOCIgaGVpZ2h0PSI1IiByeD0iMi41IiBmaWxsPSIjZmZmZmZmIi8+PHJlY3QgeD0iMTciIHk9IjI3IiB3aWR0aD0iMTMiIGhlaWdodD0iNCIgcng9IjIiIGZpbGw9IiNmZmZmZmYiIGZpbGwtb3BhY2l0eT0iLjc1Ii8+PHJlY3QgeD0iMTciIHk9IjM1IiB3aWR0aD0iOSIgaGVpZ2h0PSI0IiByeD0iMiIgZmlsbD0iI2ZmZmZmZiIgZmlsbC1vcGFjaXR5PSIuNTUiLz48Y2lyY2xlIGN4PSI0NiIgY3k9IjE5IiByPSI1IiBmaWxsPSIjZmZkMTY2Ii8+PHBhdGggZD0iTTQwIDM0aDEybDIgOUgzOHoiIGZpbGw9IiM4ZmQ5YzAiLz48cmVjdCB4PSI0MSIgeT0iNDUiIHdpZHRoPSIxMCIgaGVpZ2h0PSI1IiByeD0iMS41IiBmaWxsPSIjZmZmZmZmIiBmaWxsLW9wYWNpdHk9Ii44Ii8+PC9zdmc+",
+        "versions": [
+          {
+            "version": "1.0.10",
+            "publishTimestamp": 1797346882,
+            "source": {
+              "type": "npm"
+            },
+            "engines": {
+              "dsh": ">=0.2.1-rc.5 <0.4.0"
+            }
+          }
+        ]
+      },
+      "registrySha256": "2b4e431cef5731f2189ae97cd3d01d9c2f77e21bf3dd58ef77aa71bd8267f3f9",
+      "evidence": [
+        {
+          "name": "dsh-resource-nav",
+          "version": "1.0.10",
+          "tarball": "https://registry.npmjs.org/dsh-resource-nav/-/dsh-resource-nav-1.0.10.tgz",
+          "integrity": "sha512-Qahd/N9UAk7LCu5R0FtSyvCu1lmMBR5LNim+0MqBWP0DP+mzDmgXlLpr9uEQ8+RRS8E3NzfE2SMN7YADO56ZZQ=="
+        }
+      ],
+      "diagnostics": [
+        {
+          "name": "dsh-resource-nav",
+          "code": "icon_optimized",
+          "status": "info",
+          "reason": "内嵌 SVG 图标精简或转为不超过 72px 的 WebP",
+          "inputSha256": "2079e37a92873f778121a5cc66f2e75709ee3c5527aae765be9e45cf6168b16a",
+          "outputSha256": "6fd952c2660e16177e724fd41aa803e8aaabf8898494393769887f202b4e5a20",
+          "inputBytes": 776,
+          "outputBytes": 606
+        }
+      ],
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "dsh-resource-nav",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/MrLiushimin/dsh-resource-nav",
+    "commit": "ebd309963b2a580729d1dcd76855cd8e90349f99",
+    "releaseTags": 11,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-21T22:46:14.787Z"
+}

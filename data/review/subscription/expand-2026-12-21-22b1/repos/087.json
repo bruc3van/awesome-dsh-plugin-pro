@@ -1,0 +1,76 @@
+{
+  "full_name": "Mooling0602/dsh-timeline-fix",
+  "originalPosition": 87,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 87,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-21T22:46:01.707Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "a32242de6d44c0ee6db5de4f1c7f6373f4f086917ff9b75ce7cb9569738849ce",
+      "url": "https://github.com/Mooling0602/dsh-timeline-fix/blob/6db425774fdc4f810f44c6e1cf47f8432c1dd247/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "https://github.com/Mooling0602/dsh-timeline-fix",
+          "command": "dsh plugin --profile desktop add github:Mooling0602/dsh-timeline-fix",
+          "profile": "desktop"
+        }
+      ]
+    },
+    {
+      "path": "README.zh.md",
+      "sha256": "e101842693fb21f3bf934b4f059f196fe6fc893daeb4d66e2d675e1d976b6dd1",
+      "url": "https://github.com/Mooling0602/dsh-timeline-fix/blob/6db425774fdc4f810f44c6e1cf47f8432c1dd247/README.zh.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "https://github.com/Mooling0602/dsh-timeline-fix",
+          "command": "dsh plugin --profile desktop add github:Mooling0602/dsh-timeline-fix",
+          "profile": "desktop"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-timeline-fix",
+      "version": "0.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Mooling0602/dsh-timeline-fix",
+        "commit": "6db425774fdc4f810f44c6e1cf47f8432c1dd247"
+      },
+      "manifestSha256": "03200cc77717da68e572e010ae7f2ad554f2b5db7c3eb25eb1d0630b2b4ac489",
+      "manifestUrl": "https://github.com/Mooling0602/dsh-timeline-fix/blob/6db425774fdc4f810f44c6e1cf47f8432c1dd247/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "https://github.com/Mooling0602/dsh-timeline-fix",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Mooling0602/dsh-timeline-fix",
+    "commit": "6db425774fdc4f810f44c6e1cf47f8432c1dd247",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-21T22:46:03.577Z"
+}

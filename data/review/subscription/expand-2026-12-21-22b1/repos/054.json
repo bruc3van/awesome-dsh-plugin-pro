@@ -1,0 +1,69 @@
+{
+  "full_name": "MingoYung/dsh-awakening",
+  "originalPosition": 54,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 54,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-21T22:45:51.517Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "5ae065e6692bf2551c34c2eb7ac1a43db397d35c3c94ded7e4d1cfb9fcd608b0",
+      "url": "https://github.com/MingoYung/dsh-awakening/blob/aece7b2fb6b7d0f182fc043e3c2ab8f7d4035737/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-awakening",
+      "version": "0.7.3",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/MingoYung/dsh-awakening",
+        "commit": "aece7b2fb6b7d0f182fc043e3c2ab8f7d4035737"
+      },
+      "manifestSha256": "2ca3c8079aedee42017809d092191dc03d90933b7d8b22f639beaad7ddf7fe30",
+      "manifestUrl": "https://github.com/MingoYung/dsh-awakening/blob/aece7b2fb6b7d0f182fc043e3c2ab8f7d4035737/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.1-rc.2",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-awakening",
+        "versions": [
+          {
+            "version": "0.7.3",
+            "publishTimestamp": 1795146048,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/MingoYung/dsh-awakening",
+              "commit": "aece7b2fb6b7d0f182fc043e3c2ab8f7d4035737"
+            },
+            "engines": {
+              "dsh": ">=0.2.1-rc.2"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/MingoYung/dsh-awakening",
+    "commit": "aece7b2fb6b7d0f182fc043e3c2ab8f7d4035737",
+    "releaseTags": 10,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-21T22:45:53.113Z"
+}

@@ -1,0 +1,50 @@
+{
+  "full_name": "Mongfayi/dsh-gapit-ai",
+  "originalPosition": 80,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 80,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-21T22:45:59.636Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "357595553617f2df0d82c1b675901d99d340573a38f77b80875f15500c0f518b",
+      "url": "https://github.com/Mongfayi/dsh-gapit-ai/blob/efccb7a389257c5b6cb70739a4b84d3147f3ccc7/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@local/dsh-gapit-ai",
+      "version": "2.0.1",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Mongfayi/dsh-gapit-ai",
+        "commit": "efccb7a389257c5b6cb70739a4b84d3147f3ccc7"
+      },
+      "manifestSha256": "457c3c4e062ccf4592c40b2c9bc15974494e18ea3414ded43a507a1fbb05dd8d",
+      "manifestUrl": "https://github.com/Mongfayi/dsh-gapit-ai/blob/efccb7a389257c5b6cb70739a4b84d3147f3ccc7/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Mongfayi/dsh-gapit-ai",
+    "commit": "efccb7a389257c5b6cb70739a4b84d3147f3ccc7",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-21T22:46:01.261Z"
+}

@@ -1,0 +1,50 @@
+{
+  "full_name": "Mopemop/dsh-translate",
+  "originalPosition": 92,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 92,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-21T22:46:03.578Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "e42fae97517a610ae948bcd5dc17a8d7ee8f85e5682199211f2ab4ec4d77277e",
+      "url": "https://github.com/Mopemop/dsh-translate/blob/79abaa24f350e8e38e6614adb413dbb4146162c8/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-translate",
+      "version": "0.9.4",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Mopemop/dsh-translate",
+        "commit": "79abaa24f350e8e38e6614adb413dbb4146162c8"
+      },
+      "manifestSha256": "5f496495d5442523922b81dcd63b90060e14b02fa7411bdd9cc464ea2c991a9c",
+      "manifestUrl": "https://github.com/Mopemop/dsh-translate/blob/79abaa24f350e8e38e6614adb413dbb4146162c8/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Mopemop/dsh-translate",
+    "commit": "79abaa24f350e8e38e6614adb413dbb4146162c8",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-21T22:46:05.166Z"
+}

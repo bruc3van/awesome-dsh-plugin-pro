@@ -1,0 +1,66 @@
+{
+  "full_name": "MeliodasYa/dsh-websocket-shield",
+  "originalPosition": 8,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 8,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-21T22:45:35.128Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "438281b5c71e7f361f1ddb5be084a4f8622e681d4d671fdc85f03513cc9d348b",
+      "url": "https://github.com/MeliodasYa/dsh-websocket-shield/blob/7abb99c842c4dd8c85b34c930eb67ba146191db9/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-websocket-shield",
+      "version": "0.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/MeliodasYa/dsh-websocket-shield",
+        "commit": "7abb99c842c4dd8c85b34c930eb67ba146191db9"
+      },
+      "manifestSha256": "5b78b0e8598eecec371f75566644dc75d5c05399ffbcadbf4180e4d9bd040293",
+      "manifestUrl": "https://github.com/MeliodasYa/dsh-websocket-shield/blob/7abb99c842c4dd8c85b34c930eb67ba146191db9/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-websocket-shield",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1797609006,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/MeliodasYa/dsh-websocket-shield",
+              "commit": "7abb99c842c4dd8c85b34c930eb67ba146191db9"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/MeliodasYa/dsh-websocket-shield",
+    "commit": "7abb99c842c4dd8c85b34c930eb67ba146191db9",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-21T22:45:36.753Z"
+}

@@ -1,0 +1,69 @@
+{
+  "full_name": "NOOBCG/DSH-Prompt-Optimizer",
+  "originalPosition": 176,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 176,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-21T22:46:26.275Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "ef94539918775975c10ad2f998cf9b4746b197de04313cc26c357e7ca6b71e37",
+      "url": "https://github.com/NOOBCG/DSH-Prompt-Optimizer/blob/87d031a084c48689dcf3d99c72aa7f3b40a2cf3c/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@noobcg/dsh-prompt-optimizer",
+      "version": "1.0.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/NOOBCG/DSH-Prompt-Optimizer",
+        "commit": "87d031a084c48689dcf3d99c72aa7f3b40a2cf3c"
+      },
+      "manifestSha256": "e074e25d58fac0f0619cba45c181ec5e1405643408b204118077d730334f30b5",
+      "manifestUrl": "https://github.com/NOOBCG/DSH-Prompt-Optimizer/blob/87d031a084c48689dcf3d99c72aa7f3b40a2cf3c/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.2-rc.3 <0.3.0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "@noobcg/dsh-prompt-optimizer",
+        "versions": [
+          {
+            "version": "1.0.0",
+            "publishTimestamp": 1795024650,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/NOOBCG/DSH-Prompt-Optimizer",
+              "commit": "87d031a084c48689dcf3d99c72aa7f3b40a2cf3c"
+            },
+            "engines": {
+              "dsh": ">=0.2.2-rc.3 <0.3.0"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/NOOBCG/DSH-Prompt-Optimizer",
+    "commit": "87d031a084c48689dcf3d99c72aa7f3b40a2cf3c",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-21T22:46:27.426Z"
+}

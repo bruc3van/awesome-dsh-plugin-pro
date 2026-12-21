@@ -1,0 +1,66 @@
+{
+  "full_name": "Mengnan578/dsh-session-split-view",
+  "originalPosition": 13,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 13,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-21T22:45:38.074Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "2970b6fb8bd0c7b5275baf0789f5d3a31db2e331ccb22272a21a71b712f4f872",
+      "url": "https://github.com/Mengnan578/dsh-session-split-view/blob/c8c65383a4aae1dde2f4a766f31e0c463c23c7fc/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-session-split-view",
+      "version": "1.0.1",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Mengnan578/dsh-session-split-view",
+        "commit": "c8c65383a4aae1dde2f4a766f31e0c463c23c7fc"
+      },
+      "manifestSha256": "485fcf754480eecc8dfe397dacf5bba61f0691a94fd37b71870a6321843b951c",
+      "manifestUrl": "https://github.com/Mengnan578/dsh-session-split-view/blob/c8c65383a4aae1dde2f4a766f31e0c463c23c7fc/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-session-split-view",
+        "versions": [
+          {
+            "version": "1.0.1",
+            "publishTimestamp": 1794192715,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Mengnan578/dsh-session-split-view",
+              "commit": "c8c65383a4aae1dde2f4a766f31e0c463c23c7fc"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Mengnan578/dsh-session-split-view",
+    "commit": "c8c65383a4aae1dde2f4a766f31e0c463c23c7fc",
+    "releaseTags": 2,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-21T22:45:39.585Z"
+}

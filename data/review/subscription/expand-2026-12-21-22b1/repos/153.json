@@ -1,0 +1,66 @@
+{
+  "full_name": "Myco-Lee/dsh-wan-peers",
+  "originalPosition": 153,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 153,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-21T22:46:21.330Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "122c897cf88da092fa96bc2f1a6e9489c913cdac6afe45185cf102be47278000",
+      "url": "https://github.com/Myco-Lee/dsh-wan-peers/blob/6330f4a3a0830658375cf9621c31b97b73a4d55f/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-wan-peers",
+      "version": "0.2.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Myco-Lee/dsh-wan-peers",
+        "commit": "6330f4a3a0830658375cf9621c31b97b73a4d55f"
+      },
+      "manifestSha256": "7c2aa7e852cc97786d592a08ed5decb73f5d03817f49a32a4701bdaa0b0290a9",
+      "manifestUrl": "https://github.com/Myco-Lee/dsh-wan-peers/blob/6330f4a3a0830658375cf9621c31b97b73a4d55f/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-wan-peers",
+        "versions": [
+          {
+            "version": "0.2.0",
+            "publishTimestamp": 1794026071,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Myco-Lee/dsh-wan-peers",
+              "commit": "6330f4a3a0830658375cf9621c31b97b73a4d55f"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Myco-Lee/dsh-wan-peers",
+    "commit": "6330f4a3a0830658375cf9621c31b97b73a4d55f",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-21T22:46:22.673Z"
+}

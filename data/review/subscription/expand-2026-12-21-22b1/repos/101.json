@@ -1,0 +1,95 @@
+{
+  "full_name": "MorrisSun/dsh-ark-plan-usage",
+  "originalPosition": 101,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 101,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-21T22:46:06.729Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "67db6800583932b45952e26d5a035bbf71ae9b1fe6fedcdecfad8f232f96acbb",
+      "url": "https://github.com/MorrisSun/dsh-ark-plan-usage/blob/bd2857a61375c8477bf18104ecdde713d0aa22fd/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "https://github.com/MorrisSun/dsh-ark-plan-usage",
+          "command": "dsh plugin --profile <profile> add github:MorrisSun/dsh-ark-plan-usage",
+          "profile": "default"
+        }
+      ]
+    },
+    {
+      "path": "README.en.md",
+      "sha256": "9236709f82d1f41fddd3cedc5ee345f2d9bcfaf460aa624ce1cc190636517e86",
+      "url": "https://github.com/MorrisSun/dsh-ark-plan-usage/blob/bd2857a61375c8477bf18104ecdde713d0aa22fd/README.en.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "https://github.com/MorrisSun/dsh-ark-plan-usage",
+          "command": "dsh plugin --profile <profile> add github:MorrisSun/dsh-ark-plan-usage",
+          "profile": "default"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-ark-plan-usage",
+      "version": "1.0.1",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/MorrisSun/dsh-ark-plan-usage",
+        "commit": "bd2857a61375c8477bf18104ecdde713d0aa22fd"
+      },
+      "manifestSha256": "7f3682ade235f2beda7af092d53229b08c4c600ee35729112a3d12cbfc561435",
+      "manifestUrl": "https://github.com/MorrisSun/dsh-ark-plan-usage/blob/bd2857a61375c8477bf18104ecdde713d0aa22fd/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.3.0-rc.4 <0.4.0-0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": false,
+      "plugin": {
+        "name": "dsh-ark-plan-usage",
+        "versions": [
+          {
+            "version": "1.0.1",
+            "publishTimestamp": 1797577536,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/MorrisSun/dsh-ark-plan-usage",
+              "commit": "bd2857a61375c8477bf18104ecdde713d0aa22fd"
+            },
+            "engines": {
+              "dsh": ">=0.3.0-rc.4 <0.4.0-0"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "https://github.com/MorrisSun/dsh-ark-plan-usage",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/MorrisSun/dsh-ark-plan-usage",
+    "commit": "bd2857a61375c8477bf18104ecdde713d0aa22fd",
+    "releaseTags": 2,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-21T22:46:08.573Z"
+}

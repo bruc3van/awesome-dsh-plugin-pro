@@ -1,0 +1,77 @@
+{
+  "full_name": "NB-Corp/nb-speak-dsh",
+  "originalPosition": 166,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 166,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-21T22:46:23.947Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "ec0a4348dd1a949f4802227ac5cadb33ecc73edaac4b7479cd2050e37e778efb",
+      "url": "https://github.com/NB-Corp/nb-speak-dsh/blob/61f9fdcdb7a451ae56e29903b9c4ec3d9750bca6/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    },
+    {
+      "path": "README.zh-CN.md",
+      "sha256": "290cacfbf0f9d4c7080de7b9981d22eed54835f7f9c8dfb9450f508342b9c558",
+      "url": "https://github.com/NB-Corp/nb-speak-dsh/blob/61f9fdcdb7a451ae56e29903b9c4ec3d9750bca6/README.zh-CN.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@nb-corp/nb-speak-dsh",
+      "version": "0.3.1",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/NB-Corp/nb-speak-dsh",
+        "commit": "61f9fdcdb7a451ae56e29903b9c4ec3d9750bca6"
+      },
+      "manifestSha256": "fa36cb14dd2bb3eb5c4b09c6132cc89e374708ab6ac7069addb3b18d7dc20372",
+      "manifestUrl": "https://github.com/NB-Corp/nb-speak-dsh/blob/61f9fdcdb7a451ae56e29903b9c4ec3d9750bca6/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.1-rc.0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "@nb-corp/nb-speak-dsh",
+        "versions": [
+          {
+            "version": "0.3.1",
+            "publishTimestamp": 1794904541,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/NB-Corp/nb-speak-dsh",
+              "commit": "61f9fdcdb7a451ae56e29903b9c4ec3d9750bca6"
+            },
+            "engines": {
+              "dsh": ">=0.2.1-rc.0"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/NB-Corp/nb-speak-dsh",
+    "commit": "61f9fdcdb7a451ae56e29903b9c4ec3d9750bca6",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-21T22:46:25.445Z"
+}

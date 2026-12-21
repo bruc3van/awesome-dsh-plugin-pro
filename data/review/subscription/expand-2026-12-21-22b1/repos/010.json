@@ -1,0 +1,141 @@
+{
+  "full_name": "MengBad/dsh-connect-doubao",
+  "originalPosition": 10,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 10,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-21T22:45:36.507Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "c1194569507d5a637eb98b5d6721c527b25087072a74c9cf9e1db9595f89b84d",
+      "url": "https://github.com/MengBad/dsh-connect-doubao/blob/30313cbb01d9de4e4d429d025d63bad4dc80fb0f/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "https://github.com/MengBad/dsh-connect-doubao",
+          "command": "dsh plugin add github:MengBad/dsh-connect-doubao",
+          "profile": "default"
+        },
+        {
+          "install": "https://github.com/MengBad/dsh-connect-doubao#v2.0.1",
+          "command": "dsh plugin add github:MengBad/dsh-connect-doubao#v2.0.1",
+          "profile": "default"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-connect-doubao",
+      "version": "2.0.1",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/MengBad/dsh-connect-doubao",
+        "commit": "30313cbb01d9de4e4d429d025d63bad4dc80fb0f"
+      },
+      "manifestSha256": "330a2a10cb2a71b02802eb024c9071008c07547b89dc7707cdc1aaf10225deba",
+      "manifestUrl": "https://github.com/MengBad/dsh-connect-doubao/blob/30313cbb01d9de4e4d429d025d63bad4dc80fb0f/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.1.7-rc.1 <0.4.0-0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-connect-doubao",
+        "versions": [
+          {
+            "version": "2.0.1",
+            "publishTimestamp": 1797502011,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/MengBad/dsh-connect-doubao",
+              "commit": "30313cbb01d9de4e4d429d025d63bad4dc80fb0f"
+            },
+            "engines": {
+              "dsh": ">=0.1.7-rc.1 <0.4.0-0"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "target": "https://github.com/MengBad/dsh-connect-doubao#v2.0.1",
+      "origin": "git_target",
+      "name": "dsh-connect-doubao",
+      "status": "eligible_metadata",
+      "plugin": {
+        "name": "dsh-connect-doubao",
+        "title": "dsh-connect-doubao",
+        "description": "把网页登录的 Doubao 模型接入 DeepSeek Harness：按上游目录读取模型与积分倍率，支持多账号与账号池自动换号，并提供积分概览与探针等只读路由。",
+        "author": "MengBad",
+        "homepage": "https://github.com/MengBad/dsh-connect-doubao#readme",
+        "repository": {
+          "url": "https://github.com/MengBad/dsh-connect-doubao"
+        },
+        "metadata": {
+          "keywords": [
+            "dsh",
+            "deepseek-harness",
+            "dsh-plugin",
+            "doubao",
+            "openai-compatible"
+          ]
+        },
+        "versions": [
+          {
+            "version": "2.0.1",
+            "publishTimestamp": 1797502011,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/MengBad/dsh-connect-doubao",
+              "commit": "30313cbb01d9de4e4d429d025d63bad4dc80fb0f"
+            },
+            "engines": {
+              "dsh": ">=0.1.7-rc.1 <0.4.0-0"
+            }
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "path": "",
+          "commit": "30313cbb01d9de4e4d429d025d63bad4dc80fb0f",
+          "name": "dsh-connect-doubao",
+          "version": "2.0.1",
+          "url": "https://github.com/MengBad/dsh-connect-doubao",
+          "manifestSha256": "330a2a10cb2a71b02802eb024c9071008c07547b89dc7707cdc1aaf10225deba",
+          "publishTimestamp": 1797502011
+        }
+      ]
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "https://github.com/MengBad/dsh-connect-doubao",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    },
+    {
+      "code": "documented_target_not_mapped",
+      "target": "https://github.com/MengBad/dsh-connect-doubao#v2.0.1",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/MengBad/dsh-connect-doubao",
+    "commit": "30313cbb01d9de4e4d429d025d63bad4dc80fb0f",
+    "releaseTags": 2,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-21T22:45:39.829Z"
+}

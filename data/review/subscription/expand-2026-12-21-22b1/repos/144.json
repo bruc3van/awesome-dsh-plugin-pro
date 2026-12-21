@@ -1,0 +1,81 @@
+{
+  "full_name": "Muninn-and-Zmx/dsh-diction",
+  "originalPosition": 144,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 144,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-21T22:46:19.017Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "dca0ab210b156eb55d5587119161acc91e3dcdedb7745116d024a8480b5a9265",
+      "url": "https://github.com/Muninn-and-Zmx/dsh-diction/blob/11f8915edc923cc877fce5e513ce2c1a39ad9635/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "https://github.com/Muninn-and-Zmx/dsh-diction",
+          "command": "dsh plugin add https://github.com/Muninn-and-Zmx/dsh-diction",
+          "profile": "default"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-diction",
+      "version": "0.2.4",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Muninn-and-Zmx/dsh-diction",
+        "commit": "11f8915edc923cc877fce5e513ce2c1a39ad9635"
+      },
+      "manifestSha256": "b66d3f13bd7a830b30fd075c996fbed8b6417f4efde3ead90a9a0a7e5a16766f",
+      "manifestUrl": "https://github.com/Muninn-and-Zmx/dsh-diction/blob/11f8915edc923cc877fce5e513ce2c1a39ad9635/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.0-0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-diction",
+        "versions": [
+          {
+            "version": "0.2.4",
+            "publishTimestamp": 1796628651,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Muninn-and-Zmx/dsh-diction",
+              "commit": "11f8915edc923cc877fce5e513ce2c1a39ad9635"
+            },
+            "engines": {
+              "dsh": ">=0.2.0-0"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "https://github.com/Muninn-and-Zmx/dsh-diction",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Muninn-and-Zmx/dsh-diction",
+    "commit": "11f8915edc923cc877fce5e513ce2c1a39ad9635",
+    "releaseTags": 2,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-21T22:46:20.342Z"
+}

@@ -1,0 +1,162 @@
+{
+  "full_name": "Nemoin2784/dsh-session-sync-pro",
+  "originalPosition": 195,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 195,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-21T22:46:30.539Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "bd30b8d4ecdeedbed0dfb043bde3ab5f0aa39bbffc48cc96d9eaa0caf5c95521",
+      "url": "https://github.com/Nemoin2784/dsh-session-sync-pro/blob/1e0e73c29ef6d8b01adf4de13f74be88ecaeb04a/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "https://github.com/Nemoin2784/dsh-session-sync-pro",
+          "command": "dsh plugin --profile <name> add github:Nemoin2784/dsh-session-sync-pro",
+          "profile": "default"
+        },
+        {
+          "install": "https://github.com/Nemoin2784/dsh-session-sync-pro",
+          "command": "dsh plugin --profile web add github:Nemoin2784/dsh-session-sync-pro",
+          "profile": "web"
+        }
+      ]
+    },
+    {
+      "path": "README-en.md",
+      "sha256": "3dc161261ca8643340d59096474f2eca856f3cb140aad20d79b10fe630003e98",
+      "url": "https://github.com/Nemoin2784/dsh-session-sync-pro/blob/1e0e73c29ef6d8b01adf4de13f74be88ecaeb04a/README-en.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "https://github.com/Nemoin2784/dsh-session-sync-pro",
+          "command": "dsh plugin --profile <name> add github:Nemoin2784/dsh-session-sync-pro",
+          "profile": "default"
+        },
+        {
+          "install": "https://github.com/Nemoin2784/dsh-session-sync-pro",
+          "command": "dsh plugin --profile web add github:Nemoin2784/dsh-session-sync-pro",
+          "profile": "web"
+        }
+      ]
+    },
+    {
+      "path": "README-es.md",
+      "sha256": "f290ada7e0d4917f7a7e6049bf53ef789000322aa051176b2a398a53da97abf9",
+      "url": "https://github.com/Nemoin2784/dsh-session-sync-pro/blob/1e0e73c29ef6d8b01adf4de13f74be88ecaeb04a/README-es.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "https://github.com/Nemoin2784/dsh-session-sync-pro",
+          "command": "dsh plugin --profile <name> add github:Nemoin2784/dsh-session-sync-pro",
+          "profile": "default"
+        },
+        {
+          "install": "https://github.com/Nemoin2784/dsh-session-sync-pro",
+          "command": "dsh plugin --profile web add github:Nemoin2784/dsh-session-sync-pro",
+          "profile": "web"
+        }
+      ]
+    },
+    {
+      "path": "README-pt.md",
+      "sha256": "28947a831cf72b9f24e36a39dcd863b36e5bafe5fc375de149e9a71f130da5f7",
+      "url": "https://github.com/Nemoin2784/dsh-session-sync-pro/blob/1e0e73c29ef6d8b01adf4de13f74be88ecaeb04a/README-pt.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "https://github.com/Nemoin2784/dsh-session-sync-pro",
+          "command": "dsh plugin --profile <name> add github:Nemoin2784/dsh-session-sync-pro",
+          "profile": "default"
+        },
+        {
+          "install": "https://github.com/Nemoin2784/dsh-session-sync-pro",
+          "command": "dsh plugin --profile web add github:Nemoin2784/dsh-session-sync-pro",
+          "profile": "web"
+        }
+      ]
+    },
+    {
+      "path": "README-hi.md",
+      "sha256": "61d4ab7f344f311692916479af4e97ea3829bd2fbf63cf48c34665f2232bb9e0",
+      "url": "https://github.com/Nemoin2784/dsh-session-sync-pro/blob/1e0e73c29ef6d8b01adf4de13f74be88ecaeb04a/README-hi.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "https://github.com/Nemoin2784/dsh-session-sync-pro",
+          "command": "dsh plugin --profile <name> add github:Nemoin2784/dsh-session-sync-pro",
+          "profile": "default"
+        },
+        {
+          "install": "https://github.com/Nemoin2784/dsh-session-sync-pro",
+          "command": "dsh plugin --profile web add github:Nemoin2784/dsh-session-sync-pro",
+          "profile": "web"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-session-sync",
+      "version": "0.4.5",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Nemoin2784/dsh-session-sync-pro",
+        "commit": "1e0e73c29ef6d8b01adf4de13f74be88ecaeb04a"
+      },
+      "manifestSha256": "14323ca2eb2663134a51e35cfbd482f78fcd9b45d1dd96c2077c61540991b9de",
+      "manifestUrl": "https://github.com/Nemoin2784/dsh-session-sync-pro/blob/1e0e73c29ef6d8b01adf4de13f74be88ecaeb04a/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.3.0-rc.1 <0.5.0-0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": false,
+      "plugin": {
+        "name": "dsh-session-sync",
+        "versions": [
+          {
+            "version": "0.4.5",
+            "publishTimestamp": 1797819399,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Nemoin2784/dsh-session-sync-pro",
+              "commit": "1e0e73c29ef6d8b01adf4de13f74be88ecaeb04a"
+            },
+            "engines": {
+              "dsh": ">=0.3.0-rc.1 <0.5.0-0"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "https://github.com/Nemoin2784/dsh-session-sync-pro",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Nemoin2784/dsh-session-sync-pro",
+    "commit": "1e0e73c29ef6d8b01adf4de13f74be88ecaeb04a",
+    "releaseTags": 5,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-21T22:46:32.961Z"
+}

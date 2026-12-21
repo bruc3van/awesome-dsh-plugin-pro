@@ -1,0 +1,50 @@
+{
+  "full_name": "MyLegend2014/dsh-unity-mcp-plugin",
+  "originalPosition": 149,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 149,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-21T22:46:20.161Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "b589ea807bb4ca158b9610a435c6a522b888bfa28a404f56d72cd8437d41f521",
+      "url": "https://github.com/MyLegend2014/dsh-unity-mcp-plugin/blob/4bc32c68ecdf8c12b0aaaaa1ab93c17dc26cf529/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@local/dsh-unity-mcp-plugin",
+      "version": "1.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/MyLegend2014/dsh-unity-mcp-plugin",
+        "commit": "4bc32c68ecdf8c12b0aaaaa1ab93c17dc26cf529"
+      },
+      "manifestSha256": "408b5e48f146c2226160e8eb7cb56b170fa8834a3517bdf064cb4e459335f57e",
+      "manifestUrl": "https://github.com/MyLegend2014/dsh-unity-mcp-plugin/blob/4bc32c68ecdf8c12b0aaaaa1ab93c17dc26cf529/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/MyLegend2014/dsh-unity-mcp-plugin",
+    "commit": "4bc32c68ecdf8c12b0aaaaa1ab93c17dc26cf529",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-21T22:46:21.428Z"
+}

@@ -1,0 +1,82 @@
+{
+  "full_name": "Moolight/dsh-shader-workbench",
+  "originalPosition": 84,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 84,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-21T22:46:01.262Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "02b66922fba58e22069bf2e207cde5c86392a99fadfc8e96c2a62e7c5c908136",
+      "url": "https://github.com/Moolight/dsh-shader-workbench/blob/4a70b4254344bf3af9a64cb69d9704e9743ccb5e/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.en.md",
+      "sha256": "f5c10616cf68f5ee15617b66aee2496920c3d21735cb107a9d7bc8a88f190c84",
+      "url": "https://github.com/Moolight/dsh-shader-workbench/blob/4a70b4254344bf3af9a64cb69d9704e9743ccb5e/README.en.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "examples/README.md",
+      "sha256": "c543201463259b237969b5b4218f469067f4bb8eda6bb690f6b42faa6a1551a8",
+      "url": "https://github.com/Moolight/dsh-shader-workbench/blob/4a70b4254344bf3af9a64cb69d9704e9743ccb5e/examples/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-shader-workbench",
+      "version": "0.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Moolight/dsh-shader-workbench",
+        "commit": "4a70b4254344bf3af9a64cb69d9704e9743ccb5e"
+      },
+      "manifestSha256": "9b376d080d24281d6e3bf2f7da77c1657d6b2d592bd375f330c5eb9d219a5aa1",
+      "manifestUrl": "https://github.com/Moolight/dsh-shader-workbench/blob/4a70b4254344bf3af9a64cb69d9704e9743ccb5e/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-shader-workbench",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1791775814,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Moolight/dsh-shader-workbench",
+              "commit": "4a70b4254344bf3af9a64cb69d9704e9743ccb5e"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Moolight/dsh-shader-workbench",
+    "commit": "4a70b4254344bf3af9a64cb69d9704e9743ccb5e",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-21T22:46:03.434Z"
+}

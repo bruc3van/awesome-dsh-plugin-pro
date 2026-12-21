@@ -1,0 +1,99 @@
+{
+  "full_name": "NachoGPT7007/dsh-plugin-defense",
+  "originalPosition": 181,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 181,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-21T22:46:27.427Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "b29c9fdb2ccfb46e3cf0a5975285e1b3e8d98c80c2047b70496745a87842a937",
+      "url": "https://github.com/NachoGPT7007/dsh-plugin-defense/blob/552638f58c853b595f5f400bcff255e9d732349b/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@dsh-external/dsh-super-injector",
+      "version": "0.3.3",
+      "path": "packages/injector",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/NachoGPT7007/dsh-plugin-defense",
+        "commit": "552638f58c853b595f5f400bcff255e9d732349b",
+        "path": "packages/injector"
+      },
+      "manifestSha256": "906611e21de5b94212da61292cf8167d20904b3d17599c12ad315b1e483e0851",
+      "manifestUrl": "https://github.com/NachoGPT7007/dsh-plugin-defense/blob/552638f58c853b595f5f400bcff255e9d732349b/packages/injector/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-protocol-layer",
+      "version": "0.1.0",
+      "path": "packages/protocol-layer",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/NachoGPT7007/dsh-plugin-defense",
+        "commit": "552638f58c853b595f5f400bcff255e9d732349b",
+        "path": "packages/protocol-layer"
+      },
+      "manifestSha256": "d82680851c8e457091a841657d5881b1f2c021f181ba1bdce7d9235dd0aa01b7",
+      "manifestUrl": "https://github.com/NachoGPT7007/dsh-plugin-defense/blob/552638f58c853b595f5f400bcff255e9d732349b/packages/protocol-layer/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-selfcheck",
+      "version": "0.1.0",
+      "path": "packages/selfcheck",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/NachoGPT7007/dsh-plugin-defense",
+        "commit": "552638f58c853b595f5f400bcff255e9d732349b",
+        "path": "packages/selfcheck"
+      },
+      "manifestSha256": "15bcb3214604e5e8cbfa6d5546d03ce2511247af76d5ff852f001b0470d063ad",
+      "manifestUrl": "https://github.com/NachoGPT7007/dsh-plugin-defense/blob/552638f58c853b595f5f400bcff255e9d732349b/packages/selfcheck/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-local-supervisor",
+      "version": "0.2.0",
+      "path": "packages/supervisor",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/NachoGPT7007/dsh-plugin-defense",
+        "commit": "552638f58c853b595f5f400bcff255e9d732349b",
+        "path": "packages/supervisor"
+      },
+      "manifestSha256": "d12110254267b65fe0876e55a2cf77ee50a56f29ea275b68af9e18fe8c9cf29e",
+      "manifestUrl": "https://github.com/NachoGPT7007/dsh-plugin-defense/blob/552638f58c853b595f5f400bcff255e9d732349b/packages/supervisor/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/NachoGPT7007/dsh-plugin-defense",
+    "commit": "552638f58c853b595f5f400bcff255e9d732349b",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-21T22:46:29.351Z"
+}

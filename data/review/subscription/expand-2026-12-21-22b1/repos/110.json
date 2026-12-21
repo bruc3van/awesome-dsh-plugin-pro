@@ -1,0 +1,58 @@
+{
+  "full_name": "Mr-ZBH/dsh-account-vault",
+  "originalPosition": 110,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 110,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-21T22:46:09.500Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "ed0e2f8820518338d29246ef77212152145629f22c6fec335593aa2db14cf075",
+      "url": "https://github.com/Mr-ZBH/dsh-account-vault/blob/9ec42d3d003fba846443f54eb3357e2ddccb12c3/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.en.md",
+      "sha256": "0e1f957d74bdc5cfd70011436418ccfa3a8d8da7b33fd5f06228cf4aad05a742",
+      "url": "https://github.com/Mr-ZBH/dsh-account-vault/blob/9ec42d3d003fba846443f54eb3357e2ddccb12c3/README.en.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@mr-zbh/dsh-account-vault",
+      "version": "0.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Mr-ZBH/dsh-account-vault",
+        "commit": "9ec42d3d003fba846443f54eb3357e2ddccb12c3"
+      },
+      "manifestSha256": "992a1fcbebe32d32fdce352abd7c0040ea60addaa4c54788bea1777eb15b97c2",
+      "manifestUrl": "https://github.com/Mr-ZBH/dsh-account-vault/blob/9ec42d3d003fba846443f54eb3357e2ddccb12c3/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Mr-ZBH/dsh-account-vault",
+    "commit": "9ec42d3d003fba846443f54eb3357e2ddccb12c3",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-21T22:46:11.296Z"
+}

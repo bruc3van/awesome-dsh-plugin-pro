@@ -1,0 +1,69 @@
+{
+  "full_name": "MrCashmere/dsh-model-ultra",
+  "originalPosition": 116,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 116,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-21T22:46:11.915Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "680729b0e4551672a816c903543b676112d7095211792d12f990b8c5dc12f34d",
+      "url": "https://github.com/MrCashmere/dsh-model-ultra/blob/0b4c6643d0e5e561f2b998bb80255989402ebede/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-model-ultra",
+      "version": "2.0.2",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/MrCashmere/dsh-model-ultra",
+        "commit": "0b4c6643d0e5e561f2b998bb80255989402ebede"
+      },
+      "manifestSha256": "b86d8ce72fb1f5d6d57bd41e8c12e8f879c324de328927126db9874ab3521215",
+      "manifestUrl": "https://github.com/MrCashmere/dsh-model-ultra/blob/0b4c6643d0e5e561f2b998bb80255989402ebede/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": "^0.2.0-rc.1",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-model-ultra",
+        "versions": [
+          {
+            "version": "2.0.2",
+            "publishTimestamp": 1790910531,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/MrCashmere/dsh-model-ultra",
+              "commit": "0b4c6643d0e5e561f2b998bb80255989402ebede"
+            },
+            "engines": {
+              "dsh": "^0.2.0-rc.1"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/MrCashmere/dsh-model-ultra",
+    "commit": "0b4c6643d0e5e561f2b998bb80255989402ebede",
+    "releaseTags": 2,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-21T22:46:13.524Z"
+}

@@ -1,0 +1,74 @@
+{
+  "full_name": "Minus77/dsh-opencode-sync",
+  "originalPosition": 57,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 57,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-21T22:45:52.889Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "f7e44635a4716644088513895b43b4f2b7eefb27602aaa8197e8a3243a15429d",
+      "url": "https://github.com/Minus77/dsh-opencode-sync/blob/dbf7490a5414f22c2b5e777d3b989da5d407fae8/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README_en.md",
+      "sha256": "54d928ddfe3b95e13882628ea44b4592398c038d7aa6e6fe04c6917680bcb50a",
+      "url": "https://github.com/Minus77/dsh-opencode-sync/blob/dbf7490a5414f22c2b5e777d3b989da5d407fae8/README_en.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-opencode-sync",
+      "version": "1.2.3",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Minus77/dsh-opencode-sync",
+        "commit": "dbf7490a5414f22c2b5e777d3b989da5d407fae8"
+      },
+      "manifestSha256": "b8066531c0c8badf89f273863d67f8a0767d199fbac8d443353ced10427b0e89",
+      "manifestUrl": "https://github.com/Minus77/dsh-opencode-sync/blob/dbf7490a5414f22c2b5e777d3b989da5d407fae8/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-opencode-sync",
+        "versions": [
+          {
+            "version": "1.2.3",
+            "publishTimestamp": 1796838586,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Minus77/dsh-opencode-sync",
+              "commit": "dbf7490a5414f22c2b5e777d3b989da5d407fae8"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Minus77/dsh-opencode-sync",
+    "commit": "dbf7490a5414f22c2b5e777d3b989da5d407fae8",
+    "releaseTags": 5,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-21T22:45:54.771Z"
+}

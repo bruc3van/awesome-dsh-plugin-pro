@@ -1,0 +1,62 @@
+{
+  "full_name": "NPC-Q/dsh-balance-hours",
+  "originalPosition": 179,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 179,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-21T22:46:26.681Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "79456fda2657f6b5ab8ee985cb5bd4c7bede2be4691b37930ab9c55a7cbaa157",
+      "url": "https://github.com/NPC-Q/dsh-balance-hours/blob/a4a31d12261c81c6088317655fe7d6014bce5816/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "https://github.com/NPC-Q/dsh-balance-hours",
+          "command": "dsh plugin --profile web add github:NPC-Q/dsh-balance-hours",
+          "profile": "web"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-balance-hours",
+      "version": "1.0.5",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/NPC-Q/dsh-balance-hours",
+        "commit": "a4a31d12261c81c6088317655fe7d6014bce5816"
+      },
+      "manifestSha256": "020962852564df611f885bbcdb7a96bcf4c8eb99549d1d4f67e95444fc4502e4",
+      "manifestUrl": "https://github.com/NPC-Q/dsh-balance-hours/blob/a4a31d12261c81c6088317655fe7d6014bce5816/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "https://github.com/NPC-Q/dsh-balance-hours",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/NPC-Q/dsh-balance-hours",
+    "commit": "a4a31d12261c81c6088317655fe7d6014bce5816",
+    "releaseTags": 6,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-21T22:46:27.811Z"
+}

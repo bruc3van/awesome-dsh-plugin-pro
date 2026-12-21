@@ -1,0 +1,50 @@
+{
+  "full_name": "Mercer08572/dsh-plugin-token-usage",
+  "originalPosition": 18,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 18,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-21T22:45:39.586Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "c594c0ed6d2dd65f3103a54c16a8f5bf2c9bd93b5b7cabdd517141f0a6682ad6",
+      "url": "https://github.com/Mercer08572/dsh-plugin-token-usage/blob/2d29f5add1f5ee8ab2aac2f4c8c1abed994e2777/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-client-ui-token-usage",
+      "version": "0.6.4",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Mercer08572/dsh-plugin-token-usage",
+        "commit": "2d29f5add1f5ee8ab2aac2f4c8c1abed994e2777"
+      },
+      "manifestSha256": "3322da605267a5997460a9782d030cdfb6d69e4e6e9cd4fca6ead184fa74523e",
+      "manifestUrl": "https://github.com/Mercer08572/dsh-plugin-token-usage/blob/2d29f5add1f5ee8ab2aac2f4c8c1abed994e2777/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Mercer08572/dsh-plugin-token-usage",
+    "commit": "2d29f5add1f5ee8ab2aac2f4c8c1abed994e2777",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-21T22:45:41.216Z"
+}

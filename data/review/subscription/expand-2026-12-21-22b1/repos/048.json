@@ -1,0 +1,101 @@
+{
+  "full_name": "MineMahiro/dsh-mahiros-workspace-categories",
+  "originalPosition": 48,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 48,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-21T22:45:49.581Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "4ac99c1e4c022f63a8f33872ce3b083f7ebc41520646ee7fe723e20eb8aadc6d",
+      "url": "https://github.com/MineMahiro/dsh-mahiros-workspace-categories/blob/78bc608e8a1d8a7add59389d2fc32b0279fb7175/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "https://github.com/MineMahiro/dsh-mahiros-workspace-categories/releases/download/v0.8.3/dsh-mahiros-workspace-categories-0.8.3.tgz",
+          "command": "dsh plugin --profile <profile> add https://github.com/MineMahiro/dsh-mahiros-workspace-categories/releases/download/v0.8.3/dsh-mahiros-workspace-categories-0.8.3.tgz",
+          "profile": "default"
+        }
+      ]
+    },
+    {
+      "path": "README.en.md",
+      "sha256": "53d0fa5f640e0df079cd5d9b76a14f840655f6bd758dc78369b3d5b9edaa57d1",
+      "url": "https://github.com/MineMahiro/dsh-mahiros-workspace-categories/blob/78bc608e8a1d8a7add59389d2fc32b0279fb7175/README.en.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "https://github.com/MineMahiro/dsh-mahiros-workspace-categories/releases/download/v0.8.3/dsh-mahiros-workspace-categories-0.8.3.tgz",
+          "command": "dsh plugin --profile <profile> add https://github.com/MineMahiro/dsh-mahiros-workspace-categories/releases/download/v0.8.3/dsh-mahiros-workspace-categories-0.8.3.tgz",
+          "profile": "default"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-mahiros-workspace-categories",
+      "version": "0.8.3",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/MineMahiro/dsh-mahiros-workspace-categories",
+        "commit": "78bc608e8a1d8a7add59389d2fc32b0279fb7175"
+      },
+      "manifestSha256": "bcebe6cb14e36cdc3ce1935016d3b4188c250017db5c0394a5949bde661f4f9b",
+      "manifestUrl": "https://github.com/MineMahiro/dsh-mahiros-workspace-categories/blob/78bc608e8a1d8a7add59389d2fc32b0279fb7175/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.0-rc.2 <0.2.3-0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-mahiros-workspace-categories",
+        "versions": [
+          {
+            "version": "0.8.3",
+            "publishTimestamp": 1794421237,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/MineMahiro/dsh-mahiros-workspace-categories",
+              "commit": "78bc608e8a1d8a7add59389d2fc32b0279fb7175"
+            },
+            "engines": {
+              "dsh": ">=0.2.0-rc.2 <0.2.3-0"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "target": "https://github.com/MineMahiro/dsh-mahiros-workspace-categories/releases/download/v0.8.3/dsh-mahiros-workspace-categories-0.8.3.tgz",
+      "status": "unsupported_source",
+      "code": "unsupported_tarball",
+      "reason": "format-1 不支持直接 tarball 来源；需提供 npm 包或可核实的 Git 来源"
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "https://github.com/MineMahiro/dsh-mahiros-workspace-categories/releases/download/v0.8.3/dsh-mahiros-workspace-categories-0.8.3.tgz",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/MineMahiro/dsh-mahiros-workspace-categories",
+    "commit": "78bc608e8a1d8a7add59389d2fc32b0279fb7175",
+    "releaseTags": 4,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-21T22:45:51.516Z"
+}

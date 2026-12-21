@@ -1,0 +1,23 @@
+{
+  "full_name": "JialeHao/dsh-built-in-browser",
+  "originalPosition": 3,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 3,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-21T22:45:34.865Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [],
+  "candidates": [],
+  "mappingFindings": [],
+  "errors": [
+    {
+      "stage": "repository",
+      "reason": "https://github.com/JialeHao/dsh-built-in-browser: no HEAD commit"
+    }
+  ],
+  "outcome": "retry_required",
+  "finishedAt": "2026-12-21T22:45:35.112Z"
+}

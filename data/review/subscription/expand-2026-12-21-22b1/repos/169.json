@@ -1,0 +1,69 @@
+{
+  "full_name": "NCT-Ant/dsh-pc-guard",
+  "originalPosition": 169,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 169,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-21T22:46:24.902Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "7d6db37b88500f60b1f7e709eea7bba75c281fa2f4e9506420ae11ce6d855fb8",
+      "url": "https://github.com/NCT-Ant/dsh-pc-guard/blob/74a1dc7ce385880a2ad9bea24a8722d06d8e49c7/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-pc-guard",
+      "version": "0.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/NCT-Ant/dsh-pc-guard",
+        "commit": "74a1dc7ce385880a2ad9bea24a8722d06d8e49c7"
+      },
+      "manifestSha256": "ee2c4dbd0b2799ba288c5d55fb21df28745f97a6cd143380d611d70ae05dee29",
+      "manifestUrl": "https://github.com/NCT-Ant/dsh-pc-guard/blob/74a1dc7ce385880a2ad9bea24a8722d06d8e49c7/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": "^0.3.0-rc.2",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": false,
+      "plugin": {
+        "name": "dsh-pc-guard",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1797294806,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/NCT-Ant/dsh-pc-guard",
+              "commit": "74a1dc7ce385880a2ad9bea24a8722d06d8e49c7"
+            },
+            "engines": {
+              "dsh": "^0.3.0-rc.2"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/NCT-Ant/dsh-pc-guard",
+    "commit": "74a1dc7ce385880a2ad9bea24a8722d06d8e49c7",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-21T22:46:26.108Z"
+}

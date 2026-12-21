@@ -1,0 +1,74 @@
+{
+  "full_name": "Negulons/dsh-mobile-layout-fix",
+  "originalPosition": 190,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 190,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-21T22:46:29.340Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "45575ecb955c4a629873c057b4842d156ad993741d3e91c8e007075265457e4c",
+      "url": "https://github.com/Negulons/dsh-mobile-layout-fix/blob/52dcbe5499408aa6152cd1dfcf661cfe96bde1cc/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.zh.md",
+      "sha256": "6334627666601385aa3ae2abae6b6f615291351a02683ff3e2b36a656e0af0c8",
+      "url": "https://github.com/Negulons/dsh-mobile-layout-fix/blob/52dcbe5499408aa6152cd1dfcf661cfe96bde1cc/README.zh.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-mobile-layout-fix",
+      "version": "0.1.1",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Negulons/dsh-mobile-layout-fix",
+        "commit": "52dcbe5499408aa6152cd1dfcf661cfe96bde1cc"
+      },
+      "manifestSha256": "fa420f5bce8ab3369c114cf73ef7f7fc61a2b3b785aa5862435bab8a910cf358",
+      "manifestUrl": "https://github.com/Negulons/dsh-mobile-layout-fix/blob/52dcbe5499408aa6152cd1dfcf661cfe96bde1cc/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-mobile-layout-fix",
+        "versions": [
+          {
+            "version": "0.1.1",
+            "publishTimestamp": 1796574846,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Negulons/dsh-mobile-layout-fix",
+              "commit": "52dcbe5499408aa6152cd1dfcf661cfe96bde1cc"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Negulons/dsh-mobile-layout-fix",
+    "commit": "52dcbe5499408aa6152cd1dfcf661cfe96bde1cc",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-21T22:46:30.749Z"
+}

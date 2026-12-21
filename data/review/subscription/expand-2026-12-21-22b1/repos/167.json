@@ -1,0 +1,68 @@
+{
+  "full_name": "NBZ668/dsh-mood-tracker",
+  "originalPosition": 167,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 167,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-21T22:46:24.075Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "3d07c9874dcfdeb1aff81504b9dcec7afbf5d0f215322c3e792213dd0612634d",
+      "url": "https://github.com/NBZ668/dsh-mood-tracker/blob/7c4640f25ed692112283795f04d898d233f42101/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@nbzr66/dsh-mood-tracker",
+      "version": "0.2.8",
+      "path": "plugin",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/NBZ668/dsh-mood-tracker",
+        "commit": "7c4640f25ed692112283795f04d898d233f42101",
+        "path": "plugin"
+      },
+      "manifestSha256": "1fb322e98b76c1ce4e1d13c3bb4d28d7c9c8dc77a4b556fd0c1b58ece81f4094",
+      "manifestUrl": "https://github.com/NBZ668/dsh-mood-tracker/blob/7c4640f25ed692112283795f04d898d233f42101/plugin/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "@nbzr66/dsh-mood-tracker",
+        "versions": [
+          {
+            "version": "0.2.8",
+            "publishTimestamp": 1797348178,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/NBZ668/dsh-mood-tracker",
+              "commit": "7c4640f25ed692112283795f04d898d233f42101",
+              "path": "plugin"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/NBZ668/dsh-mood-tracker",
+    "commit": "7c4640f25ed692112283795f04d898d233f42101",
+    "releaseTags": 2,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-21T22:46:25.253Z"
+}

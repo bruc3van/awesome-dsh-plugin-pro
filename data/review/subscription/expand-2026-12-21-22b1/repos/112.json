@@ -1,0 +1,58 @@
+{
+  "full_name": "Mr-ZBH/dsh-keyword-directory",
+  "originalPosition": 112,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 112,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-21T22:46:10.276Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "e6a0da08d26ea2b52d73ed59f898b96a4a283ec069c395a77c1075b958a07067",
+      "url": "https://github.com/Mr-ZBH/dsh-keyword-directory/blob/c0d13bb3f649948aadd01f7d75d447d140cb164f/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.en.md",
+      "sha256": "624eaf720d4fe052cec6af3f6f6a43a1358adb9f32f4ca142bf2ee7830640f4e",
+      "url": "https://github.com/Mr-ZBH/dsh-keyword-directory/blob/c0d13bb3f649948aadd01f7d75d447d140cb164f/README.en.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@mr-zbh/dsh-keyword-directory",
+      "version": "0.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Mr-ZBH/dsh-keyword-directory",
+        "commit": "c0d13bb3f649948aadd01f7d75d447d140cb164f"
+      },
+      "manifestSha256": "15a49b090c642e741988c785ed3ff2c3fef9d15c144c42d79bb0931c94ff831f",
+      "manifestUrl": "https://github.com/Mr-ZBH/dsh-keyword-directory/blob/c0d13bb3f649948aadd01f7d75d447d140cb164f/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Mr-ZBH/dsh-keyword-directory",
+    "commit": "c0d13bb3f649948aadd01f7d75d447d140cb164f",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-21T22:46:12.137Z"
+}

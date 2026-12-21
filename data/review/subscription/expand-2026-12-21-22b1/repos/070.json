@@ -1,0 +1,66 @@
+{
+  "full_name": "Mlusarkur/dsh-arknights-garrison",
+  "originalPosition": 70,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 70,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-21T22:45:56.749Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "73ff243fced9b1670c78afae18a34d199c4bed4be9678f0f4a2ca1fa5cbd9137",
+      "url": "https://github.com/Mlusarkur/dsh-arknights-garrison/blob/def1ff98edfc9d8b868fc8b83ebe7fdac68d880f/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "koishi-plugin-arknights-garrison",
+      "version": "0.4.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Mlusarkur/dsh-arknights-garrison",
+        "commit": "def1ff98edfc9d8b868fc8b83ebe7fdac68d880f"
+      },
+      "manifestSha256": "7e35563bff5fb0a0f5af6e3bb6dd7765bb86c57192d886c059a6da3096e840ca",
+      "manifestUrl": "https://github.com/Mlusarkur/dsh-arknights-garrison/blob/def1ff98edfc9d8b868fc8b83ebe7fdac68d880f/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "koishi-plugin-arknights-garrison",
+        "versions": [
+          {
+            "version": "0.4.0",
+            "publishTimestamp": 1797531915,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Mlusarkur/dsh-arknights-garrison",
+              "commit": "def1ff98edfc9d8b868fc8b83ebe7fdac68d880f"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Mlusarkur/dsh-arknights-garrison",
+    "commit": "def1ff98edfc9d8b868fc8b83ebe7fdac68d880f",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-21T22:45:58.287Z"
+}

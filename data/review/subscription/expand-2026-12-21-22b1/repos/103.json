@@ -1,0 +1,50 @@
+{
+  "full_name": "MorrowXu/dsh-workbuddy-checkin",
+  "originalPosition": 103,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 103,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-21T22:46:07.253Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "fe1d624a45db65313dbd43674194f5069b0f7220c3ccbf3efc57f62e788254fb",
+      "url": "https://github.com/MorrowXu/dsh-workbuddy-checkin/blob/2d613cb21a6075d2237122e54167bd8318b854ff/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-workbuddy-checkin",
+      "version": "0.2.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/MorrowXu/dsh-workbuddy-checkin",
+        "commit": "2d613cb21a6075d2237122e54167bd8318b854ff"
+      },
+      "manifestSha256": "d78ac4b4e89b381692476e90890b8a751c0c60192ad6a06555825dcd8d343008",
+      "manifestUrl": "https://github.com/MorrowXu/dsh-workbuddy-checkin/blob/2d613cb21a6075d2237122e54167bd8318b854ff/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/MorrowXu/dsh-workbuddy-checkin",
+    "commit": "2d613cb21a6075d2237122e54167bd8318b854ff",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-21T22:46:08.865Z"
+}

@@ -1,0 +1,50 @@
+{
+  "full_name": "Missher12/Missher-MSE-Learning",
+  "originalPosition": 67,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 67,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-21T22:45:55.261Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "1e85146dbe5d6e946d878a86090e82d679a7903f01a466886df3096ed6ed1087",
+      "url": "https://github.com/Missher12/Missher-MSE-Learning/blob/71a038041493709bade60446bed37aaceb0fad43/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@missher/dsh-mse-learning",
+      "version": "2.0.5",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Missher12/Missher-MSE-Learning",
+        "commit": "71a038041493709bade60446bed37aaceb0fad43"
+      },
+      "manifestSha256": "3ae51adb0d0c4cf40271187431fe462e950a48cae2ab3ac1bf06573fc2a7d909",
+      "manifestUrl": "https://github.com/Missher12/Missher-MSE-Learning/blob/71a038041493709bade60446bed37aaceb0fad43/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Missher12/Missher-MSE-Learning",
+    "commit": "71a038041493709bade60446bed37aaceb0fad43",
+    "releaseTags": 44,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-21T22:45:56.781Z"
+}

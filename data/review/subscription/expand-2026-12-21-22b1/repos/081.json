@@ -1,0 +1,50 @@
+{
+  "full_name": "Monter-code/dsh-image-insight",
+  "originalPosition": 81,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 81,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-21T22:45:59.837Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "cede47fa93ebd1cebb86d4f8133d188b89574a93010ece6780996e673a718fa6",
+      "url": "https://github.com/Monter-code/dsh-image-insight/blob/62da41c39ca453c08db0d7795cc699016d2758ee/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-image-insight",
+      "version": "0.2.1",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Monter-code/dsh-image-insight",
+        "commit": "62da41c39ca453c08db0d7795cc699016d2758ee"
+      },
+      "manifestSha256": "1896f7d5dc205bb3e3d3fd543233a5deb12e72c6759a96e9ad849aad05525ef1",
+      "manifestUrl": "https://github.com/Monter-code/dsh-image-insight/blob/62da41c39ca453c08db0d7795cc699016d2758ee/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Monter-code/dsh-image-insight",
+    "commit": "62da41c39ca453c08db0d7795cc699016d2758ee",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-21T22:46:01.411Z"
+}

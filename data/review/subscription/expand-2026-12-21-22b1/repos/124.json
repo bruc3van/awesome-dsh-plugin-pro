@@ -1,0 +1,142 @@
+{
+  "full_name": "MrMingZhang/dsh-tui-rewind-files",
+  "originalPosition": 124,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 124,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-21T22:46:13.999Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "ece28375840e62c03e791c6a2e83e339764732b06baa5e57358304b2d76fcef2",
+      "url": "https://github.com/MrMingZhang/dsh-tui-rewind-files/blob/9fd8a0759129e82d8c3ade2e7563afdc7482ba5b/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "@mrmingzhang/dsh-tui-rewind-files",
+          "command": "dsh plugin --profile dsh-tui add @mrmingzhang/dsh-tui-rewind-files",
+          "profile": "dsh-tui"
+        },
+        {
+          "install": "https://github.com/MrMingZhang/dsh-tui-rewind-files",
+          "command": "dsh plugin --profile dsh-tui add github:MrMingZhang/dsh-tui-rewind-files",
+          "profile": "dsh-tui"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@mrmingzhang/dsh-tui-rewind-files",
+      "version": "0.7.6",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/MrMingZhang/dsh-tui-rewind-files",
+        "commit": "9fd8a0759129e82d8c3ade2e7563afdc7482ba5b"
+      },
+      "manifestSha256": "4b83e6ac171b2ab6e3a04cff0de7eab641815ffd219e7d658bb20d7aa09f0a91",
+      "manifestUrl": "https://github.com/MrMingZhang/dsh-tui-rewind-files/blob/9fd8a0759129e82d8c3ade2e7563afdc7482ba5b/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "@mrmingzhang/dsh-tui-rewind-files",
+        "versions": [
+          {
+            "version": "0.7.6",
+            "publishTimestamp": 1797816845,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/MrMingZhang/dsh-tui-rewind-files",
+              "commit": "9fd8a0759129e82d8c3ade2e7563afdc7482ba5b"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "target": "@mrmingzhang/dsh-tui-rewind-files",
+      "origin": "npm",
+      "name": "@mrmingzhang/dsh-tui-rewind-files",
+      "status": "eligible_metadata",
+      "plugin": {
+        "name": "@mrmingzhang/dsh-tui-rewind-files",
+        "title": {
+          "en": "dsh-tui-rewind-files",
+          "zh": "dsh-tui-rewind-files"
+        },
+        "description": {
+          "en": "File restore for dsh-TUI's built-in rewind: snapshot the workspace per user message, restore it on a rewind.",
+          "zh": "dsh-TUI 内置回退的文件恢复：按每条用户消息给工作区拍快照，回退时把文件恢复到那一刻。"
+        },
+        "author": "MrMingZhang",
+        "homepage": "https://github.com/MrMingZhang/dsh-tui-rewind-files#readme",
+        "repository": {
+          "url": "https://github.com/MrMingZhang/dsh-tui-rewind-files"
+        },
+        "metadata": {
+          "keywords": [
+            "dsh-plugin",
+            "dsh",
+            "deepseek-harness",
+            "dsh-tui",
+            "rewind",
+            "snapshot",
+            "restore"
+          ]
+        },
+        "versions": [
+          {
+            "version": "0.7.6",
+            "publishTimestamp": 1797817139,
+            "source": {
+              "type": "npm"
+            }
+          }
+        ]
+      },
+      "registrySha256": "677b15c9d0fbea0d335a511f66604b6bd317a6e1303f6a7152f446d7fadb3b32",
+      "evidence": [
+        {
+          "name": "@mrmingzhang/dsh-tui-rewind-files",
+          "version": "0.7.6",
+          "tarball": "https://registry.npmjs.org/@mrmingzhang/dsh-tui-rewind-files/-/dsh-tui-rewind-files-0.7.6.tgz",
+          "integrity": "sha512-i1fUnhnhbzWMr18naFaQO6rfgDdfKtym3siCtMRYaXfmAdL26QFQ239v2xjarkqrGVfP5N704P4ortUKFYhmvA=="
+        }
+      ],
+      "diagnostics": [],
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "@mrmingzhang/dsh-tui-rewind-files",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    },
+    {
+      "code": "documented_target_not_mapped",
+      "target": "https://github.com/MrMingZhang/dsh-tui-rewind-files",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/MrMingZhang/dsh-tui-rewind-files",
+    "commit": "9fd8a0759129e82d8c3ade2e7563afdc7482ba5b",
+    "releaseTags": 3,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-21T22:46:15.652Z"
+}

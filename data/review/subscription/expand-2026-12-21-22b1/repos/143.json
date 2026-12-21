@@ -1,0 +1,69 @@
+{
+  "full_name": "Mudio233/dsh-restart-button",
+  "originalPosition": 143,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 143,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-21T22:46:18.749Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "1d090a2b7d9d2b7ce6262136a245ae95a9639d8d89746268fc01744880690243",
+      "url": "https://github.com/Mudio233/dsh-restart-button/blob/712d50f805d10136b48a17009c5d1e63d1d45655/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-restart-button",
+      "version": "1.0.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Mudio233/dsh-restart-button",
+        "commit": "712d50f805d10136b48a17009c5d1e63d1d45655"
+      },
+      "manifestSha256": "27b481910a3fc7c71dd7b285ac3a29aee4f2f2ace999a1da247a89e231ebe49c",
+      "manifestUrl": "https://github.com/Mudio233/dsh-restart-button/blob/712d50f805d10136b48a17009c5d1e63d1d45655/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.2-rc.1 <0.3.0-0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-restart-button",
+        "versions": [
+          {
+            "version": "1.0.0",
+            "publishTimestamp": 1794751186,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Mudio233/dsh-restart-button",
+              "commit": "712d50f805d10136b48a17009c5d1e63d1d45655"
+            },
+            "engines": {
+              "dsh": ">=0.2.2-rc.1 <0.3.0-0"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Mudio233/dsh-restart-button",
+    "commit": "712d50f805d10136b48a17009c5d1e63d1d45655",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-21T22:46:20.033Z"
+}

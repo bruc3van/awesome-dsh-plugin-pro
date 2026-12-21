@@ -1,0 +1,93 @@
+{
+  "full_name": "Miint-Sunny/dsh-media-look",
+  "originalPosition": 33,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 33,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-21T22:45:44.369Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "e45af039315a4d28336d404e8c9efa0b7a8b6f4c4c65dcf2e7395251809020ec",
+      "url": "https://github.com/Miint-Sunny/dsh-media-look/blob/dd73f03b3c2c05ae258dab5c932dc3155c60feaf/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.en.md",
+      "sha256": "3b2bd1e2562d4c5a7e41c0eb674651d143ccc23c012f5602d92ff75ff05cb84d",
+      "url": "https://github.com/Miint-Sunny/dsh-media-look/blob/dd73f03b3c2c05ae258dab5c932dc3155c60feaf/README.en.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "mcp/README.md",
+      "sha256": "c989c77eec46522554a86d4ec435f0cdaed3bea853109547682ea3e88911567d",
+      "url": "https://github.com/Miint-Sunny/dsh-media-look/blob/dd73f03b3c2c05ae258dab5c932dc3155c60feaf/mcp/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "mcp/README.en.md",
+      "sha256": "2c6a2d4766232f8b1d2ef38bb88685a3b4f91f0a6d3fbe6e0b89d9007dd06b4a",
+      "url": "https://github.com/Miint-Sunny/dsh-media-look/blob/dd73f03b3c2c05ae258dab5c932dc3155c60feaf/mcp/README.en.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@miint-sunny/dsh-media-look",
+      "version": "0.3.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Miint-Sunny/dsh-media-look",
+        "commit": "dd73f03b3c2c05ae258dab5c932dc3155c60feaf"
+      },
+      "manifestSha256": "001f100b9265f8f63fd3609a33b277e655e0bba1b192310f38fae6a1b774405c",
+      "manifestUrl": "https://github.com/Miint-Sunny/dsh-media-look/blob/dd73f03b3c2c05ae258dab5c932dc3155c60feaf/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.2-rc.2 <0.3.0-0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "@miint-sunny/dsh-media-look",
+        "versions": [
+          {
+            "version": "0.3.0",
+            "publishTimestamp": 1796856623,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Miint-Sunny/dsh-media-look",
+              "commit": "dd73f03b3c2c05ae258dab5c932dc3155c60feaf"
+            },
+            "engines": {
+              "dsh": ">=0.2.2-rc.2 <0.3.0-0"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Miint-Sunny/dsh-media-look",
+    "commit": "dd73f03b3c2c05ae258dab5c932dc3155c60feaf",
+    "releaseTags": 6,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-21T22:45:47.121Z"
+}

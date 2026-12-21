@@ -1,0 +1,243 @@
+{
+  "full_name": "Nesarf/dgupb",
+  "originalPosition": 196,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 196,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-21T22:46:30.686Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "b5a78c3489fa4760964b95eb3681d120ca2890ec0eb8784dda272eea20dd31e6",
+      "url": "https://github.com/Nesarf/dgupb/blob/cd37bfa040c67831e2ac644bc428d80d91e6dd1f/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "local-asc",
+      "version": "0.1.0",
+      "path": "local-asc",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Nesarf/dgupb",
+        "commit": "cd37bfa040c67831e2ac644bc428d80d91e6dd1f",
+        "path": "local-asc"
+      },
+      "manifestSha256": "e30cd6015511c4fa8dbd005a1e997d3dbf3236fe1611e77fc05cd9d8da4e0107",
+      "manifestUrl": "https://github.com/Nesarf/dgupb/blob/cd37bfa040c67831e2ac644bc428d80d91e6dd1f/local-asc/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "local-code-point",
+      "version": "0.1.0",
+      "path": "local-code-point",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Nesarf/dgupb",
+        "commit": "cd37bfa040c67831e2ac644bc428d80d91e6dd1f",
+        "path": "local-code-point"
+      },
+      "manifestSha256": "476677d2b4eea5ebcfe0eb1418ddcabad72b9d44a0026dd35d49064f79ebf376",
+      "manifestUrl": "https://github.com/Nesarf/dgupb/blob/cd37bfa040c67831e2ac644bc428d80d91e6dd1f/local-code-point/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "local-dsh-ime",
+      "version": "0.1.0",
+      "path": "local-dsh-ime",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Nesarf/dgupb",
+        "commit": "cd37bfa040c67831e2ac644bc428d80d91e6dd1f",
+        "path": "local-dsh-ime"
+      },
+      "manifestSha256": "7761e1bc42a600fda6d8db185e7fafdbd821f15b959c45a12423a1b5a0efc74b",
+      "manifestUrl": "https://github.com/Nesarf/dgupb/blob/cd37bfa040c67831e2ac644bc428d80d91e6dd1f/local-dsh-ime/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "local-ichiwatashi",
+      "version": "0.1.0",
+      "path": "local-ichiwatashi",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Nesarf/dgupb",
+        "commit": "cd37bfa040c67831e2ac644bc428d80d91e6dd1f",
+        "path": "local-ichiwatashi"
+      },
+      "manifestSha256": "376b14691e69f050de6b4c819e627b1fe89026655830fbdb7aa93fb45fe3b664",
+      "manifestUrl": "https://github.com/Nesarf/dgupb/blob/cd37bfa040c67831e2ac644bc428d80d91e6dd1f/local-ichiwatashi/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "local-lineweight",
+      "version": "0.1.0",
+      "path": "local-lineweight",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Nesarf/dgupb",
+        "commit": "cd37bfa040c67831e2ac644bc428d80d91e6dd1f",
+        "path": "local-lineweight"
+      },
+      "manifestSha256": "e6b41c45d178855e86ecfb779e90fe5fde1a549c5ac43a6140f2baf6f451f7e0",
+      "manifestUrl": "https://github.com/Nesarf/dgupb/blob/cd37bfa040c67831e2ac644bc428d80d91e6dd1f/local-lineweight/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "local-mega",
+      "version": "0.1.0",
+      "path": "local-mega",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Nesarf/dgupb",
+        "commit": "cd37bfa040c67831e2ac644bc428d80d91e6dd1f",
+        "path": "local-mega"
+      },
+      "manifestSha256": "44e940be8000fa094270cca8c72ff0be6a9d79d8325630608864fb03b6b245c8",
+      "manifestUrl": "https://github.com/Nesarf/dgupb/blob/cd37bfa040c67831e2ac644bc428d80d91e6dd1f/local-mega/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "local-phone-status",
+      "version": "0.1.0",
+      "path": "local-phone-status",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Nesarf/dgupb",
+        "commit": "cd37bfa040c67831e2ac644bc428d80d91e6dd1f",
+        "path": "local-phone-status"
+      },
+      "manifestSha256": "5106bb39821b690fedfb6911c25df578daae222d5acbe66483cd89ee7f03b433",
+      "manifestUrl": "https://github.com/Nesarf/dgupb/blob/cd37bfa040c67831e2ac644bc428d80d91e6dd1f/local-phone-status/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "local-shell",
+      "version": "0.1.0",
+      "path": "local-shell",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Nesarf/dgupb",
+        "commit": "cd37bfa040c67831e2ac644bc428d80d91e6dd1f",
+        "path": "local-shell"
+      },
+      "manifestSha256": "8eaf0871108d315a179d1ea6ecb2c4de778d1f70428e6d0b2448c005c76a67bb",
+      "manifestUrl": "https://github.com/Nesarf/dgupb/blob/cd37bfa040c67831e2ac644bc428d80d91e6dd1f/local-shell/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "local-snippets",
+      "version": "0.1.0",
+      "path": "local-snippets",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Nesarf/dgupb",
+        "commit": "cd37bfa040c67831e2ac644bc428d80d91e6dd1f",
+        "path": "local-snippets"
+      },
+      "manifestSha256": "7c13514510a0996761cf5545732d88be1c8a43c366741c4a35b9916212364d79",
+      "manifestUrl": "https://github.com/Nesarf/dgupb/blob/cd37bfa040c67831e2ac644bc428d80d91e6dd1f/local-snippets/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "local-sweeper",
+      "version": "0.1.0",
+      "path": "local-sweeper",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Nesarf/dgupb",
+        "commit": "cd37bfa040c67831e2ac644bc428d80d91e6dd1f",
+        "path": "local-sweeper"
+      },
+      "manifestSha256": "704a7ecfd9aafcb74245291026fb26736dfe7c030089fba3a51a468c00286921",
+      "manifestUrl": "https://github.com/Nesarf/dgupb/blob/cd37bfa040c67831e2ac644bc428d80d91e6dd1f/local-sweeper/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "local-termux-tools",
+      "version": "0.1.0",
+      "path": "local-termux-tools",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Nesarf/dgupb",
+        "commit": "cd37bfa040c67831e2ac644bc428d80d91e6dd1f",
+        "path": "local-termux-tools"
+      },
+      "manifestSha256": "bd7b1934a9e12adef125289febb6078fd4e15b7c743d9b15add6f76278271f13",
+      "manifestUrl": "https://github.com/Nesarf/dgupb/blob/cd37bfa040c67831e2ac644bc428d80d91e6dd1f/local-termux-tools/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "local-trime-console",
+      "version": "0.1.0",
+      "path": "local-trime-console",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Nesarf/dgupb",
+        "commit": "cd37bfa040c67831e2ac644bc428d80d91e6dd1f",
+        "path": "local-trime-console"
+      },
+      "manifestSha256": "b74e7679395a1c9ba054a6e28b57ccb3d20c7b10a93d847758e8e42b32721016",
+      "manifestUrl": "https://github.com/Nesarf/dgupb/blob/cd37bfa040c67831e2ac644bc428d80d91e6dd1f/local-trime-console/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "local-volcano",
+      "version": "0.1.0",
+      "path": "local-volcano",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Nesarf/dgupb",
+        "commit": "cd37bfa040c67831e2ac644bc428d80d91e6dd1f",
+        "path": "local-volcano"
+      },
+      "manifestSha256": "ff0abeec7199d126a1b6764333ab6a1f65f0b5c39b2d767ed747d72ac20a7e1a",
+      "manifestUrl": "https://github.com/Nesarf/dgupb/blob/cd37bfa040c67831e2ac644bc428d80d91e6dd1f/local-volcano/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Nesarf/dgupb",
+    "commit": "cd37bfa040c67831e2ac644bc428d80d91e6dd1f",
+    "releaseTags": 8,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "manual_install_review",
+  "finishedAt": "2026-12-21T22:46:35.107Z"
+}

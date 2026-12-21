@@ -1,0 +1,50 @@
+{
+  "full_name": "Naitang1207/dsh-macos-quicklook",
+  "originalPosition": 183,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 183,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-21T22:46:27.707Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "58b8bbd8f79bf554477cb91e3570012dc279a8c5ac53b2eb4997a36cb2b5e67a",
+      "url": "https://github.com/Naitang1207/dsh-macos-quicklook/blob/1783342a74ca3011bcf5c002187a79cc3018e865/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@naitang1207/dsh-macos-quicklook",
+      "version": "0.1.3",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Naitang1207/dsh-macos-quicklook",
+        "commit": "1783342a74ca3011bcf5c002187a79cc3018e865"
+      },
+      "manifestSha256": "097adcc3064bea3d4b9f348af1cf918d264d202b7bcf84b26449e5f6432b6825",
+      "manifestUrl": "https://github.com/Naitang1207/dsh-macos-quicklook/blob/1783342a74ca3011bcf5c002187a79cc3018e865/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Naitang1207/dsh-macos-quicklook",
+    "commit": "1783342a74ca3011bcf5c002187a79cc3018e865",
+    "releaseTags": 2,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-21T22:46:28.833Z"
+}

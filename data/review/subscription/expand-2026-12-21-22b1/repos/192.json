@@ -1,0 +1,50 @@
+{
+  "full_name": "NekoDD-wow/dsh-creator-plus",
+  "originalPosition": 192,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 192,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-21T22:46:29.677Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "d7ece1fc6b6e39204f768d0c83643bef4914c97c89a9a00e1934bd9c569daf0c",
+      "url": "https://github.com/NekoDD-wow/dsh-creator-plus/blob/d6ca5f697501968114f90f36bd8fceeb00583911/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@dsh-external/dsh-creator-plus",
+      "version": "0.1.6",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/NekoDD-wow/dsh-creator-plus",
+        "commit": "d6ca5f697501968114f90f36bd8fceeb00583911"
+      },
+      "manifestSha256": "aa1e45c591e7d346561ad96cbd0d7fea1f46b091447a03406f8ba5fa6a6719e5",
+      "manifestUrl": "https://github.com/NekoDD-wow/dsh-creator-plus/blob/d6ca5f697501968114f90f36bd8fceeb00583911/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/NekoDD-wow/dsh-creator-plus",
+    "commit": "d6ca5f697501968114f90f36bd8fceeb00583911",
+    "releaseTags": 6,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "manual_install_review",
+  "finishedAt": "2026-12-21T22:46:30.950Z"
+}

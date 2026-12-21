@@ -1,0 +1,127 @@
+{
+  "full_name": "Minestar114514/dsh-fairy-theme",
+  "originalPosition": 49,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 49,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-21T22:45:49.696Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "77e87d49bd5787581bb1174c147261a215b1c191135942ebc0a00d683bfc5204",
+      "url": "https://github.com/Minestar114514/dsh-fairy-theme/blob/26418343a311bf20419c93d25a0602e922d9242d/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "packages/dsh-fairy/README.md",
+      "sha256": "32445c42f879c10da7fe34907a437071fbbd21e31105e670e26c649044f330b4",
+      "url": "https://github.com/Minestar114514/dsh-fairy-theme/blob/26418343a311bf20419c93d25a0602e922d9242d/packages/dsh-fairy/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-balance-meter",
+      "version": "0.3.0",
+      "path": "packages/dsh-balance-meter",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Minestar114514/dsh-fairy-theme",
+        "commit": "26418343a311bf20419c93d25a0602e922d9242d",
+        "path": "packages/dsh-balance-meter"
+      },
+      "manifestSha256": "4d7cd8f780f15559f70c15332b8eaffab1ff0c66390a629de8ed2915f222a9e3",
+      "manifestUrl": "https://github.com/Minestar114514/dsh-fairy-theme/blob/26418343a311bf20419c93d25a0602e922d9242d/packages/dsh-balance-meter/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-fairy",
+      "version": "1.2.6",
+      "path": "packages/dsh-fairy",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Minestar114514/dsh-fairy-theme",
+        "commit": "26418343a311bf20419c93d25a0602e922d9242d",
+        "path": "packages/dsh-fairy"
+      },
+      "manifestSha256": "21e3bc3527f8048fcd955e6ec0308065145df6a0dba410d95e14a04feedaa8b2",
+      "manifestUrl": "https://github.com/Minestar114514/dsh-fairy-theme/blob/26418343a311bf20419c93d25a0602e922d9242d/packages/dsh-fairy/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.1-rc.2 <0.3.0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-fairy",
+        "versions": [
+          {
+            "version": "1.2.6",
+            "publishTimestamp": 1796368067,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Minestar114514/dsh-fairy-theme",
+              "commit": "26418343a311bf20419c93d25a0602e922d9242d",
+              "path": "packages/dsh-fairy"
+            },
+            "engines": {
+              "dsh": ">=0.2.1-rc.2 <0.3.0"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-fairy-visual",
+      "version": "0.2.0",
+      "path": "packages/dsh-fairy-visual",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Minestar114514/dsh-fairy-theme",
+        "commit": "26418343a311bf20419c93d25a0602e922d9242d",
+        "path": "packages/dsh-fairy-visual"
+      },
+      "manifestSha256": "cdb5c28ac97bdedbe6b548bec2286f30e9ee74c5bd35a477851f5e038ab83ff5",
+      "manifestUrl": "https://github.com/Minestar114514/dsh-fairy-theme/blob/26418343a311bf20419c93d25a0602e922d9242d/packages/dsh-fairy-visual/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-model-balance",
+      "version": "0.2.0",
+      "path": "packages/dsh-model-balance",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Minestar114514/dsh-fairy-theme",
+        "commit": "26418343a311bf20419c93d25a0602e922d9242d",
+        "path": "packages/dsh-model-balance"
+      },
+      "manifestSha256": "cb44697acb2b2909d61fe7a87271ea0e297505eb7de171152a83b58f609f518b",
+      "manifestUrl": "https://github.com/Minestar114514/dsh-fairy-theme/blob/26418343a311bf20419c93d25a0602e922d9242d/packages/dsh-model-balance/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Minestar114514/dsh-fairy-theme",
+    "commit": "26418343a311bf20419c93d25a0602e922d9242d",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-21T22:45:52.888Z"
+}

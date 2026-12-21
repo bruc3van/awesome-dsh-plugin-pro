@@ -1,0 +1,87 @@
+{
+  "full_name": "MingGH/dsh-pin-top",
+  "originalPosition": 50,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 50,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-21T22:45:50.220Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "180393c9c74743cc189b2a0cc58e779647af2fe17aa6a7f0e227471a64f8aa0e",
+      "url": "https://github.com/MingGH/dsh-pin-top/blob/756e420bc1fbd9a99cedb0103d041ae8b3dac7c4/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "https://github.com/MingGH/dsh-pin-top#v2.2.0",
+          "command": "dsh plugin --profile web add github:MingGH/dsh-pin-top#v2.2.0",
+          "profile": "web"
+        }
+      ]
+    },
+    {
+      "path": "README.en.md",
+      "sha256": "b8a959b7378aef7fca51785d9939c975532b3a4f98a49784f90e610293f16791",
+      "url": "https://github.com/MingGH/dsh-pin-top/blob/756e420bc1fbd9a99cedb0103d041ae8b3dac7c4/README.en.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "https://github.com/MingGH/dsh-pin-top#v2.2.0",
+          "command": "dsh plugin --profile web add github:MingGH/dsh-pin-top#v2.2.0",
+          "profile": "web"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-pin-top",
+      "version": "2.2.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/MingGH/dsh-pin-top",
+        "commit": "756e420bc1fbd9a99cedb0103d041ae8b3dac7c4"
+      },
+      "manifestSha256": "f8e500014061029848ac76faf05ada7e752e2c82b1e38937b84e5d299cfc23a1",
+      "manifestUrl": "https://github.com/MingGH/dsh-pin-top/blob/756e420bc1fbd9a99cedb0103d041ae8b3dac7c4/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    },
+    {
+      "target": "https://github.com/MingGH/dsh-pin-top#v2.2.0",
+      "origin": "git_target",
+      "path": "",
+      "commit": "288e2660fe2f96985da5375543853b56fd4eff68",
+      "name": "dsh-pin-top",
+      "version": "2.2.0",
+      "code": "private_package",
+      "status": "invalid_manifest",
+      "reason": "包声明 private: true，不作为可订阅插件收录"
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "https://github.com/MingGH/dsh-pin-top#v2.2.0",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/MingGH/dsh-pin-top",
+    "commit": "756e420bc1fbd9a99cedb0103d041ae8b3dac7c4",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-21T22:45:53.272Z"
+}

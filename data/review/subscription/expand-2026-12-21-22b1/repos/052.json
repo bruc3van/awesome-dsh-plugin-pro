@@ -1,0 +1,321 @@
+{
+  "full_name": "Mingbing-get/dsh-plugins",
+  "originalPosition": 52,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 52,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-21T22:45:50.370Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "ac6136454d387c0dcb0d1313706163b0810ae8d3706bba21186ec2ef8f797403",
+      "url": "https://github.com/Mingbing-get/dsh-plugins/blob/39bf1b067873cf4ead9acf6dd3be6216ea8e7347/README.md",
+      "ambiguous": true,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "@meing/dsh-gomoku-plugin",
+          "command": "dsh plugin --profile web add @meing/dsh-gomoku-plugin",
+          "profile": "web"
+        },
+        {
+          "install": "@meing/dsh-codegraph-plugin",
+          "command": "dsh plugin --profile web add @meing/dsh-codegraph-plugin",
+          "profile": "web"
+        },
+        {
+          "install": "@meing/dsh-gomoku-plugin@0.3.0",
+          "command": "dsh plugin --profile web add @meing/dsh-gomoku-plugin@0.3.0",
+          "profile": "web"
+        },
+        {
+          "install": "@meing/dsh-codegraph-plugin@0.1.0",
+          "command": "dsh plugin --profile web add @meing/dsh-codegraph-plugin@0.1.0",
+          "profile": "web"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@meing/dsh-codegraph-plugin",
+      "version": "0.1.1",
+      "path": "codegraph",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Mingbing-get/dsh-plugins",
+        "commit": "39bf1b067873cf4ead9acf6dd3be6216ea8e7347",
+        "path": "codegraph"
+      },
+      "manifestSha256": "fd6e8f20ad642b6644cc72f8148cc940e413be1ea719382a246edc794f1d23f1",
+      "manifestUrl": "https://github.com/Mingbing-get/dsh-plugins/blob/39bf1b067873cf4ead9acf6dd3be6216ea8e7347/codegraph/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.0.1-0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "@meing/dsh-codegraph-plugin",
+        "versions": [
+          {
+            "version": "0.1.1",
+            "publishTimestamp": 1790662994,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Mingbing-get/dsh-plugins",
+              "commit": "39bf1b067873cf4ead9acf6dd3be6216ea8e7347",
+              "path": "codegraph"
+            },
+            "engines": {
+              "dsh": ">=0.0.1-0"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "@meing/dsh-drawing-plugin",
+      "version": "0.1.0",
+      "path": "drawing",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Mingbing-get/dsh-plugins",
+        "commit": "39bf1b067873cf4ead9acf6dd3be6216ea8e7347",
+        "path": "drawing"
+      },
+      "manifestSha256": "e48a5102ac7af805ab9ee712a34d7b181a8b7e58d2b123e05379c7cefdb18fa9",
+      "manifestUrl": "https://github.com/Mingbing-get/dsh-plugins/blob/39bf1b067873cf4ead9acf6dd3be6216ea8e7347/drawing/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "@meing/dsh-gomoku-plugin",
+      "version": "0.3.1",
+      "path": "gomoku",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Mingbing-get/dsh-plugins",
+        "commit": "39bf1b067873cf4ead9acf6dd3be6216ea8e7347",
+        "path": "gomoku"
+      },
+      "manifestSha256": "751b25bc326251dfe9740a31c69bc668fa310e8f73ce46da8a87dc32b7e6d395",
+      "manifestUrl": "https://github.com/Mingbing-get/dsh-plugins/blob/39bf1b067873cf4ead9acf6dd3be6216ea8e7347/gomoku/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.0.1-0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "@meing/dsh-gomoku-plugin",
+        "versions": [
+          {
+            "version": "0.3.1",
+            "publishTimestamp": 1790662994,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Mingbing-get/dsh-plugins",
+              "commit": "39bf1b067873cf4ead9acf6dd3be6216ea8e7347",
+              "path": "gomoku"
+            },
+            "engines": {
+              "dsh": ">=0.0.1-0"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "@meing/dsh-task-plugin",
+      "version": "0.1.0",
+      "path": "task",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Mingbing-get/dsh-plugins",
+        "commit": "39bf1b067873cf4ead9acf6dd3be6216ea8e7347",
+        "path": "task"
+      },
+      "manifestSha256": "b2eb4e8c53ea1dbd7406e7b0b51f68fb81fd691af1e8b653629544402883bc42",
+      "manifestUrl": "https://github.com/Mingbing-get/dsh-plugins/blob/39bf1b067873cf4ead9acf6dd3be6216ea8e7347/task/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    },
+    {
+      "target": "@meing/dsh-gomoku-plugin",
+      "origin": "npm",
+      "name": "@meing/dsh-gomoku-plugin",
+      "status": "eligible_metadata",
+      "plugin": {
+        "name": "@meing/dsh-gomoku-plugin",
+        "title": "@meing/dsh-gomoku-plugin",
+        "description": "A waiting, interactive Gomoku tool for DeepSeek Harness",
+        "versions": [
+          {
+            "version": "0.3.1",
+            "publishTimestamp": 1787278440,
+            "source": {
+              "type": "npm"
+            },
+            "engines": {
+              "dsh": ">=0.0.1-0"
+            }
+          }
+        ]
+      },
+      "registrySha256": "631a2d1b5f07f96f8a21f1daf3b3ba07cacc2fe53df18ee818bf927499e5803b",
+      "evidence": [
+        {
+          "name": "@meing/dsh-gomoku-plugin",
+          "version": "0.3.1",
+          "tarball": "https://registry.npmjs.org/@meing/dsh-gomoku-plugin/-/dsh-gomoku-plugin-0.3.1.tgz",
+          "integrity": "sha512-G5cphar+G97yi5/tcWzkIkr16uMpIEMBrZ55Nz+BpoS9ZLEGklEDlgz878TbDOTOBZg67qOWGPnZ1INOp6rNYg=="
+        }
+      ],
+      "diagnostics": [],
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true
+    },
+    {
+      "target": "@meing/dsh-codegraph-plugin",
+      "origin": "npm",
+      "name": "@meing/dsh-codegraph-plugin",
+      "status": "eligible_metadata",
+      "plugin": {
+        "name": "@meing/dsh-codegraph-plugin",
+        "title": "@meing/dsh-codegraph-plugin",
+        "description": "Workspace-scoped CodeGraph integration for DeepSeek Harness",
+        "versions": [
+          {
+            "version": "0.1.1",
+            "publishTimestamp": 1787278440,
+            "source": {
+              "type": "npm"
+            },
+            "engines": {
+              "dsh": ">=0.0.1-0"
+            }
+          }
+        ]
+      },
+      "registrySha256": "2a349a81e59384a5a7d57dc9644dcd977f59a3c13f42915a273ef48069698ac9",
+      "evidence": [
+        {
+          "name": "@meing/dsh-codegraph-plugin",
+          "version": "0.1.1",
+          "tarball": "https://registry.npmjs.org/@meing/dsh-codegraph-plugin/-/dsh-codegraph-plugin-0.1.1.tgz",
+          "integrity": "sha512-EfMfxMJzd3qcd+p/UXGKYAwstYr9SEXIpKjTrp1o5Tspndv/J8FwgnUB1Io05urYrtNOo5InV5NIfVFC6PeTQg=="
+        }
+      ],
+      "diagnostics": [],
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true
+    },
+    {
+      "target": "@meing/dsh-gomoku-plugin@0.3.0",
+      "origin": "npm",
+      "name": "@meing/dsh-gomoku-plugin",
+      "status": "eligible_metadata",
+      "plugin": {
+        "name": "@meing/dsh-gomoku-plugin",
+        "title": "@meing/dsh-gomoku-plugin",
+        "description": "A waiting, interactive Gomoku tool for DeepSeek Harness",
+        "versions": [
+          {
+            "version": "0.3.0",
+            "publishTimestamp": 1787277973,
+            "source": {
+              "type": "npm"
+            },
+            "engines": {
+              "dsh": ">=0.0.1-0"
+            }
+          }
+        ]
+      },
+      "registrySha256": "631a2d1b5f07f96f8a21f1daf3b3ba07cacc2fe53df18ee818bf927499e5803b",
+      "evidence": [
+        {
+          "name": "@meing/dsh-gomoku-plugin",
+          "version": "0.3.0",
+          "tarball": "https://registry.npmjs.org/@meing/dsh-gomoku-plugin/-/dsh-gomoku-plugin-0.3.0.tgz",
+          "integrity": "sha512-Z77q4vKX5eDo03BZUEAUs54/ibMePSKqdoePutRTEldmZdOrd6aLZQQV5Bev1kNid/CxdaEDpwcHszEBeDYIsA=="
+        }
+      ],
+      "diagnostics": [],
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true
+    },
+    {
+      "target": "@meing/dsh-codegraph-plugin@0.1.0",
+      "origin": "npm",
+      "name": "@meing/dsh-codegraph-plugin",
+      "status": "eligible_metadata",
+      "plugin": {
+        "name": "@meing/dsh-codegraph-plugin",
+        "title": "@meing/dsh-codegraph-plugin",
+        "description": "Workspace-scoped CodeGraph integration for DeepSeek Harness",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1787277973,
+            "source": {
+              "type": "npm"
+            },
+            "engines": {
+              "dsh": ">=0.0.1-0"
+            }
+          }
+        ]
+      },
+      "registrySha256": "2a349a81e59384a5a7d57dc9644dcd977f59a3c13f42915a273ef48069698ac9",
+      "evidence": [
+        {
+          "name": "@meing/dsh-codegraph-plugin",
+          "version": "0.1.0",
+          "tarball": "https://registry.npmjs.org/@meing/dsh-codegraph-plugin/-/dsh-codegraph-plugin-0.1.0.tgz",
+          "integrity": "sha512-WwB1I6WpyTG7kHsz3hu8P3TPtmEb6w/fdbiN5hKFBeptQe/Us+OyhZWbtkRoGgeRf+uZKSgBdLS0/XdlF1Gi+A=="
+        }
+      ],
+      "diagnostics": [],
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "@meing/dsh-gomoku-plugin",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    },
+    {
+      "code": "documented_target_not_mapped",
+      "target": "@meing/dsh-codegraph-plugin",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    },
+    {
+      "code": "documented_target_not_mapped",
+      "target": "@meing/dsh-gomoku-plugin@0.3.0",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    },
+    {
+      "code": "documented_target_not_mapped",
+      "target": "@meing/dsh-codegraph-plugin@0.1.0",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Mingbing-get/dsh-plugins",
+    "commit": "39bf1b067873cf4ead9acf6dd3be6216ea8e7347",
+    "releaseTags": 2,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-21T22:45:54.237Z"
+}

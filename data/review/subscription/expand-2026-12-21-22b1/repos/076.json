@@ -1,0 +1,50 @@
+{
+  "full_name": "Molikailoveu/dsh-collab-board",
+  "originalPosition": 76,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 76,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-21T22:45:58.287Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "35f721d47e0d36570311898f9fa9ee7b23b8c915969b63efa924a1a338d19d22",
+      "url": "https://github.com/Molikailoveu/dsh-collab-board/blob/96debb120320e1ed68ecdf28c6cf1660d59cfef5/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@dsh-local/view-c5aca9ba-d368-47e9-954f-8b34f6a9e7cc",
+      "version": "1.0.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Molikailoveu/dsh-collab-board",
+        "commit": "96debb120320e1ed68ecdf28c6cf1660d59cfef5"
+      },
+      "manifestSha256": "897089bd662504fc434a142f56fb0096139baaa2d86b2577251a5cd743af9d23",
+      "manifestUrl": "https://github.com/Molikailoveu/dsh-collab-board/blob/96debb120320e1ed68ecdf28c6cf1660d59cfef5/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Molikailoveu/dsh-collab-board",
+    "commit": "96debb120320e1ed68ecdf28c6cf1660d59cfef5",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-21T22:45:59.836Z"
+}

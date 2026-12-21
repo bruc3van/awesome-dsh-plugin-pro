@@ -1,0 +1,50 @@
+{
+  "full_name": "MsCutey/dsh-tsinghua-paratera",
+  "originalPosition": 135,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 135,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-21T22:46:17.191Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "bd79c903fc312d39f421ca75d523680ba97204f82b305c74faed38fef2b1fd81",
+      "url": "https://github.com/MsCutey/dsh-tsinghua-paratera/blob/24844c50aa6459801372e069c87c9fbece2bc1f4/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-tsinghua-paratera",
+      "version": "1.0.6-windows.2",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/MsCutey/dsh-tsinghua-paratera",
+        "commit": "24844c50aa6459801372e069c87c9fbece2bc1f4"
+      },
+      "manifestSha256": "abe88e9efce5a837ddada2f55f5cf274f4b10a5caa72218fda9ed8fd28837509",
+      "manifestUrl": "https://github.com/MsCutey/dsh-tsinghua-paratera/blob/24844c50aa6459801372e069c87c9fbece2bc1f4/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/MsCutey/dsh-tsinghua-paratera",
+    "commit": "24844c50aa6459801372e069c87c9fbece2bc1f4",
+    "releaseTags": 8,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-21T22:46:18.458Z"
+}

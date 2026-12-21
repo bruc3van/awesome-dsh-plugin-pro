@@ -1,0 +1,71 @@
+{
+  "full_name": "MioAkiyamaQAQ/dsh-own-time",
+  "originalPosition": 58,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 58,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-21T22:45:53.114Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "88d0176b6326fa82274d2ad5e19f6539f0d63b846efb066956f78a19a559e213",
+      "url": "https://github.com/MioAkiyamaQAQ/dsh-own-time/blob/f73d60a6719b9c970285dd62f97c4bcbd3774e47/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-own-time",
+      "version": "0.1.0",
+      "path": "plugin",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/MioAkiyamaQAQ/dsh-own-time",
+        "commit": "f73d60a6719b9c970285dd62f97c4bcbd3774e47",
+        "path": "plugin"
+      },
+      "manifestSha256": "c56290f04463e4be37851c577bc5197746522cab75cf9b62d35d6dc55bcb0a54",
+      "manifestUrl": "https://github.com/MioAkiyamaQAQ/dsh-own-time/blob/f73d60a6719b9c970285dd62f97c4bcbd3774e47/plugin/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.0.1-rc.1",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-own-time",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1796568660,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/MioAkiyamaQAQ/dsh-own-time",
+              "commit": "f73d60a6719b9c970285dd62f97c4bcbd3774e47",
+              "path": "plugin"
+            },
+            "engines": {
+              "dsh": ">=0.0.1-rc.1"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/MioAkiyamaQAQ/dsh-own-time",
+    "commit": "f73d60a6719b9c970285dd62f97c4bcbd3774e47",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-21T22:45:54.680Z"
+}

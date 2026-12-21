@@ -1,0 +1,77 @@
+{
+  "full_name": "NetMind-AI/dsh-narra-channel",
+  "originalPosition": 198,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 198,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-21T22:46:30.951Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "2746dfcf861870443986c8e20c3a0ba97f369762c0c3cc5c09174e6ea24e5dcf",
+      "url": "https://github.com/NetMind-AI/dsh-narra-channel/blob/f253660964c303ea41f0a4c9138260770fea5ca3/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    },
+    {
+      "path": "README.zh.md",
+      "sha256": "1db0200d534fcdb94cf65d66a61454f7a75df8d7d7df390436a61ab29fb984f8",
+      "url": "https://github.com/NetMind-AI/dsh-narra-channel/blob/f253660964c303ea41f0a4c9138260770fea5ca3/README.zh.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@narra/dsh-narra-channel",
+      "version": "0.1.5",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/NetMind-AI/dsh-narra-channel",
+        "commit": "f253660964c303ea41f0a4c9138260770fea5ca3"
+      },
+      "manifestSha256": "481f8bc192c4b364e38f3fb74d5f338d945e83dfa8b7b62fc5c7dd5430f8192f",
+      "manifestUrl": "https://github.com/NetMind-AI/dsh-narra-channel/blob/f253660964c303ea41f0a4c9138260770fea5ca3/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": "0.1.0-rc.8",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": false,
+      "plugin": {
+        "name": "@narra/dsh-narra-channel",
+        "versions": [
+          {
+            "version": "0.1.5",
+            "publishTimestamp": 1787308258,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/NetMind-AI/dsh-narra-channel",
+              "commit": "f253660964c303ea41f0a4c9138260770fea5ca3"
+            },
+            "engines": {
+              "dsh": "0.1.0-rc.8"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/NetMind-AI/dsh-narra-channel",
+    "commit": "f253660964c303ea41f0a4c9138260770fea5ca3",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-21T22:46:32.538Z"
+}

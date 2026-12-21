@@ -1,0 +1,50 @@
+{
+  "full_name": "MikyWang/dsh-private-remote",
+  "originalPosition": 42,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 42,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-21T22:45:47.187Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "8da0917b1901cf9a319d2a105e8c9dcf72853f9e697bf317cbb33a6006ca1bc4",
+      "url": "https://github.com/MikyWang/dsh-private-remote/blob/aa21c7b876dd2bce1eebf80c358448487b7e86ad/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-private-remote",
+      "version": "0.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/MikyWang/dsh-private-remote",
+        "commit": "aa21c7b876dd2bce1eebf80c358448487b7e86ad"
+      },
+      "manifestSha256": "4c432a07195111a0b71f78fafe5780f4d96ada01961af1d07182d1f522cfb1ce",
+      "manifestUrl": "https://github.com/MikyWang/dsh-private-remote/blob/aa21c7b876dd2bce1eebf80c358448487b7e86ad/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/MikyWang/dsh-private-remote",
+    "commit": "aa21c7b876dd2bce1eebf80c358448487b7e86ad",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-21T22:45:48.735Z"
+}

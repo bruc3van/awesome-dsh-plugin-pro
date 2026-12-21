@@ -1,0 +1,69 @@
+{
+  "full_name": "MengXinSu/floor-limiter",
+  "originalPosition": 12,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 12,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-21T22:45:36.753Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "1503c0adefd76ede7464e9dceac4e695b5820587863369986581a0bc02cbaf1c",
+      "url": "https://github.com/MengXinSu/floor-limiter/blob/47f697f9f411b458108a570a57bef6fa7e4622b2/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "floor-limiter",
+      "version": "0.1.4",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/MengXinSu/floor-limiter",
+        "commit": "47f697f9f411b458108a570a57bef6fa7e4622b2"
+      },
+      "manifestSha256": "b7c7f5402452f6e193197abca50b24558b2379cdd4a5d82812aa6732344fc8f3",
+      "manifestUrl": "https://github.com/MengXinSu/floor-limiter/blob/47f697f9f411b458108a570a57bef6fa7e4622b2/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.1.7-rc.1 <0.2.0-0 || >=0.2.0-0 <0.3.0-0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "floor-limiter",
+        "versions": [
+          {
+            "version": "0.1.4",
+            "publishTimestamp": 1790685513,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/MengXinSu/floor-limiter",
+              "commit": "47f697f9f411b458108a570a57bef6fa7e4622b2"
+            },
+            "engines": {
+              "dsh": ">=0.1.7-rc.1 <0.2.0-0 || >=0.2.0-0 <0.3.0-0"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/MengXinSu/floor-limiter",
+    "commit": "47f697f9f411b458108a570a57bef6fa7e4622b2",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-21T22:45:38.467Z"
+}

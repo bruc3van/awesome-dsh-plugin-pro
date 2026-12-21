@@ -1,0 +1,74 @@
+{
+  "full_name": "MiRHaDi/dsh-persian-rtl",
+  "originalPosition": 24,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 24,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-21T22:45:41.218Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "b2faec9e91d5cc0fa50b3ca74a9423761ed9905d600e24bcf2bcdc6f648a318b",
+      "url": "https://github.com/MiRHaDi/dsh-persian-rtl/blob/56b595c52e52566f7d59ab4d009e423a74886eca/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    },
+    {
+      "path": "README.fa.md",
+      "sha256": "62264fb2232042f13c8bbbd249b3f0f767648229b49b060320f64b241837ee4d",
+      "url": "https://github.com/MiRHaDi/dsh-persian-rtl/blob/56b595c52e52566f7d59ab4d009e423a74886eca/README.fa.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-persian-rtl",
+      "version": "0.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/MiRHaDi/dsh-persian-rtl",
+        "commit": "56b595c52e52566f7d59ab4d009e423a74886eca"
+      },
+      "manifestSha256": "0b4e2ee85f0ea10669f427ee7e6b7fa2a6aede2245cc68f40514ec4376981211",
+      "manifestUrl": "https://github.com/MiRHaDi/dsh-persian-rtl/blob/56b595c52e52566f7d59ab4d009e423a74886eca/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-persian-rtl",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1790029662,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/MiRHaDi/dsh-persian-rtl",
+              "commit": "56b595c52e52566f7d59ab4d009e423a74886eca"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/MiRHaDi/dsh-persian-rtl",
+    "commit": "56b595c52e52566f7d59ab4d009e423a74886eca",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-21T22:45:43.244Z"
+}

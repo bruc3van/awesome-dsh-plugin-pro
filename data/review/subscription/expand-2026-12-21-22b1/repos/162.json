@@ -1,0 +1,66 @@
+{
+  "full_name": "N5Tar/dsh-chonky-fish",
+  "originalPosition": 162,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 162,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-21T22:46:23.118Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "eb84f6add83b61a00ced326b075c0727d7b52fed68236b02e8978f8fccc5f577",
+      "url": "https://github.com/N5Tar/dsh-chonky-fish/blob/396cf46dfde759d657fda78c6b6bd3d245fb4f0a/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    },
+    {
+      "path": "app/macos/README.md",
+      "sha256": "34a1c7d4bb8b15a5412275b7f8809ddf9f446ee8307ef1d2264e3a9da005f51d",
+      "url": "https://github.com/N5Tar/dsh-chonky-fish/blob/396cf46dfde759d657fda78c6b6bd3d245fb4f0a/app/macos/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "app/windows/README.md",
+      "sha256": "620c499fb760787d45430c30b8bc906caef4a651527c4174d3cc472aba7cd2d7",
+      "url": "https://github.com/N5Tar/dsh-chonky-fish/blob/396cf46dfde759d657fda78c6b6bd3d245fb4f0a/app/windows/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@local/chonkyfish-dashboard",
+      "version": "0.4.10",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/N5Tar/dsh-chonky-fish",
+        "commit": "396cf46dfde759d657fda78c6b6bd3d245fb4f0a"
+      },
+      "manifestSha256": "ed697a10fcd37723314292578106e4a71ee2586475bf595e9ba7783c738ee5a3",
+      "manifestUrl": "https://github.com/N5Tar/dsh-chonky-fish/blob/396cf46dfde759d657fda78c6b6bd3d245fb4f0a/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/N5Tar/dsh-chonky-fish",
+    "commit": "396cf46dfde759d657fda78c6b6bd3d245fb4f0a",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "manual_install_review",
+  "finishedAt": "2026-12-21T22:46:24.901Z"
+}

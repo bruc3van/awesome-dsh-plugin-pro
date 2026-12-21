@@ -1,0 +1,69 @@
+{
+  "full_name": "Muzi1015/dsh-api-balance",
+  "originalPosition": 147,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 147,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-21T22:46:20.033Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "285ca4ca34353df0bf8da02e3fee0846f92e8ff1b77b7eea4dd24e99956d7c43",
+      "url": "https://github.com/Muzi1015/dsh-api-balance/blob/45b7fd62cc3c842265f146c0f1be30802fb66572/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-api-balance-plugin",
+      "version": "1.0.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Muzi1015/dsh-api-balance",
+        "commit": "45b7fd62cc3c842265f146c0f1be30802fb66572"
+      },
+      "manifestSha256": "eaf3f05d73d8b371c4f622ab257912ed38ac968362f29bcd72cf0031384a28fa",
+      "manifestUrl": "https://github.com/Muzi1015/dsh-api-balance/blob/45b7fd62cc3c842265f146c0f1be30802fb66572/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.1-rc.2",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-api-balance-plugin",
+        "versions": [
+          {
+            "version": "1.0.0",
+            "publishTimestamp": 1792631958,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Muzi1015/dsh-api-balance",
+              "commit": "45b7fd62cc3c842265f146c0f1be30802fb66572"
+            },
+            "engines": {
+              "dsh": ">=0.2.1-rc.2"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Muzi1015/dsh-api-balance",
+    "commit": "45b7fd62cc3c842265f146c0f1be30802fb66572",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-21T22:46:21.330Z"
+}

@@ -1,0 +1,164 @@
+{
+  "full_name": "Moonlit-Pages/dsh-prompt-polish",
+  "originalPosition": 91,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 91,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-21T22:46:03.435Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "032be41529ba1a9e145b9a8776c048253d7e9f2e4c14e5fcb62bf2337c152dfc",
+      "url": "https://github.com/Moonlit-Pages/dsh-prompt-polish/blob/2d61ed50bca8207b74a9de2575b85fbc0d09bc3b/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "@moonlitpages/dsh-prompt-polish@0.3.2",
+          "command": "dsh plugin --profile web add @moonlitpages/dsh-prompt-polish@0.3.2",
+          "profile": "web"
+        }
+      ]
+    },
+    {
+      "path": "README.en.md",
+      "sha256": "76089de03d17ec04d1a24834b0623ee797d4bbc3a1fcf45fd3dbfb0cfad0333b",
+      "url": "https://github.com/Moonlit-Pages/dsh-prompt-polish/blob/2d61ed50bca8207b74a9de2575b85fbc0d09bc3b/README.en.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "@moonlitpages/dsh-prompt-polish@0.3.2",
+          "command": "dsh plugin --profile web add @moonlitpages/dsh-prompt-polish@0.3.2",
+          "profile": "web"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@moonlitpages/dsh-prompt-polish",
+      "version": "0.3.2",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Moonlit-Pages/dsh-prompt-polish",
+        "commit": "2d61ed50bca8207b74a9de2575b85fbc0d09bc3b"
+      },
+      "manifestSha256": "49eabc39cb26482ccf2912217336f59d75e48e3f9fd55229b4e81e2d7f9bef80",
+      "manifestUrl": "https://github.com/Moonlit-Pages/dsh-prompt-polish/blob/2d61ed50bca8207b74a9de2575b85fbc0d09bc3b/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": "^0.3.0-rc.3",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": false,
+      "plugin": {
+        "name": "@moonlitpages/dsh-prompt-polish",
+        "versions": [
+          {
+            "version": "0.3.2",
+            "publishTimestamp": 1797492061,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Moonlit-Pages/dsh-prompt-polish",
+              "commit": "2d61ed50bca8207b74a9de2575b85fbc0d09bc3b"
+            },
+            "engines": {
+              "dsh": "^0.3.0-rc.3"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "target": "@moonlitpages/dsh-prompt-polish@0.3.2",
+      "origin": "npm",
+      "name": "@moonlitpages/dsh-prompt-polish",
+      "status": "eligible_metadata",
+      "plugin": {
+        "name": "@moonlitpages/dsh-prompt-polish",
+        "title": {
+          "en": "Prompt polish",
+          "zh": "提示词优化"
+        },
+        "description": {
+          "en": "Adds an AI polish button and three styles to the left of the composer: rewrite the draft, write it back without sending, and undo in one click.",
+          "zh": "在输入框左侧添加「AI 润色」按钮与三档风格：用当前模型润色草稿，结果写回但不发送，一键撤销恢复原文。"
+        },
+        "author": "Moonlit Pages",
+        "homepage": "https://github.com/Moonlit-Pages/dsh-prompt-polish#readme",
+        "repository": {
+          "url": "https://github.com/Moonlit-Pages/dsh-prompt-polish"
+        },
+        "metadata": {
+          "keywords": [
+            "deepseek",
+            "harness",
+            "dsh",
+            "dsh-plugin",
+            "prompt",
+            "prompt-engineering",
+            "composer"
+          ]
+        },
+        "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzNiIgaGVpZ2h0PSIzNiIgdmlld0JveD0iMCAwIDM2IDM2Ij48cmVjdCB3aWR0aD0iMzYiIGhlaWdodD0iMzYiIHJ4PSI5IiBmaWxsPSIjMWY2ZmViIi8+PHBhdGggZD0iTTE2LjQgNi4ybDIuMiA2LjMgNi4zIDIuMi02LjMgMi4yLTIuMiA2LjMtMi4yLTYuMy02LjMtMi4yIDYuMy0yLjIgMi4yLTYuM3oiIGZpbGw9IiNmZmZmZmYiLz48cGF0aCBkPSJNMjYuNCAyMC4ybDEuMiAzLjQgMy40IDEuMi0zLjQgMS4yLTEuMiAzLjQtMS4yLTMuNC0zLjQtMS4yIDMuNC0xLjIgMS4yLTMuNHoiIGZpbGw9IiNmZmZmZmYiIG9wYWNpdHk9IjAuNzIiLz48cGF0aCBkPSJNMTAuNiAyMi42aDUuMWEzIDMgMCAxIDEgMCA2aC0yLjUiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2ZmZmZmZiIgc3Ryb2tlLXdpZHRoPSIxLjgiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgb3BhY2l0eT0iMC45Ii8+PHBhdGggZD0iTTEyLjkgMjAuMmwtMi4zIDIuNCAyLjMgMi40IiBmaWxsPSJub25lIiBzdHJva2U9IiNmZmZmZmYiIHN0cm9rZS13aWR0aD0iMS44IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIG9wYWNpdHk9IjAuOSIvPjwvc3ZnPg==",
+        "versions": [
+          {
+            "version": "0.3.2",
+            "publishTimestamp": 1797491915,
+            "source": {
+              "type": "npm"
+            },
+            "engines": {
+              "dsh": "^0.3.0-rc.3"
+            }
+          }
+        ]
+      },
+      "registrySha256": "69099a46e51ac6d4edade775e0e45933e6977f19b37d6f8864421ececb2d204e",
+      "evidence": [
+        {
+          "name": "@moonlitpages/dsh-prompt-polish",
+          "version": "0.3.2",
+          "tarball": "https://registry.npmjs.org/@moonlitpages/dsh-prompt-polish/-/dsh-prompt-polish-0.3.2.tgz",
+          "integrity": "sha512-cKXPkrypAZWy5L3iekOLAXpMa0oNfWPT5zx1B/zvxRo/bINpePI0PTdNGlnEpuP4KlvTqXMPT+ESnJ/EuDT4Fw=="
+        }
+      ],
+      "diagnostics": [
+        {
+          "name": "@moonlitpages/dsh-prompt-polish",
+          "code": "icon_optimized",
+          "status": "info",
+          "reason": "内嵌 SVG 图标精简或转为不超过 72px 的 WebP",
+          "inputSha256": "2bc0a3fda4e3733c800ab85c0a22b33e89e15947c14c26e4c5501e7f7724ccf1",
+          "outputSha256": "ca9834b080f66d6b74a1ecf9180e7873ee26c3ab6488064d4a6823f0457d6f50",
+          "inputBytes": 678,
+          "outputBytes": 661
+        }
+      ],
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": false
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "@moonlitpages/dsh-prompt-polish@0.3.2",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Moonlit-Pages/dsh-prompt-polish",
+    "commit": "2d61ed50bca8207b74a9de2575b85fbc0d09bc3b",
+    "releaseTags": 3,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-21T22:46:05.963Z"
+}

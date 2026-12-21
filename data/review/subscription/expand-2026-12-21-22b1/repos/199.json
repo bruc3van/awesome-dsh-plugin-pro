@@ -1,0 +1,159 @@
+{
+  "full_name": "NethielChou/dsh-turn-report",
+  "originalPosition": 199,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 199,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-21T22:46:31.654Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "85b9aa9029d2bc1df70804f7d053bf55288c1f63f70090af1957005300cec368",
+      "url": "https://github.com/NethielChou/dsh-turn-report/blob/260d0a4a61ae2781e0e4ce89ea28debb401ff099/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "@nethiel/dsh-turn-report",
+          "command": "dsh plugin --profile desktop add @nethiel/dsh-turn-report",
+          "profile": "desktop"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@nethiel/dsh-turn-report",
+      "version": "0.1.4",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/NethielChou/dsh-turn-report",
+        "commit": "260d0a4a61ae2781e0e4ce89ea28debb401ff099"
+      },
+      "manifestSha256": "11cc1071bb73b61a59bc12c4bddbaadcc69fc817761d89473ed2e6338bbe9e3a",
+      "manifestUrl": "https://github.com/NethielChou/dsh-turn-report/blob/260d0a4a61ae2781e0e4ce89ea28debb401ff099/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.2-rc.2 <0.4.0-0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "@nethiel/dsh-turn-report",
+        "versions": [
+          {
+            "version": "0.1.4",
+            "publishTimestamp": 1795952564,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/NethielChou/dsh-turn-report",
+              "commit": "260d0a4a61ae2781e0e4ce89ea28debb401ff099"
+            },
+            "engines": {
+              "dsh": ">=0.2.2-rc.2 <0.4.0-0"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "target": "@nethiel/dsh-turn-report",
+      "origin": "npm",
+      "name": "@nethiel/dsh-turn-report",
+      "status": "eligible_metadata",
+      "plugin": {
+        "name": "@nethiel/dsh-turn-report",
+        "title": {
+          "en": "Turn report",
+          "zh": "轮末项目汇报"
+        },
+        "description": {
+          "en": "A report card under every completed reply: a metrics table (tool calls / failures / files touched / end state), an execution line (model, call count, tokens, cache hit rate), the files this turn touched, and what this turn newly finished. When a task list exists it adds a plan progress strip whose sections are the list's own stages (mark items with a bracketed prefix), each section collapsible and the whole strip foldable to one line; the plan survives turn boundaries and a turn that carried the previous list forward says which turn it came from. It deliberately does not repeat the full list the built-in todo panel above the composer already shows - the card gives this turn's delta. Everything is derived from the session log on the host: zero tokens.",
+          "zh": "每轮回复结束后，在回复下方加一张汇报卡：指标表格（工具调用/失败/改动文件/结束状态）、执行摘要（模型·调用次数·token·缓存命中）、本轮改动文件、本轮新完成的任务。写过任务清单时另有计划进度条，按阶段分组（清单项写【阶段一】这类前缀即可），每个阶段可单独折叠，整条也能收成一行；跨轮保留计划，没更新的轮次会注明沿用的是第几轮。刻意不重复输入框上方原生待办面板已展示的完整清单——卡片只给本轮增量。全部由宿主从会话日志推导，零 token。"
+        },
+        "metadata": {
+          "keywords": [
+            "dsh",
+            "dsh-plugin",
+            "deepseek-harness",
+            "turn-report",
+            "todo",
+            "project-tree",
+            "progress",
+            "status-bar"
+          ]
+        },
+        "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzNiIgaGVpZ2h0PSIzNiIgdmlld0JveD0iMCAwIDM2IDM2IiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IlR1cm4gcmVwb3J0Ij48ZyBmaWxsPSJub25lIiBzdHJva2U9IiMzZjZmZDgiIHN0cm9rZS13aWR0aD0iMi4xIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPjxwYXRoIGQ9Ik04IDkuNWg5LjUiLz48cGF0aCBkPSJNOCAxOGg5LjUiLz48cGF0aCBkPSJNOCAyNi41aDkuNSIvPjxwYXRoIGQ9Ik0yMS41IDkuNWg2LjUiLz48cGF0aCBkPSJNMjEuNSAxOGg2LjUiLz48L2c+PGcgZmlsbD0iIzNmNmZkOCI+PGNpcmNsZSBjeD0iMjQuNSIgY3k9IjI2LjUiIHI9IjIuNiIvPjwvZz48ZyBmaWxsPSJub25lIiBzdHJva2U9IiMzZjZmZDgiIHN0cm9rZS13aWR0aD0iMi4xIiBzdHJva2UtbGluZWNhcD0icm91bmQiPjxwYXRoIGQ9Ik0xMC41IDE1LjV2LTIuMmg0LjZ2LTIuMiIvPjxwYXRoIGQ9Ik0xMC41IDI0di0yLjJoNC42di0yLjIiLz48L2c+PC9zdmc+",
+        "versions": [
+          {
+            "version": "0.1.4",
+            "publishTimestamp": 1795954208,
+            "source": {
+              "type": "npm"
+            },
+            "engines": {
+              "dsh": ">=0.2.2-rc.2 <0.4.0-0"
+            }
+          },
+          {
+            "version": "0.1.1",
+            "publishTimestamp": 1795758461,
+            "source": {
+              "type": "npm"
+            }
+          }
+        ]
+      },
+      "registrySha256": "407a38e4964066d6c42e2602750a07e01951a6cbb91af23e789c6cb5ea432440",
+      "evidence": [
+        {
+          "name": "@nethiel/dsh-turn-report",
+          "version": "0.1.4",
+          "tarball": "https://registry.npmjs.org/@nethiel/dsh-turn-report/-/dsh-turn-report-0.1.4.tgz",
+          "integrity": "sha512-UZSaKmqn1z0jfi+c1zq9vfgZ9XUBL3GKS1zO4vPvsbiT5lOTfYtafKSIFAb3JeEprY1KPxlFYV+G3Anh0yrm2w=="
+        },
+        {
+          "name": "@nethiel/dsh-turn-report",
+          "version": "0.1.1",
+          "tarball": "https://registry.npmjs.org/@nethiel/dsh-turn-report/-/dsh-turn-report-0.1.1.tgz",
+          "integrity": "sha512-GSPMnE6S3ySImEI1hywti0jP1Ec+D+2mxbeL4wB2DMj8LaxYa85B7eU290fk2IuNZOS8zKJ9nswa3FIQpJBs6w=="
+        }
+      ],
+      "diagnostics": [
+        {
+          "name": "@nethiel/dsh-turn-report",
+          "code": "icon_optimized",
+          "status": "info",
+          "reason": "内嵌 SVG 图标精简或转为不超过 72px 的 WebP",
+          "inputSha256": "ce3a59bf637077e1e29e70b1d8f3c528cd738b978fdf17592728ec3745f1c5d1",
+          "outputSha256": "395ef9d34fefd62b99ea778bd60ab18b526464ed9bd39bee39159037be29f343",
+          "inputBytes": 608,
+          "outputBytes": 549
+        }
+      ],
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "@nethiel/dsh-turn-report",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/NethielChou/dsh-turn-report",
+    "commit": "260d0a4a61ae2781e0e4ce89ea28debb401ff099",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-21T22:46:33.138Z"
+}

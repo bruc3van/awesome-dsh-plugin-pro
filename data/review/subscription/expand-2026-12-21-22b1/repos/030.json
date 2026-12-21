@@ -1,0 +1,66 @@
+{
+  "full_name": "MicroCapCap/intelligent-inspiration",
+  "originalPosition": 30,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 30,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-21T22:45:43.245Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "57ee736a73000a84f165e22ec9cc677cef360d09b58e5e0c346728353d8c308e",
+      "url": "https://github.com/MicroCapCap/intelligent-inspiration/blob/a032caec8d3b889c55ff2031bbd3f079abd4d623/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@local/intelligent-inspiration",
+      "version": "2.2.1",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/MicroCapCap/intelligent-inspiration",
+        "commit": "a032caec8d3b889c55ff2031bbd3f079abd4d623"
+      },
+      "manifestSha256": "41c865973c6e1617e06eedf8931515502970daff70c207a56f63e76e4bdc4966",
+      "manifestUrl": "https://github.com/MicroCapCap/intelligent-inspiration/blob/a032caec8d3b889c55ff2031bbd3f079abd4d623/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "@local/intelligent-inspiration",
+        "versions": [
+          {
+            "version": "2.2.1",
+            "publishTimestamp": 1795697512,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/MicroCapCap/intelligent-inspiration",
+              "commit": "a032caec8d3b889c55ff2031bbd3f079abd4d623"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/MicroCapCap/intelligent-inspiration",
+    "commit": "a032caec8d3b889c55ff2031bbd3f079abd4d623",
+    "releaseTags": 6,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-21T22:45:44.778Z"
+}

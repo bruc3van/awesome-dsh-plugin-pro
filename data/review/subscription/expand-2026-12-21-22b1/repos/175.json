@@ -1,0 +1,50 @@
+{
+  "full_name": "NOMAD-bri/dsh-product-model-compare",
+  "originalPosition": 175,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 175,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-21T22:46:26.126Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "2b99e8c4878ff4b4cc67031ff860624ca9a467e9d5b23fdfe170911ea0ec9f73",
+      "url": "https://github.com/NOMAD-bri/dsh-product-model-compare/blob/349a39b13623b210f568fe392472172f7537dd10/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-product-model-compare",
+      "version": "1.0.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/NOMAD-bri/dsh-product-model-compare",
+        "commit": "349a39b13623b210f568fe392472172f7537dd10"
+      },
+      "manifestSha256": "9ca094c000ccc6bf746e5808b714275c8783804a7e622798b4d9c1e7edecaeb3",
+      "manifestUrl": "https://github.com/NOMAD-bri/dsh-product-model-compare/blob/349a39b13623b210f568fe392472172f7537dd10/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/NOMAD-bri/dsh-product-model-compare",
+    "commit": "349a39b13623b210f568fe392472172f7537dd10",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-21T22:46:27.533Z"
+}

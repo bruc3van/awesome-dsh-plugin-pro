@@ -1,0 +1,66 @@
+{
+  "full_name": "NAS1112/dsh-session-view",
+  "originalPosition": 164,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 164,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-21T22:46:23.824Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "343c9f9d78db076a23316eb880f2f103e7b4781ae68dceb84744cce2e75624a6",
+      "url": "https://github.com/NAS1112/dsh-session-view/blob/6e943114cfc9efd953a2f99675644e0f2d814ecb/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@local/dsh-session-view",
+      "version": "1.0.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/NAS1112/dsh-session-view",
+        "commit": "6e943114cfc9efd953a2f99675644e0f2d814ecb"
+      },
+      "manifestSha256": "c0af7a0829e3df1fc13f40a437d2daa96b7539917b98c03471ac8f9de733f800",
+      "manifestUrl": "https://github.com/NAS1112/dsh-session-view/blob/6e943114cfc9efd953a2f99675644e0f2d814ecb/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "@local/dsh-session-view",
+        "versions": [
+          {
+            "version": "1.0.0",
+            "publishTimestamp": 1793782693,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/NAS1112/dsh-session-view",
+              "commit": "6e943114cfc9efd953a2f99675644e0f2d814ecb"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/NAS1112/dsh-session-view",
+    "commit": "6e943114cfc9efd953a2f99675644e0f2d814ecb",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-21T22:46:24.954Z"
+}

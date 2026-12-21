@@ -1,0 +1,95 @@
+{
+  "full_name": "MosBot-AI/weave",
+  "originalPosition": 106,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 106,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-21T22:46:08.134Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "0c2cb0fb82d944c0f531ae99f7a3737bdf31728e612e70dbe5e9fe5d675db3c8",
+      "url": "https://github.com/MosBot-AI/weave/blob/4a5be05bce0fcb0accb8482d73ea1a4b1c0e3275/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    },
+    {
+      "path": "README-zh.md",
+      "sha256": "425c7bc59467bb23207012e5c9e8bdb7fc0698924f640fd3be773a31ed4dddf2",
+      "url": "https://github.com/MosBot-AI/weave/blob/4a5be05bce0fcb0accb8482d73ea1a4b1c0e3275/README-zh.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    },
+    {
+      "path": "docs/README.md",
+      "sha256": "bc7df52dffd8d509d7806bec06e80f49ae6e04c6901e6a07b59c108fad81e5a1",
+      "url": "https://github.com/MosBot-AI/weave/blob/4a5be05bce0fcb0accb8482d73ea1a4b1c0e3275/docs/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "docs/README-zh.md",
+      "sha256": "e8c907b75964966fa65ad97eea1b333cd764b785c31be068d4d106f2d7440050",
+      "url": "https://github.com/MosBot-AI/weave/blob/4a5be05bce0fcb0accb8482d73ea1a4b1c0e3275/docs/README-zh.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-plugin-weave",
+      "version": "0.2.0-rc.1",
+      "path": "packages/weave",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/MosBot-AI/weave",
+        "commit": "4a5be05bce0fcb0accb8482d73ea1a4b1c0e3275",
+        "path": "packages/weave"
+      },
+      "manifestSha256": "9dfe0e6fe226934ac0fe2d3093f0ecaccbb62781d9827703cb404bab60e5a265",
+      "manifestUrl": "https://github.com/MosBot-AI/weave/blob/4a5be05bce0fcb0accb8482d73ea1a4b1c0e3275/packages/weave/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": "0.3.0-rc.1",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": false,
+      "plugin": {
+        "name": "dsh-plugin-weave",
+        "versions": [
+          {
+            "version": "0.2.0-rc.1",
+            "publishTimestamp": 1797175588,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/MosBot-AI/weave",
+              "commit": "4a5be05bce0fcb0accb8482d73ea1a4b1c0e3275",
+              "path": "packages/weave"
+            },
+            "engines": {
+              "dsh": "0.3.0-rc.1"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/MosBot-AI/weave",
+    "commit": "4a5be05bce0fcb0accb8482d73ea1a4b1c0e3275",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-21T22:46:13.210Z"
+}

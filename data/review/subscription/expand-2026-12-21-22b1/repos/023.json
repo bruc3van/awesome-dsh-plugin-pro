@@ -1,0 +1,66 @@
+{
+  "full_name": "Mi-Chuan/box-select-copy",
+  "originalPosition": 23,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 23,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-21T22:45:41.162Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "f2bca759181fbce66dd7f508383f69db43ab735771c169f86820dd1714a2106c",
+      "url": "https://github.com/Mi-Chuan/box-select-copy/blob/217f804498e7b2b627d4ba21d24f2d11fe12938a/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "box-select-copy",
+      "version": "1.1.1",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Mi-Chuan/box-select-copy",
+        "commit": "217f804498e7b2b627d4ba21d24f2d11fe12938a"
+      },
+      "manifestSha256": "2ac08f5dc874eb85a5c7f9b526179f1f2b8849df97a5ffbebe995b1ffea2cef2",
+      "manifestUrl": "https://github.com/Mi-Chuan/box-select-copy/blob/217f804498e7b2b627d4ba21d24f2d11fe12938a/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "box-select-copy",
+        "versions": [
+          {
+            "version": "1.1.1",
+            "publishTimestamp": 1793795615,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Mi-Chuan/box-select-copy",
+              "commit": "217f804498e7b2b627d4ba21d24f2d11fe12938a"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Mi-Chuan/box-select-copy",
+    "commit": "217f804498e7b2b627d4ba21d24f2d11fe12938a",
+    "releaseTags": 3,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-21T22:45:42.853Z"
+}

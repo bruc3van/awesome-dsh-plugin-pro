@@ -1,0 +1,66 @@
+{
+  "full_name": "Mystery-W/dsh-deepseek-web-entry",
+  "originalPosition": 156,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 156,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-21T22:46:21.870Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "20ca8e62e85b81a9ec8c4155732ce1346b03105f0dbeb4820093976e2c68e2f0",
+      "url": "https://github.com/Mystery-W/dsh-deepseek-web-entry/blob/c00e70089af66eda842c53bd168713962ca5e236/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-deepseek-web-entry",
+      "version": "1.0.1",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Mystery-W/dsh-deepseek-web-entry",
+        "commit": "c00e70089af66eda842c53bd168713962ca5e236"
+      },
+      "manifestSha256": "0cff3b162d309f2d2dcd35e646e6a6880e4ef982da2ad447fac94b78c2c31eae",
+      "manifestUrl": "https://github.com/Mystery-W/dsh-deepseek-web-entry/blob/c00e70089af66eda842c53bd168713962ca5e236/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-deepseek-web-entry",
+        "versions": [
+          {
+            "version": "1.0.1",
+            "publishTimestamp": 1793769997,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Mystery-W/dsh-deepseek-web-entry",
+              "commit": "c00e70089af66eda842c53bd168713962ca5e236"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Mystery-W/dsh-deepseek-web-entry",
+    "commit": "c00e70089af66eda842c53bd168713962ca5e236",
+    "releaseTags": 2,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-21T22:46:23.117Z"
+}

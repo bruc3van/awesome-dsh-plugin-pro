@@ -1,0 +1,66 @@
+{
+  "full_name": "MeliodasYa/dsh-upload-shield",
+  "originalPosition": 6,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 6,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-21T22:45:34.875Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "abb0b949e1934a8e9f0caa1cce588dc6c414d64f38eb7ed94b86f8478392d4e7",
+      "url": "https://github.com/MeliodasYa/dsh-upload-shield/blob/8726e5a6670b69be3064df4a534325cc7e4b1865/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-upload-shield",
+      "version": "0.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/MeliodasYa/dsh-upload-shield",
+        "commit": "8726e5a6670b69be3064df4a534325cc7e4b1865"
+      },
+      "manifestSha256": "1922ae9c9271f4896d9db5ea78b1e071071dfb3c265fe1180371d996a26a7cb3",
+      "manifestUrl": "https://github.com/MeliodasYa/dsh-upload-shield/blob/8726e5a6670b69be3064df4a534325cc7e4b1865/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-upload-shield",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1797607414,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/MeliodasYa/dsh-upload-shield",
+              "commit": "8726e5a6670b69be3064df4a534325cc7e4b1865"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/MeliodasYa/dsh-upload-shield",
+    "commit": "8726e5a6670b69be3064df4a534325cc7e4b1865",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-21T22:45:36.420Z"
+}

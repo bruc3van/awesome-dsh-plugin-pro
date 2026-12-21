@@ -1,0 +1,91 @@
+{
+  "full_name": "Mikefwj/dsh-ZhiBai-harness",
+  "originalPosition": 38,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 38,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-21T22:45:46.711Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "0dc030b591053512c5a6212330a4a9d62b14d5b6b6e2715cefe09a57bb7bc710",
+      "url": "https://github.com/Mikefwj/dsh-ZhiBai-harness/blob/0999e55c7fc7dc306a447bdaf97fcfd6e082b164/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    },
+    {
+      "path": "README.en.md",
+      "sha256": "6b1cf549476c542093c59a353b631d673cd22d92656271c302edf44e812145bc",
+      "url": "https://github.com/Mikefwj/dsh-ZhiBai-harness/blob/0999e55c7fc7dc306a447bdaf97fcfd6e082b164/README.en.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@local/swimming-whale",
+      "version": "1.3.6",
+      "path": "bundles/swimming-whale",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Mikefwj/dsh-ZhiBai-harness",
+        "commit": "0999e55c7fc7dc306a447bdaf97fcfd6e082b164",
+        "path": "bundles/swimming-whale"
+      },
+      "manifestSha256": "7b7860fc8c425a35fa321548741243fe99cfa7437cb33f420f01bcd0b19d1e4d",
+      "manifestUrl": "https://github.com/Mikefwj/dsh-ZhiBai-harness/blob/0999e55c7fc7dc306a447bdaf97fcfd6e082b164/bundles/swimming-whale/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "@local/whale-live",
+      "version": "1.4.0",
+      "path": "bundles/whale-live",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Mikefwj/dsh-ZhiBai-harness",
+        "commit": "0999e55c7fc7dc306a447bdaf97fcfd6e082b164",
+        "path": "bundles/whale-live"
+      },
+      "manifestSha256": "6f094ee6ecdbb9c1412fd6bb2704692490a5b06d5c6426dce864f488f411302d",
+      "manifestUrl": "https://github.com/Mikefwj/dsh-ZhiBai-harness/blob/0999e55c7fc7dc306a447bdaf97fcfd6e082b164/bundles/whale-live/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "@local/whale-skin",
+      "version": "1.2.0",
+      "path": "bundles/whale-skin",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Mikefwj/dsh-ZhiBai-harness",
+        "commit": "0999e55c7fc7dc306a447bdaf97fcfd6e082b164",
+        "path": "bundles/whale-skin"
+      },
+      "manifestSha256": "5b0f6c747d113332694dbafd74dccb8c28f620f0043902fcfe230f0ebffc692d",
+      "manifestUrl": "https://github.com/Mikefwj/dsh-ZhiBai-harness/blob/0999e55c7fc7dc306a447bdaf97fcfd6e082b164/bundles/whale-skin/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Mikefwj/dsh-ZhiBai-harness",
+    "commit": "0999e55c7fc7dc306a447bdaf97fcfd6e082b164",
+    "releaseTags": 2,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "manual_install_review",
+  "finishedAt": "2026-12-21T22:45:49.695Z"
+}

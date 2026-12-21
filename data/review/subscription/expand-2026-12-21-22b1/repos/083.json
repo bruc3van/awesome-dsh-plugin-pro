@@ -1,0 +1,50 @@
+{
+  "full_name": "Mookacoco/dsh-catgirl",
+  "originalPosition": 83,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 83,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-21T22:46:00.598Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "b8a11d8ff63bcef993a161eb72df57c26d93bd7ced165693daf54d0bf2d42b9b",
+      "url": "https://github.com/Mookacoco/dsh-catgirl/blob/1d7b0507b841ae96e7d7e10a4cb99b66d6b9e766/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-catgirl",
+      "version": "0.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Mookacoco/dsh-catgirl",
+        "commit": "1d7b0507b841ae96e7d7e10a4cb99b66d6b9e766"
+      },
+      "manifestSha256": "4a1f7b4397474f5ac48adf4665f246c5f9eab5313928a972f437a624d6580e11",
+      "manifestUrl": "https://github.com/Mookacoco/dsh-catgirl/blob/1d7b0507b841ae96e7d7e10a4cb99b66d6b9e766/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Mookacoco/dsh-catgirl",
+    "commit": "1d7b0507b841ae96e7d7e10a4cb99b66d6b9e766",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-21T22:46:02.211Z"
+}

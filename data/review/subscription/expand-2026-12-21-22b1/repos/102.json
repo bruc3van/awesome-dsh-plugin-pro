@@ -1,0 +1,131 @@
+{
+  "full_name": "MorrisonEX/vega-memory-architecture",
+  "originalPosition": 102,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 102,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-21T22:46:07.055Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "a7fbb03ff893bc45dbf83864e91f1ffd3c336ecaf7f3994604470fa1bf1f2f87",
+      "url": "https://github.com/MorrisonEX/vega-memory-architecture/blob/b29122ead07eab800a4c6f53f4e8b44c24a9e6d0/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@local/vega-boot",
+      "version": "0.9.0",
+      "path": "plugins/vega-boot",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/MorrisonEX/vega-memory-architecture",
+        "commit": "b29122ead07eab800a4c6f53f4e8b44c24a9e6d0",
+        "path": "plugins/vega-boot"
+      },
+      "manifestSha256": "b7e94cc1bce5ac9503d99838d36705b667b6b44b5ca722367dc5c8fbd0ae4123",
+      "manifestUrl": "https://github.com/MorrisonEX/vega-memory-architecture/blob/b29122ead07eab800a4c6f53f4e8b44c24a9e6d0/plugins/vega-boot/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "@local/vega-cardwatch",
+      "version": "0.2.0",
+      "path": "plugins/vega-cardwatch",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/MorrisonEX/vega-memory-architecture",
+        "commit": "b29122ead07eab800a4c6f53f4e8b44c24a9e6d0",
+        "path": "plugins/vega-cardwatch"
+      },
+      "manifestSha256": "a46d4fa9b7427b2c3320d287192ba087eee06bdccfcad86fbe830d7a8559ae0f",
+      "manifestUrl": "https://github.com/MorrisonEX/vega-memory-architecture/blob/b29122ead07eab800a4c6f53f4e8b44c24a9e6d0/plugins/vega-cardwatch/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "@local/vega-console",
+      "version": "0.4.0",
+      "path": "plugins/vega-console",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/MorrisonEX/vega-memory-architecture",
+        "commit": "b29122ead07eab800a4c6f53f4e8b44c24a9e6d0",
+        "path": "plugins/vega-console"
+      },
+      "manifestSha256": "da8c1e85b13347d03b46e7e1f7c7656e8d0a408654d7911f4253363063141a5e",
+      "manifestUrl": "https://github.com/MorrisonEX/vega-memory-architecture/blob/b29122ead07eab800a4c6f53f4e8b44c24a9e6d0/plugins/vega-console/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "@local/vega-handover",
+      "version": "0.2.0",
+      "path": "plugins/vega-handover",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/MorrisonEX/vega-memory-architecture",
+        "commit": "b29122ead07eab800a4c6f53f4e8b44c24a9e6d0",
+        "path": "plugins/vega-handover"
+      },
+      "manifestSha256": "ac74c04ac1589b8705599b205bf3b481561f5f149bb3a9fe2e8acf80785b9146",
+      "manifestUrl": "https://github.com/MorrisonEX/vega-memory-architecture/blob/b29122ead07eab800a4c6f53f4e8b44c24a9e6d0/plugins/vega-handover/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "@local/vega-recall",
+      "version": "0.2.0",
+      "path": "plugins/vega-recall",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/MorrisonEX/vega-memory-architecture",
+        "commit": "b29122ead07eab800a4c6f53f4e8b44c24a9e6d0",
+        "path": "plugins/vega-recall"
+      },
+      "manifestSha256": "266a5ec06198591f3c25df4a66693dfbbe44a2582bcc44edc6bf3e39c2360734",
+      "manifestUrl": "https://github.com/MorrisonEX/vega-memory-architecture/blob/b29122ead07eab800a4c6f53f4e8b44c24a9e6d0/plugins/vega-recall/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "@local/vega-session-purge",
+      "version": "0.3.0",
+      "path": "plugins/vega-session-purge",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/MorrisonEX/vega-memory-architecture",
+        "commit": "b29122ead07eab800a4c6f53f4e8b44c24a9e6d0",
+        "path": "plugins/vega-session-purge"
+      },
+      "manifestSha256": "ff06731e7f46d7ff67c764d6847e6328ee446b8339519be3cee3df58a82a0e24",
+      "manifestUrl": "https://github.com/MorrisonEX/vega-memory-architecture/blob/b29122ead07eab800a4c6f53f4e8b44c24a9e6d0/plugins/vega-session-purge/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/MorrisonEX/vega-memory-architecture",
+    "commit": "b29122ead07eab800a4c6f53f4e8b44c24a9e6d0",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-21T22:46:10.276Z"
+}

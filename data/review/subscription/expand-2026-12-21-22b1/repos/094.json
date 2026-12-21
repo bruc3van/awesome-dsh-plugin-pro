@@ -1,0 +1,66 @@
+{
+  "full_name": "Morange1/Glean-",
+  "originalPosition": 94,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 94,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-21T22:46:04.142Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "225d2c56daf836572277775ecfe44e3c5641684ad9dae3153ea87af933dc7e7c",
+      "url": "https://github.com/Morange1/Glean-/blob/cdac1099ea3ca7fe215ce2c7db96eb846bdc549f/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-glean",
+      "version": "0.6.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Morange1/Glean-",
+        "commit": "cdac1099ea3ca7fe215ce2c7db96eb846bdc549f"
+      },
+      "manifestSha256": "ae1ef8cf43127e813424ca350a65892732b4ca33cd4798886125cb48c3b8e2fb",
+      "manifestUrl": "https://github.com/Morange1/Glean-/blob/cdac1099ea3ca7fe215ce2c7db96eb846bdc549f/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-glean",
+        "versions": [
+          {
+            "version": "0.6.0",
+            "publishTimestamp": 1793851040,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Morange1/Glean-",
+              "commit": "cdac1099ea3ca7fe215ce2c7db96eb846bdc549f"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Morange1/Glean-",
+    "commit": "cdac1099ea3ca7fe215ce2c7db96eb846bdc549f",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-21T22:46:05.666Z"
+}

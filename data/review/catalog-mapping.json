@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-21T01:40:49.719Z",
+  "generated_at": "2026-12-21T22:46:36.564Z",
   "min_stars": 0,
   "scanned": 0,
   "scan_review": 0,
-  "carried_forward": 10,
+  "carried_forward": 21,
   "applied": [],
   "review": [
     {
@@ -32,6 +32,20 @@
       "stars": 1,
       "reason": "no install command extracted; package.json declares no dsh bundle",
       "hint": "dsh plugin --profile <profile> add ./We-Plugin3/dsh-session-recycle-bin",
+      "candidates": []
+    },
+    {
+      "slug": "qidiai/dsh-contrib-topology",
+      "stars": 1,
+      "reason": "no install command extracted; package.json declares no dsh bundle",
+      "hint": "",
+      "candidates": []
+    },
+    {
+      "slug": "XueHua-s/dsh-bybit-ai-quant",
+      "stars": 1,
+      "reason": "no install command extracted; package.json declares no dsh bundle",
+      "hint": "",
       "candidates": []
     },
     {
@@ -76,6 +90,67 @@
       "reason": "no install command extracted; no package.json",
       "hint": "",
       "candidates": []
+    },
+    {
+      "slug": "dwinidk/weibai-local",
+      "stars": 0,
+      "reason": "no install command extracted; package.json declares no dsh bundle",
+      "hint": "dsh plugin --profile web add .\\release\\weibai-dsh-plugin-0.7.1.tgz",
+      "candidates": []
+    },
+    {
+      "slug": "fuqiang-lab/dsh-atom-memory",
+      "stars": 0,
+      "reason": "README unreachable on main",
+      "hint": ""
+    },
+    {
+      "slug": "fxxxysh-andy/dsh-office-mode",
+      "stars": 0,
+      "reason": "no install command extracted; no package.json",
+      "hint": "dsh plugin --profile web add ./packages/dsh-office-mode",
+      "candidates": []
+    },
+    {
+      "slug": "gausszhou/dsh-scavenger",
+      "stars": 0,
+      "reason": "no install command extracted; package.json declares no dsh bundle",
+      "hint": "",
+      "candidates": []
+    },
+    {
+      "slug": "genen-s/dsh-plugins",
+      "stars": 0,
+      "reason": "no install command extracted; no package.json",
+      "hint": "",
+      "candidates": []
+    },
+    {
+      "slug": "geyaovip/zhixing-ark-dsh-plugins",
+      "stars": 0,
+      "reason": "no install command extracted; no package.json",
+      "hint": "",
+      "candidates": []
+    },
+    {
+      "slug": "gimartynov/dsh-safety",
+      "stars": 0,
+      "reason": "no install command extracted; no package.json",
+      "hint": "dsh plugin add /path/to/packages/dsh-guard",
+      "candidates": []
+    },
+    {
+      "slug": "GIStudio/ai-companion-reading",
+      "stars": 0,
+      "reason": "no install command extracted; no package.json",
+      "hint": "",
+      "candidates": []
+    },
+    {
+      "slug": "git-hub-cloud/workled",
+      "stars": 0,
+      "reason": "README unreachable on main",
+      "hint": ""
     }
   ]
 }

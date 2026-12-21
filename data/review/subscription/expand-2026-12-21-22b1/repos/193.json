@@ -1,0 +1,162 @@
+{
+  "full_name": "NekogamiJam/dsh-responses-media",
+  "originalPosition": 193,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 193,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-21T22:46:30.055Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "1abe826c5844cec68ae516dbaf2cd2be9aa7fa346cdec69f477ec209afbb0bce",
+      "url": "https://github.com/NekogamiJam/dsh-responses-media/blob/e8d2490ce860478add970b5cb3349340b5e35196/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "dsh-responses-media@0.4.0",
+          "command": "dsh plugin add dsh-responses-media@0.4.0",
+          "profile": "default"
+        }
+      ]
+    },
+    {
+      "path": "README.en-US.md",
+      "sha256": "495dbda27ab2aac3e7379d09efc6b950e22bee44de3b1e06b577e36d52c6c4b5",
+      "url": "https://github.com/NekogamiJam/dsh-responses-media/blob/e8d2490ce860478add970b5cb3349340b5e35196/README.en-US.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "dsh-responses-media@0.4.0",
+          "command": "dsh plugin add dsh-responses-media@0.4.0",
+          "profile": "default"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-responses-media",
+      "version": "0.4.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/NekogamiJam/dsh-responses-media",
+        "commit": "e8d2490ce860478add970b5cb3349340b5e35196"
+      },
+      "manifestSha256": "4c43c2997a7c8802ffd4a697999e605cbe030d2af17c4f41963e2beb882c176f",
+      "manifestUrl": "https://github.com/NekogamiJam/dsh-responses-media/blob/e8d2490ce860478add970b5cb3349340b5e35196/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.2-rc.2 <0.2.3-alpha.1 || >0.2.3-alpha.1 <0.4.0-0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-responses-media",
+        "versions": [
+          {
+            "version": "0.4.0",
+            "publishTimestamp": 1797515818,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/NekogamiJam/dsh-responses-media",
+              "commit": "e8d2490ce860478add970b5cb3349340b5e35196"
+            },
+            "engines": {
+              "dsh": ">=0.2.2-rc.2 <0.2.3-alpha.1 || >0.2.3-alpha.1 <0.4.0-0"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "target": "dsh-responses-media@0.4.0",
+      "origin": "npm",
+      "name": "dsh-responses-media",
+      "status": "eligible_metadata",
+      "plugin": {
+        "name": "dsh-responses-media",
+        "title": {
+          "en": "Responses media input",
+          "zh": "Responses 音视频输入"
+        },
+        "description": {
+          "en": "In Settings → Models, edit a saved OpenAI Responses provider. Expand a model, select Audio and/or Video under Input types and save. Both start off; either switch adds the local read_media tool. Audio sends native audio directly and reads audio files; extracting frames also requires Image, and without it combined requests send audio only. Video is a separate 0.4.0 opt-in, never migrated from the legacy flag: with Video on there is no local decoding or frame extraction, and attached MP4s, @ references, or a whole local MP4 (at most 64 MiB) the model picks itself via read_media({path, upload_video:true}) are uploaded to the /files endpoint sharing the origin and API path prefix of the configured Responses route (any HTTP(S) openai-responses route and model) with purpose=user_data and a requested 1-hour expiry (actual expiry depends on the provider), then read by the server-side video_read tool via input_video_reference. Uploads carry only credential and configured non-framing headers and refuse redirects; Files or Responses errors pass through by stage with no fallback, and the original file or credentials are never forwarded. Routes without Video enabled error on the current video. Up to 16 references per session and one upload in progress globally. For local frame extraction on any route, enable Audio and Image and leave Video off. Windows x64. Disabling the plugin stops media injection and removes the tool.",
+          "zh": "在「设置 → 模型」编辑已保存的 OpenAI Responses 提供商，展开模型，在「输入类型」勾选音频或视频并保存。两项默认关闭，任一开启即提供本地 read_media 工具。音频直传原始音频，可读音频文件；抽帧还需勾选图片，不开图片时只发送音轨。视频为 0.4.0 新增的独立开关，不从旧配置迁移：开启后不再本地解码或抽帧，聊天附件、@ 引用或模型通过 read_media({path, upload_video:true}) 选中的本机 MP4（单个不超过 64 MiB）会上传到当前 Responses 线路同源同路径前缀的 /files 接口（purpose=user_data，请求 1 小时后过期，实际过期取决于提供商），以 input_video_reference 交由服务端 video_read 读取。适用于任意已配置的 HTTP(S) openai-responses 线路与模型；上传仅携带凭据与已配置的非框架请求头并拒绝重定向，Files 或 Responses 错误按阶段透传，不降级，也不转发原始文件或凭据。未开启视频的线路遇到当前视频直接报错。每会话最多 16 个引用，全局同时 1 个上传。想在任意线路上本地抽帧，请开启音频和图片并保持视频关闭。适用于 Windows x64。关闭插件后停止添加媒体和工具。"
+        },
+        "homepage": "https://github.com/NekogamiJam/dsh-responses-media#readme",
+        "repository": {
+          "url": "https://github.com/NekogamiJam/dsh-responses-media"
+        },
+        "metadata": {
+          "keywords": [
+            "dsh-plugin",
+            "deepseek-harness",
+            "openai-responses",
+            "audio",
+            "video",
+            "multimodal"
+          ]
+        },
+        "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzNiIgaGVpZ2h0PSIzNiIgdmlld0JveD0iMCAwIDM2IDM2Ij48cmVjdCB4PSI1LjgiIHk9IjguMyIgd2lkdGg9IjI0LjQiIGhlaWdodD0iMTkuNCIgcng9IjQuMyIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjNTY4NWIxIiBzdHJva2Utd2lkdGg9IjIiLz48cGF0aCBkPSJNMTEgMTYuOHYyLjRtMy4xLTYuMnYxMG0zLjEtOHY2IiBmaWxsPSJub25lIiBzdHJva2U9IiM1NTlkOTEiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PHBhdGggZD0iTTIxIDEzLjlxLS45LS41NS0uOS41NXY3LjFxMCAxLjEuOS41NWw1LjE1LTMuNDZxLjkzLS42NCAwLTEuMjhaIiBmaWxsPSIjNTY4NWIxIi8+PC9zdmc+",
+        "versions": [
+          {
+            "version": "0.4.0",
+            "publishTimestamp": 1797516027,
+            "source": {
+              "type": "npm"
+            },
+            "engines": {
+              "dsh": ">=0.2.2-rc.2 <0.2.3-alpha.1 || >0.2.3-alpha.1 <0.4.0-0"
+            }
+          }
+        ]
+      },
+      "registrySha256": "f4809cb833d4379a09939a04bf19459ae2f97c72ff5ddafe733b884626302ee3",
+      "evidence": [
+        {
+          "name": "dsh-responses-media",
+          "version": "0.4.0",
+          "tarball": "https://registry.npmjs.org/dsh-responses-media/-/dsh-responses-media-0.4.0.tgz",
+          "integrity": "sha512-LkJx9g1NpY6peWK7Mq5MakQovREKhMNzVJE9RxKr8EUSqbLegqhZL8srXnT5f3l7d9zgpU7EQkyKEQGlFyzNxA=="
+        }
+      ],
+      "diagnostics": [
+        {
+          "name": "dsh-responses-media",
+          "code": "icon_optimized",
+          "status": "info",
+          "reason": "内嵌 SVG 图标精简或转为不超过 72px 的 WebP",
+          "inputSha256": "1e0bc8e9f1329b304ab7573fc6320338b966f5942aef8fae1585c831d68d78bd",
+          "outputSha256": "ab07365dc3b40a49df0eea8658af055a27ae5b2600d3d52bd51bcdb92cfabf16",
+          "inputBytes": 407,
+          "outputBytes": 396
+        }
+      ],
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "dsh-responses-media@0.4.0",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/NekogamiJam/dsh-responses-media",
+    "commit": "e8d2490ce860478add970b5cb3349340b5e35196",
+    "releaseTags": 6,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-21T22:46:31.653Z"
+}

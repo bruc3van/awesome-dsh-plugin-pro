@@ -1,0 +1,95 @@
+{
+  "full_name": "MillioApaski/dsh-no-upload",
+  "originalPosition": 44,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 44,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-21T22:45:48.387Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "aad36142275f371177e23428c101a8c8f8ed88c3d4ac7bffffc3868efc8c2d57",
+      "url": "https://github.com/MillioApaski/dsh-no-upload/blob/2f1a1a6c528319e721bfc76709045c046db76615/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "https://github.com/MillioApaski/dsh-no-upload",
+          "command": "dsh plugin --profile web add https://github.com/MillioApaski/dsh-no-upload.git",
+          "profile": "web"
+        }
+      ]
+    },
+    {
+      "path": "README.zh.md",
+      "sha256": "873529c91820f6fc939edd37cd67b367c9768c025f574605174f78447c002b3e",
+      "url": "https://github.com/MillioApaski/dsh-no-upload/blob/2f1a1a6c528319e721bfc76709045c046db76615/README.zh.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "https://github.com/MillioApaski/dsh-no-upload",
+          "command": "dsh plugin --profile web add https://github.com/MillioApaski/dsh-no-upload.git",
+          "profile": "web"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-no-upload",
+      "version": "0.1.1",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/MillioApaski/dsh-no-upload",
+        "commit": "2f1a1a6c528319e721bfc76709045c046db76615"
+      },
+      "manifestSha256": "0041d2b5546899b848bedeb65ba5e6ee6c562c90a52d49f29885a288a273de32",
+      "manifestUrl": "https://github.com/MillioApaski/dsh-no-upload/blob/2f1a1a6c528319e721bfc76709045c046db76615/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.0-alpha.0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-no-upload",
+        "versions": [
+          {
+            "version": "0.1.1",
+            "publishTimestamp": 1796028021,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/MillioApaski/dsh-no-upload",
+              "commit": "2f1a1a6c528319e721bfc76709045c046db76615"
+            },
+            "engines": {
+              "dsh": ">=0.2.0-alpha.0"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "https://github.com/MillioApaski/dsh-no-upload",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/MillioApaski/dsh-no-upload",
+    "commit": "2f1a1a6c528319e721bfc76709045c046db76615",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-21T22:45:50.219Z"
+}

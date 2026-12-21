@@ -1,0 +1,66 @@
+{
+  "full_name": "Misakiy1333/dsh-prompt-optimizer",
+  "originalPosition": 62,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 62,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-21T22:45:54.238Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "484b68bdd540b6c819411d8ce86e25ba3625443e459c270a82ea6bcd87851839",
+      "url": "https://github.com/Misakiy1333/dsh-prompt-optimizer/blob/4eb944267e2ea54b02bdcdc444ae39634aa6579f/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-prompt-optimizer",
+      "version": "1.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Misakiy1333/dsh-prompt-optimizer",
+        "commit": "4eb944267e2ea54b02bdcdc444ae39634aa6579f"
+      },
+      "manifestSha256": "5758fd2e46a7e1590bbf5367fca6a969555a3104d44a1fd4133f2a37d27d5ed6",
+      "manifestUrl": "https://github.com/Misakiy1333/dsh-prompt-optimizer/blob/4eb944267e2ea54b02bdcdc444ae39634aa6579f/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-prompt-optimizer",
+        "versions": [
+          {
+            "version": "1.1.0",
+            "publishTimestamp": 1793028350,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Misakiy1333/dsh-prompt-optimizer",
+              "commit": "4eb944267e2ea54b02bdcdc444ae39634aa6579f"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Misakiy1333/dsh-prompt-optimizer",
+    "commit": "4eb944267e2ea54b02bdcdc444ae39634aa6579f",
+    "releaseTags": 2,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-21T22:45:55.761Z"
+}

@@ -1,0 +1,83 @@
+{
+  "full_name": "XueHua-s/dsh-bybit-ai-quant",
+  "originalPosition": 1,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 1,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-21T22:45:34.856Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "1df659b5a6cf5714e5ac8fb07fffe2c3f2807ef9e60fc7d4845154992ab48b68",
+      "url": "https://github.com/XueHua-s/dsh-bybit-ai-quant/blob/b1763787db947c2205ba37c08f770a019ba4e141/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.zh-CN.md",
+      "sha256": "b6246f03a4ed277cbbdc61d7959d9b58c385e7a395b8a83a85da045d0f9b76c5",
+      "url": "https://github.com/XueHua-s/dsh-bybit-ai-quant/blob/b1763787db947c2205ba37c08f770a019ba4e141/README.zh-CN.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "apps/dsh-plugin/README.md",
+      "sha256": "85e9a81a113ebc864ca1a3de55b4ee08cb24bfceaf6c3aad414b6260e2dfd4d8",
+      "url": "https://github.com/XueHua-s/dsh-bybit-ai-quant/blob/b1763787db947c2205ba37c08f770a019ba4e141/apps/dsh-plugin/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "docs/panel/README.md",
+      "sha256": "4ae54a02b49fc0a6d4696caabde5b94f8955e728a931509a655a6cdc987df0c6",
+      "url": "https://github.com/XueHua-s/dsh-bybit-ai-quant/blob/b1763787db947c2205ba37c08f770a019ba4e141/docs/panel/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "apps/dsh-plugin/README.zh-CN.md",
+      "sha256": "3e363d6d143515a113ee78b948262d0bfa7cf07de53bdbbf0add02633b2d0170",
+      "url": "https://github.com/XueHua-s/dsh-bybit-ai-quant/blob/b1763787db947c2205ba37c08f770a019ba4e141/apps/dsh-plugin/README.zh-CN.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@bybit-quant/dsh-plugin",
+      "version": "1.8.6",
+      "path": "apps/dsh-plugin",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/XueHua-s/dsh-bybit-ai-quant",
+        "commit": "b1763787db947c2205ba37c08f770a019ba4e141",
+        "path": "apps/dsh-plugin"
+      },
+      "manifestSha256": "7d9350c3fe442878e48ada1441a8dfeca8386ea3c2b9057314bd3005b1283037",
+      "manifestUrl": "https://github.com/XueHua-s/dsh-bybit-ai-quant/blob/b1763787db947c2205ba37c08f770a019ba4e141/apps/dsh-plugin/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/XueHua-s/dsh-bybit-ai-quant",
+    "commit": "b1763787db947c2205ba37c08f770a019ba4e141",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-21T22:45:39.544Z"
+}

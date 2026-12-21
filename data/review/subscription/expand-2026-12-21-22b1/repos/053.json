@@ -1,0 +1,69 @@
+{
+  "full_name": "Minggnim-jpg/dsh-autoloop",
+  "originalPosition": 53,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 53,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-21T22:45:50.643Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "256f9eb6bf70d20cadff19f6b4274d1462703e53e272c3075f1fa631abcd41f9",
+      "url": "https://github.com/Minggnim-jpg/dsh-autoloop/blob/7d464b2038939c1d46d5aeef93140558e31c182e/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-autoloop",
+      "version": "0.2.1",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Minggnim-jpg/dsh-autoloop",
+        "commit": "7d464b2038939c1d46d5aeef93140558e31c182e"
+      },
+      "manifestSha256": "141d8a982ec3c7b6c6e9568a4d5e9cf0e5bf1c1dbbbc23c018b8afab0364b6fe",
+      "manifestUrl": "https://github.com/Minggnim-jpg/dsh-autoloop/blob/7d464b2038939c1d46d5aeef93140558e31c182e/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.0-rc.2 || 0.2.2-rc.1",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-autoloop",
+        "versions": [
+          {
+            "version": "0.2.1",
+            "publishTimestamp": 1794387781,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Minggnim-jpg/dsh-autoloop",
+              "commit": "7d464b2038939c1d46d5aeef93140558e31c182e"
+            },
+            "engines": {
+              "dsh": ">=0.2.0-rc.2 || 0.2.2-rc.1"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Minggnim-jpg/dsh-autoloop",
+    "commit": "7d464b2038939c1d46d5aeef93140558e31c182e",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-21T22:45:52.194Z"
+}

@@ -1,0 +1,90 @@
+{
+  "full_name": "MuQY1818/ds-bot-mobile-bridge",
+  "originalPosition": 139,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 139,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-21T22:46:18.165Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "ea14c751585dc60ed6ae0d364f6ce2c1d2554ee273c61288c42e454a15b1a704",
+      "url": "https://github.com/MuQY1818/ds-bot-mobile-bridge/blob/7b06b1ed4a0014f28f2d1f40114165962bf2dd0b/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.zh.md",
+      "sha256": "0c8dec7d0cc40c6fc50227f111a6f44190f50a5edce341284e59205d4051a5e4",
+      "url": "https://github.com/MuQY1818/ds-bot-mobile-bridge/blob/7b06b1ed4a0014f28f2d1f40114165962bf2dd0b/README.zh.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.en.md",
+      "sha256": "b385c07436eb9290558ddaf207983943b6a7989447233f0a978ee80a257ffcd9",
+      "url": "https://github.com/MuQY1818/ds-bot-mobile-bridge/blob/7b06b1ed4a0014f28f2d1f40114165962bf2dd0b/README.en.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "docs/README.md",
+      "sha256": "9a167dcd38aaf79fdc1094898f31135d05f216af360d0a049c6a9bfd1bd043b1",
+      "url": "https://github.com/MuQY1818/ds-bot-mobile-bridge/blob/7b06b1ed4a0014f28f2d1f40114165962bf2dd0b/docs/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "ds-bot-mobile-bridge",
+      "version": "0.0.6",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/MuQY1818/ds-bot-mobile-bridge",
+        "commit": "7b06b1ed4a0014f28f2d1f40114165962bf2dd0b"
+      },
+      "manifestSha256": "8b98aefe8cd27530ea5c4a34bc457b86052b2c48fe53fde057982646e13f801b",
+      "manifestUrl": "https://github.com/MuQY1818/ds-bot-mobile-bridge/blob/7b06b1ed4a0014f28f2d1f40114165962bf2dd0b/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "ds-bot-mobile-bridge",
+        "versions": [
+          {
+            "version": "0.0.6",
+            "publishTimestamp": 1792405071,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/MuQY1818/ds-bot-mobile-bridge",
+              "commit": "7b06b1ed4a0014f28f2d1f40114165962bf2dd0b"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/MuQY1818/ds-bot-mobile-bridge",
+    "commit": "7b06b1ed4a0014f28f2d1f40114165962bf2dd0b",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-21T22:46:20.085Z"
+}

@@ -1,0 +1,69 @@
+{
+  "full_name": "Myer921/antigravity-dsh-bridge",
+  "originalPosition": 154,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 154,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-21T22:46:21.342Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "2ec76a84ca03513154c2e2eebe0d495f6cebc68ebf9fed1a6dd0c016d2ef18e4",
+      "url": "https://github.com/Myer921/antigravity-dsh-bridge/blob/ec6ebbf8bbd970c0d0c00bd5d35034dddf7a74ee/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "antigravity-dsh-bridge",
+      "version": "0.3.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Myer921/antigravity-dsh-bridge",
+        "commit": "ec6ebbf8bbd970c0d0c00bd5d35034dddf7a74ee"
+      },
+      "manifestSha256": "0d2fdcb95727f4a24fd9402fc11ef66d83c950a32d3d93d7d6d3de81128c8791",
+      "manifestUrl": "https://github.com/Myer921/antigravity-dsh-bridge/blob/ec6ebbf8bbd970c0d0c00bd5d35034dddf7a74ee/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": "^0.2.2-rc.5",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "antigravity-dsh-bridge",
+        "versions": [
+          {
+            "version": "0.3.0",
+            "publishTimestamp": 1796930921,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Myer921/antigravity-dsh-bridge",
+              "commit": "ec6ebbf8bbd970c0d0c00bd5d35034dddf7a74ee"
+            },
+            "engines": {
+              "dsh": "^0.2.2-rc.5"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Myer921/antigravity-dsh-bridge",
+    "commit": "ec6ebbf8bbd970c0d0c00bd5d35034dddf7a74ee",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-21T22:46:22.590Z"
+}

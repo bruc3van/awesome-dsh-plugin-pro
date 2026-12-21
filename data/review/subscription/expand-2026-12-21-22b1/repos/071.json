@@ -1,0 +1,103 @@
+{
+  "full_name": "Mng12345/dsh-desktop-pet-codex",
+  "originalPosition": 71,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 71,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-21T22:45:56.761Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "b653a75fd89e7b47631660ee1146b9890769f0205401e141504a29db4a45e378",
+      "url": "https://github.com/Mng12345/dsh-desktop-pet-codex/blob/35ddd3808d2e614bed2a56821232b9f144cc0cc1/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.zh.md",
+      "sha256": "99e0545986066c8879a67119bb6b82bd7b640658853a9b976edc4a50554f32f1",
+      "url": "https://github.com/Mng12345/dsh-desktop-pet-codex/blob/35ddd3808d2e614bed2a56821232b9f144cc0cc1/README.zh.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.ja.md",
+      "sha256": "0e55073e071aa98c6cd837f12d66bc34d7d13c45551da076b21b633d8a09bf62",
+      "url": "https://github.com/Mng12345/dsh-desktop-pet-codex/blob/35ddd3808d2e614bed2a56821232b9f144cc0cc1/README.ja.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.zh-tw.md",
+      "sha256": "7acd1fec810bf49a9cf913b476cfb1bd980de32186ab7744e036d0825f8ef3f2",
+      "url": "https://github.com/Mng12345/dsh-desktop-pet-codex/blob/35ddd3808d2e614bed2a56821232b9f144cc0cc1/README.zh-tw.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.de.md",
+      "sha256": "930f8a944260cbddf55e5cac9f949821595766898d010e8504f40fc6a0926a4a",
+      "url": "https://github.com/Mng12345/dsh-desktop-pet-codex/blob/35ddd3808d2e614bed2a56821232b9f144cc0cc1/README.de.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-desktop-pet-codex",
+      "version": "0.2.0",
+      "path": "plugin",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Mng12345/dsh-desktop-pet-codex",
+        "commit": "35ddd3808d2e614bed2a56821232b9f144cc0cc1",
+        "path": "plugin"
+      },
+      "manifestSha256": "967e79178a4b1a6fdd9dff7e7d0436effd6aca60b10e08d7a03c9ea288b11d1e",
+      "manifestUrl": "https://github.com/Mng12345/dsh-desktop-pet-codex/blob/35ddd3808d2e614bed2a56821232b9f144cc0cc1/plugin/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.0-rc.2",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-desktop-pet-codex",
+        "versions": [
+          {
+            "version": "0.2.0",
+            "publishTimestamp": 1797148230,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Mng12345/dsh-desktop-pet-codex",
+              "commit": "35ddd3808d2e614bed2a56821232b9f144cc0cc1",
+              "path": "plugin"
+            },
+            "engines": {
+              "dsh": ">=0.2.0-rc.2"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Mng12345/dsh-desktop-pet-codex",
+    "commit": "35ddd3808d2e614bed2a56821232b9f144cc0cc1",
+    "releaseTags": 4,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-21T22:46:00.597Z"
+}
