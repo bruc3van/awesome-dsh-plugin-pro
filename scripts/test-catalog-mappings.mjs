@@ -102,3 +102,26 @@ test('npmRepositorySlug normalizes the registry repository field', () => {
   assert.equal(npmRepositorySlug({ repository: { url: 'git+https://gitlab.com/acme/widget.git' } }), '')
   assert.equal(npmRepositorySlug({}), '')
 })
+
+test('wire projection accepts a verbatim .git GitHub URL command for a github source', async () => {
+  const { packagesBlockFor } = await import('./market-wire.mjs')
+  const block = packagesBlockFor({
+    status: 'readme-verified', verified_date: '2026-12-21', verified_via: 'README install section',
+    packages: [{
+      profile: 'web',
+      source: 'github:g-wellsa/dsh-plugin-decision-architect',
+      install: 'https://github.com/g-wellsa/dsh-plugin-decision-architect',
+      command: 'dsh plugin --profile web add https://github.com/g-wellsa/dsh-plugin-decision-architect.git',
+    }],
+  })
+  assert.deepEqual(block, { mode: 'command', targets: [{ profile: 'web', install: 'https://github.com/g-wellsa/dsh-plugin-decision-architect' }] })
+  assert.throws(() => packagesBlockFor({
+    status: 'readme-verified', verified_date: '2026-12-21', verified_via: 'README install section',
+    packages: [{
+      profile: 'web',
+      source: 'github:g-wellsa/dsh-plugin-decision-architect',
+      install: 'https://github.com/g-wellsa/dsh-plugin-decision-architect',
+      command: 'dsh plugin --profile web add github:someone-else/other-repo',
+    }],
+  }), /must reference install/)
+})

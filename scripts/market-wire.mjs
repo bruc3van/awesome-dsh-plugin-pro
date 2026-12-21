@@ -123,6 +123,10 @@ export function packagesBlockFor(record) {
       const candidates = (addAt === -1 ? tokens : tokens.slice(addAt + 1)).filter((token) => !token.startsWith('-'));
       const agrees =
         candidates.some((token) => token === checked.install) ||
+        // A README may spell the same GitHub repo URL with a trailing `.git`;
+        // classify() strips it when deriving the github: source, so the
+        // verbatim README command still names the same repository.
+        candidates.some((token) => token.replace(/.git(?=#|$)/i, '') === checked.install) ||
         (checked.source.startsWith('npm:') && candidates.some((token) => token.startsWith(`${checked.install}@`))) ||
         (() => {
           if (!checked.source.startsWith('github:')) return false;
