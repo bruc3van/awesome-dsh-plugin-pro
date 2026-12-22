@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-20",
+  "updated_at": "2026-12-22",
   "entries": {
     "daha1216/dsh-adult-tension": {
       "reason": "Agent Skill（原生 SKILL）：`skill/adult-tension/` 含 SKILL.md + references + 运行时，安装方式是把该目录复制进 ~/.dsh/skills/，没有 cordis 插件或 dsh bundle 清单",
@@ -885,6 +885,10 @@
     "frederico-kluser/dsh-plugin-dev-agent-skill": {
       "reason": "仅是一份 agent skill（SKILL.md + docs/examples），README 只说明 symlink 进 agent skills 目录；无 DSH 插件清单与 dsh plugin 安装路径。",
       "date": "2026-12-20"
+    },
+    "gistudio/ai-companion-reading": {
+      "reason": "Agent Skill 包（AI 伴学 skill）：README 安装节是把 skills/ai-companion-reading 复制到 ~/.agents/skills/，没有 dsh plugin 安装目标；建议从目录整体剔除（skill 包而非可安装 DSH 插件）",
+      "date": "2026-12-22"
     }
   }
 }

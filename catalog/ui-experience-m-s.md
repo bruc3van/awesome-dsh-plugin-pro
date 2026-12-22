@@ -4,9 +4,9 @@ DSH 插件全量目录的「界面与体验（M–S）」分册 / The "UI & Expe
 
 [← 目录总览 / Catalog index](../CATALOG.md) · [中文首页](../README.md) · [English home](../README_EN.md) · [Star Top 200](../TOP200.md) · [JSON data](../data/repositories.json)
 
-- 本册收录 / Entries in this volume: **2298**
+- 本册收录 / Entries in this volume: **2316**
 - 快照日期 / Snapshot date: **2026-12-21 UTC**
-- 最近人工复核 / Last review merge: **2026-12-21**
+- 最近人工复核 / Last review merge: **2026-12-22**
 
 | Project | Description | Language | Stars | License | Updated |
 | --- | --- | --- | ---: | --- | --- |
@@ -522,6 +522,7 @@ DSH 插件全量目录的「界面与体验（M–S）」分册 / The "UI & Expe
 | [sysrogue/dsh-plugin-locale-tr](https://github.com/sysrogue/dsh-plugin-locale-tr) | Turkish (tr) language pack for the DeepSeek Harness web GUI - 45 namespaces, 1,870 UI strings, no core changes | JavaScript | 2 | MIT | 2026-11-28 |
 | [M2-Z/dsh-question-locator](https://github.com/M2-Z/dsh-question-locator) | DSH Web 插件：和deepseek网页端一样，可以定位会话中的任何一个会话，不用一个一个翻找 | TypeScript | 1 | BSD-3-Clause | 2026-08-16 |
 | [M4sh1r0-444/dsh-opg-usage](https://github.com/M4sh1r0-444/dsh-opg-usage) | DSH插件：实时查看 OpenCode Go 套餐额度。可拖拽、可收缩的浮动胶囊，展示滚动/本周/本月窗口的已用与剩余额度。 | JavaScript | 1 | MIT | 2026-10-20 |
+| [macniu/DSH-ai-studio-lake-decoration](https://github.com/macniu/DSH-ai-studio-lake-decoration) | DSH plugin: a frozen-lake composer animation with frosted-glass refraction for the DeepSeek Harness input box | JavaScript | 1 | NOASSERTION | 2026-12-21 |
 | [magicOF2/dsh-turn-marks](https://github.com/magicOF2/dsh-turn-marks) | DSH web UI plugin: Claude Code / Codex style turn-marks strip on the left edge of the conversation - one bar per user message, click to jump, hover for preview, active bar turns white. | JavaScript | 1 | MIT | 2026-09-18 |
 | [MagicSweepy/blue-archive-theme](https://github.com/MagicSweepy/blue-archive-theme) | Just a Blue Archive style UI Theme for DeepSeek Harness. | JavaScript | 1 | MIT | 2026-11-29 |
 | [mahiro6/dsh-billing](https://github.com/mahiro6/dsh-billing) | 简陋deepseekharness计费插件,可查询显示余额.设置预算,累计汇总。 | JavaScript | 1 | MIT | 2026-09-18 |
@@ -1162,6 +1163,7 @@ DSH 插件全量目录的「界面与体验（M–S）」分册 / The "UI & Expe
 | [MeirinRuan/dsh-two-row-header](https://github.com/MeirinRuan/dsh-two-row-header) | 将 DSH 会话顶栏操作与工具分行排列，窄宽度继续换行。 | JavaScript | 0 | MIT | 2026-11-06 |
 | [MeirinRuan/dsh-workspace-drop](https://github.com/MeirinRuan/dsh-workspace-drop) | 将本地文件夹拖入 DSH 桌面工作区列表或选择器，注册为工作区。 | JavaScript | 0 | MIT | 2026-11-06 |
 | [MeirinRuan/dsh-workspace-name-wrap](https://github.com/MeirinRuan/dsh-workspace-name-wrap) | 让 DSH 侧栏中的长工作区名称按可用宽度换行。 | JavaScript | 0 | MIT | 2026-11-06 |
+| [meishijianong-oss/dsh-jiangnan-garden-theme](https://github.com/meishijianong-oss/dsh-jiangnan-garden-theme) | 翠微游园 · Jade Courtyard v2.0.0 — dual-mode animated Jiangnan garden theme for DeepSeek Harness. 双模式动态江南园林主题。 | JavaScript | 0 | MIT | 2026-12-21 |
 | [meiyuxuan2007/dsh-ask-selection](https://github.com/meiyuxuan2007/dsh-ask-selection) | Right-click any selected text in dsh Web (chat answers or sidebar document previews) to ask the model or request an edit. | JavaScript | 0 | MIT | 2026-11-08 |
 | [MeliodasYa/dsh-token-lens](https://github.com/MeliodasYa/dsh-token-lens) | Live Token Microscope &amp; Prefix Cache Dashboard for DeepSeek Harness: tracks cache hit rate, context fill %, tool-call bloat attribution, and estimated savings. | JavaScript | 0 | MIT | 2026-12-07 |
 | [Melodyxu90/dsh-composer-auto-send](https://github.com/Melodyxu90/dsh-composer-auto-send) | Auto-send the DSH composer after voice input finishes writing the draft. Currently tested with Doubao Input Method; not tied to a specific shortcut. | JavaScript | 0 | MIT | 2026-12-18 |
@@ -1173,7 +1175,9 @@ DSH 插件全量目录的「界面与体验（M–S）」分册 / The "UI & Expe
 | [mengxiaoxian/lookover](https://github.com/mengxiaoxian/lookover) | 在当前页面提问，把解决经验留给下次：DSH 悬浮气泡、按需页面上下文与个人解决经验插件（dsh-bubble / dsh-look / dsh-expmem） | Swift | 0 | MIT | 2026-10-12 |
 | [mengyundawang123/dsh-quoted](https://github.com/mengyundawang123/dsh-quoted) | 在 DSH 对话里选中一段文字，落成工作区的临时注释文件，并以引用块附到输入框；模型读完本轮后自动回收。零依赖、无需构建。 | JavaScript | 0 | MIT | 2026-10-18 |
 | [mengzhongjie/dsh-codex-sidebar](https://github.com/mengzhongjie/dsh-codex-sidebar) | Message view for the DSH sidebar: sessions grouped by priority and date, switched from a bell button. | JavaScript | 0 | MIT | 2026-11-09 |
+| [menhaiez/dsh-homyak](https://github.com/menhaiez/dsh-homyak) | Homyak (Хомяк) — компактная плашка баланса DeepSeek в боковой панели DeepSeek Harness: доллары и юани, без анализа чата и без передачи баланса. | JavaScript | 0 | MIT | 2026-12-21 |
 | [Menpengpeng/dsh-plugin-model-provider](https://github.com/Menpengpeng/dsh-plugin-model-provider) | DeepSeek Harness plugin: append the provider/platform name after the model name (模型名后追加平台名) | JavaScript | 0 | MIT | 2026-11-06 |
+| [menyouneko/dsh-workspace-palette](https://github.com/menyouneko/dsh-workspace-palette) | 一个极简的 DeepSeek Harness 的工作区快捷切换插件 | JavaScript | 0 | MIT | 2026-12-21 |
 | [menzi11/dsh-session-cost](https://github.com/menzi11/dsh-session-cost) | A flat session-cost card for DeepSeek Harness: spend so far, peak/off-peak split, and the unit prices in force. | HTML | 0 | MIT | 2026-11-15 |
 | [Meowfish233/champion-shimmer-ui](https://github.com/Meowfish233/champion-shimmer-ui) | Gold-and-whale-blue WebGL2 dot-matrix shimmer theme for DeepSeek Harness. | JavaScript | 0 | MIT | 2026-12-19 |
 | [Meowrium/dsh-copy-file-path](https://github.com/Meowrium/dsh-copy-file-path) | dsh plugin: adds 复制相对路径 / 复制绝对路径 (copy relative / absolute path) to the delivered-file card menu of the DeepSeek Harness web UI. / dsh Web 交付文件卡片菜单增加复制相对路径与复制绝对路径。 | JavaScript | 0 | MIT | 2026-09-19 |
@@ -1232,6 +1236,7 @@ DSH 插件全量目录的「界面与体验（M–S）」分册 / The "UI & Expe
 | [minhaoli/dsh-ui-reload](https://github.com/minhaoli/dsh-ui-reload) | One-click full frontend reload button in the DSH conversation session header. | JavaScript | 0 | MIT | 2026-11-12 |
 | [Minksgo/dsh-for-agi-splash](https://github.com/Minksgo/dsh-for-agi-splash) | DSH-for-AGI 开屏动画：9.9 秒五幕启动链 + 中文旁白，可跳过、可配置 | HTML | 0 | MIT | 2026-10-18 |
 | [Minus77/dsh-prompt-optimize](https://github.com/Minus77/dsh-prompt-optimize) | 在 DeepSeek Harness 输入框里就地改写提示词：流式生成、逐行 diff 确认、9 秒撤销，附带本地历史、版本对比、模板库与中英双语界面。 | JavaScript | 0 | MIT | 2026-11-14 |
+| [miorin-chan/dsh-activity-hub](https://github.com/miorin-chan/dsh-activity-hub) | Unifies cross-session approvals, background jobs, and registered activity sources into one flat sidebar hub with auto-hide and adaptive height. | TypeScript | 0 | MIT | 2026-12-21 |
 | [miorin-chan/dsh-aggressive-sidebar](https://github.com/miorin-chan/dsh-aggressive-sidebar) | Choose how far the DeepSeek Harness right sidebar expands and move keyboard focus to the active page. | TypeScript | 0 | — | 2026-11-25 |
 | [miorin-chan/dsh-approval-inbox](https://github.com/miorin-chan/dsh-approval-inbox) | Review and answer pending tool approvals across sessions from the sidebar. | TypeScript | 0 | — | 2026-12-19 |
 | [miorin-chan/dsh-atlas-profile](https://github.com/miorin-chan/dsh-atlas-profile) | Manage Modular Improvement Plan experience profiles and high-level preferences from native Settings. | TypeScript | 0 | — | 2026-12-08 |
@@ -1239,6 +1244,7 @@ DSH 插件全量目录的「界面与体验（M–S）」分册 / The "UI & Expe
 | [miorin-chan/dsh-background-jobs-sidebar](https://github.com/miorin-chan/dsh-background-jobs-sidebar) | Show active jobs across sessions in the DeepSeek Harness sidebar and jump to their conversations. | TypeScript | 0 | MIT | 2026-11-25 |
 | [miorin-chan/dsh-collapsed-sidebar-status](https://github.com/miorin-chan/dsh-collapsed-sidebar-status) | Show running, waiting, and completed session counts beside the collapsed sidebar controls, with a quick-jump popover. | TypeScript | 0 | MIT | 2026-11-26 |
 | [miorin-chan/dsh-composer-queue-indicator](https://github.com/miorin-chan/dsh-composer-queue-indicator) | Shows a queue icon when Enter or Mod+Enter would queue the message. | TypeScript | 0 | — | 2026-11-25 |
+| [miorin-chan/dsh-draft-glossary](https://github.com/miorin-chan/dsh-draft-glossary) | Check terminology locally as you type, paste or dictate. | TypeScript | 0 | MIT | 2026-12-21 |
 | [miorin-chan/dsh-hide-signed-in-card](https://github.com/miorin-chan/dsh-hide-signed-in-card) | Hides the sidebar account card after sign-in and restores it when signed out. | TypeScript | 0 | MIT | 2026-11-25 |
 | [miorin-chan/dsh-ios-top-clearance](https://github.com/miorin-chan/dsh-ios-top-clearance) | Keep the DeepSeek Harness mobile web header clear of the iOS Home Screen app’s top blur. | TypeScript | 0 | — | 2026-11-25 |
 | [miorin-chan/dsh-mobile-composer-focus](https://github.com/miorin-chan/dsh-mobile-composer-focus) | Keep the message field unfocused when opening or switching sessions. | TypeScript | 0 | — | 2026-12-19 |
@@ -1453,6 +1459,7 @@ DSH 插件全量目录的「界面与体验（M–S）」分册 / The "UI & Expe
 | [newz-max/dsh-global-composer-history](https://github.com/newz-max/dsh-global-composer-history) | DSH 输入框全局历史：用上下方向键召回自己发过的消息，并合并最近其他会话的历史 | JavaScript | 0 | MIT | 2026-12-12 |
 | [newz-max/dsh-prompt-polish-newz-max](https://github.com/newz-max/dsh-prompt-polish-newz-max) | DSH 输入框提示词优化插件：一键用默认模型改写草稿，模板可编辑。 | JavaScript | 0 | MIT | 2026-12-17 |
 | [nexxxl/windos2026](https://github.com/nexxxl/windos2026) | Everyone remembers their first desktop. This is the one you get to own: an AI-native operating system you assemble yourself — say a sentence, get an app, and every app leaves with you as a file. | JavaScript | 0 | Apache-2.0 | 2026-11-17 |
+| [neytsomh/dsh-deepseek-usage-hud](https://github.com/neytsomh/dsh-deepseek-usage-hud) | 在 DSH 顶部标题栏靠右（Windows 桌面端与「应用」「编辑」菜单同一行）显示 DeepSeek 余额、今日与本月消费及 Token 用量。点击仪表可打开明细，切换仪表显示金额或 Token、隐藏全部数值；每 60 秒自动刷新。数据来自当前登录的 DSH DeepSeek 账号，账号令牌只保留在 Host 进程；仅配置 API Key 时回退显示余额。 | JavaScript | 0 | MIT | 2026-12-21 |
 | [nf102/dsh-model-menu-collapse](https://github.com/nf102/dsh-model-menu-collapse) | Per-provider collapse toggles for the dsh composer model menu: fold a vendor's model list down to its heading line | JavaScript | 0 | MIT | 2026-12-12 |
 | [nguyenduclong-ict/dsh-better-uiux](https://github.com/nguyenduclong-ict/dsh-better-uiux) | Better UIUX for DeepSeek Harness: one Settings section with switches for live terminal output streaming and custom CSS injection | JavaScript | 0 | MIT | 2026-09-29 |
 | [nguyenduclong-ict/dsh-plugin-custom-css](https://github.com/nguyenduclong-ict/dsh-plugin-custom-css) | Custom CSS injection for DeepSeek Harness: a Settings section with an on/off toggle and a live CSS textarea | JavaScript | 0 | MIT | 2026-09-11 |
@@ -1508,6 +1515,7 @@ DSH 插件全量目录的「界面与体验（M–S）」分册 / The "UI & Expe
 | [nonmean/dsh-meow](https://github.com/nonmean/dsh-meow) | DSH web plugin: a synthesized meow sound when the harness needs confirmation, needs input, hits an error, or finishes a turn, with a Settings enable/disable toggle. | TypeScript | 0 | MIT | 2026-10-04 |
 | [NOOBCG/DSH-Prompt-Optimizer](https://github.com/NOOBCG/DSH-Prompt-Optimizer) | DSH 插件 / DSH bundle：把输入框草稿改写成结构化提示词（角色/任务/输入/输出/示例/步骤）并原地回填、不发送。Rewrites the composer draft into a structured prompt and writes it back without sending. 呼吸光带、按钮图标、快捷键可配。 | JavaScript | 0 | — | 2026-11-15 |
 | [nopanicer/dsh-workspace-focus](https://github.com/nopanicer/dsh-workspace-focus) | Manual workspace focus for the DeepSeek Harness sidebar: one icon button shows only the current workspace's conversations, and every workspace again. | JavaScript | 0 | MIT | 2026-11-14 |
+| [norfish/ink-dsh-plugins](https://github.com/norfish/ink-dsh-plugins) | deepseek harness enforce plugins | JavaScript | 0 | MIT | 2026-12-21 |
 | [NormanFxxkingRockwell/dsh-tool-graphic-chain](https://github.com/NormanFxxkingRockwell/dsh-tool-graphic-chain) | DSH Web GUI 插件：把 Think 与连续工具调用压成一条可折叠的横向胶囊工具链，模型说话才截断。 | JavaScript | 0 | MIT | 2026-10-20 |
 | [northernmountai8n/dsh-live-voice-input](https://github.com/northernmountai8n/dsh-live-voice-input) | Live voice dictation for DeepSeek Harness: local SenseVoice updates while you speak, with cost-aware chunked DeepSeek API transcription. Inspired by xQc's livestream workflow. | JavaScript | 0 | MIT | 2026-12-17 |
 | [northsoulxiao/dsh-task-complete-notice](https://github.com/northsoulxiao/dsh-task-complete-notice) | DeepSeek Harness plugin: plays a sound and shows a Windows desktop notification when a turn finishes. | JavaScript | 0 | MIT | 2026-11-20 |
@@ -1777,6 +1785,7 @@ DSH 插件全量目录的「界面与体验（M–S）」分册 / The "UI & Expe
 | [qingweimahuadong/dsh-refresh-restart](https://github.com/qingweimahuadong/dsh-refresh-restart) | 已更名为 dsh-session-better-toolbar（会话工具栏：刷新 / 重启 / 对话内查找）。Renamed to dsh-session-better-toolbar; this repository is frozen. | JavaScript | 0 | MIT | 2026-12-09 |
 | [qingweimahuadong/dsh-session-bettertoolbar](https://github.com/qingweimahuadong/dsh-session-bettertoolbar) | Adds a session toolbar to the DSH Desktop Windows titlebar with refresh, restart, and an in-conversation find bar that highlights every match, jumps between them, and shows the match count. | JavaScript | 0 | MIT | 2026-12-18 |
 | [qingweimahuadong/dsh-shot-attach](https://github.com/qingweimahuadong/dsh-shot-attach) | Screenshot a region with a customizable hotkey and attach it to the DeepSeek Harness composer. 按可自定义热键截图，作为附件插入 DSH 对话。 | JavaScript | 0 | MIT | 2026-12-18 |
+| [Qingyu666888/dsh-skin-nightwire](https://github.com/Qingyu666888/dsh-skin-nightwire) | NIGHTWIRE · 夜线 — low-noise futuristic digital-rain skin for DeepSeek Harness | JavaScript | 0 | MIT | 2026-12-21 |
 | [qipenglin/dsh-theme-spectrum](https://github.com/qipenglin/dsh-theme-spectrum) | Light and dark theme presets for DeepSeek Harness Web | TypeScript | 0 | MIT | 2026-08-29 |
 | [qipengxiang/dsh-chat-actions](https://github.com/qipengxiang/dsh-chat-actions) | Hide, reorder or show each button under an assistant reply in DeepSeek Harness | JavaScript | 0 | — | 2026-10-27 |
 | [qipengxiang/dsh-enter-combination](https://github.com/qipengxiang/dsh-enter-combination) | Rebind the composer's send and newline keys in DeepSeek Harness — Enter sends, Cmd/Ctrl+Enter breaks the line by default. | JavaScript | 0 | — | 2026-10-27 |
@@ -1841,6 +1850,8 @@ DSH 插件全量目录的「界面与体验（M–S）」分册 / The "UI & Expe
 | [railgun20001/dsh-session-status-hub](https://github.com/railgun20001/dsh-session-status-hub) | Session status hub for DeepSeek Harness: a top-titlebar rail of running / waiting / unread / failed Sessions, Windows toast notifications, and a red-yellow-green taskbar status dot. | JavaScript | 0 | MIT | 2026-11-10 |
 | [rainysummer-cn/dsh-explain-selection](https://github.com/rainysummer-cn/dsh-explain-selection) | Explain a selected passage in a floating side note - a DeepSeek Harness plugin. | JavaScript | 0 | MIT | 2026-12-04 |
 | [Rakanrkk/dsh-sidebar-scroll](https://github.com/Rakanrkk/dsh-sidebar-scroll) | Shared scrolling for DeepSeek Harness sidebar navigation, projects, and conversations. | JavaScript | 0 | MIT | 2026-11-04 |
+| [ramwin/dsh-mine-tab](https://github.com/ramwin/dsh-mine-tab) | DeepSeek Harness 插件：在会话顶部「对话」「轨迹」右侧新增「我的」标签，只显示你自己的输入与选择（消息、问答选择、审批决定、斜杠命令、动作卡片选择），不显示 AI 输出，方便几十轮之后快速回忆起会话在做什么。Mine tab listing only your inputs and choices. | JavaScript | 0 | MIT | 2026-12-21 |
+| [ramwin/dsh-session-title-link](https://github.com/ramwin/dsh-session-title-link) | DeepSeek Harness 会话链接插件：?session=&amp;title= 直达会话、标题栏一键复制、打开链接时折叠其它工作区目录，并提供 session_link 模型工具 | JavaScript | 0 | MIT | 2026-12-21 |
 | [ramwin/dsh-turn-music](https://github.com/ramwin/dsh-turn-music) | DSH 回合提醒音乐插件：对话结束时自动播放音乐叫你回来，内置叮铃铃铃声，可自定义/上传音频并随时暂停 | JavaScript | 0 | MIT | 2026-11-05 |
 | [ramwin/dsh-workspace-tree-status](https://github.com/ramwin/dsh-workspace-tree-status) | DSH Web 插件：工作区树目录行显示聚合会话状态点（等待输入/刚完成/运行中），父文件夹自动汇总嵌套工作区的会话状态。Aggregated session status dots on DSH Web's workspace-tree folder rows. | JavaScript | 0 | MIT | 2026-10-27 |
 | [raven3005672/dsh-plugin-highlight-notes](https://github.com/raven3005672/dsh-plugin-highlight-notes) | DSH 批注插件：在回答里标注文字并写备注，一键把引用放回输入框。 | TypeScript | 0 | MIT | 2026-11-04 |
@@ -1977,6 +1988,7 @@ DSH 插件全量目录的「界面与体验（M–S）」分册 / The "UI & Expe
 | [SangonomiyaSomi/dsh-desktop-power-menu](https://github.com/SangonomiyaSomi/dsh-desktop-power-menu) | Desktop power menu for DeepSeek Harness: refresh, close, and restart DSH from the lower-left sidebar. | JavaScript | 0 | MIT | 2026-12-21 |
 | [SanYe-SanJiu/dsh-power-switch](https://github.com/SanYe-SanJiu/dsh-power-switch) | 一个Deepseek Harness 的进程结束插件，在左下角会有关闭按钮，本插件还同时有页面切换，在应用模式时关闭进程会自动关闭当前页面，标签页模式则不行 | JavaScript | 0 | MIT | 2026-10-29 |
 | [sanywhhit/dsh-session-question-navigator](https://github.com/sanywhhit/dsh-session-question-navigator) | Session question navigator — a DeepSeek Harness (DSH) bundle and its format-1 plugin market index | JavaScript | 0 | MIT | 2026-12-02 |
+| [sapph1re/dsh-plugin-venice-credits](https://github.com/sapph1re/dsh-plugin-venice-credits) | Live Venice.ai subscription credit quota progress bar and popover widget for DeepSeek Harness (macOS, Windows, Linux) | JavaScript | 0 | MIT | 2026-12-21 |
 | [SarahDeady/dsh-auto-title](https://github.com/SarahDeady/dsh-auto-title) | DSH 插件：自动把会话标题提炼成最多 12 个字；用户手动改名后自动停手，侧栏会话菜单可一键重新提炼。Auto Session Title for DeepSeek Harness. | JavaScript | 0 | MIT | 2026-10-30 |
 | [sarate-s/dsh-whale-widget-dual](https://github.com/sarate-s/dsh-whale-widget-dual) | 小鲸鱼双模式 DSH 插件：web 页面 overlay + desktop Electron 桌宠（display 控制） | JavaScript | 0 | MIT | 2026-10-27 |
 | [Saretheya/dsh-settings-nav-order](https://github.com/Saretheya/dsh-settings-nav-order) | Long-press and drag to reorder the DeepSeek Harness settings panel nav. Order is saved in the plugin's own folder; nothing is written to settings.yaml, and uninstalling restores the original order. | JavaScript | 0 | MIT | 2026-11-08 |
@@ -2064,6 +2076,7 @@ DSH 插件全量目录的「界面与体验（M–S）」分册 / The "UI & Expe
 | [shenzhantu/dsh-usage-info](https://github.com/shenzhantu/dsh-usage-info) | DSH用量统计插件/DSH Usage Statistics Plugin | JavaScript | 0 | MIT | 2026-08-18 |
 | [sherconan/dsh-task-mascot](https://github.com/sherconan/dsh-task-mascot) | 大肥鱼桌宠：真跟着 Agent 每一步工具调用在动 · DeepSeek Harness 插件 · by metsh | JavaScript | 0 | NOASSERTION | 2026-11-23 |
 | [Sherlockpeng4869/dsh-sherlock-desk-pet](https://github.com/Sherlockpeng4869/dsh-sherlock-desk-pet) | Sherlock Desk Pet for DeepSeek Harness — a tweed-clad desktop companion with a composer dock. | C# | 0 | MIT | 2026-12-15 |
+| [sherlockrambo/Wee-DSH-Plugins](https://github.com/sherlockrambo/Wee-DSH-Plugins) | Wee · DeepSeek Harness 独立插件集合 \| Prompt Refine 提示词优化 | TypeScript | 0 | MIT | 2026-12-21 |
 | [shi-YangYang/dsh-token-dashboard](https://github.com/shi-YangYang/dsh-token-dashboard) | DSH 原生插件：跨会话、模型与子代理的 Token 用量与费用统计，含活动热力图与请求日志 | TypeScript | 0 | MIT | 2026-12-12 |
 | [shi377/dsh-rightbar-notes](https://github.com/shi377/dsh-rightbar-notes) | Notes panel in the DSH right sidebar for the web GUI and DSH Desktop. | JavaScript | 0 | MIT | 2026-12-09 |
 | [Shichien/dsh-fast-at](https://github.com/Shichien/dsh-fast-at) | Make @ Faster: An optimization plugin for DSH | JavaScript | 0 | MIT | 2026-11-11 |
@@ -2078,6 +2091,7 @@ DSH 插件全量目录的「界面与体验（M–S）」分册 / The "UI & Expe
 | [Shimatu373/dsh-live2d-companion](https://github.com/Shimatu373/dsh-live2d-companion) | 基于鲸语与鱼搭子的赛博搭档 | Python | 0 | NOASSERTION | 2026-11-15 |
 | [ShineFree7/dsh-doc-rail](https://github.com/ShineFree7/dsh-doc-rail) | Right-side document rail for the DeepSeek Harness web GUI — Markdown/plain-text viewer with light &amp; deep-navy themes, drag-resize, recent files, auto-sync. （中文：dsh web 右侧文档面板，支持浅色/深蓝主题、拖宽、最近文件、自动同步） | TypeScript | 0 | MIT | 2026-09-03 |
 | [shinelon/dsh-mermaid-plugin](https://github.com/shinelon/dsh-mermaid-plugin) | Render mermaid code blocks in DSH chat as diagrams - 在 DSH 聊天中将 mermaid 代码块渲染为图形 | JavaScript | 0 | MIT | 2026-11-04 |
+| [shipyard-products/dsh-workbench-analytics](https://github.com/shipyard-products/dsh-workbench-analytics) | Optional standalone Workbench Analytics Dashboard plugin for DeepSeek Harness (dsh) and XWorkmate | TypeScript | 0 | MIT | 2026-12-21 |
 | [ShiraGawaAnri/dsh-at-mention](https://github.com/ShiraGawaAnri/dsh-at-mention) | DSH 配置档插件(profile bundle):像 Claude Code / Codex Desktop 一样,在输入框输入 \`@\` 提及**当前会话所在工作区**的文件/目录,支持带优先级的模糊搜索与键盘补全。 | JavaScript | 0 | MIT | 2026-09-18 |
 | [ShiraGawaAnri/dsh-quota-cards](https://github.com/ShiraGawaAnri/dsh-quota-cards) | DSH 额度查询插件：在**消息输入框左侧**常驻一张额度 Card，随当前模型自动切换，展示对应账号的额度/流量，支持手动刷新（带防抖）和按周期自动刷新。无需发布到 npm —— 打包成 zip 发给对方即可安装。 | JavaScript | 0 | MIT | 2026-08-16 |
 | [shirasuazusa24-cyber/DeepSeek-Harness-Simple-Personalization](https://github.com/shirasuazusa24-cyber/DeepSeek-Harness-Simple-Personalization) | DeepSeek Harness 个性化插件：壁纸、界面配色、工作区、输入框、分区字体与文字投影 | JavaScript | 0 | MIT | 2026-12-15 |
@@ -2152,6 +2166,7 @@ DSH 插件全量目录的「界面与体验（M–S）」分册 / The "UI & Expe
 | [slicenferqin/dsh-whale-tui](https://github.com/slicenferqin/dsh-whale-tui) | grok-build style terminal UI for DeepSeek Harness: a Rust/ratatui TUI shipped as a dsh plugin bundle | Rust | 0 | MIT | 2026-09-11 |
 | [sljdxde/dsh-clipchat](https://github.com/sljdxde/dsh-clipchat) | DSH Web plugin: quote-and-ask in place, green-underline highlights, kept Q&amp;A, cross-session search | JavaScript | 0 | MIT | 2026-11-18 |
 | [slohmaier/dsh-a11y-announcer](https://github.com/slohmaier/dsh-a11y-announcer) | Accessibility plugin for DeepSeek Harness web UI: announces tool calls and finished assistant messages via aria-live for screen readers | JavaScript | 0 | MIT | 2026-09-14 |
+| [Slopzilla/Get-Glassed](https://github.com/Slopzilla/Get-Glassed) | A sleek, customizable glass UI theme for DeepSeek Harness built to stay fast and lightweight. | JavaScript | 0 | MIT | 2026-12-21 |
 | [Slymaster/dsh-theme-lab](https://github.com/Slymaster/dsh-theme-lab) | Unofficial modular themes and starter kit for DeepSeek Harness. | TypeScript | 0 | MIT | 2026-09-12 |
 | [Smallcarve/dsh-better-keymap](https://github.com/Smallcarve/dsh-better-keymap) | DeepSeek Harness shortcuts on your terms: a later assignment overrides an earlier one, displacements are reported, and even the composer's send/newline/complementary keys are rebindable. 让 DeepSeek Harness 快捷键由你说了算：后设组合覆盖先设、被清空的会告知你，连输入框的发送/换行/互补三键也可改绑。 | TypeScript | 0 | MIT | 2026-12-10 |
 | [smallflycar/dsh-reading-focus](https://github.com/smallflycar/dsh-reading-focus) | 阅读辅助：给 DeepSeek Harness 的渐变文字、阅读尺、逐行/逐段聚焦与色块分段。 | JavaScript | 0 | MIT | 2026-12-06 |
@@ -2196,8 +2211,10 @@ DSH 插件全量目录的「界面与体验（M–S）」分册 / The "UI & Expe
 | [SoyBeanMilkx/CompFlow](https://github.com/SoyBeanMilkx/CompFlow) | Organize DSH sessions into nested, collapsible compositions. | JavaScript | 0 | MIT | 2026-09-20 |
 | [sparkjokerben/dsh-actual-history](https://github.com/sparkjokerben/dsh-actual-history) | DeepSeek Harness plugin: switch native conversation views between the default transcript and the history the model actually sees. | JavaScript | 0 | Apache-2.0 | 2026-12-12 |
 | [sparkjokerben/dsh-gooftoken-ui](https://github.com/sparkjokerben/dsh-gooftoken-ui) | DeepSeek Harness plugin: the shared Gooftoken Web UI library — native Session-history adaptation plus the bottom toast. | JavaScript | 0 | Apache-2.0 | 2026-12-12 |
+| [specialmeow114514/dsh-live-receipts](https://github.com/specialmeow114514/dsh-live-receipts) | 大肥鱼写代码，弹幕开始翻旧账。DeepSeek Harness 本地弹幕插件，5 位虚拟观众、8 张大肥鱼表情、可分享战报，零额外模型调用。 | JavaScript | 0 | MIT | 2026-12-21 |
 | [SpecterShell/dsh-grid-panel](https://github.com/SpecterShell/dsh-grid-panel) | Responsive grid layout for DeepSeek Harness global sidebar panels | TypeScript | 0 | MIT | 2026-12-19 |
 | [SpokAtom/dsh-status-lamp](https://github.com/SpokAtom/dsh-status-lamp) | Archived: moved to SpokAtom/dsh-plugins/public/dsh-status-lamp | JavaScript | 0 | MIT | 2026-12-01 |
+| [SpongeBaby-124/ink-relief-dsh](https://github.com/SpongeBaby-124/ink-relief-dsh) | Ink Relief · 墨岚浮山 — Stark 3D Chinese ink-wash (Shuimo) theme for DeepSeek Harness (DSH): seamless scroll, true Gaussian frosted glass, 24-frame hand-painted cranes, Song stationery &amp; live seal tuner. | JavaScript | 0 | NOASSERTION | 2026-12-21 |
 | [sqs404/dsh-client-ui-beautify](https://github.com/sqs404/dsh-client-ui-beautify) | DeepSeek Harness UI beautify plugin / one-click skin: settings-backed switch, aurora background, glass panels | JavaScript | 0 | MIT | 2026-08-23 |
 | [sqs404/dsh-client-ui-cache-hit](https://github.com/sqs404/dsh-client-ui-cache-hit) | DeepSeek Harness sidebar cache hit-rate widget (dsh-plugin): live context-cache hit ratio, segmented hit/miss/write bar, rate-state coloring, last-call rate. 侧边栏缓存命中率显示插件 | JavaScript | 0 | MIT | 2026-08-16 |
 | [sqs404/dsh-client-ui-daily-summary](https://github.com/sqs404/dsh-client-ui-daily-summary) | DeepSeek Harness sidebar today-summary card (dsh-plugin): today's tokens / messages / sessions as three big numbers, tracked live, resetting daily. 今日用量侧边栏卡片插件 | JavaScript | 0 | MIT | 2026-08-16 |
@@ -2233,6 +2250,7 @@ DSH 插件全量目录的「界面与体验（M–S）」分册 / The "UI & Expe
 | [Stontar/dsh-approval-alert](https://github.com/Stontar/dsh-approval-alert) | Desktop alert (popup, sound, taskbar flash) when DeepSeek Harness asks for an approval or a question. | JavaScript | 0 | MIT | 2026-11-19 |
 | [Stontar/dsh-workspace-panes](https://github.com/Stontar/dsh-workspace-panes) | Scrollable, resizable workspace panes for the DSH sidebar: each workspace gets its own session window with a draggable divider; no more repeated Show more clicks. | JavaScript | 0 | MIT | 2026-12-17 |
 | [Stopning/dsh-usage-stats](https://github.com/Stopning/dsh-usage-stats) | DSH 插件：会话 token 用量、成本估算、月度预算（鲸鱼水位）与宿主 CPU 监控仪表盘 | JavaScript | 0 | MIT | 2026-11-12 |
+| [stopping5/dsh-skills-panel](https://github.com/stopping5/dsh-skills-panel) | DeepSeek Harness 技能面板：在侧边栏浏览、搜索并管理 DSH 技能 | JavaScript | 0 | MIT | 2026-12-21 |
 | [stormcrown/dsh-avatar-plus](https://github.com/stormcrown/dsh-avatar-plus) | DSH Web 头像插件：AI/用户头像、导入即裁切、按会话与子智能体自定义头像与名字，附主 AI 与子智能体的群聊时间线。 | TypeScript | 0 | MIT | 2026-11-26 |
 | [strangeyu911-tech/dsh-composer-autocomplete](https://github.com/strangeyu911-tech/dsh-composer-autocomplete) | Inline ghost-text next-word prediction for the DeepSeek Harness composer | JavaScript | 0 | MIT | 2026-11-12 |
 | [striver8/dsh-context-effort](https://github.com/striver8/dsh-context-effort) | DeepSeek Harness (DSH) plugin: composer context meter + one-click reasoning effort switcher | JavaScript | 0 | MIT | 2026-11-01 |

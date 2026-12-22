@@ -46,48 +46,48 @@
 ## 🗺️ 生态全景
 
 <!-- dsh:panorama:start -->
-截至 2026-12-21 共收录 **37093** 个经核实的仓库。它们长这样：
+截至 2026-12-21 共收录 **37418** 个经核实的仓库。它们长这样：
 
 ```mermaid
 mindmap
-  root((DSH 插件生态 37093))
-    界面与体验 · 9223
+  root((DSH 插件生态 37418))
+    界面与体验 · 9305
       用量与计费面板
       侧边栏工作台
       皮肤与桌面宠物
       通知与输入增强
-    Agent 自动化与工作流 · 6180
+    Agent 自动化与工作流 · 6243
       会话与上下文管理
       定时循环与事件唤醒
       审批、预算与检查点
-    开发者工具 · 5847
+    开发者工具 · 5893
       Git 与 diff
       模型网关与密钥
       调试与诊断
-    实用工具与其他 · 4165
+    实用工具与其他 · 4206
       文件与编码
       格式转换
-    知识与研究 · 2553
-      知识库与跨会话记忆
-      深度研究
-      学术与数学
-    设计媒体与视觉 · 2547
+    设计媒体与视觉 · 2573
       图片理解与 OCR
       设计画布与 UI 还原
       语音合成与识别
-    集成与分享 · 2202
+    知识与研究 · 2572
+      知识库与跨会话记忆
+      深度研究
+      学术与数学
+    集成与分享 · 2218
       会话导入与分享
       远程访问
       IM 与外部集成
-    生态与资源 · 1951
+    生态与资源 · 1958
       插件市场与注册表
       技能库与插件管家
       开发模板与脚手架
-    网页与浏览器 · 1220
+    网页与浏览器 · 1230
       浏览器桥接与页面操作
       网页搜索与引用
       归档与网页取证
-    多 Agent 编排协作 · 1205
+    多 Agent 编排协作 · 1220
       子代理与编排看板
       舰队与团队协作
       角色分工与任务验收
@@ -356,14 +356,14 @@ mindmap
 
 | 项目 | 简介 | 创建日期 |
 | --- | --- | --- |
-| [Mr-Bingoo/seeu-computeruse](https://github.com/Mr-Bingoo/seeu-computeruse) | 让 AI 在后台查看屏幕并点击、输入、滚动操作桌面应用，不抢占鼠标和前台窗口。 | 2026-11-01 |
-| [TheStreamCode/dsh-pod](https://github.com/TheStreamCode/dsh-pod) | 在侧栏管理自定义专家、私聊与私有记忆，可把专家编成团队并用斜杠命令委派协作。 | 2026-12-19 |
-| [42ans/dsh-plugin-ipsenav-browser](https://github.com/42ans/dsh-plugin-ipsenav-browser) | 驱动真实 Chromium（Linux 另有 Firefox）浏览网页：观察、点击、填表、截图录屏、装扩展与保持登录。 | 2026-12-20 |
-| [Stijnus/dsh-supabase](https://github.com/Stijnus/dsh-supabase) | 把 Supabase 托管 MCP 服务器与官方技能接入 DSH，支持 OAuth 登录与项目范围、只读模式设置。 | 2026-12-19 |
-| [07Aaron/dsh-study-video-summary](https://github.com/07Aaron/dsh-study-video-summary) | 把 B 站学习视频整理成含知识点、例题与手写笔记截图的 Word/PDF 讲义。 | 2026-12-20 |
-| [Reamory/dsh-recording-to-minutes](https://github.com/Reamory/dsh-recording-to-minutes) | 把会议录音用本地 Whisper 转写为文字稿，并整理成公文格式的 Word 会议纪要。 | 2026-12-20 |
-| [MuChen969/dsh-magpie-gui](https://github.com/MuChen969/dsh-magpie-gui) | 在 DSH 侧栏以 iframe 嵌入 Magpie 模型工作台，管理供应商、路由、网关与模型，并按需安装引擎。 | 2026-12-19 |
-| [lin-sky23333/dsh-pet-bubble](https://github.com/lin-sky23333/dsh-pet-bubble) | 把 DSH 读写文件、执行命令与任务收尾进度通过 Coopanion 桌宠气泡播报出来。 | 2026-12-20 |
+| [wildcrane-ai/wildcrane](https://github.com/wildcrane-ai/wildcrane) | 用 STUDIO.md 定义个人 AI 工作流，带可视化预览与人工检查点，可驱动本地编码代理。 | 2026-07-10 |
+| [chameleonn4/lab-study](https://github.com/chameleonn4/lab-study) | 面向代码仓库的学习插件：先复述再讲解并出费曼检验题，按三档难度和跨会话账本记录掌握程度。 | 2026-12-16 |
+| [wysl/dsh-sticky-wall](https://github.com/wysl/dsh-sticky-wall) | 在右侧栏以便签墙形式管理 TODO、排期与周期任务，支持子任务、依赖连线、多机同步与撤销。 | 2026-11-27 |
+| [zhiyi799/dsh-plugin-sentry](https://github.com/zhiyi799/dsh-plugin-sentry) | 安装前静态审计 DSH 插件，输出 A-F 风险等级、权限清单与行级证据，并可生成 HTML 报告。 | 2026-12-21 |
+| [alvinxx1123/dsh-agent-takeover](https://github.com/alvinxx1123/dsh-agent-takeover) | 把 Codex、Claude Code、Gemini CLI 等会话日志压缩成交接胶囊，在 DSH 中继续工作。 | 2026-12-21 |
+| [GIT121995/dsh-readkit](https://github.com/GIT121995/dsh-readkit) | 把本地 EPUB/PDF/DOCX 拆成可检索章节，提供费曼式阅读、翻译、单词本与 FSRS 复习面板。 | 2026-12-21 |
+| [ByteArbor/dsh-whale-isle-wallpaper](https://github.com/ByteArbor/dsh-whale-isle-wallpaper) | 为 DSH 提供壁纸库与界面样式工作台：支持本地与动态壁纸、单元素样式调整，并可读取本机 Steam 壁纸项目。 | 2026-12-19 |
+| [Godsing/dsh-hotkey-popout](https://github.com/Godsing/dsh-hotkey-popout) | 在 macOS 任意应用前台用全局快捷键唤出 DSH 悬浮窗，可固定、自动新会话并记忆窗口位置。 | 2026-11-17 |
 
 
 ## 📣 作者自荐
@@ -395,7 +395,7 @@ mindmap
 - **市场数据（npm feed）：** [awesome-dsh-plugin-feed](https://www.npmjs.com/package/awesome-dsh-plugin-feed) 发布 `market-catalog-v4.json`（schema 4 紧凑目录：含安装状态与映射、官方订阅及编辑精选）和 `packages.json`（安装映射源）；由 `scripts/safe-market-catalog.mjs` 投影、`publish-npm-feed.mjs` 打包，国内经 npmmirror 镜像分发。schema 3 已下线。字段见下游的[消费协议](https://github.com/bruc3van/dsh-market-pro/blob/master/docs/market-json-spec.md)。
 - **中文默认，中英双语：** 普通用户可以直接理解，英文读者也有独立入口。
 
-截至 2026-12-21，全量目录收录 **37093** 个仓库、**46** 种主要语言；其中 **34209** 个声明了许可证，**36598** 个未归档且未禁用（目录随审核合并更新，最新统计以 [CATALOG.md](./CATALOG.md) 为准）。
+截至 2026-12-21，全量目录收录 **37418** 个仓库、**46** 种主要语言；其中 **34506** 个声明了许可证，**36922** 个未归档且未禁用（目录随审核合并更新，最新统计以 [CATALOG.md](./CATALOG.md) 为准）。
 
 ## ⚠️ 使用与安全
 
