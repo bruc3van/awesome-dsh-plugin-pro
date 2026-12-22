@@ -265,7 +265,87 @@
             "text": "Prepare model weights separately. Check supported model formats, hardware and runtime requirements in the repository. The author documents a runtime download on enable for GitHub installations."
           }
         ]
+      },
+      "related": [
+        {
+          "kind": "plugin",
+          "id": "jsdvjx/dsh-strata"
+        }
+      ]
+    },
+    "hcy-png-png/dsh-auto-cad": {
+      "source": "https://github.com/HCY-PNG-png/dsh-auto-cad#readme",
+      "checkedAt": "2026-12-22",
+      "zh": {
+        "title": "DSH AutoCAD 图纸检查与出图",
+        "sections": [
+          {
+            "heading": "安装前核对",
+            "text": "在 Windows 上运行 DSH 和 AutoCAD。作者列出的 AutoCAD 版本为 2026 和 2027，安装前应至少启动过一次 AutoCAD。DSH 版本以安装元数据和对应发布说明为准。"
+          },
+          {
+            "heading": "先验证连接，再检查图纸",
+            "text": "打开一张已保存的测试图纸并启用插件，请 Agent 运行 cad_status，确认 AutoCAD 版本与当前图纸。可从只读检查开始，核对图层、标注和标题栏后再决定是否修改或导出 PDF。"
+          },
+          {
+            "heading": "检查交付文件",
+            "text": "作者文档说明产物按任务写入当前工作目录下的 CAD 输出目录。交付前可在插件面板核对 DWG、PDF 和交付清单。"
+          }
+        ]
+      },
+      "en": {
+        "title": "DSH AutoCAD drawing inspection and plotting",
+        "sections": [
+          {
+            "heading": "Before installation",
+            "text": "Run DSH and AutoCAD on Windows. The author lists AutoCAD 2026 and 2027 and asks users to launch AutoCAD at least once. Check the install metadata and corresponding release for the supported DSH version."
+          },
+          {
+            "heading": "Verify the connection and inspect a drawing",
+            "text": "Open a saved test drawing, enable the plugin and ask the agent to run cad_status. Confirm the AutoCAD version and current drawing. Start with read-only checks of layers, annotations and the title block before editing or plotting to PDF."
+          },
+          {
+            "heading": "Review deliverables",
+            "text": "The author documents a task-specific CAD output folder inside the current workspace. Review the DWG, PDF and delivery manifest from the plugin panel before handing them off."
+          }
+        ]
       }
+    },
+    "jsdvjx/dsh-strata": {
+      "source": "https://github.com/jsdvjx/dsh-strata#readme",
+      "checkedAt": "2026-12-22",
+      "zh": {
+        "title": "dsh-strata 会话导航滚动条",
+        "sections": [
+          {
+            "heading": "在长会话里定位消息",
+            "text": "在 DSH Web 中启用插件并按作者说明重启 Web 宿主，再打开包含多轮消息和工具调用的会话。聊天滚动条按消息类型标记会话位置，点击对应标记可跳到该段内容。"
+          },
+          {
+            "heading": "区分两个 Strata 项目",
+            "text": "jsdvjx/dsh-strata 管理长会话的浏览体验。需要添加本地推理模型提供商时，可查看关联的 Strata 本地模型插件。"
+          }
+        ]
+      },
+      "en": {
+        "title": "dsh-strata session navigation scrollbar",
+        "sections": [
+          {
+            "heading": "Navigate a long conversation",
+            "text": "Enable the plugin in DSH Web and restart the Web host as the author describes. Open a conversation with several turns and tool calls. The transcript scrollbar marks different kinds of messages and lets you jump to the corresponding section."
+          },
+          {
+            "heading": "Which Strata project is this?",
+            "text": "jsdvjx/dsh-strata helps you navigate long conversations. See the related Strata local models page for a separate local inference provider."
+          }
+        ]
+      },
+      "related": [
+        {
+          "kind": "plugin",
+          "id": "averyjohnkucan-arch/dsh-strata"
+        }
+      ]
     }
   },
   "skills": {
@@ -468,6 +548,44 @@
           "id": "hellohub1212/dsh-windows-mcp"
         }
       ]
+    },
+    "figma": {
+      "source": "https://github.com/GLips/Figma-Context-MCP#readme",
+      "checkedAt": "2026-12-22",
+      "zh": {
+        "title": "Framelink Figma MCP 设计稿接入",
+        "sections": [
+          {
+            "heading": "连接与读权限",
+            "text": "目录配置通过本地 stdio 启动 figma-developer-mcp。在 DSH 的 MCP 配置里填入 FIGMA_API_KEY，对应有权读取目标文件的 Figma 个人访问令牌。"
+          },
+          {
+            "heading": "用一个画框验证",
+            "text": "在 MCP 管理中探测连接，再提供一个有权访问的 Figma frame 链接，请 Agent 先列出布局、文字与样式。确认读取到正确节点后，再用这些信息实现对应组件。"
+          },
+          {
+            "heading": "识别配置类型",
+            "text": "本站这条目是 Framelink 的 Figma Context MCP。Figma 另有自己的官方 MCP，使用独立的接入流程。"
+          }
+        ]
+      },
+      "en": {
+        "title": "Framelink Figma MCP for design handoff",
+        "sections": [
+          {
+            "heading": "Connect and grant read access",
+            "text": "The catalog configuration runs figma-developer-mcp locally over stdio. Set FIGMA_API_KEY in the DSH MCP configuration to a Figma personal access token that can read the target file."
+          },
+          {
+            "heading": "Verify with a single frame",
+            "text": "Probe the connection in the MCP manager, then give the agent a Figma frame link you can access. Ask for its layout, text and styles first. Once the correct node is readable, use those details to implement the component."
+          },
+          {
+            "heading": "Identify the server",
+            "text": "This listing covers Framelink’s Figma Context MCP. Figma’s official MCP server has a separate setup flow."
+          }
+        ]
+      }
     }
   }
 }
