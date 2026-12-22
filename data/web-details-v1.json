@@ -173,11 +173,11 @@
         "sections": [
           {
             "heading": "适用场景",
-            "text": "把工作区中的实现、复核和交付事项拆成任务卡，在同一处跟踪进度。可先用一个小任务检查任务录入、状态更新和结果回顾是否符合团队流程。"
+            "text": "按项目建卡和跟踪交付，使用认领、立即执行或定时触发来安排任务。Agent 提交验收证据并将任务移到待验收，人工确认后才能完成。"
           },
           {
             "heading": "项目识别",
-            "text": "本项目的包名为 dsh-taskboard，仓库由 cloader 维护。关联的 DSH Task Board 详情页介绍了另一套带人工审核的工作流。"
+            "text": "安装目标为 dsh-taskboard。需要按同一张卡回看多轮修订和关联会话时，可将关联的 scwlkq 任务看板纳入比较。"
           }
         ]
       },
@@ -186,11 +186,11 @@
         "sections": [
           {
             "heading": "When to use it",
-            "text": "Turn implementation, review and delivery work into cards, then track progress from the workspace. Start with a small task and check how creation, status changes and review fit your process."
+            "text": "Track work by project and use task claiming, immediate runs or scheduling to start it. The agent submits acceptance evidence and hands the card to human review before it can be marked complete."
           },
           {
             "heading": "Project identity",
-            "text": "This project installs as dsh-taskboard and is maintained by cloader. See the linked DSH Task Board page for a separate workflow built around human review."
+            "text": "This project installs as dsh-taskboard. Compare the linked scwlkq board if you also want a view centered on revision rounds and their associated sessions."
           }
         ]
       },
@@ -346,6 +346,306 @@
           "id": "averyjohnkucan-arch/dsh-strata"
         }
       ]
+    },
+    "op7418/dsh-guizang-design": {
+      "source": "https://github.com/op7418/dsh-guizang-design#readme",
+      "checkedAt": "2026-12-22",
+      "zh": {
+        "title": "歸藏设计 dsh-guizang-design",
+        "sections": [
+          {
+            "heading": "从文章开始排版",
+            "text": "启用插件后，在插件的概览中打开网页排版、网页 PPT 或图文卡片的入口。提供正文、受众以及准备投放的渠道，先选择一套主题做出一个样张。"
+          },
+          {
+            "heading": "复用版式",
+            "text": "用同一篇稿件同时制作网页和卡片时，可以在内容生产工作流中串联两个步骤。成品可在作品库按技能查看，再基于原版式开启下一次制作。"
+          }
+        ]
+      },
+      "en": {
+        "title": "Guizang Design for DeepSeek Harness",
+        "sections": [
+          {
+            "heading": "Start with an article",
+            "text": "Open the web layout, web slide or card workflow from the plugin overview. Provide the copy, audience and publishing channel. Review one example using a chosen theme before producing the rest."
+          },
+          {
+            "heading": "Reuse the layout",
+            "text": "Use the content workflow to turn the same text into a web article and cards. Find completed work in the library and reuse a layout as the starting point for another piece."
+          }
+        ]
+      }
+    },
+    "amlyczz/dsh-agy-link": {
+      "source": "https://github.com/amlyczz/dsh-agy-link#readme",
+      "checkedAt": "2026-12-22",
+      "zh": {
+        "title": "dsh-agy-link Antigravity 模型接入",
+        "sections": [
+          {
+            "heading": "配置模型连接",
+            "text": "在 DSH 设置的 Antigravity 插件页检查 agy CLI 状态。使用服务支持的方式登录，并确认运行 DSH 的环境能访问该服务。"
+          },
+          {
+            "heading": "验证会话可用",
+            "text": "在模型选择器中选取已经可用的 Antigravity 模型，发送一个简短的文本请求，检查模型选择与回复是否正常。"
+          }
+        ]
+      },
+      "en": {
+        "title": "dsh-agy-link Antigravity model integration",
+        "sections": [
+          {
+            "heading": "Set up the model connection",
+            "text": "Check the agy CLI status in DSH’s Antigravity plugin settings. Sign in using a supported option and confirm that the environment running DSH can reach the service."
+          },
+          {
+            "heading": "Verify a conversation",
+            "text": "Pick an available Antigravity model in the model selector and send a short text request to confirm it responds as expected."
+          }
+        ]
+      }
+    },
+    "dream-num/dsh-univer-office": {
+      "source": "https://github.com/dream-num/dsh-univer-office#readme",
+      "checkedAt": "2026-12-22",
+      "zh": {
+        "title": "Univer Office 表格、文档和演示文稿",
+        "sections": [
+          {
+            "heading": "在对话中处理表格",
+            "text": "提供一份样例表格和输出要求，先让 Agent 检查字段、数据类型和缺失值，再按确认的规则清洗并绘图。可以把结果导出为 XLSX 或 CSV。"
+          },
+          {
+            "heading": "制作并验收演示稿",
+            "text": "给出主题、受众、页数和大纲。先看逐页预览，确认内容、溢出和布局，再导出可继续编辑的 PPTX。"
+          }
+        ]
+      },
+      "en": {
+        "title": "Univer Office for spreadsheets, documents and slides",
+        "sections": [
+          {
+            "heading": "Work with a spreadsheet",
+            "text": "Give the agent a sample sheet and an output specification. Inspect column types and missing values, then confirm the cleaning and charting rules. Export the result as XLSX or CSV."
+          },
+          {
+            "heading": "Build and review slides",
+            "text": "Provide a topic, audience, page count and outline. Review the content and layout slide by slide before exporting an editable PPTX."
+          }
+        ]
+      }
+    },
+    "t-auto/dsh-ops": {
+      "source": "https://github.com/T-Auto/dsh-ops#readme",
+      "checkedAt": "2026-12-22",
+      "zh": {
+        "title": "dsh-ops 本地文件与文档工具",
+        "sections": [
+          {
+            "heading": "选择合适的宿主环境",
+            "text": "按正在使用的 DSH 环境安装并启用。项目文档分别说明了 Web、Desktop 和 TUI 的入口，桌面版使用自带的 CLI。"
+          },
+          {
+            "heading": "用小任务核对工具",
+            "text": "在测试工作区请 Agent 批量读取几份文件并归纳差异，再从工具调用记录查看启用了哪些工具。Windows 上如果仍需要原有 PowerShell 工具，先检查插件的工具可见性设置。"
+          }
+        ]
+      },
+      "en": {
+        "title": "dsh-ops local file and document tools",
+        "sections": [
+          {
+            "heading": "Choose the right host profile",
+            "text": "Install and enable it in the DSH environment you actually use. The project documents separate setup for Web, Desktop and TUI. Desktop uses its bundled CLI."
+          },
+          {
+            "heading": "Verify with a small file task",
+            "text": "Ask the agent to read a few files in a test workspace and summarize their differences. Check which tools actually ran. If you need the original PowerShell tool on Windows, review the plugin’s tool visibility settings."
+          }
+        ]
+      }
+    },
+    "tao1020/dsh-chrome-use": {
+      "source": "https://github.com/tao1020/dsh-chrome-use#readme",
+      "checkedAt": "2026-12-22",
+      "zh": {
+        "title": "dsh-chrome-use Chrome 页面操作",
+        "sections": [
+          {
+            "heading": "安装和连接",
+            "text": "这个项目由 DSH 插件和 Chrome 扩展两部分组成。按作者说明安装扩展，从插件设置发起配对，再确认扩展显示已连接。"
+          },
+          {
+            "heading": "验证浏览器操作",
+            "text": "先打开本地测试页，让 Agent 读取标题或检查表单。网页上下文和截图可能会发送给 DSH 配置的模型服务，测试时使用不含敏感数据的页面。"
+          }
+        ]
+      },
+      "en": {
+        "title": "dsh-chrome-use Chrome page automation",
+        "sections": [
+          {
+            "heading": "Install and connect",
+            "text": "This project uses a DSH plugin and a Chrome extension. Follow the repository’s extension setup, start pairing from the plugin settings and confirm the extension reports a connection."
+          },
+          {
+            "heading": "Verify with a test page",
+            "text": "Open a local test page and ask the agent to read its title or inspect a form. Page context and screenshots may be sent to the model service configured in DSH. Use a page without sensitive data for the check."
+          }
+        ]
+      }
+    },
+    "han-1413141/dsh-cost-meter": {
+      "source": "https://github.com/Han-1413141/dsh-cost-meter#readme",
+      "checkedAt": "2026-12-22",
+      "zh": {
+        "title": "dsh-cost-meter 会话费用和用量",
+        "sections": [
+          {
+            "heading": "查看费用来源",
+            "text": "启用后先用一条短会话生成用量，再到插件页面查看该会话对应的 Token 用量和模型费用。可按会话或模型核对记录。"
+          },
+          {
+            "heading": "查看预算与配额",
+            "text": "需要跟踪预算时，在插件页面记录预算并观察消耗。提供商余额和 Coding Plan 配额适用于该插件支持的服务，核对账单时以提供商记录为准。"
+          }
+        ]
+      },
+      "en": {
+        "title": "dsh-cost-meter session costs and usage",
+        "sections": [
+          {
+            "heading": "Check the source of a cost",
+            "text": "After enabling the plugin, run a short session and open the plugin page to review its token usage and model costs. You can inspect usage by session or model."
+          },
+          {
+            "heading": "Track budgets and quotas",
+            "text": "Set a budget in the plugin when you want to track consumption. Balances and coding-plan quotas depend on the supported provider. Use the provider’s records for billing reconciliation."
+          }
+        ]
+      }
+    },
+    "lhuans/dsh-genui": {
+      "source": "https://github.com/lhuans/dsh-genui#readme",
+      "checkedAt": "2026-12-22",
+      "zh": {
+        "title": "dsh-genui 对话内图表和表单",
+        "sections": [
+          {
+            "heading": "从一个图表开始",
+            "text": "启用插件后，在普通对话里给出几行样例数据和图表目标，请 Agent 生成柱状图或折线图。图表渲染在回复中，可直接检查数值和标签。"
+          },
+          {
+            "heading": "用表单收集输入",
+            "text": "有多个字段需要确认时，描述字段类型及必填条件，请 Agent 生成表单。提交的结果会回到对话，适合接着执行需要这些输入的下一步。"
+          }
+        ]
+      },
+      "en": {
+        "title": "dsh-genui interactive charts and forms",
+        "sections": [
+          {
+            "heading": "Start with one chart",
+            "text": "After enabling the plugin, provide a few example values and ask for a bar or line chart in a conversation. Check the labels and values in the inline chart."
+          },
+          {
+            "heading": "Collect structured input",
+            "text": "Describe required fields and input types, then ask the agent to render a form. Submitted values return to the conversation and can be used in the next step."
+          }
+        ]
+      }
+    },
+    "xiaoso456/dsh-workflow-lite": {
+      "source": "https://github.com/xiaoso456/dsh-workflow-lite#readme",
+      "checkedAt": "2026-12-22",
+      "zh": {
+        "title": "dsh-workflow-lite 可视化流程设计",
+        "sections": [
+          {
+            "heading": "把任务画成流程",
+            "text": "在工作流画布中定义步骤和连线，也可在对话里说明一个简单流程让 Agent 生成草稿。先检查每一步的输入、产出与判断条件，再在小任务中执行。"
+          },
+          {
+            "heading": "观察执行方式",
+            "text": "画布将流程转换为供模型执行的计划。分支条件和运行进度受模型执行影响。需要复用已经验证的流程时，可以从作者说明的入口导出为 Skill。"
+          }
+        ]
+      },
+      "en": {
+        "title": "dsh-workflow-lite visual workflows",
+        "sections": [
+          {
+            "heading": "Build a workflow on the canvas",
+            "text": "Add steps and connections on the canvas, or describe a simple process and ask the agent for a draft. Check the inputs, outputs and conditions before trying a small run."
+          },
+          {
+            "heading": "Understand execution",
+            "text": "The canvas turns the workflow into a plan for the model. Branch decisions and runtime progress depend on the model. Once a workflow works, follow the repository’s instructions to export it as a Skill."
+          }
+        ]
+      }
+    },
+    "dsh-plugin-lab/dsh-workbuddy-bridge": {
+      "source": "https://github.com/dsh-plugin-lab/dsh-workbuddy-bridge#readme",
+      "checkedAt": "2026-12-22",
+      "zh": {
+        "title": "dsh-workbuddy-bridge 模型接入",
+        "sections": [
+          {
+            "heading": "从本机 WorkBuddy 开始",
+            "text": "先确认已安装对应版本的 WorkBuddy 桌面应用并正常登录，再启用 DSH 插件。国内版与国际版分别显示模型分组，模型对应各自的应用账号。"
+          },
+          {
+            "heading": "核对模型是否可用",
+            "text": "在 DSH 模型选择器打开相应分组，选一个用于测试的文本模型发出简短请求。分组未出现时先检查桌面应用是否仍处于登录状态，再查看插件页的模型显隐设置。"
+          }
+        ]
+      },
+      "en": {
+        "title": "dsh-workbuddy-bridge model integration",
+        "sections": [
+          {
+            "heading": "Start with the local WorkBuddy app",
+            "text": "Confirm that the applicable WorkBuddy desktop app is installed and signed in before enabling the DSH plugin. The domestic and international editions expose separate model groups under their respective accounts."
+          },
+          {
+            "heading": "Check model availability",
+            "text": "In DSH, select a text model from the corresponding group and try a short request. If the group is missing, check the desktop app’s sign-in state and the plugin’s model visibility settings."
+          }
+        ]
+      }
+    },
+    "cherrchen/dsh-plugin-multi-root-workspace": {
+      "source": "https://github.com/cherrchen/dsh-plugin-multi-root-workspace#readme",
+      "checkedAt": "2026-12-22",
+      "zh": {
+        "title": "DeepSeek Harness 多根工作区",
+        "sections": [
+          {
+            "heading": "给工作区添加第二个目录",
+            "text": "将相关的代码库或文档目录添加为附加根。在 Files 页签选择对应目录，核对目录树和文件预览是否出现。"
+          },
+          {
+            "heading": "为附加目录单独设置权限",
+            "text": "只需查阅参考资料时将其设为只读。需要跨仓库提交修改时，再为相应目录授权读写。用一个明确的测试文件确认 Agent 实际能访问的目录范围。"
+          }
+        ]
+      },
+      "en": {
+        "title": "Multi-root workspaces for DeepSeek Harness",
+        "sections": [
+          {
+            "heading": "Add a second folder",
+            "text": "Register a related codebase or documentation directory as an additional root. Switch to that root in the Files tab and verify that the file tree and preview are available."
+          },
+          {
+            "heading": "Set access for each root",
+            "text": "Set reference folders to read-only. Grant write access only to folders that need changes. Use a clearly named test file to confirm which directories the agent can access."
+          }
+        ]
+      }
     }
   },
   "skills": {
