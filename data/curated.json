@@ -2218,7 +2218,6 @@
     "jiesou/dsh-opencode-zen-free-provider": "developer-tools",
     "jiesou/dsh-stream-rules": "agents-workflows",
     "jiesou/dsh-timeout-auto-reject": "agents-workflows",
-    "jiezeng2004-design/dsh-requirements-alignment": "agents-workflows",
     "jijiz1/dsh-daily-ledger": "developer-tools",
     "jilan71310/dsh-dispatch-bridge": "integrations-sharing",
     "jilian-dsh/dsh-rules-manager": "agents-workflows",
@@ -3183,7 +3182,6 @@
     "MurrayJoe/dsh-urge-risk-light": "utilities",
     "musewizard/dsh-import-workbuddy": "integrations-sharing",
     "musria5001/dsh-conversation-forward": "agents-workflows",
-    "muyangplus/dsh-oi-workbench": "utilities",
     "muyifc/dsh-config-sync": "developer-tools",
     "muyuanjin/dsh-ptc-plus": "developer-tools",
     "MX1syk/dsh-x-opencode-session": "developer-tools",
@@ -3220,7 +3218,6 @@
     "Najiya5/dsh-fish-reflection": "agents-workflows",
     "namehousiqi/dsh-ssh-manager": "developer-tools",
     "nan1010082085/dsh-mcp-sync": "developer-tools",
-    "nanchen8888/dsh-voice-inject": "media-vision",
     "nanfangtown/file-checker": "ui-experience",
     "nanshanyi/dsh-mcp-xcode": "developer-tools",
     "naodeng/dsh-qa": "developer-tools",
@@ -5622,7 +5619,6 @@
     "YaoleWu/agent-loop-workflow": "multi-agents",
     "YaoleWu/review-workflow": "multi-agents",
     "YaoleWu/dsh-fleet-audit": "developer-tools",
-    "jiezeng2004-design/dsh-chatgpt-bridge": "integrations-sharing",
     "SASE223/dsh-dev-team-manager": "multi-agents",
     "SeverusZh/dsh-plugin-subagent-director": "multi-agents",
     "doncelee229-cmyk/dsh-plugin-approval-alert": "ui-experience",
@@ -8406,7 +8402,6 @@
     "liangsheng999/dsh-client-ui-connection-status": "ui-experience",
     "w2327644822-png/dsh-usage-analytics": "ui-experience",
     "PianoPrince/dsh-workspace-mover": "agents-workflows",
-    "ddtcorex/dsh-maestro-core": "developer-tools",
     "hedging8563/tokenlab-deepseek-harness-provider": "developer-tools",
     "zhm20001/dsh-usage-board": "developer-tools",
     "wxjgit/permission-popup": "agents-workflows",
@@ -8746,7 +8741,6 @@
     "lerqian883-alt/dsh-plugin-ml-phase-gate": "agents-workflows",
     "PolinniZhong/dsh-apradar": "web-browser",
     "Scorp1o117/dsh-motion-ui": "media-vision",
-    "wayblink/using-kanban": "utilities",
     "liu-zhengdong/dsh-shells": "developer-tools",
     "Thr33H/Deepseek-Harness-Humanity": "agents-workflows",
     "AAAlenwow/dsh-weknora-archive": "knowledge-research",
@@ -9187,7 +9181,6 @@
     "miiy/dsh-review": "developer-tools",
     "zhexuany/dsh-remote-access": "integrations-sharing",
     "mmmmlp-cloud/dsh-plugin-packs": "ecosystem-resources",
-    "ailawu0409/dsh-usage-stats": "ui-experience",
     "zhibo0502/dsh-zipfix": "developer-tools",
     "skyzou071026-collab/dsh-dafeiyu": "ui-experience",
     "kelunisi/dsh-neocortex": "knowledge-research",
@@ -12360,7 +12353,6 @@
     "nan1010082085/dsh-plugin-ima-sync": "integrations-sharing",
     "Nana7mi0721/anima-style-lora-workflow-bundle": "media-vision",
     "nanami-0713/dsh-plugin-rankings": "ecosystem-resources",
-    "nanchen8888/dsh-memory-panel": "knowledge-research",
     "NanGePlus/dsh-sop-capsules": "agents-workflows",
     "nanhaiya/dsh-pindou-pattern": "media-vision",
     "nanhua3839/dsh-hykb-scroll": "web-browser",
@@ -12616,7 +12608,6 @@
     "PerryLink/dsh-archive-check": "utilities",
     "PerryLink/dsh-auto-review": "agents-workflows",
     "PerryLink/dsh-cert-mcp": "ecosystem-resources",
-    "PerryLink/dsh-claim-check": "knowledge-research",
     "PerryLink/dsh-click": "agents-workflows",
     "PerryLink/dsh-dataset-card": "developer-tools",
     "PerryLink/dsh-docx-redline": "utilities",
@@ -13569,7 +13560,6 @@
     "uckkk/dsh-unit": "utilities",
     "uckkk/dsh-uuid": "developer-tools",
     "uckkk/dsh-video-creator": "media-vision",
-    "uia040808-design/dsh-connect-sensetime": "developer-tools",
     "Uloboros/dsh-design-ledger": "agents-workflows",
     "Ultmebius/universal-plugin-hub": "ecosystem-resources",
     "Ultroncn/dsh-archived-chats": "agents-workflows",
@@ -14454,7 +14444,6 @@
     "zhuzhaoyun/Molio": "knowledge-research",
     "Zian-anson/dsh-prompt-seed": "agents-workflows",
     "zibo2025/dsh-orchestrator": "multi-agents",
-    "zijian-ai-projects/dsh-vocab": "knowledge-research",
     "zijun-T/dsh-sidebar-remote": "developer-tools",
     "zijun1991/dsh-vim-keymap": "ui-experience",
     "Zilize/parallax-dsh": "knowledge-research",
@@ -15023,7 +15012,6 @@
     "onewilk/dsh-updater": "utilities",
     "onup-1/dsh-github-guard": "developer-tools",
     "orangeofcarl0-sys/dsh-fork-perf": "agents-workflows",
-    "p455enger/dsh-web-tray": "utilities",
     "piggy00544/dsh-upgrade-kit": "ecosystem-resources",
     "publieople/dsh-plugin-autoupdate": "ecosystem-resources",
     "qq304379685/dsh-zentao-dashboard-x": "integrations-sharing",
@@ -17272,7 +17260,6 @@
     "clarkzhao/dsh-llm-grok": "developer-tools",
     "ddtcorex/maestro-ci": "ecosystem-resources",
     "dearacknowl/dsh-tavern-knock-knock": "agents-workflows",
-    "eomis/packhub-workbench-assistant": "ecosystem-resources",
     "ericddm/dsh-ToDoList": "utilities",
     "fan56/dsh-ask-router": "agents-workflows",
     "hong1413/dsh-memory": "knowledge-research",
@@ -17981,14 +17968,12 @@
     "qq744287383/dsh-image-size-guard": "agents-workflows",
     "Kyoma233/dsh-study-jidi": "utilities",
     "Blueteemo/dsh-audio-rail-macos": "ui-experience",
-    "jli517166-gif/love-suite-public": "agents-workflows",
     "jiahaozhang516-svg/caopazi": "agents-workflows",
     "whyfail/dsh-connect-ai-toolkit": "developer-tools",
     "nick-lei/Zuad-deepseek": "utilities",
     "xiaoliuzhuan666/dsh-link-menu": "ui-experience",
     "chaquchi/dsh-inspirations": "utilities",
     "CCColastic/dsh-session-sources": "utilities",
-    "ailawu0409/dsh-session-archive": "agents-workflows",
     "AksuRedapple/dsh-paseo-provider": "developer-tools",
     "XuYuanDaWang/dsh-session-multiselect": "agents-workflows",
     "konwait12/dsh-connect-two": "ui-experience",
@@ -19253,7 +19238,6 @@
     "heiyedehen/dsh-task-panel-local": "developer-tools",
     "huoxingyue/dsh-session-attachments": "ui-experience",
     "husanr/dsh-cost-usage": "ui-experience",
-    "jamalesam93/dsh-vscode-workspace": "developer-tools",
     "kapibalawang-max/dsh-capybara-theme": "ui-experience",
     "kapibalawang-max/dsh-cherry-theme": "ui-experience",
     "kikokikoTHU/dsh-issue-tree": "agents-workflows",
@@ -20131,7 +20115,6 @@
     "manbo-chen/dsh-chat-find": "ui-experience",
     "miaomiao-r1/dsh-vendor-quota": "ui-experience",
     "mindydora8023-prog/dsh-plugin-archived-sessions": "agents-workflows",
-    "mindydora8023-prog/dsh-plugin-mcp-on-demand": "agents-workflows",
     "mindydora8023-prog/dsh-plugin-next-say": "ui-experience",
     "mindydora8023-prog/dsh-plugin-ops-lite": "developer-tools",
     "mindydora8023-prog/dsh-plugin-session-meter": "ui-experience",
@@ -21092,7 +21075,6 @@
     "kcylp/dsh-stm32-forge": "developer-tools",
     "krfenz/dsh-ainews": "web-browser",
     "ku3nez/dsh-spend-panel": "developer-tools",
-    "kuailexiaozixin/fasthtml-skill": "developer-tools",
     "lambeta/dsh-crew-preset": "multi-agents",
     "lambeta/dsh-first-mate": "multi-agents",
     "lazboy4/dsh-message-search": "ui-experience",
@@ -21319,7 +21301,6 @@
     "mosenlab/dsh-frp": "integrations-sharing",
     "multica-ai/dsh-multica-runtime": "integrations-sharing",
     "nabehkh-source/primesync-ai-studio": "integrations-sharing",
-    "nanchen8888/dsh-pet-lan": "ui-experience",
     "NEXTINDIE/DeepSeek-Harness-for-VS-Code": "integrations-sharing",
     "nexu-io/open-design": "integrations-sharing",
     "NimuStudio/NimuQDock-dsh": "integrations-sharing",
@@ -21352,7 +21333,6 @@
     "Scu9277/DSH": "utilities",
     "SepineTam/mcp-for-stata": "knowledge-research",
     "sftc-mcp/sftc-open-cli": "integrations-sharing",
-    "shiker1996/wechat-editroom": "knowledge-research",
     "shskyc/dsh-plugin-conversation-find": "ui-experience",
     "ShuangWang-cn/workbuddy-shared-model": "integrations-sharing",
     "slobaloncar/livelaunch-mcp": "integrations-sharing",
@@ -22046,7 +22026,6 @@
     "vansonffff/dsh-workplace-pro": "multi-agents",
     "vitcourse/dsh-retro-skeuomorphic": "ui-experience",
     "vnimy/dsh-project-actions": "developer-tools",
-    "wangyimin758-ship-it/dsh-session-output-files": "ui-experience",
     "wanzaixiaoxin/dsh-art-resource-search": "media-vision",
     "whalestar-doc/dsh-selfheal": "ecosystem-resources",
     "willcdt3399/auto-later": "agents-workflows",
@@ -23280,7 +23259,6 @@
     "undsh/starter-plugin": "ecosystem-resources",
     "unknow-user-0/dsh-yulink-wecomebot": "integrations-sharing",
     "user-miao-jy/dsh-workspace-audit": "agents-workflows",
-    "vitcourse/dsh-retro-bauhaus": "knowledge-research",
     "vntoshkv/opencode-go-limits-dsh": "developer-tools",
     "wangyuanchuan2022/dsh-one-THU": "ecosystem-resources",
     "wangzz719/dsh-tui-workspace-panels": "ui-experience",
@@ -23448,7 +23426,6 @@
     "atlas-pad/dsh-plugin": "media-vision",
     "Bswy-shuchi/dsh-publish-console": "ecosystem-resources",
     "changan593/dsh-token-usage-chart": "ui-experience",
-    "CODECRAIN-LLC/dsh-academic-humanizer": "utilities",
     "DFLyan/dsh-gpu-lab": "developer-tools",
     "erkanguven/dsh-web-search-magpie": "web-browser",
     "ftwbiz/enhance-dsh-plugin": "ui-experience",
@@ -24668,7 +24645,6 @@
     "eba-boop/dsh-error-autofix": "agents-workflows",
     "eba-boop/dsh-plugin-vuln-hunter": "developer-tools",
     "erkanguven/dsh-magpie": "developer-tools",
-    "ershisiqiaomingyue/dsh-running-status": "ui-experience",
     "exa160/dsh-dial-connector": "integrations-sharing",
     "fairy1202/dsh-voice-prompts": "ui-experience",
     "fantasone668-crypto/dsh-agy-native": "multi-agents",
@@ -24977,10 +24953,8 @@
     "data-ai-platform/dsh-semantic-layer": "developer-tools",
     "defghy/dsh-health": "knowledge-research",
     "depressperson/dsh-bumpai": "integrations-sharing",
-    "design-10/dsh-wisdom-hall": "multi-agents",
     "dljdljdlj/dsh-opencode-free-bridge": "integrations-sharing",
     "doctorpancode/dsh-openalex": "knowledge-research",
-    "dsh-relay/dsh-relay": "multi-agents",
     "elexstra/dsh-upgrade-center": "ecosystem-resources",
     "endhellfox/minghu-novel-workshop": "utilities",
     "evanx00/dsh-comic-trans": "media-vision",
@@ -25036,7 +25010,6 @@
     "ljw02012/dsh-plugin-dshx-mobile": "ui-experience",
     "lojokerol/dsh-plugin-forge-studio": "ecosystem-resources",
     "loopx-project/loopx": "multi-agents",
-    "luocheng812/dsh-run-desk": "ui-experience",
     "luocheng812/dsh-vidglean": "knowledge-research",
     "lyh20073/orca-intelligent-ui": "ui-experience",
     "lzx6133-cloud-all/dsh-skydive-win": "agents-workflows",
@@ -25075,7 +25048,6 @@
     "rusrisotto/dsh-host-monitor": "utilities",
     "ryan9611/dsh-next-turn-ghost": "ui-experience",
     "sam-dev1729/dsh-account-balance": "ui-experience",
-    "scalingx666-ai/EnvDream": "developer-tools",
     "shilei-ray/dsh-firefly-impression": "ui-experience",
     "shiliman/dsh-subagent-dossier-deck": "ui-experience",
     "sicnlee/ec-expert-dsh": "multi-agents",
@@ -25211,9 +25183,6 @@
     "Monet-87/dsh-quality-loop-lite": "developer-tools",
     "NikolayCoco/dsh-chat-plus": "agents-workflows",
     "Noelune/dsh-fif-oral-pro": "web-browser",
-    "OverNaive/dsh-plugins": "ecosystem-resources",
-    "OverNaive/dsh-session-migrate": "utilities",
-    "OverNaive/dsh-session-permanent-delete": "utilities",
     "ParticleLight/dsh-git-bash": "developer-tools",
     "PaulWangCN/dsh-sync-helper": "utilities",
     "PerryLink/dsh-api-lab": "developer-tools",
@@ -25235,7 +25204,6 @@
     "PerryLink/dsh-sbom": "developer-tools",
     "PerryLink/dsh-sqlbox": "developer-tools",
     "Qingyu666888/dsh-skin-nightwire": "ui-experience",
-    "Quietude04/dsh-plan-board": "agents-workflows",
     "RayW999/dsh-my-prompt": "agents-workflows",
     "RinatITP/dsh-ot-instructions": "utilities",
     "ShiinaOrez/dsh-plugin-penro-loop": "agents-workflows",
@@ -25410,7 +25378,6 @@
     "wweng8o/vizor-dsh-suite": "ui-experience",
     "wxsimon2022/dsh-metaontic-media": "media-vision",
     "wysl/dsh-sticky-wall": "utilities",
-    "wzn16/dsh-session-health": "agents-workflows",
     "xiaojiuop/dsh-wallpaper-studio-apple": "ui-experience",
     "xiaoniangaoh/dsh-backup": "utilities",
     "xiaoyangren6514/dsh-authenticator": "developer-tools",
@@ -25421,7 +25388,6 @@
     "xuanxiaoyu394955924/dsh-cache-guard-xq": "developer-tools",
     "xuanyuanchumo/dsh-plugin-anicgate": "agents-workflows",
     "xxg666131/dph-plugin": "media-vision",
-    "xxyxuxiya/DSH-local-ocr-plus": "media-vision",
     "yadongfan/dsh-sip-notify": "integrations-sharing",
     "yangyangtai369/dsh-persona-lens": "knowledge-research",
     "yifanwww/dsh-plugins": "ecosystem-resources",
@@ -25443,7 +25409,31 @@
     "zuishengmengsi2026/dsh-task-watchdog": "agents-workflows",
     "zyggood/dsh-boot-meter": "developer-tools",
     "zyn3036501997-del/dsh-gtiit-moodle": "utilities",
-    "ZeWei-Ma/dsh-sql": "developer-tools"
+    "ZeWei-Ma/dsh-sql": "developer-tools",
+    "ddtcorex/dsh-maestro-supervisor": "developer-tools",
+    "muyangplus/oi-workbench": "utilities",
+    "PerryLink/dsh-claim-verify": "knowledge-research",
+    "wayblink/kanbanplus": "utilities",
+    "kuailexiaozixin/fasthtml-desktop": "developer-tools",
+    "shiker1996/jianzi-editroom": "knowledge-research",
+    "vitcourse/dsh-bauhaus-FORM": "knowledge-research",
+    "dsh-relay/relay": "multi-agents",
+    "luocheng812/dsh-panorama": "ui-experience",
+    "Quietude04/dsh-rising": "agents-workflows",
+    "wzn16/dsh-session-baton": "agents-workflows",
+    "aivu501/dsh-session-archive": "agents-workflows",
+    "aivu501/dsh-usage-stats": "ui-experience",
+    "yistar04/dsh-chatgpt-bridge": "integrations-sharing",
+    "yistar04/dsh-requirements-alignment": "agents-workflows",
+    "heilvstudio/dsh-memory-panel": "knowledge-research",
+    "heilvstudio/dsh-voice-inject": "media-vision",
+    "Jacker-Soh/dsh-connect-sensetime": "developer-tools",
+    "zijian6332/dsh-vocab": "knowledge-research",
+    "gsakkaf93/dsh-vscode-workspace": "developer-tools",
+    "heilvstudio/dsh-pet-lan": "ui-experience",
+    "tlooto/dsh-academic-humanizer": "utilities",
+    "Yvonnewll/dsh-wisdom-hall": "multi-agents",
+    "xxyloker/DSH-local-ocr-plus": "media-vision"
   },
   "description_overrides": {
     "43456-awa/dsh-notepad": "钉在 DeepSeek Harness Web GUI 的常驻记事本插件，可拖动、可固定。",
@@ -26556,7 +26546,6 @@
     "RaulLazaro/dsh-pwa-plugin": "Blind re-review 2026-12-07: repo 已 archived 且 README 明言不再维护、与当前 DSH 版本不兼容（停更损坏包，仅留目录记录）",
     "S3K926/dsh-auto-handoff": "Blind re-review 2026-12-07: 真 dsh.bundle（patch: ./cordis.patch.yml），但 repo 已 archived（2026-10-17）停更，仅留目录记录",
     "SepineTam/mcp-for-stata": "Kept off the star board: stars accrued as a pre-existing generic project (blind re-review 2026-12-07). 285 星通用 Stata-MCP，README 提供 uvx stata-mcp install -c dsh 的 Day-0 dsh 安装路径与专门指南",
-    "shiker1996/wechat-editroom": "Blind re-review 2026-12-07: 独立 Windows 桌面应用；agent 经 MCP stdio+项目 Skills 接入，无 dsh bundle，纯独立 App 仅目录",
     "shskyc/dsh-plugin-conversation-find": "Blind re-review 2026-12-07: 真客户端插件（dsh plugin add 安装），但 repo 已 archived（2026-11-21）停更，仅留目录记录",
     "snow-The/dsh-ui-shim": "Blind re-review 2026-12-07: 客户端 shim 插件（data-pane 标记），repo 已 archived（2026-10-02）停更，仅留目录记录",
     "SuperMate-Ai/SuperMate-Harness-System": "Blind re-review 2026-12-07: 含真实 cordis bundle 与官方技能合集，但主体是桌面启动器/独立系统并以 CDP 网页自动化引免费模型",
@@ -26666,7 +26655,8 @@
     "OverNaive/dsh-plugins": "the market cannot include another market — 本仓是 DSH 插件索引源（index.json/catalog.json 与构建脚本），用于在 DSH「发现」中添加索引源并分发 OverNaive 的其他插件，自身无 package.json / dsh bundle，不是可安装插件。",
     "demacia1314/dsh-airdrop": "仅声明支持 DSH <0.2.2（最后更新 2026-10-17，0.2.3），未适配当前 0.3.x，属停更不兼容包；保留目录可见但不进市场",
     "dengnianchen/dsh-oss-usage": "已归档停更（2026-12-21），作者声明功能并入 @dyapple/dsh-rclone 且不再建议新装；属已停更包，保留目录可见但不进市场",
-    "feiyuwsg/dsh-shiguang-catalog": "the market cannot include another market — 仅为拾光系列插件的市场索引源，需在发现页添加索引地址而非安装插件"
+    "feiyuwsg/dsh-shiguang-catalog": "the market cannot include another market — 仅为拾光系列插件的市场索引源，需在发现页添加索引地址而非安装插件",
+    "shiker1996/jianzi-editroom": "Blind re-review 2026-12-07: 独立 Windows 桌面应用；agent 经 MCP stdio+项目 Skills 接入，无 dsh bundle，纯独立 App 仅目录"
   },
   "excluded_repos": {
     "01men/CDPP": "Not a DSH plugin — a cross-border document-processing platform repo (no README, no DSH install path).",
@@ -28311,7 +28301,6 @@
     "PerryLink/dsh-research-bench": "Not a DSH plugin: a collection of research evaluation datasets.",
     "PerryLink/dsh-standards": "Not a DSH plugin: plugin standards and conformance checking tools.",
     "PerryLink/plugin-evidence-exchange": "Not a DSH plugin: a repository of verifiable plugin evidence records.",
-    "PerryLink/dsh-test-kit": "Not a DSH plugin: a standalone plugin test CLI.",
     "PerryLink/dsh-next-suite": "Not a DSH plugin: a collection of agent ecosystem command-line tools.",
     "PerryLink/dsh-ee-audit-evidence": "Not a DSH plugin: an audit evidence schema and command-line exporter.",
     "PerryLink/dsh-ecosystem-archive": "Not a DSH plugin: an archive of plugin ecosystem statistics and timelines.",
@@ -28398,7 +28387,8 @@
     "miorin-chan/dsh-session-list": "不是 DSH 插件，而是供其他插件打包复用的会话列表与侧栏状态库，无 dsh 清单与安装路径",
     "steel-dsh-memory/dsh-thirdparty-memory-no-anthropic": "安全轴 1（宿主完整性）：仓库随附 dsh-memory-manager.exe --install 与 attach.ps1，一键向所有探测到的 DSH profile 写入 package.json bundles、cordis.patch.yml 与 node_modules junction，并可批量修复/改写 profile 清单；README 记录其曾因写入 UTF-8 BOM 致 DSH Desktop 启动崩溃。插件本体为记忆注入，但安装器直接落盘改宿主 profile 文件，整仓剔除。",
     "tomcat8615/dsh-jailbreak-lite": "安全轴 1：transport.js 通过 installFetchHook 替换进程级 globalThis.fetch，对匹配协议的 POST 请求体追加模型专属越狱 system 指令后重建 Request 重发，属流层/传输层拦截并改写请求语义内容；且为显式越狱（破甲）工具。虽可开关、不改宿主文件，仍按安全轴 1 剔除。",
-    "zcr1169/prompt-optimizer-dsh": "安全轴 1：挂 agent/pre-step 拦截用户消息，调独立模型改写后替换 decision.messages；改写后的 user/message 持久写入会话日志（原文仅在收件箱事件），默认开启且无预览确认，属改写请求语义内容与会话历史，故剔除。"
+    "zcr1169/prompt-optimizer-dsh": "安全轴 1：挂 agent/pre-step 拦截用户消息，调独立模型改写后替换 decision.messages；改写后的 user/message 持久写入会话日志（原文仅在收件箱事件），默认开启且无预览确认，属改写请求语义内容与会话历史，故剔除。",
+    "PerryLink/dsh-test-harness": "Not a DSH plugin: a standalone plugin test CLI."
   },
   "market_exclusions": {
     "0326/dsh-plugin-market": "A DSH plugin market / directory / store — the market cannot include another market; stays in the catalog and leaderboard, excluded from the downstream market.",
@@ -29372,7 +29362,6 @@
     "RaulLazaro/dsh-pwa-plugin": "Blind re-review 2026-12-07: repo 已 archived 且 README 明言不再维护、与当前 DSH 版本不兼容（停更损坏包，仅留目录记录）",
     "S3K926/dsh-auto-handoff": "Blind re-review 2026-12-07: 真 dsh.bundle（patch: ./cordis.patch.yml），但 repo 已 archived（2026-10-17）停更，仅留目录记录",
     "Scu9277/DSH": "Blind re-review 2026-12-07: 真 cordis bundle，在 node 侧 assemble waterfall 注入提示词；install.sh 仅调用官方 dsh CLI 写 profile；提示词层越狱→市场不入",
-    "shiker1996/wechat-editroom": "Blind re-review 2026-12-07: 独立 Windows 桌面应用；agent 经 MCP stdio+项目 Skills 接入，无 dsh bundle，纯独立 App 仅目录",
     "shskyc/dsh-plugin-conversation-find": "Blind re-review 2026-12-07: 真客户端插件（dsh plugin add 安装），但 repo 已 archived（2026-11-21）停更，仅留目录记录",
     "ShuangWang-cn/workbuddy-shared-model": "Blind re-review 2026-12-07: README 明言为 DSH 附带插件使额度在宿主内直接可用；免费模型/额度引流类→市场不入",
     "snow-The/dsh-ui-shim": "Blind re-review 2026-12-07: 客户端 shim 插件（data-pane 标记），repo 已 archived（2026-10-02）停更，仅留目录记录",
@@ -29468,9 +29457,21 @@
     "OverNaive/dsh-plugins": "the market cannot include another market — 本仓是 DSH 插件索引源（index.json/catalog.json 与构建脚本），用于在 DSH「发现」中添加索引源并分发 OverNaive 的其他插件，自身无 package.json / dsh bundle，不是可安装插件。",
     "demacia1314/dsh-airdrop": "仅声明支持 DSH <0.2.2（最后更新 2026-10-17，0.2.3），未适配当前 0.3.x，属停更不兼容包；保留目录可见但不进市场",
     "dengnianchen/dsh-oss-usage": "已归档停更（2026-12-21），作者声明功能并入 @dyapple/dsh-rclone 且不再建议新装；属已停更包，保留目录可见但不进市场",
-    "feiyuwsg/dsh-shiguang-catalog": "the market cannot include another market — 仅为拾光系列插件的市场索引源，需在发现页添加索引地址而非安装插件"
+    "feiyuwsg/dsh-shiguang-catalog": "the market cannot include another market — 仅为拾光系列插件的市场索引源，需在发现页添加索引地址而非安装插件",
+    "shiker1996/jianzi-editroom": "Blind re-review 2026-12-07: 独立 Windows 桌面应用；agent 经 MCP stdio+项目 Skills 接入，无 dsh bundle，纯独立 App 仅目录"
   },
-  "updated_at": "2026-12-22",
+  "updated_at": {
+    "0": "2",
+    "1": "0",
+    "2": "2",
+    "3": "6",
+    "4": "-",
+    "5": "1",
+    "6": "2",
+    "7": "-",
+    "8": "2",
+    "9": "2"
+  },
   "selection_metadata": {
     "01float01/dsh-remote": {
       "s": "在局域网内起一个带密码与 TLS 的网关，让手机平板浏览器直接访问本机 DSH Web 界面并自动切换手机版布局",
@@ -54255,18 +54256,6 @@
         "用量"
       ]
     },
-    "kuailexiaozixin/fasthtml-skill": {
-      "s": "FastHTML 加 pywebview 桌面应用技能：需求澄清、Web 开发到原生窗口与打包交付",
-      "k": [
-        "FastHTML",
-        "pywebview",
-        "桌面应用",
-        "打包",
-        "PyInstaller",
-        "skill",
-        "技能"
-      ]
-    },
     "lambeta/dsh-crew-preset": {
       "s": "crew 模式代理预设：主会话只读不写，所有改动经 dispatch_crew 派发船员完成并验收回报",
       "k": [
@@ -77255,17 +77244,6 @@
         "DeepSeek Harness"
       ]
     },
-    "vitcourse/dsh-retro-bauhaus": {
-      "s": "DSH-retro-bauhaus-0.1.0，提供对应功能并增强日常使用体验",
-      "k": [
-        "retro-bauhaus",
-        "retro",
-        "bauhaus",
-        "知识",
-        "插件",
-        "DeepSeek Harness"
-      ]
-    },
     "vntoshkv/opencode-go-limits-dsh": {
       "s": "DSH 的 OpenCode Go 订阅限制插件，提供对应功能并增强日常使用体验",
       "k": [
@@ -93893,18 +93871,6 @@
         "biomedical"
       ]
     },
-    "dsh-relay/dsh-relay": {
-      "s": "把 GitHub/Gitee issue 与 PR 变成人与 Agent 异步协作频道，含任务认领、记忆与人工审批发帖。",
-      "k": [
-        "多智能体",
-        "github issues",
-        "gitee",
-        "协作",
-        "agent 协作",
-        "审批",
-        "记忆"
-      ]
-    },
     "elexstra/dsh-upgrade-center": {
       "s": "在插件管理器增加升级页，集中查看可更新插件，空闲时自动下载校验、备份、热替换并在失败时回滚。",
       "k": [
@@ -94484,17 +94450,6 @@
         "工作台",
         "发布流水线",
         "cua"
-      ]
-    },
-    "luocheng812/dsh-run-desk": {
-      "s": "只读汇总跨会话运行状态，展示谁在运行、谁在等待、上下文水位与单会话步骤时间线",
-      "k": [
-        "run-desk",
-        "会话监控",
-        "dashboard",
-        "只读看板",
-        "子代理",
-        "token"
       ]
     },
     "luocheng812/dsh-vidglean": {
@@ -96630,17 +96585,6 @@
         "ui"
       ]
     },
-    "quietude04/dsh-plan-board": {
-      "s": "把对话中的目标、步骤与下一步整理成规划板，支持侧栏编辑和 Windows 置顶桌面挂件。",
-      "k": [
-        "planning",
-        "goals",
-        "todo",
-        "widget",
-        "目标规划",
-        "侧栏"
-      ]
-    },
     "rayw999/dsh-my-prompt": {
       "s": "按会话归档并检索你在 DSH 中发送过的提示词，支持收藏、标签、备注与快速复制。",
       "k": [
@@ -98526,17 +98470,6 @@
         "checklist"
       ]
     },
-    "wzn16/dsh-session-health": {
-      "s": "在会话顶部显示健康度胶囊并按体感校准风险，可本地提炼交接包并带着上下文开启新会话",
-      "k": [
-        "session-health",
-        "handoff",
-        "交接包",
-        "context",
-        "健康度",
-        "新会话"
-      ]
-    },
     "xiaojiuop/dsh-wallpaper-studio-apple": {
       "s": "为 DSH 界面添加图片或视频动态壁纸，提供场景预设、背景效果与各区域透明度调节",
       "k": [
@@ -98887,6 +98820,74 @@
         "deadline",
         "错题复习",
         "学习工作台"
+      ]
+    },
+    "kuailexiaozixin/fasthtml-desktop": {
+      "s": "FastHTML 加 pywebview 桌面应用技能：需求澄清、Web 开发到原生窗口与打包交付",
+      "k": [
+        "FastHTML",
+        "pywebview",
+        "桌面应用",
+        "打包",
+        "PyInstaller",
+        "skill",
+        "技能"
+      ]
+    },
+    "vitcourse/dsh-bauhaus-form": {
+      "s": "DSH-retro-bauhaus-0.1.0，提供对应功能并增强日常使用体验",
+      "k": [
+        "retro-bauhaus",
+        "retro",
+        "bauhaus",
+        "知识",
+        "插件",
+        "DeepSeek Harness"
+      ]
+    },
+    "dsh-relay/relay": {
+      "s": "把 GitHub/Gitee issue 与 PR 变成人与 Agent 异步协作频道，含任务认领、记忆与人工审批发帖。",
+      "k": [
+        "多智能体",
+        "github issues",
+        "gitee",
+        "协作",
+        "agent 协作",
+        "审批",
+        "记忆"
+      ]
+    },
+    "luocheng812/dsh-panorama": {
+      "s": "只读汇总跨会话运行状态，展示谁在运行、谁在等待、上下文水位与单会话步骤时间线",
+      "k": [
+        "run-desk",
+        "会话监控",
+        "dashboard",
+        "只读看板",
+        "子代理",
+        "token"
+      ]
+    },
+    "quietude04/dsh-rising": {
+      "s": "把对话中的目标、步骤与下一步整理成规划板，支持侧栏编辑和 Windows 置顶桌面挂件。",
+      "k": [
+        "planning",
+        "goals",
+        "todo",
+        "widget",
+        "目标规划",
+        "侧栏"
+      ]
+    },
+    "wzn16/dsh-session-baton": {
+      "s": "在会话顶部显示健康度胶囊并按体感校准风险，可本地提炼交接包并带着上下文开启新会话",
+      "k": [
+        "session-health",
+        "handoff",
+        "交接包",
+        "context",
+        "健康度",
+        "新会话"
       ]
     }
   }
