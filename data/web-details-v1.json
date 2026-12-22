@@ -1,0 +1,473 @@
+{
+  "schemaVersion": 1,
+  "plugins": {
+    "xrn1997/dsh-session-delete": {
+      "source": "https://github.com/xrn1997/dsh-session-delete#readme",
+      "checkedAt": "2026-12-22",
+      "zh": {
+        "title": "DeepSeek Harness 会话删除与恢复",
+        "sections": [
+          {
+            "heading": "安装后怎么用",
+            "text": "启用插件后，从 DSH 会话行的「⋯」菜单将会话移入回收站。要找回会话，打开侧栏的「回收站」，预览会话后选择「恢复」。"
+          },
+          {
+            "heading": "删除范围与恢复条件",
+            "text": "会话组包含子会话，组内有任务仍在运行时需要先停止。回收站保存在本机，条目不会自动过期。彻底删除会单独要求确认，完成后无法通过回收站恢复。"
+          },
+          {
+            "heading": "运行要求",
+            "text": "作者文档要求 Node.js 24 或更新版本。DSH 版本范围见本页安装元数据。"
+          }
+        ]
+      },
+      "en": {
+        "title": "Delete and restore DeepSeek Harness sessions",
+        "sections": [
+          {
+            "heading": "Using the session trash",
+            "text": "After enabling the plugin, open the session row menu and move the session to Trash. To retrieve it, open Trash in the sidebar, preview the session and choose Restore."
+          },
+          {
+            "heading": "Deletion and recovery",
+            "text": "A session group includes child sessions. Stop any running member before moving the group. Trash stays on the host and does not expire. Permanent deletion asks for confirmation and removes the recovery option."
+          },
+          {
+            "heading": "Runtime requirements",
+            "text": "The author documents Node.js 24 or later. See the install metadata on this page for the supported DSH range."
+          }
+        ]
+      }
+    },
+    "tranquillitatis-lab/dsh-live-compact": {
+      "source": "https://github.com/Tranquillitatis-Lab/dsh-live-compact#readme",
+      "checkedAt": "2026-12-22",
+      "zh": {
+        "title": "dsh-live-compact 上下文压缩",
+        "sections": [
+          {
+            "heading": "适用场景",
+            "text": "连续调试、阅读代码或处理长任务时，已完成的轮次会累积上下文。Live Compact 可压缩其中的历史内容，并尽量保留模型可复用的前缀缓存。"
+          },
+          {
+            "heading": "使用前核对",
+            "text": "先核对 DSH 兼容范围，再在测试会话中观察压缩前后的上下文占用与摘要能否保留关键决策。实际节省量取决于会话内容与模型的缓存行为。"
+          }
+        ]
+      },
+      "en": {
+        "title": "dsh-live-compact context compaction",
+        "sections": [
+          {
+            "heading": "When to use it",
+            "text": "Long debugging, code reading and implementation sessions accumulate completed turns. Live Compact summarizes completed content while aiming to preserve the reusable model cache prefix."
+          },
+          {
+            "heading": "What to check",
+            "text": "Confirm host compatibility, then compare context usage and the preservation of key decisions in a test conversation. Savings depend on the conversation and the provider’s cache behavior."
+          }
+        ]
+      }
+    },
+    "lockybee/dsh-douyin-agent": {
+      "source": "https://github.com/LockyBee/dsh-douyin-agent#readme",
+      "checkedAt": "2026-12-22",
+      "zh": {
+        "title": "dsh-douyin-browser-local 抖音助手",
+        "sections": [
+          {
+            "heading": "插件入口",
+            "text": "启用后在 DSH 的「设置 → 刷抖音」配置观看任务与日报。GitHub 仓库名为 dsh-douyin-agent，市场中的 npm 安装名为 dsh-douyin-browser-local。"
+          },
+          {
+            "heading": "环境要求",
+            "text": "插件运行在 Windows 上，使用 Microsoft Edge。涉及画面理解的任务需要在 DSH 中选用支持图片输入的模型。"
+          }
+        ]
+      },
+      "en": {
+        "title": "dsh-douyin-browser-local Douyin assistant",
+        "sections": [
+          {
+            "heading": "Where to find it",
+            "text": "After enabling the plugin, open the Douyin settings section in DSH to configure viewing tasks and daily reports. The repository is dsh-douyin-agent and its npm install name is dsh-douyin-browser-local."
+          },
+          {
+            "heading": "Requirements",
+            "text": "The plugin runs on Windows with Microsoft Edge. Image-understanding tasks require an image-capable model configured in DSH."
+          }
+        ]
+      }
+    },
+    "fourzkw/dsh-drawai": {
+      "source": "https://github.com/fourzkw/dsh-drawai#readme",
+      "checkedAt": "2026-12-22",
+      "zh": {
+        "title": "dsh-drawai 可编辑绘图",
+        "sections": [
+          {
+            "heading": "从哪里开始",
+            "text": "在 DSH 中打开 DrawAI 工作区，先用一句话描述流程和节点，再让 Agent 生成图。随后在画布上调整节点、连线和位置。"
+          },
+          {
+            "heading": "适用场景",
+            "text": "可用于流程图、架构图和需要反复调整的图稿。需要团队继续编辑时，优先保存可编辑工程，同时按交付用途导出预览。"
+          }
+        ]
+      },
+      "en": {
+        "title": "dsh-drawai editable diagrams",
+        "sections": [
+          {
+            "heading": "Getting started",
+            "text": "Open DrawAI in DSH, describe the flow and its nodes, and ask the agent for a first draft. Refine nodes, connections and layout from the canvas."
+          },
+          {
+            "heading": "What it is useful for",
+            "text": "Use it for process flows, architecture diagrams and diagrams that need revisions. Save the editable project for collaboration and export a preview for sharing."
+          }
+        ]
+      }
+    },
+    "hellohub1212/dsh-windows-mcp": {
+      "source": "https://github.com/helloHub1212/dsh-windows-mcp#readme",
+      "checkedAt": "2026-12-22",
+      "zh": {
+        "title": "dsh-windows-mcp Windows 桌面自动化插件",
+        "sections": [
+          {
+            "heading": "安装后检查",
+            "text": "插件在 DSH 中接入 CursorTouch 的 Windows-MCP。按作者说明检查本机依赖，再用插件提供的 windows_mcp_doctor 查看实际注册的工具。"
+          },
+          {
+            "heading": "权限与接入方式",
+            "text": "该插件提供 DSH 内的 Computer Use 开关，默认关闭。自行管理 MCP 配置时，可查看关联的 Windows MCP 服务页，核对独立启动所需的环境。"
+          }
+        ]
+      },
+      "en": {
+        "title": "dsh-windows-mcp Windows desktop automation plugin",
+        "sections": [
+          {
+            "heading": "After installation",
+            "text": "The plugin connects DSH to CursorTouch Windows-MCP. Check the local dependencies and use its windows_mcp_doctor command to inspect the tools actually registered."
+          },
+          {
+            "heading": "Permissions and setup",
+            "text": "The plugin integrates a Computer Use switch that starts off. The linked Windows MCP page covers prerequisites for setting up the server directly."
+          }
+        ]
+      },
+      "related": [
+        {
+          "kind": "mcp",
+          "id": "windows-mcp"
+        }
+      ]
+    },
+    "cloader/dsh-taskboard": {
+      "source": "https://github.com/cloader/dsh-taskboard#readme",
+      "checkedAt": "2026-12-22",
+      "zh": {
+        "title": "dsh-taskboard 工作区任务看板",
+        "sections": [
+          {
+            "heading": "适用场景",
+            "text": "把工作区中的实现、复核和交付事项拆成任务卡，在同一处跟踪进度。可先用一个小任务检查任务录入、状态更新和结果回顾是否符合团队流程。"
+          },
+          {
+            "heading": "项目识别",
+            "text": "本项目的包名为 dsh-taskboard，仓库由 cloader 维护。关联的 DSH Task Board 详情页介绍了另一套带人工审核的工作流。"
+          }
+        ]
+      },
+      "en": {
+        "title": "dsh-taskboard workspace task board",
+        "sections": [
+          {
+            "heading": "When to use it",
+            "text": "Turn implementation, review and delivery work into cards, then track progress from the workspace. Start with a small task and check how creation, status changes and review fit your process."
+          },
+          {
+            "heading": "Project identity",
+            "text": "This project installs as dsh-taskboard and is maintained by cloader. See the linked DSH Task Board page for a separate workflow built around human review."
+          }
+        ]
+      },
+      "related": [
+        {
+          "kind": "plugin",
+          "id": "scwlkq/dsh-task-board"
+        }
+      ]
+    },
+    "scwlkq/dsh-task-board": {
+      "source": "https://github.com/deepseek-ai/deepseek-harness/discussions/2313",
+      "checkedAt": "2026-12-22",
+      "zh": {
+        "title": "DSH Task Board 持久化任务看板",
+        "sections": [
+          {
+            "heading": "从任务创建到归档",
+            "text": "在 DSH Web 的任务面板创建任务并交给 Agent。Agent 提交结果后由人工审核，审核人可以标记完成，或补充反馈后让 Agent 重试。"
+          },
+          {
+            "heading": "适用场景",
+            "text": "需要把 Agent 执行与人工验收放在同一个流程时，可用一张小任务卡验证派发、提交和退回。安装目标对应 scwlkq/dsh-task-board。"
+          }
+        ]
+      },
+      "en": {
+        "title": "DSH Task Board for persistent tasks and review",
+        "sections": [
+          {
+            "heading": "From creation to archive",
+            "text": "Create a task from the board in DSH Web and assign it to an agent. Once the agent submits its result, a reviewer can accept it or provide feedback and send it back for another attempt."
+          },
+          {
+            "heading": "When to use it",
+            "text": "Try a small task from assignment through submission and review if your workflow combines agent execution with human acceptance. The install target belongs to scwlkq/dsh-task-board."
+          }
+        ]
+      },
+      "related": [
+        {
+          "kind": "plugin",
+          "id": "cloader/dsh-taskboard"
+        }
+      ]
+    },
+    "averyjohnkucan-arch/dsh-strata": {
+      "source": "https://github.com/averyjohnkucan-arch/dsh-strata#readme",
+      "checkedAt": "2026-12-22",
+      "zh": {
+        "title": "Strata 本地模型接入 DeepSeek Harness",
+        "sections": [
+          {
+            "heading": "启用后怎么用",
+            "text": "安装并启用 Strata 后，打开 DSH 的「设置 → 模型」，配置本地模型文件和运行参数，加载模型后再从 DSH 的模型选择器使用。"
+          },
+          {
+            "heading": "安装前检查",
+            "text": "模型权重需要单独准备。按源仓库检查目标模型格式、硬件和运行时支持。通过 GitHub 安装时，项目文档说明启用后会下载对应运行时。"
+          }
+        ]
+      },
+      "en": {
+        "title": "Strata local models for DeepSeek Harness",
+        "sections": [
+          {
+            "heading": "Using the provider",
+            "text": "Install and enable Strata, then open Settings → Models in DSH. Configure the local model files and runtime settings, load the model and select it in the DSH model picker."
+          },
+          {
+            "heading": "Before installing",
+            "text": "Prepare model weights separately. Check supported model formats, hardware and runtime requirements in the repository. The author documents a runtime download on enable for GitHub installations."
+          }
+        ]
+      }
+    }
+  },
+  "skills": {
+    "vercel-labs/skills/find-skills": {
+      "source": "https://github.com/vercel-labs/skills/blob/main/skills/find-skills/SKILL.md",
+      "checkedAt": "2026-12-22",
+      "zh": {
+        "title": "find-skills 技能检索",
+        "sections": [
+          {
+            "heading": "输入与产出",
+            "text": "提供任务、运行环境和偏好，技能会搜索相关 Agent Skills，并给出候选、来源和安装方式。"
+          },
+          {
+            "heading": "调用示例",
+            "text": "请找适合审查 React 页面无障碍问题的技能，列出来源仓库与安装条件，先让我选择。"
+          }
+        ]
+      },
+      "en": {
+        "title": "find-skills for discovering Agent Skills",
+        "sections": [
+          {
+            "heading": "Inputs and outputs",
+            "text": "Describe the task, environment and constraints. The skill searches for relevant Agent Skills and returns candidates, source repositories and install options."
+          },
+          {
+            "heading": "Example request",
+            "text": "Find a skill for reviewing accessibility in React pages, show its source and prerequisites, and let me choose before installing."
+          }
+        ]
+      }
+    },
+    "vercel-labs/agent-browser/agent-browser": {
+      "source": "https://github.com/vercel-labs/agent-browser/blob/main/skills/agent-browser/SKILL.md",
+      "checkedAt": "2026-12-22",
+      "zh": {
+        "title": "agent-browser 浏览器操作技能",
+        "sections": [
+          {
+            "heading": "所需环境",
+            "text": "在 DSH 的执行环境中准备 agent-browser CLI 和可用浏览器。技能提供页面导航、元素定位和截图等操作的使用方法。"
+          },
+          {
+            "heading": "调用示例",
+            "text": "打开本地预览，确认登录页的邮箱输入框与提交按钮可访问，记录结果并截图。"
+          }
+        ]
+      },
+      "en": {
+        "title": "agent-browser browser workflow skill",
+        "sections": [
+          {
+            "heading": "Prerequisites",
+            "text": "Make the agent-browser CLI and a supported browser available in the DSH execution environment. The skill guides navigation, element lookup and screenshots."
+          },
+          {
+            "heading": "Example request",
+            "text": "Open the local preview, check that the login email field and submit button are accessible, report the result and capture a screenshot."
+          }
+        ]
+      },
+      "related": [
+        {
+          "kind": "mcp",
+          "id": "playwright"
+        }
+      ]
+    },
+    "vercel-labs/agent-skills/vercel-react-best-practices": {
+      "source": "https://github.com/vercel-labs/agent-skills/blob/main/skills/react-best-practices/SKILL.md",
+      "checkedAt": "2026-12-22",
+      "zh": {
+        "title": "Vercel React 性能审查技能",
+        "sections": [
+          {
+            "heading": "输入与产出",
+            "text": "提供 React 或 Next.js 的页面、组件或改动范围。技能可帮助检查请求瀑布、客户端包体积和不必要的渲染，并按影响给出修订建议。"
+          },
+          {
+            "heading": "调用示例",
+            "text": "审查当前页面的组件改动，按影响列出可能延迟首屏的串行请求和可拆分依赖，附文件位置。"
+          }
+        ]
+      },
+      "en": {
+        "title": "Vercel React performance review skill",
+        "sections": [
+          {
+            "heading": "Inputs and outputs",
+            "text": "Provide a React or Next.js page, component or change set. The skill helps identify request waterfalls, client bundle costs and avoidable renders, then prioritizes changes."
+          },
+          {
+            "heading": "Example request",
+            "text": "Review this page change for serial requests and dependencies that delay the first render. Include file locations and rank the findings by impact."
+          }
+        ]
+      }
+    }
+  },
+  "mcp": {
+    "context7": {
+      "source": "https://github.com/upstash/context7#readme",
+      "checkedAt": "2026-12-22",
+      "zh": {
+        "title": "Context7 文档检索 MCP",
+        "sections": [
+          {
+            "heading": "适用场景",
+            "text": "在 DSH 中查询项目依赖的官方文档。提问时提供库名、当前版本和具体 API，让返回的示例与现有依赖对应。"
+          },
+          {
+            "heading": "连接验证",
+            "text": "在 MCP 管理中探测远程端点，看到对应的文档查询工具后，使用一个已知库核对结果。精选配置支持填写可选 API Key 提高配额。"
+          }
+        ]
+      },
+      "en": {
+        "title": "Context7 documentation lookup MCP",
+        "sections": [
+          {
+            "heading": "When to use it",
+            "text": "Look up official documentation for a project dependency in DSH. Include the library name, current version and specific API so returned examples match the project."
+          },
+          {
+            "heading": "Connection check",
+            "text": "Probe the remote endpoint in the MCP manager. Once its documentation tools appear, try a known library. The catalog configuration accepts an optional API key for higher limits."
+          }
+        ]
+      }
+    },
+    "playwright": {
+      "source": "https://github.com/microsoft/playwright-mcp#readme",
+      "checkedAt": "2026-12-22",
+      "zh": {
+        "title": "Playwright MCP 浏览器测试",
+        "sections": [
+          {
+            "heading": "适用场景",
+            "text": "让 Agent 打开应用、操作控件并读取无障碍快照。可用于检查表单、导航和同一浏览器会话内的页面状态。"
+          },
+          {
+            "heading": "连接验证",
+            "text": "确认 DSH 所在环境能够启动 Node.js 和浏览器，然后在 MCP 管理中探测连接。先打开本机测试页并读取标题或无障碍快照，确认浏览器和工具都可用。"
+          }
+        ]
+      },
+      "en": {
+        "title": "Playwright MCP for browser testing",
+        "sections": [
+          {
+            "heading": "When to use it",
+            "text": "Let the agent open an application, operate controls and read accessibility snapshots. It works for form checks, navigation and page state within a browser session."
+          },
+          {
+            "heading": "Connection check",
+            "text": "Make Node.js and a browser available where DSH runs and probe the MCP connection. Open a local test page and read its title or accessibility snapshot to verify the browser and tools."
+          }
+        ]
+      },
+      "related": [
+        {
+          "kind": "skill",
+          "id": "vercel-labs/agent-browser/agent-browser"
+        }
+      ]
+    },
+    "windows-mcp": {
+      "source": "https://github.com/CursorTouch/Windows-MCP#readme",
+      "checkedAt": "2026-12-22",
+      "zh": {
+        "title": "Windows MCP 桌面应用控制",
+        "sections": [
+          {
+            "heading": "适用场景",
+            "text": "在 Windows 宿主上检查和操作桌面应用。可以先打开测试窗口，再让 Agent 读取窗口或界面元素，确认服务识别到预期应用。"
+          },
+          {
+            "heading": "连接验证",
+            "text": "确认 DSH 所在的 Windows 环境可执行 uvx，再探测本地 MCP 服务。需要通过 DSH 插件管理依赖与 Computer Use 权限时，可查看关联插件。"
+          }
+        ]
+      },
+      "en": {
+        "title": "Windows MCP for desktop applications",
+        "sections": [
+          {
+            "heading": "When to use it",
+            "text": "Inspect or operate desktop applications on a Windows host. Start with a test window and ask the agent to read its window or interface elements to confirm it sees the intended application."
+          },
+          {
+            "heading": "Connection check",
+            "text": "Verify that uvx is available to DSH on Windows before probing the local server. See the linked DSH plugin if you want its integrated dependency and Computer Use controls."
+          }
+        ]
+      },
+      "related": [
+        {
+          "kind": "plugin",
+          "id": "hellohub1212/dsh-windows-mcp"
+        }
+      ]
+    }
+  }
+}

@@ -34,6 +34,7 @@ on:
       - 'data/ecosystem.json'
       - 'data/npm-downloads.json'
       - 'data/plugin-selection-meta.json'
+      - 'data/web-details-v1.json'
       - 'scripts/fetch-npm-downloads.mjs'
       - 'scripts/safe-market-catalog.mjs'
       - 'scripts/publish-npm-feed.mjs'

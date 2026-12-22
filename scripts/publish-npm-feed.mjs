@@ -14,7 +14,7 @@
 // Versioning is calver 0.YYYYMMDD.N — one data snapshot per day,
 // patch bumps for intraday republications.
 //
-// Idempotency: the data digest (sha256 over all three files) rides along as
+// Idempotency: the data digest rides along as
 // a `feedDigest` field in package.json. Before publishing, the registry's
 // latest version is checked — same digest and homepage mean nothing changed and the run
 // is a no-op, so the daily workflow hook never piles up empty versions.
@@ -49,12 +49,43 @@ for (const script of ['validate-packages.mjs', 'validate-market-catalog.mjs']) {
   if (result.status !== 0) process.exit(result.status ?? 1);
 }
 
-const files = ['data/packages.json', 'data/market-catalog-v4.json'];
+const webDetailsPath = 'data/web-details-v1.json';
+const files = ['data/packages.json', 'data/market-catalog-v4.json', webDetailsPath];
 const catalog = await readSafeMarketCatalog(new URL('../', import.meta.url));
 const compactCatalog = buildCompactMarketCatalog(catalog);
 const packagesRaw = await readFile(resolve(root, 'data/packages.json'), 'utf8');
 const selectionMetaRaw = await readFile(resolve(root, 'data/plugin-selection-meta.json'), 'utf8');
 const selectionMeta = JSON.parse(selectionMetaRaw);
+const webDetails = JSON.parse(await readFile(resolve(root, webDetailsPath), 'utf8'));
+if (webDetails.schemaVersion !== 1) throw new Error('Invalid web details schema version');
+const detailTypes = { plugins: /^[a-z0-9._-]+\/[a-z0-9._-]+$/, skills: /^[a-z0-9._-]+\/[a-z0-9._-]+\/[a-z0-9._-]+$/, mcp: /^[a-z0-9._-]+$/ };
+for (const [kind, idPattern] of Object.entries(detailTypes)) {
+  const records = webDetails[kind];
+  if (!records || Array.isArray(records) || typeof records !== 'object') {
+    throw new Error(`Invalid web details collection: ${kind}`);
+  }
+  for (const [id, record] of Object.entries(records)) {
+    const text = (value) => typeof value === 'string' && value.trim() !== '';
+    const validCopy = (copy) => text(copy?.title) && Array.isArray(copy.sections) &&
+      copy.sections.length > 0 && copy.sections.every((section) => text(section?.heading) && text(section.text));
+    const validRelated = record?.related === undefined || (Array.isArray(record.related) &&
+      record.related.every((ref) => ref?.kind === 'plugin' && detailTypes.plugins.test(ref.id) ||
+        ref?.kind === 'skill' && detailTypes.skills.test(ref.id) ||
+        ref?.kind === 'mcp' && detailTypes.mcp.test(ref.id)));
+    if (!idPattern.test(id) || typeof record?.source !== 'string' || !record.source.startsWith('https://') ||
+        !/^\d{4}-\d{2}-\d{2}$/.test(record.checkedAt) ||
+        !validCopy(record.zh) || !validCopy(record.en) || !validRelated) {
+      throw new Error(`Invalid web detail: ${kind}/${id}`);
+    }
+  }
+}
+const catalogNames = new Set(catalog.entries.map((row) => row.full_name.toLowerCase()));
+for (const id of Object.keys(webDetails.plugins)) {
+  if (catalogNames.has(id)) continue;
+  console.warn(`Omitting web detail for plugin outside the market catalog: ${id}`);
+  delete webDetails.plugins[id];
+}
+const webDetailsContent = JSON.stringify(webDetails);
 const selectionMetaErrors = [];
 if (!selectionMeta || typeof selectionMeta !== 'object' || selectionMeta === null || typeof selectionMeta.meta !== 'object' || Array.isArray(selectionMeta.meta)) {
   selectionMetaErrors.push('top-level meta must be an object');
@@ -77,7 +108,7 @@ if (selectionMetaErrors.length) {
 // digest is fixed — including them here would make every rebuild a new
 // version even when nothing in the data changed.
 const catalogContentRaw = `${JSON.stringify(compactCatalog)}\n`;
-const reads = [packagesRaw, catalogContentRaw, selectionMetaRaw];
+const reads = [packagesRaw, catalogContentRaw, selectionMetaRaw, webDetailsContent];
 const digest = createHash('sha256').update(reads.join('\n')).digest('hex');
 
 const generatedAt = new Date().toISOString();
@@ -160,11 +191,16 @@ function stampedSelectionMetaRaw(version) {
 `;
 }
 
+function stampedWebDetailsRaw(version) {
+  return `${JSON.stringify({ feedVersion: version, ...webDetails })}\n`;
+}
+
 async function writeDataFiles(version) {
   await Promise.all([
     writeFile(resolve(DIST, 'data/packages.json'), packagesRaw),
     writeFile(resolve(DIST, 'data/market-catalog-v4.json'), stampedCatalogRaw(version)),
     writeFile(resolve(DIST, 'data/plugin-selection-meta.json'), stampedSelectionMetaRaw(version)),
+    writeFile(resolve(DIST, webDetailsPath), stampedWebDetailsRaw(version)),
   ]);
 }
 
@@ -181,6 +217,7 @@ function writeDist(version) {
     feedGeneratedAt: generatedAt,
     feedSourceFetchedAt: compactCatalog.source_fetched_at,
     feedSubscriptionSha256: compactCatalog.subscription_sha256,
+    feedWebDetailsSha256: createHash('sha256').update(stampedWebDetailsRaw(version)).digest('hex'),
   };
   return writeFile(resolve(DIST, 'package.json'), `${JSON.stringify(packageJson, null, 2)}\n`);
 }
@@ -242,6 +279,7 @@ for (let attempt = 1; ; attempt++) {
   console.log(`built ${PKG_NAME}@${version} in dist-npm/ — digest ${digest.slice(0, 12)}…`);
   console.log(`  ${files[0]}: ${Buffer.byteLength(packagesRaw)} bytes`);
   console.log(`  ${files[1]}: ${Buffer.byteLength(stampedCatalogRaw(version))} bytes`);
+  console.log(`  ${webDetailsPath}: ${Buffer.byteLength(stampedWebDetailsRaw(version))} bytes`);
 
   if (!PUBLISH) {
     console.log('dry run only — pass --publish (requires npm auth, e.g. NODE_AUTH_TOKEN) to release.');
