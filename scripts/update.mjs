@@ -7,6 +7,7 @@
 // README.md, README_EN.md, and SHOWCASE.md are maintained by hand and are
 // never touched by any script. See data/review/README.md for the convention.
 
+import { existsSync } from 'node:fs';
 import { appendFile, readFile, writeFile } from 'node:fs/promises';
 import { dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -19,6 +20,16 @@ import { formatStarAnomalySummary } from './star-anomaly.mjs';
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const query = 'topic:dsh-plugin';
 const fromSnapshot = process.argv.includes('--from-snapshot');
+const argValue = (flag) => {
+  const index = process.argv.indexOf(flag);
+  return index >= 0 ? process.argv[index + 1] : undefined;
+};
+// A push retry in CI resets the checkout to origin/main and replays only the
+// crawl (--from-snapshot), which cannot see redirects. The rename/heal
+// observations of the original crawl are saved with --sync-out and replayed
+// with --apply-sync so the same-owner rename sync is not lost on retry.
+const syncOut = argValue('--sync-out');
+const applySync = argValue('--apply-sync');
 
 const apiHeaders = githubHeaders();
 
@@ -437,6 +448,26 @@ let detectedOverrideProbes = [];
 let renameReviews = [];
 if (fromSnapshot) {
   snapshot = JSON.parse(await readFile(resolve(root, 'data/repositories.json'), 'utf8'));
+  if (applySync && existsSync(applySync)) {
+    const saved = JSON.parse(await readFile(applySync, 'utf8'));
+    const renames = saved.renames ?? [];
+    const probes = saved.overrideProbes ?? [];
+    const sync = await syncRenames(renames, snapshot.repositories, []);
+    if (probes.length) {
+      const curatedPath = resolve(root, 'data/curated.json');
+      const curated = JSON.parse(await readFile(curatedPath, 'utf8'));
+      const healed = healCuratedOverrides(curated, probes);
+      if (healed.changes.length) {
+        await writeFile(curatedPath, `${JSON.stringify(healed.curated, null, 2)}\n`);
+        partitionWarnings.push(formatHealSummary(healed.changes));
+      }
+    }
+    for (const rename of sync.applied) {
+      partitionWarnings.push(
+        `${rename.from} → ${rename.to} — same-owner rename; references synced and the original approval kept.`,
+      );
+    }
+  }
 } else {
   try {
     const refreshed = await refreshSnapshot();
@@ -472,6 +503,9 @@ if (fromSnapshot) {
     }
   }
   renameReviews = [...sync.review, ...sync.identityChanges];
+  if (syncOut) {
+    await writeFile(syncOut, `${JSON.stringify({ renames: detectedRenames, overrideProbes: detectedOverrideProbes }, null, 2)}\n`);
+  }
   for (const rename of sync.applied) {
     partitionWarnings.push(
       `${rename.from} → ${rename.to} — same-owner rename; references synced and the original approval kept.`,

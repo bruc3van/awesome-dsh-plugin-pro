@@ -65,7 +65,7 @@ jobs:
         if: steps.repair.outputs.refresh == 'true'
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: node scripts/update.mjs
+        run: node scripts/update.mjs --sync-out "$RUNNER_TEMP/rename-sync.json"
       # The successful snapshot run triggers refresh-host-market.yml, which
       # republishes the official index and in turn triggers the npm feed build.
       - name: Commit changes
@@ -78,6 +78,7 @@ jobs:
           crawl="$RUNNER_TEMP/crawl"
           mkdir -p "$crawl"
           cp data/repositories.json data/review/pending.json "$crawl/"
+          if [ -f "$RUNNER_TEMP/rename-sync.json" ]; then cp "$RUNNER_TEMP/rename-sync.json" "$crawl/sync.json"; fi
           stage() {
             node scripts/merge.mjs
             node scripts/merge.mjs --check --check-stars
@@ -115,7 +116,7 @@ jobs:
             fi
             cp "$crawl/repositories.json" data/repositories.json
             cp "$crawl/pending.json" data/review/pending.json
-            node scripts/update.mjs --from-snapshot
+            node scripts/update.mjs --from-snapshot --apply-sync "$crawl/sync.json"
             stage
           done
           echo "Push still rejected after 3 attempts."
