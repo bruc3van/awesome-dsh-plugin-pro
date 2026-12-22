@@ -1,0 +1,60 @@
+{
+  "full_name": "PlayerOneD/dsh-theme-matrix",
+  "originalPosition": 184,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 184,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-22T21:03:14.506Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-theme-matrix",
+      "version": "1.0.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/PlayerOneD/dsh-theme-matrix",
+        "commit": "ca33b71c8422683997bff114e98385e42a524083"
+      },
+      "manifestSha256": "1b74ee69bef6b97940b17c77a0514311db5032831ba824631b30d39a848bc8ba",
+      "manifestUrl": "https://github.com/PlayerOneD/dsh-theme-matrix/blob/ca33b71c8422683997bff114e98385e42a524083/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.0.1-rc.1 <0.1.0 || >=0.1.0-rc.1 <0.2.0-0 || >=0.2.0-rc.1 <0.3.0-0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-theme-matrix",
+        "versions": [
+          {
+            "version": "1.0.0",
+            "publishTimestamp": 1793947728,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/PlayerOneD/dsh-theme-matrix",
+              "commit": "ca33b71c8422683997bff114e98385e42a524083"
+            },
+            "engines": {
+              "dsh": ">=0.0.1-rc.1 <0.1.0 || >=0.1.0-rc.1 <0.2.0-0 || >=0.2.0-rc.1 <0.3.0-0"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/PlayerOneD/dsh-theme-matrix",
+    "commit": "ca33b71c8422683997bff114e98385e42a524083",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-22T21:03:15.779Z"
+}

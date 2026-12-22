@@ -1,0 +1,218 @@
+{
+  "full_name": "NorwinYu/dsh-deepseek-asr",
+  "originalPosition": 71,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 71,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-22T21:02:37.000Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "371c7aaa2a0e03afcf5299264eead3937f45a2d81869d7cee8f6354905f774b4",
+      "url": "https://github.com/NorwinYu/dsh-deepseek-asr/blob/bf05f5e94aaf3b5d220cfca0dc419b892bfe9bed/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "dsh-deepseek-asr@0.1.3",
+          "command": "dsh plugin --profile <name> add dsh-deepseek-asr@0.1.3",
+          "profile": "default"
+        },
+        {
+          "install": "git+https://github.com/NorwinYu/dsh-deepseek-asr.git#v0.1.3",
+          "command": "dsh plugin --profile <name> add git+https://github.com/NorwinYu/dsh-deepseek-asr.git#v0.1.3",
+          "profile": "default"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-deepseek-asr",
+      "version": "0.1.3",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/NorwinYu/dsh-deepseek-asr",
+        "commit": "bf05f5e94aaf3b5d220cfca0dc419b892bfe9bed"
+      },
+      "manifestSha256": "f87af02005e2615bac1c71ed98480c10caec578c66c903f3684bc05cf870a1cf",
+      "manifestUrl": "https://github.com/NorwinYu/dsh-deepseek-asr/blob/bf05f5e94aaf3b5d220cfca0dc419b892bfe9bed/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.2-rc.1 <0.3.0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-deepseek-asr",
+        "versions": [
+          {
+            "version": "0.1.3",
+            "publishTimestamp": 1795348196,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/NorwinYu/dsh-deepseek-asr",
+              "commit": "bf05f5e94aaf3b5d220cfca0dc419b892bfe9bed"
+            },
+            "engines": {
+              "dsh": ">=0.2.2-rc.1 <0.3.0"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "target": "dsh-deepseek-asr@0.1.3",
+      "origin": "npm",
+      "name": "dsh-deepseek-asr",
+      "status": "eligible_metadata",
+      "plugin": {
+        "name": "dsh-deepseek-asr",
+        "title": "DeepSeek ASR",
+        "description": "Cloud speech-to-text through DeepSeek's paid ASR API; no local model download.",
+        "author": "Norwin Yu",
+        "homepage": "https://github.com/NorwinYu/dsh-deepseek-asr#readme",
+        "repository": {
+          "url": "https://github.com/NorwinYu/dsh-deepseek-asr"
+        },
+        "metadata": {
+          "keywords": [
+            "dsh",
+            "deepseek-harness",
+            "speech-to-text",
+            "asr",
+            "voice-input"
+          ]
+        },
+        "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMiAzMiIgd2lkdGg9IjMyIiBoZWlnaHQ9IjMyIiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IkRlZXBTZWVrIEFTUiI+PHJlY3Qgd2lkdGg9IjMyIiBoZWlnaHQ9IjMyIiByeD0iNyIgZmlsbD0iIzRENkJGRSIvPjxwYXRoIGQ9Ik0xNiA3LjVhMy4yIDMuMiAwIDAgMSAzLjIgMy4ydjUuNmEzLjIgMy4yIDAgMSAxLTYuNCAwdi01LjZBMy4yIDMuMiAwIDAgMSAxNiA3LjVaIiBmaWxsPSIjZmZmIi8+PHBhdGggZD0iTTEwLjQgMTUuOXYuOWE1LjYgNS42IDAgMCAwIDExLjIgMHYtLjkiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2ZmZiIgc3Ryb2tlLXdpZHRoPSIxLjgiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxwYXRoIGQ9Ik0xNiAyMi40VjI1IiBmaWxsPSJub25lIiBzdHJva2U9IiNmZmYiIHN0cm9rZS13aWR0aD0iMS44IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48cGF0aCBkPSJNMTIuOSAyNWg2LjIiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2ZmZiIgc3Ryb2tlLXdpZHRoPSIxLjgiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxjaXJjbGUgY3g9IjI0LjIiIGN5PSI5LjQiIHI9IjMuMSIgZmlsbD0iI2ZmZiIgb3BhY2l0eT0iLjkiLz48cGF0aCBkPSJNMjIuNyA5LjRoM00yNC4yIDcuOXYzIiBzdHJva2U9IiM0RDZCRkUiIHN0cm9rZS13aWR0aD0iMS4xIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48L3N2Zz4=",
+        "versions": [
+          {
+            "version": "0.1.3",
+            "publishTimestamp": 1795346220,
+            "source": {
+              "type": "npm"
+            },
+            "engines": {
+              "dsh": ">=0.2.2-rc.1 <0.3.0"
+            }
+          }
+        ]
+      },
+      "registrySha256": "1a769e2359716da98660a0440a1b2a03ab1533770e73d32c24f62ab0305c6557",
+      "evidence": [
+        {
+          "name": "dsh-deepseek-asr",
+          "version": "0.1.3",
+          "tarball": "https://registry.npmjs.org/dsh-deepseek-asr/-/dsh-deepseek-asr-0.1.3.tgz",
+          "integrity": "sha512-eHU4Pfg7gsS3ODNaCt6ha3HrmRRFPc8s9NJ182lJE6yal83OyKbHaM10DBl3ZUoEFl2bTgGpAOUXNQWk5n5uZg=="
+        }
+      ],
+      "diagnostics": [
+        {
+          "name": "dsh-deepseek-asr",
+          "code": "icon_optimized",
+          "status": "info",
+          "reason": "内嵌 SVG 图标精简或转为不超过 72px 的 WebP",
+          "inputSha256": "963d2e3e2a062b65e3460e1abfa8599142112d8387e4f00acb17b4285de0bb68",
+          "outputSha256": "f252fd03a4babbaf14a38a71ca70af5cc33989c41ddad93493769fd22b7095a1",
+          "inputBytes": 760,
+          "outputBytes": 737
+        }
+      ],
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true
+    },
+    {
+      "target": "git+https://github.com/NorwinYu/dsh-deepseek-asr.git#v0.1.3",
+      "origin": "git_target",
+      "name": "dsh-deepseek-asr",
+      "status": "eligible_metadata",
+      "plugin": {
+        "name": "dsh-deepseek-asr",
+        "title": "DeepSeek ASR",
+        "description": "Cloud speech-to-text through DeepSeek's paid ASR API; no local model download.",
+        "author": "Norwin Yu",
+        "homepage": "https://github.com/NorwinYu/dsh-deepseek-asr#readme",
+        "repository": {
+          "url": "https://github.com/NorwinYu/dsh-deepseek-asr"
+        },
+        "metadata": {
+          "keywords": [
+            "dsh",
+            "deepseek-harness",
+            "speech-to-text",
+            "asr",
+            "voice-input"
+          ]
+        },
+        "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMiAzMiIgd2lkdGg9IjMyIiBoZWlnaHQ9IjMyIiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IkRlZXBTZWVrIEFTUiI+PHJlY3Qgd2lkdGg9IjMyIiBoZWlnaHQ9IjMyIiByeD0iNyIgZmlsbD0iIzRENkJGRSIvPjxwYXRoIGQ9Ik0xNiA3LjVhMy4yIDMuMiAwIDAgMSAzLjIgMy4ydjUuNmEzLjIgMy4yIDAgMSAxLTYuNCAwdi01LjZBMy4yIDMuMiAwIDAgMSAxNiA3LjVaIiBmaWxsPSIjZmZmIi8+PHBhdGggZD0iTTEwLjQgMTUuOXYuOWE1LjYgNS42IDAgMCAwIDExLjIgMHYtLjkiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2ZmZiIgc3Ryb2tlLXdpZHRoPSIxLjgiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxwYXRoIGQ9Ik0xNiAyMi40VjI1IiBmaWxsPSJub25lIiBzdHJva2U9IiNmZmYiIHN0cm9rZS13aWR0aD0iMS44IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48cGF0aCBkPSJNMTIuOSAyNWg2LjIiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2ZmZiIgc3Ryb2tlLXdpZHRoPSIxLjgiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxjaXJjbGUgY3g9IjI0LjIiIGN5PSI5LjQiIHI9IjMuMSIgZmlsbD0iI2ZmZiIgb3BhY2l0eT0iLjkiLz48cGF0aCBkPSJNMjIuNyA5LjRoM00yNC4yIDcuOXYzIiBzdHJva2U9IiM0RDZCRkUiIHN0cm9rZS13aWR0aD0iMS4xIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48L3N2Zz4=",
+        "versions": [
+          {
+            "version": "0.1.3",
+            "publishTimestamp": 1795346267,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/NorwinYu/dsh-deepseek-asr",
+              "commit": "32e588a3354352ab495b3f1591758bbcf2761363"
+            },
+            "engines": {
+              "dsh": ">=0.2.2-rc.1 <0.3.0"
+            }
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "path": "",
+          "commit": "32e588a3354352ab495b3f1591758bbcf2761363",
+          "name": "dsh-deepseek-asr",
+          "version": "0.1.3",
+          "url": "https://github.com/NorwinYu/dsh-deepseek-asr",
+          "manifestSha256": "f87af02005e2615bac1c71ed98480c10caec578c66c903f3684bc05cf870a1cf",
+          "publishTimestamp": 1795346267
+        }
+      ]
+    },
+    {
+      "target": "git+https://github.com/NorwinYu/dsh-deepseek-asr.git#v0.1.3",
+      "origin": "git_target",
+      "path": "",
+      "commit": "32e588a3354352ab495b3f1591758bbcf2761363",
+      "name": "dsh-deepseek-asr",
+      "version": "0.1.3",
+      "code": "icon_optimized",
+      "status": "invalid_manifest",
+      "reason": "内嵌 SVG 图标精简或转为不超过 72px 的 WebP",
+      "inputSha256": "963d2e3e2a062b65e3460e1abfa8599142112d8387e4f00acb17b4285de0bb68",
+      "outputSha256": "f252fd03a4babbaf14a38a71ca70af5cc33989c41ddad93493769fd22b7095a1",
+      "inputBytes": 760,
+      "outputBytes": 737
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "dsh-deepseek-asr@0.1.3",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    },
+    {
+      "code": "documented_target_not_mapped",
+      "target": "git+https://github.com/NorwinYu/dsh-deepseek-asr.git#v0.1.3",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/NorwinYu/dsh-deepseek-asr",
+    "commit": "bf05f5e94aaf3b5d220cfca0dc419b892bfe9bed",
+    "releaseTags": 4,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-22T21:02:40.283Z"
+}

@@ -1,0 +1,68 @@
+{
+  "full_name": "HengyuZ1122/dsh-whale-quota",
+  "originalPosition": 11,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 11,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-22T21:02:20.004Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "2972799ccdba408b25c21a41d57af99e33746d07144aa9d4618ec5b3de5d245e",
+      "url": "https://github.com/HengyuZ1122/dsh-whale-quota/blob/068019bc8d5e6949aace763fbbba35387b645f7a/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "https://github.com/HengyuZ1122/dsh-whale-quota/releases/download/v1.0.0/dsh-whale-quota-1.0.0.tgz",
+          "command": "dsh plugin add https://github.com/HengyuZ1122/dsh-whale-quota/releases/download/v1.0.0/dsh-whale-quota-1.0.0.tgz",
+          "profile": "default"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@local/dsh-whale-quota",
+      "version": "1.0.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/HengyuZ1122/dsh-whale-quota",
+        "commit": "068019bc8d5e6949aace763fbbba35387b645f7a"
+      },
+      "manifestSha256": "371b0383f8c5754fd01621e2ffe7240d37728dc79fcb6320bae5460e5ca8831e",
+      "manifestUrl": "https://github.com/HengyuZ1122/dsh-whale-quota/blob/068019bc8d5e6949aace763fbbba35387b645f7a/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    },
+    {
+      "target": "https://github.com/HengyuZ1122/dsh-whale-quota/releases/download/v1.0.0/dsh-whale-quota-1.0.0.tgz",
+      "status": "unsupported_source",
+      "code": "unsupported_tarball",
+      "reason": "format-1 不支持直接 tarball 来源；需提供 npm 包或可核实的 Git 来源"
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "https://github.com/HengyuZ1122/dsh-whale-quota/releases/download/v1.0.0/dsh-whale-quota-1.0.0.tgz",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/HengyuZ1122/dsh-whale-quota",
+    "commit": "068019bc8d5e6949aace763fbbba35387b645f7a",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-22T21:02:21.583Z"
+}

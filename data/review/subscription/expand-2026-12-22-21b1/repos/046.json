@@ -1,0 +1,176 @@
+{
+  "full_name": "NiceMatrix-Technologies/omnifire-dsh-plugin",
+  "originalPosition": 46,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 46,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-22T21:02:29.536Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "8a8768e9839673be110dfeafadb66a8276d90955335bcfd9208da4b870c773c2",
+      "url": "https://github.com/NiceMatrix-Technologies/omnifire-dsh-plugin/blob/992c810522bbac1dc112f8f59c446ca9e36554bb/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "@nicematrix/omnifire-dsh-plugin",
+          "command": "dsh plugin --profile web add @nicematrix/omnifire-dsh-plugin",
+          "profile": "web"
+        }
+      ]
+    },
+    {
+      "path": "README.zh.md",
+      "sha256": "f38955e096a11f4ed1ad2500561be15e30eeff099d0dbe890d8d41d8ef38bcb3",
+      "url": "https://github.com/NiceMatrix-Technologies/omnifire-dsh-plugin/blob/992c810522bbac1dc112f8f59c446ca9e36554bb/README.zh.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "@nicematrix/omnifire-dsh-plugin",
+          "command": "dsh plugin --profile web add @nicematrix/omnifire-dsh-plugin",
+          "profile": "web"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@nicematrix/omnifire-dsh-plugin",
+      "version": "0.1.2",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/NiceMatrix-Technologies/omnifire-dsh-plugin",
+        "commit": "992c810522bbac1dc112f8f59c446ca9e36554bb"
+      },
+      "manifestSha256": "dbb94af1f0ea725a601078392707888ea6cbd40589f1615b86cd8b6e3f895dca",
+      "manifestUrl": "https://github.com/NiceMatrix-Technologies/omnifire-dsh-plugin/blob/992c810522bbac1dc112f8f59c446ca9e36554bb/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.3-alpha.1 <0.3.0-0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": false,
+      "plugin": {
+        "name": "@nicematrix/omnifire-dsh-plugin",
+        "versions": [
+          {
+            "version": "0.1.2",
+            "publishTimestamp": 1797904703,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/NiceMatrix-Technologies/omnifire-dsh-plugin",
+              "commit": "992c810522bbac1dc112f8f59c446ca9e36554bb"
+            },
+            "engines": {
+              "dsh": ">=0.2.3-alpha.1 <0.3.0-0"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "target": "@nicematrix/omnifire-dsh-plugin",
+      "origin": "npm",
+      "name": "@nicematrix/omnifire-dsh-plugin",
+      "status": "eligible_metadata",
+      "plugin": {
+        "name": "@nicematrix/omnifire-dsh-plugin",
+        "title": {
+          "en": "OmniFire",
+          "de": "OmniFire",
+          "es": "OmniFire",
+          "fr": "OmniFire",
+          "ja": "OmniFire",
+          "pt": "OmniFire",
+          "ru": "OmniFire",
+          "zh": "OmniFire"
+        },
+        "description": {
+          "en": "Draft, preview, schedule and publish social media posts, reply to comments and messages, and check results, across your connected platforms.",
+          "de": "Entwerfen, als Vorschau anzeigen, planen und veröffentlichen Sie Beiträge für Ihre verbundenen Social-Media-Konten, beantworten Sie Kommentare und Nachrichten, und prüfen Sie die Ergebnisse.",
+          "es": "Redacte, previsualice, programe y publique contenido en sus cuentas de redes sociales conectadas, responda comentarios y mensajes, y consulte los resultados.",
+          "fr": "Rédigez, prévisualisez, planifiez et publiez du contenu sur vos comptes de réseaux sociaux connectés, répondez aux commentaires et messages, et consultez les résultats.",
+          "ja": "接続済みのソーシャルメディアアカウント向けに、投稿の作成・プレビュー・予約・公開、コメントやメッセージへの返信、結果の確認を会話の中で行います。",
+          "pt": "Redija, pré-visualize, agende e publique conteúdo nas suas contas de redes sociais conectadas, responda comentários e mensagens, e confira os resultados.",
+          "ru": "Создавайте черновики, просматривайте, планируйте и публикуйте посты для подключённых аккаунтов в соцсетях, отвечайте на комментарии и сообщения, проверяйте результаты.",
+          "zh": "在对话中为已连接的社媒账号起草、预览、排期和发布内容，回复评论私信，并查看发布结果。"
+        },
+        "author": "NiceMatrix Technologies Inc.",
+        "homepage": "https://www.omnifire.app/features/ai-connections/",
+        "repository": {
+          "url": "https://github.com/NiceMatrix-Technologies/omnifire-dsh-plugin"
+        },
+        "metadata": {
+          "keywords": [
+            "dsh-plugin",
+            "deepseek-harness",
+            "omnifire",
+            "mcp",
+            "social media",
+            "publishing",
+            "scheduling"
+          ]
+        },
+        "icon": "data:image/webp;base64,UklGRjACAABXRUJQVlA4ICQCAAAQDwCdASpIAEgAPpVKn0slpKKhpnmZmLASiWYAlldEK6T5glO/tGsIlf7Af0/SA8TrpAeYDoN+gB/eOoA9Cvy3fZJ/cthgrVPgdqP7mNLTtznArai3og/nLS8ltEBIm2tBfVNJ80QVg5Vs04qoEvDqlaGQvJPZtKBZDELimTa5evAA/vxKB4XlMs300HXVnzmsvoKZXtBIHB4OYV2sAo7hg2kvMexn7bZQ7yPZ+L3GOvM4A4Qf45Me22PGJJ6zRr7zYizWxYHqUj6MSK1Bl6lL8udLdW2b1z34STG+UWQrm3BgteFhasEJhvsuj/56l6V0ef9KrEI9zSPejRVSrN47o5dh8C9PG4IFGsPrgutW3fY16Pj0nlo2qZBJx9u19xhBVMerppKrW3pwX+lMv2JMUJrF625SWn1x8g+o39f6XZBN0AtArtZi2J84A2UsfwrSyVB1TwY/2Dnp3mNTcjXslOSd4R2trxLVM5xNcTZlkCYDOGusOTfphYhga1ThQa4ohBC9Oskwm4xxvIlOsQnN3wguRQKp+oO9GJIIHlgLNWRed5cwGxmRDUWdPLfDuz9mbiQ0+xXbZsRgQaowp5y7zLyzk6dBbeXXhJ5M6w7B1Q0P+2q9z3LSb+eo9FrUIss3MHI1H+X128agXlZ90wCL/b0X4Hnh4qqFcAIHg6poszReUQ1V2DRFJ0Pt4Z9wfXpjdTL7MvUCmVSm7jql4iqgAAAAAA==",
+        "versions": [
+          {
+            "version": "0.1.2",
+            "publishTimestamp": 1797905295,
+            "source": {
+              "type": "npm"
+            },
+            "engines": {
+              "dsh": ">=0.2.3-alpha.1 <0.3.0-0"
+            }
+          }
+        ]
+      },
+      "registrySha256": "a206119ca10fb9dbae4feee309685e11bc13fd1f800190b1b0ed67e90cda10d5",
+      "evidence": [
+        {
+          "name": "@nicematrix/omnifire-dsh-plugin",
+          "version": "0.1.2",
+          "tarball": "https://registry.npmjs.org/@nicematrix/omnifire-dsh-plugin/-/omnifire-dsh-plugin-0.1.2.tgz",
+          "integrity": "sha512-xyaDP47GeDyKnoTLYPNLJJe82yvXpimmPVhKtN1enyhqo8NTD7I7hWhnIFPnYwMmgp6ABocO32Rd7yNEPSxAdQ=="
+        }
+      ],
+      "diagnostics": [
+        {
+          "name": "@nicematrix/omnifire-dsh-plugin",
+          "code": "icon_optimized",
+          "status": "info",
+          "reason": "内嵌位图图标重编码为不超过 72px 的 WebP",
+          "inputSha256": "7acd2b1289c10a8af17c4c94ab9e31ecfdbab41ee1cb895e6c14e76d71424421",
+          "outputSha256": "aecd5d452aa73dee44bdf7b9d1ce6a7b92e08bf7f0e2b999cc8fa308d382d347",
+          "inputBytes": 12843,
+          "outputBytes": 568
+        }
+      ],
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": false
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "@nicematrix/omnifire-dsh-plugin",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/NiceMatrix-Technologies/omnifire-dsh-plugin",
+    "commit": "992c810522bbac1dc112f8f59c446ca9e36554bb",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-22T21:02:31.820Z"
+}

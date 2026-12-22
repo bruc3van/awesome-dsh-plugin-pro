@@ -1,0 +1,69 @@
+{
+  "full_name": "Nolitor/dsh-sidebar-manager",
+  "originalPosition": 65,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 65,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-22T21:02:35.271Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "7a7e4bb767a5a9d6f3286fc374e5d782c79966b775907ec69325e4e74be5ca9c",
+      "url": "https://github.com/Nolitor/dsh-sidebar-manager/blob/f9c82b79935d18279a48fbf787e1998ee6b9c9cd/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@nolit/dsh-sidebar-manager",
+      "version": "0.0.1-rc.2",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Nolitor/dsh-sidebar-manager",
+        "commit": "f9c82b79935d18279a48fbf787e1998ee6b9c9cd"
+      },
+      "manifestSha256": "353fe16afdd0f1e470d96f2f9afa2cb39435c127a0626902ef40ad38031935ec",
+      "manifestUrl": "https://github.com/Nolitor/dsh-sidebar-manager/blob/f9c82b79935d18279a48fbf787e1998ee6b9c9cd/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.2-alpha.2 <0.3.0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "@nolit/dsh-sidebar-manager",
+        "versions": [
+          {
+            "version": "0.0.1-rc.2",
+            "publishTimestamp": 1794699064,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Nolitor/dsh-sidebar-manager",
+              "commit": "f9c82b79935d18279a48fbf787e1998ee6b9c9cd"
+            },
+            "engines": {
+              "dsh": ">=0.2.2-alpha.2 <0.3.0"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Nolitor/dsh-sidebar-manager",
+    "commit": "f9c82b79935d18279a48fbf787e1998ee6b9c9cd",
+    "releaseTags": 6,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-22T21:02:36.905Z"
+}

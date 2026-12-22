@@ -1,0 +1,74 @@
+{
+  "full_name": "P3terHan/dsh-retro-pixel-themes",
+  "originalPosition": 126,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 126,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-22T21:02:55.016Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "0a189bfdfafc1ba1e5cc99f864c46fd4665bb939d35e7189272e542e603558df",
+      "url": "https://github.com/P3terHan/dsh-retro-pixel-themes/blob/99ba3104b6077aefe6a9858b309c54e21d84d453/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.en.md",
+      "sha256": "30f686fad8d7074da25bac897ce705191814d706de2353e8b460f785021dacbb",
+      "url": "https://github.com/P3terHan/dsh-retro-pixel-themes/blob/99ba3104b6077aefe6a9858b309c54e21d84d453/README.en.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-retro-pixel-themes",
+      "version": "0.3.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/P3terHan/dsh-retro-pixel-themes",
+        "commit": "99ba3104b6077aefe6a9858b309c54e21d84d453"
+      },
+      "manifestSha256": "3f322fdd6508a4d87be4285d5abe2702e7c8bdd197eebfaefcd15b25605943ae",
+      "manifestUrl": "https://github.com/P3terHan/dsh-retro-pixel-themes/blob/99ba3104b6077aefe6a9858b309c54e21d84d453/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-retro-pixel-themes",
+        "versions": [
+          {
+            "version": "0.3.0",
+            "publishTimestamp": 1795462943,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/P3terHan/dsh-retro-pixel-themes",
+              "commit": "99ba3104b6077aefe6a9858b309c54e21d84d453"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/P3terHan/dsh-retro-pixel-themes",
+    "commit": "99ba3104b6077aefe6a9858b309c54e21d84d453",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-22T21:02:56.759Z"
+}

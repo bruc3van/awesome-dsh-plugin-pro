@@ -1,0 +1,74 @@
+{
+  "full_name": "ProgrammerAsahi/dsh-client-ui-tweaks",
+  "originalPosition": 199,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 199,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-22T21:03:18.132Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "294bf181223797b7e136029dbcbbe83cfbd85a67eb182faed9f802b28688744e",
+      "url": "https://github.com/ProgrammerAsahi/dsh-client-ui-tweaks/blob/9c5f3ac6f8fac4bfe8adebd1598ef9a97fef41d5/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.zh.md",
+      "sha256": "42c8582497e7df15dae0172d337e4b42b43c02dd768deb01f16977527ab6ee31",
+      "url": "https://github.com/ProgrammerAsahi/dsh-client-ui-tweaks/blob/9c5f3ac6f8fac4bfe8adebd1598ef9a97fef41d5/README.zh.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-client-ui-tweaks",
+      "version": "0.3.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/ProgrammerAsahi/dsh-client-ui-tweaks",
+        "commit": "9c5f3ac6f8fac4bfe8adebd1598ef9a97fef41d5"
+      },
+      "manifestSha256": "06898caac70be6e64bb93f1b7e200d05863f5583c39eb26077ab52ed9b00ee40",
+      "manifestUrl": "https://github.com/ProgrammerAsahi/dsh-client-ui-tweaks/blob/9c5f3ac6f8fac4bfe8adebd1598ef9a97fef41d5/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-client-ui-tweaks",
+        "versions": [
+          {
+            "version": "0.3.0",
+            "publishTimestamp": 1790537629,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/ProgrammerAsahi/dsh-client-ui-tweaks",
+              "commit": "9c5f3ac6f8fac4bfe8adebd1598ef9a97fef41d5"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/ProgrammerAsahi/dsh-client-ui-tweaks",
+    "commit": "9c5f3ac6f8fac4bfe8adebd1598ef9a97fef41d5",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-22T21:03:20.045Z"
+}

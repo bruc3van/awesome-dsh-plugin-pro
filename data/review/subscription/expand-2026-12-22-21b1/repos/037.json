@@ -1,0 +1,69 @@
+{
+  "full_name": "Mister107465/dsh-memory-seed",
+  "originalPosition": 37,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 37,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-22T21:02:27.319Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "84a8abc1e05c9b8e9fe343111300dd6992e7413dad937f926b3907eebba7964b",
+      "url": "https://github.com/Mister107465/dsh-memory-seed/blob/b32d4a636614c92d6ce528027ab9507dbd43a98b/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-memory-seed",
+      "version": "0.3.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Mister107465/dsh-memory-seed",
+        "commit": "b32d4a636614c92d6ce528027ab9507dbd43a98b"
+      },
+      "manifestSha256": "668075882936b56a5eba37b8c0c316ade32db9bbb64e89b4c933bf3cf05d981e",
+      "manifestUrl": "https://github.com/Mister107465/dsh-memory-seed/blob/b32d4a636614c92d6ce528027ab9507dbd43a98b/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": "^0.3.0-rc.4",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": false,
+      "plugin": {
+        "name": "dsh-memory-seed",
+        "versions": [
+          {
+            "version": "0.3.0",
+            "publishTimestamp": 1797956586,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Mister107465/dsh-memory-seed",
+              "commit": "b32d4a636614c92d6ce528027ab9507dbd43a98b"
+            },
+            "engines": {
+              "dsh": "^0.3.0-rc.4"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Mister107465/dsh-memory-seed",
+    "commit": "b32d4a636614c92d6ce528027ab9507dbd43a98b",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-22T21:02:28.978Z"
+}

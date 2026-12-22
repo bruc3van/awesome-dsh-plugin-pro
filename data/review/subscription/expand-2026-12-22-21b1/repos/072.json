@@ -1,0 +1,147 @@
+{
+  "full_name": "NorwinYu/dsh-session-consult",
+  "originalPosition": 72,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 72,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-22T21:02:37.237Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "4d81c2efdeb5c15ff1186fee4b62983ef88f89c1d43846fca810b8a26c6c98db",
+      "url": "https://github.com/NorwinYu/dsh-session-consult/blob/a053a0febdd130596c685574b9dbc9c2282fb3f0/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "dsh-session-consult",
+          "command": "dsh plugin --profile <profile> add dsh-session-consult",
+          "profile": "default"
+        }
+      ]
+    },
+    {
+      "path": "README.zh.md",
+      "sha256": "88208d49337aa07f24418515d554a08f3673e019650f248510ecf48833b78d38",
+      "url": "https://github.com/NorwinYu/dsh-session-consult/blob/a053a0febdd130596c685574b9dbc9c2282fb3f0/README.zh.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "dsh-session-consult",
+          "command": "dsh plugin --profile <profile> add dsh-session-consult",
+          "profile": "default"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-session-consult",
+      "version": "0.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/NorwinYu/dsh-session-consult",
+        "commit": "a053a0febdd130596c685574b9dbc9c2282fb3f0"
+      },
+      "manifestSha256": "925d4d5955a959ad20258a8579cb41a84660809330ce711862d1ae3e6a3550d7",
+      "manifestUrl": "https://github.com/NorwinYu/dsh-session-consult/blob/a053a0febdd130596c685574b9dbc9c2282fb3f0/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.2-rc.1 <0.4.0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-session-consult",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1795346963,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/NorwinYu/dsh-session-consult",
+              "commit": "a053a0febdd130596c685574b9dbc9c2282fb3f0"
+            },
+            "engines": {
+              "dsh": ">=0.2.2-rc.1 <0.4.0"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "target": "dsh-session-consult",
+      "origin": "npm",
+      "name": "dsh-session-consult",
+      "status": "eligible_metadata",
+      "plugin": {
+        "name": "dsh-session-consult",
+        "title": "dsh-session-consult",
+        "description": "Let one DeepSeek Harness session consult another session's history through a bounded, information-dense digest — read-only, cheap, and provenance-labelled.",
+        "author": "NorwinYu",
+        "homepage": "https://github.com/NorwinYu/dsh-session-consult#readme",
+        "repository": {
+          "url": "https://github.com/NorwinYu/dsh-session-consult"
+        },
+        "metadata": {
+          "keywords": [
+            "dsh",
+            "deepseek-harness",
+            "plugin",
+            "session",
+            "context",
+            "agent",
+            "multi-agent",
+            "consult"
+          ]
+        },
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1795345513,
+            "source": {
+              "type": "npm"
+            },
+            "engines": {
+              "dsh": ">=0.2.2-rc.1 <0.4.0"
+            }
+          }
+        ]
+      },
+      "registrySha256": "2b0ade97b415be3bb9be408df548ad309a9f07e6d83a93ee80dceaed755859f7",
+      "evidence": [
+        {
+          "name": "dsh-session-consult",
+          "version": "0.1.0",
+          "tarball": "https://registry.npmjs.org/dsh-session-consult/-/dsh-session-consult-0.1.0.tgz",
+          "integrity": "sha512-vUxJAuPPhGy7+cGq3emSzug7OlM32WvN8f2n9mwHvoXfdvTlFqbNanQ2gsOVO1Y8kC3Yt97jUT6tBvUxFGdCow=="
+        }
+      ],
+      "diagnostics": [],
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "dsh-session-consult",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/NorwinYu/dsh-session-consult",
+    "commit": "a053a0febdd130596c685574b9dbc9c2282fb3f0",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-22T21:02:39.101Z"
+}

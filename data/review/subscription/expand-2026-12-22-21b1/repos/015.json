@@ -1,0 +1,95 @@
+{
+  "full_name": "JSH-BITSAE/dsh-real-browser",
+  "originalPosition": 15,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 15,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-22T21:02:20.987Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "260742254d8fb179e84641d4bea17f2bc58aed1ba7472a9a3e95922e6b51a29f",
+      "url": "https://github.com/JSH-BITSAE/dsh-real-browser/blob/772d6c0c375cc186d6dc2bdecd7b14bfd9a3bc57/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "https://github.com/JSH-BITSAE/dsh-real-browser",
+          "command": "dsh plugin --profile web add \"github:JSH-BITSAE/dsh-real-browser\"",
+          "profile": "web"
+        }
+      ]
+    },
+    {
+      "path": "README.zh.md",
+      "sha256": "6c884442d735f9375629ef5fa0a6c3e43711dc9b4744c5cbc31ed1c343069161",
+      "url": "https://github.com/JSH-BITSAE/dsh-real-browser/blob/772d6c0c375cc186d6dc2bdecd7b14bfd9a3bc57/README.zh.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "https://github.com/JSH-BITSAE/dsh-real-browser",
+          "command": "dsh plugin --profile web add \"github:JSH-BITSAE/dsh-real-browser\"",
+          "profile": "web"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@jsh-bitsae/dsh-real-browser",
+      "version": "0.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/JSH-BITSAE/dsh-real-browser",
+        "commit": "772d6c0c375cc186d6dc2bdecd7b14bfd9a3bc57"
+      },
+      "manifestSha256": "198320522ab00ae946ba8c06555f9af0eea47b6df0b61512c1b859284ae2c49c",
+      "manifestUrl": "https://github.com/JSH-BITSAE/dsh-real-browser/blob/772d6c0c375cc186d6dc2bdecd7b14bfd9a3bc57/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.3.0-rc.4",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": false,
+      "plugin": {
+        "name": "@jsh-bitsae/dsh-real-browser",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1797866067,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/JSH-BITSAE/dsh-real-browser",
+              "commit": "772d6c0c375cc186d6dc2bdecd7b14bfd9a3bc57"
+            },
+            "engines": {
+              "dsh": ">=0.3.0-rc.4"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "https://github.com/JSH-BITSAE/dsh-real-browser",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/JSH-BITSAE/dsh-real-browser",
+    "commit": "772d6c0c375cc186d6dc2bdecd7b14bfd9a3bc57",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-22T21:02:22.782Z"
+}

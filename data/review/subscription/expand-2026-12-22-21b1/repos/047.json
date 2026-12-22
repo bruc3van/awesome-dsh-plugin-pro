@@ -1,0 +1,71 @@
+{
+  "full_name": "Nico233333/dsh-persona",
+  "originalPosition": 47,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 47,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-22T21:02:30.085Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "cc024cdc5ca82da4f1af0050b56bf531a68334af337883a70b1e644abfd90e6a",
+      "url": "https://github.com/Nico233333/dsh-persona/blob/8efa85c6fad3db09403cba1481306d9a245cb7f2/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-persona",
+      "version": "2.4.0",
+      "path": "plugins/dsh-persona",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Nico233333/dsh-persona",
+        "commit": "8efa85c6fad3db09403cba1481306d9a245cb7f2",
+        "path": "plugins/dsh-persona"
+      },
+      "manifestSha256": "a3a5269cf1feafb984560302c8934b249b05c3bd8f9c491c1e565ae8b616d724",
+      "manifestUrl": "https://github.com/Nico233333/dsh-persona/blob/8efa85c6fad3db09403cba1481306d9a245cb7f2/plugins/dsh-persona/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-persona",
+        "versions": [
+          {
+            "version": "2.4.0",
+            "publishTimestamp": 1796565485,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Nico233333/dsh-persona",
+              "commit": "8efa85c6fad3db09403cba1481306d9a245cb7f2",
+              "path": "plugins/dsh-persona"
+            },
+            "engines": {
+              "dsh": ">=0.2.0"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Nico233333/dsh-persona",
+    "commit": "8efa85c6fad3db09403cba1481306d9a245cb7f2",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-22T21:02:32.056Z"
+}

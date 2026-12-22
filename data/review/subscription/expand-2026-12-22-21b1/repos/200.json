@@ -1,0 +1,69 @@
+{
+  "full_name": "Prorejm/dsh-opensoursesave",
+  "originalPosition": 200,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 200,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-22T21:03:18.402Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "3265dfba48890771d6ab8842c3e0e44c46c50454b527a48e476993b11ef0e806",
+      "url": "https://github.com/Prorejm/dsh-opensoursesave/blob/1bde0e7694f8acb13246b412ce2e4c0c34e90752/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-opensoursesave",
+      "version": "0.2.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Prorejm/dsh-opensoursesave",
+        "commit": "1bde0e7694f8acb13246b412ce2e4c0c34e90752"
+      },
+      "manifestSha256": "39b8d053a0e2bbab9b9d880e1e7c768b151c7a541bd9b570efc32ad71a676e79",
+      "manifestUrl": "https://github.com/Prorejm/dsh-opensoursesave/blob/1bde0e7694f8acb13246b412ce2e4c0c34e90752/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.2-rc.5",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-opensoursesave",
+        "versions": [
+          {
+            "version": "0.2.0",
+            "publishTimestamp": 1797748017,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Prorejm/dsh-opensoursesave",
+              "commit": "1bde0e7694f8acb13246b412ce2e4c0c34e90752"
+            },
+            "engines": {
+              "dsh": ">=0.2.2-rc.5"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Prorejm/dsh-opensoursesave",
+    "commit": "1bde0e7694f8acb13246b412ce2e4c0c34e90752",
+    "releaseTags": 2,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-22T21:03:20.068Z"
+}

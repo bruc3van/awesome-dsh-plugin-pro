@@ -1,0 +1,69 @@
+{
+  "full_name": "Nolitor/dsh-tokeneconomizer",
+  "originalPosition": 66,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 66,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-22T21:02:35.343Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "3242c87e1334d96444e88a625b3d9efefce2e953cff6f1775f8a6e183f64b19c",
+      "url": "https://github.com/Nolitor/dsh-tokeneconomizer/blob/14ec9ba8a15ee3501abd0fb40d75e477e1d85660/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@nolit/dsh-tokeneconomizer",
+      "version": "0.0.1-rc.9",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Nolitor/dsh-tokeneconomizer",
+        "commit": "14ec9ba8a15ee3501abd0fb40d75e477e1d85660"
+      },
+      "manifestSha256": "d403942180091afaec33a4c677c6976b85e410ffe88cb0edcfecbdd3805fd282",
+      "manifestUrl": "https://github.com/Nolitor/dsh-tokeneconomizer/blob/14ec9ba8a15ee3501abd0fb40d75e477e1d85660/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.2-alpha.2 <0.3.0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "@nolit/dsh-tokeneconomizer",
+        "versions": [
+          {
+            "version": "0.0.1-rc.9",
+            "publishTimestamp": 1794701072,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Nolitor/dsh-tokeneconomizer",
+              "commit": "14ec9ba8a15ee3501abd0fb40d75e477e1d85660"
+            },
+            "engines": {
+              "dsh": ">=0.2.2-alpha.2 <0.3.0"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Nolitor/dsh-tokeneconomizer",
+    "commit": "14ec9ba8a15ee3501abd0fb40d75e477e1d85660",
+    "releaseTags": 2,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-22T21:02:37.000Z"
+}

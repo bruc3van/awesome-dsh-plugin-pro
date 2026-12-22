@@ -1,0 +1,58 @@
+{
+  "full_name": "Pourii83/dsh-rtl-vazirmatn",
+  "originalPosition": 195,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 195,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-22T21:03:17.485Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "b7ef00bff073d72cb804a64ef54d4461d8894ef27a64c3c2f459740aaaf85e02",
+      "url": "https://github.com/Pourii83/dsh-rtl-vazirmatn/blob/54ba4b09024618ba5d477edb7046a50491e7ee9b/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.fa.md",
+      "sha256": "cba86201b7a1dd91fac97462c945c4f069d22b3d4bedfe2cf618ace08d500c58",
+      "url": "https://github.com/Pourii83/dsh-rtl-vazirmatn/blob/54ba4b09024618ba5d477edb7046a50491e7ee9b/README.fa.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@local/dsh-rtl-vazirmatn",
+      "version": "1.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Pourii83/dsh-rtl-vazirmatn",
+        "commit": "54ba4b09024618ba5d477edb7046a50491e7ee9b"
+      },
+      "manifestSha256": "9d70311376631e803d332e733a1f0e3786c4326e120cbb575713d18cd8dacb0e",
+      "manifestUrl": "https://github.com/Pourii83/dsh-rtl-vazirmatn/blob/54ba4b09024618ba5d477edb7046a50491e7ee9b/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Pourii83/dsh-rtl-vazirmatn",
+    "commit": "54ba4b09024618ba5d477edb7046a50491e7ee9b",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-22T21:03:19.546Z"
+}

@@ -1,0 +1,69 @@
+{
+  "full_name": "PHANTOM-NINE/dsh-gloss",
+  "originalPosition": 129,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 129,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-22T21:02:56.327Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "2ec6703fc3790ddcd9bc2bd9fb3870dcb7100a047665b286b8b6da31538e72a3",
+      "url": "https://github.com/PHANTOM-NINE/dsh-gloss/blob/82f07f14f01ae4a93b6507479ba385458e2dfaed/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-gloss",
+      "version": "0.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/PHANTOM-NINE/dsh-gloss",
+        "commit": "82f07f14f01ae4a93b6507479ba385458e2dfaed"
+      },
+      "manifestSha256": "b0fb3049452d3614dec1d49fc595695fe697e906c6733e20803e129fd4f87343",
+      "manifestUrl": "https://github.com/PHANTOM-NINE/dsh-gloss/blob/82f07f14f01ae4a93b6507479ba385458e2dfaed/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.0-rc.1 <0.3.0-0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-gloss",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1795363893,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/PHANTOM-NINE/dsh-gloss",
+              "commit": "82f07f14f01ae4a93b6507479ba385458e2dfaed"
+            },
+            "engines": {
+              "dsh": ">=0.2.0-rc.1 <0.3.0-0"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/PHANTOM-NINE/dsh-gloss",
+    "commit": "82f07f14f01ae4a93b6507479ba385458e2dfaed",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-22T21:02:58.387Z"
+}

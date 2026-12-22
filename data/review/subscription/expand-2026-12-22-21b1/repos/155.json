@@ -1,0 +1,103 @@
+{
+  "full_name": "PerfectPan/estela",
+  "originalPosition": 155,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 155,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-22T21:03:04.506Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "bccd691b677acb83a1bbff255bcfa1f8636ab7386d96829cc1fe39bdfa21e429",
+      "url": "https://github.com/PerfectPan/estela/blob/9a22c84dfebf32b2a1b1f97f5036bcb2c1a2ffcf/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.zh-CN.md",
+      "sha256": "c5b7a3fa38eb164cf7e505ac3de0e93ee15b764537316e5af174793d5dfa9d30",
+      "url": "https://github.com/PerfectPan/estela/blob/9a22c84dfebf32b2a1b1f97f5036bcb2c1a2ffcf/README.zh-CN.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "docs/guide/README.md",
+      "sha256": "46ed5306036a8fc4c0f0122848fde81f93e0f82c8ad30351fcba651110f3ec24",
+      "url": "https://github.com/PerfectPan/estela/blob/9a22c84dfebf32b2a1b1f97f5036bcb2c1a2ffcf/docs/guide/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "docs/design/README.md",
+      "sha256": "818800506c8fed649850d0f2187d324ffe0cf3d11b6cf07d991370a84acaed0e",
+      "url": "https://github.com/PerfectPan/estela/blob/9a22c84dfebf32b2a1b1f97f5036bcb2c1a2ffcf/docs/design/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "docs/guide/README.zh-CN.md",
+      "sha256": "d89cce30ee0dabb74e184b2352fcae74c7cf40540ab0780db00fece61d716f43",
+      "url": "https://github.com/PerfectPan/estela/blob/9a22c84dfebf32b2a1b1f97f5036bcb2c1a2ffcf/docs/guide/README.zh-CN.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@rivus/dsh-estela",
+      "version": "0.4.0",
+      "path": "apps/dsh-plugin",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/PerfectPan/estela",
+        "commit": "9a22c84dfebf32b2a1b1f97f5036bcb2c1a2ffcf",
+        "path": "apps/dsh-plugin"
+      },
+      "manifestSha256": "12cf44f5d1eacac633a070108b8802f72c5fece66388eb188df25fb8697f448b",
+      "manifestUrl": "https://github.com/PerfectPan/estela/blob/9a22c84dfebf32b2a1b1f97f5036bcb2c1a2ffcf/apps/dsh-plugin/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.2-rc.5 <0.3.0-0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "@rivus/dsh-estela",
+        "versions": [
+          {
+            "version": "0.4.0",
+            "publishTimestamp": 1797773088,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/PerfectPan/estela",
+              "commit": "9a22c84dfebf32b2a1b1f97f5036bcb2c1a2ffcf",
+              "path": "apps/dsh-plugin"
+            },
+            "engines": {
+              "dsh": ">=0.2.2-rc.5 <0.3.0-0"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/PerfectPan/estela",
+    "commit": "9a22c84dfebf32b2a1b1f97f5036bcb2c1a2ffcf",
+    "releaseTags": 18,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-22T21:03:10.717Z"
+}

@@ -1,0 +1,50 @@
+{
+  "full_name": "OxOld/dsh-balance-chip",
+  "originalPosition": 122,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 122,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-22T21:02:53.352Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "9821bb00b3e67505d324cc6dc5f5ed22a6d2fbcfc37b3eb698e2a9b97c85fd61",
+      "url": "https://github.com/OxOld/dsh-balance-chip/blob/5d88001778e291decc2ac911acc1d4bac2441c10/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@local/dsh-balance-chip",
+      "version": "1.1.1",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/OxOld/dsh-balance-chip",
+        "commit": "5d88001778e291decc2ac911acc1d4bac2441c10"
+      },
+      "manifestSha256": "b73f088dfb50f078f9fdaaf193f62274b980d23ae5d1801bc8af2d36819123a7",
+      "manifestUrl": "https://github.com/OxOld/dsh-balance-chip/blob/5d88001778e291decc2ac911acc1d4bac2441c10/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/OxOld/dsh-balance-chip",
+    "commit": "5d88001778e291decc2ac911acc1d4bac2441c10",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-22T21:02:55.165Z"
+}

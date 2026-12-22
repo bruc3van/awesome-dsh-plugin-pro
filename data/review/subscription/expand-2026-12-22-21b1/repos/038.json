@@ -1,0 +1,77 @@
+{
+  "full_name": "Monet-87/dsh-quality-loop",
+  "originalPosition": 38,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 38,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-22T21:02:27.322Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "90ef5476b92ccb0c44651b5610488c46777563c0bce695e75d71393b8ddc7bf1",
+      "url": "https://github.com/Monet-87/dsh-quality-loop/blob/cf389ece4832c1f1d28824e8cd72197a2d9b01c4/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.en.md",
+      "sha256": "71b548df9e80f791325f3be878187e352c517a6ced3a03c59a87d0108b083442",
+      "url": "https://github.com/Monet-87/dsh-quality-loop/blob/cf389ece4832c1f1d28824e8cd72197a2d9b01c4/README.en.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-quality-loop",
+      "version": "0.14.1",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Monet-87/dsh-quality-loop",
+        "commit": "cf389ece4832c1f1d28824e8cd72197a2d9b01c4"
+      },
+      "manifestSha256": "1e1d2655e53f960a42c5542e23e2f63d8567301163489e6ac93c67687fbe5e6c",
+      "manifestUrl": "https://github.com/Monet-87/dsh-quality-loop/blob/cf389ece4832c1f1d28824e8cd72197a2d9b01c4/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": "^0.3.0-rc.4",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": false,
+      "plugin": {
+        "name": "dsh-quality-loop",
+        "versions": [
+          {
+            "version": "0.14.1",
+            "publishTimestamp": 1797925456,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Monet-87/dsh-quality-loop",
+              "commit": "cf389ece4832c1f1d28824e8cd72197a2d9b01c4"
+            },
+            "engines": {
+              "dsh": "^0.3.0-rc.4"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Monet-87/dsh-quality-loop",
+    "commit": "cf389ece4832c1f1d28824e8cd72197a2d9b01c4",
+    "releaseTags": 2,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-22T21:02:29.245Z"
+}

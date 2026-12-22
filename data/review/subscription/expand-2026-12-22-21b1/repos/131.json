@@ -1,0 +1,83 @@
+{
+  "full_name": "PUFFERFISHTNT/dsh-xuanxue-plugin",
+  "originalPosition": 131,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 131,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-22T21:02:56.760Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "0cb27acb9eb75d8522af09a86716477c0238b8138ddc4159b2c454d12d848c98",
+      "url": "https://github.com/PUFFERFISHTNT/dsh-xuanxue-plugin/blob/01ebe0d8981a9474446eb49ccc40d1b70a788d26/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "https://github.com/PUFFERFISHTNT/dsh-xuanxue-plugin",
+          "command": "dsh plugin --profile web add github:PUFFERFISHTNT/dsh-xuanxue-plugin",
+          "profile": "web"
+        },
+        {
+          "install": "https://github.com/PUFFERFISHTNT/dsh-xuanxue-plugin",
+          "command": "dsh plugin --profile <name> add github:PUFFERFISHTNT/dsh-xuanxue-plugin",
+          "profile": "default"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-xuanxue-plugin",
+      "version": "0.9.10",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/PUFFERFISHTNT/dsh-xuanxue-plugin",
+        "commit": "01ebe0d8981a9474446eb49ccc40d1b70a788d26"
+      },
+      "manifestSha256": "9bfa2611a3eae7d868461308e5a099a7d60f85e64f1041c8e09344ae6b698b26",
+      "manifestUrl": "https://github.com/PUFFERFISHTNT/dsh-xuanxue-plugin/blob/01ebe0d8981a9474446eb49ccc40d1b70a788d26/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-xuanxue-plugin",
+        "versions": [
+          {
+            "version": "0.9.10",
+            "publishTimestamp": 1797749802,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/PUFFERFISHTNT/dsh-xuanxue-plugin",
+              "commit": "01ebe0d8981a9474446eb49ccc40d1b70a788d26"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "https://github.com/PUFFERFISHTNT/dsh-xuanxue-plugin",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/PUFFERFISHTNT/dsh-xuanxue-plugin",
+    "commit": "01ebe0d8981a9474446eb49ccc40d1b70a788d26",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-22T21:02:58.536Z"
+}

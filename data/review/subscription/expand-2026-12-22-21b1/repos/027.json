@@ -1,0 +1,50 @@
+{
+  "full_name": "LaaaaHaaaa/dsh-qwenwork",
+  "originalPosition": 27,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 27,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-22T21:02:24.207Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "f3b04c5cf6200c2e7a918de54f2ddd36a1be6c300cc1f8cae6850a19d09521ee",
+      "url": "https://github.com/LaaaaHaaaa/dsh-qwenwork/blob/db2ff889029b8d610716c06bf537b85ef8ce4475/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-qwenwork",
+      "version": "1.0.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/LaaaaHaaaa/dsh-qwenwork",
+        "commit": "db2ff889029b8d610716c06bf537b85ef8ce4475"
+      },
+      "manifestSha256": "acf7cf636960a9d6fd0b8144b6de4438a3f65a1cff8040966d69e5ef17f16d15",
+      "manifestUrl": "https://github.com/LaaaaHaaaa/dsh-qwenwork/blob/db2ff889029b8d610716c06bf537b85ef8ce4475/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/LaaaaHaaaa/dsh-qwenwork",
+    "commit": "db2ff889029b8d610716c06bf537b85ef8ce4475",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "manual_install_review",
+  "finishedAt": "2026-12-22T21:02:25.701Z"
+}

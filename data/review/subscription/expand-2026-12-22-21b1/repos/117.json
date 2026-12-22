@@ -1,0 +1,69 @@
+{
+  "full_name": "OsunO/dsh-plugin-mcp-mvp-mes",
+  "originalPosition": 117,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 117,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-22T21:02:52.659Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "9d897a91172b1cf6086922f30ec36d9419fdf0e9262ab58c740afd79b8dadc33",
+      "url": "https://github.com/OsunO/dsh-plugin-mcp-mvp-mes/blob/43f64e90b1adc7488dfb092a78852eb2059b5c09/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-plugin-mcp-mvp-mes",
+      "version": "0.2.6",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/OsunO/dsh-plugin-mcp-mvp-mes",
+        "commit": "43f64e90b1adc7488dfb092a78852eb2059b5c09"
+      },
+      "manifestSha256": "82a4b663b9f7d0e3db8fc3fdde0dfad270cea1dc315d0908fca8818df0420521",
+      "manifestUrl": "https://github.com/OsunO/dsh-plugin-mcp-mvp-mes/blob/43f64e90b1adc7488dfb092a78852eb2059b5c09/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.1.0-rc.6",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-plugin-mcp-mvp-mes",
+        "versions": [
+          {
+            "version": "0.2.6",
+            "publishTimestamp": 1795398597,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/OsunO/dsh-plugin-mcp-mvp-mes",
+              "commit": "43f64e90b1adc7488dfb092a78852eb2059b5c09"
+            },
+            "engines": {
+              "dsh": ">=0.1.0-rc.6"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/OsunO/dsh-plugin-mcp-mvp-mes",
+    "commit": "43f64e90b1adc7488dfb092a78852eb2059b5c09",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-22T21:02:54.232Z"
+}

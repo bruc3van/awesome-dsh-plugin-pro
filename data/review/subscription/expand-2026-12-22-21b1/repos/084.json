@@ -1,0 +1,50 @@
+{
+  "full_name": "Octidote/dsh-memory",
+  "originalPosition": 84,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 84,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-22T21:02:41.367Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "f388ecf3def100447b7ac9652e80dcd1dc12ba4033a2733ff2cde4b3e77edced",
+      "url": "https://github.com/Octidote/dsh-memory/blob/02f5a16d4e6e8a12cac067e2c5e1304adeda67c9/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-memory",
+      "version": "0.21.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Octidote/dsh-memory",
+        "commit": "02f5a16d4e6e8a12cac067e2c5e1304adeda67c9"
+      },
+      "manifestSha256": "a9f78a6ca8004c194b71d23f4e9ec47ec4f56a39328e3782b3f8006abd4eea3b",
+      "manifestUrl": "https://github.com/Octidote/dsh-memory/blob/02f5a16d4e6e8a12cac067e2c5e1304adeda67c9/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Octidote/dsh-memory",
+    "commit": "02f5a16d4e6e8a12cac067e2c5e1304adeda67c9",
+    "releaseTags": 7,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-22T21:02:43.080Z"
+}

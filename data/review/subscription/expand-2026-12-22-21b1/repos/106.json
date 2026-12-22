@@ -1,0 +1,70 @@
+{
+  "full_name": "Olsondy/dsh-in-transition",
+  "originalPosition": 106,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 106,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-22T21:02:48.647Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "da2685f81eba47c8bac3fbc3ed20d2d119b31a80105bb83ab1ca0934b1215bbd",
+      "url": "https://github.com/Olsondy/dsh-in-transition/blob/528aa302eacc232f35de8955391fa3ebb080c39e/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "https://github.com/Olsondy/dsh-in-transition",
+          "command": "dsh plugin --profile web add https://github.com/Olsondy/dsh-in-transition",
+          "profile": "web"
+        }
+      ]
+    },
+    {
+      "path": "docs/prototypes/README.md",
+      "sha256": "470202a75bfda28bd5064c5d985cfd3808640b0881baa0d07d75d89dc9b3cd3d",
+      "url": "https://github.com/Olsondy/dsh-in-transition/blob/528aa302eacc232f35de8955391fa3ebb080c39e/docs/prototypes/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-in-transition",
+      "version": "0.4.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Olsondy/dsh-in-transition",
+        "commit": "528aa302eacc232f35de8955391fa3ebb080c39e"
+      },
+      "manifestSha256": "2fd8861e17fe25fd2061c248a540db2300e7f4de218d5031ab625bdb9359b90c",
+      "manifestUrl": "https://github.com/Olsondy/dsh-in-transition/blob/528aa302eacc232f35de8955391fa3ebb080c39e/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "https://github.com/Olsondy/dsh-in-transition",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Olsondy/dsh-in-transition",
+    "commit": "528aa302eacc232f35de8955391fa3ebb080c39e",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-22T21:02:50.471Z"
+}

@@ -1,0 +1,69 @@
+{
+  "full_name": "Opusfolio/dsh-sidebar-quota",
+  "originalPosition": 110,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 110,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-22T21:02:50.253Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "8950f876703c76b89c85a28353cbea7f6d68a663f78fcc07d0ecf144967579ed",
+      "url": "https://github.com/Opusfolio/dsh-sidebar-quota/blob/c25727056f4b5f07c2f5effa0f371bcc8dae8cea/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-sidebar-quota",
+      "version": "0.1.6",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Opusfolio/dsh-sidebar-quota",
+        "commit": "c25727056f4b5f07c2f5effa0f371bcc8dae8cea"
+      },
+      "manifestSha256": "edb4b629abfbeb97e427b77ac722b5c1ba5bc07dd9293a9e182340ecb368e8bd",
+      "manifestUrl": "https://github.com/Opusfolio/dsh-sidebar-quota/blob/c25727056f4b5f07c2f5effa0f371bcc8dae8cea/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.2-rc.5 <0.2.3-0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-sidebar-quota",
+        "versions": [
+          {
+            "version": "0.1.6",
+            "publishTimestamp": 1797384049,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Opusfolio/dsh-sidebar-quota",
+              "commit": "c25727056f4b5f07c2f5effa0f371bcc8dae8cea"
+            },
+            "engines": {
+              "dsh": ">=0.2.2-rc.5 <0.2.3-0"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Opusfolio/dsh-sidebar-quota",
+    "commit": "c25727056f4b5f07c2f5effa0f371bcc8dae8cea",
+    "releaseTags": 7,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-22T21:02:51.771Z"
+}

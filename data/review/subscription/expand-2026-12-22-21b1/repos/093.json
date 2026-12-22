@@ -1,0 +1,69 @@
+{
+  "full_name": "Okinging/dsh-running",
+  "originalPosition": 93,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 93,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-22T21:02:44.285Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "d480305f6a7aec82ccdc44602b25efb908d21e7d2a78a66ee664bb3a26d9de79",
+      "url": "https://github.com/Okinging/dsh-running/blob/592c59e5797996d86c35bdf228a1eacdc88d3318/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@local/dsh-running",
+      "version": "1.0.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Okinging/dsh-running",
+        "commit": "592c59e5797996d86c35bdf228a1eacdc88d3318"
+      },
+      "manifestSha256": "dba629c3aba5cc05a60cf896c23760a4da7fbf201c29cd1956aa4fb6f7b4ed94",
+      "manifestUrl": "https://github.com/Okinging/dsh-running/blob/592c59e5797996d86c35bdf228a1eacdc88d3318/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": "^0.2.1-rc.2",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "@local/dsh-running",
+        "versions": [
+          {
+            "version": "1.0.0",
+            "publishTimestamp": 1793549535,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Okinging/dsh-running",
+              "commit": "592c59e5797996d86c35bdf228a1eacdc88d3318"
+            },
+            "engines": {
+              "dsh": "^0.2.1-rc.2"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Okinging/dsh-running",
+    "commit": "592c59e5797996d86c35bdf228a1eacdc88d3318",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-22T21:02:46.122Z"
+}

@@ -1,0 +1,62 @@
+{
+  "full_name": "Panda-myj/dsh-sysmon",
+  "originalPosition": 135,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 135,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-22T21:02:58.387Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "8a6f45314b2081796a1ac8e32e0a1d1763e705f3ac9712c8f69d99d6a03e8618",
+      "url": "https://github.com/Panda-myj/dsh-sysmon/blob/4767a33982ffb0c079902cb454adc8115211e3aa/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "git+https://github.com/Panda-myj/dsh-sysmon.git",
+          "command": "dsh plugin --profile <profile> add git+https://github.com/Panda-myj/dsh-sysmon.git",
+          "profile": "default"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-sysmon",
+      "version": "1.0.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Panda-myj/dsh-sysmon",
+        "commit": "4767a33982ffb0c079902cb454adc8115211e3aa"
+      },
+      "manifestSha256": "b216f241586f35bc4b8f634160003a345db09ff95a64d92a1f5100e81bbfce2d",
+      "manifestUrl": "https://github.com/Panda-myj/dsh-sysmon/blob/4767a33982ffb0c079902cb454adc8115211e3aa/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "git+https://github.com/Panda-myj/dsh-sysmon.git",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Panda-myj/dsh-sysmon",
+    "commit": "4767a33982ffb0c079902cb454adc8115211e3aa",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-22T21:03:00.260Z"
+}

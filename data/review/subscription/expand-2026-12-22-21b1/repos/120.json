@@ -1,0 +1,23 @@
+{
+  "full_name": "OverNaive/dsh-session-migrate",
+  "originalPosition": 120,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 120,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-22T21:02:53.202Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [],
+  "candidates": [],
+  "mappingFindings": [],
+  "errors": [
+    {
+      "stage": "repository",
+      "reason": "Command failed: git -c core.hooksPath=/dev/null -c core.fsmonitor=false -c submodule.recurse=false -c gc.auto=0 -c maintenance.auto=false -c protocol.allow=never -c protocol.https.allow=always ls-remote -- https://github.com/OverNaive/dsh-session-migrate HEAD refs/tags/*\nremote: Repository not found.\nfatal: repository 'https://github.com/OverNaive/dsh-session-migrate/' not found\n"
+    }
+  ],
+  "outcome": "retry_required",
+  "finishedAt": "2026-12-22T21:02:53.352Z"
+}

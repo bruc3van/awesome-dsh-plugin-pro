@@ -1,0 +1,51 @@
+{
+  "full_name": "North40404/dsh-tick",
+  "originalPosition": 70,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 70,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-22T21:02:36.906Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "4f2698c8c1d37a2f231e3be911a79b632a4ea7000153372895a68d4bc76c0d6e",
+      "url": "https://github.com/North40404/dsh-tick/blob/c560c491cd69e1a1b1d04a7a16b3c2c93e655eb2/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-tick",
+      "version": "0.0.3",
+      "path": "plugin",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/North40404/dsh-tick",
+        "commit": "c560c491cd69e1a1b1d04a7a16b3c2c93e655eb2",
+        "path": "plugin"
+      },
+      "manifestSha256": "d3c94742708b5f890a7de25eeae7398ce850b8793315f4dee578fa01249c77fb",
+      "manifestUrl": "https://github.com/North40404/dsh-tick/blob/c560c491cd69e1a1b1d04a7a16b3c2c93e655eb2/plugin/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/North40404/dsh-tick",
+    "commit": "c560c491cd69e1a1b1d04a7a16b3c2c93e655eb2",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-22T21:02:38.553Z"
+}

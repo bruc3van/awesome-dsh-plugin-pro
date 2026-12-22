@@ -1,0 +1,66 @@
+{
+  "full_name": "Paul090515/dsh-system-cleanup",
+  "originalPosition": 147,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 147,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-22T21:03:01.956Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "ef1d30840502f77cfa8b237300b84c2206405debc7c99ff92ff6c18aaa49f875",
+      "url": "https://github.com/Paul090515/dsh-system-cleanup/blob/563d8789e65da437ef32cf06d3d4f6a77b6d0862/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-system-cleanup",
+      "version": "2.0.1",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Paul090515/dsh-system-cleanup",
+        "commit": "563d8789e65da437ef32cf06d3d4f6a77b6d0862"
+      },
+      "manifestSha256": "cc94878c9136a58aa6b6a2adfd2c5f91b176dd5f4681e6f575bc401dea32e5f9",
+      "manifestUrl": "https://github.com/Paul090515/dsh-system-cleanup/blob/563d8789e65da437ef32cf06d3d4f6a77b6d0862/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-system-cleanup",
+        "versions": [
+          {
+            "version": "2.0.1",
+            "publishTimestamp": 1797867665,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Paul090515/dsh-system-cleanup",
+              "commit": "563d8789e65da437ef32cf06d3d4f6a77b6d0862"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Paul090515/dsh-system-cleanup",
+    "commit": "563d8789e65da437ef32cf06d3d4f6a77b6d0862",
+    "releaseTags": 2,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-22T21:03:03.469Z"
+}

@@ -1,0 +1,50 @@
+{
+  "full_name": "Peanut-Rice/dsh-knowledge-space",
+  "originalPosition": 152,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 152,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-22T21:03:03.419Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "eb45965921bf2648497a5b56931e32c345b239a2e0e18090eacc7c3a7a41ecc9",
+      "url": "https://github.com/Peanut-Rice/dsh-knowledge-space/blob/0cf4242ce6753e4fd2e34c42aa9e2fd24f094706/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-knowledge-space",
+      "version": "1.1.1",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Peanut-Rice/dsh-knowledge-space",
+        "commit": "0cf4242ce6753e4fd2e34c42aa9e2fd24f094706"
+      },
+      "manifestSha256": "77d907ce36e3c722044fc68e81c334b2218da958a3bc593e0453e79d638ea4d8",
+      "manifestUrl": "https://github.com/Peanut-Rice/dsh-knowledge-space/blob/0cf4242ce6753e4fd2e34c42aa9e2fd24f094706/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Peanut-Rice/dsh-knowledge-space",
+    "commit": "0cf4242ce6753e4fd2e34c42aa9e2fd24f094706",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-22T21:03:05.024Z"
+}

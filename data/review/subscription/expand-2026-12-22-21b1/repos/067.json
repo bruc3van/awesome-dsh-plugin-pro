@@ -1,0 +1,66 @@
+{
+  "full_name": "NomanLord/dsh-learning-todo",
+  "originalPosition": 67,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 67,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-22T21:02:35.955Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "c03bf636ec128a793d5d932408559ab30da0f7afc7a36acf96fc238755cf0b3a",
+      "url": "https://github.com/NomanLord/dsh-learning-todo/blob/892eddf91b008e4700e2e3b17e70fc7e5161410b/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-learning-todo",
+      "version": "1.0.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/NomanLord/dsh-learning-todo",
+        "commit": "892eddf91b008e4700e2e3b17e70fc7e5161410b"
+      },
+      "manifestSha256": "cf67201a6eb40495e4ea2b4095048afcb50b0f26411a965d31b832ac1e6eb60c",
+      "manifestUrl": "https://github.com/NomanLord/dsh-learning-todo/blob/892eddf91b008e4700e2e3b17e70fc7e5161410b/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-learning-todo",
+        "versions": [
+          {
+            "version": "1.0.0",
+            "publishTimestamp": 1795435734,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/NomanLord/dsh-learning-todo",
+              "commit": "892eddf91b008e4700e2e3b17e70fc7e5161410b"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/NomanLord/dsh-learning-todo",
+    "commit": "892eddf91b008e4700e2e3b17e70fc7e5161410b",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-22T21:02:37.562Z"
+}

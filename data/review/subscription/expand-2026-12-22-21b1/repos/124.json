@@ -1,0 +1,77 @@
+{
+  "full_name": "P-PPJ/dsh-session-tabs",
+  "originalPosition": 124,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 124,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-22T21:02:54.232Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "293b06db26d4cf7e139d5bb45b200bd680213fd097713dc8c8dd0907b2101f2b",
+      "url": "https://github.com/P-PPJ/dsh-session-tabs/blob/1f1b843b720eb2731fa0f49eb9320c54eb0a9989/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.en.md",
+      "sha256": "31a4fa9ccaaf9bdecedf9735511b70d0630fdc9b61fe7570dd6c58a92207b165",
+      "url": "https://github.com/P-PPJ/dsh-session-tabs/blob/1f1b843b720eb2731fa0f49eb9320c54eb0a9989/README.en.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-session-tabs",
+      "version": "1.0.2",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/P-PPJ/dsh-session-tabs",
+        "commit": "1f1b843b720eb2731fa0f49eb9320c54eb0a9989"
+      },
+      "manifestSha256": "bb93c70e6496e74f612ffcfed9600b01689e791f264b58d0fcad6b5349ab0ff5",
+      "manifestUrl": "https://github.com/P-PPJ/dsh-session-tabs/blob/1f1b843b720eb2731fa0f49eb9320c54eb0a9989/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.0.1-rc.1 <0.1.0-0 || >=0.2.0-rc.1 <0.3.0-0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-session-tabs",
+        "versions": [
+          {
+            "version": "1.0.2",
+            "publishTimestamp": 1793243534,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/P-PPJ/dsh-session-tabs",
+              "commit": "1f1b843b720eb2731fa0f49eb9320c54eb0a9989"
+            },
+            "engines": {
+              "dsh": ">=0.0.1-rc.1 <0.1.0-0 || >=0.2.0-rc.1 <0.3.0-0"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/P-PPJ/dsh-session-tabs",
+    "commit": "1f1b843b720eb2731fa0f49eb9320c54eb0a9989",
+    "releaseTags": 3,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-22T21:02:56.326Z"
+}

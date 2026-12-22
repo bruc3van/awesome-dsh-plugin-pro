@@ -1,0 +1,77 @@
+{
+  "full_name": "Monet-87/dsh-quality-loop-lite",
+  "originalPosition": 39,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 39,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-22T21:02:27.749Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "f762d81a1a64428bac6d75ffc17124e1adee864180dbfd7bac91c1e29fdfa866",
+      "url": "https://github.com/Monet-87/dsh-quality-loop-lite/blob/582870f1b5583a154b62a03668996f82864c0eed/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.en.md",
+      "sha256": "a70ad65a37cf517d53df31d79b4623c9daf88ec8e20abe7f991e39ffbdaff521",
+      "url": "https://github.com/Monet-87/dsh-quality-loop-lite/blob/582870f1b5583a154b62a03668996f82864c0eed/README.en.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-quality-loop-lite",
+      "version": "0.7.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Monet-87/dsh-quality-loop-lite",
+        "commit": "582870f1b5583a154b62a03668996f82864c0eed"
+      },
+      "manifestSha256": "c1952420e81010ad765efae38e0b8b644f782f08b575be4b83d096e4b476e140",
+      "manifestUrl": "https://github.com/Monet-87/dsh-quality-loop-lite/blob/582870f1b5583a154b62a03668996f82864c0eed/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": "^0.3.0-rc.4",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": false,
+      "plugin": {
+        "name": "dsh-quality-loop-lite",
+        "versions": [
+          {
+            "version": "0.7.0",
+            "publishTimestamp": 1797923957,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Monet-87/dsh-quality-loop-lite",
+              "commit": "582870f1b5583a154b62a03668996f82864c0eed"
+            },
+            "engines": {
+              "dsh": "^0.3.0-rc.4"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Monet-87/dsh-quality-loop-lite",
+    "commit": "582870f1b5583a154b62a03668996f82864c0eed",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-22T21:02:29.535Z"
+}

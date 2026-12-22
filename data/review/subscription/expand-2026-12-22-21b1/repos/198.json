@@ -1,0 +1,148 @@
+{
+  "full_name": "PrincessPip/dsh-ai-team",
+  "originalPosition": 198,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 198,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-22T21:03:17.919Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "37611adf8a765acdfb9953ca5eab2d4ec9f252b79601e91598fb436b23d65771",
+      "url": "https://github.com/PrincessPip/dsh-ai-team/blob/5fcdcfe9db4b0190966efa00ba37942600d7d853/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "https://github.com/PrincessPip/dsh-ai-team#v0.2.1",
+          "command": "dsh plugin --profile web add github:PrincessPip/dsh-ai-team#v0.2.1",
+          "profile": "web"
+        }
+      ]
+    },
+    {
+      "path": "README.en.md",
+      "sha256": "f10eb9404292fc1670ea37450ca5558a6035dc38a721899dfff9c937d17a009a",
+      "url": "https://github.com/PrincessPip/dsh-ai-team/blob/5fcdcfe9db4b0190966efa00ba37942600d7d853/README.en.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "https://github.com/PrincessPip/dsh-ai-team#v0.2.1",
+          "command": "dsh plugin --profile web add github:PrincessPip/dsh-ai-team#v0.2.1",
+          "profile": "web"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-ai-team",
+      "version": "0.2.1",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/PrincessPip/dsh-ai-team",
+        "commit": "5fcdcfe9db4b0190966efa00ba37942600d7d853"
+      },
+      "manifestSha256": "ab7007bf8a467f0b8898c3ade6fcfb4688cc290318f41704b670bd25e373795e",
+      "manifestUrl": "https://github.com/PrincessPip/dsh-ai-team/blob/5fcdcfe9db4b0190966efa00ba37942600d7d853/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.1.0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-ai-team",
+        "versions": [
+          {
+            "version": "0.2.1",
+            "publishTimestamp": 1795528041,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/PrincessPip/dsh-ai-team",
+              "commit": "5fcdcfe9db4b0190966efa00ba37942600d7d853"
+            },
+            "engines": {
+              "dsh": ">=0.1.0"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "target": "https://github.com/PrincessPip/dsh-ai-team#v0.2.1",
+      "origin": "git_target",
+      "name": "dsh-ai-team",
+      "status": "eligible_metadata",
+      "plugin": {
+        "name": "dsh-ai-team",
+        "title": "dsh-ai-team",
+        "description": "Give DeepSeek Harness an independent reviewer and a DAG orchestrator: separation of powers, three-state verdicts, and no evidence means no pass. 给 DSH 装上独立验收官与 DAG 编排：三权分立、三态裁决、无证据不算通过。与官方 agent-team 互补——官方管「谁来干」，本插件管「干得对不对」。",
+        "homepage": "https://github.com/PrincessPip/dsh-ai-team#readme",
+        "repository": {
+          "url": "https://github.com/PrincessPip/dsh-ai-team"
+        },
+        "metadata": {
+          "keywords": [
+            "dsh",
+            "deepseek-harness",
+            "dsh-plugin",
+            "ai-team",
+            "code-review",
+            "verification",
+            "dag",
+            "orchestration",
+            "agent"
+          ]
+        },
+        "versions": [
+          {
+            "version": "0.2.1",
+            "publishTimestamp": 1795528041,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/PrincessPip/dsh-ai-team",
+              "commit": "5fcdcfe9db4b0190966efa00ba37942600d7d853"
+            },
+            "engines": {
+              "dsh": ">=0.1.0"
+            }
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "path": "",
+          "commit": "5fcdcfe9db4b0190966efa00ba37942600d7d853",
+          "name": "dsh-ai-team",
+          "version": "0.2.1",
+          "url": "https://github.com/PrincessPip/dsh-ai-team",
+          "manifestSha256": "ab7007bf8a467f0b8898c3ade6fcfb4688cc290318f41704b670bd25e373795e",
+          "publishTimestamp": 1795528041
+        }
+      ]
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "https://github.com/PrincessPip/dsh-ai-team#v0.2.1",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/PrincessPip/dsh-ai-team",
+    "commit": "5fcdcfe9db4b0190966efa00ba37942600d7d853",
+    "releaseTags": 3,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-22T21:03:21.530Z"
+}

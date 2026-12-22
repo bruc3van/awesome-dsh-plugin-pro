@@ -1,0 +1,50 @@
+{
+  "full_name": "PlainfoldTools/dsh-mcpp",
+  "originalPosition": 180,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 180,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-22T21:03:12.987Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "0d7e9b2f234a3ed883cc67446da78f9f380c13815dc073600f2b479031c745f0",
+      "url": "https://github.com/PlainfoldTools/dsh-mcpp/blob/803393d9ec540a45738f5967e3d2865d460c35ff/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-mcpp",
+      "version": "0.3.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/PlainfoldTools/dsh-mcpp",
+        "commit": "803393d9ec540a45738f5967e3d2865d460c35ff"
+      },
+      "manifestSha256": "215f11f4bfbaa9ec90f0e400b8101e93914cc820dbe931b22d1d27277ea3bdef",
+      "manifestUrl": "https://github.com/PlainfoldTools/dsh-mcpp/blob/803393d9ec540a45738f5967e3d2865d460c35ff/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/PlainfoldTools/dsh-mcpp",
+    "commit": "803393d9ec540a45738f5967e3d2865d460c35ff",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-22T21:03:14.743Z"
+}

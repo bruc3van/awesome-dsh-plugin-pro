@@ -1,0 +1,128 @@
+{
+  "full_name": "PlasmaPerfuma/dsh-model-hide",
+  "originalPosition": 183,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 183,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-22T21:03:14.382Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "44560d1355aed7651a9e55204cd2a8e7d4d68dcc8207829b3935335995d66a12",
+      "url": "https://github.com/PlasmaPerfuma/dsh-model-hide/blob/6fe80a93c0707e7b3d06ec1cabdb8a517be5f24b/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "dsh-model-hide",
+          "command": "dsh plugin add dsh-model-hide",
+          "profile": "default"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-model-hide",
+      "version": "1.0.2",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/PlasmaPerfuma/dsh-model-hide",
+        "commit": "6fe80a93c0707e7b3d06ec1cabdb8a517be5f24b"
+      },
+      "manifestSha256": "0bb1f79aeafe59fc52fb7df358023646ed94020529c0bb1caf3e26694039a636",
+      "manifestUrl": "https://github.com/PlasmaPerfuma/dsh-model-hide/blob/6fe80a93c0707e7b3d06ec1cabdb8a517be5f24b/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-model-hide",
+        "versions": [
+          {
+            "version": "1.0.2",
+            "publishTimestamp": 1796783991,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/PlasmaPerfuma/dsh-model-hide",
+              "commit": "6fe80a93c0707e7b3d06ec1cabdb8a517be5f24b"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "target": "dsh-model-hide",
+      "origin": "npm",
+      "name": "dsh-model-hide",
+      "status": "eligible_metadata",
+      "plugin": {
+        "name": "dsh-model-hide",
+        "title": "dsh-model-hide",
+        "description": "Hide models from the DeepSeek Harness model picker with an eye toggle on each model row; configuration and credentials stay untouched.",
+        "author": "PlasmaPerfuma",
+        "homepage": "https://github.com/PlasmaPerfuma/dsh-model-hide#readme",
+        "repository": {
+          "url": "https://github.com/PlasmaPerfuma/dsh-model-hide"
+        },
+        "metadata": {
+          "keywords": [
+            "dsh",
+            "dsh-plugin",
+            "deepseek-harness",
+            "cordis",
+            "model-picker",
+            "model-list",
+            "model-visibility",
+            "hide-models",
+            "settings"
+          ]
+        },
+        "versions": [
+          {
+            "version": "1.0.2",
+            "publishTimestamp": 1796784078,
+            "source": {
+              "type": "npm"
+            }
+          }
+        ]
+      },
+      "registrySha256": "aa966db227c18071c1e4d14134620bd01741b0e74e97e088de8d223d924b7371",
+      "evidence": [
+        {
+          "name": "dsh-model-hide",
+          "version": "1.0.2",
+          "tarball": "https://registry.npmjs.org/dsh-model-hide/-/dsh-model-hide-1.0.2.tgz",
+          "integrity": "sha512-Gkzu2h52AjPM/vd8URx1TwQEoCENVEOwCP6tIG5V083Q5X39yfU4YS9GqmZznSKR+q0s45JpY7VHMQFlY11lNQ=="
+        }
+      ],
+      "diagnostics": [],
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "dsh-model-hide",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/PlasmaPerfuma/dsh-model-hide",
+    "commit": "6fe80a93c0707e7b3d06ec1cabdb8a517be5f24b",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-22T21:03:15.926Z"
+}

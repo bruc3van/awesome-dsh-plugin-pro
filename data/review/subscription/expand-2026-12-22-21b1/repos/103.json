@@ -1,0 +1,69 @@
+{
+  "full_name": "Oliver0xfe/dsh-graceful-usage-panel",
+  "originalPosition": 103,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 103,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-22T21:02:47.685Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "e120713679f634bed2eae95e9d61ebd78664278f9bac1e628bafba4d14eab5b9",
+      "url": "https://github.com/Oliver0xfe/dsh-graceful-usage-panel/blob/4133a691155c1ebb31e3f3933cab1af955c3b99f/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-graceful-usage-panel",
+      "version": "1.0.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Oliver0xfe/dsh-graceful-usage-panel",
+        "commit": "4133a691155c1ebb31e3f3933cab1af955c3b99f"
+      },
+      "manifestSha256": "84c90d9bd667716c65ced7764130ae090edc5c4d7456537acd94f7cc9f8a88c0",
+      "manifestUrl": "https://github.com/Oliver0xfe/dsh-graceful-usage-panel/blob/4133a691155c1ebb31e3f3933cab1af955c3b99f/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.3.0-rc.0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": false,
+      "plugin": {
+        "name": "dsh-graceful-usage-panel",
+        "versions": [
+          {
+            "version": "1.0.0",
+            "publishTimestamp": 1797626750,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Oliver0xfe/dsh-graceful-usage-panel",
+              "commit": "4133a691155c1ebb31e3f3933cab1af955c3b99f"
+            },
+            "engines": {
+              "dsh": ">=0.3.0-rc.0"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Oliver0xfe/dsh-graceful-usage-panel",
+    "commit": "4133a691155c1ebb31e3f3933cab1af955c3b99f",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-22T21:02:50.252Z"
+}

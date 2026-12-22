@@ -1,0 +1,50 @@
+{
+  "full_name": "Paurika1113/dsh-opencode-live",
+  "originalPosition": 149,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 149,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-22T21:03:02.754Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "933f5671170ad60eb8bf926444cfb0f1557405e5c4a179b53dbea9fb7cca758b",
+      "url": "https://github.com/Paurika1113/dsh-opencode-live/blob/6c5e0edc4604dad65f5bf09fefa948c673beaf58/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-opencode-live",
+      "version": "0.2.3",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Paurika1113/dsh-opencode-live",
+        "commit": "6c5e0edc4604dad65f5bf09fefa948c673beaf58"
+      },
+      "manifestSha256": "0258aa08305c91e1c0fd188ddb09c5849c50ae9683fcec270b9d083bc3a08a07",
+      "manifestUrl": "https://github.com/Paurika1113/dsh-opencode-live/blob/6c5e0edc4604dad65f5bf09fefa948c673beaf58/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Paurika1113/dsh-opencode-live",
+    "commit": "6c5e0edc4604dad65f5bf09fefa948c673beaf58",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-22T21:03:04.506Z"
+}

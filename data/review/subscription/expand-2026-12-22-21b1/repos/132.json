@@ -1,0 +1,84 @@
+{
+  "full_name": "Pabears/domain-ontology-generator",
+  "originalPosition": 132,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 132,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-22T21:02:57.616Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "cc51358c78848d277f386868d5e19f0e3c9b6233c7d6692d87e260301e0493fc",
+      "url": "https://github.com/Pabears/domain-ontology-generator/blob/6f74eb007eba727e2e89670b5327060e6330be5f/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "plugins/dog-dsh/README.md",
+      "sha256": "795ac98794061a6be6a0be0b8737f62f7a47cbd52baf628fa0908fab1701ac80",
+      "url": "https://github.com/Pabears/domain-ontology-generator/blob/6f74eb007eba727e2e89670b5327060e6330be5f/plugins/dog-dsh/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "examples/library/README.md",
+      "sha256": "0083c467bf96f00242e7a6dc9e906599b42152f99a68d2881f14a61d63152461",
+      "url": "https://github.com/Pabears/domain-ontology-generator/blob/6f74eb007eba727e2e89670b5327060e6330be5f/examples/library/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dog-dsh",
+      "version": "0.7.6",
+      "path": "plugins/dog-dsh",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Pabears/domain-ontology-generator",
+        "commit": "6f74eb007eba727e2e89670b5327060e6330be5f",
+        "path": "plugins/dog-dsh"
+      },
+      "manifestSha256": "6acb9ae4332aaa70e9b613896ae3596d3d8ee79f63f72e6e2379137f3227aa44",
+      "manifestUrl": "https://github.com/Pabears/domain-ontology-generator/blob/6f74eb007eba727e2e89670b5327060e6330be5f/plugins/dog-dsh/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dog-dsh",
+        "versions": [
+          {
+            "version": "0.7.6",
+            "publishTimestamp": 1797478041,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Pabears/domain-ontology-generator",
+              "commit": "6f74eb007eba727e2e89670b5327060e6330be5f",
+              "path": "plugins/dog-dsh"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Pabears/domain-ontology-generator",
+    "commit": "6f74eb007eba727e2e89670b5327060e6330be5f",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-22T21:03:00.155Z"
+}

@@ -1,0 +1,58 @@
+{
+  "full_name": "LanS10t/Oh-My-DSH",
+  "originalPosition": 28,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 28,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-22T21:02:24.396Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "06a0f7b17866ce28bd8f465458b600f7921cd07ee7e10a7ababfcef54d3be20f",
+      "url": "https://github.com/LanS10t/Oh-My-DSH/blob/5c8143a75d5b5aa9ce29d692ffd950c1eeccd46e/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    },
+    {
+      "path": "README.en.md",
+      "sha256": "085e99190ef210d759ea49d692afb840fe69aa01e740656268ce682ba85bf339",
+      "url": "https://github.com/LanS10t/Oh-My-DSH/blob/5c8143a75d5b5aa9ce29d692ffd950c1eeccd46e/README.en.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "ohmydsh",
+      "version": "0.6.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/LanS10t/Oh-My-DSH",
+        "commit": "5c8143a75d5b5aa9ce29d692ffd950c1eeccd46e"
+      },
+      "manifestSha256": "cb0ce315ee1d45a7602efdf1abb0434c5ec6463ecd732e807747816f353bb2bc",
+      "manifestUrl": "https://github.com/LanS10t/Oh-My-DSH/blob/5c8143a75d5b5aa9ce29d692ffd950c1eeccd46e/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/LanS10t/Oh-My-DSH",
+    "commit": "5c8143a75d5b5aa9ce29d692ffd950c1eeccd46e",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "manual_install_review",
+  "finishedAt": "2026-12-22T21:02:26.274Z"
+}

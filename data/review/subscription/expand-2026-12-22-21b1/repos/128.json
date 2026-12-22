@@ -1,0 +1,40 @@
+{
+  "full_name": "PClO3/dsh-computer-use",
+  "originalPosition": 128,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 128,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-22T21:02:55.578Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "75e4730f09dd75175cfebd56148671254ea812acd0c743314e54c4a3c85d1f70",
+      "url": "https://github.com/PClO3/dsh-computer-use/blob/12ab944cac6abb3e16011173d2c49979c06929de/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/PClO3/dsh-computer-use",
+    "commit": "12ab944cac6abb3e16011173d2c49979c06929de",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "rootManifest": {
+    "name": null,
+    "version": null,
+    "dsh": null,
+    "engines": null
+  },
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-22T21:02:57.615Z"
+}

@@ -1,0 +1,53 @@
+{
+  "full_name": "NightPainters/dsh-auto-load-earlier",
+  "originalPosition": 49,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 49,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-22T21:02:30.961Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "5c5308599f50fea575b926a60ef263493f1131a2b97f6de22e57ffdb4b045077",
+      "url": "https://github.com/NightPainters/dsh-auto-load-earlier/blob/1de2da8d01d0b5d517766ffd5004451eb6c0cb2b/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    },
+    {
+      "path": "README.zh.md",
+      "sha256": "a10cc3cd6ead0797f6732efcefe9a0a7948c5759676231ce05d9736a3ed6e0ef",
+      "url": "https://github.com/NightPainters/dsh-auto-load-earlier/blob/1de2da8d01d0b5d517766ffd5004451eb6c0cb2b/README.zh.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/NightPainters/dsh-auto-load-earlier",
+    "commit": "1de2da8d01d0b5d517766ffd5004451eb6c0cb2b",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "rootManifest": {
+    "name": "dsh-auto-load-earlier",
+    "version": "0.2.0",
+    "dsh": {
+      "client": {
+        "platform": "web",
+        "inject": []
+      }
+    },
+    "engines": null
+  },
+  "outcome": "manual_install_review",
+  "finishedAt": "2026-12-22T21:02:33.041Z"
+}

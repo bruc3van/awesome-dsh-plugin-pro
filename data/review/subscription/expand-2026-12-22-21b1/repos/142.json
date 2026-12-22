@@ -1,0 +1,50 @@
+{
+  "full_name": "Paradox1278/session-mail-notifier",
+  "originalPosition": 142,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 142,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-22T21:03:00.328Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "fc5ee1e4f493c4160821adc4529c95105331dbddae023437b88a4dbb9f4c8de7",
+      "url": "https://github.com/Paradox1278/session-mail-notifier/blob/fd5b3f052afe31889da2a1378cad513ddc4e0682/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@local/session-mail-notifier",
+      "version": "1.2.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Paradox1278/session-mail-notifier",
+        "commit": "fd5b3f052afe31889da2a1378cad513ddc4e0682"
+      },
+      "manifestSha256": "61b8863ecb242e4e5dec2e7b9698dcf87a0213abb0c284f4abca1b057553d714",
+      "manifestUrl": "https://github.com/Paradox1278/session-mail-notifier/blob/fd5b3f052afe31889da2a1378cad513ddc4e0682/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Paradox1278/session-mail-notifier",
+    "commit": "fd5b3f052afe31889da2a1378cad513ddc4e0682",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-22T21:03:02.185Z"
+}

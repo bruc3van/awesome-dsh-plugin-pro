@@ -1,0 +1,51 @@
+{
+  "full_name": "Nikolors/dsh-eyes-ru",
+  "originalPosition": 50,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 50,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-22T21:02:31.458Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "84b0419ba606e1d8486587a26753d95c2e7ce56d5bf7d4cfd580eb024eb01b5e",
+      "url": "https://github.com/Nikolors/dsh-eyes-ru/blob/69271b95d82b2417b38732c55f2393c62e36e129/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@local/eyes-ru",
+      "version": "1.1.0",
+      "path": "plugin",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Nikolors/dsh-eyes-ru",
+        "commit": "69271b95d82b2417b38732c55f2393c62e36e129",
+        "path": "plugin"
+      },
+      "manifestSha256": "91ddfb5de33c507b0317b72068ee80fb4ba96bad193c322eaac9fd3d77111c0b",
+      "manifestUrl": "https://github.com/Nikolors/dsh-eyes-ru/blob/69271b95d82b2417b38732c55f2393c62e36e129/plugin/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Nikolors/dsh-eyes-ru",
+    "commit": "69271b95d82b2417b38732c55f2393c62e36e129",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-22T21:02:32.948Z"
+}

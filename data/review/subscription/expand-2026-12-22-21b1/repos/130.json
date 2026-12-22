@@ -1,0 +1,40 @@
+{
+  "full_name": "PHM-Audit/dsh-action-guard",
+  "originalPosition": 130,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 130,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-22T21:02:56.571Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "56bebc2dc2022f4cee92f7ab2769fe68f52c875c6c4cf2cf288a0c8295703e3f",
+      "url": "https://github.com/PHM-Audit/dsh-action-guard/blob/8cc5e5a2c7a2b80151e5f68c8877a5a69971c08f/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/PHM-Audit/dsh-action-guard",
+    "commit": "8cc5e5a2c7a2b80151e5f68c8877a5a69971c08f",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "rootManifest": {
+    "name": "@phm-audit/dsh-action-guard",
+    "version": "1.0.0",
+    "dsh": null,
+    "engines": null
+  },
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-22T21:02:58.193Z"
+}

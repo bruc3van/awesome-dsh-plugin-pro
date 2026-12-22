@@ -1,0 +1,77 @@
+{
+  "full_name": "PhoenixQian/dsh-codex-bridge",
+  "originalPosition": 174,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 174,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-22T21:03:11.035Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "d613d7f2a0ef0bc615780a1c0975fd58daa8a8720d6041465e6da92f2a1de9a0",
+      "url": "https://github.com/PhoenixQian/dsh-codex-bridge/blob/73cdfc3219931c846f6602a747ef024f9a8644de/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.en.md",
+      "sha256": "cdb78997dbdb22b683c5377a27f53502ad90d5790dea3e8c41d4453f2c52730c",
+      "url": "https://github.com/PhoenixQian/dsh-codex-bridge/blob/73cdfc3219931c846f6602a747ef024f9a8644de/README.en.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-codex-bridge",
+      "version": "0.3.2",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/PhoenixQian/dsh-codex-bridge",
+        "commit": "73cdfc3219931c846f6602a747ef024f9a8644de"
+      },
+      "manifestSha256": "5b02fa3be3621802ec687afdcb55b376b7cebf34126ec55d24599e5582092a64",
+      "manifestUrl": "https://github.com/PhoenixQian/dsh-codex-bridge/blob/73cdfc3219931c846f6602a747ef024f9a8644de/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": "0.2.2-rc.1 || 0.2.2-rc.3 || 0.3.0-rc.2",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-codex-bridge",
+        "versions": [
+          {
+            "version": "0.3.2",
+            "publishTimestamp": 1797297791,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/PhoenixQian/dsh-codex-bridge",
+              "commit": "73cdfc3219931c846f6602a747ef024f9a8644de"
+            },
+            "engines": {
+              "dsh": "0.2.2-rc.1 || 0.2.2-rc.3 || 0.3.0-rc.2"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/PhoenixQian/dsh-codex-bridge",
+    "commit": "73cdfc3219931c846f6602a747ef024f9a8644de",
+    "releaseTags": 3,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-22T21:03:13.196Z"
+}

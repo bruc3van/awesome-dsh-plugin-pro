@@ -1,0 +1,51 @@
+{
+  "full_name": "Nikolors/dsh-local-voice",
+  "originalPosition": 51,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 51,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-22T21:02:31.688Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "53f7b88d141f139feb61ec85327b5631f1f3f73e64e31a87dec88cb8794c3033",
+      "url": "https://github.com/Nikolors/dsh-local-voice/blob/33d0e70d2aec54b25edd436e5fd25ebbcad8bad0/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@local/voice-server-lifecycle",
+      "version": "1.0.0",
+      "path": "plugin",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Nikolors/dsh-local-voice",
+        "commit": "33d0e70d2aec54b25edd436e5fd25ebbcad8bad0",
+        "path": "plugin"
+      },
+      "manifestSha256": "08b4284a1e74ca2bd1b00974cc750d191783c7309da9151f30b1ce3b5a34892f",
+      "manifestUrl": "https://github.com/Nikolors/dsh-local-voice/blob/33d0e70d2aec54b25edd436e5fd25ebbcad8bad0/plugin/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Nikolors/dsh-local-voice",
+    "commit": "33d0e70d2aec54b25edd436e5fd25ebbcad8bad0",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-22T21:02:33.128Z"
+}

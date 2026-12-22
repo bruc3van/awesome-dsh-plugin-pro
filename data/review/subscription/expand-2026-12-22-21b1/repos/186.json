@@ -1,0 +1,74 @@
+{
+  "full_name": "Plonkloving/dsh-browser",
+  "originalPosition": 186,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 186,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-22T21:03:14.729Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "e9ce2a1e305e5e0b3ce7f723e41a5f0320e80b0d1d011daa25ca661c4f1a2f46",
+      "url": "https://github.com/Plonkloving/dsh-browser/blob/bfc40aec660ca3fb40161fc454bc01687b3fafe7/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    },
+    {
+      "path": "README.zh.md",
+      "sha256": "8f5122e12adb1875530f38eacb219906e3a392e68f0bd0cc5eb453c5598d50ef",
+      "url": "https://github.com/Plonkloving/dsh-browser/blob/bfc40aec660ca3fb40161fc454bc01687b3fafe7/README.zh.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-browser",
+      "version": "1.0.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Plonkloving/dsh-browser",
+        "commit": "bfc40aec660ca3fb40161fc454bc01687b3fafe7"
+      },
+      "manifestSha256": "2bb2f75b7e56c2557d00db66dc62d3f14ef776f5d00b1f7241fe2841371d4d1f",
+      "manifestUrl": "https://github.com/Plonkloving/dsh-browser/blob/bfc40aec660ca3fb40161fc454bc01687b3fafe7/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-browser",
+        "versions": [
+          {
+            "version": "1.0.0",
+            "publishTimestamp": 1792486543,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Plonkloving/dsh-browser",
+              "commit": "bfc40aec660ca3fb40161fc454bc01687b3fafe7"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Plonkloving/dsh-browser",
+    "commit": "bfc40aec660ca3fb40161fc454bc01687b3fafe7",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-22T21:03:16.535Z"
+}

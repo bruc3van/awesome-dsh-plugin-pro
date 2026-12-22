@@ -1,0 +1,50 @@
+{
+  "full_name": "Pourii83/dsh-account-usage",
+  "originalPosition": 194,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 194,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-22T21:03:16.573Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "d15b7d24faf8258c5607fb9dcf48e6a6d6fb0d7c0508bbac41af60b01beb246b",
+      "url": "https://github.com/Pourii83/dsh-account-usage/blob/69da9d23da0ddafab8e5aeb0ae79782104a8cc9e/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@local/dsh-account-usage",
+      "version": "1.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Pourii83/dsh-account-usage",
+        "commit": "69da9d23da0ddafab8e5aeb0ae79782104a8cc9e"
+      },
+      "manifestSha256": "81d9eee2ed4d4fababf970801b9de6892919bb9faa8d28772380b0d01c684551",
+      "manifestUrl": "https://github.com/Pourii83/dsh-account-usage/blob/69da9d23da0ddafab8e5aeb0ae79782104a8cc9e/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Pourii83/dsh-account-usage",
+    "commit": "69da9d23da0ddafab8e5aeb0ae79782104a8cc9e",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-22T21:03:18.132Z"
+}

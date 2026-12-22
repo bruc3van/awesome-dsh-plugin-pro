@@ -1,0 +1,74 @@
+{
+  "full_name": "Noobboi-22401/dsh-command-quit",
+  "originalPosition": 68,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 68,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-22T21:02:36.546Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "1cb417e67196cb8294a963a37ce0228d17680697ce8c365775af42ed3469c1f2",
+      "url": "https://github.com/Noobboi-22401/dsh-command-quit/blob/7f9b207b8448136d408dc4457508a4d95c33d5d6/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README_en.md",
+      "sha256": "37fb2ff342667c447b94ad2a861f8f9af9cb9b1d5b0707f9d2e2e6f6bb77edb9",
+      "url": "https://github.com/Noobboi-22401/dsh-command-quit/blob/7f9b207b8448136d408dc4457508a4d95c33d5d6/README_en.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-command-quit",
+      "version": "1.4.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Noobboi-22401/dsh-command-quit",
+        "commit": "7f9b207b8448136d408dc4457508a4d95c33d5d6"
+      },
+      "manifestSha256": "d8e746d8d7d657d145d38af6422072ea4b4b7c4bdd34fcaee4305c6f41232151",
+      "manifestUrl": "https://github.com/Noobboi-22401/dsh-command-quit/blob/7f9b207b8448136d408dc4457508a4d95c33d5d6/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-command-quit",
+        "versions": [
+          {
+            "version": "1.4.0",
+            "publishTimestamp": 1793793043,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Noobboi-22401/dsh-command-quit",
+              "commit": "7f9b207b8448136d408dc4457508a4d95c33d5d6"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Noobboi-22401/dsh-command-quit",
+    "commit": "7f9b207b8448136d408dc4457508a4d95c33d5d6",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-22T21:02:38.475Z"
+}

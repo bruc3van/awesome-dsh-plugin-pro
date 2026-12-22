@@ -1,0 +1,51 @@
+{
+  "full_name": "North40404/dsh-podbridge",
+  "originalPosition": 69,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 69,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-22T21:02:36.818Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "2204f2df7b71acd38ad480385cd1f816f1a6fddbdc12075e2b73db5a7e81e457",
+      "url": "https://github.com/North40404/dsh-podbridge/blob/624250e364109eca9eb93b20a0f9c7fac0b08767/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-podbridge",
+      "version": "0.2.0",
+      "path": "plugin",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/North40404/dsh-podbridge",
+        "commit": "624250e364109eca9eb93b20a0f9c7fac0b08767",
+        "path": "plugin"
+      },
+      "manifestSha256": "c0fa16b4613227aebe40c943dea13e5e73bed73044a8bd3c3990f0ff8e7dc97e",
+      "manifestUrl": "https://github.com/North40404/dsh-podbridge/blob/624250e364109eca9eb93b20a0f9c7fac0b08767/plugin/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/North40404/dsh-podbridge",
+    "commit": "624250e364109eca9eb93b20a0f9c7fac0b08767",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-22T21:02:38.571Z"
+}

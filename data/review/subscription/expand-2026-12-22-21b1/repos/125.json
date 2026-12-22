@@ -1,0 +1,66 @@
+{
+  "full_name": "P1gG0dG0d/dsh-study-ask",
+  "originalPosition": 125,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 125,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-22T21:02:54.910Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "9005f689c53d7abd35f1c6f7e0c34726e1b84d314834d5409e1dc37e92a2b9fd",
+      "url": "https://github.com/P1gG0dG0d/dsh-study-ask/blob/168d76828ecfd467265014c687da4d7c0846c806/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-study-ask",
+      "version": "0.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/P1gG0dG0d/dsh-study-ask",
+        "commit": "168d76828ecfd467265014c687da4d7c0846c806"
+      },
+      "manifestSha256": "0ba8515758bc2e99eeaaf37bfc2506f600cdc4713592c111f726c529dda62393",
+      "manifestUrl": "https://github.com/P1gG0dG0d/dsh-study-ask/blob/168d76828ecfd467265014c687da4d7c0846c806/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-study-ask",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1793265432,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/P1gG0dG0d/dsh-study-ask",
+              "commit": "168d76828ecfd467265014c687da4d7c0846c806"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/P1gG0dG0d/dsh-study-ask",
+    "commit": "168d76828ecfd467265014c687da4d7c0846c806",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-22T21:02:56.570Z"
+}

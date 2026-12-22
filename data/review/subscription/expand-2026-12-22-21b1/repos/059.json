@@ -1,0 +1,69 @@
+{
+  "full_name": "Nishikinov/dsh-sidebar-settings-button",
+  "originalPosition": 59,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 59,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-22T21:02:33.704Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "ed1c06ff6459e7617e8c3eaf10b1afdc8bef7785cda67da545fc524e39fc873c",
+      "url": "https://github.com/Nishikinov/dsh-sidebar-settings-button/blob/cbde5b022210b4af3525198d0dfe11397588b2fd/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-sidebar-settings-button",
+      "version": "0.2.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Nishikinov/dsh-sidebar-settings-button",
+        "commit": "cbde5b022210b4af3525198d0dfe11397588b2fd"
+      },
+      "manifestSha256": "82a759e3dd47ce74d21d247b90c74218d83cd280a07492981c68bd06be205db1",
+      "manifestUrl": "https://github.com/Nishikinov/dsh-sidebar-settings-button/blob/cbde5b022210b4af3525198d0dfe11397588b2fd/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.0-rc.2",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-sidebar-settings-button",
+        "versions": [
+          {
+            "version": "0.2.0",
+            "publishTimestamp": 1791299875,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Nishikinov/dsh-sidebar-settings-button",
+              "commit": "cbde5b022210b4af3525198d0dfe11397588b2fd"
+            },
+            "engines": {
+              "dsh": ">=0.2.0-rc.2"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Nishikinov/dsh-sidebar-settings-button",
+    "commit": "cbde5b022210b4af3525198d0dfe11397588b2fd",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-22T21:02:35.343Z"
+}

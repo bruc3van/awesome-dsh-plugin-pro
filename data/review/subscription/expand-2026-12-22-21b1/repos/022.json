@@ -1,0 +1,50 @@
+{
+  "full_name": "KratosLee-6/dsh-plugin-jithub",
+  "originalPosition": 22,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 22,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-22T21:02:22.782Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "d296546c29e022fe3cfda26642e82cba0ce550ac6a4e955475a5bbd28ea87784",
+      "url": "https://github.com/KratosLee-6/dsh-plugin-jithub/blob/2dec58baa248427741cf031154f98e84208db5f1/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-plugin-jithub",
+      "version": "0.2.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/KratosLee-6/dsh-plugin-jithub",
+        "commit": "2dec58baa248427741cf031154f98e84208db5f1"
+      },
+      "manifestSha256": "902c47202935e2ee88e550b40e433953746797f263714f6eb81c9244eb77f59a",
+      "manifestUrl": "https://github.com/KratosLee-6/dsh-plugin-jithub/blob/2dec58baa248427741cf031154f98e84208db5f1/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/KratosLee-6/dsh-plugin-jithub",
+    "commit": "2dec58baa248427741cf031154f98e84208db5f1",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-22T21:02:24.395Z"
+}

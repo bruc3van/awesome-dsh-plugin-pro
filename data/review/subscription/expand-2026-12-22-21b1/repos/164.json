@@ -1,0 +1,77 @@
+{
+  "full_name": "PerryLink/dsh-ingest",
+  "originalPosition": 164,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 164,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-22T21:03:07.303Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "0565e8c23d796a2c9e09f4600201da3bedd9a2d3f64709c8790c0a898cf66a86",
+      "url": "https://github.com/PerryLink/dsh-ingest/blob/efa2074708a2cb8a30d40dbd507f2d68e1d436c0/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README-zh.md",
+      "sha256": "9101988338fc73322bed8f653134c80ddab096a8f306bc0a2bf4700028513551",
+      "url": "https://github.com/PerryLink/dsh-ingest/blob/efa2074708a2cb8a30d40dbd507f2d68e1d436c0/README-zh.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-ingest",
+      "version": "0.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/PerryLink/dsh-ingest",
+        "commit": "efa2074708a2cb8a30d40dbd507f2d68e1d436c0"
+      },
+      "manifestSha256": "5b729bb1eba8e87c10f1e2025fce90845ce71cbaf07898cebc8bcba6766fd312",
+      "manifestUrl": "https://github.com/PerryLink/dsh-ingest/blob/efa2074708a2cb8a30d40dbd507f2d68e1d436c0/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.3.0-rc.4 <0.4.0-0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": false,
+      "plugin": {
+        "name": "dsh-ingest",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1797951445,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/PerryLink/dsh-ingest",
+              "commit": "efa2074708a2cb8a30d40dbd507f2d68e1d436c0"
+            },
+            "engines": {
+              "dsh": ">=0.3.0-rc.4 <0.4.0-0"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/PerryLink/dsh-ingest",
+    "commit": "efa2074708a2cb8a30d40dbd507f2d68e1d436c0",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-22T21:03:09.344Z"
+}

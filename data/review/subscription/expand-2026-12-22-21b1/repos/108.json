@@ -1,0 +1,232 @@
+{
+  "full_name": "Op-Singularity/dsh-turn-recycle",
+  "originalPosition": 108,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 108,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-22T21:02:49.434Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "6c15895a19216168355194205f55ede05ffc499a05f30bce06c4a764a469070e",
+      "url": "https://github.com/Op-Singularity/dsh-turn-recycle/blob/c2b88f5c5e472c5e2c1fe7f2fef3314e47f9112a/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "@opsingularity/dsh-turn-recycle",
+          "command": "dsh plugin --profile desktop add @opsingularity/dsh-turn-recycle",
+          "profile": "desktop"
+        },
+        {
+          "install": "https://github.com/Op-Singularity/dsh-turn-recycle#main",
+          "command": "dsh plugin --profile desktop add github:Op-Singularity/dsh-turn-recycle#main",
+          "profile": "desktop"
+        }
+      ]
+    },
+    {
+      "path": "README.zh.md",
+      "sha256": "8ba0428c7cddea5a97f1301d1eb5c322429c95286c8fff5a39f37d68c0e0bf0d",
+      "url": "https://github.com/Op-Singularity/dsh-turn-recycle/blob/c2b88f5c5e472c5e2c1fe7f2fef3314e47f9112a/README.zh.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "@opsingularity/dsh-turn-recycle",
+          "command": "dsh plugin --profile desktop add @opsingularity/dsh-turn-recycle",
+          "profile": "desktop"
+        },
+        {
+          "install": "https://github.com/Op-Singularity/dsh-turn-recycle#main",
+          "command": "dsh plugin --profile desktop add github:Op-Singularity/dsh-turn-recycle#main",
+          "profile": "desktop"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@opsingularity/dsh-turn-recycle",
+      "version": "2.2.4",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Op-Singularity/dsh-turn-recycle",
+        "commit": "c2b88f5c5e472c5e2c1fe7f2fef3314e47f9112a"
+      },
+      "manifestSha256": "86c5c29d3f8c9460418993c508d7e5ffac8e78d764c08db745d19315723d1b3f",
+      "manifestUrl": "https://github.com/Op-Singularity/dsh-turn-recycle/blob/c2b88f5c5e472c5e2c1fe7f2fef3314e47f9112a/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.1-rc.5 <0.3.0-0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "@opsingularity/dsh-turn-recycle",
+        "versions": [
+          {
+            "version": "2.2.4",
+            "publishTimestamp": 1795954842,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Op-Singularity/dsh-turn-recycle",
+              "commit": "c2b88f5c5e472c5e2c1fe7f2fef3314e47f9112a"
+            },
+            "engines": {
+              "dsh": ">=0.2.1-rc.5 <0.3.0-0"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "target": "@opsingularity/dsh-turn-recycle",
+      "origin": "npm",
+      "name": "@opsingularity/dsh-turn-recycle",
+      "status": "eligible_metadata",
+      "plugin": {
+        "name": "@opsingularity/dsh-turn-recycle",
+        "title": "@opsingularity/dsh-turn-recycle",
+        "description": "Restorable single-turn delete for DeepSeek Harness sessions: send one Q&A turn to a recycle bin, restore it at its original turn, and rewrite the archive only when you opt in. Also injects a light workspace memory index. No service, no API key, no cloud.",
+        "author": "Op-Singularity",
+        "homepage": "https://github.com/Op-Singularity/dsh-turn-recycle#readme",
+        "repository": {
+          "url": "https://github.com/Op-Singularity/dsh-turn-recycle"
+        },
+        "metadata": {
+          "keywords": [
+            "dsh",
+            "dsh-plugin",
+            "deepseek-harness",
+            "session",
+            "delete",
+            "recycle-bin",
+            "conversation",
+            "session-management",
+            "memory",
+            "context"
+          ]
+        },
+        "versions": [
+          {
+            "version": "2.2.4",
+            "publishTimestamp": 1795954943,
+            "source": {
+              "type": "npm"
+            },
+            "engines": {
+              "dsh": ">=0.2.1-rc.5 <0.3.0-0"
+            }
+          },
+          {
+            "version": "2.2.0",
+            "publishTimestamp": 1795926405,
+            "source": {
+              "type": "npm"
+            }
+          }
+        ]
+      },
+      "registrySha256": "caa1746846fe959468ce5bbbefd437cc2645c90b9446360d275fb9ace452713a",
+      "evidence": [
+        {
+          "name": "@opsingularity/dsh-turn-recycle",
+          "version": "2.2.4",
+          "tarball": "https://registry.npmjs.org/@opsingularity/dsh-turn-recycle/-/dsh-turn-recycle-2.2.4.tgz",
+          "integrity": "sha512-u6nw5eFHrZJG+WkX4iIBzPdtaUjDelmruz4+QX39S66rq91T1fYH+hRXzzrpItn+HJYC4KYh71Pe5jKU5oHexw=="
+        },
+        {
+          "name": "@opsingularity/dsh-turn-recycle",
+          "version": "2.2.0",
+          "tarball": "https://registry.npmjs.org/@opsingularity/dsh-turn-recycle/-/dsh-turn-recycle-2.2.0.tgz",
+          "integrity": "sha512-DVaKZUrz60oiEf/KwhYrP9k/JBn5oUJniUkaHUKZsgnxdur3RBaAnStHsUGKFj1ud/3nLtII+vQ6Iac6uefSTQ=="
+        }
+      ],
+      "diagnostics": [],
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null
+    },
+    {
+      "target": "https://github.com/Op-Singularity/dsh-turn-recycle#main",
+      "origin": "git_target",
+      "name": "@opsingularity/dsh-turn-recycle",
+      "status": "eligible_metadata",
+      "plugin": {
+        "name": "@opsingularity/dsh-turn-recycle",
+        "title": "@opsingularity/dsh-turn-recycle",
+        "description": "Restorable single-turn delete for DeepSeek Harness sessions: send one Q&A turn to a recycle bin, restore it at its original turn, and rewrite the archive only when you opt in. Also injects a light workspace memory index. No service, no API key, no cloud.",
+        "author": "Op-Singularity",
+        "homepage": "https://github.com/Op-Singularity/dsh-turn-recycle#readme",
+        "repository": {
+          "url": "https://github.com/Op-Singularity/dsh-turn-recycle"
+        },
+        "metadata": {
+          "keywords": [
+            "dsh",
+            "dsh-plugin",
+            "deepseek-harness",
+            "session",
+            "delete",
+            "recycle-bin",
+            "conversation",
+            "session-management",
+            "memory",
+            "context"
+          ]
+        },
+        "versions": [
+          {
+            "version": "2.2.4",
+            "publishTimestamp": 1795954842,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Op-Singularity/dsh-turn-recycle",
+              "commit": "c2b88f5c5e472c5e2c1fe7f2fef3314e47f9112a"
+            },
+            "engines": {
+              "dsh": ">=0.2.1-rc.5 <0.3.0-0"
+            }
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "path": "",
+          "commit": "c2b88f5c5e472c5e2c1fe7f2fef3314e47f9112a",
+          "name": "@opsingularity/dsh-turn-recycle",
+          "version": "2.2.4",
+          "url": "https://github.com/Op-Singularity/dsh-turn-recycle",
+          "manifestSha256": "86c5c29d3f8c9460418993c508d7e5ffac8e78d764c08db745d19315723d1b3f",
+          "publishTimestamp": 1795954842
+        }
+      ]
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "@opsingularity/dsh-turn-recycle",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    },
+    {
+      "code": "documented_target_not_mapped",
+      "target": "https://github.com/Op-Singularity/dsh-turn-recycle#main",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Op-Singularity/dsh-turn-recycle",
+    "commit": "c2b88f5c5e472c5e2c1fe7f2fef3314e47f9112a",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-22T21:02:53.201Z"
+}
