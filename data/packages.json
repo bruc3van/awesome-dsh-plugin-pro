@@ -330170,20 +330170,6 @@
       "verified_via": "README@main",
       "verified_by": "ci-auto"
     },
-    "kafnosake/dsh-component-extensions": {
-      "packages": [
-        {
-          "profile": "web",
-          "source": "github:kafnosake/dsh-component-extensions",
-          "command": "dsh plugin --profile web add github:kafnosake/dsh-component-extensions",
-          "install": "https://github.com/kafnosake/dsh-component-extensions"
-        }
-      ],
-      "status": "repo-fallback",
-      "verified_date": "2026-12-15",
-      "verified_via": "manifest@package.json#dsh @main",
-      "verified_by": "ci-auto"
-    },
     "kimbermin/dsh-chat-actions": {
       "packages": [
         {
@@ -355603,20 +355589,6 @@
       "verified_date": "2026-11-21",
       "verified_via": "README@main"
     },
-    "dshworkspace/dsh-firefox-shimmer": {
-      "packages": [
-        {
-          "profile": "web",
-          "source": "npm:dsh-firefox-shimmer",
-          "command": "dsh plugin --profile web add dsh-firefox-shimmer",
-          "install": "dsh-firefox-shimmer"
-        }
-      ],
-      "status": "repo-fallback",
-      "verified_date": "2026-12-12",
-      "verified_via": "manifest@package.json (npm repository match) @master",
-      "verified_by": "ci-auto"
-    },
     "dshworkspace/dsh-search-everywhere": {
       "packages": [
         {
@@ -371846,19 +371818,6 @@
       "verified_via": "manifest@2580ac1543f0",
       "note": "README 未提供可用的安装命令；按已核验来源写入跟踪式目标，每日重新核验并把线上输出固定到精确版本或 commit。"
     },
-    "miint-sunny/dsh-workbench": {
-      "packages": [
-        {
-          "profile": "web",
-          "source": "github:Miint-Sunny/dsh-workbench",
-          "install": "https://github.com/Miint-Sunny/dsh-workbench",
-          "command": "dsh plugin --profile web add github:Miint-Sunny/dsh-workbench"
-        }
-      ],
-      "status": "readme-verified",
-      "verified_date": "2026-12-21",
-      "verified_via": "README + Git commit"
-    },
     "miint-sunny/dsh-media-look": {
       "packages": [
         {
@@ -377672,6 +377631,47 @@
       "status": "readme-verified",
       "verified_date": "2026-12-23",
       "verified_via": "README + npm registry"
+    },
+    "miint-sunny/dsh-desks": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:Miint-Sunny/dsh-desks",
+          "install": "https://github.com/Miint-Sunny/dsh-desks",
+          "command": "dsh plugin --profile web add github:Miint-Sunny/dsh-desks"
+        }
+      ],
+      "status": "readme-verified",
+      "verified_date": "2026-12-21",
+      "verified_via": "README + Git commit"
+    },
+    "kafnosake/dsh-mix": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:kafnosake/dsh-mix",
+          "command": "dsh plugin --profile web add github:kafnosake/dsh-mix",
+          "install": "https://github.com/kafnosake/dsh-mix"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-15",
+      "verified_via": "manifest@package.json#dsh @main",
+      "verified_by": "ci-auto"
+    },
+    "dshworkspace/dsh-fixes": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "npm:dsh-firefox-shimmer",
+          "command": "dsh plugin --profile web add dsh-firefox-shimmer",
+          "install": "dsh-firefox-shimmer"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-12",
+      "verified_via": "manifest@package.json (npm repository match) @master",
+      "verified_by": "ci-auto"
     }
   }
 }
