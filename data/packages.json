@@ -377659,6 +377659,19 @@
       "verified_by": "review",
       "install_mode": "manual",
       "manual_instructions": "仓库 packages/ 下含 9 个独立 bundle，无 npm 发布。可运行 install.ps1 / install.sh 克隆到 ~/.dsh-plugins 后以 link 方式装入选定 profile（如 ./install.sh --all --profile desktop），或 git clone 后逐个执行 dsh plugin --profile <profile> add 本地包目录，或在「插件 → 发现 → 索引源」添加 https://github-yousen.github.io/dsh-plugins/index.json 安装。"
+    },
+    "ranxianglei/billion-context": {
+      "packages": [
+        {
+          "profile": "web",
+          "install": "billion-context",
+          "source": "npm:billion-context",
+          "command": "dsh plugin --profile web add billion-context"
+        }
+      ],
+      "status": "readme-verified",
+      "verified_date": "2026-12-23",
+      "verified_via": "README + npm registry"
     }
   }
 }

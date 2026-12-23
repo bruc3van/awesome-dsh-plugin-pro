@@ -31,7 +31,8 @@
     "Yousj-cc/dsh-audio-converter": 1390355622,
     "42ans/Ipsenav-browser": 1485425531,
     "chunbo824-tech/dsh-rp-card": 1449020733,
-    "renjiegod/godbot": 1466046072
+    "renjiegod/godbot": 1466046072,
+    "ranxianglei/billion-context": 1324949198
   },
   "category_overrides": {
     "173787247/dsh-wsl-git": "developer-tools",
@@ -25728,7 +25729,8 @@
     "zmengle/dsh-plugin-alarm-clock": "utilities",
     "zunyu7971-cell/dsh-token-xray": "ui-experience",
     "zylhuang/dsh-excelcli": "utilities",
-    "KanzakiD/DSH-DeepSuki-Autostart": "integrations-sharing"
+    "KanzakiD/DSH-DeepSuki-Autostart": "integrations-sharing",
+    "ranxianglei/billion-context": "agents-workflows"
   },
   "description_overrides": {
     "43456-awa/dsh-notepad": "钉在 DeepSeek Harness Web GUI 的常驻记事本插件，可拖动、可固定。",
@@ -25887,7 +25889,8 @@
     "Yiwan-star/dsh-register-patrol": "语域巡检：按规则挑出对话里不像人说的话，逐条给出理由与修改建议，只建议一处，不改写原文。",
     "ViboAnko/dsh-tz-switch": "Windows 时区切换插件：面板逐行列出时区实时时间与 UTC 偏移，点击整行切换系统时区，可搜索全部 144 个 Windows 时区、拖拽排序，侧栏带实时小钟。",
     "wxsimon2022/dsh-metaontic-content": "辅助自媒体选题、写稿和改编短视频口播稿，经用户确认后将定稿同步至指定微信公众号的草稿箱。",
-    "superdesigndev/treg": "为 DSH 提供 Treg 技能和远程 MCP 工具，可搜索并调用第三方 API。启用 MCP 需配置 TREG_TOKEN。"
+    "superdesigndev/treg": "为 DSH 提供 Treg 技能和远程 MCP 工具，可搜索并调用第三方 API。启用 MCP 需配置 TREG_TOKEN。",
+    "Tyan66666/billion-context-dsh": "【已停更 · 2026-12-23】模型驱动上下文压缩（ACP）已停止维护，请改用 ranxianglei/billion-context。历史版本仍可安装，不再提供支持。"
   },
   "leaderboard_exclusions": {
     "091022yyj/deepseek-harness-desktop": "Kept out of the star board: a desktop shell/launcher/client, not an installable DSH plugin. Stays in the catalog.",
@@ -26959,7 +26962,9 @@
     "byteat/workbuddy-global-checkin": "非官方签到引流：模拟 WorkBuddy 官方桌面客户端 UA/请求头调用 billing 签到接口批量领取免费积分；仅插 profile 条目、不挂流层钩子、不改宿主审批沙箱，按伪装客户端消耗账号免费额度先例留目录、不上 Star 榜不进市场（no host patching / stream hooks / approval changes; kept visible in the catalog, the market does not distribute free-credit tooling）",
     "duzuochaba/dsh-plugin-tools": "the market cannot include another market；LAN 节点间插件快照与技能域发布、审批、检索与安装的私有 registry 分发客户端",
     "kelvinxuande/dsh-apps-library": "the market cannot include another market；它是多应用/连接器插件库并对外提供 dsh 插件索引（Discover 自定义源）",
-    "miorin-chan/dsh-atlas-universe": "the market cannot include another market；查找插件与功能的聚合检索和安装的插件中心/管理客户端，留目录不上 Star 榜不进市场"
+    "miorin-chan/dsh-atlas-universe": "the market cannot include another market；查找插件与功能的聚合检索和安装的插件中心/管理客户端，留目录不上 Star 榜不进市场",
+    "Tyan66666/billion-context-dsh": "已弃用停更包：README 自述停止维护（不再更新、修复或受理新功能），后继为 ranxianglei/billion-context；保留目录可见，不进 Star 榜",
+    "ranxianglei/billion-context": "Kept out of the star board: stars accrued as a general-purpose multi-host context-compression product (9666★ / 777 forks; pi / OpenCode / Claude Code / Codex and 20+ hosts); the DSH plugin is one native install lane. Stays in the catalog and market."
   },
   "excluded_repos": {
     "01men/CDPP": "Not a DSH plugin — a cross-border document-processing platform repo (no README, no DSH install path).",
@@ -29784,7 +29789,8 @@
     "byteat/workbuddy-global-checkin": "非官方签到引流：模拟 WorkBuddy 官方桌面客户端 UA/请求头调用 billing 签到接口批量领取免费积分；仅插 profile 条目、不挂流层钩子、不改宿主审批沙箱，按伪装客户端消耗账号免费额度先例留目录、不上 Star 榜不进市场（no host patching / stream hooks / approval changes; kept visible in the catalog, the market does not distribute free-credit tooling）",
     "duzuochaba/dsh-plugin-tools": "the market cannot include another market；LAN 节点间插件快照与技能域发布、审批、检索与安装的私有 registry 分发客户端",
     "kelvinxuande/dsh-apps-library": "the market cannot include another market；它是多应用/连接器插件库并对外提供 dsh 插件索引（Discover 自定义源）",
-    "miorin-chan/dsh-atlas-universe": "the market cannot include another market；查找插件与功能的聚合检索和安装的插件中心/管理客户端，留目录不上 Star 榜不进市场"
+    "miorin-chan/dsh-atlas-universe": "the market cannot include another market；查找插件与功能的聚合检索和安装的插件中心/管理客户端，留目录不上 Star 榜不进市场",
+    "Tyan66666/billion-context-dsh": "已停更包：README 声明不再维护，后继为 ranxianglei/billion-context；历史版本仍可安装但不再提供支持。市场不分发已停更包，保留目录可见"
   },
   "updated_at": "2026-12-23",
   "selection_metadata": {
@@ -102330,6 +102336,17 @@
         "工作簿",
         "条件格式",
         "windows"
+      ]
+    },
+    "ranxianglei/billion-context": {
+      "s": "模型驱动上下文压缩：由模型决定何时压缩什么，支撑小窗口下的超长单会话",
+      "k": [
+        "上下文压缩",
+        "ACP",
+        "compaction",
+        "billion-context",
+        "长会话",
+        "context compression"
       ]
     }
   }

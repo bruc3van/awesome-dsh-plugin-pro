@@ -2,7 +2,7 @@
   "source": "https://github.com/topics/dsh-plugin",
   "query": "topic:dsh-plugin",
   "fetched_at": "2026-12-22T20:24:59.455Z",
-  "total_count": 41782,
+  "total_count": 41783,
   "repositories": [
     {
       "id": 64520056,
@@ -18380,6 +18380,26 @@
         "mobile",
         "self-hosted"
       ]
+    },
+    {
+      "id": 1324949198,
+      "full_name": "ranxianglei/billion-context",
+      "html_url": "https://github.com/ranxianglei/billion-context",
+      "description": "A context-compression plugin for month-long single sessions (billions of tokens)  and small context windows (a 100K context is enough), billion-context is all you need .",
+      "homepage": null,
+      "language": "TypeScript",
+      "stargazers_count": 9666,
+      "forks_count": 777,
+      "open_issues_count": 2232,
+      "license": "NOASSERTION",
+      "archived": false,
+      "disabled": false,
+      "created_at": "2026-08-06T08:27:34Z",
+      "updated_at": "2026-12-23T05:51:00Z",
+      "pushed_at": "2026-12-23T05:53:49Z",
+      "default_branch": "master",
+      "size_kb": 113755,
+      "topics": []
     },
     {
       "id": 1324971591,

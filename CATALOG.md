@@ -10,9 +10,9 @@ This page automatically lists public repositories under GitHub's [`dsh-plugin` t
 
 The catalog is split into one volume per category — the full list outgrew GitHub's single-page Markdown rendering limit. Each row below is a complete volume.
 
-- Repositories: **37695**
+- Repositories: **37696**
 - Primary languages: **46**
-- Declared licenses: **34748**
+- Declared licenses: **34749**
 - Refreshed: **2026-12-22 UTC**
 - 最近人工复核 / Last review merge: **2026-12-23**
 
@@ -37,7 +37,7 @@ The catalog is split into one volume per category — the full list outgrew GitH
 | [多 Agent 编排与协作 / Multi-Agent Orchestration & Teams](./catalog/multi-agents.md) | 1228 |
 | [Agent、自动化与工作流（A–F） / Agents, Automation & Workflows (A–F)](./catalog/agents-workflows.md) | 1732 |
 | [Agent、自动化与工作流（G–M） / Agents, Automation & Workflows (G–M)](./catalog/agents-workflows-g-m.md) | 1940 |
-| [Agent、自动化与工作流（N–T） / Agents, Automation & Workflows (N–T)](./catalog/agents-workflows-n-t.md) | 1437 |
+| [Agent、自动化与工作流（N–T） / Agents, Automation & Workflows (N–T)](./catalog/agents-workflows-n-t.md) | 1438 |
 | [Agent、自动化与工作流（U–Z） / Agents, Automation & Workflows (U–Z)](./catalog/agents-workflows-u-z.md) | 1196 |
 | [实用工具与其他 / Utilities & Other](./catalog/utilities.md) | 4222 |
 

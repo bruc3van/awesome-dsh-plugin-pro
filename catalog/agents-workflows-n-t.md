@@ -4,12 +4,13 @@ DSH 插件全量目录的「Agent、自动化与工作流（N–T）」分册 / 
 
 [← 目录总览 / Catalog index](../CATALOG.md) · [中文首页](../README.md) · [English home](../README_EN.md) · [Star Top 200](../TOP200.md) · [JSON data](../data/repositories.json)
 
-- 本册收录 / Entries in this volume: **1437**
+- 本册收录 / Entries in this volume: **1438**
 - 快照日期 / Snapshot date: **2026-12-22 UTC**
 - 最近人工复核 / Last review merge: **2026-12-23**
 
 | Project | Description | Language | Stars | License | Updated |
 | --- | --- | --- | ---: | --- | --- |
+| [ranxianglei/billion-context](https://github.com/ranxianglei/billion-context) | A context-compression plugin for month-long single sessions (billions of tokens)  and small context windows (a 100K context is enough), billion-context is all you need . | TypeScript | 9666 | NOASSERTION | 2026-12-23 |
 | [tong-io/tongflow](https://github.com/tong-io/tongflow) | Agent-Human-Friendly, Modality-First, Enterprise-Level GenAI Workflow Platform | TypeScript | 976 | AGPL-3.0 | 2026-12-19 |
 | [SeaOf0/dsh-redteam-model](https://github.com/SeaOf0/dsh-redteam-model) | 基于dsh web实现的多种模式，目的是服务于redteam进行授权的安全研究，覆盖渗透测试、红队评估、代码审计等范围领域，请勿用于非法行为。（允许二开，赋予模块各位自己的业务逻辑，方法论只有自己熟练的才好用，好的方法论=好的生态） | Python | 961 | MIT | 2026-12-22 |
 | [Tranquillitatis-Lab/dsh-live-compact](https://github.com/Tranquillitatis-Lab/dsh-live-compact) | 边做边压 Live Compact. Compress the finished turn in place and keep the prefix cache. | JavaScript | 485 | MIT | 2026-12-22 |
@@ -20,7 +21,7 @@ DSH 插件全量目录的「Agent、自动化与工作流（N–T）」分册 / 
 | [Rain-kl/dsh-preset-plus](https://github.com/Rain-kl/dsh-preset-plus) | DSH 预设编辑器插件, 支持一键破甲. | JavaScript | 281 | MIT | 2026-12-22 |
 | [PerryLink/dsh-auto-review](https://github.com/PerryLink/dsh-auto-review) | Second-model AI auto-review for DeepSeek Harness approval requests: a read-only reviewer subagent returns structured allow/deny verdicts with reasons, fail-closed by default, fully auditable from the session log (approval/asked -&gt; autoReview/verdict -&gt; approval/decided). | JavaScript | 262 | Apache-2.0 | 2026-12-21 |
 | [topmindspace/dsh-super-kanban](https://github.com/topmindspace/dsh-super-kanban) | AI task kanban plugin for DeepSeek Harness — derives task goals, progress and issues from DSH sessions, with session hand-off, subtasks, artifacts and a dual full-page/sidebar UI. | JavaScript | 194 | MIT | 2026-12-19 |
-| [Tyan66666/billion-context-dsh](https://github.com/Tyan66666/billion-context-dsh) | Model-driven context management (Active Context Pruning / ACP) for the DeepSeek Harness — the model decides when and what to compress. Ported from billion-context-pi (ranxianglei); acp-kernel reused verbatim. CompactionEngine backend with compress/decompress/search_context/acp_status tools. | TypeScript | 172 | MIT | 2026-12-21 |
+| [Tyan66666/billion-context-dsh](https://github.com/Tyan66666/billion-context-dsh) | 【已停更 · 2026-12-23】模型驱动上下文压缩（ACP）已停止维护，请改用 ranxianglei/billion-context。历史版本仍可安装，不再提供支持。 | TypeScript | 172 | MIT | 2026-12-21 |
 | [Totoro-qaq/dsh-plugin-bridge](https://github.com/Totoro-qaq/dsh-plugin-bridge) | DeepSeek Harness plugin for previewable cross-preset session migration. Fixed-schema handoffs preserve state, source-model intent, and unresolved images; the original session stays untouched. | JavaScript | 168 | MIT | 2026-11-13 |
 | [NanmiCoder/dsh-auto-mode](https://github.com/NanmiCoder/dsh-auto-mode) | Safe automatic permissions for DeepSeek Harness. | TypeScript | 160 | MIT | 2026-12-04 |
 | [NightFrost42/dsh-compaction-weave](https://github.com/NightFrost42/dsh-compaction-weave) | Cache-friendly context compaction for DeepSeek Harness, with requirement retention, task continuity, history retrieval, and retries. | JavaScript | 159 | MIT | 2026-12-22 |
