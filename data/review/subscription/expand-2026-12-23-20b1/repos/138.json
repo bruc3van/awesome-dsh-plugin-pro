@@ -1,0 +1,69 @@
+{
+  "full_name": "Red-Rayux/dsh-formula-docx",
+  "originalPosition": 138,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 138,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-23T20:53:58.276Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "9cba8d034dc22b34d5b647edec11bcb1d018c9ee25e9775c22e59fd6819b12d2",
+      "url": "https://github.com/Red-Rayux/dsh-formula-docx/blob/6efb80c9817e31078d793140e4ef68166d04e562/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-formula-docx",
+      "version": "0.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Red-Rayux/dsh-formula-docx",
+        "commit": "6efb80c9817e31078d793140e4ef68166d04e562"
+      },
+      "manifestSha256": "ac7bb1409d6c5bb77f4f63659b090dd6e9b2ca28d3ae166d0bc514c799f5d298",
+      "manifestUrl": "https://github.com/Red-Rayux/dsh-formula-docx/blob/6efb80c9817e31078d793140e4ef68166d04e562/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.1.0-rc.1 <0.2.0-0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": false,
+      "plugin": {
+        "name": "dsh-formula-docx",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1794141229,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Red-Rayux/dsh-formula-docx",
+              "commit": "6efb80c9817e31078d793140e4ef68166d04e562"
+            },
+            "engines": {
+              "dsh": ">=0.1.0-rc.1 <0.2.0-0"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Red-Rayux/dsh-formula-docx",
+    "commit": "6efb80c9817e31078d793140e4ef68166d04e562",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-23T20:53:59.876Z"
+}

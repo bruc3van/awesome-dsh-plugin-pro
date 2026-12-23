@@ -1,0 +1,66 @@
+{
+  "full_name": "RoderickWilliams/dsh-picture-text-reader",
+  "originalPosition": 176,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 176,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-23T20:54:11.989Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "a2f4ec06e9ccc6f33e147d8e2b42ae00afd480cf68a186d0a1bc3ebc00d487e5",
+      "url": "https://github.com/RoderickWilliams/dsh-picture-text-reader/blob/a238c3303e652b4b42d60ba073e06c499a939c30/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-picture-text-reader",
+      "version": "1.0.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/RoderickWilliams/dsh-picture-text-reader",
+        "commit": "a238c3303e652b4b42d60ba073e06c499a939c30"
+      },
+      "manifestSha256": "081ccaf9a6aa37f1de4f108ec0958b9887e3da52fa93182cc51358b91c5ad44f",
+      "manifestUrl": "https://github.com/RoderickWilliams/dsh-picture-text-reader/blob/a238c3303e652b4b42d60ba073e06c499a939c30/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-picture-text-reader",
+        "versions": [
+          {
+            "version": "1.0.0",
+            "publishTimestamp": 1792656367,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/RoderickWilliams/dsh-picture-text-reader",
+              "commit": "a238c3303e652b4b42d60ba073e06c499a939c30"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/RoderickWilliams/dsh-picture-text-reader",
+    "commit": "a238c3303e652b4b42d60ba073e06c499a939c30",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-23T20:54:13.568Z"
+}

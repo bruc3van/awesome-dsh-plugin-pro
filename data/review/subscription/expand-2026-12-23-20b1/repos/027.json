@@ -1,0 +1,78 @@
+{
+  "full_name": "Li-Binzhuang/dsh-whale-widget-custom",
+  "originalPosition": 27,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 27,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-23T20:53:23.411Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "b693d433833014fa4927e94b104fdc9899f7a1adb066af0b66ce0811a886bcd8",
+      "url": "https://github.com/Li-Binzhuang/dsh-whale-widget-custom/blob/5f9d15da0cd3f0969bca5f29f88521d7e1006f26/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "https://github.com/Li-Binzhuang/dsh-whale-widget-custom",
+          "command": "dsh plugin --profile web add github:Li-Binzhuang/dsh-whale-widget-custom",
+          "profile": "web"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-whale-widget-custom",
+      "version": "0.5.0-custom.1",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Li-Binzhuang/dsh-whale-widget-custom",
+        "commit": "5f9d15da0cd3f0969bca5f29f88521d7e1006f26"
+      },
+      "manifestSha256": "a4adc206d7bacd70a653b29c09f3047d8d425010cb76b8b2739dd65ac3589f5e",
+      "manifestUrl": "https://github.com/Li-Binzhuang/dsh-whale-widget-custom/blob/5f9d15da0cd3f0969bca5f29f88521d7e1006f26/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-whale-widget-custom",
+        "versions": [
+          {
+            "version": "0.5.0-custom.1",
+            "publishTimestamp": 1797939900,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Li-Binzhuang/dsh-whale-widget-custom",
+              "commit": "5f9d15da0cd3f0969bca5f29f88521d7e1006f26"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "https://github.com/Li-Binzhuang/dsh-whale-widget-custom",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Li-Binzhuang/dsh-whale-widget-custom",
+    "commit": "5f9d15da0cd3f0969bca5f29f88521d7e1006f26",
+    "releaseTags": 2,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-23T20:53:25.101Z"
+}

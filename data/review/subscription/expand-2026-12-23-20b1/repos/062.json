@@ -1,0 +1,68 @@
+{
+  "full_name": "QLX-Hub/dsh-config",
+  "originalPosition": 62,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 62,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-23T20:53:33.526Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "2bf26cd81c7ffa7e13ad06be1f95c910ef56b3fef5ff63cd0357a4e219ae11fd",
+      "url": "https://github.com/QLX-Hub/dsh-config/blob/f9fe4883646fb6fce32f33200477cc9b24065316/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-session-trash-bin",
+      "version": "0.1.0",
+      "path": "plugins/dsh-session-trash",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/QLX-Hub/dsh-config",
+        "commit": "f9fe4883646fb6fce32f33200477cc9b24065316",
+        "path": "plugins/dsh-session-trash"
+      },
+      "manifestSha256": "93a59d82fe439dfc3a30bd7722ac4af647e5678dfe2324ac80ce982523897454",
+      "manifestUrl": "https://github.com/QLX-Hub/dsh-config/blob/f9fe4883646fb6fce32f33200477cc9b24065316/plugins/dsh-session-trash/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-session-trash-bin",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1794318239,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/QLX-Hub/dsh-config",
+              "commit": "f9fe4883646fb6fce32f33200477cc9b24065316",
+              "path": "plugins/dsh-session-trash"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/QLX-Hub/dsh-config",
+    "commit": "f9fe4883646fb6fce32f33200477cc9b24065316",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-23T20:53:35.207Z"
+}

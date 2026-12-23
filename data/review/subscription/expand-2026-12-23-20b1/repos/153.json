@@ -1,0 +1,77 @@
+{
+  "full_name": "Renzishi/dsh-ssh-tunnel-manager",
+  "originalPosition": 153,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 153,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-23T20:54:04.000Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "8a3deccb529560df6cd056a908c15955814ad6b1ce3d6456b919145aeeda35d3",
+      "url": "https://github.com/Renzishi/dsh-ssh-tunnel-manager/blob/8ab78fb0a38ce1d01dc51b47d24f5a1b3aa5c3e4/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.en.md",
+      "sha256": "93a6d94b909fee84e2d7950573cb3b1cd188ed8317a8e8b84fc1ce618a5f9ba6",
+      "url": "https://github.com/Renzishi/dsh-ssh-tunnel-manager/blob/8ab78fb0a38ce1d01dc51b47d24f5a1b3aa5c3e4/README.en.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-ssh-tunnel-manager",
+      "version": "0.1.2",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Renzishi/dsh-ssh-tunnel-manager",
+        "commit": "8ab78fb0a38ce1d01dc51b47d24f5a1b3aa5c3e4"
+      },
+      "manifestSha256": "739197f0a2de19653e8e4fa84c02558b25a9e4770814f212e82961b6da7112fe",
+      "manifestUrl": "https://github.com/Renzishi/dsh-ssh-tunnel-manager/blob/8ab78fb0a38ce1d01dc51b47d24f5a1b3aa5c3e4/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.2-rc.1 <0.4.0-0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-ssh-tunnel-manager",
+        "versions": [
+          {
+            "version": "0.1.2",
+            "publishTimestamp": 1797600531,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Renzishi/dsh-ssh-tunnel-manager",
+              "commit": "8ab78fb0a38ce1d01dc51b47d24f5a1b3aa5c3e4"
+            },
+            "engines": {
+              "dsh": ">=0.2.2-rc.1 <0.4.0-0"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Renzishi/dsh-ssh-tunnel-manager",
+    "commit": "8ab78fb0a38ce1d01dc51b47d24f5a1b3aa5c3e4",
+    "releaseTags": 3,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-23T20:54:06.002Z"
+}

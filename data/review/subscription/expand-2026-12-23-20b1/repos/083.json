@@ -1,0 +1,43 @@
+{
+  "full_name": "Qithonic/dsh-plugin-meme-crafter",
+  "originalPosition": 83,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 83,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-23T20:53:38.957Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "9c0cbf73e5ec3f0d4d76af091f6fcfdb325ebe7c392b2bed780b5a1e52778cf4",
+      "url": "https://github.com/Qithonic/dsh-plugin-meme-crafter/blob/ba686f4b9bfdec3ed3754f576c8b72f95719c7f8/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Qithonic/dsh-plugin-meme-crafter",
+    "commit": "ba686f4b9bfdec3ed3754f576c8b72f95719c7f8",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "rootManifest": {
+    "name": "@qithonic/dsh-plugin-meme-crafter",
+    "version": "0.1.0",
+    "dsh": {
+      "bundle": "./src/index.ts",
+      "client": "./src/client/index.tsx"
+    },
+    "engines": null
+  },
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-23T20:53:40.682Z"
+}

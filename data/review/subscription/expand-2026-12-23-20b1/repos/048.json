@@ -1,0 +1,76 @@
+{
+  "full_name": "Putonebughere/DSH_Arknights_Loding-user_interface",
+  "originalPosition": 48,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 48,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-23T20:53:29.000Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "6672ac309cf5712a63b133d4cc6814cefaaf04ae2f28e6dd5ab141946066e8fb",
+      "url": "https://github.com/Putonebughere/DSH_Arknights_Loding-user_interface/blob/f0cff18f74f3c8c7d0d80a938e3a7de273b3a698/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "https://github.com/Putonebughere/DSH_Arknights_Loding-user_interface",
+          "command": "dsh plugin --profile desktop add github:Putonebughere/DSH_Arknights_Loding-user_interface",
+          "profile": "desktop"
+        }
+      ]
+    },
+    {
+      "path": "README.en.md",
+      "sha256": "57b3881b4af9a74f34d07769f9f54e8cf5993c88f6670aa3611e34ae7b4d1001",
+      "url": "https://github.com/Putonebughere/DSH_Arknights_Loding-user_interface/blob/f0cff18f74f3c8c7d0d80a938e3a7de273b3a698/README.en.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "https://github.com/Putonebughere/DSH_Arknights_Loding-user_interface",
+          "command": "dsh plugin --profile desktop add github:Putonebughere/DSH_Arknights_Loding-user_interface",
+          "profile": "desktop"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-PRTS",
+      "version": "1.15.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Putonebughere/DSH_Arknights_Loding-user_interface",
+        "commit": "f0cff18f74f3c8c7d0d80a938e3a7de273b3a698"
+      },
+      "manifestSha256": "9776ab2807632aa4c6fd8ba84bb7915ddd954404aea65d0055e0664962f4fd85",
+      "manifestUrl": "https://github.com/Putonebughere/DSH_Arknights_Loding-user_interface/blob/f0cff18f74f3c8c7d0d80a938e3a7de273b3a698/package.json",
+      "status": "invalid_manifest",
+      "reason": "$.plugins[0].name must be a valid npm package name"
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "https://github.com/Putonebughere/DSH_Arknights_Loding-user_interface",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Putonebughere/DSH_Arknights_Loding-user_interface",
+    "commit": "f0cff18f74f3c8c7d0d80a938e3a7de273b3a698",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-23T20:53:31.164Z"
+}

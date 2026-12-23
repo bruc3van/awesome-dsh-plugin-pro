@@ -1,0 +1,50 @@
+{
+  "full_name": "Ray144165154/dsh-team-board",
+  "originalPosition": 116,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 116,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-23T20:53:50.381Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "8a27ea901cd64cff40d9b27f88877d4f16dbf78b8e611806a701e79b07f3d087",
+      "url": "https://github.com/Ray144165154/dsh-team-board/blob/065076ba3389918a44dc08fc45afbb562b07c7af/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@local/dsh-team-board",
+      "version": "0.7.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Ray144165154/dsh-team-board",
+        "commit": "065076ba3389918a44dc08fc45afbb562b07c7af"
+      },
+      "manifestSha256": "33d99d539cf16ec8ea89dc83c28e47b94c82c4bcce1dc2b70e3f3d2ea32425ba",
+      "manifestUrl": "https://github.com/Ray144165154/dsh-team-board/blob/065076ba3389918a44dc08fc45afbb562b07c7af/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Ray144165154/dsh-team-board",
+    "commit": "065076ba3389918a44dc08fc45afbb562b07c7af",
+    "releaseTags": 5,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-23T20:53:52.132Z"
+}

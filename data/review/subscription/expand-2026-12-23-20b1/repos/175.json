@@ -1,0 +1,77 @@
+{
+  "full_name": "Rocket-bw/dsh-skill-iteration",
+  "originalPosition": 175,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 175,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-23T20:54:11.909Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "31e73571996463f7fcd907f9f07b0964e05d701d80f453e69cfc69c6802d994a",
+      "url": "https://github.com/Rocket-bw/dsh-skill-iteration/blob/f9362c8cc991c9ee9f2ec52933cba57cbd8af343/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    },
+    {
+      "path": "README.zh.md",
+      "sha256": "0e7396dc6488eedbc52dc1af4eacd6216156505e0dcf5034de4e7dae6e9b819e",
+      "url": "https://github.com/Rocket-bw/dsh-skill-iteration/blob/f9362c8cc991c9ee9f2ec52933cba57cbd8af343/README.zh.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-skill-iteration",
+      "version": "0.4.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Rocket-bw/dsh-skill-iteration",
+        "commit": "f9362c8cc991c9ee9f2ec52933cba57cbd8af343"
+      },
+      "manifestSha256": "f6422993d51ad77833d063f3cf5fb7e68dc465837f1a33141671160e0582e419",
+      "manifestUrl": "https://github.com/Rocket-bw/dsh-skill-iteration/blob/f9362c8cc991c9ee9f2ec52933cba57cbd8af343/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": "0.3.0-rc.2",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": false,
+      "plugin": {
+        "name": "dsh-skill-iteration",
+        "versions": [
+          {
+            "version": "0.4.0",
+            "publishTimestamp": 1797485142,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Rocket-bw/dsh-skill-iteration",
+              "commit": "f9362c8cc991c9ee9f2ec52933cba57cbd8af343"
+            },
+            "engines": {
+              "dsh": "0.3.0-rc.2"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Rocket-bw/dsh-skill-iteration",
+    "commit": "f9362c8cc991c9ee9f2ec52933cba57cbd8af343",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-23T20:54:13.827Z"
+}

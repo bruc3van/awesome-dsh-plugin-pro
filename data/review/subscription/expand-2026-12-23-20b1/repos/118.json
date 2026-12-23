@@ -1,0 +1,241 @@
+{
+  "full_name": "RayW999/dsh-my-prompt",
+  "originalPosition": 118,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 118,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-23T20:53:50.961Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "0d4cc20686ef95b6c844cf70db4cca2e07bbcce5ce745b80d302fdd4ee7a2404",
+      "url": "https://github.com/RayW999/dsh-my-prompt/blob/2542e9a3f9a46a5b729494447572fc83d0d1affc/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "dsh-my-prompt",
+          "command": "dsh plugin --profile desktop add dsh-my-prompt",
+          "profile": "desktop"
+        },
+        {
+          "install": "dsh-my-prompt@0.4.2",
+          "command": "dsh plugin --profile desktop add dsh-my-prompt@0.4.2",
+          "profile": "desktop"
+        }
+      ]
+    },
+    {
+      "path": "README.zh-CN.md",
+      "sha256": "9ecd3e96c28e68540d1aa006cd9902837aa239a2c2bafeb4f07abb2354bd3acd",
+      "url": "https://github.com/RayW999/dsh-my-prompt/blob/2542e9a3f9a46a5b729494447572fc83d0d1affc/README.zh-CN.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "dsh-my-prompt",
+          "command": "dsh plugin --profile desktop add dsh-my-prompt",
+          "profile": "desktop"
+        },
+        {
+          "install": "dsh-my-prompt@0.4.2",
+          "command": "dsh plugin --profile desktop add dsh-my-prompt@0.4.2",
+          "profile": "desktop"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-my-prompt",
+      "version": "0.4.2",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/RayW999/dsh-my-prompt",
+        "commit": "2542e9a3f9a46a5b729494447572fc83d0d1affc"
+      },
+      "manifestSha256": "2a584c5e4cfc176afd1f1ccef591f1fb161dc7f8a5f25e05aa4858c60b36017d",
+      "manifestUrl": "https://github.com/RayW999/dsh-my-prompt/blob/2542e9a3f9a46a5b729494447572fc83d0d1affc/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-my-prompt",
+        "versions": [
+          {
+            "version": "0.4.2",
+            "publishTimestamp": 1798045213,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/RayW999/dsh-my-prompt",
+              "commit": "2542e9a3f9a46a5b729494447572fc83d0d1affc"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "target": "dsh-my-prompt",
+      "origin": "npm",
+      "name": "dsh-my-prompt",
+      "status": "eligible_metadata",
+      "plugin": {
+        "name": "dsh-my-prompt",
+        "title": {
+          "en": "My prompts",
+          "zh": "我的提示词"
+        },
+        "description": {
+          "en": "One local prompt workspace for DSH: search every prompt you have sent across sessions, keep and organize saved prompts (history and curated packs feed one collection), copy exactly, hide noise and export. Everything stays on this machine.",
+          "zh": "DSH 本地提示词工作台：按会话搜索你发过的历史提示词，把历史记录和内置精选提示词统一收藏到“我的提示词”里分类、打标签、写备注、星标和导出；支持屏蔽降噪和来源会话跳转。数据只保存在本机。"
+        },
+        "homepage": "https://github.com/RayW999/dsh-my-prompt#readme",
+        "repository": {
+          "url": "https://github.com/RayW999/dsh-my-prompt"
+        },
+        "metadata": {
+          "keywords": [
+            "deepseek-harness",
+            "dsh",
+            "dsh-plugin",
+            "prompt-history",
+            "prompts",
+            "prompt-library",
+            "prompt-packs",
+            "prompt-optimizer",
+            "search"
+          ]
+        },
+        "icon": "data:image/webp;base64,UklGRggFAABXRUJQVlA4WAoAAAAQAAAARwAARwAAQUxQSEgBAAARgF1te9rmk1zwAklumedpsk6TFTgdh9spmJlB9BWcXFg6veyJCEZu2ziK0qbt7nE9T0ACEQlkO2t7146p4a531zoZIBKYA4REeXhDx5RxvB6VIec4JOLuC53RJs1m5jNfVmPIGYtQ2KbRlh6w2nC7iGgmmgdUlp6wiofNRCtR3KemP5zifhESAsubVPSK5kYMEaHrO0jFHiLUH+l8m+NTHRhQ0zuafeQufqv/cp7r0DIADFcm1GHYaDeUtH79uxLCwoljIFgGgwsn/q3jL/q//WPchqNHwtFH4ei1Dk0g+jEYPZvFMAx9PUA4ej+c+weB5Q1q37G+DAGJ0gG13zgoQQKQaHm+LzpoJgKIkN+m1V4aayy3C8lItHHvlc4Yk+ZS4jMdX3vxnACERHl4nf57Ha+HZUgBzHWBTHuycZJicSfrk3YGYiYAVlA4IJoDAAAwEgCdASpIAEgAPpVCnUslo6KhpTQLyLASiWoAsv9yEzSi7N/muPwYV6sttF5gPOb6LfqPOfX/XT4QP3O/aNKmJIOUP0B8wAqN+y8dY/O65JrX7Jo9klCp5quMjNS9ZvEaS33SSyTkAHDEcAtlz320g881/beJi39CMlZvLoe7w9SQqg+hHi8CjVNBCO8q2D73s1T+rFCJaWG4AP7L7fD5JvltnnGmJjrmch7kMnyqAZtDz/85g9f/dd38yaAb/9QZ/9QZ1UvxUsZ2iyWg4jT/AM6CvYbQqfQTnd9pVGqUx8pk5Muop9vcVUJExbLY0MvvI3dVZqokHMGzPG76rSTmfVtnMNwgB9qcPbt8QiN0/YcJ2Cc7ay3qbE6la2KdFCAE1jZ3MqQBm9sWifnb0cShMw2fIKtGZrt7u/gZEtnQpQzI6OEmx3qA6+GUgjGXyJuSBdPs69g+sQTO8IYWG/8u7P5wlciU335r/MTrY/AbmBl2j+HxcXauZvkpYPKpfCMa3g7acA1Qtcx+mR/svXN21XLt6dvdpILspRb2orT78vQanW7FeVlzywzVpeZS87nBdMdXFKTmVECJmmlSBpOj1hXZfZKwQhSeykSjIB0m9LZHV4G+PN3rUptUwIOSvxzYs0l0EhRUF6f1dCev/GVMkI6t/O8lbS/RahqyxU6vnP1KL2x5q/sE3lbkH266nVhRx8Se+7S7a7hPL3AvATIvv4lBLHPKcQyBOoZ6mIvYsYDs94zjT5B/xyH/rKun5Bf1AY5WoLmbhyHTPb18/8nmF13gXd4pO35BHx1dT31DVg1G+M17R2P72zycAblkQI6WkLLtw/UmBfbFzQfypr3rITz/WGGdqLkO/aRTrrFRbkP3kbBkj07IVHFBpaGc2qTdEYUXPH4yipTGpA2X86iv9MGZDOayosShAFGudobaHrEBXHR9lkhA8tB8zufeo1q+6maOuz1uw+z1bIjzpAjEdiK6mMBYGIsnLoAQb8UUzvoGw7Ag5s51Wkb0JFwTUU9v33kcjj9OxRVrhNp5184hGWWSJLskMb/pxcdlh00JKJhokBxWTdZyU/wB3uf5ZIh50vD54+KBDj/wZf1//TT/jYrT/QerFNxc5dzSqN9SmiSyWnTp+lhXqW8yUPXN/T11F+m4KNOeeRg79w0v4ImwhXKmVSblTWISZXYT6LW8m6Ccpg/8e3w7Dxz+lRvSkPl/2MKfBD79AAAA",
+        "versions": [
+          {
+            "version": "0.4.2",
+            "publishTimestamp": 1798044790,
+            "source": {
+              "type": "npm"
+            }
+          }
+        ]
+      },
+      "registrySha256": "f6971d604d11ef550260fe7bfa8bd945be1c463308ec46d42b42e807b4f59520",
+      "evidence": [
+        {
+          "name": "dsh-my-prompt",
+          "version": "0.4.2",
+          "tarball": "https://registry.npmjs.org/dsh-my-prompt/-/dsh-my-prompt-0.4.2.tgz",
+          "integrity": "sha512-ASpKfNRKwH2/kOefvARBYw8na8OiWGjrvZU7SOMgEuG9VOG/0JjnQ4M20Tlzd+2spE70ajjpXOlKRCeQIy6m8w=="
+        }
+      ],
+      "diagnostics": [
+        {
+          "name": "dsh-my-prompt",
+          "code": "icon_optimized",
+          "status": "info",
+          "reason": "包内原始图标压缩为不超过 72px 的 WebP 后内联",
+          "inputSha256": "52e9ceaf2ed7f332de210d6460443e34951d637e04a0ec58ce9a49d5896091bc",
+          "outputSha256": "71c1f152933bbdc044f2e1e81c914a04e691376ae8606751387b1e57f383c804",
+          "inputBytes": 53476,
+          "outputBytes": 1296
+        }
+      ],
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null
+    },
+    {
+      "target": "dsh-my-prompt@0.4.2",
+      "origin": "npm",
+      "name": "dsh-my-prompt",
+      "status": "eligible_metadata",
+      "plugin": {
+        "name": "dsh-my-prompt",
+        "title": {
+          "en": "My prompts",
+          "zh": "我的提示词"
+        },
+        "description": {
+          "en": "One local prompt workspace for DSH: search every prompt you have sent across sessions, keep and organize saved prompts (history and curated packs feed one collection), copy exactly, hide noise and export. Everything stays on this machine.",
+          "zh": "DSH 本地提示词工作台：按会话搜索你发过的历史提示词，把历史记录和内置精选提示词统一收藏到“我的提示词”里分类、打标签、写备注、星标和导出；支持屏蔽降噪和来源会话跳转。数据只保存在本机。"
+        },
+        "homepage": "https://github.com/RayW999/dsh-my-prompt#readme",
+        "repository": {
+          "url": "https://github.com/RayW999/dsh-my-prompt"
+        },
+        "metadata": {
+          "keywords": [
+            "deepseek-harness",
+            "dsh",
+            "dsh-plugin",
+            "prompt-history",
+            "prompts",
+            "prompt-library",
+            "prompt-packs",
+            "prompt-optimizer",
+            "search"
+          ]
+        },
+        "icon": "data:image/webp;base64,UklGRggFAABXRUJQVlA4WAoAAAAQAAAARwAARwAAQUxQSEgBAAARgF1te9rmk1zwAklumedpsk6TFTgdh9spmJlB9BWcXFg6veyJCEZu2ziK0qbt7nE9T0ACEQlkO2t7146p4a531zoZIBKYA4REeXhDx5RxvB6VIec4JOLuC53RJs1m5jNfVmPIGYtQ2KbRlh6w2nC7iGgmmgdUlp6wiofNRCtR3KemP5zifhESAsubVPSK5kYMEaHrO0jFHiLUH+l8m+NTHRhQ0zuafeQufqv/cp7r0DIADFcm1GHYaDeUtH79uxLCwoljIFgGgwsn/q3jL/q//WPchqNHwtFH4ei1Dk0g+jEYPZvFMAx9PUA4ej+c+weB5Q1q37G+DAGJ0gG13zgoQQKQaHm+LzpoJgKIkN+m1V4aayy3C8lItHHvlc4Yk+ZS4jMdX3vxnACERHl4nf57Ha+HZUgBzHWBTHuycZJicSfrk3YGYiYAVlA4IJoDAAAwEgCdASpIAEgAPpVCnUslo6KhpTQLyLASiWoAsv9yEzSi7N/muPwYV6sttF5gPOb6LfqPOfX/XT4QP3O/aNKmJIOUP0B8wAqN+y8dY/O65JrX7Jo9klCp5quMjNS9ZvEaS33SSyTkAHDEcAtlz320g881/beJi39CMlZvLoe7w9SQqg+hHi8CjVNBCO8q2D73s1T+rFCJaWG4AP7L7fD5JvltnnGmJjrmch7kMnyqAZtDz/85g9f/dd38yaAb/9QZ/9QZ1UvxUsZ2iyWg4jT/AM6CvYbQqfQTnd9pVGqUx8pk5Muop9vcVUJExbLY0MvvI3dVZqokHMGzPG76rSTmfVtnMNwgB9qcPbt8QiN0/YcJ2Cc7ay3qbE6la2KdFCAE1jZ3MqQBm9sWifnb0cShMw2fIKtGZrt7u/gZEtnQpQzI6OEmx3qA6+GUgjGXyJuSBdPs69g+sQTO8IYWG/8u7P5wlciU335r/MTrY/AbmBl2j+HxcXauZvkpYPKpfCMa3g7acA1Qtcx+mR/svXN21XLt6dvdpILspRb2orT78vQanW7FeVlzywzVpeZS87nBdMdXFKTmVECJmmlSBpOj1hXZfZKwQhSeykSjIB0m9LZHV4G+PN3rUptUwIOSvxzYs0l0EhRUF6f1dCev/GVMkI6t/O8lbS/RahqyxU6vnP1KL2x5q/sE3lbkH266nVhRx8Se+7S7a7hPL3AvATIvv4lBLHPKcQyBOoZ6mIvYsYDs94zjT5B/xyH/rKun5Bf1AY5WoLmbhyHTPb18/8nmF13gXd4pO35BHx1dT31DVg1G+M17R2P72zycAblkQI6WkLLtw/UmBfbFzQfypr3rITz/WGGdqLkO/aRTrrFRbkP3kbBkj07IVHFBpaGc2qTdEYUXPH4yipTGpA2X86iv9MGZDOayosShAFGudobaHrEBXHR9lkhA8tB8zufeo1q+6maOuz1uw+z1bIjzpAjEdiK6mMBYGIsnLoAQb8UUzvoGw7Ag5s51Wkb0JFwTUU9v33kcjj9OxRVrhNp5184hGWWSJLskMb/pxcdlh00JKJhokBxWTdZyU/wB3uf5ZIh50vD54+KBDj/wZf1//TT/jYrT/QerFNxc5dzSqN9SmiSyWnTp+lhXqW8yUPXN/T11F+m4KNOeeRg79w0v4ImwhXKmVSblTWISZXYT6LW8m6Ccpg/8e3w7Dxz+lRvSkPl/2MKfBD79AAAA",
+        "versions": [
+          {
+            "version": "0.4.2",
+            "publishTimestamp": 1798044790,
+            "source": {
+              "type": "npm"
+            }
+          }
+        ]
+      },
+      "registrySha256": "f6971d604d11ef550260fe7bfa8bd945be1c463308ec46d42b42e807b4f59520",
+      "evidence": [
+        {
+          "name": "dsh-my-prompt",
+          "version": "0.4.2",
+          "tarball": "https://registry.npmjs.org/dsh-my-prompt/-/dsh-my-prompt-0.4.2.tgz",
+          "integrity": "sha512-ASpKfNRKwH2/kOefvARBYw8na8OiWGjrvZU7SOMgEuG9VOG/0JjnQ4M20Tlzd+2spE70ajjpXOlKRCeQIy6m8w=="
+        }
+      ],
+      "diagnostics": [
+        {
+          "name": "dsh-my-prompt",
+          "code": "icon_optimized",
+          "status": "info",
+          "reason": "包内原始图标压缩为不超过 72px 的 WebP 后内联",
+          "inputSha256": "52e9ceaf2ed7f332de210d6460443e34951d637e04a0ec58ce9a49d5896091bc",
+          "outputSha256": "71c1f152933bbdc044f2e1e81c914a04e691376ae8606751387b1e57f383c804",
+          "inputBytes": 53476,
+          "outputBytes": 1296
+        }
+      ],
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "dsh-my-prompt",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    },
+    {
+      "code": "documented_target_not_mapped",
+      "target": "dsh-my-prompt@0.4.2",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/RayW999/dsh-my-prompt",
+    "commit": "2542e9a3f9a46a5b729494447572fc83d0d1affc",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-23T20:53:53.445Z"
+}

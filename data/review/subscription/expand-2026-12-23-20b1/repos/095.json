@@ -1,0 +1,74 @@
+{
+  "full_name": "Qthinoyy/dsh-xmind-excel",
+  "originalPosition": 95,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 95,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-23T20:53:43.217Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "b857556bc4a1c0aafbe51ae43b82827fd7cc2213f7c69d4f32f0f847ccc2a72c",
+      "url": "https://github.com/Qthinoyy/dsh-xmind-excel/blob/173a84639ce8d5d88522d5ea23a433afa62aaba9/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.zh.md",
+      "sha256": "1e1793e465b60217049ab4245b32fe28bade98643c20af18e900693d5e6fb068",
+      "url": "https://github.com/Qthinoyy/dsh-xmind-excel/blob/173a84639ce8d5d88522d5ea23a433afa62aaba9/README.zh.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-xmind-excel",
+      "version": "1.0.7",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Qthinoyy/dsh-xmind-excel",
+        "commit": "173a84639ce8d5d88522d5ea23a433afa62aaba9"
+      },
+      "manifestSha256": "ac4c2cee5b166961ac6a0d8896517f7dd047281296d259b94e5dcc177ece3be4",
+      "manifestUrl": "https://github.com/Qthinoyy/dsh-xmind-excel/blob/173a84639ce8d5d88522d5ea23a433afa62aaba9/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-xmind-excel",
+        "versions": [
+          {
+            "version": "1.0.7",
+            "publishTimestamp": 1797139848,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Qthinoyy/dsh-xmind-excel",
+              "commit": "173a84639ce8d5d88522d5ea23a433afa62aaba9"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Qthinoyy/dsh-xmind-excel",
+    "commit": "173a84639ce8d5d88522d5ea23a433afa62aaba9",
+    "releaseTags": 8,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-23T20:53:45.144Z"
+}

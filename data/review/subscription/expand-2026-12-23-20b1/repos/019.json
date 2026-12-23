@@ -1,0 +1,69 @@
+{
+  "full_name": "KAM822/dsh-plain-thought",
+  "originalPosition": 19,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 19,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-23T20:53:21.133Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "1ed4054710d99c6768d1b28133bb5e807f467b46d53b1b8659ace2040e63a301",
+      "url": "https://github.com/KAM822/dsh-plain-thought/blob/76bc7ec0838ac3e0955923d45d5345c88aca5023/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-plain-thought",
+      "version": "0.3.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/KAM822/dsh-plain-thought",
+        "commit": "76bc7ec0838ac3e0955923d45d5345c88aca5023"
+      },
+      "manifestSha256": "1070496767babde290d76175bc4a499da0da177f210bb777d1b0e818baebd05c",
+      "manifestUrl": "https://github.com/KAM822/dsh-plain-thought/blob/76bc7ec0838ac3e0955923d45d5345c88aca5023/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.1",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-plain-thought",
+        "versions": [
+          {
+            "version": "0.3.0",
+            "publishTimestamp": 1797928254,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/KAM822/dsh-plain-thought",
+              "commit": "76bc7ec0838ac3e0955923d45d5345c88aca5023"
+            },
+            "engines": {
+              "dsh": ">=0.2.1"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/KAM822/dsh-plain-thought",
+    "commit": "76bc7ec0838ac3e0955923d45d5345c88aca5023",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-23T20:53:22.997Z"
+}

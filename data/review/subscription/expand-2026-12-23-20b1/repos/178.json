@@ -1,0 +1,69 @@
+{
+  "full_name": "Rolandsensei/dsh-cost-gauge",
+  "originalPosition": 178,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 178,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-23T20:54:12.340Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "d0f20762fb910e31b19c684aa5a3c8df82ccb02c05ec5e2fcb9f5277096ccca8",
+      "url": "https://github.com/Rolandsensei/dsh-cost-gauge/blob/5cc77b0842dbbd3d51c28ea9d532241a7bbfd7db/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-cost-gauge",
+      "version": "1.2.1",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Rolandsensei/dsh-cost-gauge",
+        "commit": "5cc77b0842dbbd3d51c28ea9d532241a7bbfd7db"
+      },
+      "manifestSha256": "00943f421565f7291c907f6d0628f2cb646c8b45998b32c7d25dd4fa3f2c5cfb",
+      "manifestUrl": "https://github.com/Rolandsensei/dsh-cost-gauge/blob/5cc77b0842dbbd3d51c28ea9d532241a7bbfd7db/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.2-rc.1",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-cost-gauge",
+        "versions": [
+          {
+            "version": "1.2.1",
+            "publishTimestamp": 1797269063,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Rolandsensei/dsh-cost-gauge",
+              "commit": "5cc77b0842dbbd3d51c28ea9d532241a7bbfd7db"
+            },
+            "engines": {
+              "dsh": ">=0.2.2-rc.1"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Rolandsensei/dsh-cost-gauge",
+    "commit": "5cc77b0842dbbd3d51c28ea9d532241a7bbfd7db",
+    "releaseTags": 3,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-23T20:54:13.915Z"
+}

@@ -1,0 +1,50 @@
+{
+  "full_name": "QuiDaoYuu/dsh-todo-board",
+  "originalPosition": 98,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 98,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-23T20:53:43.724Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "be8933234ef6731ecebc09ee8cd95bf0b445c358535c5e81736963435b60ac96",
+      "url": "https://github.com/QuiDaoYuu/dsh-todo-board/blob/99155c66a21791c7fe3a6dd0ce6f7ec5a9f6ea5b/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-todo-board",
+      "version": "1.0.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/QuiDaoYuu/dsh-todo-board",
+        "commit": "99155c66a21791c7fe3a6dd0ce6f7ec5a9f6ea5b"
+      },
+      "manifestSha256": "8d524874027c880a5fe7d8a57fe238eaefbeca85d6a33839fa6d0936c3d0f46e",
+      "manifestUrl": "https://github.com/QuiDaoYuu/dsh-todo-board/blob/99155c66a21791c7fe3a6dd0ce6f7ec5a9f6ea5b/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/QuiDaoYuu/dsh-todo-board",
+    "commit": "99155c66a21791c7fe3a6dd0ce6f7ec5a9f6ea5b",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-23T20:53:45.367Z"
+}

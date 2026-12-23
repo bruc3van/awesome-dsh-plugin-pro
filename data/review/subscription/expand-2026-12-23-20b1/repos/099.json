@@ -1,0 +1,74 @@
+{
+  "full_name": "Quietude04/dsh-rising",
+  "originalPosition": 99,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 99,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-23T20:53:44.121Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "d7e1f3fef96f5bacefee9f24e3c8624cade0c2bbd151347351e9b10a165af7fc",
+      "url": "https://github.com/Quietude04/dsh-rising/blob/a061ccfcc918ddfd1a571be7eb70d0cf4d53c8db/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.en.md",
+      "sha256": "a1031a0fd42339e408cdc7173bf0c8f6384e284f07b0c0f59c10f6a6a6743659",
+      "url": "https://github.com/Quietude04/dsh-rising/blob/a061ccfcc918ddfd1a571be7eb70d0cf4d53c8db/README.en.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-rising",
+      "version": "0.8.3",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Quietude04/dsh-rising",
+        "commit": "a061ccfcc918ddfd1a571be7eb70d0cf4d53c8db"
+      },
+      "manifestSha256": "ec346f4a38ec3a582398727b1b49a99a3090c9eebc92b3f86a31079b97ad9f9b",
+      "manifestUrl": "https://github.com/Quietude04/dsh-rising/blob/a061ccfcc918ddfd1a571be7eb70d0cf4d53c8db/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-rising",
+        "versions": [
+          {
+            "version": "0.8.3",
+            "publishTimestamp": 1797944840,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Quietude04/dsh-rising",
+              "commit": "a061ccfcc918ddfd1a571be7eb70d0cf4d53c8db"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Quietude04/dsh-rising",
+    "commit": "a061ccfcc918ddfd1a571be7eb70d0cf4d53c8db",
+    "releaseTags": 11,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-23T20:53:46.071Z"
+}

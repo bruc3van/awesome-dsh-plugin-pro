@@ -1,0 +1,87 @@
+{
+  "full_name": "Rayzenchen/dsh-quote-annotate",
+  "originalPosition": 124,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 124,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-23T20:53:53.239Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "dc76ff4d460fab68c2f141c4448e8913adda179bac3f761db385eed08fcc54ab",
+      "url": "https://github.com/Rayzenchen/dsh-quote-annotate/blob/fcc8b1037c581c21b77c4dac165245c43e7de807/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "https://github.com/Rayzenchen/dsh-quote-annotate#v1.0.2",
+          "command": "dsh plugin --profile <profile> add github:Rayzenchen/dsh-quote-annotate#v1.0.2",
+          "profile": "default"
+        }
+      ]
+    },
+    {
+      "path": "README.en.md",
+      "sha256": "bbf0c24d4beb7e10d3e7fb7cdb400853bc35259822938bda96369e56779d4fec",
+      "url": "https://github.com/Rayzenchen/dsh-quote-annotate/blob/fcc8b1037c581c21b77c4dac165245c43e7de807/README.en.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "https://github.com/Rayzenchen/dsh-quote-annotate#v1.0.2",
+          "command": "dsh plugin --profile <profile> add github:Rayzenchen/dsh-quote-annotate#v1.0.2",
+          "profile": "default"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@local/dsh-quote-annotate",
+      "version": "1.0.2",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Rayzenchen/dsh-quote-annotate",
+        "commit": "fcc8b1037c581c21b77c4dac165245c43e7de807"
+      },
+      "manifestSha256": "5c23ae8b13d6c61a5e4eab0636f1b1f5880572ad2821277316a421df06a3002a",
+      "manifestUrl": "https://github.com/Rayzenchen/dsh-quote-annotate/blob/fcc8b1037c581c21b77c4dac165245c43e7de807/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    },
+    {
+      "target": "https://github.com/Rayzenchen/dsh-quote-annotate#v1.0.2",
+      "origin": "git_target",
+      "path": "",
+      "commit": "fcc8b1037c581c21b77c4dac165245c43e7de807",
+      "name": "@local/dsh-quote-annotate",
+      "version": "1.0.2",
+      "code": "private_package",
+      "status": "invalid_manifest",
+      "reason": "包声明 private: true，不作为可订阅插件收录"
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "https://github.com/Rayzenchen/dsh-quote-annotate#v1.0.2",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Rayzenchen/dsh-quote-annotate",
+    "commit": "fcc8b1037c581c21b77c4dac165245c43e7de807",
+    "releaseTags": 3,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-23T20:53:56.450Z"
+}

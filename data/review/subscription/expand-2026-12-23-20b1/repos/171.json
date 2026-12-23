@@ -1,0 +1,78 @@
+{
+  "full_name": "RizenHNT/dsh-triad-console",
+  "originalPosition": 171,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 171,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-23T20:54:10.305Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "fd6e790e192d73cd841e2a14a4e06f7fd021279fdac189cdd47d9d24825fc7b3",
+      "url": "https://github.com/RizenHNT/dsh-triad-console/blob/961150bc9e3f246c557c8d0027be653a4fccc032/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "https://github.com/RizenHNT/dsh-triad-console",
+          "command": "dsh plugin --profile web add https://github.com/RizenHNT/dsh-triad-console",
+          "profile": "web"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-triad-console",
+      "version": "1.1.1",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/RizenHNT/dsh-triad-console",
+        "commit": "961150bc9e3f246c557c8d0027be653a4fccc032"
+      },
+      "manifestSha256": "cce4e451672b9c0ee57a604aa935ae81f251cff9ea9621c53d121c6e39bfa9c1",
+      "manifestUrl": "https://github.com/RizenHNT/dsh-triad-console/blob/961150bc9e3f246c557c8d0027be653a4fccc032/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-triad-console",
+        "versions": [
+          {
+            "version": "1.1.1",
+            "publishTimestamp": 1797243432,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/RizenHNT/dsh-triad-console",
+              "commit": "961150bc9e3f246c557c8d0027be653a4fccc032"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "https://github.com/RizenHNT/dsh-triad-console",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/RizenHNT/dsh-triad-console",
+    "commit": "961150bc9e3f246c557c8d0027be653a4fccc032",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-23T20:54:11.988Z"
+}

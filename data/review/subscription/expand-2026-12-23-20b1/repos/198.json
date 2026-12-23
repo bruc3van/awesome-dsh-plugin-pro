@@ -1,0 +1,274 @@
+{
+  "full_name": "SAIL-Fang/dsh-margin",
+  "originalPosition": 198,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 198,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-23T20:54:18.765Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "6d575019dec0e4e87dfd987f69419ccfcb6aeee2c4cd0608577fdf0e41795cf7",
+      "url": "https://github.com/SAIL-Fang/dsh-margin/blob/ae546576679f0e83168024ef0f6977b803a0b39d/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "@sail-fang/dsh-margin",
+          "command": "dsh plugin add @sail-fang/dsh-margin",
+          "profile": "default"
+        },
+        {
+          "install": "https://github.com/SAIL-Fang/dsh-margin",
+          "command": "dsh plugin add github:SAIL-Fang/dsh-margin",
+          "profile": "default"
+        },
+        {
+          "install": "https://github.com/SAIL-Fang/dsh-margin#v1.4.2",
+          "command": "dsh plugin add github:SAIL-Fang/dsh-margin#v1.4.2",
+          "profile": "default"
+        }
+      ]
+    },
+    {
+      "path": "README.zh.md",
+      "sha256": "8d203f73e30fdde7f76e5b0d2360cbbd70c4287883904c0d153220d7ff30a365",
+      "url": "https://github.com/SAIL-Fang/dsh-margin/blob/ae546576679f0e83168024ef0f6977b803a0b39d/README.zh.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "@sail-fang/dsh-margin",
+          "command": "dsh plugin add @sail-fang/dsh-margin",
+          "profile": "default"
+        },
+        {
+          "install": "https://github.com/SAIL-Fang/dsh-margin",
+          "command": "dsh plugin add github:SAIL-Fang/dsh-margin",
+          "profile": "default"
+        },
+        {
+          "install": "https://github.com/SAIL-Fang/dsh-margin#v1.4.2",
+          "command": "dsh plugin add github:SAIL-Fang/dsh-margin#v1.4.2",
+          "profile": "default"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@sail-fang/dsh-margin",
+      "version": "1.4.2",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/SAIL-Fang/dsh-margin",
+        "commit": "ae546576679f0e83168024ef0f6977b803a0b39d"
+      },
+      "manifestSha256": "d1f93ba16b207ca51dd17fc9ef9fd12701891096dffde8072c5522cf46ecee64",
+      "manifestUrl": "https://github.com/SAIL-Fang/dsh-margin/blob/ae546576679f0e83168024ef0f6977b803a0b39d/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.2-rc.5",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "@sail-fang/dsh-margin",
+        "versions": [
+          {
+            "version": "1.4.2",
+            "publishTimestamp": 1797938429,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/SAIL-Fang/dsh-margin",
+              "commit": "ae546576679f0e83168024ef0f6977b803a0b39d"
+            },
+            "engines": {
+              "dsh": ">=0.2.2-rc.5"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "target": "@sail-fang/dsh-margin",
+      "origin": "npm",
+      "name": "@sail-fang/dsh-margin",
+      "status": "eligible_metadata",
+      "plugin": {
+        "name": "@sail-fang/dsh-margin",
+        "title": {
+          "en": "dsh-margin",
+          "zh": "dsh-margin"
+        },
+        "description": {
+          "en": "Liquid Glass follow-up prompt suggestions (single-click send & Shift+Click multi-select), latest-message in-place editing (with image/file paste, drop, upload & auto-flip /skill picker), inline text & visual document annotations (PPT/Word/PDF/Image/HTML), Codex-style sidebar forked chat, and Cmd+F in-session search.",
+          "zh": "液态玻璃后续提示建议（单击发送 / Shift 多选）、最近消息原地编辑改写（支持粘贴/拖入图片与文件及智能上下弹出 /skill 补全）、划词胶囊注释与高亮批注、PPT/Word/PDF/图片/HTML 文档预览画框批注、Codex 风格侧边栏分支对话，以及 Cmd+F 会话内搜索。"
+        },
+        "author": "SAIL-Fang",
+        "homepage": "https://github.com/SAIL-Fang/dsh-margin#readme",
+        "repository": {
+          "url": "https://github.com/SAIL-Fang/dsh-margin"
+        },
+        "metadata": {
+          "keywords": [
+            "deepseek-harness",
+            "dsh",
+            "dsh-plugin",
+            "dsh-margin",
+            "margin",
+            "side-chat",
+            "sidebar",
+            "annotations",
+            "codex",
+            "search"
+          ]
+        },
+        "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgdmlld0JveD0iMCAwIDE4MCAxODAiIGZpbGw9Im5vbmUiPjxkZWZzPjxsaW5lYXJHcmFkaWVudCBpZD0ibTJhLWJnIiB4MT0iMTgiIHkxPSIxMiIgeDI9IjE2MiIgeTI9IjE2OCIgZ3JhZGllbnRVbml0cz0idXNlclNwYWNlT25Vc2UiPjxzdG9wIG9mZnNldD0iMCUiIHN0b3AtY29sb3I9IiNGRkZGRkYiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiNFRkYzRjgiLz48L2xpbmVhckdyYWRpZW50PjxsaW5lYXJHcmFkaWVudCBpZD0ibTJhLWxlZnQiIHgxPSIzOCIgeTE9IjQyIiB4Mj0iMTAwIiB5Mj0iMTQwIiBncmFkaWVudFVuaXRzPSJ1c2VyU3BhY2VPblVzZSI+PHN0b3Agb2Zmc2V0PSIwJSIgc3RvcC1jb2xvcj0iIzFFMjkzQiIvPjxzdG9wIG9mZnNldD0iMTAwJSIgc3RvcC1jb2xvcj0iIzBGMTcyQSIvPjwvbGluZWFyR3JhZGllbnQ+PGxpbmVhckdyYWRpZW50IGlkPSJtMmEtcmlnaHQiIHgxPSIxMTYiIHkxPSI0MSIgeDI9IjE0MiIgeTI9IjE0MiIgZ3JhZGllbnRVbml0cz0idXNlclNwYWNlT25Vc2UiPjxzdG9wIG9mZnNldD0iMCUiIHN0b3AtY29sb3I9IiMzQjgyRjYiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiMxRDRFRDgiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB4PSIxMCIgeT0iMTAiIHdpZHRoPSIxNjAiIGhlaWdodD0iMTYwIiByeD0iMzgiIGZpbGw9InVybCgjbTJhLWJnKSIvPjxyZWN0IHg9IjEwLjc1IiB5PSIxMC43NSIgd2lkdGg9IjE1OC41IiBoZWlnaHQ9IjE1OC41IiByeD0iMzcuMjUiIHN0cm9rZT0iI0NCRDVFMSIgc3Ryb2tlLXdpZHRoPSIxLjUiLz48cGF0aCBkPSJNNDAgMTM0VjU0QzQwIDQ2LjgyIDQ1LjgyIDQxIDUzIDQxSDU3LjVDNjEuNiA0MSA2NS40IDQyLjk1IDY3LjggNDYuMjVMOTAgNzdMMTEwIDQ5LjVWODJMOTUuMiAxMDIuMkM5Mi42IDEwNS43NSA4Ny40IDEwNS43NSA4NC44IDEwMi4yTDYyIDcwLjhWMTM0QzYyIDEzOC40MiA1OC40MiAxNDIgNTQgMTQySDQ4QzQzLjU4IDE0MiA0MCAxMzguNDIgNDAgMTM0WiIgZmlsbD0idXJsKCNtMmEtbGVmdCkiLz48cmVjdCB4PSIxMTYiIHk9IjQxIiB3aWR0aD0iMjYiIGhlaWdodD0iMTAxIiByeD0iMTMiIGZpbGw9InVybCgjbTJhLXJpZ2h0KSIvPjxjaXJjbGUgY3g9IjEyOSIgY3k9IjU4IiByPSI3IiBmaWxsPSIjRkJCRjI0Ii8+PC9zdmc+",
+        "versions": [
+          {
+            "version": "1.4.2",
+            "publishTimestamp": 1797938892,
+            "source": {
+              "type": "npm"
+            },
+            "engines": {
+              "dsh": ">=0.2.2-rc.5"
+            }
+          }
+        ]
+      },
+      "registrySha256": "10374c7d8ae0b5f77f5cbe272e19de36614c80233bc3233c7d8902681bb6e42d",
+      "evidence": [
+        {
+          "name": "@sail-fang/dsh-margin",
+          "version": "1.4.2",
+          "tarball": "https://registry.npmjs.org/@sail-fang/dsh-margin/-/dsh-margin-1.4.2.tgz",
+          "integrity": "sha512-ehJppMWFqkeyGOsRLGyq5K6V7smyIAATprpRhWCfNTqJNsDWURDSvDYVl5OElAtcCj0YExtsmAdkFhm8/RFuBQ=="
+        }
+      ],
+      "diagnostics": [
+        {
+          "name": "@sail-fang/dsh-margin",
+          "code": "icon_optimized",
+          "status": "info",
+          "reason": "内嵌 SVG 图标精简或转为不超过 72px 的 WebP",
+          "inputSha256": "b6206c29ba5b8177210c0244c37b3a33549518c9329ecb00a32f48887144a842",
+          "outputSha256": "752dc02bd08153ee1a6fe0bf125b619992e263dae97222b89910322549cf14ce",
+          "inputBytes": 1331,
+          "outputBytes": 1236
+        }
+      ],
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true
+    },
+    {
+      "target": "https://github.com/SAIL-Fang/dsh-margin#v1.4.2",
+      "origin": "git_target",
+      "name": "@sail-fang/dsh-margin",
+      "status": "eligible_metadata",
+      "plugin": {
+        "name": "@sail-fang/dsh-margin",
+        "title": {
+          "en": "dsh-margin",
+          "zh": "dsh-margin"
+        },
+        "description": {
+          "en": "Liquid Glass follow-up prompt suggestions (single-click send & Shift+Click multi-select), latest-message in-place editing (with image/file paste, drop, upload & auto-flip /skill picker), inline text & visual document annotations (PPT/Word/PDF/Image/HTML), Codex-style sidebar forked chat, and Cmd+F in-session search.",
+          "zh": "液态玻璃后续提示建议（单击发送 / Shift 多选）、最近消息原地编辑改写（支持粘贴/拖入图片与文件及智能上下弹出 /skill 补全）、划词胶囊注释与高亮批注、PPT/Word/PDF/图片/HTML 文档预览画框批注、Codex 风格侧边栏分支对话，以及 Cmd+F 会话内搜索。"
+        },
+        "author": "SAIL-Fang",
+        "homepage": "https://github.com/SAIL-Fang/dsh-margin#readme",
+        "repository": {
+          "url": "https://github.com/SAIL-Fang/dsh-margin"
+        },
+        "metadata": {
+          "keywords": [
+            "deepseek-harness",
+            "dsh",
+            "dsh-plugin",
+            "dsh-margin",
+            "margin",
+            "side-chat",
+            "sidebar",
+            "annotations",
+            "codex",
+            "search"
+          ]
+        },
+        "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgdmlld0JveD0iMCAwIDE4MCAxODAiIGZpbGw9Im5vbmUiPjxkZWZzPjxsaW5lYXJHcmFkaWVudCBpZD0ibTJhLWJnIiB4MT0iMTgiIHkxPSIxMiIgeDI9IjE2MiIgeTI9IjE2OCIgZ3JhZGllbnRVbml0cz0idXNlclNwYWNlT25Vc2UiPjxzdG9wIG9mZnNldD0iMCUiIHN0b3AtY29sb3I9IiNGRkZGRkYiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiNFRkYzRjgiLz48L2xpbmVhckdyYWRpZW50PjxsaW5lYXJHcmFkaWVudCBpZD0ibTJhLWxlZnQiIHgxPSIzOCIgeTE9IjQyIiB4Mj0iMTAwIiB5Mj0iMTQwIiBncmFkaWVudFVuaXRzPSJ1c2VyU3BhY2VPblVzZSI+PHN0b3Agb2Zmc2V0PSIwJSIgc3RvcC1jb2xvcj0iIzFFMjkzQiIvPjxzdG9wIG9mZnNldD0iMTAwJSIgc3RvcC1jb2xvcj0iIzBGMTcyQSIvPjwvbGluZWFyR3JhZGllbnQ+PGxpbmVhckdyYWRpZW50IGlkPSJtMmEtcmlnaHQiIHgxPSIxMTYiIHkxPSI0MSIgeDI9IjE0MiIgeTI9IjE0MiIgZ3JhZGllbnRVbml0cz0idXNlclNwYWNlT25Vc2UiPjxzdG9wIG9mZnNldD0iMCUiIHN0b3AtY29sb3I9IiMzQjgyRjYiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiMxRDRFRDgiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB4PSIxMCIgeT0iMTAiIHdpZHRoPSIxNjAiIGhlaWdodD0iMTYwIiByeD0iMzgiIGZpbGw9InVybCgjbTJhLWJnKSIvPjxyZWN0IHg9IjEwLjc1IiB5PSIxMC43NSIgd2lkdGg9IjE1OC41IiBoZWlnaHQ9IjE1OC41IiByeD0iMzcuMjUiIHN0cm9rZT0iI0NCRDVFMSIgc3Ryb2tlLXdpZHRoPSIxLjUiLz48cGF0aCBkPSJNNDAgMTM0VjU0QzQwIDQ2LjgyIDQ1LjgyIDQxIDUzIDQxSDU3LjVDNjEuNiA0MSA2NS40IDQyLjk1IDY3LjggNDYuMjVMOTAgNzdMMTEwIDQ5LjVWODJMOTUuMiAxMDIuMkM5Mi42IDEwNS43NSA4Ny40IDEwNS43NSA4NC44IDEwMi4yTDYyIDcwLjhWMTM0QzYyIDEzOC40MiA1OC40MiAxNDIgNTQgMTQySDQ4QzQzLjU4IDE0MiA0MCAxMzguNDIgNDAgMTM0WiIgZmlsbD0idXJsKCNtMmEtbGVmdCkiLz48cmVjdCB4PSIxMTYiIHk9IjQxIiB3aWR0aD0iMjYiIGhlaWdodD0iMTAxIiByeD0iMTMiIGZpbGw9InVybCgjbTJhLXJpZ2h0KSIvPjxjaXJjbGUgY3g9IjEyOSIgY3k9IjU4IiByPSI3IiBmaWxsPSIjRkJCRjI0Ii8+PC9zdmc+",
+        "versions": [
+          {
+            "version": "1.4.2",
+            "publishTimestamp": 1797938429,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/SAIL-Fang/dsh-margin",
+              "commit": "ae546576679f0e83168024ef0f6977b803a0b39d"
+            },
+            "engines": {
+              "dsh": ">=0.2.2-rc.5"
+            }
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "path": "",
+          "commit": "ae546576679f0e83168024ef0f6977b803a0b39d",
+          "name": "@sail-fang/dsh-margin",
+          "version": "1.4.2",
+          "url": "https://github.com/SAIL-Fang/dsh-margin",
+          "manifestSha256": "d1f93ba16b207ca51dd17fc9ef9fd12701891096dffde8072c5522cf46ecee64",
+          "publishTimestamp": 1797938429
+        }
+      ]
+    },
+    {
+      "target": "https://github.com/SAIL-Fang/dsh-margin#v1.4.2",
+      "origin": "git_target",
+      "path": "",
+      "commit": "ae546576679f0e83168024ef0f6977b803a0b39d",
+      "name": "@sail-fang/dsh-margin",
+      "version": "1.4.2",
+      "code": "icon_optimized",
+      "status": "invalid_manifest",
+      "reason": "内嵌 SVG 图标精简或转为不超过 72px 的 WebP",
+      "inputSha256": "b6206c29ba5b8177210c0244c37b3a33549518c9329ecb00a32f48887144a842",
+      "outputSha256": "752dc02bd08153ee1a6fe0bf125b619992e263dae97222b89910322549cf14ce",
+      "inputBytes": 1331,
+      "outputBytes": 1236
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "@sail-fang/dsh-margin",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    },
+    {
+      "code": "documented_target_not_mapped",
+      "target": "https://github.com/SAIL-Fang/dsh-margin",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    },
+    {
+      "code": "documented_target_not_mapped",
+      "target": "https://github.com/SAIL-Fang/dsh-margin#v1.4.2",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/SAIL-Fang/dsh-margin",
+    "commit": "ae546576679f0e83168024ef0f6977b803a0b39d",
+    "releaseTags": 15,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-23T20:54:23.533Z"
+}

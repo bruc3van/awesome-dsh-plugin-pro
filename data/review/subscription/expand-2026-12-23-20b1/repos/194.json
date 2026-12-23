@@ -1,0 +1,50 @@
+{
+  "full_name": "Ryoko-hyrosue/dsh-subagent-model-info",
+  "originalPosition": 194,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 194,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-23T20:54:17.747Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "1643e4d374f972e0bf6f34d9ea23214f39206e009d866e9410a81a57ce204f33",
+      "url": "https://github.com/Ryoko-hyrosue/dsh-subagent-model-info/blob/e1922107278407d5bfdaff89d09b40f8df2a0705/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-subagent-model-info",
+      "version": "1.0.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Ryoko-hyrosue/dsh-subagent-model-info",
+        "commit": "e1922107278407d5bfdaff89d09b40f8df2a0705"
+      },
+      "manifestSha256": "1010dd7c7cb9c34a155b11f41265755616426d9f77dd471be6b8617f29f81b1e",
+      "manifestUrl": "https://github.com/Ryoko-hyrosue/dsh-subagent-model-info/blob/e1922107278407d5bfdaff89d09b40f8df2a0705/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Ryoko-hyrosue/dsh-subagent-model-info",
+    "commit": "e1922107278407d5bfdaff89d09b40f8df2a0705",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-23T20:54:19.404Z"
+}

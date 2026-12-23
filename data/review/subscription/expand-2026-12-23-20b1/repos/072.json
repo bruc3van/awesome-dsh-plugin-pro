@@ -1,0 +1,74 @@
+{
+  "full_name": "QcWyGm/dsh-config-sync-plugin",
+  "originalPosition": 72,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 72,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-23T20:53:36.460Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "933d40c566c03abaa895a57e93996da878ace560e6a9707a8e25b43ecc576187",
+      "url": "https://github.com/QcWyGm/dsh-config-sync-plugin/blob/e5ddee8903c6ac966ab7f572d5167d244febbd2e/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.en.md",
+      "sha256": "53f4f0502b5627abe81271cc6b2363446925f585694287b91f051682d73238f3",
+      "url": "https://github.com/QcWyGm/dsh-config-sync-plugin/blob/e5ddee8903c6ac966ab7f572d5167d244febbd2e/README.en.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-config-sync-plugin",
+      "version": "0.4.107",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/QcWyGm/dsh-config-sync-plugin",
+        "commit": "e5ddee8903c6ac966ab7f572d5167d244febbd2e"
+      },
+      "manifestSha256": "60004b1cd76634952eaee72f2fdfd287cec19106caf72b48333404dc3a220733",
+      "manifestUrl": "https://github.com/QcWyGm/dsh-config-sync-plugin/blob/e5ddee8903c6ac966ab7f572d5167d244febbd2e/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-config-sync-plugin",
+        "versions": [
+          {
+            "version": "0.4.107",
+            "publishTimestamp": 1798005561,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/QcWyGm/dsh-config-sync-plugin",
+              "commit": "e5ddee8903c6ac966ab7f572d5167d244febbd2e"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/QcWyGm/dsh-config-sync-plugin",
+    "commit": "e5ddee8903c6ac966ab7f572d5167d244febbd2e",
+    "releaseTags": 195,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-23T20:53:38.699Z"
+}

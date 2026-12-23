@@ -1,0 +1,66 @@
+{
+  "full_name": "Qxyz17/dsh-turn-alert",
+  "originalPosition": 104,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 104,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-23T20:53:45.368Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "460e75465781441c71698eadfc2e45e27a9f025e9f4f849cbf4f8f9b47af85ea",
+      "url": "https://github.com/Qxyz17/dsh-turn-alert/blob/343c66f49dbe8ceb53ec08abed987e0ab8c38961/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-turn-alert",
+      "version": "0.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Qxyz17/dsh-turn-alert",
+        "commit": "343c66f49dbe8ceb53ec08abed987e0ab8c38961"
+      },
+      "manifestSha256": "95f983ed8173aaa5edb1eb96e5206458ec6403d069d8b8a1666deb37a6ecf963",
+      "manifestUrl": "https://github.com/Qxyz17/dsh-turn-alert/blob/343c66f49dbe8ceb53ec08abed987e0ab8c38961/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-turn-alert",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1795699504,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Qxyz17/dsh-turn-alert",
+              "commit": "343c66f49dbe8ceb53ec08abed987e0ab8c38961"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Qxyz17/dsh-turn-alert",
+    "commit": "343c66f49dbe8ceb53ec08abed987e0ab8c38961",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-23T20:53:46.962Z"
+}

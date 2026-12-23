@@ -1,0 +1,69 @@
+{
+  "full_name": "RadahnsHorse/dsh-p5-bots",
+  "originalPosition": 114,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 114,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-23T20:53:49.891Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "dc87ff1986ac83a64ef024f5a83909ce6c8886e6d13f94663e3778db10e51a65",
+      "url": "https://github.com/RadahnsHorse/dsh-p5-bots/blob/11bbd9cbd46f4a730a063d6a2687d51e79f42a7f/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-p5-bots",
+      "version": "0.2.21",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/RadahnsHorse/dsh-p5-bots",
+        "commit": "11bbd9cbd46f4a730a063d6a2687d51e79f42a7f"
+      },
+      "manifestSha256": "602aded0545ccba8e86a6d11622d786f5292e7a156dc4094d50e1edad394dd04",
+      "manifestUrl": "https://github.com/RadahnsHorse/dsh-p5-bots/blob/11bbd9cbd46f4a730a063d6a2687d51e79f42a7f/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.2-rc.5 <0.3.1",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-p5-bots",
+        "versions": [
+          {
+            "version": "0.2.21",
+            "publishTimestamp": 1797157715,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/RadahnsHorse/dsh-p5-bots",
+              "commit": "11bbd9cbd46f4a730a063d6a2687d51e79f42a7f"
+            },
+            "engines": {
+              "dsh": ">=0.2.2-rc.5 <0.3.1"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/RadahnsHorse/dsh-p5-bots",
+    "commit": "11bbd9cbd46f4a730a063d6a2687d51e79f42a7f",
+    "releaseTags": 2,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-23T20:53:51.504Z"
+}

@@ -1,0 +1,74 @@
+{
+  "full_name": "Relethe/dsh-thinking-effort-autoswitcher",
+  "originalPosition": 152,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 152,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-23T20:54:03.335Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "422d22b898244dc4e0376cbcee31507f957c1b8f24664ccc8431708ad56652c6",
+      "url": "https://github.com/Relethe/dsh-thinking-effort-autoswitcher/blob/59c897c2be9f59d97e77771cce38773bdfe4ca3c/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.zh-CN.md",
+      "sha256": "f7dec5064c5259902795bd03af2338f6c48c92849ff91d660c425c80493b62e1",
+      "url": "https://github.com/Relethe/dsh-thinking-effort-autoswitcher/blob/59c897c2be9f59d97e77771cce38773bdfe4ca3c/README.zh-CN.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-thinking-effort-autoswitcher",
+      "version": "0.2.5",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Relethe/dsh-thinking-effort-autoswitcher",
+        "commit": "59c897c2be9f59d97e77771cce38773bdfe4ca3c"
+      },
+      "manifestSha256": "214cf24f4fa39705e4a80e34b718ffde951f6f82d7b7c5034184efb98f97f8ac",
+      "manifestUrl": "https://github.com/Relethe/dsh-thinking-effort-autoswitcher/blob/59c897c2be9f59d97e77771cce38773bdfe4ca3c/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-thinking-effort-autoswitcher",
+        "versions": [
+          {
+            "version": "0.2.5",
+            "publishTimestamp": 1794796238,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Relethe/dsh-thinking-effort-autoswitcher",
+              "commit": "59c897c2be9f59d97e77771cce38773bdfe4ca3c"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Relethe/dsh-thinking-effort-autoswitcher",
+    "commit": "59c897c2be9f59d97e77771cce38773bdfe4ca3c",
+    "releaseTags": 6,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-23T20:54:05.387Z"
+}

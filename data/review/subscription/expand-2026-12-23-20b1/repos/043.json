@@ -1,0 +1,97 @@
+{
+  "full_name": "OwOtao/dsh-codex-crew",
+  "originalPosition": 43,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 43,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-23T20:53:27.607Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "c6738b1368883098af6b144318ed124f120e93be6cf8530c0525516642dd173e",
+      "url": "https://github.com/OwOtao/dsh-codex-crew/blob/a8f31971369067adc56f0c7c157560240bd04774/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "https://github.com/OwOtao/dsh-codex-crew",
+          "command": "dsh plugin --profile <你的 profile> add github:OwOtao/dsh-codex-crew",
+          "profile": "default"
+        },
+        {
+          "install": "dsh-codex-crew",
+          "command": "dsh plugin --profile <你的 profile> add dsh-codex-crew",
+          "profile": "default"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-codex-crew",
+      "version": "0.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/OwOtao/dsh-codex-crew",
+        "commit": "a8f31971369067adc56f0c7c157560240bd04774"
+      },
+      "manifestSha256": "f004346d18e012684ff786af6d30c887d2a942485577da72d47f41290378111c",
+      "manifestUrl": "https://github.com/OwOtao/dsh-codex-crew/blob/a8f31971369067adc56f0c7c157560240bd04774/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": "^0.3.0-rc.4",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": false,
+      "plugin": {
+        "name": "dsh-codex-crew",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1797929153,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/OwOtao/dsh-codex-crew",
+              "commit": "a8f31971369067adc56f0c7c157560240bd04774"
+            },
+            "engines": {
+              "dsh": "^0.3.0-rc.4"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "target": "dsh-codex-crew",
+      "origin": "npm",
+      "status": "source_not_found",
+      "reason": "npm registry 404"
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "https://github.com/OwOtao/dsh-codex-crew",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    },
+    {
+      "code": "documented_target_not_mapped",
+      "target": "dsh-codex-crew",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/OwOtao/dsh-codex-crew",
+    "commit": "a8f31971369067adc56f0c7c157560240bd04774",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-23T20:53:29.321Z"
+}

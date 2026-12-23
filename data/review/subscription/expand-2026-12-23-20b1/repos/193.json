@@ -1,0 +1,66 @@
+{
+  "full_name": "RyeSama/dsh-union-view",
+  "originalPosition": 193,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 193,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-23T20:54:17.419Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "493cd953cfc0f4d05177a374f25639af620ec0a1fbc185a600436336d239d02e",
+      "url": "https://github.com/RyeSama/dsh-union-view/blob/e91eb1af61e0f162b484ca50921c53709fa2d9ff/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-union-view",
+      "version": "0.4.1",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/RyeSama/dsh-union-view",
+        "commit": "e91eb1af61e0f162b484ca50921c53709fa2d9ff"
+      },
+      "manifestSha256": "7bcd7a5886511742b68f9dc10ee066001e5bd2aba3d60a0deb5d8acbd64bc98c",
+      "manifestUrl": "https://github.com/RyeSama/dsh-union-view/blob/e91eb1af61e0f162b484ca50921c53709fa2d9ff/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-union-view",
+        "versions": [
+          {
+            "version": "0.4.1",
+            "publishTimestamp": 1792607560,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/RyeSama/dsh-union-view",
+              "commit": "e91eb1af61e0f162b484ca50921c53709fa2d9ff"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/RyeSama/dsh-union-view",
+    "commit": "e91eb1af61e0f162b484ca50921c53709fa2d9ff",
+    "releaseTags": 5,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-23T20:54:19.084Z"
+}

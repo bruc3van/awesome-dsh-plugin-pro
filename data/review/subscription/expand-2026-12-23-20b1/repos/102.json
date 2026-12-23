@@ -1,0 +1,239 @@
+{
+  "full_name": "Quisperc/dsh-qq-instruction",
+  "originalPosition": 102,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 102,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-23T20:53:45.185Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "d7a98d9a30c10c053a36ff5e50feaf1396e7307797c7dd651bce588007fcf71a",
+      "url": "https://github.com/Quisperc/dsh-qq-instruction/blob/51f61de19f7b3ec79a3edd906d89cadd5abe93ea/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "docs/99-archive/README.md",
+      "sha256": "423da03c99e5d07032ec4cd135a1568f3aa39b615f587a4980a775a163623573",
+      "url": "https://github.com/Quisperc/dsh-qq-instruction/blob/51f61de19f7b3ec79a3edd906d89cadd5abe93ea/docs/99-archive/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "docs/README.md",
+      "sha256": "945ee87dc0a36a1070079b38b205c1184d9cd78a887c52c67cc5860e72011392",
+      "url": "https://github.com/Quisperc/dsh-qq-instruction/blob/51f61de19f7b3ec79a3edd906d89cadd5abe93ea/docs/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "docs/04-explanation/decisions/README.md",
+      "sha256": "2f653138b1b45094ef8e8eb6b1141ea2480340c24baae5d11f04e721f12f9268",
+      "url": "https://github.com/Quisperc/dsh-qq-instruction/blob/51f61de19f7b3ec79a3edd906d89cadd5abe93ea/docs/04-explanation/decisions/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-qq-image",
+      "version": "0.3.1",
+      "path": "packages/dsh-qq-image",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Quisperc/dsh-qq-instruction",
+        "commit": "51f61de19f7b3ec79a3edd906d89cadd5abe93ea",
+        "path": "packages/dsh-qq-image"
+      },
+      "manifestSha256": "02b02db39883db3bd03030090376f586727662679ed591ca7e672f4487a74d22",
+      "manifestUrl": "https://github.com/Quisperc/dsh-qq-instruction/blob/51f61de19f7b3ec79a3edd906d89cadd5abe93ea/packages/dsh-qq-image/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.2-rc.5 <0.4.0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-qq-image",
+        "versions": [
+          {
+            "version": "0.3.1",
+            "publishTimestamp": 1797509112,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Quisperc/dsh-qq-instruction",
+              "commit": "51f61de19f7b3ec79a3edd906d89cadd5abe93ea",
+              "path": "packages/dsh-qq-image"
+            },
+            "engines": {
+              "dsh": ">=0.2.2-rc.5 <0.4.0"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-qq-share",
+      "version": "0.1.4",
+      "path": "packages/dsh-qq-share",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Quisperc/dsh-qq-instruction",
+        "commit": "51f61de19f7b3ec79a3edd906d89cadd5abe93ea",
+        "path": "packages/dsh-qq-share"
+      },
+      "manifestSha256": "0ea93759b2433181245c22ca5bce4fc485d367b1fa5b8bc182da749d87f03614",
+      "manifestUrl": "https://github.com/Quisperc/dsh-qq-instruction/blob/51f61de19f7b3ec79a3edd906d89cadd5abe93ea/packages/dsh-qq-share/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.2-rc.5 <0.4.0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-qq-share",
+        "versions": [
+          {
+            "version": "0.1.4",
+            "publishTimestamp": 1797509112,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Quisperc/dsh-qq-instruction",
+              "commit": "51f61de19f7b3ec79a3edd906d89cadd5abe93ea",
+              "path": "packages/dsh-qq-share"
+            },
+            "engines": {
+              "dsh": ">=0.2.2-rc.5 <0.4.0"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-qq-vault",
+      "version": "0.7.2",
+      "path": "packages/dsh-qq-vault",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Quisperc/dsh-qq-instruction",
+        "commit": "51f61de19f7b3ec79a3edd906d89cadd5abe93ea",
+        "path": "packages/dsh-qq-vault"
+      },
+      "manifestSha256": "3789d387561830e0de304f14ade0ea18c57a6720b1d986614427efc0ae15d8d5",
+      "manifestUrl": "https://github.com/Quisperc/dsh-qq-instruction/blob/51f61de19f7b3ec79a3edd906d89cadd5abe93ea/packages/dsh-qq-vault/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.2-rc.5 <0.4.0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-qq-vault",
+        "versions": [
+          {
+            "version": "0.7.2",
+            "publishTimestamp": 1797509112,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Quisperc/dsh-qq-instruction",
+              "commit": "51f61de19f7b3ec79a3edd906d89cadd5abe93ea",
+              "path": "packages/dsh-qq-vault"
+            },
+            "engines": {
+              "dsh": ">=0.2.2-rc.5 <0.4.0"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-qq-voice",
+      "version": "0.5.1",
+      "path": "packages/dsh-qq-voice",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Quisperc/dsh-qq-instruction",
+        "commit": "51f61de19f7b3ec79a3edd906d89cadd5abe93ea",
+        "path": "packages/dsh-qq-voice"
+      },
+      "manifestSha256": "82c39fd3c8200de093e03ee4499630a1e3f2a358252a0a7d4de072b6889ad1ce",
+      "manifestUrl": "https://github.com/Quisperc/dsh-qq-instruction/blob/51f61de19f7b3ec79a3edd906d89cadd5abe93ea/packages/dsh-qq-voice/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.2-rc.5 <0.4.0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-qq-voice",
+        "versions": [
+          {
+            "version": "0.5.1",
+            "publishTimestamp": 1797509112,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Quisperc/dsh-qq-instruction",
+              "commit": "51f61de19f7b3ec79a3edd906d89cadd5abe93ea",
+              "path": "packages/dsh-qq-voice"
+            },
+            "engines": {
+              "dsh": ">=0.2.2-rc.5 <0.4.0"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-qq-whale",
+      "version": "0.21.0",
+      "path": "packages/dsh-qq-whale",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Quisperc/dsh-qq-instruction",
+        "commit": "51f61de19f7b3ec79a3edd906d89cadd5abe93ea",
+        "path": "packages/dsh-qq-whale"
+      },
+      "manifestSha256": "3e09d88b2b30ddd93aee0d65987908f7cfd48d6c01fc709c184ff3715163c3d2",
+      "manifestUrl": "https://github.com/Quisperc/dsh-qq-instruction/blob/51f61de19f7b3ec79a3edd906d89cadd5abe93ea/packages/dsh-qq-whale/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.2-rc.5 <0.4.0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-qq-whale",
+        "versions": [
+          {
+            "version": "0.21.0",
+            "publishTimestamp": 1797509112,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Quisperc/dsh-qq-instruction",
+              "commit": "51f61de19f7b3ec79a3edd906d89cadd5abe93ea",
+              "path": "packages/dsh-qq-whale"
+            },
+            "engines": {
+              "dsh": ">=0.2.2-rc.5 <0.4.0"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Quisperc/dsh-qq-instruction",
+    "commit": "51f61de19f7b3ec79a3edd906d89cadd5abe93ea",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-23T20:53:49.890Z"
+}

@@ -1,0 +1,59 @@
+{
+  "full_name": "Re02VClife/PCBpaint",
+  "originalPosition": 134,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 134,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-23T20:53:56.907Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "143b7d82fd56f26369179c31996019971c4e26ca384b53471619096d9abcdd4c",
+      "url": "https://github.com/Re02VClife/PCBpaint/blob/c14257b260589b8d4fc118b5b3137c21aad82747/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "docs/README.md",
+      "sha256": "2391ec935aa55570b951480ce7cf5fd55dcb1a320e551360e4f86403c94cbaab",
+      "url": "https://github.com/Re02VClife/PCBpaint/blob/c14257b260589b8d4fc118b5b3137c21aad82747/docs/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-pcb-paint",
+      "version": "0.1.1",
+      "path": "dsh-plugin",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Re02VClife/PCBpaint",
+        "commit": "c14257b260589b8d4fc118b5b3137c21aad82747",
+        "path": "dsh-plugin"
+      },
+      "manifestSha256": "1775d365c92c9bb8d837189c34b9846279eb1c1ce5910ad032de4d2fa697b944",
+      "manifestUrl": "https://github.com/Re02VClife/PCBpaint/blob/c14257b260589b8d4fc118b5b3137c21aad82747/dsh-plugin/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Re02VClife/PCBpaint",
+    "commit": "c14257b260589b8d4fc118b5b3137c21aad82747",
+    "releaseTags": 3,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-23T20:53:59.010Z"
+}

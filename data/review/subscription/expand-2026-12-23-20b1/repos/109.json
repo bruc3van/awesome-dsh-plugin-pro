@@ -1,0 +1,75 @@
+{
+  "full_name": "RJ2045-PRC/ManuScript",
+  "originalPosition": 109,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 109,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-23T20:53:47.516Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "874d565267a52ad57517f6752fbe0973d4144733c364404e23024fef1af9217c",
+      "url": "https://github.com/RJ2045-PRC/ManuScript/blob/5467dd929c61e8039d594d45226729d162f1ad31/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.zh-CN.md",
+      "sha256": "86cf5db3ed4a359514e3abd43f5a566de913dc73835bac773d712a381215a4db",
+      "url": "https://github.com/RJ2045-PRC/ManuScript/blob/5467dd929c61e8039d594d45226729d162f1ad31/README.zh-CN.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "examples/杯盖与降温/README.md",
+      "sha256": "cad4d8abbba424332e2132eab1b35ad17801808f3291869b0bfd0ed2e7f733fa",
+      "url": "https://github.com/RJ2045-PRC/ManuScript/blob/5467dd929c61e8039d594d45226729d162f1ad31/examples/杯盖与降温/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "packages/ManuScript/README.md",
+      "sha256": "e2cbcee717d82822ff4f24fa30e7cf42b1a81d147bb83b78e6a8a4c740d61bbf",
+      "url": "https://github.com/RJ2045-PRC/ManuScript/blob/5467dd929c61e8039d594d45226729d162f1ad31/packages/ManuScript/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "manuscript",
+      "version": "0.13.1",
+      "path": "packages/ManuScript",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/RJ2045-PRC/ManuScript",
+        "commit": "5467dd929c61e8039d594d45226729d162f1ad31",
+        "path": "packages/ManuScript"
+      },
+      "manifestSha256": "ebc99c5f068118cc7af7bc669fed8b7baa70801a368173459fab18864790123f",
+      "manifestUrl": "https://github.com/RJ2045-PRC/ManuScript/blob/5467dd929c61e8039d594d45226729d162f1ad31/packages/ManuScript/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/RJ2045-PRC/ManuScript",
+    "commit": "5467dd929c61e8039d594d45226729d162f1ad31",
+    "releaseTags": 2,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-23T20:53:50.814Z"
+}

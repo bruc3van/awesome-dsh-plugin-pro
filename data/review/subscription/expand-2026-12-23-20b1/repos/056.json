@@ -1,0 +1,74 @@
+{
+  "full_name": "QIFANAI/dsh-startup-moss",
+  "originalPosition": 56,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 56,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-23T20:53:31.738Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "872096707bcdf48987e2f44727729c1fa85d7bdb6db7d9fcc4398facb30740a4",
+      "url": "https://github.com/QIFANAI/dsh-startup-moss/blob/e506249f33b9adebf51615168b166ca33c9dda3c/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    },
+    {
+      "path": "lib/assets/README.md",
+      "sha256": "0736277a14817f80a879752256f9929110870d7f1b166b1e72a4f7e7fc3d5749",
+      "url": "https://github.com/QIFANAI/dsh-startup-moss/blob/e506249f33b9adebf51615168b166ca33c9dda3c/lib/assets/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-startup-moss",
+      "version": "0.1.2",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/QIFANAI/dsh-startup-moss",
+        "commit": "e506249f33b9adebf51615168b166ca33c9dda3c"
+      },
+      "manifestSha256": "19e408d065f59c111f9a76384d797ac717e041abe55c73685d7f86e049b0724b",
+      "manifestUrl": "https://github.com/QIFANAI/dsh-startup-moss/blob/e506249f33b9adebf51615168b166ca33c9dda3c/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-startup-moss",
+        "versions": [
+          {
+            "version": "0.1.2",
+            "publishTimestamp": 1795754706,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/QIFANAI/dsh-startup-moss",
+              "commit": "e506249f33b9adebf51615168b166ca33c9dda3c"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/QIFANAI/dsh-startup-moss",
+    "commit": "e506249f33b9adebf51615168b166ca33c9dda3c",
+    "releaseTags": 2,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-23T20:53:33.593Z"
+}

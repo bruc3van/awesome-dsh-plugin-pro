@@ -1,0 +1,69 @@
+{
+  "full_name": "RegularsYr7/dsh-vision-relay",
+  "originalPosition": 149,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 149,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-23T20:54:02.387Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "282197bae9a2c04516f71a5a63c0a9ace84781e45d7dcf3a44db7eee5e90ecdf",
+      "url": "https://github.com/RegularsYr7/dsh-vision-relay/blob/f1099e27e9157e307d0dea5631048027b515f113/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@rainybox/dsh-vision-relay",
+      "version": "0.1.1",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/RegularsYr7/dsh-vision-relay",
+        "commit": "f1099e27e9157e307d0dea5631048027b515f113"
+      },
+      "manifestSha256": "21c566ac768bf58395376443b393da8675272910cb5f11178deb09f9d2a28e4f",
+      "manifestUrl": "https://github.com/RegularsYr7/dsh-vision-relay/blob/f1099e27e9157e307d0dea5631048027b515f113/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.2-rc.1 <0.3.0-0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "@rainybox/dsh-vision-relay",
+        "versions": [
+          {
+            "version": "0.1.1",
+            "publishTimestamp": 1796484610,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/RegularsYr7/dsh-vision-relay",
+              "commit": "f1099e27e9157e307d0dea5631048027b515f113"
+            },
+            "engines": {
+              "dsh": ">=0.2.2-rc.1 <0.3.0-0"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/RegularsYr7/dsh-vision-relay",
+    "commit": "f1099e27e9157e307d0dea5631048027b515f113",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-23T20:54:03.999Z"
+}

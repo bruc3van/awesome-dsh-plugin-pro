@@ -1,0 +1,78 @@
+{
+  "full_name": "RusiLv/dsh-postman-desktop-test",
+  "originalPosition": 191,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 191,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-23T20:54:16.907Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "0647440973d6def045f58e89d915d731d4a021511d63d891002d665d1b977a75",
+      "url": "https://github.com/RusiLv/dsh-postman-desktop-test/blob/749e303b4e7d4d210c2fe9d0dd26b44cb2cf7149/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "https://github.com/RusiLv/dsh-postman-desktop-test",
+          "command": "dsh plugin --profile <profile> add github:RusiLv/dsh-postman-desktop-test",
+          "profile": "default"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-postman-desktop-test",
+      "version": "1.0.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/RusiLv/dsh-postman-desktop-test",
+        "commit": "749e303b4e7d4d210c2fe9d0dd26b44cb2cf7149"
+      },
+      "manifestSha256": "372e575ffd1ed702afd96fbd6ecf489646435b733764e3751c216e7a743fd425",
+      "manifestUrl": "https://github.com/RusiLv/dsh-postman-desktop-test/blob/749e303b4e7d4d210c2fe9d0dd26b44cb2cf7149/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-postman-desktop-test",
+        "versions": [
+          {
+            "version": "1.0.0",
+            "publishTimestamp": 1796008295,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/RusiLv/dsh-postman-desktop-test",
+              "commit": "749e303b4e7d4d210c2fe9d0dd26b44cb2cf7149"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "https://github.com/RusiLv/dsh-postman-desktop-test",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/RusiLv/dsh-postman-desktop-test",
+    "commit": "749e303b4e7d4d210c2fe9d0dd26b44cb2cf7149",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-23T20:54:18.574Z"
+}

@@ -1,0 +1,68 @@
+{
+  "full_name": "Q6665/dsh-session-mode-menu",
+  "originalPosition": 52,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 52,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-23T20:53:30.075Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "231a3a256c1e2b8cd629da60a6538acffb392be184e653e147f0049f6e694af5",
+      "url": "https://github.com/Q6665/dsh-session-mode-menu/blob/0ba029ca14c6591314664847024d5d1ddf24d42e/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "dsh-session-mode-menu",
+          "command": "dsh plugin --profile desktop add dsh-session-mode-menu",
+          "profile": "desktop"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-session-mode-menu",
+      "version": "0.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Q6665/dsh-session-mode-menu",
+        "commit": "0ba029ca14c6591314664847024d5d1ddf24d42e"
+      },
+      "manifestSha256": "ac0ae86d324ad9b4577b2244f7fa57f0b63063218c7102052211310c0d5b244a",
+      "manifestUrl": "https://github.com/Q6665/dsh-session-mode-menu/blob/0ba029ca14c6591314664847024d5d1ddf24d42e/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    },
+    {
+      "target": "dsh-session-mode-menu",
+      "origin": "npm",
+      "status": "source_not_found",
+      "reason": "npm registry 404"
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "dsh-session-mode-menu",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Q6665/dsh-session-mode-menu",
+    "commit": "0ba029ca14c6591314664847024d5d1ddf24d42e",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-23T20:53:31.971Z"
+}

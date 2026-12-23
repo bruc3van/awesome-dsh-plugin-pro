@@ -1,0 +1,223 @@
+{
+  "full_name": "RinatITP/dsh-plugins",
+  "originalPosition": 167,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 167,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-23T20:54:08.796Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "f571ca1c75a90d9755d9cda5b2e8578457ee46f5ede30d4ef4b6593af4730eb2",
+      "url": "https://github.com/RinatITP/dsh-plugins/blob/3fd8c15e22f73106df226d08885e013b9c615d0b/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    },
+    {
+      "path": "README.ru.md",
+      "sha256": "7fc4f000c56594c30ddb9966b5c39ab38630a5871f7f79a37703e12a514cef7a",
+      "url": "https://github.com/RinatITP/dsh-plugins/blob/3fd8c15e22f73106df226d08885e013b9c615d0b/README.ru.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-calendar",
+      "version": "0.7.0",
+      "path": "packages/dsh-calendar",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/RinatITP/dsh-plugins",
+        "commit": "3fd8c15e22f73106df226d08885e013b9c615d0b",
+        "path": "packages/dsh-calendar"
+      },
+      "manifestSha256": "6c6834b084cdb2705258f6d0fc48b108afecb1035724c70eae0143ad92e0b392",
+      "manifestUrl": "https://github.com/RinatITP/dsh-plugins/blob/3fd8c15e22f73106df226d08885e013b9c615d0b/packages/dsh-calendar/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.2-rc.1 <0.3.0-0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-calendar",
+        "versions": [
+          {
+            "version": "0.7.0",
+            "publishTimestamp": 1795499051,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/RinatITP/dsh-plugins",
+              "commit": "3fd8c15e22f73106df226d08885e013b9c615d0b",
+              "path": "packages/dsh-calendar"
+            },
+            "engines": {
+              "dsh": ">=0.2.2-rc.1 <0.3.0-0"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-channels",
+      "version": "0.1.0",
+      "path": "packages/dsh-channels",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/RinatITP/dsh-plugins",
+        "commit": "3fd8c15e22f73106df226d08885e013b9c615d0b",
+        "path": "packages/dsh-channels"
+      },
+      "manifestSha256": "c5a022d21cfcc2c67ae0cccb775832be4750b4b7a995cc4c5edfe19fe1be8b25",
+      "manifestUrl": "https://github.com/RinatITP/dsh-plugins/blob/3fd8c15e22f73106df226d08885e013b9c615d0b/packages/dsh-channels/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.2-rc.1 <0.3.0-0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-channels",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1795499051,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/RinatITP/dsh-plugins",
+              "commit": "3fd8c15e22f73106df226d08885e013b9c615d0b",
+              "path": "packages/dsh-channels"
+            },
+            "engines": {
+              "dsh": ">=0.2.2-rc.1 <0.3.0-0"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-mcp-guard",
+      "version": "0.1.0",
+      "path": "packages/dsh-mcp-guard",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/RinatITP/dsh-plugins",
+        "commit": "3fd8c15e22f73106df226d08885e013b9c615d0b",
+        "path": "packages/dsh-mcp-guard"
+      },
+      "manifestSha256": "3eac41e8fe4a967c1e70dd5fc334245976c6dd504bcbfe854a4683b18246133b",
+      "manifestUrl": "https://github.com/RinatITP/dsh-plugins/blob/3fd8c15e22f73106df226d08885e013b9c615d0b/packages/dsh-mcp-guard/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.2-rc.1 <0.3.0-0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-mcp-guard",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1795499051,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/RinatITP/dsh-plugins",
+              "commit": "3fd8c15e22f73106df226d08885e013b9c615d0b",
+              "path": "packages/dsh-mcp-guard"
+            },
+            "engines": {
+              "dsh": ">=0.2.2-rc.1 <0.3.0-0"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-skill-curator",
+      "version": "0.2.0",
+      "path": "packages/dsh-skill-curator",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/RinatITP/dsh-plugins",
+        "commit": "3fd8c15e22f73106df226d08885e013b9c615d0b",
+        "path": "packages/dsh-skill-curator"
+      },
+      "manifestSha256": "ddf8710531dcf238814f58cf4a35a41233c6eaa418a90993431f123503d1301f",
+      "manifestUrl": "https://github.com/RinatITP/dsh-plugins/blob/3fd8c15e22f73106df226d08885e013b9c615d0b/packages/dsh-skill-curator/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.2-rc.1 <0.3.0-0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-skill-curator",
+        "versions": [
+          {
+            "version": "0.2.0",
+            "publishTimestamp": 1795499051,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/RinatITP/dsh-plugins",
+              "commit": "3fd8c15e22f73106df226d08885e013b9c615d0b",
+              "path": "packages/dsh-skill-curator"
+            },
+            "engines": {
+              "dsh": ">=0.2.2-rc.1 <0.3.0-0"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-visual-studio",
+      "version": "0.2.2",
+      "path": "packages/dsh-visual-studio",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/RinatITP/dsh-plugins",
+        "commit": "3fd8c15e22f73106df226d08885e013b9c615d0b",
+        "path": "packages/dsh-visual-studio"
+      },
+      "manifestSha256": "c4e0b45003ce71bce22b5d61b1363d3984225981e3cc4b8b1c71361febccf6bb",
+      "manifestUrl": "https://github.com/RinatITP/dsh-plugins/blob/3fd8c15e22f73106df226d08885e013b9c615d0b/packages/dsh-visual-studio/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.2-rc.1 <0.3.0-0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-visual-studio",
+        "versions": [
+          {
+            "version": "0.2.2",
+            "publishTimestamp": 1795499051,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/RinatITP/dsh-plugins",
+              "commit": "3fd8c15e22f73106df226d08885e013b9c615d0b",
+              "path": "packages/dsh-visual-studio"
+            },
+            "engines": {
+              "dsh": ">=0.2.2-rc.1 <0.3.0-0"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/RinatITP/dsh-plugins",
+    "commit": "3fd8c15e22f73106df226d08885e013b9c615d0b",
+    "releaseTags": 4,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-23T20:54:12.339Z"
+}

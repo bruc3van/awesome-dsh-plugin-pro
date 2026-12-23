@@ -1,0 +1,353 @@
+{
+  "full_name": "kaisersong/dsh-xiaok-plugins",
+  "originalPosition": 5,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 5,
+  "batch": 1,
+  "stargazers_count": 2,
+  "startedAt": "2026-12-23T20:53:13.787Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "08832086c5653312a309efb69e02a51a7cd76b0991ee2d691f745a406b0f9202",
+      "url": "https://github.com/kaisersong/dsh-xiaok-plugins/blob/16479384dcb46d1dd6cf981f90470480a35c1964/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@xiaok/dsh-evidence",
+      "version": "0.1.0",
+      "path": "packages/evidence/evidence",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/kaisersong/dsh-xiaok-plugins",
+        "commit": "16479384dcb46d1dd6cf981f90470480a35c1964",
+        "path": "packages/evidence/evidence"
+      },
+      "manifestSha256": "07c7a51f7cd3c63b1578708a69447a81a4b047d935000453a3f7b632016e52dc",
+      "manifestUrl": "https://github.com/kaisersong/dsh-xiaok-plugins/blob/16479384dcb46d1dd6cf981f90470480a35c1964/packages/evidence/evidence/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": "0.1.1-rc.2",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": false,
+      "plugin": {
+        "name": "@xiaok/dsh-evidence",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1797742735,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/kaisersong/dsh-xiaok-plugins",
+              "commit": "16479384dcb46d1dd6cf981f90470480a35c1964",
+              "path": "packages/evidence/evidence"
+            },
+            "engines": {
+              "dsh": "0.1.1-rc.2"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "@xiaok/dsh-evidence-filesystem",
+      "version": "0.1.0",
+      "path": "packages/evidence/evidence-filesystem",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/kaisersong/dsh-xiaok-plugins",
+        "commit": "16479384dcb46d1dd6cf981f90470480a35c1964",
+        "path": "packages/evidence/evidence-filesystem"
+      },
+      "manifestSha256": "eb20d7d4cac543d814e34c58db4d5776bb11d2153e1b228847739ef2f6d25132",
+      "manifestUrl": "https://github.com/kaisersong/dsh-xiaok-plugins/blob/16479384dcb46d1dd6cf981f90470480a35c1964/packages/evidence/evidence-filesystem/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "@xiaok/dsh-evidence-filesystem",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1797742735,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/kaisersong/dsh-xiaok-plugins",
+              "commit": "16479384dcb46d1dd6cf981f90470480a35c1964",
+              "path": "packages/evidence/evidence-filesystem"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "@xiaok/dsh-guard-completion",
+      "version": "0.1.0",
+      "path": "packages/evidence/guard-completion",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/kaisersong/dsh-xiaok-plugins",
+        "commit": "16479384dcb46d1dd6cf981f90470480a35c1964",
+        "path": "packages/evidence/guard-completion"
+      },
+      "manifestSha256": "3ea96a15b22b0cf3e110e6a24258d35a9ab674dc4ec0a5e185a8bd91a8917ba2",
+      "manifestUrl": "https://github.com/kaisersong/dsh-xiaok-plugins/blob/16479384dcb46d1dd6cf981f90470480a35c1964/packages/evidence/guard-completion/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": "0.1.1-rc.2",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": false,
+      "plugin": {
+        "name": "@xiaok/dsh-guard-completion",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1797742735,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/kaisersong/dsh-xiaok-plugins",
+              "commit": "16479384dcb46d1dd6cf981f90470480a35c1964",
+              "path": "packages/evidence/guard-completion"
+            },
+            "engines": {
+              "dsh": "0.1.1-rc.2"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "@xiaok/dsh-tool-evidence",
+      "version": "0.1.0",
+      "path": "packages/evidence/tool-evidence",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/kaisersong/dsh-xiaok-plugins",
+        "commit": "16479384dcb46d1dd6cf981f90470480a35c1964",
+        "path": "packages/evidence/tool-evidence"
+      },
+      "manifestSha256": "aef933ddf641ee83cac74e027d5571b6a7f31b3ab657db420be2164b52741ac6",
+      "manifestUrl": "https://github.com/kaisersong/dsh-xiaok-plugins/blob/16479384dcb46d1dd6cf981f90470480a35c1964/packages/evidence/tool-evidence/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": "0.1.1-rc.2",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": false,
+      "plugin": {
+        "name": "@xiaok/dsh-tool-evidence",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1797742735,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/kaisersong/dsh-xiaok-plugins",
+              "commit": "16479384dcb46d1dd6cf981f90470480a35c1964",
+              "path": "packages/evidence/tool-evidence"
+            },
+            "engines": {
+              "dsh": "0.1.1-rc.2"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "@xiaok/dsh-intent-router",
+      "version": "0.1.0",
+      "path": "packages/intent-router/intent-router",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/kaisersong/dsh-xiaok-plugins",
+        "commit": "16479384dcb46d1dd6cf981f90470480a35c1964",
+        "path": "packages/intent-router/intent-router"
+      },
+      "manifestSha256": "2a5ced35e8882fb417b4af57d98e22cd9ac346650a77dc9c80f15601022edc98",
+      "manifestUrl": "https://github.com/kaisersong/dsh-xiaok-plugins/blob/16479384dcb46d1dd6cf981f90470480a35c1964/packages/intent-router/intent-router/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": "0.1.1-rc.2",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": false,
+      "plugin": {
+        "name": "@xiaok/dsh-intent-router",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1797742735,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/kaisersong/dsh-xiaok-plugins",
+              "commit": "16479384dcb46d1dd6cf981f90470480a35c1964",
+              "path": "packages/intent-router/intent-router"
+            },
+            "engines": {
+              "dsh": "0.1.1-rc.2"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "@xiaok/dsh-tool-intent",
+      "version": "0.1.0",
+      "path": "packages/intent-router/tool-intent",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/kaisersong/dsh-xiaok-plugins",
+        "commit": "16479384dcb46d1dd6cf981f90470480a35c1964",
+        "path": "packages/intent-router/tool-intent"
+      },
+      "manifestSha256": "f776f8f574ab0e2c200fc693eba725a783fb9995892f023994d81737753e2669",
+      "manifestUrl": "https://github.com/kaisersong/dsh-xiaok-plugins/blob/16479384dcb46d1dd6cf981f90470480a35c1964/packages/intent-router/tool-intent/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": "0.1.1-rc.2",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": false,
+      "plugin": {
+        "name": "@xiaok/dsh-tool-intent",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1797742735,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/kaisersong/dsh-xiaok-plugins",
+              "commit": "16479384dcb46d1dd6cf981f90470480a35c1964",
+              "path": "packages/intent-router/tool-intent"
+            },
+            "engines": {
+              "dsh": "0.1.1-rc.2"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "@xiaok/dsh-review-policy-automatic",
+      "version": "0.1.0",
+      "path": "packages/review-separation/policy-automatic",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/kaisersong/dsh-xiaok-plugins",
+        "commit": "16479384dcb46d1dd6cf981f90470480a35c1964",
+        "path": "packages/review-separation/policy-automatic"
+      },
+      "manifestSha256": "20562d491f2866084bdd5d1cdbeb0cce1b6f5d8eaf161b29511920fdada21a4b",
+      "manifestUrl": "https://github.com/kaisersong/dsh-xiaok-plugins/blob/16479384dcb46d1dd6cf981f90470480a35c1964/packages/review-separation/policy-automatic/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "@xiaok/dsh-review-policy-automatic",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1797742735,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/kaisersong/dsh-xiaok-plugins",
+              "commit": "16479384dcb46d1dd6cf981f90470480a35c1964",
+              "path": "packages/review-separation/policy-automatic"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "@xiaok/dsh-review-separation",
+      "version": "0.1.0",
+      "path": "packages/review-separation/review-separation",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/kaisersong/dsh-xiaok-plugins",
+        "commit": "16479384dcb46d1dd6cf981f90470480a35c1964",
+        "path": "packages/review-separation/review-separation"
+      },
+      "manifestSha256": "8da02381d2a96673d859d78e0176309699b1221b029344d64c20199ed935476b",
+      "manifestUrl": "https://github.com/kaisersong/dsh-xiaok-plugins/blob/16479384dcb46d1dd6cf981f90470480a35c1964/packages/review-separation/review-separation/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": "0.1.1-rc.2",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": false,
+      "plugin": {
+        "name": "@xiaok/dsh-review-separation",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1797742735,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/kaisersong/dsh-xiaok-plugins",
+              "commit": "16479384dcb46d1dd6cf981f90470480a35c1964",
+              "path": "packages/review-separation/review-separation"
+            },
+            "engines": {
+              "dsh": "0.1.1-rc.2"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "@xiaok/dsh-tool-review",
+      "version": "0.1.0",
+      "path": "packages/review-separation/tool-review",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/kaisersong/dsh-xiaok-plugins",
+        "commit": "16479384dcb46d1dd6cf981f90470480a35c1964",
+        "path": "packages/review-separation/tool-review"
+      },
+      "manifestSha256": "9d101b550228660607a83103c4c5e5d38aea4e99e9fcfa2bec7bb31dcadeef45",
+      "manifestUrl": "https://github.com/kaisersong/dsh-xiaok-plugins/blob/16479384dcb46d1dd6cf981f90470480a35c1964/packages/review-separation/tool-review/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": "0.1.1-rc.2",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": false,
+      "plugin": {
+        "name": "@xiaok/dsh-tool-review",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1797742735,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/kaisersong/dsh-xiaok-plugins",
+              "commit": "16479384dcb46d1dd6cf981f90470480a35c1964",
+              "path": "packages/review-separation/tool-review"
+            },
+            "engines": {
+              "dsh": "0.1.1-rc.2"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/kaisersong/dsh-xiaok-plugins",
+    "commit": "16479384dcb46d1dd6cf981f90470480a35c1964",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-23T20:53:18.880Z"
+}

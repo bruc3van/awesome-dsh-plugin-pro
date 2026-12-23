@@ -1,0 +1,66 @@
+{
+  "full_name": "QYF1999/dsh-session-alerts",
+  "originalPosition": 69,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 69,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-23T20:53:35.252Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "1fffeae70258b5edfec04a128adf29a2de65ebe44f234786768bfb19e90cc5be",
+      "url": "https://github.com/QYF1999/dsh-session-alerts/blob/ae92353c2337fcc14995736351a62a4f87022d70/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-session-alerts",
+      "version": "1.0.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/QYF1999/dsh-session-alerts",
+        "commit": "ae92353c2337fcc14995736351a62a4f87022d70"
+      },
+      "manifestSha256": "6e0e32f5ba91d75bb9e5a97012da0104d5a5617067c3f2b106e4fbccb16c7d87",
+      "manifestUrl": "https://github.com/QYF1999/dsh-session-alerts/blob/ae92353c2337fcc14995736351a62a4f87022d70/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-session-alerts",
+        "versions": [
+          {
+            "version": "1.0.0",
+            "publishTimestamp": 1794076371,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/QYF1999/dsh-session-alerts",
+              "commit": "ae92353c2337fcc14995736351a62a4f87022d70"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/QYF1999/dsh-session-alerts",
+    "commit": "ae92353c2337fcc14995736351a62a4f87022d70",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-23T20:53:36.924Z"
+}

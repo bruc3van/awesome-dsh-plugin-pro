@@ -1,0 +1,43 @@
+{
+  "full_name": "Qithonic/dsh-plugin-voice-swap",
+  "originalPosition": 87,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 87,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-23T20:53:40.516Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "4245a62120c86d65b0c1534fd47eedd5c2d4dab89aff30c9e59a846506a11bbd",
+      "url": "https://github.com/Qithonic/dsh-plugin-voice-swap/blob/da92372180c987d3ac62a2db6b2c1612232fc6a5/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Qithonic/dsh-plugin-voice-swap",
+    "commit": "da92372180c987d3ac62a2db6b2c1612232fc6a5",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "rootManifest": {
+    "name": "@qithonic/dsh-plugin-voice-swap",
+    "version": "0.1.0",
+    "dsh": {
+      "bundle": "./src/index.ts",
+      "client": "./src/client/index.tsx"
+    },
+    "engines": null
+  },
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-23T20:53:42.086Z"
+}

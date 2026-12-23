@@ -1,0 +1,50 @@
+{
+  "full_name": "Psychologist-jpg/dsh_mission-control",
+  "originalPosition": 45,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 45,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-23T20:53:28.297Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "f611b205c1a1f5e2f318d09c132deb63a5fa6e7bca00e97bc5ddd4b194b12dc5",
+      "url": "https://github.com/Psychologist-jpg/dsh_mission-control/blob/918cc177f63f58f5b9f6c6755e6bc097d5f54525/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@local/mission-control",
+      "version": "2.0.3",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Psychologist-jpg/dsh_mission-control",
+        "commit": "918cc177f63f58f5b9f6c6755e6bc097d5f54525"
+      },
+      "manifestSha256": "2ddc68d62441dde61cb2ea5eb6d1972dbf9c692bedcacda9ef90f3af10c8d65e",
+      "manifestUrl": "https://github.com/Psychologist-jpg/dsh_mission-control/blob/918cc177f63f58f5b9f6c6755e6bc097d5f54525/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Psychologist-jpg/dsh_mission-control",
+    "commit": "918cc177f63f58f5b9f6c6755e6bc097d5f54525",
+    "releaseTags": 17,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-23T20:53:30.037Z"
+}

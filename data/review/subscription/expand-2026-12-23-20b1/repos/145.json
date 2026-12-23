@@ -1,0 +1,128 @@
+{
+  "full_name": "Refreshing-CZQ/dsh-plugin-daily-panel",
+  "originalPosition": 145,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 145,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-23T20:54:00.642Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "da09a2bfa559e13622fd1dd9478755cbb6a1b74544f2372a1a57e69f5b373277",
+      "url": "https://github.com/Refreshing-CZQ/dsh-plugin-daily-panel/blob/ced5ebe7e3593605ef920a6d2f55608a46d475a6/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "dsh-plugin-daily-panel",
+          "command": "dsh plugin add dsh-plugin-daily-panel",
+          "profile": "default"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-plugin-daily-panel",
+      "version": "1.3.5",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Refreshing-CZQ/dsh-plugin-daily-panel",
+        "commit": "ced5ebe7e3593605ef920a6d2f55608a46d475a6"
+      },
+      "manifestSha256": "493f781592e2a6620d5fa9c4e11b0b841d4464ace870560b75f40fa908c9ae94",
+      "manifestUrl": "https://github.com/Refreshing-CZQ/dsh-plugin-daily-panel/blob/ced5ebe7e3593605ef920a6d2f55608a46d475a6/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-plugin-daily-panel",
+        "versions": [
+          {
+            "version": "1.3.5",
+            "publishTimestamp": 1796008260,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Refreshing-CZQ/dsh-plugin-daily-panel",
+              "commit": "ced5ebe7e3593605ef920a6d2f55608a46d475a6"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "target": "dsh-plugin-daily-panel",
+      "origin": "npm",
+      "name": "dsh-plugin-daily-panel",
+      "status": "eligible_metadata",
+      "plugin": {
+        "name": "dsh-plugin-daily-panel",
+        "title": {
+          "en": "Plugin Daily",
+          "zh": "插件日推"
+        },
+        "description": {
+          "en": "Sidebar panel that collects each day's DSH plugin picks with risk notes, showing a red dot on the sidebar icon when a new push arrives.",
+          "zh": "侧边栏里的 DSH 插件日推面板：集中展示每天推送的三条插件与风险标注，有新推送时侧栏图标出现小红点。"
+        },
+        "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgdmlld0JveD0iMCAwIDY0IDY0IiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IlBsdWdpbiBEYWlseSI+PHJlY3QgeD0iNCIgeT0iNCIgd2lkdGg9IjU2IiBoZWlnaHQ9IjU2IiByeD0iMTQiIGZpbGw9IiMxZjZmZWIiIG9wYWNpdHk9IjAuMTIiLz48ZyBmaWxsPSJub25lIiBzdHJva2U9IiMxZjZmZWIiIHN0cm9rZS13aWR0aD0iMy4yIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPjxwYXRoIGQ9Ik0xMiAzNWgxMGw0IDdoMTJsNC03aDEwIi8+PHBhdGggZD0iTTE4IDE3aDI4bDYgMTh2MTFhNSA1IDAgMCAxLTUgNUgxN2E1IDUgMCAwIDEtNS01VjM1eiIvPjwvZz48Y2lyY2xlIGN4PSI0NyIgY3k9IjE3IiByPSI4IiBmaWxsPSIjZTU0ODRkIi8+PGNpcmNsZSBjeD0iNDciIGN5PSIxNyIgcj0iOCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmZmZmIiBzdHJva2Utd2lkdGg9IjIuNSIvPjwvc3ZnPg==",
+        "versions": [
+          {
+            "version": "1.3.5",
+            "publishTimestamp": 1796008316,
+            "source": {
+              "type": "npm"
+            }
+          }
+        ]
+      },
+      "registrySha256": "04bde706dfdeae0df7419e4808656e099bfadd54b609741c94b6441ce0b9bda3",
+      "evidence": [
+        {
+          "name": "dsh-plugin-daily-panel",
+          "version": "1.3.5",
+          "tarball": "https://registry.npmjs.org/dsh-plugin-daily-panel/-/dsh-plugin-daily-panel-1.3.5.tgz",
+          "integrity": "sha512-owXqjxCfp/gTKgLsdSAQlOHAuPWR+hja9SAQEftQ1XtCfCHMnjjOEx6QDCABC4P9X9QVXyjHX8/q0HmC/EaBew=="
+        }
+      ],
+      "diagnostics": [
+        {
+          "name": "dsh-plugin-daily-panel",
+          "code": "icon_optimized",
+          "status": "info",
+          "reason": "内嵌 SVG 图标精简或转为不超过 72px 的 WebP",
+          "inputSha256": "8d21f113aad50f69d02a518faa21b2f5b1c56c573ef63a1065e55e0878de2d7f",
+          "outputSha256": "e0e8f7270d8394f29ef2004be5ad2b2b8407cd2e1045ad44c8587f705828a4f7",
+          "inputBytes": 559,
+          "outputBytes": 532
+        }
+      ],
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "dsh-plugin-daily-panel",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Refreshing-CZQ/dsh-plugin-daily-panel",
+    "commit": "ced5ebe7e3593605ef920a6d2f55608a46d475a6",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-23T20:54:02.387Z"
+}

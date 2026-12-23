@@ -1,0 +1,77 @@
+{
+  "full_name": "Prorejm/dsh-openutau",
+  "originalPosition": 44,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 44,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-23T20:53:28.017Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "7c04771c1546f724e51a322edb2e279700ca1268ad6bb0d6838b5d2264a047d0",
+      "url": "https://github.com/Prorejm/dsh-openutau/blob/12642c9e077fecb16704083752099103c325915a/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.en.md",
+      "sha256": "5b1fc7ab71002d78bc1384ae8a4ced97bc5eb8e36a5e534ad57fe45677b94c39",
+      "url": "https://github.com/Prorejm/dsh-openutau/blob/12642c9e077fecb16704083752099103c325915a/README.en.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-openutau",
+      "version": "0.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Prorejm/dsh-openutau",
+        "commit": "12642c9e077fecb16704083752099103c325915a"
+      },
+      "manifestSha256": "8f1d340b9fadaea4f35e439e472a2015e309ac1e93ed4c0c5065015ee64dd5de",
+      "manifestUrl": "https://github.com/Prorejm/dsh-openutau/blob/12642c9e077fecb16704083752099103c325915a/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.2-rc.5",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-openutau",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1797735213,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Prorejm/dsh-openutau",
+              "commit": "12642c9e077fecb16704083752099103c325915a"
+            },
+            "engines": {
+              "dsh": ">=0.2.2-rc.5"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Prorejm/dsh-openutau",
+    "commit": "12642c9e077fecb16704083752099103c325915a",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-23T20:53:29.934Z"
+}

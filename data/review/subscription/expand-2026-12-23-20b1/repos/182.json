@@ -1,0 +1,116 @@
+{
+  "full_name": "RowenPerez/dsh-inline-effort-slider",
+  "originalPosition": 182,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 182,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-23T20:54:13.828Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "75d06be8f244c33cd9112583f9727c4f3c64ae19982e8c42c014117c1170668f",
+      "url": "https://github.com/RowenPerez/dsh-inline-effort-slider/blob/a119b30c560e3f0bf61a9018325b18fa6937f89d/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "https://github.com/RowenPerez/dsh-inline-effort-slider/releases/download/v1.3.0/dsh-inline-effort-slider-1.3.0.tgz",
+          "command": "dsh plugin --profile desktop add https://github.com/RowenPerez/dsh-inline-effort-slider/releases/download/v1.3.0/dsh-inline-effort-slider-1.3.0.tgz",
+          "profile": "desktop"
+        },
+        {
+          "install": "https://github.com/RowenPerez/dsh-inline-effort-slider",
+          "command": "dsh plugin --profile desktop add github:RowenPerez/dsh-inline-effort-slider",
+          "profile": "desktop"
+        }
+      ]
+    },
+    {
+      "path": "README.zh.md",
+      "sha256": "7b3bad1083d6b257273e6057f14ba0b6f2540fb90592d5955dca42f83bdbc50b",
+      "url": "https://github.com/RowenPerez/dsh-inline-effort-slider/blob/a119b30c560e3f0bf61a9018325b18fa6937f89d/README.zh.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "https://github.com/RowenPerez/dsh-inline-effort-slider/releases/download/v1.3.0/dsh-inline-effort-slider-1.3.0.tgz",
+          "command": "dsh plugin --profile desktop add https://github.com/RowenPerez/dsh-inline-effort-slider/releases/download/v1.3.0/dsh-inline-effort-slider-1.3.0.tgz",
+          "profile": "desktop"
+        },
+        {
+          "install": "https://github.com/RowenPerez/dsh-inline-effort-slider",
+          "command": "dsh plugin --profile desktop add github:RowenPerez/dsh-inline-effort-slider",
+          "profile": "desktop"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-inline-effort-slider",
+      "version": "1.3.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/RowenPerez/dsh-inline-effort-slider",
+        "commit": "a119b30c560e3f0bf61a9018325b18fa6937f89d"
+      },
+      "manifestSha256": "d2e635ce737102c22f130394183b111108e9b8366e64d315ba995d76404c46c5",
+      "manifestUrl": "https://github.com/RowenPerez/dsh-inline-effort-slider/blob/a119b30c560e3f0bf61a9018325b18fa6937f89d/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": "^0.3.0-rc.4",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": false,
+      "plugin": {
+        "name": "dsh-inline-effort-slider",
+        "versions": [
+          {
+            "version": "1.3.0",
+            "publishTimestamp": 1797639217,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/RowenPerez/dsh-inline-effort-slider",
+              "commit": "a119b30c560e3f0bf61a9018325b18fa6937f89d"
+            },
+            "engines": {
+              "dsh": "^0.3.0-rc.4"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "target": "https://github.com/RowenPerez/dsh-inline-effort-slider/releases/download/v1.3.0/dsh-inline-effort-slider-1.3.0.tgz",
+      "status": "unsupported_source",
+      "code": "unsupported_tarball",
+      "reason": "format-1 不支持直接 tarball 来源；需提供 npm 包或可核实的 Git 来源"
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "https://github.com/RowenPerez/dsh-inline-effort-slider/releases/download/v1.3.0/dsh-inline-effort-slider-1.3.0.tgz",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    },
+    {
+      "code": "documented_target_not_mapped",
+      "target": "https://github.com/RowenPerez/dsh-inline-effort-slider",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/RowenPerez/dsh-inline-effort-slider",
+    "commit": "a119b30c560e3f0bf61a9018325b18fa6937f89d",
+    "releaseTags": 4,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-23T20:54:15.754Z"
+}

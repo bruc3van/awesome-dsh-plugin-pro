@@ -1,0 +1,231 @@
+{
+  "full_name": "Qthinoyy/dsh-dispatch",
+  "originalPosition": 92,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 92,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-23T20:53:42.087Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "05b6406d254bf90144be572613e062ffedf19d72148830c1f41596ac7fec3aa4",
+      "url": "https://github.com/Qthinoyy/dsh-dispatch/blob/9267cfa00ca7fadbb5500a7d1f53c311ecef5d2e/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "@ouyangqiusheng/dsh-dispatch",
+          "command": "dsh plugin --profile <你的 profile> add @ouyangqiusheng/dsh-dispatch",
+          "profile": "default"
+        },
+        {
+          "install": "@ouyangqiusheng/dsh-dispatch@0.7.4",
+          "command": "dsh plugin --profile <你的 profile> add @ouyangqiusheng/dsh-dispatch@0.7.4",
+          "profile": "default"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@ouyangqiusheng/dsh-dispatch",
+      "version": "0.7.4",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Qthinoyy/dsh-dispatch",
+        "commit": "9267cfa00ca7fadbb5500a7d1f53c311ecef5d2e"
+      },
+      "manifestSha256": "beeb7e538f4b2b4c2ec4a694cf7998fd9a4bcfc1475e2ef0ab962ecda4693dfd",
+      "manifestUrl": "https://github.com/Qthinoyy/dsh-dispatch/blob/9267cfa00ca7fadbb5500a7d1f53c311ecef5d2e/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": "^0.3.0-rc.1",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": false,
+      "plugin": {
+        "name": "@ouyangqiusheng/dsh-dispatch",
+        "versions": [
+          {
+            "version": "0.7.4",
+            "publishTimestamp": 1797590070,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Qthinoyy/dsh-dispatch",
+              "commit": "9267cfa00ca7fadbb5500a7d1f53c311ecef5d2e"
+            },
+            "engines": {
+              "dsh": "^0.3.0-rc.1"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "target": "@ouyangqiusheng/dsh-dispatch",
+      "origin": "npm",
+      "name": "@ouyangqiusheng/dsh-dispatch",
+      "status": "eligible_metadata",
+      "plugin": {
+        "name": "@ouyangqiusheng/dsh-dispatch",
+        "title": {
+          "en": "Greedy foreman",
+          "zh": "贪心的包工头"
+        },
+        "description": {
+          "en": "Fan one task out to independent top-level conversations: queue, depends_on, button-card approvals with Windows toasts, strict result contracts and gap reports, failure diagnostics, token usage, visible subagent counts and a task board. Narrow-only inherited permissions. Off by default: run /dispatch on per conversation.",
+          "zh": "把一个任务分发给多个独立主对话并行执行：并发队列、depends_on 依赖、按钮卡片审批与系统 Toast、严格结果契约与缺口汇总、失败诊断、Token 用量、子代理可见计数与任务看板；权限只收窄继承、写范围预检。默认关闭，每个新对话先发 /dispatch on。"
+        },
+        "author": "ouyangqiusheng",
+        "homepage": "https://github.com/Qthinoyy/dsh-dispatch#readme",
+        "repository": {
+          "url": "https://github.com/Qthinoyy/dsh-dispatch"
+        },
+        "metadata": {
+          "keywords": [
+            "dsh",
+            "dsh-plugin",
+            "deepseek-harness",
+            "dispatch",
+            "session",
+            "conversation",
+            "multi-agent",
+            "orchestration"
+          ]
+        },
+        "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgdmlld0JveD0iMCAwIDY0IDY0IiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IkRpc3BhdGNoIj48cmVjdCB4PSI0IiB5PSI0IiB3aWR0aD0iNTYiIGhlaWdodD0iNTYiIHJ4PSIxMiIgZmlsbD0iIzBlYTVlOSIvPjxjaXJjbGUgY3g9IjMyIiBjeT0iMTYiIHI9IjUiIGZpbGw9IiNmZmZmZmYiLz48Y2lyY2xlIGN4PSIxNiIgY3k9IjQ0IiByPSI1IiBmaWxsPSIjZmZmZmZmIi8+PGNpcmNsZSBjeD0iMzIiIGN5PSI0OCIgcj0iNSIgZmlsbD0iI2ZmZmZmZiIvPjxjaXJjbGUgY3g9IjQ4IiBjeT0iNDQiIHI9IjUiIGZpbGw9IiNmZmZmZmYiLz48cGF0aCBkPSJNMzIgMjF2MTBNMzIgMzFsLTEzIDlNMzIgMzFsMTMgOU0zMiAzMXYxMiIgc3Ryb2tlPSIjZmZmZmZmIiBzdHJva2Utd2lkdGg9IjIuNSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBmaWxsPSJub25lIi8+PC9zdmc+",
+        "versions": [
+          {
+            "version": "0.7.4",
+            "publishTimestamp": 1797590178,
+            "source": {
+              "type": "npm"
+            },
+            "engines": {
+              "dsh": "^0.3.0-rc.1"
+            }
+          }
+        ]
+      },
+      "registrySha256": "7f32c03c96b014bb5585a7e544d95d821192706751846b4c3a3ea4f0cc6d3bb6",
+      "evidence": [
+        {
+          "name": "@ouyangqiusheng/dsh-dispatch",
+          "version": "0.7.4",
+          "tarball": "https://registry.npmjs.org/@ouyangqiusheng/dsh-dispatch/-/dsh-dispatch-0.7.4.tgz",
+          "integrity": "sha512-73fC8f81hoRlAsiQAJsgOOWueAaMTSXGsZcRU0TZS+Mvw4ZQxavF3CFttfKhCOBlGcTY/CKTA5RWqA2/qzr98Q=="
+        }
+      ],
+      "diagnostics": [
+        {
+          "name": "@ouyangqiusheng/dsh-dispatch",
+          "code": "icon_optimized",
+          "status": "info",
+          "reason": "内嵌 SVG 图标精简或转为不超过 72px 的 WebP",
+          "inputSha256": "168d9e512ad5e96f064a825a060b1c15ea1394f20e46dca1816c82611375b38f",
+          "outputSha256": "32d7eed4bfbae35f60846fda9193ad722937cef3e119ebe71e00b87f7140e143",
+          "inputBytes": 514,
+          "outputBytes": 495
+        }
+      ],
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": false
+    },
+    {
+      "target": "@ouyangqiusheng/dsh-dispatch@0.7.4",
+      "origin": "npm",
+      "name": "@ouyangqiusheng/dsh-dispatch",
+      "status": "eligible_metadata",
+      "plugin": {
+        "name": "@ouyangqiusheng/dsh-dispatch",
+        "title": {
+          "en": "Greedy foreman",
+          "zh": "贪心的包工头"
+        },
+        "description": {
+          "en": "Fan one task out to independent top-level conversations: queue, depends_on, button-card approvals with Windows toasts, strict result contracts and gap reports, failure diagnostics, token usage, visible subagent counts and a task board. Narrow-only inherited permissions. Off by default: run /dispatch on per conversation.",
+          "zh": "把一个任务分发给多个独立主对话并行执行：并发队列、depends_on 依赖、按钮卡片审批与系统 Toast、严格结果契约与缺口汇总、失败诊断、Token 用量、子代理可见计数与任务看板；权限只收窄继承、写范围预检。默认关闭，每个新对话先发 /dispatch on。"
+        },
+        "author": "ouyangqiusheng",
+        "homepage": "https://github.com/Qthinoyy/dsh-dispatch#readme",
+        "repository": {
+          "url": "https://github.com/Qthinoyy/dsh-dispatch"
+        },
+        "metadata": {
+          "keywords": [
+            "dsh",
+            "dsh-plugin",
+            "deepseek-harness",
+            "dispatch",
+            "session",
+            "conversation",
+            "multi-agent",
+            "orchestration"
+          ]
+        },
+        "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgdmlld0JveD0iMCAwIDY0IDY0IiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IkRpc3BhdGNoIj48cmVjdCB4PSI0IiB5PSI0IiB3aWR0aD0iNTYiIGhlaWdodD0iNTYiIHJ4PSIxMiIgZmlsbD0iIzBlYTVlOSIvPjxjaXJjbGUgY3g9IjMyIiBjeT0iMTYiIHI9IjUiIGZpbGw9IiNmZmZmZmYiLz48Y2lyY2xlIGN4PSIxNiIgY3k9IjQ0IiByPSI1IiBmaWxsPSIjZmZmZmZmIi8+PGNpcmNsZSBjeD0iMzIiIGN5PSI0OCIgcj0iNSIgZmlsbD0iI2ZmZmZmZiIvPjxjaXJjbGUgY3g9IjQ4IiBjeT0iNDQiIHI9IjUiIGZpbGw9IiNmZmZmZmYiLz48cGF0aCBkPSJNMzIgMjF2MTBNMzIgMzFsLTEzIDlNMzIgMzFsMTMgOU0zMiAzMXYxMiIgc3Ryb2tlPSIjZmZmZmZmIiBzdHJva2Utd2lkdGg9IjIuNSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBmaWxsPSJub25lIi8+PC9zdmc+",
+        "versions": [
+          {
+            "version": "0.7.4",
+            "publishTimestamp": 1797590178,
+            "source": {
+              "type": "npm"
+            },
+            "engines": {
+              "dsh": "^0.3.0-rc.1"
+            }
+          }
+        ]
+      },
+      "registrySha256": "7f32c03c96b014bb5585a7e544d95d821192706751846b4c3a3ea4f0cc6d3bb6",
+      "evidence": [
+        {
+          "name": "@ouyangqiusheng/dsh-dispatch",
+          "version": "0.7.4",
+          "tarball": "https://registry.npmjs.org/@ouyangqiusheng/dsh-dispatch/-/dsh-dispatch-0.7.4.tgz",
+          "integrity": "sha512-73fC8f81hoRlAsiQAJsgOOWueAaMTSXGsZcRU0TZS+Mvw4ZQxavF3CFttfKhCOBlGcTY/CKTA5RWqA2/qzr98Q=="
+        }
+      ],
+      "diagnostics": [
+        {
+          "name": "@ouyangqiusheng/dsh-dispatch",
+          "code": "icon_optimized",
+          "status": "info",
+          "reason": "内嵌 SVG 图标精简或转为不超过 72px 的 WebP",
+          "inputSha256": "168d9e512ad5e96f064a825a060b1c15ea1394f20e46dca1816c82611375b38f",
+          "outputSha256": "32d7eed4bfbae35f60846fda9193ad722937cef3e119ebe71e00b87f7140e143",
+          "inputBytes": 514,
+          "outputBytes": 495
+        }
+      ],
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": false
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "@ouyangqiusheng/dsh-dispatch",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    },
+    {
+      "code": "documented_target_not_mapped",
+      "target": "@ouyangqiusheng/dsh-dispatch@0.7.4",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Qthinoyy/dsh-dispatch",
+    "commit": "9267cfa00ca7fadbb5500a7d1f53c311ecef5d2e",
+    "releaseTags": 6,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-23T20:53:44.120Z"
+}

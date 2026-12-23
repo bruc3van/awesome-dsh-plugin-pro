@@ -1,0 +1,77 @@
+{
+  "full_name": "Rising-Galaxy/dsh-workspace-sessions",
+  "originalPosition": 168,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 168,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-23T20:54:09.791Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "e7279294f9f0cdcbb6a34da0d52faa25493a06fda2fdefdbd4f3d43808df7b66",
+      "url": "https://github.com/Rising-Galaxy/dsh-workspace-sessions/blob/d3d1047d33def756f9594dbd52f5bb9d0a4d5730/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.zh.md",
+      "sha256": "e4bba985329eb85afc1c97a4f6ae173f2c238a3e9f6e8b3286444294f127051b",
+      "url": "https://github.com/Rising-Galaxy/dsh-workspace-sessions/blob/d3d1047d33def756f9594dbd52f5bb9d0a4d5730/README.zh.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-workspace-sessions",
+      "version": "1.1.1",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Rising-Galaxy/dsh-workspace-sessions",
+        "commit": "d3d1047d33def756f9594dbd52f5bb9d0a4d5730"
+      },
+      "manifestSha256": "add1784e648c0663292e232e78bc031fb3054b5f0e13aafe5a4dd49b934585b3",
+      "manifestUrl": "https://github.com/Rising-Galaxy/dsh-workspace-sessions/blob/d3d1047d33def756f9594dbd52f5bb9d0a4d5730/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.2-rc.1 <0.3.0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-workspace-sessions",
+        "versions": [
+          {
+            "version": "1.1.1",
+            "publishTimestamp": 1796974063,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Rising-Galaxy/dsh-workspace-sessions",
+              "commit": "d3d1047d33def756f9594dbd52f5bb9d0a4d5730"
+            },
+            "engines": {
+              "dsh": ">=0.2.2-rc.1 <0.3.0"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Rising-Galaxy/dsh-workspace-sessions",
+    "commit": "d3d1047d33def756f9594dbd52f5bb9d0a4d5730",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-23T20:54:11.676Z"
+}

@@ -1,0 +1,86 @@
+{
+  "full_name": "MosaicAccount/dsh-mcp-rack",
+  "originalPosition": 37,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 37,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-23T20:53:25.971Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "6be0e0f5bc60b588db801d1c66d863e3159cd31c3cd8844dc905e573bae3d797",
+      "url": "https://github.com/MosaicAccount/dsh-mcp-rack/blob/71d4fe9a3f687446e04c2059b39b045f51e94a08/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "https://github.com/MosaicAccount/dsh-mcp-rack",
+          "command": "dsh plugin --profile web add github:MosaicAccount/dsh-mcp-rack",
+          "profile": "web"
+        },
+        {
+          "install": "https://github.com/MosaicAccount/dsh-mcp-rack",
+          "command": "dsh plugin --profile desktop add github:MosaicAccount/dsh-mcp-rack",
+          "profile": "desktop"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@mosaicaccount/dsh-mcp-rack",
+      "version": "0.3.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/MosaicAccount/dsh-mcp-rack",
+        "commit": "71d4fe9a3f687446e04c2059b39b045f51e94a08"
+      },
+      "manifestSha256": "84614bbdcc7827efafb618b7d8f16036f41c1de9a1fa1ca372f1f196d7015c34",
+      "manifestUrl": "https://github.com/MosaicAccount/dsh-mcp-rack/blob/71d4fe9a3f687446e04c2059b39b045f51e94a08/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.3.0-rc.4 <0.4.0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": false,
+      "plugin": {
+        "name": "@mosaicaccount/dsh-mcp-rack",
+        "versions": [
+          {
+            "version": "0.3.0",
+            "publishTimestamp": 1797930418,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/MosaicAccount/dsh-mcp-rack",
+              "commit": "71d4fe9a3f687446e04c2059b39b045f51e94a08"
+            },
+            "engines": {
+              "dsh": ">=0.3.0-rc.4 <0.4.0"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "https://github.com/MosaicAccount/dsh-mcp-rack",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/MosaicAccount/dsh-mcp-rack",
+    "commit": "71d4fe9a3f687446e04c2059b39b045f51e94a08",
+    "releaseTags": 2,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-23T20:53:27.607Z"
+}

@@ -1,0 +1,159 @@
+{
+  "full_name": "Lyagren/dsh-lessons",
+  "originalPosition": 29,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 29,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-23T20:53:23.868Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "b7cf6c27865508f226cb88d48503d6a63d2ac576f7f38ad91a1e4d03da5c68a3",
+      "url": "https://github.com/Lyagren/dsh-lessons/blob/51b919a38b2f784bbb4373aecafd30a812fd7549/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "@yimingng/dsh-lessons",
+          "command": "dsh plugin --profile web add @yimingng/dsh-lessons",
+          "profile": "web"
+        },
+        {
+          "install": "https://github.com/Lyagren/dsh-lessons",
+          "command": "dsh plugin --profile web add github:Lyagren/dsh-lessons",
+          "profile": "web"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@yimingng/dsh-lessons",
+      "version": "0.2.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Lyagren/dsh-lessons",
+        "commit": "51b919a38b2f784bbb4373aecafd30a812fd7549"
+      },
+      "manifestSha256": "692ecbf4d62259616a96934554ed7556633c4e8df3c79e866411d57f61b45109",
+      "manifestUrl": "https://github.com/Lyagren/dsh-lessons/blob/51b919a38b2f784bbb4373aecafd30a812fd7549/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": "^0.3.0-rc.4",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": false,
+      "plugin": {
+        "name": "@yimingng/dsh-lessons",
+        "versions": [
+          {
+            "version": "0.2.0",
+            "publishTimestamp": 1797919209,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Lyagren/dsh-lessons",
+              "commit": "51b919a38b2f784bbb4373aecafd30a812fd7549"
+            },
+            "engines": {
+              "dsh": "^0.3.0-rc.4"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "target": "@yimingng/dsh-lessons",
+      "origin": "npm",
+      "name": "@yimingng/dsh-lessons",
+      "status": "eligible_metadata",
+      "plugin": {
+        "name": "@yimingng/dsh-lessons",
+        "title": {
+          "en": "Lessons",
+          "zh": "经验教训"
+        },
+        "description": {
+          "en": "Gives your agent durable, local memory for tool failures and verified fixes. Matching approved fixes attach directly to failing tool results, and recurring issues quietly prompt the agent to record a reusable lesson.",
+          "zh": "为智能体提供持久化的本地记忆，用于记录工具失败和已验证的修复方法。匹配的已批准修复会直接附加到失败的工具结果中；问题反复出现时，会安静地提示智能体记录可复用的经验。"
+        },
+        "author": "Lyagren",
+        "homepage": "https://github.com/Lyagren/dsh-lessons#readme",
+        "repository": {
+          "url": "https://github.com/Lyagren/dsh-lessons"
+        },
+        "metadata": {
+          "keywords": [
+            "dsh",
+            "dsh-plugin",
+            "deepseek-harness",
+            "lessons",
+            "agent-memory",
+            "debugging"
+          ]
+        },
+        "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJPcGVuIExlc3NvbnMgd2l0aCBhIGJhbmRhZ2UiPjxyZWN0IHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgcng9IjE0IiBmaWxsPSIjZThmMWVlIi8+PHBhdGggZD0iTTE0IDE1YzAtMi4yIDEuOC00IDQtNGgyOWMyLjIgMCA0IDEuOCA0IDR2MzZjMCAyLjItMS44IDQtNCA0SDE4Yy0yLjIgMC00LTEuOC00LTRWMTV6IiBmaWxsPSIjMmY2ZjY0Ii8+PHBhdGggZD0iTTIwIDExaDZ2NDRoLTZjLTMuMyAwLTYtMS44LTYtNFYxNWMwLTIuMiAyLjctNCA2LTR6IiBmaWxsPSIjMWY0ZjQ4Ii8+PHBhdGggZD0iTTMxIDIwaDE0TTMxIDI3aDExTTMxIDQ0aDE0TTMxIDUwaDkiIHN0cm9rZT0iI2Y3ZmJmYSIgc3Ryb2tlLXdpZHRoPSIyLjYiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxnIHRyYW5zZm9ybT0icm90YXRlKC0zOCAzOCAzNikiPjxyZWN0IHg9IjI3IiB5PSIzMCIgd2lkdGg9IjIyIiBoZWlnaHQ9IjExIiByeD0iNS41IiBmaWxsPSIjZjZjMTc3IiBzdHJva2U9IiM5YTViMTMiIHN0cm9rZS13aWR0aD0iMS40Ii8+PHJlY3QgeD0iMzQuNSIgeT0iMzEuNCIgd2lkdGg9IjciIGhlaWdodD0iOC4yIiByeD0iMS42IiBmaWxsPSIjZmZmNGRmIi8+PGNpcmNsZSBjeD0iMzYuMiIgY3k9IjM0LjIiIHI9IjAuOSIgZmlsbD0iIzlhNWIxMyIvPjxjaXJjbGUgY3g9IjM5LjgiIGN5PSIzNy44IiByPSIwLjkiIGZpbGw9IiM5YTViMTMiLz48L2c+PC9zdmc+",
+        "versions": [
+          {
+            "version": "0.2.0",
+            "publishTimestamp": 1797919159,
+            "source": {
+              "type": "npm"
+            },
+            "engines": {
+              "dsh": "^0.3.0-rc.4"
+            }
+          }
+        ]
+      },
+      "registrySha256": "05b0eab36f56551fcc9bffdfb2d1182cd1f1ce0550749143e1fe54c7a9159d0f",
+      "evidence": [
+        {
+          "name": "@yimingng/dsh-lessons",
+          "version": "0.2.0",
+          "tarball": "https://registry.npmjs.org/@yimingng/dsh-lessons/-/dsh-lessons-0.2.0.tgz",
+          "integrity": "sha512-qKU8npU8P48XrsgmK10mu/tFAdS3KUn0U6OSQNpLmDPzQthB9GdKEOhkPDM8f6EpZYo2rVE76ywIbYKos6fMhA=="
+        }
+      ],
+      "diagnostics": [
+        {
+          "name": "@yimingng/dsh-lessons",
+          "code": "icon_optimized",
+          "status": "info",
+          "reason": "内嵌 SVG 图标精简或转为不超过 72px 的 WebP",
+          "inputSha256": "3be9504b6118d23f85cef70e988d70501c6ee39405e4b75c989411d9281888fe",
+          "outputSha256": "ec45f4a7ddf713013601701cabc038d9b8c67b5adcfe4c27cf79ad09106e79d9",
+          "inputBytes": 823,
+          "outputBytes": 783
+        }
+      ],
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": false
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "@yimingng/dsh-lessons",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    },
+    {
+      "code": "documented_target_not_mapped",
+      "target": "https://github.com/Lyagren/dsh-lessons",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Lyagren/dsh-lessons",
+    "commit": "51b919a38b2f784bbb4373aecafd30a812fd7549",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-23T20:53:25.970Z"
+}

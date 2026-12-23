@@ -1,114 +1,75 @@
 {
-  "generated_at": "2026-12-22T21:03:23.023Z",
+  "generated_at": "2026-12-23T20:54:25.766Z",
   "min_stars": 0,
   "scanned": 0,
   "scan_review": 0,
-  "carried_forward": 14,
+  "carried_forward": 9,
   "applied": [],
   "review": [
     {
-      "slug": "Haobot/Projennial",
+      "slug": "ThinkArtWork/Print3D",
+      "stars": 18,
+      "reason": "no install command extracted; no package.json",
+      "hint": "",
+      "candidates": []
+    },
+    {
+      "slug": "sakuranoerii/forget-the-names",
+      "stars": 9,
+      "reason": "no install command extracted; no package.json",
+      "hint": "",
+      "candidates": []
+    },
+    {
+      "slug": "haikuist/pressure-repair",
+      "stars": 3,
+      "reason": "no install command extracted; no package.json",
+      "hint": "",
+      "candidates": []
+    },
+    {
+      "slug": "3parr0w/dsh-plugins",
       "stars": 1,
-      "reason": "no install command extracted; package.json declares no dsh bundle",
-      "hint": "dsh plugin --profile web add <仓库>\\dsh-projennial",
+      "reason": "no install command extracted; no package.json",
+      "hint": "dsh plugin --profile <profile> add link:<absolute-path-to-plugin>",
       "candidates": []
     },
     {
-      "slug": "macniu/DSH-ai-studio-lake-decoration",
+      "slug": "hllsg/dsh-plugins",
       "stars": 1,
       "reason": "no install command extracted; no package.json",
       "hint": "",
       "candidates": []
     },
     {
-      "slug": "1248331222/dsh-go-plugins",
+      "slug": "Dangerous828/dsh-kt-rewind",
       "stars": 0,
-      "reason": "unsupported source url:https://github.com/1248331222/dsh-go-plugins/releases/download/v0.1.0/dsh-go-plugin-raccoon-0.1.0.tgz; no package.json",
-      "hint": "dsh plugin --profile web add https://github.com/1248331222/dsh-go-plugins/releases/download/v0.1.0/dsh-go-plugin-raccoon-0.1.0.tgz",
+      "reason": "npm dsh-kt-rewind@0.3.0 pins a version that was never published; no package.json",
+      "hint": "dsh plugin --profile desktop add dsh-kt-rewind@0.3.0 （装完重启 DSH 桌面端）；或见 [ plugin/README.md ](plugin/README.md#安装生产)。",
       "candidates": [
-        "url:https://github.com/1248331222/dsh-go-plugins/releases/download/v0.1.0/dsh-go-plugin-raccoon-0.1.0.tgz"
+        "npm:dsh-kt-rewind@0.3.0"
       ]
     },
     {
-      "slug": "12yierye/dsh-plusgins",
+      "slug": "dustonight/dsh-beyond7s-memory-plugin",
       "stars": 0,
       "reason": "no install command extracted; no package.json",
       "hint": "",
       "candidates": []
     },
     {
-      "slug": "bandageok1223/dsh-skydive",
+      "slug": "guraul/self-dsh-plugins",
       "stars": 0,
-      "reason": "unsupported source url:https://github.com/bandageok1223/dsh-skydive/releases/download/v1.7.4/dsh-skydive-1.7.4.tgz; package.json declares no dsh bundle",
-      "hint": "dsh plugin add https://github.com/bandageok1223/dsh-skydive/releases/download/v1.7.4/dsh-skydive-1.7.4.tgz",
-      "candidates": [
-        "url:https://github.com/bandageok1223/dsh-skydive/releases/download/v1.7.4/dsh-skydive-1.7.4.tgz"
-      ]
-    },
-    {
-      "slug": "dubykun888/dsh-markmap-editor",
-      "stars": 0,
-      "reason": "no install command extracted; package.json declares no dsh bundle",
-      "hint": "",
+      "reason": "no install command extracted; no package.json",
+      "hint": "dsh plugin --profile web add ，装完重启 dsh web）+ Chrome 扩展",
       "candidates": []
     },
     {
-      "slug": "Github-CN-Ghost/dsh-film-resource-hunter",
+      "slug": "guytogay/dsh-addon-kit",
       "stars": 0,
       "reason": "no install command extracted; no package.json",
       "hint": "",
       "candidates": []
-    },
-    {
-      "slug": "github-yousen/dsh-plugins",
-      "stars": 0,
-      "reason": "no install command extracted; no package.json",
-      "hint": "dsh plugin --profile <profile> add <local path> — a link install, so no GitHub",
-      "candidates": []
-    },
-    {
-      "slug": "gittuyn/dsh-trae-multi",
-      "stars": 0,
-      "reason": "no install command extracted; no package.json",
-      "hint": "",
-      "candidates": []
-    },
-    {
-      "slug": "gongyansong760-byte/dsh-dev-delivery",
-      "stars": 0,
-      "reason": "no install command extracted; package.json declares no dsh bundle",
-      "hint": "",
-      "candidates": []
-    },
-    {
-      "slug": "grh-cb/excel2ppt-studio",
-      "stars": 0,
-      "reason": "no install command extracted; no package.json",
-      "hint": "",
-      "candidates": []
-    },
-    {
-      "slug": "grigri201/nacha-editor",
-      "stars": 0,
-      "reason": "no install command extracted; package.json declares no dsh bundle",
-      "hint": "dsh plugin --profile desktop add ... ）",
-      "candidates": []
-    },
-    {
-      "slug": "guangxiangwu6-cmd/dsh-llm-failover",
-      "stars": 0,
-      "reason": "no install command extracted; package.json declares no dsh bundle",
-      "hint": "",
-      "candidates": []
-    },
-    {
-      "slug": "guicaiyue/dsh-plugins",
-      "stars": 0,
-      "reason": "unsupported source url:https://github.com/guicaiyue/dsh-plugins/releases/download/dsh-plugin-updater-latest/dsh-plugin-updater.tgz; package.json declares no dsh bundle",
-      "hint": "dsh plugin add 一次只装一个。",
-      "candidates": [
-        "url:https://github.com/guicaiyue/dsh-plugins/releases/download/dsh-plugin-updater-latest/dsh-plugin-updater.tgz"
-      ]
     }
   ]
 }

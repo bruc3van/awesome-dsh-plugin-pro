@@ -1,0 +1,93 @@
+{
+  "full_name": "Kuner/dsh-pipeline",
+  "originalPosition": 20,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 20,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-23T20:53:21.191Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "badf88cc8a9ca92d62d5a7f884fb7530110b62ede5634908b0f1e3e7eaa1a2d3",
+      "url": "https://github.com/Kuner/dsh-pipeline/blob/14684169c44cc11bd3e79a1bbf409641874f8d98/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.zh.md",
+      "sha256": "7e0ad78515f3a075e44b264a54ed29a5b611b0242454dcad21abd95147ba02a9",
+      "url": "https://github.com/Kuner/dsh-pipeline/blob/14684169c44cc11bd3e79a1bbf409641874f8d98/README.zh.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "docs/README.md",
+      "sha256": "ec0e8d8ac124837dac80ac93b14bb247e02bd11fc626e0da22d6948c2acc1882",
+      "url": "https://github.com/Kuner/dsh-pipeline/blob/14684169c44cc11bd3e79a1bbf409641874f8d98/docs/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "docs/README.zh.md",
+      "sha256": "e60e00109ba83eb27f32ec5e5a0d08ae46d3697604d3d311e6a6c2a8ddf40229",
+      "url": "https://github.com/Kuner/dsh-pipeline/blob/14684169c44cc11bd3e79a1bbf409641874f8d98/docs/README.zh.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@kuner/dsh-delivery-pipeline",
+      "version": "2.8.3",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Kuner/dsh-pipeline",
+        "commit": "14684169c44cc11bd3e79a1bbf409641874f8d98"
+      },
+      "manifestSha256": "9644535aea8281b3d49f33e332fa8e7574bd8c27220c6322c43957966ba37b83",
+      "manifestUrl": "https://github.com/Kuner/dsh-pipeline/blob/14684169c44cc11bd3e79a1bbf409641874f8d98/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.3-alpha.0 <0.4.0-0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": false,
+      "plugin": {
+        "name": "@kuner/dsh-delivery-pipeline",
+        "versions": [
+          {
+            "version": "2.8.3",
+            "publishTimestamp": 1797914705,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Kuner/dsh-pipeline",
+              "commit": "14684169c44cc11bd3e79a1bbf409641874f8d98"
+            },
+            "engines": {
+              "dsh": ">=0.2.3-alpha.0 <0.4.0-0"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Kuner/dsh-pipeline",
+    "commit": "14684169c44cc11bd3e79a1bbf409641874f8d98",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-23T20:53:24.139Z"
+}

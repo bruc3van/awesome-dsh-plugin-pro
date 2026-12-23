@@ -1,0 +1,103 @@
+{
+  "full_name": "ThinkFlowLab/OpenDirector",
+  "originalPosition": 1,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 1,
+  "batch": 1,
+  "stargazers_count": 1119,
+  "startedAt": "2026-12-23T20:53:13.769Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "275f5d4c21425ec6f27f65283cbe8f85219d31fd95e2a68d06db304df1bf1fc1",
+      "url": "https://github.com/ThinkFlowLab/OpenDirector/blob/617f47824328e313953f5d9e125da3bafda39b1d/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.zh-CN.md",
+      "sha256": "0cd5965ed4f0e6d0f819515bb6e2c6eb49fb38dc39b308deafdeffa229ffa23a",
+      "url": "https://github.com/ThinkFlowLab/OpenDirector/blob/617f47824328e313953f5d9e125da3bafda39b1d/README.zh-CN.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "plugins/deepseek-harness/README.en.md",
+      "sha256": "a78b7c88fb9741cf47486d279a1a30eeac003c5581c53e330e3c835c3eaa91a1",
+      "url": "https://github.com/ThinkFlowLab/OpenDirector/blob/617f47824328e313953f5d9e125da3bafda39b1d/plugins/deepseek-harness/README.en.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "docs/README.md",
+      "sha256": "783b7bd98d5eec61e6ab3a216a1b3267240637cb67ce86e1f0cbd2fa657a6ac1",
+      "url": "https://github.com/ThinkFlowLab/OpenDirector/blob/617f47824328e313953f5d9e125da3bafda39b1d/docs/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "plugins/deepseek-harness/README.md",
+      "sha256": "43e7b5a2edc5b132b08cebfcc20f2613a2e03d38caec9ffe6489f8e18a0e56f9",
+      "url": "https://github.com/ThinkFlowLab/OpenDirector/blob/617f47824328e313953f5d9e125da3bafda39b1d/plugins/deepseek-harness/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-opendirector",
+      "version": "0.2.5",
+      "path": "plugins/deepseek-harness",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/ThinkFlowLab/OpenDirector",
+        "commit": "617f47824328e313953f5d9e125da3bafda39b1d",
+        "path": "plugins/deepseek-harness"
+      },
+      "manifestSha256": "7bd522344011f71579eed9669ec3ae86b9c46ef2d89a2f47b5c3ba079942f44a",
+      "manifestUrl": "https://github.com/ThinkFlowLab/OpenDirector/blob/617f47824328e313953f5d9e125da3bafda39b1d/plugins/deepseek-harness/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-opendirector",
+        "versions": [
+          {
+            "version": "0.2.5",
+            "publishTimestamp": 1798045313,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/ThinkFlowLab/OpenDirector",
+              "commit": "617f47824328e313953f5d9e125da3bafda39b1d",
+              "path": "plugins/deepseek-harness"
+            },
+            "engines": {
+              "dsh": ">=0.2.0"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/ThinkFlowLab/OpenDirector",
+    "commit": "617f47824328e313953f5d9e125da3bafda39b1d",
+    "releaseTags": 17,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-23T20:53:18.143Z"
+}

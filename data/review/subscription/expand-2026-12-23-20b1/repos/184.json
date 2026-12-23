@@ -1,0 +1,74 @@
+{
+  "full_name": "Ruak/dsh-native-shared-browser",
+  "originalPosition": 184,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 184,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-23T20:54:14.117Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "d72a57f88fa4140ea63ff4943c7314393c1f90440e3bf3f9735728ef9eb3e092",
+      "url": "https://github.com/Ruak/dsh-native-shared-browser/blob/bdd3bfb295ca124b2e9841d48518acad6d773e71/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.zh.md",
+      "sha256": "1f1030e8dcbf549cfd5b74516cbb2feda5e64eb7047fcabf3372ce8c2de6aeac",
+      "url": "https://github.com/Ruak/dsh-native-shared-browser/blob/bdd3bfb295ca124b2e9841d48518acad6d773e71/README.zh.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-native-shared-browser",
+      "version": "1.2.1",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Ruak/dsh-native-shared-browser",
+        "commit": "bdd3bfb295ca124b2e9841d48518acad6d773e71"
+      },
+      "manifestSha256": "8b1bd5ba9962620ade21410b0da4ea85c95b8694c1a9e2d615b5d9d75ac0520d",
+      "manifestUrl": "https://github.com/Ruak/dsh-native-shared-browser/blob/bdd3bfb295ca124b2e9841d48518acad6d773e71/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-native-shared-browser",
+        "versions": [
+          {
+            "version": "1.2.1",
+            "publishTimestamp": 1797080972,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Ruak/dsh-native-shared-browser",
+              "commit": "bdd3bfb295ca124b2e9841d48518acad6d773e71"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Ruak/dsh-native-shared-browser",
+    "commit": "bdd3bfb295ca124b2e9841d48518acad6d773e71",
+    "releaseTags": 3,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-23T20:54:16.033Z"
+}

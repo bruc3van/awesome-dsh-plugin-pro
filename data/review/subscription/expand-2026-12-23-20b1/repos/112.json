@@ -1,0 +1,81 @@
+{
+  "full_name": "RZAssassin/dsh-whats-new",
+  "originalPosition": 112,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 112,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-23T20:53:48.767Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "d382f771335a09a2cad9f3c61c10afc4ef01bd521c8aa85cb596116caddcec2b",
+      "url": "https://github.com/RZAssassin/dsh-whats-new/blob/fcb683c4175050e2b42989c09c63912a80b03334/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "https://github.com/RZAssassin/dsh-whats-new",
+          "command": "dsh plugin --profile <your-profile> add github:RZAssassin/dsh-whats-new",
+          "profile": "default"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-whats-new",
+      "version": "1.0.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/RZAssassin/dsh-whats-new",
+        "commit": "fcb683c4175050e2b42989c09c63912a80b03334"
+      },
+      "manifestSha256": "7bd72a22de4cce0fd6f432c9247f593128afb29bf77952d890384e21ad188159",
+      "manifestUrl": "https://github.com/RZAssassin/dsh-whats-new/blob/fcb683c4175050e2b42989c09c63912a80b03334/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.3.0-rc.4",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": false,
+      "plugin": {
+        "name": "dsh-whats-new",
+        "versions": [
+          {
+            "version": "1.0.0",
+            "publishTimestamp": 1797652553,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/RZAssassin/dsh-whats-new",
+              "commit": "fcb683c4175050e2b42989c09c63912a80b03334"
+            },
+            "engines": {
+              "dsh": ">=0.3.0-rc.4"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "https://github.com/RZAssassin/dsh-whats-new",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/RZAssassin/dsh-whats-new",
+    "commit": "fcb683c4175050e2b42989c09c63912a80b03334",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-23T20:53:50.377Z"
+}

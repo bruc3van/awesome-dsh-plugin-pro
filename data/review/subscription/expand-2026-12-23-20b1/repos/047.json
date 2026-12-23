@@ -1,0 +1,50 @@
+{
+  "full_name": "PunkyDrew/BaseSeer-DSH",
+  "originalPosition": 47,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 47,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-23T20:53:28.785Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "3e7054bfc6c5631f25293e2c01eeeda97aa3296366271ac1f6c81c8aa75124f3",
+      "url": "https://github.com/PunkyDrew/BaseSeer-DSH/blob/8976e17ed17919b452cdb1ddfa34e61bb7d148de/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-baseseer",
+      "version": "0.0.0-development",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/PunkyDrew/BaseSeer-DSH",
+        "commit": "8976e17ed17919b452cdb1ddfa34e61bb7d148de"
+      },
+      "manifestSha256": "5fdb265541774f1d8c3fd2ed07fd4715a418ce3adaf40cab5eac1dfe4f9dcd9f",
+      "manifestUrl": "https://github.com/PunkyDrew/BaseSeer-DSH/blob/8976e17ed17919b452cdb1ddfa34e61bb7d148de/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/PunkyDrew/BaseSeer-DSH",
+    "commit": "8976e17ed17919b452cdb1ddfa34e61bb7d148de",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-23T20:53:30.522Z"
+}

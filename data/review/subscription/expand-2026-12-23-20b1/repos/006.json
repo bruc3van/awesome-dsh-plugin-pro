@@ -1,0 +1,115 @@
+{
+  "full_name": "3parr0w/dsh-plugins",
+  "originalPosition": 6,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 6,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-23T20:53:13.791Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "2dd5134bb0d5917762b5bd7d1004e46b3a495c6141527892af64d41fce4b5d36",
+      "url": "https://github.com/3parr0w/dsh-plugins/blob/5573f4d68814213b2cc32ac7105808b964c0b1d7/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@local/dsh-discount-badge",
+      "version": "1.0.0",
+      "path": "dsh-discount-badge",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/3parr0w/dsh-plugins",
+        "commit": "5573f4d68814213b2cc32ac7105808b964c0b1d7",
+        "path": "dsh-discount-badge"
+      },
+      "manifestSha256": "6ccfebb76a6294424bc5d0806dbb7bbc24b456c1a49dd2f0dca9fba464686dae",
+      "manifestUrl": "https://github.com/3parr0w/dsh-plugins/blob/5573f4d68814213b2cc32ac7105808b964c0b1d7/dsh-discount-badge/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "@local/dsh-mcp-access-gate",
+      "version": "0.2.0",
+      "path": "dsh-mcp-access-gate",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/3parr0w/dsh-plugins",
+        "commit": "5573f4d68814213b2cc32ac7105808b964c0b1d7",
+        "path": "dsh-mcp-access-gate"
+      },
+      "manifestSha256": "cd18936b2c5afa62bf97f934bd0ccbc7f8942fdf442e2faa47b257d386a7b328",
+      "manifestUrl": "https://github.com/3parr0w/dsh-plugins/blob/5573f4d68814213b2cc32ac7105808b964c0b1d7/dsh-mcp-access-gate/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "@local/dsh-qa-free-model",
+      "version": "1.0.0",
+      "path": "dsh-qa-free-model",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/3parr0w/dsh-plugins",
+        "commit": "5573f4d68814213b2cc32ac7105808b964c0b1d7",
+        "path": "dsh-qa-free-model"
+      },
+      "manifestSha256": "b7223d5a47cbd79f30512793985a5ae2524f061270be4c4b4c04131b92d7e52b",
+      "manifestUrl": "https://github.com/3parr0w/dsh-plugins/blob/5573f4d68814213b2cc32ac7105808b964c0b1d7/dsh-qa-free-model/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "@local/dsh-rtl",
+      "version": "1.1.0",
+      "path": "dsh-rtl",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/3parr0w/dsh-plugins",
+        "commit": "5573f4d68814213b2cc32ac7105808b964c0b1d7",
+        "path": "dsh-rtl"
+      },
+      "manifestSha256": "dcebc7be23b317dbc03f78f5bba8b418cbf2ac59542bb9947c9c4a8750a4b08c",
+      "manifestUrl": "https://github.com/3parr0w/dsh-plugins/blob/5573f4d68814213b2cc32ac7105808b964c0b1d7/dsh-rtl/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "@dsh-local/view-be2bc498-67b4-46d9-a75b-df8303ad7958",
+      "version": "0.1.0",
+      "path": "dsh-token-usage",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/3parr0w/dsh-plugins",
+        "commit": "5573f4d68814213b2cc32ac7105808b964c0b1d7",
+        "path": "dsh-token-usage"
+      },
+      "manifestSha256": "138a6ba6b1c3a03c4c88b3524ba03bd181cdf1bab7e55923135a54dfe4a75d29",
+      "manifestUrl": "https://github.com/3parr0w/dsh-plugins/blob/5573f4d68814213b2cc32ac7105808b964c0b1d7/dsh-token-usage/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/3parr0w/dsh-plugins",
+    "commit": "5573f4d68814213b2cc32ac7105808b964c0b1d7",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "manual_install_review",
+  "finishedAt": "2026-12-23T20:53:17.096Z"
+}

@@ -1,0 +1,91 @@
+{
+  "full_name": "haikuist/pressure-repair",
+  "originalPosition": 4,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 4,
+  "batch": 1,
+  "stargazers_count": 3,
+  "startedAt": "2026-12-23T20:53:13.783Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "597104d3c7e112609af09201bf0d5cb7ef51cc4d5e66f40f5fab878da5734636",
+      "url": "https://github.com/haikuist/pressure-repair/blob/cb09fc1e5f7aba3fe998e349766b63b5c4367978/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.zh-CN.md",
+      "sha256": "455b14933c09addd6f43af2e5bf2fd195af713c1700fcf141f8ecbac432f3f38",
+      "url": "https://github.com/haikuist/pressure-repair/blob/cb09fc1e5f7aba3fe998e349766b63b5c4367978/README.zh-CN.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "adapters/README.md",
+      "sha256": "f2f121dd94f809cb27f68bef29de1c1a8b2b853eff93bd28bf5e22bbe03713b2",
+      "url": "https://github.com/haikuist/pressure-repair/blob/cb09fc1e5f7aba3fe998e349766b63b5c4367978/adapters/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "adapters/workbuddy/README.md",
+      "sha256": "13f6087b0fe66bd36985d1ccb7f04b735c13d4b4c3b9b33c42bf628e7ad13ff0",
+      "url": "https://github.com/haikuist/pressure-repair/blob/cb09fc1e5f7aba3fe998e349766b63b5c4367978/adapters/workbuddy/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "adapters/dsh/README.md",
+      "sha256": "c5878516e1f9cd4f73810519d56db33e4d5e09943be8d182c3d7c369a56f698f",
+      "url": "https://github.com/haikuist/pressure-repair/blob/cb09fc1e5f7aba3fe998e349766b63b5c4367978/adapters/dsh/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "adapters/antigravity/README.md",
+      "sha256": "09bc96930004f951831743e3fabc2ca66eb4cd63095e6fc7e0dfa8106e4869fd",
+      "url": "https://github.com/haikuist/pressure-repair/blob/cb09fc1e5f7aba3fe998e349766b63b5c4367978/adapters/antigravity/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-pressure-repair",
+      "version": "1.0.0",
+      "path": "adapters/dsh",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/haikuist/pressure-repair",
+        "commit": "cb09fc1e5f7aba3fe998e349766b63b5c4367978",
+        "path": "adapters/dsh"
+      },
+      "manifestSha256": "f68e7cd7ed8b73bd0b36a0c30513d008c5971f44a934c1d1fdefa31a7ce76c49",
+      "manifestUrl": "https://github.com/haikuist/pressure-repair/blob/cb09fc1e5f7aba3fe998e349766b63b5c4367978/adapters/dsh/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/haikuist/pressure-repair",
+    "commit": "cb09fc1e5f7aba3fe998e349766b63b5c4367978",
+    "releaseTags": 12,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-23T20:53:17.462Z"
+}

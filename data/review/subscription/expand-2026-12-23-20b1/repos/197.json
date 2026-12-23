@@ -1,0 +1,40 @@
+{
+  "full_name": "S3K926/dsh-agent-skills",
+  "originalPosition": 197,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 197,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-23T20:54:18.646Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "62b061c90eada8c4a7c6df3beac9b75e67e7716e5b6daa6acdd17e934a46a096",
+      "url": "https://github.com/S3K926/dsh-agent-skills/blob/61c6ca2b5239c3de38112bc2100c3d8842846dc5/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/S3K926/dsh-agent-skills",
+    "commit": "61c6ca2b5239c3de38112bc2100c3d8842846dc5",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "rootManifest": {
+    "name": null,
+    "version": null,
+    "dsh": null,
+    "engines": null
+  },
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-23T20:54:20.004Z"
+}

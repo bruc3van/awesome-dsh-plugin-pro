@@ -1,0 +1,66 @@
+{
+  "full_name": "Rei1mu/dsh-sysproxy",
+  "originalPosition": 150,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 150,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-23T20:54:03.263Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "692d30c49b0f1de463fddf20eb2eef431a94e8fd4ab683d2f44813f7b56080fb",
+      "url": "https://github.com/Rei1mu/dsh-sysproxy/blob/94799a9782fcbcb604ea0110e39463e9e5c19caa/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-sysproxy",
+      "version": "1.0.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Rei1mu/dsh-sysproxy",
+        "commit": "94799a9782fcbcb604ea0110e39463e9e5c19caa"
+      },
+      "manifestSha256": "d7ff3c8a301869ce28f9d734060e736da1ccba0e2269dc0be9ae451786617c10",
+      "manifestUrl": "https://github.com/Rei1mu/dsh-sysproxy/blob/94799a9782fcbcb604ea0110e39463e9e5c19caa/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-sysproxy",
+        "versions": [
+          {
+            "version": "1.0.0",
+            "publishTimestamp": 1792317473,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Rei1mu/dsh-sysproxy",
+              "commit": "94799a9782fcbcb604ea0110e39463e9e5c19caa"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Rei1mu/dsh-sysproxy",
+    "commit": "94799a9782fcbcb604ea0110e39463e9e5c19caa",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-23T20:54:04.934Z"
+}

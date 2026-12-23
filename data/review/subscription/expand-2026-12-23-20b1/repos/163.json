@@ -1,0 +1,170 @@
+{
+  "full_name": "Rice00/dsh-slips",
+  "originalPosition": 163,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 163,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-23T20:54:06.894Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "c1700d3c307f602a0209f83758583098d6b699d12b82694f6b9c81fb4fedd675",
+      "url": "https://github.com/Rice00/dsh-slips/blob/97e693e3ad72c299233f1b3822c2da5a9db18657/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "dsh-slips",
+          "command": "dsh plugin --profile <profile> add dsh-slips",
+          "profile": "default"
+        },
+        {
+          "install": "https://github.com/Rice00/dsh-slips",
+          "command": "dsh plugin --profile <profile> add github:Rice00/dsh-slips",
+          "profile": "default"
+        },
+        {
+          "install": "dsh-slips",
+          "command": "dsh plugin --profile web add dsh-slips",
+          "profile": "web"
+        },
+        {
+          "install": "https://github.com/Rice00/dsh-slips",
+          "command": "dsh plugin --profile web add github:Rice00/dsh-slips",
+          "profile": "web"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-slips",
+      "version": "1.0.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Rice00/dsh-slips",
+        "commit": "97e693e3ad72c299233f1b3822c2da5a9db18657"
+      },
+      "manifestSha256": "db3c9980a334da2fe839c52d1ff44a1aa831b2d997a6e5aed7e90249acacd272",
+      "manifestUrl": "https://github.com/Rice00/dsh-slips/blob/97e693e3ad72c299233f1b3822c2da5a9db18657/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.3.0-rc.2",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": false,
+      "plugin": {
+        "name": "dsh-slips",
+        "versions": [
+          {
+            "version": "1.0.0",
+            "publishTimestamp": 1797835233,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Rice00/dsh-slips",
+              "commit": "97e693e3ad72c299233f1b3822c2da5a9db18657"
+            },
+            "engines": {
+              "dsh": ">=0.3.0-rc.2"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "target": "dsh-slips",
+      "origin": "npm",
+      "name": "dsh-slips",
+      "status": "eligible_metadata",
+      "plugin": {
+        "name": "dsh-slips",
+        "title": {
+          "en": "Sticky notes",
+          "zh": "随手贴"
+        },
+        "description": {
+          "en": "Stick a note anywhere in the interface, drag it where you want it, and it stays after a reload. Every session and global panel has its own wall.",
+          "zh": "在界面任意位置贴一张便签，拖到顺手的地方，刷新后还在。每个会话、每个全局面板各有自己的便签墙。"
+        },
+        "author": "Rice00",
+        "homepage": "https://github.com/Rice00/dsh-slips#readme",
+        "repository": {
+          "url": "https://github.com/Rice00/dsh-slips"
+        },
+        "metadata": {
+          "keywords": [
+            "dsh",
+            "dsh-plugin",
+            "deepseek-harness",
+            "sticky-notes",
+            "scratchpad",
+            "notes",
+            "cordis-plugin"
+          ]
+        },
+        "icon": "data:image/webp;base64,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",
+        "versions": [
+          {
+            "version": "1.0.0",
+            "publishTimestamp": 1797836288,
+            "source": {
+              "type": "npm"
+            },
+            "engines": {
+              "dsh": ">=0.3.0-rc.2"
+            }
+          }
+        ]
+      },
+      "registrySha256": "e3f4cc089e815358ca0c71316e9bdd4ee1f039b8bc93733c4ea13d823d524264",
+      "evidence": [
+        {
+          "name": "dsh-slips",
+          "version": "1.0.0",
+          "tarball": "https://registry.npmjs.org/dsh-slips/-/dsh-slips-1.0.0.tgz",
+          "integrity": "sha512-imjTmhFLn9XlRFzLAd9TxE7eQFKadtGdoHt/GFdQdgzxfNPHiMpq82XbV7qKtQOVYiAjfYIwOIKZ7she/JqQXw=="
+        }
+      ],
+      "diagnostics": [
+        {
+          "name": "dsh-slips",
+          "code": "icon_optimized",
+          "status": "info",
+          "reason": "包内原始图标压缩为不超过 72px 的 WebP 后内联",
+          "inputSha256": "08932836c8af998e0f6dbf765478a71e616025d50237e107fcac76a1a4c65c7d",
+          "outputSha256": "65b7d439b80b87bd13b25ea86dc6e60c95b1a9777588f982b3a82498996fc984",
+          "inputBytes": 81636,
+          "outputBytes": 1928
+        }
+      ],
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": false
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "dsh-slips",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    },
+    {
+      "code": "documented_target_not_mapped",
+      "target": "https://github.com/Rice00/dsh-slips",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Rice00/dsh-slips",
+    "commit": "97e693e3ad72c299233f1b3822c2da5a9db18657",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-23T20:54:08.643Z"
+}

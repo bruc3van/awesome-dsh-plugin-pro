@@ -1,0 +1,69 @@
+{
+  "full_name": "Q3yp/dsh-plugin-deepseek-share-import",
+  "originalPosition": 49,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 49,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-23T20:53:29.322Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "4e210688cacfc24ed166cb2ab73ccf7c80370ff83b18e4198b88c52970378f50",
+      "url": "https://github.com/Q3yp/dsh-plugin-deepseek-share-import/blob/fe7d84c72ab5d37c4e95da87b9ac7066c3c9f5d8/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-plugin-deepseek-share-import",
+      "version": "0.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Q3yp/dsh-plugin-deepseek-share-import",
+        "commit": "fe7d84c72ab5d37c4e95da87b9ac7066c3c9f5d8"
+      },
+      "manifestSha256": "a950c1ca2e4ed8603297704c0d55211c5378cb4d083f5a31f6b38446cd4f7525",
+      "manifestUrl": "https://github.com/Q3yp/dsh-plugin-deepseek-share-import/blob/fe7d84c72ab5d37c4e95da87b9ac7066c3c9f5d8/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.2-rc.1",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-plugin-deepseek-share-import",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1794884089,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Q3yp/dsh-plugin-deepseek-share-import",
+              "commit": "fe7d84c72ab5d37c4e95da87b9ac7066c3c9f5d8"
+            },
+            "engines": {
+              "dsh": ">=0.2.2-rc.1"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Q3yp/dsh-plugin-deepseek-share-import",
+    "commit": "fe7d84c72ab5d37c4e95da87b9ac7066c3c9f5d8",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-23T20:53:31.005Z"
+}

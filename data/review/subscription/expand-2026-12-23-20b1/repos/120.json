@@ -1,0 +1,66 @@
+{
+  "full_name": "Rayskinz/dsh-design",
+  "originalPosition": 120,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 120,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-23T20:53:51.504Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "86172b92c53b38b96a70e214b3c85230b92e03de03e1024c220d682329700fd0",
+      "url": "https://github.com/Rayskinz/dsh-design/blob/bc5b2749fc5cf17b721d65873d64b01a380eb329/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@rayskinz/dsh-design",
+      "version": "0.9.3",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Rayskinz/dsh-design",
+        "commit": "bc5b2749fc5cf17b721d65873d64b01a380eb329"
+      },
+      "manifestSha256": "a0a5b76a784846a6da7217092a2a49d4b61721bd0062fa2c22f3889a32b8dbfc",
+      "manifestUrl": "https://github.com/Rayskinz/dsh-design/blob/bc5b2749fc5cf17b721d65873d64b01a380eb329/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "@rayskinz/dsh-design",
+        "versions": [
+          {
+            "version": "0.9.3",
+            "publishTimestamp": 1795043279,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Rayskinz/dsh-design",
+              "commit": "bc5b2749fc5cf17b721d65873d64b01a380eb329"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Rayskinz/dsh-design",
+    "commit": "bc5b2749fc5cf17b721d65873d64b01a380eb329",
+    "releaseTags": 3,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-23T20:53:53.138Z"
+}

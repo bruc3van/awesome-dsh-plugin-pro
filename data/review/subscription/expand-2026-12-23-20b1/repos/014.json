@@ -1,0 +1,69 @@
+{
+  "full_name": "HarperGo/dsh-paper-trail",
+  "originalPosition": 14,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 14,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-23T20:53:19.479Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "3e2ad03a3d24b2f8bb5b460b668c43243d0cb0c0ff65add08d15f4d3007ab693",
+      "url": "https://github.com/HarperGo/dsh-paper-trail/blob/549467a39b46daf24866b544e2cc769cbebb5be4/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-paper-trail",
+      "version": "0.2.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/HarperGo/dsh-paper-trail",
+        "commit": "549467a39b46daf24866b544e2cc769cbebb5be4"
+      },
+      "manifestSha256": "ec5c6fa35a83197c656328c4c9e7509d564d9e1919d911b127ef300ad7f94dd9",
+      "manifestUrl": "https://github.com/HarperGo/dsh-paper-trail/blob/549467a39b46daf24866b544e2cc769cbebb5be4/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.3.0-rc.4 <0.4.0-0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": false,
+      "plugin": {
+        "name": "dsh-paper-trail",
+        "versions": [
+          {
+            "version": "0.2.0",
+            "publishTimestamp": 1797927774,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/HarperGo/dsh-paper-trail",
+              "commit": "549467a39b46daf24866b544e2cc769cbebb5be4"
+            },
+            "engines": {
+              "dsh": ">=0.3.0-rc.4 <0.4.0-0"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/HarperGo/dsh-paper-trail",
+    "commit": "549467a39b46daf24866b544e2cc769cbebb5be4",
+    "releaseTags": 2,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-23T20:53:21.269Z"
+}

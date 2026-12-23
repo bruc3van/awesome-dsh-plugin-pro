@@ -1,0 +1,66 @@
+{
+  "full_name": "SAS-159/dsh-evidence-audit",
+  "originalPosition": 199,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 199,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-23T20:54:19.085Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "dddd3e72870753a70e73b73c469a18361272b525866c489069ad8ec81fa0c87b",
+      "url": "https://github.com/SAS-159/dsh-evidence-audit/blob/e8b625c807cfcf03c0204f0d09283f91cc61c396/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-evidence-audit",
+      "version": "0.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/SAS-159/dsh-evidence-audit",
+        "commit": "e8b625c807cfcf03c0204f0d09283f91cc61c396"
+      },
+      "manifestSha256": "76c2aa776b6cb630fb1520962ee8b8d014316f8f5316dee82de92f135e457c9f",
+      "manifestUrl": "https://github.com/SAS-159/dsh-evidence-audit/blob/e8b625c807cfcf03c0204f0d09283f91cc61c396/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-evidence-audit",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1794655419,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/SAS-159/dsh-evidence-audit",
+              "commit": "e8b625c807cfcf03c0204f0d09283f91cc61c396"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/SAS-159/dsh-evidence-audit",
+    "commit": "e8b625c807cfcf03c0204f0d09283f91cc61c396",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-23T20:54:20.758Z"
+}

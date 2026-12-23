@@ -1,0 +1,165 @@
+{
+  "full_name": "RedPig-yj/dsh-poor-agent",
+  "originalPosition": 141,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 141,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-23T20:53:59.020Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "30f85f5c7b7262b813f28d0d1196404aa02e6671eb891729848e8bd7384ba743",
+      "url": "https://github.com/RedPig-yj/dsh-poor-agent/blob/58e9131add37935be7e5b3b376de56756031d04c/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "https://github.com/RedPig-yj/dsh-poor-agent#v3.1.0",
+          "command": "dsh plugin --profile desktop add \"github:RedPig-yj/dsh-poor-agent#v3.1.0\"",
+          "profile": "desktop"
+        }
+      ]
+    },
+    {
+      "path": "README.zh-CN.md",
+      "sha256": "6e4914e733a4a9055ea1941839ae88afe205b20d487607b5cf341d2183c081dc",
+      "url": "https://github.com/RedPig-yj/dsh-poor-agent/blob/58e9131add37935be7e5b3b376de56756031d04c/README.zh-CN.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "https://github.com/RedPig-yj/dsh-poor-agent#v3.1.0",
+          "command": "dsh plugin --profile desktop add \"github:RedPig-yj/dsh-poor-agent#v3.1.0\"",
+          "profile": "desktop"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-poor-agent",
+      "version": "3.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/RedPig-yj/dsh-poor-agent",
+        "commit": "58e9131add37935be7e5b3b376de56756031d04c"
+      },
+      "manifestSha256": "20f6e043ff7005fce131e0c3f39e800d8f7cdaa328f2eaa81af4ce7ded40f4a1",
+      "manifestUrl": "https://github.com/RedPig-yj/dsh-poor-agent/blob/58e9131add37935be7e5b3b376de56756031d04c/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-poor-agent",
+        "versions": [
+          {
+            "version": "3.1.0",
+            "publishTimestamp": 1796693637,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/RedPig-yj/dsh-poor-agent",
+              "commit": "58e9131add37935be7e5b3b376de56756031d04c"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "target": "https://github.com/RedPig-yj/dsh-poor-agent#v3.1.0",
+      "origin": "git_target",
+      "name": "dsh-poor-agent",
+      "status": "eligible_metadata",
+      "plugin": {
+        "name": "dsh-poor-agent",
+        "title": {
+          "en": "Poor Agent",
+          "zh": "Poor Agent"
+        },
+        "description": {
+          "en": "Split work into tickets and run each in an isolated Worker Session, while the Router dispatches, aggregates, and follows up.",
+          "zh": "把工作拆成工单，派给独立 Worker 会话并行执行，结果自动回流：Router 只负责拆单、汇总与追问。"
+        },
+        "author": "RedPig-yj",
+        "homepage": "https://github.com/RedPig-yj/dsh-poor-agent#readme",
+        "repository": {
+          "url": "https://github.com/RedPig-yj/dsh-poor-agent"
+        },
+        "metadata": {
+          "keywords": [
+            "dsh",
+            "dsh-plugin",
+            "deepseek-harness",
+            "poor-agent",
+            "router",
+            "worker",
+            "ticket",
+            "subagent",
+            "orchestration"
+          ]
+        },
+        "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCIgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IlBvb3IgQWdlbnQiPjxyZWN0IHg9IjAiIHk9IjAiIHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgcng9IjE0IiBmaWxsPSIjMGY3NjZlIi8+PGNpcmNsZSBjeD0iMzIiIGN5PSIxOCIgcj0iNyIgZmlsbD0iI2ZmZmZmZiIvPjxjaXJjbGUgY3g9IjE4IiBjeT0iNDQiIHI9IjYiIGZpbGw9IiM1ZWVhZDQiLz48Y2lyY2xlIGN4PSI0NiIgY3k9IjQ0IiByPSI2IiBmaWxsPSIjNWVlYWQ0Ii8+PHBhdGggZD0iTTMyIDI1djhNMzIgMzNsLTEwIDZNMzIgMzNsMTAgNiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmZmZmIiBzdHJva2Utd2lkdGg9IjMiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjwvc3ZnPg==",
+        "versions": [
+          {
+            "version": "3.1.0",
+            "publishTimestamp": 1796693637,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/RedPig-yj/dsh-poor-agent",
+              "commit": "58e9131add37935be7e5b3b376de56756031d04c"
+            }
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "path": "",
+          "commit": "58e9131add37935be7e5b3b376de56756031d04c",
+          "name": "dsh-poor-agent",
+          "version": "3.1.0",
+          "url": "https://github.com/RedPig-yj/dsh-poor-agent",
+          "manifestSha256": "20f6e043ff7005fce131e0c3f39e800d8f7cdaa328f2eaa81af4ce7ded40f4a1",
+          "publishTimestamp": 1796693637
+        }
+      ]
+    },
+    {
+      "target": "https://github.com/RedPig-yj/dsh-poor-agent#v3.1.0",
+      "origin": "git_target",
+      "path": "",
+      "commit": "58e9131add37935be7e5b3b376de56756031d04c",
+      "name": "dsh-poor-agent",
+      "version": "3.1.0",
+      "code": "icon_optimized",
+      "status": "invalid_manifest",
+      "reason": "内嵌 SVG 图标精简或转为不超过 72px 的 WebP",
+      "inputSha256": "c29300305484f4c3cfee90ad14cb9df48f612c99199a1441d6c63e124eecc88f",
+      "outputSha256": "13a9c529acc00a2ee0d420010ee9407219bb6acc81b190c1a707eb0cfffa15a8",
+      "inputBytes": 456,
+      "outputBytes": 439
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "https://github.com/RedPig-yj/dsh-poor-agent#v3.1.0",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/RedPig-yj/dsh-poor-agent",
+    "commit": "58e9131add37935be7e5b3b376de56756031d04c",
+    "releaseTags": 3,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-23T20:54:03.263Z"
+}

@@ -1,0 +1,69 @@
+{
+  "full_name": "Qthinoyy/dsh-browser-control-edge",
+  "originalPosition": 90,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 90,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-23T20:53:41.602Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "7197be04342fd4433991090cd7706814d76b8fe7c507a7b016bdd0ff77345713",
+      "url": "https://github.com/Qthinoyy/dsh-browser-control-edge/blob/040cdbcfc40f9b74d85be5c3adbee6057e5c3d5a/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@ouyangqiusheng/dsh-browser-control-edge",
+      "version": "3.7.5",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Qthinoyy/dsh-browser-control-edge",
+        "commit": "040cdbcfc40f9b74d85be5c3adbee6057e5c3d5a"
+      },
+      "manifestSha256": "cd90781055e66b0fd0cff652136170f3fd0ac85bba80f427561d674f008ddab7",
+      "manifestUrl": "https://github.com/Qthinoyy/dsh-browser-control-edge/blob/040cdbcfc40f9b74d85be5c3adbee6057e5c3d5a/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.2-rc.5 <0.3.0-0 || >=0.3.0-0 <0.4.0-0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "@ouyangqiusheng/dsh-browser-control-edge",
+        "versions": [
+          {
+            "version": "3.7.5",
+            "publishTimestamp": 1797848150,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Qthinoyy/dsh-browser-control-edge",
+              "commit": "040cdbcfc40f9b74d85be5c3adbee6057e5c3d5a"
+            },
+            "engines": {
+              "dsh": ">=0.2.2-rc.5 <0.3.0-0 || >=0.3.0-0 <0.4.0-0"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Qthinoyy/dsh-browser-control-edge",
+    "commit": "040cdbcfc40f9b74d85be5c3adbee6057e5c3d5a",
+    "releaseTags": 5,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-23T20:53:43.216Z"
+}

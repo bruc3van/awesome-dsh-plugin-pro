@@ -1,0 +1,189 @@
+{
+  "full_name": "RiSASic/dsh-webdemo-chatds",
+  "originalPosition": 161,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 161,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-23T20:54:06.040Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "2c04cce7bd85b34b3e6c90ea3bb3e536108a89bd1b2f39617be2b8c7b1a4dbff",
+      "url": "https://github.com/RiSASic/dsh-webdemo-chatds/blob/d64f2bdce25c1b9131840df194b352527bdc9a1b/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "dsh-webdemo-chatds",
+          "command": "dsh plugin --profile web add dsh-webdemo-chatds",
+          "profile": "web"
+        }
+      ]
+    },
+    {
+      "path": "README.zh-CN.md",
+      "sha256": "b7a269c1cd4ef9d2a5c210e84e8e50ab77bc2f161a7e2200617a6176fc1362c8",
+      "url": "https://github.com/RiSASic/dsh-webdemo-chatds/blob/d64f2bdce25c1b9131840df194b352527bdc9a1b/README.zh-CN.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "dsh-webdemo-chatds",
+          "command": "dsh plugin --profile web add dsh-webdemo-chatds",
+          "profile": "web"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-webdemo-chatds",
+      "version": "0.13.1",
+      "path": "packages/chat-main",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/RiSASic/dsh-webdemo-chatds",
+        "commit": "d64f2bdce25c1b9131840df194b352527bdc9a1b",
+        "path": "packages/chat-main"
+      },
+      "manifestSha256": "b77854a9a9a3a9f3878d691f32f26294a81edb9b54ea7b852902450c27651234",
+      "manifestUrl": "https://github.com/RiSASic/dsh-webdemo-chatds/blob/d64f2bdce25c1b9131840df194b352527bdc9a1b/packages/chat-main/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.3.0-rc.2 <0.4.0-0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": false,
+      "plugin": {
+        "name": "dsh-webdemo-chatds",
+        "versions": [
+          {
+            "version": "0.13.1",
+            "publishTimestamp": 1797312893,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/RiSASic/dsh-webdemo-chatds",
+              "commit": "d64f2bdce25c1b9131840df194b352527bdc9a1b",
+              "path": "packages/chat-main"
+            },
+            "engines": {
+              "dsh": ">=0.3.0-rc.2 <0.4.0-0"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-chat-workspace-sidecar",
+      "version": "0.1.1",
+      "path": "packages/chat-sidecar",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/RiSASic/dsh-webdemo-chatds",
+        "commit": "d64f2bdce25c1b9131840df194b352527bdc9a1b",
+        "path": "packages/chat-sidecar"
+      },
+      "manifestSha256": "b04efb35017782d8b9045617177fa8b26c0586632a726ad53a49c25bd4310ea3",
+      "manifestUrl": "https://github.com/RiSASic/dsh-webdemo-chatds/blob/d64f2bdce25c1b9131840df194b352527bdc9a1b/packages/chat-sidecar/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.2-rc.3 <0.4.0-0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-chat-workspace-sidecar",
+        "versions": [
+          {
+            "version": "0.1.1",
+            "publishTimestamp": 1797312893,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/RiSASic/dsh-webdemo-chatds",
+              "commit": "d64f2bdce25c1b9131840df194b352527bdc9a1b",
+              "path": "packages/chat-sidecar"
+            },
+            "engines": {
+              "dsh": ">=0.2.2-rc.3 <0.4.0-0"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "target": "dsh-webdemo-chatds",
+      "origin": "npm",
+      "name": "dsh-webdemo-chatds",
+      "status": "eligible_metadata",
+      "plugin": {
+        "name": "dsh-webdemo-chatds",
+        "title": "dsh-webdemo-chatds",
+        "description": "dsh-webdemo-ChatDS — ChatDS Main 与 Agent Side Chat",
+        "author": "Ritacuk",
+        "homepage": "https://github.com/Ritacuk/dsh-webdemo-chatds#readme",
+        "repository": {
+          "url": "https://github.com/Ritacuk/dsh-webdemo-chatds"
+        },
+        "versions": [
+          {
+            "version": "0.13.1",
+            "publishTimestamp": 1797313526,
+            "source": {
+              "type": "npm"
+            },
+            "engines": {
+              "dsh": ">=0.3.0-rc.2 <0.4.0-0"
+            }
+          },
+          {
+            "version": "0.12.6",
+            "publishTimestamp": 1796880809,
+            "source": {
+              "type": "npm"
+            },
+            "engines": {
+              "dsh": ">=0.2.2-rc.3 <0.2.3-0"
+            }
+          }
+        ]
+      },
+      "registrySha256": "063cbe7d619084d59b62ed071fa26248d4a6968a5d536b384ad725da3907a87d",
+      "evidence": [
+        {
+          "name": "dsh-webdemo-chatds",
+          "version": "0.13.1",
+          "tarball": "https://registry.npmjs.org/dsh-webdemo-chatds/-/dsh-webdemo-chatds-0.13.1.tgz",
+          "integrity": "sha512-+nMTGh3prIH2K4idfmEqsrAZw3mTR2dJ6nfoLCF3DGkS4l2oqqChgU2DaF3hiwPEAW3d/1JD1/t7FyBIKqOhDg=="
+        },
+        {
+          "name": "dsh-webdemo-chatds",
+          "version": "0.12.6",
+          "tarball": "https://registry.npmjs.org/dsh-webdemo-chatds/-/dsh-webdemo-chatds-0.12.6.tgz",
+          "integrity": "sha512-aUtblVXB5QwayMb9jJbp58UWn/t8vQVVlbY07PuQB9OG/M1kAZP071E1HIaj91lUywywl+GQ8JOJTyFyvVNuEQ=="
+        }
+      ],
+      "diagnostics": [],
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "dsh-webdemo-chatds",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/RiSASic/dsh-webdemo-chatds",
+    "commit": "d64f2bdce25c1b9131840df194b352527bdc9a1b",
+    "releaseTags": 19,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-23T20:54:10.263Z"
+}

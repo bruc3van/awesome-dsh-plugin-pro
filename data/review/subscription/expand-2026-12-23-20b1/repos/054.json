@@ -1,0 +1,147 @@
+{
+  "full_name": "QIC-9821/dsh-memory-tide",
+  "originalPosition": 54,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 54,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-23T20:53:31.005Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "a55db476aa098132b9c1346847e2e7a9e23596e8349e1cafdef6744f4077a4aa",
+      "url": "https://github.com/QIC-9821/dsh-memory-tide/blob/36fcb6deb1e729edee237362cf65697f453b47e3/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "dsh-memory-tide",
+          "command": "dsh plugin --profile desktop add dsh-memory-tide",
+          "profile": "desktop"
+        },
+        {
+          "install": "https://github.com/QIC-9821/dsh-memory-tide",
+          "command": "dsh plugin --profile desktop add github:QIC-9821/dsh-memory-tide",
+          "profile": "desktop"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-memory-tide",
+      "version": "0.2.12",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/QIC-9821/dsh-memory-tide",
+        "commit": "36fcb6deb1e729edee237362cf65697f453b47e3"
+      },
+      "manifestSha256": "4d23447c6f44c3182644058692e57b420311d87c90c7f5f979b9401b0d0e3ec7",
+      "manifestUrl": "https://github.com/QIC-9821/dsh-memory-tide/blob/36fcb6deb1e729edee237362cf65697f453b47e3/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-memory-tide",
+        "versions": [
+          {
+            "version": "0.2.12",
+            "publishTimestamp": 1795692878,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/QIC-9821/dsh-memory-tide",
+              "commit": "36fcb6deb1e729edee237362cf65697f453b47e3"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "target": "dsh-memory-tide",
+      "origin": "npm",
+      "name": "dsh-memory-tide",
+      "status": "eligible_metadata",
+      "plugin": {
+        "name": "dsh-memory-tide",
+        "title": "dsh-memory-tide",
+        "description": "Automatic forgetting curve for DSH memory: Ebbinghaus exponential, additive or custom-expression TTL with spaced reset, hot/cold archive, duplicate merging, a standalone memory file, discovery for new stores, and a memory board.",
+        "author": "QIC-9821",
+        "homepage": "https://github.com/QIC-9821/dsh-memory-tide#readme",
+        "repository": {
+          "url": "https://github.com/QIC-9821/dsh-memory-tide"
+        },
+        "metadata": {
+          "keywords": [
+            "dsh",
+            "dsh-plugin",
+            "memory",
+            "forgetting-curve",
+            "archive",
+            "merge"
+          ]
+        },
+        "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBhcmlhLWhpZGRlbj0idHJ1ZSI+PHBhdGggZD0iTTEyIDEzLjFDOC41IDEyLjQgNS45IDEwLjMgNSA2LjhjLS4yLS44LjQtMS40IDEuMi0xLjIgMy4xLjggNS4yIDIuNSA1LjggNC42LjYtMi4xIDIuNy0zLjggNS44LTQuNi44LS4yIDEuNC40IDEuMiAxLjItLjkgMy41LTMuNSA1LjYtNyA2LjNaIiBmaWxsPSJjdXJyZW50Q29sb3IiLz48cGF0aCBkPSJNMTIgMTMuNnYzLjEiIHN0cm9rZT0iY3VycmVudENvbG9yIiBzdHJva2Utd2lkdGg9IjEuNyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PHBhdGggZD0iTTMuNyAxOC4zYzEuNC0xLjMgMi44LTEuMyA0LjIgMHMyLjggMS4zIDQuMiAwIDIuOC0xLjMgNC4yIDAgMi44IDEuMyA0LjIgMCIgc3Ryb2tlPSJjdXJyZW50Q29sb3IiIHN0cm9rZS13aWR0aD0iMS43IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cGF0aCBkPSJNNS40IDIxLjRjMS4yLTEuMSAyLjQtMS4xIDMuNiAwczIuNCAxLjEgMy42IDAgMi40LTEuMSAzLjYgMCIgc3Ryb2tlPSJjdXJyZW50Q29sb3IiIHN0cm9rZS13aWR0aD0iMS41IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIG9wYWNpdHk9Ii41NSIvPjwvc3ZnPg==",
+        "versions": [
+          {
+            "version": "0.2.13",
+            "publishTimestamp": 1795695082,
+            "source": {
+              "type": "npm"
+            }
+          }
+        ]
+      },
+      "registrySha256": "e558d96e0cab5d9abaac4df13077713c386fe676fa22eeda065de222ee863f08",
+      "evidence": [
+        {
+          "name": "dsh-memory-tide",
+          "version": "0.2.13",
+          "tarball": "https://registry.npmjs.org/dsh-memory-tide/-/dsh-memory-tide-0.2.13.tgz",
+          "integrity": "sha512-Sz+TvhMxInFkB0anP4DOY9Lz5Of5WJ17y/HHmvxeIaxUP46Zc8/iMSMNGba6xR6JDL2PYFkWPwphYis/vOlB6A=="
+        }
+      ],
+      "diagnostics": [
+        {
+          "name": "dsh-memory-tide",
+          "code": "icon_optimized",
+          "status": "info",
+          "reason": "内嵌 SVG 图标精简或转为不超过 72px 的 WebP",
+          "inputSha256": "5320e51a1ee0845d83c6527e445d835d8081d12a7851edfad9f22c7b745251f6",
+          "outputSha256": "d7064529c75c9f83963a67667efa5c3b5c444ad753e7e0ca343ff362012169c6",
+          "inputBytes": 738,
+          "outputBytes": 724
+        }
+      ],
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "dsh-memory-tide",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    },
+    {
+      "code": "documented_target_not_mapped",
+      "target": "https://github.com/QIC-9821/dsh-memory-tide",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/QIC-9821/dsh-memory-tide",
+    "commit": "36fcb6deb1e729edee237362cf65697f453b47e3",
+    "releaseTags": 11,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-23T20:53:32.747Z"
+}

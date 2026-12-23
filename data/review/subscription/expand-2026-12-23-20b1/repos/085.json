@@ -1,0 +1,43 @@
+{
+  "full_name": "Qithonic/dsh-plugin-phone-helper",
+  "originalPosition": 85,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 85,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-23T20:53:40.365Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "062c3a18354312d815819c7eb2cfa3a7eaef99397d48e2113589ad9335303dc6",
+      "url": "https://github.com/Qithonic/dsh-plugin-phone-helper/blob/78bec9279fc001e89b34e1f0781d4e8e8261b005/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Qithonic/dsh-plugin-phone-helper",
+    "commit": "78bec9279fc001e89b34e1f0781d4e8e8261b005",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "rootManifest": {
+    "name": "@qithonic/dsh-plugin-phone-helper",
+    "version": "0.1.0",
+    "dsh": {
+      "bundle": "./src/index.ts",
+      "client": "./src/client/index.tsx"
+    },
+    "engines": null
+  },
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-23T20:53:42.011Z"
+}

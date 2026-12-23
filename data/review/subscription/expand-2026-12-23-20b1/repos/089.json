@@ -1,0 +1,140 @@
+{
+  "full_name": "QqiqiQ/dsh-use-your-real-browser",
+  "originalPosition": 89,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 89,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-23T20:53:41.378Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "de74c025c0d2b2061155b1e879de59234e310550d2d1df6439e85e2b3dfe8162",
+      "url": "https://github.com/QqiqiQ/dsh-use-your-real-browser/blob/8fa4a7baa893bf4e537a7852e5a3c779440ce506/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "dsh-use-your-real-browser",
+          "command": "dsh plugin add dsh-use-your-real-browser",
+          "profile": "default"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-use-your-real-browser",
+      "version": "0.1.1",
+      "path": "sighthand-dsh",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/QqiqiQ/dsh-use-your-real-browser",
+        "commit": "8fa4a7baa893bf4e537a7852e5a3c779440ce506",
+        "path": "sighthand-dsh"
+      },
+      "manifestSha256": "2b199536ef443292a5402c425b7e9580fa5c4b79c63935a53b63cb1d40007d94",
+      "manifestUrl": "https://github.com/QqiqiQ/dsh-use-your-real-browser/blob/8fa4a7baa893bf4e537a7852e5a3c779440ce506/sighthand-dsh/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-use-your-real-browser",
+        "versions": [
+          {
+            "version": "0.1.1",
+            "publishTimestamp": 1797159207,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/QqiqiQ/dsh-use-your-real-browser",
+              "commit": "8fa4a7baa893bf4e537a7852e5a3c779440ce506",
+              "path": "sighthand-dsh"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "target": "dsh-use-your-real-browser",
+      "origin": "npm",
+      "name": "dsh-use-your-real-browser",
+      "status": "eligible_metadata",
+      "plugin": {
+        "name": "dsh-use-your-real-browser",
+        "title": "dsh-use-your-real-browser",
+        "description": "Use Your Real Browser (SightHand) — lets a DSH agent see and drive the real Chrome you are logged into, through the bundled MV3 extension, with a human-side panel for review.",
+        "author": "QqiqiQ",
+        "homepage": "https://github.com/QqiqiQ/dsh-use-your-real-browser#readme",
+        "repository": {
+          "url": "https://github.com/QqiqiQ/dsh-use-your-real-browser"
+        },
+        "metadata": {
+          "keywords": [
+            "dsh",
+            "dsh-plugin",
+            "browser",
+            "chrome-extension",
+            "computer-use",
+            "browser-automation",
+            "screenshot"
+          ]
+        },
+        "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA5NiA5NiIgd2lkdGg9Ijk2IiBoZWlnaHQ9Ijk2IiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IlVzZSBZb3VyIFJlYWwgQnJvd3NlciI+PHJlY3Qgd2lkdGg9Ijk2IiBoZWlnaHQ9Ijk2IiByeD0iMjIiIGZpbGw9IiM0ZjdjZmYiLz48cmVjdCB4PSIxOSIgeT0iMjEiIHdpZHRoPSI1OCIgaGVpZ2h0PSI1NCIgcng9IjciIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2ZmZmZmZiIgc3Ryb2tlLXdpZHRoPSI1IiBvcGFjaXR5PSIwLjkyIi8+PGxpbmUgeDE9IjE5IiB5MT0iMzQiIHgyPSI3NyIgeTI9IjM0IiBzdHJva2U9IiNmZmZmZmYiIHN0cm9rZS13aWR0aD0iNSIgb3BhY2l0eT0iMC45MiIvPjxjaXJjbGUgY3g9IjI3LjUiIGN5PSIyNy41IiByPSIyLjYiIGZpbGw9IiNmZmZmZmYiLz48Y2lyY2xlIGN4PSIzNyIgY3k9IjI3LjUiIHI9IjIuNiIgZmlsbD0iI2ZmZmZmZiIgb3BhY2l0eT0iMC43NSIvPjxwYXRoIGQ9Ik0zMSA1NyBRNDggNDEgNjUgNTcgUTQ4IDczIDMxIDU3IFoiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2ZmZmZmZiIgc3Ryb2tlLXdpZHRoPSI1IiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PGNpcmNsZSBjeD0iNDgiIGN5PSI1NyIgcj0iNS41IiBmaWxsPSIjZmZmZmZmIi8+PC9zdmc+",
+        "versions": [
+          {
+            "version": "0.1.1",
+            "publishTimestamp": 1797159394,
+            "source": {
+              "type": "npm"
+            }
+          }
+        ]
+      },
+      "registrySha256": "912f26c2fed44838dc25364a3861444f6ed63bacfa001f60645ff31c37ac01e1",
+      "evidence": [
+        {
+          "name": "dsh-use-your-real-browser",
+          "version": "0.1.1",
+          "tarball": "https://registry.npmjs.org/dsh-use-your-real-browser/-/dsh-use-your-real-browser-0.1.1.tgz",
+          "integrity": "sha512-0hhyrSUTB+EYen/ysJ7vK1VS7qvY8a6L+OIOOtBmM3XgLrxMDhyE9n1RdibtV6sFPwI05kbDh4GCaAResIpEDA=="
+        }
+      ],
+      "diagnostics": [
+        {
+          "name": "dsh-use-your-real-browser",
+          "code": "icon_optimized",
+          "status": "info",
+          "reason": "内嵌 SVG 图标精简或转为不超过 72px 的 WebP",
+          "inputSha256": "13f649a5729760f751d58bad833202366982fa987e2b54e7b6475721b20c69a3",
+          "outputSha256": "39d5234de7c661667cc301bb9f009654004064dd225d97d84b3e7da2d85c7d2e",
+          "inputBytes": 692,
+          "outputBytes": 669
+        }
+      ],
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "dsh-use-your-real-browser",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/QqiqiQ/dsh-use-your-real-browser",
+    "commit": "8fa4a7baa893bf4e537a7852e5a3c779440ce506",
+    "releaseTags": 2,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-23T20:53:43.424Z"
+}

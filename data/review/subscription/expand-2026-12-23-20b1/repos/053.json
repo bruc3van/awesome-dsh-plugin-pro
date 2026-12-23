@@ -1,0 +1,77 @@
+{
+  "full_name": "QHY2333/dsh-restart",
+  "originalPosition": 53,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 53,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-23T20:53:30.523Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "ea3f00c0f453cca56678a4b4df974ee5ed7cd77f673288a06958bbfcf63e694c",
+      "url": "https://github.com/QHY2333/dsh-restart/blob/94de6671b1a7b2e267f8e34cf149d31c6fee8b70/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.zh.md",
+      "sha256": "6261746fc333ade514891b8bb21d461078e6bf574093e76de4bd3df1c16e6b0d",
+      "url": "https://github.com/QHY2333/dsh-restart/blob/94de6671b1a7b2e267f8e34cf149d31c6fee8b70/README.zh.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@qhy2333/dsh-restart",
+      "version": "1.0.2",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/QHY2333/dsh-restart",
+        "commit": "94de6671b1a7b2e267f8e34cf149d31c6fee8b70"
+      },
+      "manifestSha256": "ad09f841a4f5bc3511e3adfb6d86e6087e61aceb9cadb58fc63e438bd509a3e9",
+      "manifestUrl": "https://github.com/QHY2333/dsh-restart/blob/94de6671b1a7b2e267f8e34cf149d31c6fee8b70/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.2-rc.1 <0.3.0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "@qhy2333/dsh-restart",
+        "versions": [
+          {
+            "version": "1.0.2",
+            "publishTimestamp": 1794500486,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/QHY2333/dsh-restart",
+              "commit": "94de6671b1a7b2e267f8e34cf149d31c6fee8b70"
+            },
+            "engines": {
+              "dsh": ">=0.2.2-rc.1 <0.3.0"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/QHY2333/dsh-restart",
+    "commit": "94de6671b1a7b2e267f8e34cf149d31c6fee8b70",
+    "releaseTags": 3,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-23T20:53:32.426Z"
+}

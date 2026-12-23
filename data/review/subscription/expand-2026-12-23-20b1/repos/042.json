@@ -1,0 +1,69 @@
+{
+  "full_name": "OverNaive/dsh-session-manager",
+  "originalPosition": 42,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 42,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-23T20:53:27.169Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "12e48862bfc03f12d987a843eff92f9f6059e09fb433ac39b47c317e627cd610",
+      "url": "https://github.com/OverNaive/dsh-session-manager/blob/cfed8e6ddb2c9978261249d79a1493e35f51ae7b/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@overnaive/dsh-session-manager",
+      "version": "2.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/OverNaive/dsh-session-manager",
+        "commit": "cfed8e6ddb2c9978261249d79a1493e35f51ae7b"
+      },
+      "manifestSha256": "b1564a658269f28d041a7a98dc7c5f70e27ad2939e65d09ca88ad6082b45418b",
+      "manifestUrl": "https://github.com/OverNaive/dsh-session-manager/blob/cfed8e6ddb2c9978261249d79a1493e35f51ae7b/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.4.0-alpha.1",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": false,
+      "plugin": {
+        "name": "@overnaive/dsh-session-manager",
+        "versions": [
+          {
+            "version": "2.1.0",
+            "publishTimestamp": 1798048249,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/OverNaive/dsh-session-manager",
+              "commit": "cfed8e6ddb2c9978261249d79a1493e35f51ae7b"
+            },
+            "engines": {
+              "dsh": ">=0.4.0-alpha.1"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/OverNaive/dsh-session-manager",
+    "commit": "cfed8e6ddb2c9978261249d79a1493e35f51ae7b",
+    "releaseTags": 6,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-23T20:53:28.784Z"
+}

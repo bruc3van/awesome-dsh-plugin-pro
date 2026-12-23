@@ -1,0 +1,69 @@
+{
+  "full_name": "QuTongxi/dsh-pvz",
+  "originalPosition": 97,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 97,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-23T20:53:43.628Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "78bdaf5dfd72d78db15c76576b9a2d5ffa2694113efa60e1bb851e6a0d65414f",
+      "url": "https://github.com/QuTongxi/dsh-pvz/blob/7cacc648cffe1c0b58e3d557d5a9ad30959233bb/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-pvz",
+      "version": "0.3.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/QuTongxi/dsh-pvz",
+        "commit": "7cacc648cffe1c0b58e3d557d5a9ad30959233bb"
+      },
+      "manifestSha256": "34284e46c36c30507c97ec7c6e254aed10c8180cff8e8edd7a5353e32fe20d1d",
+      "manifestUrl": "https://github.com/QuTongxi/dsh-pvz/blob/7cacc648cffe1c0b58e3d557d5a9ad30959233bb/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.2-rc.3 <0.3.0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-pvz",
+        "versions": [
+          {
+            "version": "0.3.0",
+            "publishTimestamp": 1795269613,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/QuTongxi/dsh-pvz",
+              "commit": "7cacc648cffe1c0b58e3d557d5a9ad30959233bb"
+            },
+            "engines": {
+              "dsh": ">=0.2.2-rc.3 <0.3.0"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/QuTongxi/dsh-pvz",
+    "commit": "7cacc648cffe1c0b58e3d557d5a9ad30959233bb",
+    "releaseTags": 3,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-23T20:53:45.184Z"
+}
