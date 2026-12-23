@@ -46,48 +46,48 @@ No extra plugin required — add the curated index directly to DSH's built-in Di
 ## 🗺️ Ecosystem at a glance
 
 <!-- dsh:panorama:start -->
-As of 2026-12-22 the catalog lists **37,388** verified repositories. Here is the shape of it:
+As of 2026-12-22 the catalog lists **37,695** verified repositories. Here is the shape of it:
 
 ```mermaid
 mindmap
-  root((DSH ecosystem 37388))
-    UI and experience · 9297
+  root((DSH ecosystem 37695))
+    UI and experience · 9383
       Usage and billing panels
       Sidebar workbenches
       Skins and desktop pets
       Notifications and input
-    Agents automation workflows · 6239
+    Agents automation workflows · 6305
       Session and context management
       Scheduled loops and event wakeups
       Approval budget and checkpoints
-    Developer tools · 5889
+    Developer tools · 5942
       Git and diff
       Model gateways and keys
       Debugging and diagnostics
-    Utilities and more · 4200
+    Utilities and more · 4222
       Files and encodings
       Format conversion
-    Design media and vision · 2570
-      Image understanding and OCR
-      Design canvas and UI restoration
-      Speech synthesis and recognition
-    Knowledge and research · 2570
+    Knowledge and research · 2593
       Knowledge bases and cross-session memory
       Deep research
       Academia and math
-    Integrations and sharing · 2217
+    Design media and vision · 2586
+      Image understanding and OCR
+      Design canvas and UI restoration
+      Speech synthesis and recognition
+    Integrations and sharing · 2231
       Chat import and sharing
       Remote access
       IM and external integrations
-    Ecosystem and resources · 1956
+    Ecosystem and resources · 1967
       Plugin markets and registries
       Skill libraries and plugin managers
       Templates and scaffolds
-    Web and browser · 1230
+    Web and browser · 1238
       Browser bridge and page control
       Web search with citations
       Archiving and web forensics
-    Multi-agent orchestration · 1220
+    Multi-agent orchestration · 1228
       Subagents and orchestration boards
       Fleets and agent teams
       Role division and acceptance checks
@@ -356,14 +356,14 @@ Screened recent projects, updated from time to time:
 
 | Project | Description | Created |
 | --- | --- | --- |
-| [wildcrane-ai/wildcrane](https://github.com/wildcrane-ai/wildcrane) | Defines personal AI workflows in STUDIO.md with visual previews and human checkpoints, driving local coding agents. | 2026-07-10 |
-| [chameleonn4/lab-study](https://github.com/chameleonn4/lab-study) | Repository learning plugin: restate first, then explain, with Feynman-style quiz questions and a cross-session mastery ledger across three difficulty tiers. | 2026-12-16 |
-| [wysl/dsh-sticky-wall](https://github.com/wysl/dsh-sticky-wall) | Manages TODOs, schedules and recurring tasks as a sticky-note wall in the right sidebar, with subtasks, dependency links, multi-device sync and undo. | 2026-11-27 |
-| [zhiyi799/dsh-plugin-sentry](https://github.com/zhiyi799/dsh-plugin-sentry) | Statically audits DSH plugins before installation, reporting an A-F risk grade, permission inventory and line-level evidence, plus an HTML report. | 2026-12-21 |
-| [alvinxx1123/dsh-agent-takeover](https://github.com/alvinxx1123/dsh-agent-takeover) | Compresses session logs from Codex, Claude Code, Gemini CLI and others into handoff capsules to continue work in DSH. | 2026-12-21 |
-| [GIT121995/dsh-readkit](https://github.com/GIT121995/dsh-readkit) | Splits local EPUB/PDF/DOCX files into searchable chapters with Feynman-style reading, translation, a word book and an FSRS review panel. | 2026-12-21 |
-| [ByteArbor/dsh-whale-isle-wallpaper](https://github.com/ByteArbor/dsh-whale-isle-wallpaper) | A wallpaper library and UI styling workbench for DSH: local and animated wallpapers, per-element style tweaks and reading local Steam wallpaper projects. | 2026-12-19 |
-| [Godsing/dsh-hotkey-popout](https://github.com/Godsing/dsh-hotkey-popout) | Summons a floating DSH window from any macOS app with a global hotkey; can pin, auto-start a new session and remember window position. | 2026-11-17 |
+| [yistar04/dsh-chatgpt-bridge](https://github.com/yistar04/dsh-chatgpt-bridge) | Local MCP tunnel letting ChatGPT Web create, view, continue and supervise DSH sessions and approvals while keeping the host's safety boundaries. | 2026-08-14 |
+| [ThinkArtWork/Print3D](https://github.com/ThinkArtWork/Print3D) | Self-hosted 3D-printing MCP server covering parametric CAD, Blender generation, slicing and live printer control. | 2026-11-13 |
+| [yistar04/dsh-requirements-alignment](https://github.com/yistar04/dsh-requirements-alignment) | Pins user intent as a requirements baseline and interrupts long tasks with confirmation questions on scope or architecture changes, in auto or manual mode. | 2026-08-14 |
+| [3xzn/dsh-inquiry](https://github.com/3xzn/dsh-inquiry) | Self-directed learning plugin that retrieves past quotes and explanations across sessions, compares answers and traces evidence from a local SQLite learning log. | 2026-12-05 |
+| [ziyu-agile/dsh-plugin-skydive-launcher](https://github.com/ziyu-agile/dsh-plugin-skydive-launcher) | One-click Computer Use launch from the sidebar with a macOS Dynamic Island for app-icon approval, multi-turn steering and cursor trail animation. | 2026-12-21 |
+| [tc-adventureking/Taskflow](https://github.com/tc-adventureking/Taskflow) | Splits requirements into a multi-agent task graph inside DSH, running dependent work and tests in parallel with unified acceptance and a delivery topology view. | 2026-12-21 |
+| [YugosStiano/dsh-hwforge](https://github.com/YugosStiano/dsh-hwforge) | KiCad 10 hardware design workspace with unit annotations, prompts and a task mailbox, plus reviewable PCB changes checked with DRC. | 2026-12-22 |
+| [AkameKaga/navi](https://github.com/AkameKaga/navi) | Hands your local Chrome/Edge to an agent via an MV3 extension and zero-dependency MCP bridge for DOM reading, clicks, forms and scrolling, pausable anytime. | 2026-12-04 |
 
 
 ## 📣 Author showcase
@@ -395,7 +395,7 @@ Self-submitted recommendations from plugin authors, following the [contributing 
 - **Market data (npm feed):** [awesome-dsh-plugin-feed](https://www.npmjs.com/package/awesome-dsh-plugin-feed) publishes `market-catalog-v4.json` (schema 4 compact catalog with install status and mappings, the subscription, and editorial picks) and `packages.json` (the install-mapping source). It is projected by `scripts/safe-market-catalog.mjs`, packaged by `publish-npm-feed.mjs`, and mirrored through npmmirror. Schema 3 has been retired. See the [consumer specification](https://github.com/bruc3van/dsh-market-pro/blob/master/docs/market-json-spec.md).
 - **Chinese by default, bilingual:** native readability for the main audience, with a dedicated English entry point.
 
-As of 2026-12-22, the catalog lists **37,388** repositories across **46** primary languages; **34,481** declare a license and **36,887** are neither archived nor disabled (the catalog updates after each review merge — see [CATALOG.md](./CATALOG.md) for current numbers).
+As of 2026-12-22, the catalog lists **37,695** repositories across **46** primary languages; **34,748** declare a license and **37,194** are neither archived nor disabled (the catalog updates after each review merge — see [CATALOG.md](./CATALOG.md) for current numbers).
 
 ## ⚠️ Usage & safety
 

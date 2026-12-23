@@ -4,9 +4,9 @@ DSH 插件全量目录的「网页与浏览器（N–Z）」分册 / The "Web & 
 
 [← 目录总览 / Catalog index](../CATALOG.md) · [中文首页](../README.md) · [English home](../README_EN.md) · [Star Top 200](../TOP200.md) · [JSON data](../data/repositories.json)
 
-- 本册收录 / Entries in this volume: **537**
+- 本册收录 / Entries in this volume: **538**
 - 快照日期 / Snapshot date: **2026-12-22 UTC**
-- 最近人工复核 / Last review merge: **2026-12-22**
+- 最近人工复核 / Last review merge: **2026-12-23**
 
 | Project | Description | Language | Stars | License | Updated |
 | --- | --- | --- | ---: | --- | --- |
@@ -297,6 +297,7 @@ DSH 插件全量目录的「网页与浏览器（N–Z）」分册 / The "Web & 
 | [PolinniZhong/dsh-apradar](https://github.com/PolinniZhong/dsh-apradar) | AI 产品雷达（AI Product Radar）—— DSH 插件：关注公开来源、识别前后变化、查看原始证据、沉淀产品机会。 | JavaScript | 0 | MIT | 2026-10-10 |
 | [publicwww-com/dsh-publicwww](https://github.com/publicwww-com/dsh-publicwww) | DeepSeek Harness plugin: search the source code of hundreds of millions of websites with PublicWWW | — | 0 | MIT | 2026-11-07 |
 | [puciguala/dsh-web-search-custom](https://github.com/puciguala/dsh-web-search-custom) | Use configured DSH model providers and credentials for OpenAI Responses web search. | JavaScript | 0 | Apache-2.0 | 2026-10-19 |
+| [q35888/dsh-browser-mark-z](https://github.com/q35888/dsh-browser-mark-z) | 页面批注 Z — DeepSeek Harness 侧边栏浏览器可视化批注插件：选块评论与 8 手柄可调框选，宿主浮层免疫原生弹窗与虚化遮罩，内置画质/范围/上下文与缓存设置 | JavaScript | 0 | MIT | 2026-12-22 |
 | [qianchuan-ai/channels-download](https://github.com/qianchuan-ai/channels-download) | WeChat Channels video downloader - local parsing, no external API | Python | 0 | NOASSERTION | 2026-12-03 |
 | [qifenglun1/dsh-plugin-rss](https://github.com/qifenglun1/dsh-plugin-rss) | Folo-inspired RSS and Atom reader plugin for DeepSeek Harness: subscriptions, categories, tags, full text, search, OPML, feed discovery, and DeepSeek AI summaries, translation, classification, and article Q&amp;A. | JavaScript | 0 | MIT | 2026-11-13 |
 | [qijin-3/dsh-annotate](https://github.com/qijin-3/dsh-annotate) | Annotate elements in DSH's built-in browser and send feedback into the current conversation. | JavaScript | 0 | MIT | 2026-11-24 |

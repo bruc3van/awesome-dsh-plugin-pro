@@ -4,9 +4,9 @@ DSH 插件全量目录的「Agent、自动化与工作流（N–T）」分册 / 
 
 [← 目录总览 / Catalog index](../CATALOG.md) · [中文首页](../README.md) · [English home](../README_EN.md) · [Star Top 200](../TOP200.md) · [JSON data](../data/repositories.json)
 
-- 本册收录 / Entries in this volume: **1426**
+- 本册收录 / Entries in this volume: **1437**
 - 快照日期 / Snapshot date: **2026-12-22 UTC**
-- 最近人工复核 / Last review merge: **2026-12-22**
+- 最近人工复核 / Last review merge: **2026-12-23**
 
 | Project | Description | Language | Stars | License | Updated |
 | --- | --- | --- | ---: | --- | --- |
@@ -329,6 +329,7 @@ DSH 插件全量目录的「Agent、自动化与工作流（N–T）」分册 / 
 | [Sev7een/dsh-plugin-automations](https://github.com/Sev7een/dsh-plugin-automations) | Scheduled tasks plugin for DeepSeek Harness Web Profile | TypeScript | 2 | MIT | 2026-09-18 |
 | [SFlyee/dsh-computer-use-fixes](https://github.com/SFlyee/dsh-computer-use-fixes) | 基于 988hj7tczd-oss/dsh-computer-use (MIT)的插件社区修复分支：独立虚拟光标、Chromium CDP 通道、常驻 MCP 引擎通道、元素优先点击，13 个工具。 | JavaScript | 2 | MIT | 2026-11-20 |
 | [sgzxs/dsh-global-task-list](https://github.com/sgzxs/dsh-global-task-list) | A global task library plugin for DeepSeek Harness featuring cross-session persistence, a real-time generative-UI browser panel, and subagent job synchronization.DeepSeek Harness 全局任务插件：提供跨会话持久化任务库、生成式 UI (Generative-UI) 悬浮面板及子智能体 (Subagent) 状态自动同步。 | TypeScript | 2 | MIT | 2026-11-05 |
+| [sgzxs/dsh-harness-port](https://github.com/sgzxs/dsh-harness-port) | DeepSeek Harness ?????:???? Agent Harness ???,??????,???????????? Agent,??????????????Harness Port Workbench for DeepSeek Harness - analyze tools from other agent harnesses, create migration plans, and run them with real workspace Agents with Start, Pause, Resume, and Cancel controls. | JavaScript | 2 | MIT | 2026-12-22 |
 | [shellexy/dsh-revise-chan](https://github.com/shellexy/dsh-revise-chan) | 让 dsh 可以修改 AI 回答内容 + 显示大纲悬浮栏：回答署名、修订分支、悬浮大纲 | JavaScript | 2 | MIT | 2026-11-14 |
 | [shinji00222/dsh-incognito-chat](https://github.com/shinji00222/dsh-incognito-chat) | DeepSeek Harness 无痕对话插件：会话只在内存里，不写盘、不进历史 | JavaScript | 2 | MIT | 2026-12-05 |
 | [Shizuku-keop/dsh-micro-inversion-standard](https://github.com/Shizuku-keop/dsh-micro-inversion-standard) | 一个可复用的 DSH Agent Preset：双阶段、Token 精益的编码智能体模式。  核心目标：把模型思维链的起手习惯从 "let me" 翻转为 "we need"，同时把上下文占用与 Token 消耗压到最低，并保持供应商 KV Cache 对未变前缀持续命中。 | JavaScript | 2 | NOASSERTION | 2026-10-17 |
@@ -592,6 +593,7 @@ DSH 插件全量目录的「Agent、自动化与工作流（N–T）」分册 / 
 | [snow-quant-agent/Superagent](https://github.com/snow-quant-agent/Superagent) | Superagent plugin for Deepseek Harness | TypeScript | 1 | MIT | 2026-11-28 |
 | [Socialist-Sister/dsh-survival-mode](https://github.com/Socialist-Sister/dsh-survival-mode) | DeepSeek Harness 生存模式：Minecraft 生存规则 × 真实编码工作的娱乐性 Agent 预设套件 | TypeScript | 1 | NOASSERTION | 2026-09-12 |
 | [SOCOOL666/dsh-global-prompt](https://github.com/SOCOOL666/dsh-global-prompt) | Global prompt (全局提示词) plugin for the agent runtime (DSH). Set it once in Settings → General; injected via ctx.systemPrompt.section() into every new conversation and subagent. Live save, no restart, no context bloat. | JavaScript | 1 | MIT | 2026-11-17 |
+| [SofyNelly/dsh-screen-read-confirm](https://github.com/SofyNelly/dsh-screen-read-confirm) | DSH 读屏门禁：读屏前弹授权确认卡，窗口内放行纯读屏与普通操作，打开应用与删除类操作每次确认（DSH Go 手机操控） | JavaScript | 1 | MIT | 2026-12-22 |
 | [solstice621/dsh-plugin-projectless](https://github.com/solstice621/dsh-plugin-projectless) | DeepSeek Harness chats without selecting a project, with a persistent directory for each session. | TypeScript | 1 | NOASSERTION | 2026-12-04 |
 | [SongMiao-tech/dsh-prompt-optimizer](https://github.com/SongMiao-tech/dsh-prompt-optimizer) | Prompt optimizer plugin for DeepSeek Harness: rewrite a composer draft into a clearer, more executable prompt with one click. | TypeScript | 1 | MIT | 2026-09-27 |
 | [Sora-Taiho/dsh-mcp-tool-dispatch](https://github.com/Sora-Taiho/dsh-mcp-tool-dispatch) | BM25 search and on-demand loading for MCP tools in DeepSeek Harness. | JavaScript | 1 | — | 2026-11-25 |
@@ -713,6 +715,7 @@ DSH 插件全量目录的「Agent、自动化与工作流（N–T）」分册 / 
 | [nevercanner/dsh-cdrive-guard](https://github.com/nevercanner/dsh-cdrive-guard) | DSH 插件：默认拒绝 Agent 向 C 盘写入，人工审批放行，按前缀配置豁免清单，目录转存 D 盘 + Junction 回链 | JavaScript | 0 | MIT | 2026-11-14 |
 | [new-Beginner/dsh-default-prompt](https://github.com/new-Beginner/dsh-default-prompt) | DeepSeek Harness 基础默认系统提示词插件，紧跟在系统提示词之后注入，像 Codex 一样提供核心指导与全局指令 | JavaScript | 0 | MIT | 2026-12-10 |
 | [newreport/dsh-next-session-kit](https://github.com/newreport/dsh-next-session-kit) | Permanently delete archived sessions from the DeepSeek Harness web GUI (purges local session log and projection cache). | JavaScript | 0 | MIT | 2026-12-05 |
+| [Nexlvi/DSH-SM-NV](https://github.com/Nexlvi/DSH-SM-NV) | DSH-SM-NV: Windows desktop control for DeepSeek Harness with Codex-style observation ids, window-bound screenshots/AX trees, background pointer input, frame-diff verification and Esc pause. | PowerShell | 0 | MIT | 2026-12-22 |
 | [NexusAgentX/dsh-advisor](https://github.com/NexusAgentX/dsh-advisor) | dsh plugin bundle porting the rpiv advisor subsystem: an on-demand zero-parameter advisor() tool that forwards the full session to a separately-configured reviewer model. | TypeScript | 0 | MIT | 2026-08-26 |
 | [NFdrybattery/dsh-handitoff](https://github.com/NFdrybattery/dsh-handitoff) | DeepSeek Harness plugin: write a workspace handoff document from a long session, then resume the work in a fresh session. | JavaScript | 0 | MIT | 2026-11-01 |
 | [Ni-teacher/dsh-session-delete](https://github.com/Ni-teacher/dsh-session-delete) | Real 删除 for DSH sessions: the stock sidebar only archives. Detaches through the workspace registry, moves files into a recoverable session-trash backup, and adds undo, batch cleanup, usage stats and log export. Only move, never unlink. | JavaScript | 0 | MIT | 2026-11-29 |
@@ -735,6 +738,7 @@ DSH 插件全量目录的「Agent、自动化与工作流（N–T）」分册 / 
 | [njuptlzf/dsh-ponytail](https://github.com/njuptlzf/dsh-ponytail) | DeepSeek Harness (DSH) 插件：常驻注入 Ponytail 懒高级工程师规范，5 个同伴技能落盘为可调用的 skill。安装：dsh plugin add github:njuptlzf/dsh-ponytail | JavaScript | 0 | NOASSERTION | 2026-09-07 |
 | [nmj94/dsh-task-progress](https://github.com/nmj94/dsh-task-progress) | DeepSeek Harness 插件：任务运行时，用另一个模型查询当前进度。 | JavaScript | 0 | NOASSERTION | 2026-11-17 |
 | [NN-0101/dsh-remove-session](https://github.com/NN-0101/dsh-remove-session) | 在 DSH Web UI 的会话「…」菜单中增加红色“删除会话”，二次确认后从磁盘删除会话记录。 | JavaScript | 0 | MIT | 2026-11-13 |
+| [NNNightglow/dsh-work-discipline](https://github.com/NNNightglow/dsh-work-discipline) | DeepSeek Harness 的工作纪律插件——定时向用户同步进展的检查点、可选的工具调用预算、25 分钟根因停线。 | JavaScript | 0 | MIT | 2026-12-22 |
 | [Nnnnazo/dsh-plugins](https://github.com/Nnnnazo/dsh-plugins) | DeepSeek Harness (DSH) bundle plugins: prompt optimizer and token/cost panel | JavaScript | 0 | MIT | 2026-11-03 |
 | [noahchalifour/dsh-anthropic-request-size-guard](https://github.com/noahchalifour/dsh-anthropic-request-size-guard) | DeepSeek Harness plugin: shrink oversized Claude requests so they never fail with HTTP 413 request_too_large | JavaScript | 0 | MIT | 2026-10-27 |
 | [nodata404/dsh-env-probe](https://github.com/nodata404/dsh-env-probe) | Zero-dependency DeepSeek Harness plugin: probes the local machine environment and injects it into every session's system prompt | JavaScript | 0 | — | 2026-08-18 |
@@ -795,6 +799,7 @@ DSH 插件全量目录的「Agent、自动化与工作流（N–T）」分册 / 
 | [oukeming64-tech/codex-skills](https://github.com/oukeming64-tech/codex-skills) | Evidence-first agent skills for handoff auditing and documentation sync, packaged for Codex and DeepSeek Harness. | Python | 0 | MIT | 2026-10-07 |
 | [ousiqwq/dsh-soul-desk](https://github.com/ousiqwq/dsh-soul-desk) | DeepSeek Harness 人格与记忆管理：多个人设、会话独立切换、跨会话记忆与预设导入。 \| Persona and memory management for DeepSeek Harness: multiple personas, per-session switching, persistent memories, and preset imports. | JavaScript | 0 | MIT | 2026-11-24 |
 | [Outblock/dsh-headless-resumable](https://github.com/Outblock/dsh-headless-resumable) | Resumable drop-in replacement for the dsh (DeepSeek Harness) headless runner: deterministic session id, restore-and-continue, and a SIGTERM handler that settles the turn before exiting | JavaScript | 0 | MIT | 2026-08-16 |
+| [OverNaive/dsh-session-manager](https://github.com/OverNaive/dsh-session-manager) | 会话管理插件 for DeepSeek Harness（DSH）：导出、导入、删除、转移会话，并支持删除整个工作区的会话。 | JavaScript | 0 | MIT | 2026-12-22 |
 | [owenkang/dsh-deveco-code](https://github.com/owenkang/dsh-deveco-code) | DevEco Code 智能体能力的定向移植，覆盖规则集、SDD 产物与预设 | ArkTS | 0 | Apache-2.0 | 2026-12-14 |
 | [owenKu1010/dsh-pure-mode](https://github.com/owenKu1010/dsh-pure-mode) | DSH plugin: a composer switch that mounts no skill in one session - removes the skill tool and its catalog, restores them on toggle. | JavaScript | 0 | MIT | 2026-11-15 |
 | [owenzhao/dsh-plugin-desktop-notify](https://github.com/owenzhao/dsh-plugin-desktop-notify) | Desktop notifications for DeepSeek Harness: turn finished, question asked, approval waiting — click to jump back to the conversation. | JavaScript | 0 | MIT | 2026-12-14 |
@@ -877,6 +882,7 @@ DSH 插件全量目录的「Agent、自动化与工作流（N–T）」分册 / 
 | [pykkkkk/dsh-info-check](https://github.com/pykkkkk/dsh-info-check) | A plugin that makes agents work in a controllable and evidence-based manner.一个DSH插件，让agents可掌控、有依据地工作 | JavaScript | 0 | MIT | 2026-11-28 |
 | [pykkkkk/dsh-personal-skill-generator](https://github.com/pykkkkk/dsh-personal-skill-generator) | Personal skill versions : copy a base skill, overlay your own rules, Skill个人化助手：从通用skill到个人专属的skill | Python | 0 | MIT | 2026-12-08 |
 | [pythonshiyi/dsh-compact-standard](https://github.com/pythonshiyi/dsh-compact-standard) | DeepSeek Harness agent preset: full Standard tools plus an extreme compact-output expert prompt | JavaScript | 0 | NOASSERTION | 2026-10-18 |
+| [pythonWsr/dsh-glm-direct-mode](https://github.com/pythonWsr/dsh-glm-direct-mode) | Direct-tool GLM agent preset for DSH 0.3.0-rc.1 (glm-4-flash friendly). | — | 0 | MIT | 2026-12-22 |
 | [Q6665/dsh-auto-approve-widget](https://github.com/Q6665/dsh-auto-approve-widget) | One-click auto-approve switch for the current session's ermission preset. | JavaScript | 0 | — | 2026-11-30 |
 | [Q6665/dsh-effort-control](https://github.com/Q6665/dsh-effort-control) | Let the agent read and change the reasoning effort of its own session (off/low/high/max). | JavaScript | 0 | — | 2026-11-30 |
 | [QAQ-Eleen/dsh-session-folders](https://github.com/QAQ-Eleen/dsh-session-folders) | DSH 会话归位 · 每个会话一个时间文件夹 \| One dated folder per DSH session | JavaScript | 0 | MIT | 2026-11-07 |
@@ -910,6 +916,7 @@ DSH 插件全量目录的「Agent、自动化与工作流（N–T）」分册 / 
 | [qiyuxi24/dsh-lanes](https://github.com/qiyuxi24/dsh-lanes) | A global task ledger for DeepSeek Harness: 21 todo_* tools, an always-on prompt section with a deadline alarm, and a sidebar panel with calendar, distilled timetable and Eisenhower matrix views. | JavaScript | 0 | NOASSERTION | 2026-12-10 |
 | [qldth/dsh-minimal-pro](https://github.com/qldth/dsh-minimal-pro) | 极简pro：基于官方极简模式升级的 agent preset——先极简开局、再放开工具，Windows 友好外壳加一小批常用工具。 | JavaScript | 0 | MIT | 2026-08-15 |
 | [QLX-Hub/dsh-config](https://github.com/QLX-Hub/dsh-config) | 会话回收站插件：为 DeepSeek Harness 会话添加右键删除入回收站、恢复与彻底删除（dsh-session-trash-bin）。 | JavaScript | 0 | — | 2026-11-10 |
+| [qq111987654321/dsh-yearring](https://github.com/qq111987654321/dsh-yearring) | At about 68% context, the main model burns tool/game content into short summaries, then rolls old dialogue to about 40%. The detail card is a 28% sliding window measured in source tokens. | JavaScript | 0 | MIT | 2026-12-22 |
 | [qq123443/dsh-session-delete](https://github.com/qq123443/dsh-session-delete) | DeepSeek Harness 的会话删除插件：回收站、撤销、批量删除与永久清理。 | JavaScript | 0 | NOASSERTION | 2026-12-21 |
 | [qq666-star/dsh-topic-split](https://github.com/qq666-star/dsh-topic-split) | 从长会话中按主题或任意轮次挑选内容，导出为可继续的独立会话；DSH 插件，不是分屏。 | JavaScript | 0 | GPL-3.0 | 2026-11-21 |
 | [qq744287383/dsh-image-size-guard](https://github.com/qq744287383/dsh-image-size-guard) | DeepSeek Harness plugin: keeps model requests under a gateway's request-body ceiling by replacing old history images with placeholder text, in batches that spare the prompt cache. | JavaScript | 0 | MIT | 2026-11-09 |
@@ -1211,6 +1218,7 @@ DSH 插件全量目录的「Agent、自动化与工作流（N–T）」分册 / 
 | [soffits/dsh-restart-resume](https://github.com/soffits/dsh-restart-resume) | Continue the work a DeepSeek Harness restart cut off, subagents included: cut turns and sessions whose background jobs it killed, one scan after start, children resumed through their parent. | JavaScript | 0 | NOASSERTION | 2026-11-25 |
 | [soffits/dsh-session-model](https://github.com/soffits/dsh-session-model) | Moved into soffits/dsh-web-tweaks. Archived. | JavaScript | 0 | NOASSERTION | 2026-11-25 |
 | [soffits/dsh-session-query-cjk](https://github.com/soffits/dsh-session-query-cjk) | DeepSeek Harness session search that finds Chinese, Japanese and Korean words inside sentences | JavaScript | 0 | MIT | 2026-11-22 |
+| [soffits/dsh-skill-notes](https://github.com/soffits/dsh-skill-notes) | DeepSeek Harness plugin: loading a skill also returns the local.md beside its SKILL.md, in the same result. | JavaScript | 0 | MIT | 2026-12-22 |
 | [soffits/dsh-work](https://github.com/soffits/dsh-work) | DeepSeek Harness work page: board columns and a group chat per issue, over a board command line and DSH sessions | JavaScript | 0 | MIT | 2026-11-22 |
 | [soimy/dsh-rex-context](https://github.com/soimy/dsh-rex-context) | Rex terminal context for dsh: live-fetched SessionStart-style system prompt section that follows Rex upgrades | JavaScript | 0 | MIT | 2026-11-07 |
 | [sojo-negai/dsh-prompt-refine](https://github.com/sojo-negai/dsh-prompt-refine) | DSH 提示词优化插件 —— 发送前点一下 ✨,模型结合上下文给出「补丁式」建议,勾选回填,不抢发送权。 | TypeScript | 0 | MIT | 2026-09-11 |
@@ -1253,6 +1261,7 @@ DSH 插件全量目录的「Agent、自动化与工作流（N–T）」分册 / 
 | [sskkde/dsh-goal-guard](https://github.com/sskkde/dsh-goal-guard) | DeepSeek Harness plugin: hold back goal auto-continuation while background subagents are still running (in-process disarm/resume guard), so a delegated turn does not burn &lt;goal_round&gt; injections while it waits for settlement. | TypeScript | 0 | BSD-3-Clause | 2026-10-15 |
 | [ssuper1/dsh-model-behavior](https://github.com/ssuper1/dsh-model-behavior) | Model-aware behavior prompt injection for DeepSeek Harness: per-provider groups, per-model checkboxes and per-model prompt overrides. | JavaScript | 0 | MIT | 2026-11-03 |
 | [Ssupervipuser/dsh-archived-cleanup](https://github.com/Ssupervipuser/dsh-archived-cleanup) | DeepSeek Harness plugin: list and permanently delete archived conversations, freeing their logs, cached projections, and workspace entries. | JavaScript | 0 | MIT | 2026-11-12 |
+| [st1958/dsh-prompt-pipeline](https://github.com/st1958/dsh-prompt-pipeline) | Prompt pipeline plugin for DeepSeek Harness (DSH): prompt_pipeline tool with direct / optimize / full modes | JavaScript | 0 | MIT | 2026-12-22 |
 | [st4awber/dsh-project-folders](https://github.com/st4awber/dsh-project-folders) | DeepSeek Harness plugin bundle: a PTC-style agent preset that organizes files into project folders inside the current workspace (same project -&gt; same folder, different projects -&gt; different folders, no root clutter). | JavaScript | 0 | MIT | 2026-12-19 |
 | [StabCut/dsh-edit-regenerate](https://github.com/StabCut/dsh-edit-regenerate) | DSH plugin: edit a user message in conversation history and regenerate from the revised prompt in a forked session. | JavaScript | 0 | MIT | 2026-09-09 |
 | [StanElka/dsh-auto-archive](https://github.com/StanElka/dsh-auto-archive) | Automatically archive idle DSH conversations after a configurable number of days and clear the expired projection cache of archived sessions. Never deletes transcripts, attachments or workspace files. | JavaScript | 0 | MIT | 2026-10-26 |
@@ -1289,6 +1298,7 @@ DSH 插件全量目录的「Agent、自动化与工作流（N–T）」分册 / 
 | [sujingkpo/dsh-auto-pass](https://github.com/sujingkpo/dsh-auto-pass) | 本项目只解决「自动审批通过」，不解决无人值守问题。 | JavaScript | 0 | MIT | 2026-10-09 |
 | [sujiu222/dsh-one-click-archive](https://github.com/sujiu222/dsh-one-click-archive) | One-click time-based conversation archiving for the DeepSeek Harness Web GUI | JavaScript | 0 | MIT | 2026-08-22 |
 | [sukai616/dsh-timefold](https://github.com/sukai616/dsh-timefold) | DSH 会话回退 + 文件快照插件：fork 回退、影子 git 还原、完整消息操作行（复制/回退/编辑/重跑/删除）。适配 DSH 0.2.2-rc.x | JavaScript | 0 | MIT | 2026-11-20 |
+| [Sukaman/dsh-discipline-gate](https://github.com/Sukaman/dsh-discipline-gate) | Configurable process guardrails for DeepSeek Harness: hit-only rules, pitfalls and skill notices; preflight why/alternatives and value checks before edits; postflight verification; and user-defined document routes for your own docs and subdomains. | JavaScript | 0 | MIT | 2026-12-22 |
 | [sukirk/dsh-find-history](https://github.com/sukirk/dsh-find-history) | DSH Web plugin: search your conversation history by the words you typed, across all workspaces. | JavaScript | 0 | MIT | 2026-12-16 |
 | [SUKJG1052/DSH-Plugin-Session-Delete](https://github.com/SUKJG1052/DSH-Plugin-Session-Delete) | Delete DeepSeek Harness sessions from the UI: header danger button + sidebar session-row menu item (no conversation jump), risk-consent dialog with session name/id, stops running agents first, in-place list refresh without page reload. Works in web and the desktop client. | JavaScript | 0 | MIT | 2026-11-13 |
 | [sumxbs/dsh-silent-completion-guard](https://github.com/sumxbs/dsh-silent-completion-guard) | Zero-dependency DeepSeek Harness (dsh) Cordis plugin that rewrites reasoning-only or empty-text stops into EMPTY_RESPONSE for automatic retry. | JavaScript | 0 | MIT | 2026-12-07 |
@@ -1425,6 +1435,7 @@ DSH 插件全量目录的「Agent、自动化与工作流（N–T）」分册 / 
 | [tunaflsh/dsh-tool-gate](https://github.com/tunaflsh/dsh-tool-gate) | Disable or enable tools available to a DSH session at runtime. | JavaScript | 0 | MIT | 2026-11-27 |
 | [Tungpeng/dsh-offpeak-inbox](https://github.com/Tungpeng/dsh-offpeak-inbox) | Off-peak inbox for DeepSeek Harness: capture thoughts and todos whenever they occur, and the host launches each one as a real session only while the DeepSeek API bills at its off-peak rate. | TypeScript | 0 | MIT | 2026-09-22 |
 | [TuringCorp-net/dsh-session-slim](https://github.com/TuringCorp-net/dsh-session-slim) | Open-time session slimming for DeepSeek Harness: keep the visible conversation, archive the raw log, cut resume memory by ~93% | JavaScript | 0 | MIT | 2026-11-19 |
+| [tutict/dsh-plugin-looppilot](https://github.com/tutict/dsh-plugin-looppilot) | DeepSeek Harness (dsh) plugin for LoopPilot: bundled execution-control Skill (79 pure-runtime files) + optional Cordis runtime guards. | JavaScript | 0 | MIT | 2026-12-22 |
 | [TuWeiZhi/dsh-session-delete](https://github.com/TuWeiZhi/dsh-session-delete) | 彻底删除 DSH 会话：右键即可删除当前正在查看的会话，按正确顺序收尾进程句柄后移入 sessions-trash，无残留行、无需刷新整页。 | JavaScript | 0 | MIT | 2026-11-11 |
 | [Twelve212/dsh-quote-shot](https://github.com/Twelve212/dsh-quote-shot) | Quote a whole DSH message by reference: the composer carries only a message id, and the model reads the full text on demand. | JavaScript | 0 | MIT | 2026-11-08 |
 | [TWLiLon/dsh-persona](https://github.com/TWLiLon/dsh-persona) | 为每个 DeepSeek Harness 会话绑定独立人格卡：结构化的自我认知，可在聊天中持续完善。 | JavaScript | 0 | MIT | 2026-10-25 |
