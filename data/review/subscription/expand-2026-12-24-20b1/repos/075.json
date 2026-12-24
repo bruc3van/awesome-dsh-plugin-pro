@@ -1,0 +1,66 @@
+{
+  "full_name": "MeliodasYa/dsh-docker-compose-doctor",
+  "originalPosition": 75,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 75,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-24T20:49:40.496Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "61222cb693c4a1f4df48a02be92ce37f1087b13558f821274fa9b62f319cad53",
+      "url": "https://github.com/MeliodasYa/dsh-docker-compose-doctor/blob/3c97b51193f87539eafa3f264b6d145259edd979/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-docker-compose-doctor",
+      "version": "0.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/MeliodasYa/dsh-docker-compose-doctor",
+        "commit": "3c97b51193f87539eafa3f264b6d145259edd979"
+      },
+      "manifestSha256": "b020e30aa7e97cd3c98d77354b0615f8cc2e0200a47a33bcfe082c26195aad94",
+      "manifestUrl": "https://github.com/MeliodasYa/dsh-docker-compose-doctor/blob/3c97b51193f87539eafa3f264b6d145259edd979/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-docker-compose-doctor",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1797657767,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/MeliodasYa/dsh-docker-compose-doctor",
+              "commit": "3c97b51193f87539eafa3f264b6d145259edd979"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/MeliodasYa/dsh-docker-compose-doctor",
+    "commit": "3c97b51193f87539eafa3f264b6d145259edd979",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-24T20:49:41.728Z"
+}

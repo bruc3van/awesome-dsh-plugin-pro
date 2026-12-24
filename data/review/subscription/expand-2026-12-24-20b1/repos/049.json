@@ -1,0 +1,66 @@
+{
+  "full_name": "MeliodasYa/dsh-capacitor-ionic-shield",
+  "originalPosition": 49,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 49,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-24T20:49:35.173Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "a699de9d8b40038748c33b10bc73ceee1b4ca5c5b083451b3d31a1daddd77280",
+      "url": "https://github.com/MeliodasYa/dsh-capacitor-ionic-shield/blob/8786ca59507f6f5009da4ce2e85954f753912e04/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-capacitor-ionic-shield",
+      "version": "0.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/MeliodasYa/dsh-capacitor-ionic-shield",
+        "commit": "8786ca59507f6f5009da4ce2e85954f753912e04"
+      },
+      "manifestSha256": "770a979db77bedb34430a752dfa2a3771b52a61e1941e54ef6e7a810f5b245ff",
+      "manifestUrl": "https://github.com/MeliodasYa/dsh-capacitor-ionic-shield/blob/8786ca59507f6f5009da4ce2e85954f753912e04/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-capacitor-ionic-shield",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1798001399,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/MeliodasYa/dsh-capacitor-ionic-shield",
+              "commit": "8786ca59507f6f5009da4ce2e85954f753912e04"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/MeliodasYa/dsh-capacitor-ionic-shield",
+    "commit": "8786ca59507f6f5009da4ce2e85954f753912e04",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-24T20:49:36.424Z"
+}

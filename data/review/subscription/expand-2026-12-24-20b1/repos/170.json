@@ -1,0 +1,69 @@
+{
+  "full_name": "SeyanaA/dsh-model-pin",
+  "originalPosition": 170,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 170,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-24T20:50:03.910Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "1f168d296c19c52bfc371969e25e5cb8d2babbd408f42236e5124e55ef38e576",
+      "url": "https://github.com/SeyanaA/dsh-model-pin/blob/9d36f1f51369700bffff7d31df643e7809fbd846/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-model-pin",
+      "version": "0.2.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/SeyanaA/dsh-model-pin",
+        "commit": "9d36f1f51369700bffff7d31df643e7809fbd846"
+      },
+      "manifestSha256": "8d6da9258e7f468c761b569724b8e4268c58be62fb3b9e45c51c1c53fd41ee0e",
+      "manifestUrl": "https://github.com/SeyanaA/dsh-model-pin/blob/9d36f1f51369700bffff7d31df643e7809fbd846/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.0-rc.3 <0.3.0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-model-pin",
+        "versions": [
+          {
+            "version": "0.2.0",
+            "publishTimestamp": 1793504100,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/SeyanaA/dsh-model-pin",
+              "commit": "9d36f1f51369700bffff7d31df643e7809fbd846"
+            },
+            "engines": {
+              "dsh": ">=0.2.0-rc.3 <0.3.0"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/SeyanaA/dsh-model-pin",
+    "commit": "9d36f1f51369700bffff7d31df643e7809fbd846",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-24T20:50:05.349Z"
+}

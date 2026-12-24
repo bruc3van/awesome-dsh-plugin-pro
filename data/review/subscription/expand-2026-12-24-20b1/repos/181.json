@@ -1,0 +1,181 @@
+{
+  "full_name": "ShangyuLei-HIT/dsh-remote-ssh-plugin",
+  "originalPosition": 181,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 181,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-24T20:50:05.866Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "6305b313643077d7d258c0de12bbb800f4072589c5039725557de758031f3203",
+      "url": "https://github.com/ShangyuLei-HIT/dsh-remote-ssh-plugin/blob/528b97fd6ab1d0ae4dc54b866fa9ef9a5df1f8e8/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "dsh-remote-ssh-plugin",
+          "command": "dsh plugin --profile web add dsh-remote-ssh-plugin",
+          "profile": "web"
+        },
+        {
+          "install": "https://github.com/ShangyuLei-HIT/dsh-remote-ssh-plugin",
+          "command": "dsh plugin --profile web add github:ShangyuLei-HIT/dsh-remote-ssh-plugin",
+          "profile": "web"
+        }
+      ]
+    },
+    {
+      "path": "README.zh.md",
+      "sha256": "2340eb5f64ef496f9e20f83f9a28d4d3bb58b45e2fbd16b52d4215a1082a48b5",
+      "url": "https://github.com/ShangyuLei-HIT/dsh-remote-ssh-plugin/blob/528b97fd6ab1d0ae4dc54b866fa9ef9a5df1f8e8/README.zh.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "dsh-remote-ssh-plugin",
+          "command": "dsh plugin --profile web add dsh-remote-ssh-plugin",
+          "profile": "web"
+        },
+        {
+          "install": "https://github.com/ShangyuLei-HIT/dsh-remote-ssh-plugin",
+          "command": "dsh plugin --profile web add github:ShangyuLei-HIT/dsh-remote-ssh-plugin",
+          "profile": "web"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-remote-ssh-plugin",
+      "version": "1.4.5",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/ShangyuLei-HIT/dsh-remote-ssh-plugin",
+        "commit": "528b97fd6ab1d0ae4dc54b866fa9ef9a5df1f8e8"
+      },
+      "manifestSha256": "740780356f6c1c66f673702cd6946c7f1ae29800b2daa54c7876b50cb26c9a12",
+      "manifestUrl": "https://github.com/ShangyuLei-HIT/dsh-remote-ssh-plugin/blob/528b97fd6ab1d0ae4dc54b866fa9ef9a5df1f8e8/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.2-0 <0.3.0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-remote-ssh-plugin",
+        "versions": [
+          {
+            "version": "1.4.5",
+            "publishTimestamp": 1796094051,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/ShangyuLei-HIT/dsh-remote-ssh-plugin",
+              "commit": "528b97fd6ab1d0ae4dc54b866fa9ef9a5df1f8e8"
+            },
+            "engines": {
+              "dsh": ">=0.2.2-0 <0.3.0"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "target": "dsh-remote-ssh-plugin",
+      "origin": "npm",
+      "name": "dsh-remote-ssh-plugin",
+      "status": "eligible_metadata",
+      "plugin": {
+        "name": "dsh-remote-ssh-plugin",
+        "title": {
+          "en": "SSH remote development",
+          "zh": "SSH 远程开发机"
+        },
+        "description": {
+          "en": "Turns machines from your OpenSSH configuration into where the agent works: it adds remote_status, remote_exec, remote_read, remote_write, remote_edit, remote_grep, remote_glob, remote_upload and remote_download tools, and a Settings → SSH remote development panel that adds or edits machines, tests the connection, browses remote directories over SSH and chooses each machine's remote working directory. Ask for work on a remote machine in chat and the agent calls those tools; every tool takes an optional host argument naming a configured machine. The session workspace picker stays local: it chooses the local folder for this Mac, while remote paths are absolute or relative to each machine's chosen directory. Machines and their directories live in ~/.dsh/ssh-remote/machines.json; turning the plugin off removes the panel and every remote tool. Commands run as your SSH user without a second approval gate, so configure only machines you are willing to let this session modify. Picking a remote directory also registers a real DSH workspace titled “SSH · machine · path”: sessions opened in that workspace are bound to the remote directory, the remote_* tools default there, and the local file/shell tools are hidden in those sessions.",
+          "zh": "把 OpenSSH 配置里的一台或多台机器变成 Agent 的工作机：新增 remote_status、remote_exec、remote_read、remote_write、remote_edit、remote_grep、remote_glob、remote_upload、remote_download 工具，并在「设置 → SSH 远程开发机」提供一个可视化面板，可添加/编辑机器、测试连接、通过 SSH 浏览远程目录并选择每台机器的远程工作目录。在对话里说明要在哪台机器上做什么，Agent 就会调用这些工具；每个工具都有可选 host 参数用于切换机器。会话的工作区选择器仍然只选本地目录：远程路径是绝对路径或相对于该机器选定的目录。机器与目录保存在 ~/.dsh/ssh-remote/machines.json；停用插件会移除面板和全部远程工具。命令以你的 SSH 用户身份执行，不再经过额外审批，因此只应配置你允许本会话修改的机器。 选定远程目录后会注册一个真实的 DSH 工作区（标题形如“SSH · 机器 · 路径”）：在该工作区下新建的会话自动绑定这个远程目录，remote_* 工具默认工作于此，本地文件/shell 工具在这些会话中隐藏。"
+        },
+        "author": "ShangyuLei-HIT",
+        "homepage": "https://github.com/ShangyuLei-HIT/dsh-remote-ssh-plugin#readme",
+        "repository": {
+          "url": "https://github.com/ShangyuLei-HIT/dsh-remote-ssh-plugin"
+        },
+        "metadata": {
+          "keywords": [
+            "dsh",
+            "dsh-plugin",
+            "deepseek-harness",
+            "deepseek",
+            "ssh",
+            "remote",
+            "development",
+            "agent",
+            "remote-workspace"
+          ]
+        },
+        "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzNiIgaGVpZ2h0PSIzNiIgdmlld0JveD0iMCAwIDM2IDM2IiByb2xlPSJpbWciIGFyaWEtbGFiZWxsZWRieT0ic3NoLXJlbW90ZS1pY29uLXRpdGxlIj48ZyBmaWxsPSJub25lIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPjxyZWN0IHg9IjgiIHk9IjciIHdpZHRoPSIyMCIgaGVpZ2h0PSI3LjUiIHJ4PSIyLjIiIHN0cm9rZT0iIzZFN0NGRiIgc3Ryb2tlLXdpZHRoPSIyIi8+PHJlY3QgeD0iOCIgeT0iMTcuNSIgd2lkdGg9IjIwIiBoZWlnaHQ9IjcuNSIgcng9IjIuMiIgc3Ryb2tlPSIjNkU3Q0ZGIiBzdHJva2Utd2lkdGg9IjIiLz48Y2lyY2xlIGN4PSIyNCIgY3k9IjEwLjc1IiByPSIxLjciIGZpbGw9IiMzNEMwOEEiIHN0cm9rZT0ibm9uZSIvPjxwYXRoIGQ9Ik0xMiAyMCBsMi42IDEuMjUgLTIuNiAxLjI1IiBzdHJva2U9IiM4Qjk2QUQiIHN0cm9rZS13aWR0aD0iMiIvPjxjaXJjbGUgY3g9IjI0IiBjeT0iMjEuMjUiIHI9IjEuNyIgZmlsbD0iIzhCOTZBRCIgc3Ryb2tlPSJub25lIi8+PGxpbmUgeDE9IjEzIiB5MT0iMzEiIHgyPSIyMyIgeTI9IjMxIiBzdHJva2U9IiM4Qjk2QUQiIHN0cm9rZS13aWR0aD0iMiIvPjxsaW5lIHgxPSIxOCIgeTE9IjI4LjUiIHgyPSIxOCIgeTI9IjMxIiBzdHJva2U9IiM4Qjk2QUQiIHN0cm9rZS13aWR0aD0iMiIvPjwvZz48L3N2Zz4=",
+        "versions": [
+          {
+            "version": "1.4.5",
+            "publishTimestamp": 1796093952,
+            "source": {
+              "type": "npm"
+            },
+            "engines": {
+              "dsh": ">=0.2.2-0 <0.3.0"
+            }
+          }
+        ]
+      },
+      "registrySha256": "175a4a7278a890d44e0b93526a62da6312f06693691f1dcc53b9484581bca8d7",
+      "evidence": [
+        {
+          "name": "dsh-remote-ssh-plugin",
+          "version": "1.4.5",
+          "tarball": "https://registry.npmjs.org/dsh-remote-ssh-plugin/-/dsh-remote-ssh-plugin-1.4.5.tgz",
+          "integrity": "sha512-Q6IX1ZyDfhng3PqSSkH3mWW9AFYIaQ+B+AFt2hfPRoO50mvfvTyOVgJzyCvfyJCFAyk77d8wufDIzrj0UsGMvA=="
+        }
+      ],
+      "diagnostics": [
+        {
+          "name": "dsh-remote-ssh-plugin",
+          "code": "icon_optimized",
+          "status": "info",
+          "reason": "内嵌 SVG 图标精简或转为不超过 72px 的 WebP",
+          "inputSha256": "e79a9e3f18bfa530452dc784f53b923dd51426eb31f389282e5ead2c46907aa8",
+          "outputSha256": "ca057943eb4a6e618966b81a6ad81cf3d176dfc3118ef949c03fb15ed0aced2f",
+          "inputBytes": 864,
+          "outputBytes": 731
+        }
+      ],
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "dsh-remote-ssh-plugin",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    },
+    {
+      "code": "documented_target_not_mapped",
+      "target": "https://github.com/ShangyuLei-HIT/dsh-remote-ssh-plugin",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/ShangyuLei-HIT/dsh-remote-ssh-plugin",
+    "commit": "528b97fd6ab1d0ae4dc54b866fa9ef9a5df1f8e8",
+    "releaseTags": 4,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-24T20:50:07.590Z"
+}

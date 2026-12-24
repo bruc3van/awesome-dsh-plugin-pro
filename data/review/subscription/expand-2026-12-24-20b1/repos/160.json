@@ -1,0 +1,77 @@
+{
+  "full_name": "Sentryea/dsh-message-controller",
+  "originalPosition": 160,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 160,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-24T20:50:01.287Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "2cc44451341b36479f004e2ade67cd092bb18358dde16df8092b05ce6463374c",
+      "url": "https://github.com/Sentryea/dsh-message-controller/blob/2251ddfbeda84a9c9662a58c4393953682175f98/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    },
+    {
+      "path": "README.en.md",
+      "sha256": "e9e960e86fcede9b2d65efc602b830518b286c573b77e4866c62a594e6afbc61",
+      "url": "https://github.com/Sentryea/dsh-message-controller/blob/2251ddfbeda84a9c9662a58c4393953682175f98/README.en.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-message-controller",
+      "version": "0.2.1",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Sentryea/dsh-message-controller",
+        "commit": "2251ddfbeda84a9c9662a58c4393953682175f98"
+      },
+      "manifestSha256": "276f9e71da5c8c1734f8a94fc376b433935fb5cd2ba7a5fbaa9f812f104768de",
+      "manifestUrl": "https://github.com/Sentryea/dsh-message-controller/blob/2251ddfbeda84a9c9662a58c4393953682175f98/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.0-rc.2 <0.3.0-0 || 0.2.1-rc.2 || 0.2.1-rc.5 || >=0.2.2-rc.1 <0.2.3-0 || >=0.3.0-rc.1 <0.4.0-0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-message-controller",
+        "versions": [
+          {
+            "version": "0.2.1",
+            "publishTimestamp": 1797612518,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Sentryea/dsh-message-controller",
+              "commit": "2251ddfbeda84a9c9662a58c4393953682175f98"
+            },
+            "engines": {
+              "dsh": ">=0.2.0-rc.2 <0.3.0-0 || 0.2.1-rc.2 || 0.2.1-rc.5 || >=0.2.2-rc.1 <0.2.3-0 || >=0.3.0-rc.1 <0.4.0-0"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Sentryea/dsh-message-controller",
+    "commit": "2251ddfbeda84a9c9662a58c4393953682175f98",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-24T20:50:02.779Z"
+}

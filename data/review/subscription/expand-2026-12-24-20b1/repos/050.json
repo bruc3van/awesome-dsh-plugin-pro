@@ -1,0 +1,66 @@
+{
+  "full_name": "MeliodasYa/dsh-celery-doctor",
+  "originalPosition": 50,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 50,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-24T20:49:35.273Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "8395b4d5374f5d299a1a3ef06e56c654538e3966afe26c3899c14abd9acad65f",
+      "url": "https://github.com/MeliodasYa/dsh-celery-doctor/blob/60d2e0b1a69eb8b2d9c79d0526eea53e8b9e226b/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-celery-doctor",
+      "version": "0.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/MeliodasYa/dsh-celery-doctor",
+        "commit": "60d2e0b1a69eb8b2d9c79d0526eea53e8b9e226b"
+      },
+      "manifestSha256": "161a349b422e52056be6a54f18ab7202ed816032c2eb58ca59af82fcd2bd64b4",
+      "manifestUrl": "https://github.com/MeliodasYa/dsh-celery-doctor/blob/60d2e0b1a69eb8b2d9c79d0526eea53e8b9e226b/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-celery-doctor",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1797657721,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/MeliodasYa/dsh-celery-doctor",
+              "commit": "60d2e0b1a69eb8b2d9c79d0526eea53e8b9e226b"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/MeliodasYa/dsh-celery-doctor",
+    "commit": "60d2e0b1a69eb8b2d9c79d0526eea53e8b9e226b",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-24T20:49:36.609Z"
+}

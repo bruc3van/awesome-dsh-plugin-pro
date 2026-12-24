@@ -1,0 +1,74 @@
+{
+  "full_name": "SLZ2025/dsh-open-code-workspace",
+  "originalPosition": 103,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 103,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-24T20:49:46.730Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "5a12a604434804a6f20b6e117eb4584749a560b6696ab0d28a91475bfdc058c5",
+      "url": "https://github.com/SLZ2025/dsh-open-code-workspace/blob/77c335ef8e850cd065190305d0514a71fdc34939/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.zh.md",
+      "sha256": "669a129a12486cd9d1afb4fe2de3c8ca528dfc2c9ae21c6eea752ad83404d1e4",
+      "url": "https://github.com/SLZ2025/dsh-open-code-workspace/blob/77c335ef8e850cd065190305d0514a71fdc34939/README.zh.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-open-code-workspace",
+      "version": "0.1.2",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/SLZ2025/dsh-open-code-workspace",
+        "commit": "77c335ef8e850cd065190305d0514a71fdc34939"
+      },
+      "manifestSha256": "2d136d98e1fd57cb9c7469bfb7e7a81ff1a928adfbcf7d7a3b60c50915915cfc",
+      "manifestUrl": "https://github.com/SLZ2025/dsh-open-code-workspace/blob/77c335ef8e850cd065190305d0514a71fdc34939/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-open-code-workspace",
+        "versions": [
+          {
+            "version": "0.1.2",
+            "publishTimestamp": 1797865734,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/SLZ2025/dsh-open-code-workspace",
+              "commit": "77c335ef8e850cd065190305d0514a71fdc34939"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/SLZ2025/dsh-open-code-workspace",
+    "commit": "77c335ef8e850cd065190305d0514a71fdc34939",
+    "releaseTags": 2,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-24T20:49:48.204Z"
+}

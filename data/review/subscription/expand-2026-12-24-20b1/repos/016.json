@@ -1,0 +1,81 @@
+{
+  "full_name": "Kathris612/dsh-best-ddl",
+  "originalPosition": 16,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 16,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-24T20:49:27.935Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "89887f314b00b549d54ce32a4633c6bf60300d1e21e7cbfa127ff9c283f713f9",
+      "url": "https://github.com/Kathris612/dsh-best-ddl/blob/c15df09b3506147c0e4356e9038ac41a0edb5715/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "https://github.com/Kathris612/dsh-best-ddl",
+          "command": "dsh plugin add github:Kathris612/dsh-best-ddl",
+          "profile": "default"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-best-ddl",
+      "version": "1.0.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Kathris612/dsh-best-ddl",
+        "commit": "c15df09b3506147c0e4356e9038ac41a0edb5715"
+      },
+      "manifestSha256": "7fa345552e0971f9f7e91aca371739906bff87a3efec2eba3b75b55123c46e1b",
+      "manifestUrl": "https://github.com/Kathris612/dsh-best-ddl/blob/c15df09b3506147c0e4356e9038ac41a0edb5715/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": "^0.3.0-rc.4",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": false,
+      "plugin": {
+        "name": "dsh-best-ddl",
+        "versions": [
+          {
+            "version": "1.0.0",
+            "publishTimestamp": 1798017060,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Kathris612/dsh-best-ddl",
+              "commit": "c15df09b3506147c0e4356e9038ac41a0edb5715"
+            },
+            "engines": {
+              "dsh": "^0.3.0-rc.4"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "https://github.com/Kathris612/dsh-best-ddl",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Kathris612/dsh-best-ddl",
+    "commit": "c15df09b3506147c0e4356e9038ac41a0edb5715",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-24T20:49:29.332Z"
+}

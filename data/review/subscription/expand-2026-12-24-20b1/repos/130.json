@@ -1,0 +1,107 @@
+{
+  "full_name": "Sacredbluedragon/dsh-memory-shield",
+  "originalPosition": 130,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 130,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-24T20:49:52.638Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "763f38cc0b88c7cfbd52a668afb81957b1c598e3c783751a5494f17b40f89bb7",
+      "url": "https://github.com/Sacredbluedragon/dsh-memory-shield/blob/a245a207b89666277ab8e57e08c3d8dff8e908cb/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-memory-core",
+      "version": "0.1.10",
+      "path": "packages/dsh-memory-core",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Sacredbluedragon/dsh-memory-shield",
+        "commit": "a245a207b89666277ab8e57e08c3d8dff8e908cb",
+        "path": "packages/dsh-memory-core"
+      },
+      "manifestSha256": "a627e3cd78e656fe9ded9ad41e4960eddb9e83763c5ed68aa064995f51b2a1d5",
+      "manifestUrl": "https://github.com/Sacredbluedragon/dsh-memory-shield/blob/a245a207b89666277ab8e57e08c3d8dff8e908cb/packages/dsh-memory-core/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.0-rc.1 <0.3.0-0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-memory-core",
+        "versions": [
+          {
+            "version": "0.1.10",
+            "publishTimestamp": 1794065156,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Sacredbluedragon/dsh-memory-shield",
+              "commit": "a245a207b89666277ab8e57e08c3d8dff8e908cb",
+              "path": "packages/dsh-memory-core"
+            },
+            "engines": {
+              "dsh": ">=0.2.0-rc.1 <0.3.0-0"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-memory-shield",
+      "version": "0.1.16",
+      "path": "packages/dsh-memory-shield",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Sacredbluedragon/dsh-memory-shield",
+        "commit": "a245a207b89666277ab8e57e08c3d8dff8e908cb",
+        "path": "packages/dsh-memory-shield"
+      },
+      "manifestSha256": "94f9790ed55a44f300f89157d25c0b5518ff01040c2bfa97123a98f9aaa86813",
+      "manifestUrl": "https://github.com/Sacredbluedragon/dsh-memory-shield/blob/a245a207b89666277ab8e57e08c3d8dff8e908cb/packages/dsh-memory-shield/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.0-rc.1 <0.3.0-0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-memory-shield",
+        "versions": [
+          {
+            "version": "0.1.16",
+            "publishTimestamp": 1794065156,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Sacredbluedragon/dsh-memory-shield",
+              "commit": "a245a207b89666277ab8e57e08c3d8dff8e908cb",
+              "path": "packages/dsh-memory-shield"
+            },
+            "engines": {
+              "dsh": ">=0.2.0-rc.1 <0.3.0-0"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Sacredbluedragon/dsh-memory-shield",
+    "commit": "a245a207b89666277ab8e57e08c3d8dff8e908cb",
+    "releaseTags": 23,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-24T20:49:54.221Z"
+}

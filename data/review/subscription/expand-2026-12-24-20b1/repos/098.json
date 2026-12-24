@@ -1,0 +1,74 @@
+{
+  "full_name": "SDCS-Zyx/dsh-voice-input",
+  "originalPosition": 98,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 98,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-24T20:49:45.351Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "b36fc51d33c169b3180606b8d896e678f5294ab7e6d369a188f18f6892eb0868",
+      "url": "https://github.com/SDCS-Zyx/dsh-voice-input/blob/a050d16d4344c457eee1906c06622399afe2310f/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.zh-CN.md",
+      "sha256": "5339659fd117c744efdf738662e4b941bf123dc458ad11ac0f9eb62667e127ac",
+      "url": "https://github.com/SDCS-Zyx/dsh-voice-input/blob/a050d16d4344c457eee1906c06622399afe2310f/README.zh-CN.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-voice-input",
+      "version": "1.2.2",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/SDCS-Zyx/dsh-voice-input",
+        "commit": "a050d16d4344c457eee1906c06622399afe2310f"
+      },
+      "manifestSha256": "d23dca65ea97814e411b898b28da7ccc3e240ab4947cae41dd64673e9dbf777d",
+      "manifestUrl": "https://github.com/SDCS-Zyx/dsh-voice-input/blob/a050d16d4344c457eee1906c06622399afe2310f/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-voice-input",
+        "versions": [
+          {
+            "version": "1.2.2",
+            "publishTimestamp": 1797427335,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/SDCS-Zyx/dsh-voice-input",
+              "commit": "a050d16d4344c457eee1906c06622399afe2310f"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/SDCS-Zyx/dsh-voice-input",
+    "commit": "a050d16d4344c457eee1906c06622399afe2310f",
+    "releaseTags": 7,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-24T20:49:47.158Z"
+}

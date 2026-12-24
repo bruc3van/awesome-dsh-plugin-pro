@@ -1,0 +1,50 @@
+{
+  "full_name": "SeptMorning/dsh-alice-memory",
+  "originalPosition": 163,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 163,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-24T20:50:01.812Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "0eff54a6b0ccf5fea68db96d70a4fcc25b096c7a900d6587cfe584a00a65a009",
+      "url": "https://github.com/SeptMorning/dsh-alice-memory/blob/a57d600f9678d698e1051340bb6a81f6363d86eb/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-alice-memories",
+      "version": "0.8.4",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/SeptMorning/dsh-alice-memory",
+        "commit": "a57d600f9678d698e1051340bb6a81f6363d86eb"
+      },
+      "manifestSha256": "90823be9b318af174f30b5e02cc7324ff637def25b8b823d4a7f9fe0550db39b",
+      "manifestUrl": "https://github.com/SeptMorning/dsh-alice-memory/blob/a57d600f9678d698e1051340bb6a81f6363d86eb/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/SeptMorning/dsh-alice-memory",
+    "commit": "a57d600f9678d698e1051340bb6a81f6363d86eb",
+    "releaseTags": 2,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-24T20:50:03.015Z"
+}

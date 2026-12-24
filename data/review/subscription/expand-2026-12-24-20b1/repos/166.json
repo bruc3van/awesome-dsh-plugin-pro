@@ -1,0 +1,66 @@
+{
+  "full_name": "SereneJi/dsh-host-paths",
+  "originalPosition": 166,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 166,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-24T20:50:02.663Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "87d9beacf21447d8209815dabbcbe1d4c2a2b40fd3c8f3daa2143c93415c4d05",
+      "url": "https://github.com/SereneJi/dsh-host-paths/blob/5300618e3bbf6836e6ed569943cd2da13da869ab/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-host-paths",
+      "version": "0.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/SereneJi/dsh-host-paths",
+        "commit": "5300618e3bbf6836e6ed569943cd2da13da869ab"
+      },
+      "manifestSha256": "b12c356c3e71c912b011d608c62a68f83f15752e48fec8c11cb0deaa20a026ea",
+      "manifestUrl": "https://github.com/SereneJi/dsh-host-paths/blob/5300618e3bbf6836e6ed569943cd2da13da869ab/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-host-paths",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1791978464,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/SereneJi/dsh-host-paths",
+              "commit": "5300618e3bbf6836e6ed569943cd2da13da869ab"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/SereneJi/dsh-host-paths",
+    "commit": "5300618e3bbf6836e6ed569943cd2da13da869ab",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-24T20:50:04.115Z"
+}

@@ -1,0 +1,66 @@
+{
+  "full_name": "MeliodasYa/dsh-cloudflare-worker-doctor",
+  "originalPosition": 57,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 57,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-24T20:49:36.610Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "aba8c685fc1a6307c27832366b9952199fa6868bbc2b2c0d46b4d0fa3d91e858",
+      "url": "https://github.com/MeliodasYa/dsh-cloudflare-worker-doctor/blob/4f37a335c45ae8b4b5d24448557c0f681e28e1f5/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-cloudflare-worker-doctor",
+      "version": "0.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/MeliodasYa/dsh-cloudflare-worker-doctor",
+        "commit": "4f37a335c45ae8b4b5d24448557c0f681e28e1f5"
+      },
+      "manifestSha256": "2eb29ed9a143b3cf7fdfaffcaded7f07dfd4b0319831e138b94917df36501175",
+      "manifestUrl": "https://github.com/MeliodasYa/dsh-cloudflare-worker-doctor/blob/4f37a335c45ae8b4b5d24448557c0f681e28e1f5/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-cloudflare-worker-doctor",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1797657779,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/MeliodasYa/dsh-cloudflare-worker-doctor",
+              "commit": "4f37a335c45ae8b4b5d24448557c0f681e28e1f5"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/MeliodasYa/dsh-cloudflare-worker-doctor",
+    "commit": "4f37a335c45ae8b4b5d24448557c0f681e28e1f5",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-24T20:49:37.832Z"
+}

@@ -1,0 +1,77 @@
+{
+  "full_name": "SHLL/dsh-plugin-subagent-tree",
+  "originalPosition": 101,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 101,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-24T20:49:45.887Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "cbad6e95d21b03ea7abf017e166c840e8a12d567e50f7e87b1c682eee61a36ae",
+      "url": "https://github.com/SHLL/dsh-plugin-subagent-tree/blob/63bb01788560b687120803252b76eb4dcecf48a0/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.zh.md",
+      "sha256": "5fe1ac4fb4dfca1947e93179265ac1530564d34188302ff61e3b6251d7b0c541",
+      "url": "https://github.com/SHLL/dsh-plugin-subagent-tree/blob/63bb01788560b687120803252b76eb4dcecf48a0/README.zh.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-plugin-subagent-tree",
+      "version": "1.0.2",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/SHLL/dsh-plugin-subagent-tree",
+        "commit": "63bb01788560b687120803252b76eb4dcecf48a0"
+      },
+      "manifestSha256": "814342edf7ca86e967bb87fd032f09e22e601aed4933e48cd8857557a6fea2d4",
+      "manifestUrl": "https://github.com/SHLL/dsh-plugin-subagent-tree/blob/63bb01788560b687120803252b76eb4dcecf48a0/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.2-rc.3",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-plugin-subagent-tree",
+        "versions": [
+          {
+            "version": "1.0.2",
+            "publishTimestamp": 1795441652,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/SHLL/dsh-plugin-subagent-tree",
+              "commit": "63bb01788560b687120803252b76eb4dcecf48a0"
+            },
+            "engines": {
+              "dsh": ">=0.2.2-rc.3"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/SHLL/dsh-plugin-subagent-tree",
+    "commit": "63bb01788560b687120803252b76eb4dcecf48a0",
+    "releaseTags": 3,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-24T20:49:47.439Z"
+}

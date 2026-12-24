@@ -1,0 +1,66 @@
+{
+  "full_name": "MeliodasYa/dsh-devcontainer-shield",
+  "originalPosition": 69,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 69,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-24T20:49:39.191Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "252cf98ba9f45e56c2b90ce9b27923fff4cc4568ad2971d4c87ed64be313c22a",
+      "url": "https://github.com/MeliodasYa/dsh-devcontainer-shield/blob/e59a6e25658e0b43023abe549c268539e9e274ba/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-devcontainer-shield",
+      "version": "0.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/MeliodasYa/dsh-devcontainer-shield",
+        "commit": "e59a6e25658e0b43023abe549c268539e9e274ba"
+      },
+      "manifestSha256": "1af315248581a0e6bf554e7e74480439d9fcdcdde60f4301dacad89736469911",
+      "manifestUrl": "https://github.com/MeliodasYa/dsh-devcontainer-shield/blob/e59a6e25658e0b43023abe549c268539e9e274ba/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-devcontainer-shield",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1798001399,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/MeliodasYa/dsh-devcontainer-shield",
+              "commit": "e59a6e25658e0b43023abe549c268539e9e274ba"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/MeliodasYa/dsh-devcontainer-shield",
+    "commit": "e59a6e25658e0b43023abe549c268539e9e274ba",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-24T20:49:40.585Z"
+}

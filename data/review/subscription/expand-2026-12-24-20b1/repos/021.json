@@ -1,0 +1,78 @@
+{
+  "full_name": "Knight-wb/dsh-prism-theme",
+  "originalPosition": 21,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 21,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-24T20:49:29.333Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "e7962b4a3ce99a639a38d7f6269a28d47409cc9edbab6d5136612de05a383efb",
+      "url": "https://github.com/Knight-wb/dsh-prism-theme/blob/7d0ad0a336d6981a1950a80ebd5d259b59157312/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "https://github.com/Knight-wb/dsh-prism-theme",
+          "command": "dsh plugin --profile web add github:Knight-wb/dsh-prism-theme",
+          "profile": "web"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-prism-theme",
+      "version": "1.3.3",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Knight-wb/dsh-prism-theme",
+        "commit": "7d0ad0a336d6981a1950a80ebd5d259b59157312"
+      },
+      "manifestSha256": "84d16818421bf952de63b652987471775081a1c7964ee3402aa10d1745e6690d",
+      "manifestUrl": "https://github.com/Knight-wb/dsh-prism-theme/blob/7d0ad0a336d6981a1950a80ebd5d259b59157312/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-prism-theme",
+        "versions": [
+          {
+            "version": "1.3.3",
+            "publishTimestamp": 1798045677,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Knight-wb/dsh-prism-theme",
+              "commit": "7d0ad0a336d6981a1950a80ebd5d259b59157312"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "https://github.com/Knight-wb/dsh-prism-theme",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Knight-wb/dsh-prism-theme",
+    "commit": "7d0ad0a336d6981a1950a80ebd5d259b59157312",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-24T20:49:30.537Z"
+}

@@ -1,0 +1,66 @@
+{
+  "full_name": "Sh-Boom/dsh-layout-memory",
+  "originalPosition": 173,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 173,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-24T20:50:04.106Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "947543e346014e9dbbaea2036cca505b863a56b443788ed126c867c290868d3d",
+      "url": "https://github.com/Sh-Boom/dsh-layout-memory/blob/7457b6687f1896b8e51365589b1d6c2595b0691e/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-layout-memory",
+      "version": "1.3.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Sh-Boom/dsh-layout-memory",
+        "commit": "7457b6687f1896b8e51365589b1d6c2595b0691e"
+      },
+      "manifestSha256": "3de608c20b087d4ab1884655f7897de19296a1d0a3b62cce66112aac726dc82a",
+      "manifestUrl": "https://github.com/Sh-Boom/dsh-layout-memory/blob/7457b6687f1896b8e51365589b1d6c2595b0691e/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-layout-memory",
+        "versions": [
+          {
+            "version": "1.3.0",
+            "publishTimestamp": 1796447550,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Sh-Boom/dsh-layout-memory",
+              "commit": "7457b6687f1896b8e51365589b1d6c2595b0691e"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Sh-Boom/dsh-layout-memory",
+    "commit": "7457b6687f1896b8e51365589b1d6c2595b0691e",
+    "releaseTags": 4,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-24T20:50:05.572Z"
+}

@@ -1,0 +1,116 @@
+{
+  "full_name": "Lloydly007/dsh-apr",
+  "originalPosition": 28,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 28,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-24T20:49:30.538Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "46e8c3934da4952a361c4ca5810a59f301b77dfa75f30c17ed0361e7184fa95d",
+      "url": "https://github.com/Lloydly007/dsh-apr/blob/0739b9a4decfc01de4d4fd5516f9b9a100d56a56/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "https://github.com/Lloydly007/dsh-apr",
+          "command": "dsh plugin --profile desktop add github:Lloydly007/dsh-apr",
+          "profile": "desktop"
+        },
+        {
+          "install": "https://github.com/Lloydly007/dsh-apr/releases/download/v0.1.0/dsh-apr-0.1.0.tgz",
+          "command": "dsh plugin --profile desktop add https://github.com/Lloydly007/dsh-apr/releases/download/v0.1.0/dsh-apr-0.1.0.tgz",
+          "profile": "desktop"
+        }
+      ]
+    },
+    {
+      "path": "README.en.md",
+      "sha256": "228d1d741b32373e1a289291baf82be5743ef1e4d0dbad383b0909d427ef8f9b",
+      "url": "https://github.com/Lloydly007/dsh-apr/blob/0739b9a4decfc01de4d4fd5516f9b9a100d56a56/README.en.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "https://github.com/Lloydly007/dsh-apr",
+          "command": "dsh plugin --profile desktop add github:Lloydly007/dsh-apr",
+          "profile": "desktop"
+        },
+        {
+          "install": "https://github.com/Lloydly007/dsh-apr/releases/download/v0.1.0/dsh-apr-0.1.0.tgz",
+          "command": "dsh plugin --profile desktop add https://github.com/Lloydly007/dsh-apr/releases/download/v0.1.0/dsh-apr-0.1.0.tgz",
+          "profile": "desktop"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-apr",
+      "version": "0.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Lloydly007/dsh-apr",
+        "commit": "0739b9a4decfc01de4d4fd5516f9b9a100d56a56"
+      },
+      "manifestSha256": "dd98869e0d43e4787bcce11e17eb29351082dad0604a29f7cdc22464ad52b6ed",
+      "manifestUrl": "https://github.com/Lloydly007/dsh-apr/blob/0739b9a4decfc01de4d4fd5516f9b9a100d56a56/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": "^0.3.0-rc.3",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": false,
+      "plugin": {
+        "name": "dsh-apr",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1798023962,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Lloydly007/dsh-apr",
+              "commit": "0739b9a4decfc01de4d4fd5516f9b9a100d56a56"
+            },
+            "engines": {
+              "dsh": "^0.3.0-rc.3"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "target": "https://github.com/Lloydly007/dsh-apr/releases/download/v0.1.0/dsh-apr-0.1.0.tgz",
+      "status": "unsupported_source",
+      "code": "unsupported_tarball",
+      "reason": "format-1 不支持直接 tarball 来源；需提供 npm 包或可核实的 Git 来源"
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "https://github.com/Lloydly007/dsh-apr",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    },
+    {
+      "code": "documented_target_not_mapped",
+      "target": "https://github.com/Lloydly007/dsh-apr/releases/download/v0.1.0/dsh-apr-0.1.0.tgz",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Lloydly007/dsh-apr",
+    "commit": "0739b9a4decfc01de4d4fd5516f9b9a100d56a56",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-24T20:49:32.071Z"
+}

@@ -1,0 +1,78 @@
+{
+  "full_name": "Hu-Xianying/dsh-fs-chmod-tolerant",
+  "originalPosition": 9,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 9,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-24T20:49:25.971Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "d4680062571a338461f70695cbb60b3734f116c0da3615f05208f8a3eda1d1d2",
+      "url": "https://github.com/Hu-Xianying/dsh-fs-chmod-tolerant/blob/9096f3b875148e8e98dde6a0bebe07ecdc93041f/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "https://github.com/Hu-Xianying/dsh-fs-chmod-tolerant",
+          "command": "dsh plugin --profile web add github:Hu-Xianying/dsh-fs-chmod-tolerant",
+          "profile": "web"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-fs-chmod-tolerant",
+      "version": "0.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Hu-Xianying/dsh-fs-chmod-tolerant",
+        "commit": "9096f3b875148e8e98dde6a0bebe07ecdc93041f"
+      },
+      "manifestSha256": "e46b84f93143464e4876a3f33e403bfa7a21fd9adbc623929caa744e6f280d24",
+      "manifestUrl": "https://github.com/Hu-Xianying/dsh-fs-chmod-tolerant/blob/9096f3b875148e8e98dde6a0bebe07ecdc93041f/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-fs-chmod-tolerant",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1798025880,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Hu-Xianying/dsh-fs-chmod-tolerant",
+              "commit": "9096f3b875148e8e98dde6a0bebe07ecdc93041f"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "https://github.com/Hu-Xianying/dsh-fs-chmod-tolerant",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Hu-Xianying/dsh-fs-chmod-tolerant",
+    "commit": "9096f3b875148e8e98dde6a0bebe07ecdc93041f",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-24T20:49:27.381Z"
+}

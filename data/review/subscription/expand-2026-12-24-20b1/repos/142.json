@@ -1,0 +1,69 @@
+{
+  "full_name": "SangonomiyaSomi/dsh-rea-deploy",
+  "originalPosition": 142,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 142,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-24T20:49:55.880Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "965b7c632eed33c695bd0dec8870a5d89b46e7dca1df22b5d9e3e24cc89d72cd",
+      "url": "https://github.com/SangonomiyaSomi/dsh-rea-deploy/blob/d4f69fca4b9e39cbf06058bc506cef8052d30faa/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-rea-deploy",
+      "version": "1.2.4",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/SangonomiyaSomi/dsh-rea-deploy",
+        "commit": "d4f69fca4b9e39cbf06058bc506cef8052d30faa"
+      },
+      "manifestSha256": "c0d5fdafc041fbae0308fb91cb263bc792d02f59c4e841a0fa8d139638cc23cf",
+      "manifestUrl": "https://github.com/SangonomiyaSomi/dsh-rea-deploy/blob/d4f69fca4b9e39cbf06058bc506cef8052d30faa/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.3.0-rc.1 <=0.4.0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": false,
+      "plugin": {
+        "name": "dsh-rea-deploy",
+        "versions": [
+          {
+            "version": "1.2.4",
+            "publishTimestamp": 1798130177,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/SangonomiyaSomi/dsh-rea-deploy",
+              "commit": "d4f69fca4b9e39cbf06058bc506cef8052d30faa"
+            },
+            "engines": {
+              "dsh": ">=0.3.0-rc.1 <=0.4.0"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/SangonomiyaSomi/dsh-rea-deploy",
+    "commit": "d4f69fca4b9e39cbf06058bc506cef8052d30faa",
+    "releaseTags": 4,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-24T20:49:57.076Z"
+}

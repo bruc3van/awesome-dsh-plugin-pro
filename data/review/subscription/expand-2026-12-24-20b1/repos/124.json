@@ -1,0 +1,66 @@
+{
+  "full_name": "SUZUNAMI/plot3d-surface",
+  "originalPosition": 124,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 124,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-24T20:49:51.285Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "07f0aa4346b05af1e8127c24954a3db5042d4abd245b94f04e34a654ba3f7c2c",
+      "url": "https://github.com/SUZUNAMI/plot3d-surface/blob/450d0445c34681c2ef0b6f507a27090038a4c243/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "plot3d-surface",
+      "version": "0.2.4",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/SUZUNAMI/plot3d-surface",
+        "commit": "450d0445c34681c2ef0b6f507a27090038a4c243"
+      },
+      "manifestSha256": "04cdd278687d0e7fc17ed9c9c1da2f35dbc3b7abbe7f9f6169e459195375de60",
+      "manifestUrl": "https://github.com/SUZUNAMI/plot3d-surface/blob/450d0445c34681c2ef0b6f507a27090038a4c243/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "plot3d-surface",
+        "versions": [
+          {
+            "version": "0.2.4",
+            "publishTimestamp": 1794903442,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/SUZUNAMI/plot3d-surface",
+              "commit": "450d0445c34681c2ef0b6f507a27090038a4c243"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/SUZUNAMI/plot3d-surface",
+    "commit": "450d0445c34681c2ef0b6f507a27090038a4c243",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-24T20:49:52.512Z"
+}

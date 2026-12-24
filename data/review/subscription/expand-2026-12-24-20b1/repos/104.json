@@ -1,0 +1,156 @@
+{
+  "full_name": "SMSMy/dsh-sidebar-tint",
+  "originalPosition": 104,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 104,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-24T20:49:46.818Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "abce8182ec9cb4584f3480138a009855c909681d9634aeeb88496d3d6b9da0ef",
+      "url": "https://github.com/SMSMy/dsh-sidebar-tint/blob/6f9cd5e4315a1b3e04d67487ff962053a85ea07d/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "dsh-sidebar-tint",
+          "command": "dsh plugin --profile desktop add dsh-sidebar-tint",
+          "profile": "desktop"
+        }
+      ]
+    },
+    {
+      "path": "README.zh-CN.md",
+      "sha256": "2560791b348778ba27d23a8d54076c0fc70c92f6c0a45f069c0f300c4928efa8",
+      "url": "https://github.com/SMSMy/dsh-sidebar-tint/blob/6f9cd5e4315a1b3e04d67487ff962053a85ea07d/README.zh-CN.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "dsh-sidebar-tint",
+          "command": "dsh plugin --profile desktop add dsh-sidebar-tint",
+          "profile": "desktop"
+        }
+      ]
+    },
+    {
+      "path": "README.ar.md",
+      "sha256": "1b3e0c24933f8981e6c5d2cde93e90ad02cf55b84b5c985b762526757791aa1e",
+      "url": "https://github.com/SMSMy/dsh-sidebar-tint/blob/6f9cd5e4315a1b3e04d67487ff962053a85ea07d/README.ar.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "dsh-sidebar-tint",
+          "command": "dsh plugin --profile desktop add dsh-sidebar-tint",
+          "profile": "desktop"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-sidebar-tint",
+      "version": "1.8.2",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/SMSMy/dsh-sidebar-tint",
+        "commit": "6f9cd5e4315a1b3e04d67487ff962053a85ea07d"
+      },
+      "manifestSha256": "4e8c84d10a1a65752287a830ae45070587b09c09e653474bf21c3621649ab130",
+      "manifestUrl": "https://github.com/SMSMy/dsh-sidebar-tint/blob/6f9cd5e4315a1b3e04d67487ff962053a85ea07d/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-sidebar-tint",
+        "versions": [
+          {
+            "version": "1.8.2",
+            "publishTimestamp": 1797791049,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/SMSMy/dsh-sidebar-tint",
+              "commit": "6f9cd5e4315a1b3e04d67487ff962053a85ea07d"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "target": "dsh-sidebar-tint",
+      "origin": "npm",
+      "name": "dsh-sidebar-tint",
+      "status": "eligible_metadata",
+      "plugin": {
+        "name": "dsh-sidebar-tint",
+        "title": "dsh-sidebar-tint",
+        "description": "لوحة تحكّم مصغّرة في الشريط الجانبي لـ DeepSeek Harness بواجهة عربية/إنجليزية/صينية: تمييز المجلد عن المحادثة، حافة يسرى واحدة لكل حالة جلسة، شارة تعرض المنتظِرين وحلقة تقدّم، أربع سمات مع قوّتي تلوين وحركة، إخفاء المجلدات الفارغة، وتثبيت سريع — CSS/JS بلا اعتماديات ولا شبكة. Sidebar status for DeepSeek Harness with an Arabic/English/Chinese UI: workspace rows, one left edge per session state, a badge with waiting count and progress ring, four themes with tint and motion sliders, hide-empty folders and quick pins — dependency-free, no network.",
+        "homepage": "https://github.com/SMSMy/dsh-sidebar-tint#readme",
+        "repository": {
+          "url": "https://github.com/SMSMy/dsh-sidebar-tint"
+        },
+        "metadata": {
+          "keywords": [
+            "deepseek",
+            "deepseek-harness",
+            "dsh",
+            "dsh-plugin",
+            "sidebar",
+            "theme",
+            "ui",
+            "session-list",
+            "pin",
+            "badge"
+          ]
+        },
+        "versions": [
+          {
+            "version": "1.8.2",
+            "publishTimestamp": 1797790520,
+            "source": {
+              "type": "npm"
+            }
+          }
+        ]
+      },
+      "registrySha256": "8f8923c00f1125efe51ffd16853677ff13ee81a8d454cf6fde3cfb99785c39a9",
+      "evidence": [
+        {
+          "name": "dsh-sidebar-tint",
+          "version": "1.8.2",
+          "tarball": "https://registry.npmjs.org/dsh-sidebar-tint/-/dsh-sidebar-tint-1.8.2.tgz",
+          "integrity": "sha512-fT+W6SvL2yrEgjptU2qej/H66ov5a5wZCHUuIuJGf1whXAPrmWsm9RRX1sEanlyRzHNi8mdajbym7eEuuF41/A=="
+        }
+      ],
+      "diagnostics": [],
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "dsh-sidebar-tint",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/SMSMy/dsh-sidebar-tint",
+    "commit": "6f9cd5e4315a1b3e04d67487ff962053a85ea07d",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-24T20:49:48.622Z"
+}

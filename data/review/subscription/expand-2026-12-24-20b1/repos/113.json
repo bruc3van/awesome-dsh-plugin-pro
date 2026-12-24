@@ -1,0 +1,147 @@
+{
+  "full_name": "SSHOOTING/dsh-plugin-context-triage",
+  "originalPosition": 113,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 113,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-24T20:49:48.625Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "050535d3b2ca8c42fbb627f1fd67d312b6034880e7516053b5be75caa3e69b08",
+      "url": "https://github.com/SSHOOTING/dsh-plugin-context-triage/blob/aaa3d70a9a2d509754e26f3c3f21688fad3815d2/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "dsh-plugin-context-triage",
+          "command": "dsh plugin --profile web add dsh-plugin-context-triage",
+          "profile": "web"
+        }
+      ]
+    },
+    {
+      "path": "README.zh.md",
+      "sha256": "9859a41e18ee138f34fd3fd56c9eb77bf3f2b274c9468d4c3264180c57ea8042",
+      "url": "https://github.com/SSHOOTING/dsh-plugin-context-triage/blob/aaa3d70a9a2d509754e26f3c3f21688fad3815d2/README.zh.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "dsh-plugin-context-triage",
+          "command": "dsh plugin --profile web add dsh-plugin-context-triage",
+          "profile": "web"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-plugin-context-triage",
+      "version": "0.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/SSHOOTING/dsh-plugin-context-triage",
+        "commit": "aaa3d70a9a2d509754e26f3c3f21688fad3815d2"
+      },
+      "manifestSha256": "147649d82c92b0d23d3efb0e75b971badb4777d35b31caa578ac0c6b77debd89",
+      "manifestUrl": "https://github.com/SSHOOTING/dsh-plugin-context-triage/blob/aaa3d70a9a2d509754e26f3c3f21688fad3815d2/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.0-rc.2 <0.3.0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-plugin-context-triage",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1795928609,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/SSHOOTING/dsh-plugin-context-triage",
+              "commit": "aaa3d70a9a2d509754e26f3c3f21688fad3815d2"
+            },
+            "engines": {
+              "dsh": ">=0.2.0-rc.2 <0.3.0"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "target": "dsh-plugin-context-triage",
+      "origin": "npm",
+      "name": "dsh-plugin-context-triage",
+      "status": "eligible_metadata",
+      "plugin": {
+        "name": "dsh-plugin-context-triage",
+        "title": "dsh-plugin-context-triage",
+        "description": "DSH plugin: Read-only triage of large tool results: flags which ones are worth spilling to disk or compacting, with token size hints.",
+        "homepage": "https://github.com/SSHOOTING/dsh-plugin-context-triage#readme",
+        "repository": {
+          "url": "https://github.com/SSHOOTING/dsh-plugin-context-triage"
+        },
+        "metadata": {
+          "keywords": [
+            "deepseek-harness",
+            "dsh",
+            "dsh-plugin",
+            "agent-lifecycle",
+            "context",
+            "triage",
+            "compaction",
+            "spill",
+            "tokens"
+          ]
+        },
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1796007362,
+            "source": {
+              "type": "npm"
+            },
+            "engines": {
+              "dsh": ">=0.2.0-rc.2 <0.3.0"
+            }
+          }
+        ]
+      },
+      "registrySha256": "9e54ea5ddf92a5f1bb2e9683ec1202e72adb9ceba75b3c4ca1b3e9513883eb1c",
+      "evidence": [
+        {
+          "name": "dsh-plugin-context-triage",
+          "version": "0.1.0",
+          "tarball": "https://registry.npmjs.org/dsh-plugin-context-triage/-/dsh-plugin-context-triage-0.1.0.tgz",
+          "integrity": "sha512-6g3Dc7VYTAXP9/0cw2SkGULJBC7sm6tuborqO8OSwyoUevdRXjz9T+pQWt5VYk+jLKgt0W5ewi67JFZRvDQE1A=="
+        }
+      ],
+      "diagnostics": [],
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "dsh-plugin-context-triage",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/SSHOOTING/dsh-plugin-context-triage",
+    "commit": "aaa3d70a9a2d509754e26f3c3f21688fad3815d2",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-24T20:49:50.268Z"
+}

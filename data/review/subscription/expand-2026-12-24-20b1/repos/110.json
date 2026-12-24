@@ -1,0 +1,74 @@
+{
+  "full_name": "SS206/dsh-sidebar-browser-use",
+  "originalPosition": 110,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 110,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-24T20:49:48.359Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "0ef7b9bb99c921d75985c2e6fd988aaa3c912124e02c6c4c1bbf74197e6bf5de",
+      "url": "https://github.com/SS206/dsh-sidebar-browser-use/blob/95f39a0dc15c6a40bc8cd29706ce62fee8d19d9d/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.zh.md",
+      "sha256": "d3f00145de3a787b5b5f56291ac39840f9deadc1ee3911c48c45daec952e4818",
+      "url": "https://github.com/SS206/dsh-sidebar-browser-use/blob/95f39a0dc15c6a40bc8cd29706ce62fee8d19d9d/README.zh.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-sidebar-browser-use",
+      "version": "0.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/SS206/dsh-sidebar-browser-use",
+        "commit": "95f39a0dc15c6a40bc8cd29706ce62fee8d19d9d"
+      },
+      "manifestSha256": "30f5f3b4086e99a808745d5d24e480cf76988ff6d25b16fa05a8a5d57cc44a9e",
+      "manifestUrl": "https://github.com/SS206/dsh-sidebar-browser-use/blob/95f39a0dc15c6a40bc8cd29706ce62fee8d19d9d/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-sidebar-browser-use",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1792940888,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/SS206/dsh-sidebar-browser-use",
+              "commit": "95f39a0dc15c6a40bc8cd29706ce62fee8d19d9d"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/SS206/dsh-sidebar-browser-use",
+    "commit": "95f39a0dc15c6a40bc8cd29706ce62fee8d19d9d",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-24T20:49:49.914Z"
+}

@@ -1,0 +1,58 @@
+{
+  "full_name": "ShiTan-677/dsh-linux-desktop-entry",
+  "originalPosition": 194,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 194,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-24T20:50:09.378Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "7c50624719905734cd9e368b2bbd3c72f497faf7b14e5fd599ca29bba2d1510e",
+      "url": "https://github.com/ShiTan-677/dsh-linux-desktop-entry/blob/e96d833226846f5821523562750c708f1f55021d/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.zh-CN.md",
+      "sha256": "47d08b67bfc58420743c8b4098a6cbd87097311d61d582b39228567a6582e97e",
+      "url": "https://github.com/ShiTan-677/dsh-linux-desktop-entry/blob/e96d833226846f5821523562750c708f1f55021d/README.zh-CN.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-linux-desktop-entry",
+      "version": "0.1.3",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/ShiTan-677/dsh-linux-desktop-entry",
+        "commit": "e96d833226846f5821523562750c708f1f55021d"
+      },
+      "manifestSha256": "bd087a045864a5c7b2a86be5cc07280c2dfd656c8370b2e8ff45bb648b648191",
+      "manifestUrl": "https://github.com/ShiTan-677/dsh-linux-desktop-entry/blob/e96d833226846f5821523562750c708f1f55021d/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/ShiTan-677/dsh-linux-desktop-entry",
+    "commit": "e96d833226846f5821523562750c708f1f55021d",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-24T20:50:10.943Z"
+}

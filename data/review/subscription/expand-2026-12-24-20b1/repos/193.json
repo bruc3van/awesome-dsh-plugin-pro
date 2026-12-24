@@ -1,0 +1,66 @@
+{
+  "full_name": "ShiMarin233/dsh-session-hud",
+  "originalPosition": 193,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 193,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-24T20:50:09.143Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "a33721b73934a7b004b7a1b3038c62195f93c933e8dbb9940c997390ba1c29a9",
+      "url": "https://github.com/ShiMarin233/dsh-session-hud/blob/094ecb94b30ce1960ba7a1ebda18d23c38ab5aab/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-session-hud",
+      "version": "0.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/ShiMarin233/dsh-session-hud",
+        "commit": "094ecb94b30ce1960ba7a1ebda18d23c38ab5aab"
+      },
+      "manifestSha256": "79d40b1c16d33775d9cecc76436015b0ee5b086a23e9c65fac4d4a94838aa14d",
+      "manifestUrl": "https://github.com/ShiMarin233/dsh-session-hud/blob/094ecb94b30ce1960ba7a1ebda18d23c38ab5aab/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-session-hud",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1792418809,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/ShiMarin233/dsh-session-hud",
+              "commit": "094ecb94b30ce1960ba7a1ebda18d23c38ab5aab"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/ShiMarin233/dsh-session-hud",
+    "commit": "094ecb94b30ce1960ba7a1ebda18d23c38ab5aab",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-24T20:50:10.506Z"
+}

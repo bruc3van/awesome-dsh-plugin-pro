@@ -1,0 +1,66 @@
+{
+  "full_name": "MeliodasYa/dsh-dependabot-doctor",
+  "originalPosition": 68,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 68,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-24T20:49:39.006Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "60c9a8e96d96c455311e756160e19d0db0dad896f554db59a0b8f732b0b2bf9e",
+      "url": "https://github.com/MeliodasYa/dsh-dependabot-doctor/blob/fddd4db1eb6c9339800159c978051a2687a51304/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-dependabot-doctor",
+      "version": "0.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/MeliodasYa/dsh-dependabot-doctor",
+        "commit": "fddd4db1eb6c9339800159c978051a2687a51304"
+      },
+      "manifestSha256": "1a2f9a7d514ece2589ed258419866233c5a8f4e7920e49c14b2ad2b8fe764f2f",
+      "manifestUrl": "https://github.com/MeliodasYa/dsh-dependabot-doctor/blob/fddd4db1eb6c9339800159c978051a2687a51304/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-dependabot-doctor",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1797657716,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/MeliodasYa/dsh-dependabot-doctor",
+              "commit": "fddd4db1eb6c9339800159c978051a2687a51304"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/MeliodasYa/dsh-dependabot-doctor",
+    "commit": "fddd4db1eb6c9339800159c978051a2687a51304",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-24T20:49:40.228Z"
+}

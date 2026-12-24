@@ -1,0 +1,95 @@
+{
+  "full_name": "Shaws414/dsh-refresh",
+  "originalPosition": 184,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 184,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-24T20:50:06.913Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "3c72fa30fbd4f165e907c8b43bc39eba654aa063ddeaa42c4d832f996aad6f98",
+      "url": "https://github.com/Shaws414/dsh-refresh/blob/b06eb493a59b9402fa3488bbb62333ade339d67b/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "https://github.com/Shaws414/dsh-refresh",
+          "command": "dsh plugin --profile desktop add github:Shaws414/dsh-refresh",
+          "profile": "desktop"
+        }
+      ]
+    },
+    {
+      "path": "README.en.md",
+      "sha256": "58efdf087345d04e3f0ecb44f85f3aac878902df654b2baa0a48821233edd08c",
+      "url": "https://github.com/Shaws414/dsh-refresh/blob/b06eb493a59b9402fa3488bbb62333ade339d67b/README.en.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "https://github.com/Shaws414/dsh-refresh",
+          "command": "dsh plugin --profile desktop add github:Shaws414/dsh-refresh",
+          "profile": "desktop"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-refresh",
+      "version": "0.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Shaws414/dsh-refresh",
+        "commit": "b06eb493a59b9402fa3488bbb62333ade339d67b"
+      },
+      "manifestSha256": "49745c0d3b44e9c8b69003253e3963fa386b9d256b29f0849ca65c98efbbafc3",
+      "manifestUrl": "https://github.com/Shaws414/dsh-refresh/blob/b06eb493a59b9402fa3488bbb62333ade339d67b/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.2-rc.5 <0.3.0-0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-refresh",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1796543383,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Shaws414/dsh-refresh",
+              "commit": "b06eb493a59b9402fa3488bbb62333ade339d67b"
+            },
+            "engines": {
+              "dsh": ">=0.2.2-rc.5 <0.3.0-0"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "https://github.com/Shaws414/dsh-refresh",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Shaws414/dsh-refresh",
+    "commit": "b06eb493a59b9402fa3488bbb62333ade339d67b",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-24T20:50:08.422Z"
+}

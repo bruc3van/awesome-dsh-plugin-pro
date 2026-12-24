@@ -1,0 +1,40 @@
+{
+  "full_name": "SUJIElearning/zhaoyu-mozi-engineer",
+  "originalPosition": 118,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 118,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-24T20:49:50.178Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "cdad8ac4d00d77c28d87263b31414e68d88f6d5dfc00d99008fa26759b284ca1",
+      "url": "https://github.com/SUJIElearning/zhaoyu-mozi-engineer/blob/7e9d5986565405694076ab49f406dbb647ab209e/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/SUJIElearning/zhaoyu-mozi-engineer",
+    "commit": "7e9d5986565405694076ab49f406dbb647ab209e",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "rootManifest": {
+    "name": null,
+    "version": null,
+    "dsh": null,
+    "engines": null
+  },
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-24T20:49:51.285Z"
+}

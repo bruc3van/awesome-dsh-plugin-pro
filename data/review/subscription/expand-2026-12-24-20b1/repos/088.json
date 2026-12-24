@@ -1,0 +1,81 @@
+{
+  "full_name": "OnlyFlashEobard/dsh-memory-strata-view",
+  "originalPosition": 88,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 88,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-24T20:49:42.732Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "94e715530dedb90d22fd4b7dfc67b656fd0f5d87a0f3fb26d52cdfb51342e9ac",
+      "url": "https://github.com/OnlyFlashEobard/dsh-memory-strata-view/blob/a548c04e6903b1081daf4cee5d095ba1de068c24/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "https://github.com/OnlyFlashEobard/dsh-memory-strata-view",
+          "command": "dsh plugin add https://github.com/OnlyFlashEobard/dsh-memory-strata-view",
+          "profile": "default"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-memory-strata-view",
+      "version": "0.3.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/OnlyFlashEobard/dsh-memory-strata-view",
+        "commit": "a548c04e6903b1081daf4cee5d095ba1de068c24"
+      },
+      "manifestSha256": "a2990f575cb63f5975f095ecb346a17d64180d92ad1d61358140d209a75b777a",
+      "manifestUrl": "https://github.com/OnlyFlashEobard/dsh-memory-strata-view/blob/a548c04e6903b1081daf4cee5d095ba1de068c24/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": "^0.3.0-rc.4",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": false,
+      "plugin": {
+        "name": "dsh-memory-strata-view",
+        "versions": [
+          {
+            "version": "0.3.0",
+            "publishTimestamp": 1797975201,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/OnlyFlashEobard/dsh-memory-strata-view",
+              "commit": "a548c04e6903b1081daf4cee5d095ba1de068c24"
+            },
+            "engines": {
+              "dsh": "^0.3.0-rc.4"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "https://github.com/OnlyFlashEobard/dsh-memory-strata-view",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/OnlyFlashEobard/dsh-memory-strata-view",
+    "commit": "a548c04e6903b1081daf4cee5d095ba1de068c24",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-24T20:49:43.973Z"
+}

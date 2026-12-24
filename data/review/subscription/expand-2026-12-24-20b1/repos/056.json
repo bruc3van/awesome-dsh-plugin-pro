@@ -1,0 +1,66 @@
+{
+  "full_name": "MeliodasYa/dsh-clickjack-shield",
+  "originalPosition": 56,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 56,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-24T20:49:36.593Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "698c9b833a367fdcdedfe106f00d497ac47be67e88e5311122ecf3103ebb4ed6",
+      "url": "https://github.com/MeliodasYa/dsh-clickjack-shield/blob/1163332f98012c2a324a8b3e03299ed44451c952/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-clickjack-shield",
+      "version": "0.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/MeliodasYa/dsh-clickjack-shield",
+        "commit": "1163332f98012c2a324a8b3e03299ed44451c952"
+      },
+      "manifestSha256": "d92539123b169cf28b5309fc82c9846e28be578e14be3476c7c3f9f6c22a51b1",
+      "manifestUrl": "https://github.com/MeliodasYa/dsh-clickjack-shield/blob/1163332f98012c2a324a8b3e03299ed44451c952/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-clickjack-shield",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1797656795,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/MeliodasYa/dsh-clickjack-shield",
+              "commit": "1163332f98012c2a324a8b3e03299ed44451c952"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/MeliodasYa/dsh-clickjack-shield",
+    "commit": "1163332f98012c2a324a8b3e03299ed44451c952",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-24T20:49:37.914Z"
+}

@@ -1,0 +1,233 @@
+{
+  "full_name": "Scienmicroit/dsh-visual-response",
+  "originalPosition": 150,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 150,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-24T20:49:57.460Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "781e3d58e98fdf52599bcd165156a38af34e6dd833f1b41cce0e5c67346eb448",
+      "url": "https://github.com/Scienmicroit/dsh-visual-response/blob/92943c8d8997d580b735cce3ff5a47b4eabee247/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "dsh-visual-response@1.5.1",
+          "command": "dsh plugin --profile desktop add dsh-visual-response@1.5.1",
+          "profile": "desktop"
+        },
+        {
+          "install": "dsh-visual-response@1.4.0",
+          "command": "dsh plugin --profile desktop add dsh-visual-response@1.4.0",
+          "profile": "desktop"
+        }
+      ]
+    },
+    {
+      "path": "README.en.md",
+      "sha256": "6319f2742b9fc84f5daea9e68d18ca72217107f0986575b1b56b654047ca020b",
+      "url": "https://github.com/Scienmicroit/dsh-visual-response/blob/92943c8d8997d580b735cce3ff5a47b4eabee247/README.en.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "dsh-visual-response@1.5.1",
+          "command": "dsh plugin --profile desktop add dsh-visual-response@1.5.1",
+          "profile": "desktop"
+        },
+        {
+          "install": "dsh-visual-response@1.4.0",
+          "command": "dsh plugin --profile desktop add dsh-visual-response@1.4.0",
+          "profile": "desktop"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-visual-response",
+      "version": "1.5.1",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Scienmicroit/dsh-visual-response",
+        "commit": "92943c8d8997d580b735cce3ff5a47b4eabee247"
+      },
+      "manifestSha256": "9b8b7239884bb3c396fd105c8ac831bbb3034ff399d1992a66a9b88c695af276",
+      "manifestUrl": "https://github.com/Scienmicroit/dsh-visual-response/blob/92943c8d8997d580b735cce3ff5a47b4eabee247/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-visual-response",
+        "versions": [
+          {
+            "version": "1.5.1",
+            "publishTimestamp": 1798060239,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Scienmicroit/dsh-visual-response",
+              "commit": "92943c8d8997d580b735cce3ff5a47b4eabee247"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "target": "dsh-visual-response@1.5.1",
+      "origin": "npm",
+      "name": "dsh-visual-response",
+      "status": "eligible_metadata",
+      "plugin": {
+        "name": "dsh-visual-response",
+        "title": {
+          "en": "DSH Visual Response",
+          "zh": "DSH可视化回答"
+        },
+        "description": {
+          "en": "Inline charts and interactive diagrams across DSH, with optional Visual Chat and Visual Learning modes.",
+          "zh": "在 DSH 对话中按需展示静态图表和交互演示，提供「可视化对话」和「可视化学习」两种可选模式。"
+        },
+        "author": "Scienmicroit",
+        "homepage": "https://github.com/Scienmicroit/dsh-visual-response#readme",
+        "repository": {
+          "url": "https://github.com/Scienmicroit/dsh-visual-response"
+        },
+        "metadata": {
+          "keywords": [
+            "dsh",
+            "dsh-plugin",
+            "deepseek-harness",
+            "visualization"
+          ]
+        },
+        "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCIgZmlsbD0ibm9uZSI+PHJlY3Qgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiByeD0iMTciIGZpbGw9IiMxMjYzNWIiLz48cGF0aCBkPSJNMTIgNDFRMjEgMTIgMzIgMzJUNTIgMjMiIHN0cm9rZT0iI2FjZjRkNSIgc3Ryb2tlLXdpZHRoPSI1IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48Y2lyY2xlIGN4PSIzMiIgY3k9IjMyIiByPSI2IiBmaWxsPSJ3aGl0ZSIvPjwvc3ZnPg==",
+        "versions": [
+          {
+            "version": "1.5.1",
+            "publishTimestamp": 1798060715,
+            "source": {
+              "type": "npm"
+            }
+          }
+        ]
+      },
+      "registrySha256": "bf94d75b4fec34e4a4965798554da3cdbae414d645ab6ac936e5d049df92a39d",
+      "evidence": [
+        {
+          "name": "dsh-visual-response",
+          "version": "1.5.1",
+          "tarball": "https://registry.npmjs.org/dsh-visual-response/-/dsh-visual-response-1.5.1.tgz",
+          "integrity": "sha512-X/VcS36fORSL8VyV9lwXRNWF2aVNIfI3TRWNNPbxp6A9pNr920wJCwOgCkYtrSU3odAU+nP8DWbJYQ7yp/IG3A=="
+        }
+      ],
+      "diagnostics": [
+        {
+          "name": "dsh-visual-response",
+          "code": "icon_optimized",
+          "status": "info",
+          "reason": "内嵌 SVG 图标精简或转为不超过 72px 的 WebP",
+          "inputSha256": "8eb50e95dcd788ba26c577548e78c493c22ba1e9e155ca100f06232d792f7776",
+          "outputSha256": "7a3771548b8952063bf3b3ec8644c2536fea3079f2cbd811383c77a7724f9328",
+          "inputBytes": 272,
+          "outputBytes": 268
+        }
+      ],
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null
+    },
+    {
+      "target": "dsh-visual-response@1.4.0",
+      "origin": "npm",
+      "name": "dsh-visual-response",
+      "status": "eligible_metadata",
+      "plugin": {
+        "name": "dsh-visual-response",
+        "title": {
+          "en": "DSH Visual Response",
+          "zh": "DSH可视化回答"
+        },
+        "description": {
+          "en": "Inline charts and interactive diagrams across DSH, with optional Visual Chat and Visual Learning modes.",
+          "zh": "在 DSH 对话中按需展示静态图表和交互演示，提供「可视化对话」和「可视化学习」两种可选模式。"
+        },
+        "author": "Scienmicroit",
+        "homepage": "https://github.com/Scienmicroit/dsh-visual-response#readme",
+        "repository": {
+          "url": "https://github.com/Scienmicroit/dsh-visual-response"
+        },
+        "metadata": {
+          "keywords": [
+            "dsh",
+            "dsh-plugin",
+            "deepseek-harness",
+            "visualization"
+          ]
+        },
+        "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCIgZmlsbD0ibm9uZSI+PHJlY3Qgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiByeD0iMTciIGZpbGw9IiMxMjYzNWIiLz48cGF0aCBkPSJNMTIgNDFRMjEgMTIgMzIgMzJUNTIgMjMiIHN0cm9rZT0iI2FjZjRkNSIgc3Ryb2tlLXdpZHRoPSI1IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48Y2lyY2xlIGN4PSIzMiIgY3k9IjMyIiByPSI2IiBmaWxsPSJ3aGl0ZSIvPjwvc3ZnPg==",
+        "versions": [
+          {
+            "version": "1.4.0",
+            "publishTimestamp": 1797943710,
+            "source": {
+              "type": "npm"
+            }
+          }
+        ]
+      },
+      "registrySha256": "bf94d75b4fec34e4a4965798554da3cdbae414d645ab6ac936e5d049df92a39d",
+      "evidence": [
+        {
+          "name": "dsh-visual-response",
+          "version": "1.4.0",
+          "tarball": "https://registry.npmjs.org/dsh-visual-response/-/dsh-visual-response-1.4.0.tgz",
+          "integrity": "sha512-jBha4yeYMV9OLlxoc7sqO9JzXi273+gObBmyqHrVImOdwGCT9rMHfAgy0HfcCD4xeQ1BBEXNN2NR1Bd0I6oVYg=="
+        }
+      ],
+      "diagnostics": [
+        {
+          "name": "dsh-visual-response",
+          "code": "icon_optimized",
+          "status": "info",
+          "reason": "内嵌 SVG 图标精简或转为不超过 72px 的 WebP",
+          "inputSha256": "8eb50e95dcd788ba26c577548e78c493c22ba1e9e155ca100f06232d792f7776",
+          "outputSha256": "7a3771548b8952063bf3b3ec8644c2536fea3079f2cbd811383c77a7724f9328",
+          "inputBytes": 272,
+          "outputBytes": 268
+        }
+      ],
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "dsh-visual-response@1.5.1",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    },
+    {
+      "code": "documented_target_not_mapped",
+      "target": "dsh-visual-response@1.4.0",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Scienmicroit/dsh-visual-response",
+    "commit": "92943c8d8997d580b735cce3ff5a47b4eabee247",
+    "releaseTags": 12,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-24T20:49:59.318Z"
+}

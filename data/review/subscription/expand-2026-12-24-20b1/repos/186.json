@@ -1,0 +1,95 @@
+{
+  "full_name": "Shaws414/dsh-skill-rules",
+  "originalPosition": 186,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 186,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-24T20:50:07.145Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "dc73e9a5754e3446816b91466679a9678fadc3cd35938af1caa637ec759e6d9d",
+      "url": "https://github.com/Shaws414/dsh-skill-rules/blob/8a23e8c58dffcf5ae72fac444e7c837b791c91d7/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "https://github.com/Shaws414/dsh-skill-rules",
+          "command": "dsh plugin --profile desktop add github:Shaws414/dsh-skill-rules",
+          "profile": "desktop"
+        }
+      ]
+    },
+    {
+      "path": "README.en.md",
+      "sha256": "a54d8a97fa284d7a90f61b7bcc4b18423ae6549703db2036e8721b8f5785787f",
+      "url": "https://github.com/Shaws414/dsh-skill-rules/blob/8a23e8c58dffcf5ae72fac444e7c837b791c91d7/README.en.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "https://github.com/Shaws414/dsh-skill-rules",
+          "command": "dsh plugin --profile desktop add github:Shaws414/dsh-skill-rules",
+          "profile": "desktop"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-skill-rules",
+      "version": "0.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Shaws414/dsh-skill-rules",
+        "commit": "8a23e8c58dffcf5ae72fac444e7c837b791c91d7"
+      },
+      "manifestSha256": "889d865423f38405ea9776917e520d9f022b06d92d1e287161aa228487f0fba3",
+      "manifestUrl": "https://github.com/Shaws414/dsh-skill-rules/blob/8a23e8c58dffcf5ae72fac444e7c837b791c91d7/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.2-rc.5 <0.3.0-0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-skill-rules",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1796543403,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Shaws414/dsh-skill-rules",
+              "commit": "8a23e8c58dffcf5ae72fac444e7c837b791c91d7"
+            },
+            "engines": {
+              "dsh": ">=0.2.2-rc.5 <0.3.0-0"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "https://github.com/Shaws414/dsh-skill-rules",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Shaws414/dsh-skill-rules",
+    "commit": "8a23e8c58dffcf5ae72fac444e7c837b791c91d7",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-24T20:50:08.648Z"
+}

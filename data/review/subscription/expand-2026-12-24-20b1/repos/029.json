@@ -1,0 +1,84 @@
+{
+  "full_name": "Lonelystar0517/dsh-dolby-demux-mux",
+  "originalPosition": 29,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 29,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-24T20:49:30.784Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "b8e81788e169c2341a373265ca72a42b15161f3e9550352addba5516cd91ffd0",
+      "url": "https://github.com/Lonelystar0517/dsh-dolby-demux-mux/blob/1f571045d6bd8d39f87d61a50dfcf9987a0787bd/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "dsh-dolby-demux-mux",
+          "command": "dsh plugin add dsh-dolby-demux-mux",
+          "profile": "default"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-dolby-demux-mux",
+      "version": "1.2.5",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Lonelystar0517/dsh-dolby-demux-mux",
+        "commit": "1f571045d6bd8d39f87d61a50dfcf9987a0787bd"
+      },
+      "manifestSha256": "29fb79cb5b8a5f68df4621201ac7245056cc9f590ae42eb4df501b87357cdb08",
+      "manifestUrl": "https://github.com/Lonelystar0517/dsh-dolby-demux-mux/blob/1f571045d6bd8d39f87d61a50dfcf9987a0787bd/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-dolby-demux-mux",
+        "versions": [
+          {
+            "version": "1.2.5",
+            "publishTimestamp": 1798009718,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Lonelystar0517/dsh-dolby-demux-mux",
+              "commit": "1f571045d6bd8d39f87d61a50dfcf9987a0787bd"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "target": "dsh-dolby-demux-mux",
+      "origin": "npm",
+      "status": "source_not_found",
+      "reason": "npm registry 404"
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "dsh-dolby-demux-mux",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Lonelystar0517/dsh-dolby-demux-mux",
+    "commit": "1f571045d6bd8d39f87d61a50dfcf9987a0787bd",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-24T20:49:32.391Z"
+}

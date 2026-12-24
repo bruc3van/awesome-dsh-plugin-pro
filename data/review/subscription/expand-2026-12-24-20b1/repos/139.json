@@ -1,0 +1,76 @@
+{
+  "full_name": "SamislandHub/notification-chime",
+  "originalPosition": 139,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 139,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-24T20:49:54.950Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "2ba870ab9ce26419c213079e42a8755661de4a3fe7ba245a0e27a0bf2adde15b",
+      "url": "https://github.com/SamislandHub/notification-chime/blob/208688aaaeb864c5f288ecd2ff7d305f7748eccc/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "https://github.com/SamislandHub/notification-chime",
+          "command": "dsh plugin --profile desktop add github:SamislandHub/notification-chime",
+          "profile": "desktop"
+        }
+      ]
+    },
+    {
+      "path": "README.en.md",
+      "sha256": "d99c02f187fa33dd0792015ce2d481e0686fab117e22f369bbab2f3126ae929f",
+      "url": "https://github.com/SamislandHub/notification-chime/blob/208688aaaeb864c5f288ecd2ff7d305f7748eccc/README.en.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "https://github.com/SamislandHub/notification-chime",
+          "command": "dsh plugin --profile desktop add github:SamislandHub/notification-chime",
+          "profile": "desktop"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "@local/notification-chime",
+      "version": "1.0.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/SamislandHub/notification-chime",
+        "commit": "208688aaaeb864c5f288ecd2ff7d305f7748eccc"
+      },
+      "manifestSha256": "83ebf7df1d6281a0fa85a5f0461810abcd3c2cd4bd1adaf332108d16a8e3958f",
+      "manifestUrl": "https://github.com/SamislandHub/notification-chime/blob/208688aaaeb864c5f288ecd2ff7d305f7748eccc/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "https://github.com/SamislandHub/notification-chime",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/SamislandHub/notification-chime",
+    "commit": "208688aaaeb864c5f288ecd2ff7d305f7748eccc",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-24T20:49:56.576Z"
+}

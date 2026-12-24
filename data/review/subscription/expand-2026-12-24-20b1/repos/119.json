@@ -1,0 +1,66 @@
+{
+  "full_name": "SUO-1/dsh-mnemon-source-link",
+  "originalPosition": 119,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 119,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-24T20:49:50.269Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "97c2651f475b5c763c362468738195f6e562d193d21f4acbe8f0a121dcb2021a",
+      "url": "https://github.com/SUO-1/dsh-mnemon-source-link/blob/6a5702b3609f7e2c93a2c2beb14b8a3fa01d4ebf/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-mnemon-source-link",
+      "version": "0.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/SUO-1/dsh-mnemon-source-link",
+        "commit": "6a5702b3609f7e2c93a2c2beb14b8a3fa01d4ebf"
+      },
+      "manifestSha256": "b429093d5d32ccda22bcd7bae9867e5252a1f46aac1ea841c24f1fb6498bc587",
+      "manifestUrl": "https://github.com/SUO-1/dsh-mnemon-source-link/blob/6a5702b3609f7e2c93a2c2beb14b8a3fa01d4ebf/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-mnemon-source-link",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1795615971,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/SUO-1/dsh-mnemon-source-link",
+              "commit": "6a5702b3609f7e2c93a2c2beb14b8a3fa01d4ebf"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/SUO-1/dsh-mnemon-source-link",
+    "commit": "6a5702b3609f7e2c93a2c2beb14b8a3fa01d4ebf",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-24T20:49:51.535Z"
+}

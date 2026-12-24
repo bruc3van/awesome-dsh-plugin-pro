@@ -1,0 +1,69 @@
+{
+  "full_name": "SandHowdont/dsh-plugin-tasklist",
+  "originalPosition": 141,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 141,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-24T20:49:55.705Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "3bffe7d0c205b72db6cb717b85e410e9071b095931952d5f70b9c94f6bf36789",
+      "url": "https://github.com/SandHowdont/dsh-plugin-tasklist/blob/afc084d27d5ffe92de20fd18774ed16482a033f7/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-plugin-tasklist",
+      "version": "0.7.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/SandHowdont/dsh-plugin-tasklist",
+        "commit": "afc084d27d5ffe92de20fd18774ed16482a033f7"
+      },
+      "manifestSha256": "7e37a21aefc37ce0f720ea3ba67e3bf2f9b5a6f4d107953ea2e9ab82b78550b3",
+      "manifestUrl": "https://github.com/SandHowdont/dsh-plugin-tasklist/blob/afc084d27d5ffe92de20fd18774ed16482a033f7/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": "^0.3.0-rc.2",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": false,
+      "plugin": {
+        "name": "dsh-plugin-tasklist",
+        "versions": [
+          {
+            "version": "0.7.0",
+            "publishTimestamp": 1797425928,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/SandHowdont/dsh-plugin-tasklist",
+              "commit": "afc084d27d5ffe92de20fd18774ed16482a033f7"
+            },
+            "engines": {
+              "dsh": "^0.3.0-rc.2"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/SandHowdont/dsh-plugin-tasklist",
+    "commit": "afc084d27d5ffe92de20fd18774ed16482a033f7",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-24T20:49:57.057Z"
+}

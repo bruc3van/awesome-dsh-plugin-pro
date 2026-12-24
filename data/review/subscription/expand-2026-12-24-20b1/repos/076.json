@@ -1,0 +1,66 @@
+{
+  "full_name": "MeliodasYa/dsh-docx-macro-shield",
+  "originalPosition": 76,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 76,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-24T20:49:40.585Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "1323084d529894d3878e54fe34ddd22227563b157a52494e8f2d5ddd23210c2a",
+      "url": "https://github.com/MeliodasYa/dsh-docx-macro-shield/blob/91d350a973d83f4aefd18cb9b55fcd523e15a86e/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-docx-macro-shield",
+      "version": "0.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/MeliodasYa/dsh-docx-macro-shield",
+        "commit": "91d350a973d83f4aefd18cb9b55fcd523e15a86e"
+      },
+      "manifestSha256": "767bb166cecc277ec0c4963a56f6eb7244b9bbc48e71de368b070f52db69b4e8",
+      "manifestUrl": "https://github.com/MeliodasYa/dsh-docx-macro-shield/blob/91d350a973d83f4aefd18cb9b55fcd523e15a86e/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-docx-macro-shield",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1797658657,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/MeliodasYa/dsh-docx-macro-shield",
+              "commit": "91d350a973d83f4aefd18cb9b55fcd523e15a86e"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/MeliodasYa/dsh-docx-macro-shield",
+    "commit": "91d350a973d83f4aefd18cb9b55fcd523e15a86e",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-24T20:49:41.833Z"
+}

@@ -1,0 +1,148 @@
+{
+  "full_name": "SatriChann/dsh-cot-translator",
+  "originalPosition": 148,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 148,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-24T20:49:57.077Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "f6e9be61d56aa0bee80f31254e5492f1f48ff9e99dc6051073ad5c76507205cb",
+      "url": "https://github.com/SatriChann/dsh-cot-translator/blob/2e630b0601399c8affd766a8ab11af26eff331f5/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "https://github.com/XukuFuku/dsh-cot-translator",
+          "command": "dsh plugin --profile web add github:XukuFuku/dsh-cot-translator",
+          "profile": "web"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-cot-translator",
+      "version": "1.5.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/SatriChann/dsh-cot-translator",
+        "commit": "2e630b0601399c8affd766a8ab11af26eff331f5"
+      },
+      "manifestSha256": "fc98ff87addda6526074e6ede69c6b9b54ef8d12d50b561ddef3758716a08995",
+      "manifestUrl": "https://github.com/SatriChann/dsh-cot-translator/blob/2e630b0601399c8affd766a8ab11af26eff331f5/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-cot-translator",
+        "versions": [
+          {
+            "version": "1.5.0",
+            "publishTimestamp": 1797747239,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/SatriChann/dsh-cot-translator",
+              "commit": "2e630b0601399c8affd766a8ab11af26eff331f5"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "target": "https://github.com/XukuFuku/dsh-cot-translator",
+      "origin": "git_target",
+      "name": "dsh-cot-translator",
+      "status": "eligible_metadata",
+      "plugin": {
+        "name": "dsh-cot-translator",
+        "title": {
+          "en": "Reasoning translation and summary",
+          "zh": "思维链翻译摘要插件"
+        },
+        "description": {
+          "en": "Translates expanded reasoning in chunks without changing Markdown code, or summarizes it in Chinese. Translation supports Bing, MyMemory, an OpenAI-compatible server such as local Ollama, or the current conversation model; summaries use the OpenAI-compatible server or the current conversation model, and long-press actions use the current conversation model. When summary is available, its button appears at the top and bottom of expanded reasoning.",
+          "zh": "将展开的思维链分块翻译（不改动 Markdown 代码）或生成中文摘要。翻译支持 Bing、MyMemory、OpenAI 兼容服务（如本地 Ollama）或当前对话大模型；摘要使用 OpenAI 兼容服务或当前对话大模型，长按操作使用当前对话大模型。摘要可用时，展开思维链的顶部和正文底部均会出现摘要按钮。"
+        },
+        "author": "Satri",
+        "homepage": "https://github.com/XukuFuku/dsh-cot-translator#readme",
+        "repository": {
+          "url": "https://github.com/XukuFuku/dsh-cot-translator"
+        },
+        "metadata": {
+          "keywords": [
+            "dsh-plugin",
+            "deepseek-harness",
+            "reasoning",
+            "translation",
+            "summary",
+            "ollama"
+          ]
+        },
+        "icon": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMzYiIGhlaWdodD0iMzYiIHZpZXdCb3g9IjAgMCAzNiAzNiIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IlJlYXNvbmluZyB0cmFuc2xhdGlvbiBhbmQgc3VtbWFyeSI+PHJlY3QgeD0iNSIgeT0iNSIgd2lkdGg9IjE5IiBoZWlnaHQ9IjEzIiByeD0iNCIgZmlsbD0iI0U4QTY0QSIvPjxwYXRoIGQ9Ik05LjUgMTd2NC4yYTEgMSAwIDAgMCAxLjYuOGw0LjItMy4ydi0xLjhIOS41WiIgZmlsbD0iI0U4QTY0QSIvPjxwYXRoIGQ9Ik0xMCA5LjVoOE0xMCAxM2g1IiBzdHJva2U9IiNGRkZGRkYiIHN0cm9rZS13aWR0aD0iMS43IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48cmVjdCB4PSIxMi41IiB5PSIxNiIgd2lkdGg9IjE4LjUiIGhlaWdodD0iMTIuNSIgcng9IjQiIGZpbGw9IiMzRTdDQzQiLz48cGF0aCBkPSJNMjYuNSAyOC4xdjMuOGExIDEgMCAwIDEtMS42LjhsLTQuNC0zLjR2LTEuMmg2WiIgZmlsbD0iIzNFN0NDNCIvPjxwYXRoIGQ9Ik0xOSAyMi4yaDUuNk0yMi45IDE5LjhsMi40IDIuNC0yLjQgMi40IiBzdHJva2U9IiNGRkZGRkYiIHN0cm9rZS13aWR0aD0iMS42IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48L3N2Zz4=",
+        "versions": [
+          {
+            "version": "1.5.0",
+            "publishTimestamp": 1797747239,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/XukuFuku/dsh-cot-translator",
+              "commit": "2e630b0601399c8affd766a8ab11af26eff331f5"
+            }
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "path": "",
+          "commit": "2e630b0601399c8affd766a8ab11af26eff331f5",
+          "name": "dsh-cot-translator",
+          "version": "1.5.0",
+          "url": "https://github.com/XukuFuku/dsh-cot-translator",
+          "manifestSha256": "fc98ff87addda6526074e6ede69c6b9b54ef8d12d50b561ddef3758716a08995",
+          "publishTimestamp": 1797747239
+        }
+      ]
+    },
+    {
+      "target": "https://github.com/XukuFuku/dsh-cot-translator",
+      "origin": "git_target",
+      "path": "",
+      "commit": "2e630b0601399c8affd766a8ab11af26eff331f5",
+      "name": "dsh-cot-translator",
+      "version": "1.5.0",
+      "code": "icon_optimized",
+      "status": "invalid_manifest",
+      "reason": "内嵌 SVG 图标精简或转为不超过 72px 的 WebP",
+      "inputSha256": "654ba95a0267db2f78b3f5c07d8c7bcb7d3dcfaefe5caa67d0623472560e59ca",
+      "outputSha256": "002fded6b4fa85a4c7ed4cb1b16ed963b3f2d76f5c65693bda22d6c708802265",
+      "inputBytes": 682,
+      "outputBytes": 662
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "https://github.com/XukuFuku/dsh-cot-translator",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/SatriChann/dsh-cot-translator",
+    "commit": "2e630b0601399c8affd766a8ab11af26eff331f5",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-24T20:50:01.017Z"
+}

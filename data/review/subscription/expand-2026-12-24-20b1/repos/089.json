@@ -1,0 +1,66 @@
+{
+  "full_name": "Orliba/dsh-ratchet",
+  "originalPosition": 89,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 89,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-24T20:49:43.056Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "cc992491be2eb4fbdd7f24d97d59b504720b36d253bbfcd1ed6b4d5832fdca46",
+      "url": "https://github.com/Orliba/dsh-ratchet/blob/f2eb96da03247eac061bea0597e0c711af44ef76/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-ratchet",
+      "version": "0.2.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Orliba/dsh-ratchet",
+        "commit": "f2eb96da03247eac061bea0597e0c711af44ef76"
+      },
+      "manifestSha256": "4a79985e4d3881c02854936519fbbbf20e2b8883aec41beda60bd06e60d2aa0d",
+      "manifestUrl": "https://github.com/Orliba/dsh-ratchet/blob/f2eb96da03247eac061bea0597e0c711af44ef76/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-ratchet",
+        "versions": [
+          {
+            "version": "0.2.0",
+            "publishTimestamp": 1794577863,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Orliba/dsh-ratchet",
+              "commit": "f2eb96da03247eac061bea0597e0c711af44ef76"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Orliba/dsh-ratchet",
+    "commit": "f2eb96da03247eac061bea0597e0c711af44ef76",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-24T20:49:44.281Z"
+}

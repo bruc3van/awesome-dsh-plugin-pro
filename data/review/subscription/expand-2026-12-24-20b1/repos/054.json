@@ -1,0 +1,66 @@
+{
+  "full_name": "MeliodasYa/dsh-circuit-doctor",
+  "originalPosition": 54,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 54,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-24T20:49:36.168Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "e80229590d5feb008e092bd5e5335b403e3ccb93670d3d36fff6e01824fc8b0e",
+      "url": "https://github.com/MeliodasYa/dsh-circuit-doctor/blob/786f2674e061d17fc5f5b8d68d79b1186124045a/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-circuit-doctor",
+      "version": "0.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/MeliodasYa/dsh-circuit-doctor",
+        "commit": "786f2674e061d17fc5f5b8d68d79b1186124045a"
+      },
+      "manifestSha256": "0414767a1ed39a9de263ef59ccb2776e2c9d07540eace3976b2653fac5e9465c",
+      "manifestUrl": "https://github.com/MeliodasYa/dsh-circuit-doctor/blob/786f2674e061d17fc5f5b8d68d79b1186124045a/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-circuit-doctor",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1798127750,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/MeliodasYa/dsh-circuit-doctor",
+              "commit": "786f2674e061d17fc5f5b8d68d79b1186124045a"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/MeliodasYa/dsh-circuit-doctor",
+    "commit": "786f2674e061d17fc5f5b8d68d79b1186124045a",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-24T20:49:37.431Z"
+}

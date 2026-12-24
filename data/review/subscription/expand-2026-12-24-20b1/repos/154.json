@@ -1,0 +1,50 @@
+{
+  "full_name": "SeireiA/dsh-plugin-rtk",
+  "originalPosition": 154,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 154,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-24T20:49:59.336Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "10c289b862440dbf028cb2e4b806cff90c1d161faa77157af95cec6ff2b89c51",
+      "url": "https://github.com/SeireiA/dsh-plugin-rtk/blob/0d1cf379941d2efcfff7c79c57c5b27c02125a08/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.zh.md",
+      "sha256": "c229aee3797d282c84a76a3793eea30e47e1245f4afb32bc2ea3a8f35bb7280a",
+      "url": "https://github.com/SeireiA/dsh-plugin-rtk/blob/0d1cf379941d2efcfff7c79c57c5b27c02125a08/README.zh.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/SeireiA/dsh-plugin-rtk",
+    "commit": "0d1cf379941d2efcfff7c79c57c5b27c02125a08",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "rootManifest": {
+    "name": "dsh-plugin-rtk",
+    "version": "0.1.0",
+    "dsh": null,
+    "engines": {
+      "node": ">=20.19.0"
+    }
+  },
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-24T20:50:01.312Z"
+}

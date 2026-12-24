@@ -1,0 +1,66 @@
+{
+  "full_name": "MeliodasYa/dsh-eks-rbac-doctor",
+  "originalPosition": 80,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 80,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-24T20:49:41.455Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "ffbffd317ae3797e4740b86f0b9455a76d0d74eca0f8457e0cd1c9b9e2010c3d",
+      "url": "https://github.com/MeliodasYa/dsh-eks-rbac-doctor/blob/3106e9e69280539c3cb2988c9bef37b6657f2b83/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-eks-rbac-doctor",
+      "version": "0.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/MeliodasYa/dsh-eks-rbac-doctor",
+        "commit": "3106e9e69280539c3cb2988c9bef37b6657f2b83"
+      },
+      "manifestSha256": "8cb4c17b8a6f9744bcbac7260f0e1a1e346fc4b62438cf7e1e19c457350289a2",
+      "manifestUrl": "https://github.com/MeliodasYa/dsh-eks-rbac-doctor/blob/3106e9e69280539c3cb2988c9bef37b6657f2b83/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-eks-rbac-doctor",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1798001404,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/MeliodasYa/dsh-eks-rbac-doctor",
+              "commit": "3106e9e69280539c3cb2988c9bef37b6657f2b83"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/MeliodasYa/dsh-eks-rbac-doctor",
+    "commit": "3106e9e69280539c3cb2988c9bef37b6657f2b83",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-24T20:49:42.666Z"
+}

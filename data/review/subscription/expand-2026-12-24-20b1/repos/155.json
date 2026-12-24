@@ -1,0 +1,77 @@
+{
+  "full_name": "Self-Identity/dsh-client-ui-history-nav",
+  "originalPosition": 155,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 155,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-24T20:49:59.718Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "e9f416ecb1f4ca41b7c5053fba5d87bce0bc8086fce7f22a741431281f907e36",
+      "url": "https://github.com/Self-Identity/dsh-client-ui-history-nav/blob/2a3ad09be5321e0dac540bd60cb818e911c6f5bb/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.en.md",
+      "sha256": "5aaf65a918fe0e859d821e32bdf367112f5c0bd8d7b9fd168e7bf41596e0c18d",
+      "url": "https://github.com/Self-Identity/dsh-client-ui-history-nav/blob/2a3ad09be5321e0dac540bd60cb818e911c6f5bb/README.en.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-client-ui-history-nav",
+      "version": "1.5.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Self-Identity/dsh-client-ui-history-nav",
+        "commit": "2a3ad09be5321e0dac540bd60cb818e911c6f5bb"
+      },
+      "manifestSha256": "708e18e39cc63ad20f43e0c82e12f4fc29e37893c92cf40d2b4f17a0271351be",
+      "manifestUrl": "https://github.com/Self-Identity/dsh-client-ui-history-nav/blob/2a3ad09be5321e0dac540bd60cb818e911c6f5bb/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.1-rc.2 <0.3.0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-client-ui-history-nav",
+        "versions": [
+          {
+            "version": "1.5.0",
+            "publishTimestamp": 1792433044,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Self-Identity/dsh-client-ui-history-nav",
+              "commit": "2a3ad09be5321e0dac540bd60cb818e911c6f5bb"
+            },
+            "engines": {
+              "dsh": ">=0.2.1-rc.2 <0.3.0"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Self-Identity/dsh-client-ui-history-nav",
+    "commit": "2a3ad09be5321e0dac540bd60cb818e911c6f5bb",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-24T20:50:01.286Z"
+}

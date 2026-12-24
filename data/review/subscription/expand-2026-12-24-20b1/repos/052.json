@@ -1,0 +1,66 @@
+{
+  "full_name": "MeliodasYa/dsh-chaos-blast-doctor",
+  "originalPosition": 52,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 52,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-24T20:49:35.364Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "bbdf6620079af3acf97581eda554f7e82b218074738bb465d7d217fe63b4fce4",
+      "url": "https://github.com/MeliodasYa/dsh-chaos-blast-doctor/blob/ccd8bede2130472c77b12fa0ea8618a490a49935/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-chaos-blast-doctor",
+      "version": "0.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/MeliodasYa/dsh-chaos-blast-doctor",
+        "commit": "ccd8bede2130472c77b12fa0ea8618a490a49935"
+      },
+      "manifestSha256": "8460b7ceeb40ce296fdf6ad3b023983e0eceb2c3bedfb55683a08191b0fc8e8c",
+      "manifestUrl": "https://github.com/MeliodasYa/dsh-chaos-blast-doctor/blob/ccd8bede2130472c77b12fa0ea8618a490a49935/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-chaos-blast-doctor",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1798001399,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/MeliodasYa/dsh-chaos-blast-doctor",
+              "commit": "ccd8bede2130472c77b12fa0ea8618a490a49935"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/MeliodasYa/dsh-chaos-blast-doctor",
+    "commit": "ccd8bede2130472c77b12fa0ea8618a490a49935",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-24T20:49:36.592Z"
+}

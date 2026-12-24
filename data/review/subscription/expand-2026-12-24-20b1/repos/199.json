@@ -1,0 +1,115 @@
+{
+  "full_name": "ShiinaOrez/dsh-plugin-penro-loop",
+  "originalPosition": 199,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 199,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-24T20:50:10.944Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "4b439debea72d3460cd56f709873948cbb24cd45b407db20f8d821019f307a41",
+      "url": "https://github.com/ShiinaOrez/dsh-plugin-penro-loop/blob/714905468cbdd589b432c7656dd74e07d4ccdca8/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "https://github.com/ShiinaOrez/dsh-plugin-penro-loop",
+          "command": "dsh plugin --profile headless add github:ShiinaOrez/dsh-plugin-penro-loop",
+          "profile": "headless"
+        },
+        {
+          "install": "https://github.com/ShiinaOrez/dsh-plugin-penro-loop",
+          "command": "dsh plugin --profile sdk add github:ShiinaOrez/dsh-plugin-penro-loop",
+          "profile": "sdk"
+        },
+        {
+          "install": "https://github.com/ShiinaOrez/dsh-plugin-penro-loop",
+          "command": "dsh plugin --profile web add github:ShiinaOrez/dsh-plugin-penro-loop",
+          "profile": "web"
+        }
+      ]
+    },
+    {
+      "path": "README.zh.md",
+      "sha256": "68b4cf553e1f93aee2cc9f36e33f4f97dfed79294589571829bb285a91bf3ee4",
+      "url": "https://github.com/ShiinaOrez/dsh-plugin-penro-loop/blob/714905468cbdd589b432c7656dd74e07d4ccdca8/README.zh.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "https://github.com/ShiinaOrez/dsh-plugin-penro-loop",
+          "command": "dsh plugin --profile headless add github:ShiinaOrez/dsh-plugin-penro-loop",
+          "profile": "headless"
+        },
+        {
+          "install": "https://github.com/ShiinaOrez/dsh-plugin-penro-loop",
+          "command": "dsh plugin --profile sdk add github:ShiinaOrez/dsh-plugin-penro-loop",
+          "profile": "sdk"
+        },
+        {
+          "install": "https://github.com/ShiinaOrez/dsh-plugin-penro-loop",
+          "command": "dsh plugin --profile web add github:ShiinaOrez/dsh-plugin-penro-loop",
+          "profile": "web"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-plugin-penro-loop",
+      "version": "0.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/ShiinaOrez/dsh-plugin-penro-loop",
+        "commit": "714905468cbdd589b432c7656dd74e07d4ccdca8"
+      },
+      "manifestSha256": "b16fd47f7bddbc6dbbff7e50d5836f33120b1207668f24ecfba1771bbec3fa32",
+      "manifestUrl": "https://github.com/ShiinaOrez/dsh-plugin-penro-loop/blob/714905468cbdd589b432c7656dd74e07d4ccdca8/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.3.0-rc.4 <0.4.0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": false,
+      "plugin": {
+        "name": "dsh-plugin-penro-loop",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1797987261,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/ShiinaOrez/dsh-plugin-penro-loop",
+              "commit": "714905468cbdd589b432c7656dd74e07d4ccdca8"
+            },
+            "engines": {
+              "dsh": ">=0.3.0-rc.4 <0.4.0"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "https://github.com/ShiinaOrez/dsh-plugin-penro-loop",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/ShiinaOrez/dsh-plugin-penro-loop",
+    "commit": "714905468cbdd589b432c7656dd74e07d4ccdca8",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-24T20:50:12.513Z"
+}

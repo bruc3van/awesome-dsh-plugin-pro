@@ -1,0 +1,66 @@
+{
+  "full_name": "MeliodasYa/dsh-elastic-shield",
+  "originalPosition": 81,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 81,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-24T20:49:41.729Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "3ca50308dd33795cd7288e9a1c252441ce41af0536830616e369d9be07202a67",
+      "url": "https://github.com/MeliodasYa/dsh-elastic-shield/blob/2651b78616323534e2ff20760169e17555d99623/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-elastic-shield",
+      "version": "0.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/MeliodasYa/dsh-elastic-shield",
+        "commit": "2651b78616323534e2ff20760169e17555d99623"
+      },
+      "manifestSha256": "57ad7c6e246cea5b01fc7ecf6d9733c267b2a84b581fd0a2763594ce5819f545",
+      "manifestUrl": "https://github.com/MeliodasYa/dsh-elastic-shield/blob/2651b78616323534e2ff20760169e17555d99623/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-elastic-shield",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1798127736,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/MeliodasYa/dsh-elastic-shield",
+              "commit": "2651b78616323534e2ff20760169e17555d99623"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/MeliodasYa/dsh-elastic-shield",
+    "commit": "2651b78616323534e2ff20760169e17555d99623",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-24T20:49:43.055Z"
+}

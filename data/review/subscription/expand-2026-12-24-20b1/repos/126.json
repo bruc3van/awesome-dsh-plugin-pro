@@ -1,0 +1,144 @@
+{
+  "full_name": "SYFabric/dsh-panel-opacity",
+  "originalPosition": 126,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 126,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-24T20:49:51.773Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "8c86e10f9815e58a9a421c6b0265617bfe2de534b4c9a4e298894f52a02ac564",
+      "url": "https://github.com/SYFabric/dsh-panel-opacity/blob/c8b7eb5c9a4edf2ce4b44b237b9dbf76c2360ffa/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "dsh-panel-opacity",
+          "command": "dsh plugin add dsh-panel-opacity",
+          "profile": "default"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-panel-opacity",
+      "version": "1.0.2",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/SYFabric/dsh-panel-opacity",
+        "commit": "c8b7eb5c9a4edf2ce4b44b237b9dbf76c2360ffa"
+      },
+      "manifestSha256": "0546684b400a2face760de7ce020af41c833d14fe6ce577788a3b8b2fc1f38c2",
+      "manifestUrl": "https://github.com/SYFabric/dsh-panel-opacity/blob/c8b7eb5c9a4edf2ce4b44b237b9dbf76c2360ffa/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-panel-opacity",
+        "versions": [
+          {
+            "version": "1.0.2",
+            "publishTimestamp": 1795806966,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/SYFabric/dsh-panel-opacity",
+              "commit": "c8b7eb5c9a4edf2ce4b44b237b9dbf76c2360ffa"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "target": "dsh-panel-opacity",
+      "origin": "npm",
+      "name": "dsh-panel-opacity",
+      "status": "eligible_metadata",
+      "plugin": {
+        "name": "dsh-panel-opacity",
+        "title": {
+          "en": "Panel Opacity",
+          "zh": "界面透明度"
+        },
+        "description": {
+          "en": "Independent opacity sliders for the chat column, the composer, the Windows title bar and the sidebar column.",
+          "zh": "分别控制聊天区、输入框、顶部栏、侧边栏四块面板的不透明度。"
+        },
+        "author": "SYFabric",
+        "homepage": "https://github.com/SYFabric/dsh-panel-opacity#readme",
+        "repository": {
+          "url": "https://github.com/SYFabric/dsh-panel-opacity"
+        },
+        "metadata": {
+          "keywords": [
+            "dsh",
+            "dsh-plugin",
+            "deepseek-harness",
+            "opacity",
+            "transparency",
+            "electron",
+            "css"
+          ]
+        },
+        "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCIgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IlBhbmVsIG9wYWNpdHkiPjxyZWN0IHg9IjMuNSIgeT0iOS41IiB3aWR0aD0iNTciIGhlaWdodD0iNDUiIHJ4PSI5IiBmaWxsPSJub25lIiBzdHJva2U9IiM0ZDdjZmUiIHN0cm9rZS13aWR0aD0iMyIvPjxyZWN0IHg9IjkiIHk9IjE1IiB3aWR0aD0iMTIiIGhlaWdodD0iMzQiIHJ4PSI0IiBmaWxsPSIjNGQ3Y2ZlIiBmaWxsLW9wYWNpdHk9IjAuMzUiLz48cmVjdCB4PSIyNSIgeT0iMTUiIHdpZHRoPSIyOSIgaGVpZ2h0PSIxNSIgcng9IjQiIGZpbGw9IiM0ZDdjZmUiIGZpbGwtb3BhY2l0eT0iMC43NCIvPjxyZWN0IHg9IjI1IiB5PSIzNCIgd2lkdGg9IjI5IiBoZWlnaHQ9IjE1IiByeD0iNCIgZmlsbD0iIzRkN2NmZSIgZmlsbC1vcGFjaXR5PSIxIi8+PC9zdmc+",
+        "versions": [
+          {
+            "version": "1.0.2",
+            "publishTimestamp": 1795806739,
+            "source": {
+              "type": "npm"
+            }
+          }
+        ]
+      },
+      "registrySha256": "b138e57b2f4c2b5af190cb3fc865064d6f5aad9e51cf54dde3e73b48123618dc",
+      "evidence": [
+        {
+          "name": "dsh-panel-opacity",
+          "version": "1.0.2",
+          "tarball": "https://registry.npmjs.org/dsh-panel-opacity/-/dsh-panel-opacity-1.0.2.tgz",
+          "integrity": "sha512-kEZJt2s9m7GP2IfjqqzefuRbAtME1z0R0a3ykzeTaltYl9eDGQ6NC5a9IQeExtn6hrY1SaZEvdcBog5nN4PHyw=="
+        }
+      ],
+      "diagnostics": [
+        {
+          "name": "dsh-panel-opacity",
+          "code": "icon_optimized",
+          "status": "info",
+          "reason": "内嵌 SVG 图标精简或转为不超过 72px 的 WebP",
+          "inputSha256": "7a6b1c57b0e35c53adc834791f37be8e1187db2e48b512e0df1dcf2a8905d704",
+          "outputSha256": "2948af13f4f8e7e41fb2e79d980df4dd6363ef6942ca67bc30c86ccaa5ea7929",
+          "inputBytes": 494,
+          "outputBytes": 480
+        }
+      ],
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "dsh-panel-opacity",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/SYFabric/dsh-panel-opacity",
+    "commit": "c8b7eb5c9a4edf2ce4b44b237b9dbf76c2360ffa",
+    "releaseTags": 2,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-24T20:49:53.117Z"
+}

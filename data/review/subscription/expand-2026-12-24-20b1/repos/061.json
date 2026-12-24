@@ -1,0 +1,66 @@
+{
+  "full_name": "MeliodasYa/dsh-cpp-mem-shield",
+  "originalPosition": 61,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 61,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-24T20:49:37.630Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "5344ec087a324b581376c5de658425ef2947effaf61414fd05d83bf4480a7ead",
+      "url": "https://github.com/MeliodasYa/dsh-cpp-mem-shield/blob/201331cf378c81d80acb84927cb1579c07ce6065/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-cpp-mem-shield",
+      "version": "0.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/MeliodasYa/dsh-cpp-mem-shield",
+        "commit": "201331cf378c81d80acb84927cb1579c07ce6065"
+      },
+      "manifestSha256": "9c6088a1c9b0d991086d61ff3f3efe7fd422681920917fe352b09a873eea1ba4",
+      "manifestUrl": "https://github.com/MeliodasYa/dsh-cpp-mem-shield/blob/201331cf378c81d80acb84927cb1579c07ce6065/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-cpp-mem-shield",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1798001399,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/MeliodasYa/dsh-cpp-mem-shield",
+              "commit": "201331cf378c81d80acb84927cb1579c07ce6065"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/MeliodasYa/dsh-cpp-mem-shield",
+    "commit": "201331cf378c81d80acb84927cb1579c07ce6065",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-24T20:49:39.000Z"
+}

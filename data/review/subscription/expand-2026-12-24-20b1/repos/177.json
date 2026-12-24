@@ -1,0 +1,50 @@
+{
+  "full_name": "ShadowTang98/dsh-qa-isolation",
+  "originalPosition": 177,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 177,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-24T20:50:05.350Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "8113fef57d84ef69c84f00fba3915351359162b7d3b1d9a2322b2eafde5c7e11",
+      "url": "https://github.com/ShadowTang98/dsh-qa-isolation/blob/ae87e80e0dc6227318feb03d9fb44f2c7a11b0a3/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-qa-isolation",
+      "version": "1.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/ShadowTang98/dsh-qa-isolation",
+        "commit": "ae87e80e0dc6227318feb03d9fb44f2c7a11b0a3"
+      },
+      "manifestSha256": "31a94b0853dcd3d51ede0424f80b25b6efc13f0dd0a78d5fc7d428a3c57d8cb3",
+      "manifestUrl": "https://github.com/ShadowTang98/dsh-qa-isolation/blob/ae87e80e0dc6227318feb03d9fb44f2c7a11b0a3/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/ShadowTang98/dsh-qa-isolation",
+    "commit": "ae87e80e0dc6227318feb03d9fb44f2c7a11b0a3",
+    "releaseTags": 3,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-24T20:50:06.603Z"
+}

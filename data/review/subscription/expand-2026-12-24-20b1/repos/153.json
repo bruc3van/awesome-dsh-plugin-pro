@@ -1,0 +1,69 @@
+{
+  "full_name": "SeekDeepest/dsh-DLNA-Miracast-TV",
+  "originalPosition": 153,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 153,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-24T20:49:59.004Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "125e3132a397c7abc1f8b97c27e55027a4b402b0d3dfd380173be0d97aa40dd2",
+      "url": "https://github.com/SeekDeepest/dsh-DLNA-Miracast-TV/blob/5c831b8f884d2d602b7056ea2c1699df796fa12d/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-dlna-miracast-tv",
+      "version": "1.0.1",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/SeekDeepest/dsh-DLNA-Miracast-TV",
+        "commit": "5c831b8f884d2d602b7056ea2c1699df796fa12d"
+      },
+      "manifestSha256": "ffe7be7f8e71457e71c80033ad064e6ff5c6e13a21dd955068464f7d7e0a0dbe",
+      "manifestUrl": "https://github.com/SeekDeepest/dsh-DLNA-Miracast-TV/blob/5c831b8f884d2d602b7056ea2c1699df796fa12d/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.1",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-dlna-miracast-tv",
+        "versions": [
+          {
+            "version": "1.0.1",
+            "publishTimestamp": 1796114101,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/SeekDeepest/dsh-DLNA-Miracast-TV",
+              "commit": "5c831b8f884d2d602b7056ea2c1699df796fa12d"
+            },
+            "engines": {
+              "dsh": ">=0.2.1"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/SeekDeepest/dsh-DLNA-Miracast-TV",
+    "commit": "5c831b8f884d2d602b7056ea2c1699df796fa12d",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-24T20:50:00.298Z"
+}

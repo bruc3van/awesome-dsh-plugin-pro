@@ -1,0 +1,84 @@
+{
+  "full_name": "ShenLewww/win-uia-mcp",
+  "originalPosition": 187,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 187,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-24T20:50:07.591Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "af0a3457d7ca0568dffe3d883e78a83e15c8206a2cff4d50f456b61a7e8c31ef",
+      "url": "https://github.com/ShenLewww/win-uia-mcp/blob/1957f0c2cc2b813129c17de2efee99be20313773/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "plugins/dsh/README.md",
+      "sha256": "b48065a9fe436f882e6a12585ba842f3eb4df019ede5987a2391b2f650c1d7b0",
+      "url": "https://github.com/ShenLewww/win-uia-mcp/blob/1957f0c2cc2b813129c17de2efee99be20313773/plugins/dsh/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "plugins/antigravity/README.md",
+      "sha256": "9890490e06efc95edd19c1c26b1e1ead9d74fa55603f2c927de9e22f5438f5a3",
+      "url": "https://github.com/ShenLewww/win-uia-mcp/blob/1957f0c2cc2b813129c17de2efee99be20313773/plugins/antigravity/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-win-uia",
+      "version": "0.1.0",
+      "path": "plugins/dsh",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/ShenLewww/win-uia-mcp",
+        "commit": "1957f0c2cc2b813129c17de2efee99be20313773",
+        "path": "plugins/dsh"
+      },
+      "manifestSha256": "fc7b16929a9ff54450b01e7ea2433119a8fbc7de74e7c09bef9d0c6012ce1ad4",
+      "manifestUrl": "https://github.com/ShenLewww/win-uia-mcp/blob/1957f0c2cc2b813129c17de2efee99be20313773/plugins/dsh/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-win-uia",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1797177002,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/ShenLewww/win-uia-mcp",
+              "commit": "1957f0c2cc2b813129c17de2efee99be20313773",
+              "path": "plugins/dsh"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/ShenLewww/win-uia-mcp",
+    "commit": "1957f0c2cc2b813129c17de2efee99be20313773",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-24T20:50:09.877Z"
+}

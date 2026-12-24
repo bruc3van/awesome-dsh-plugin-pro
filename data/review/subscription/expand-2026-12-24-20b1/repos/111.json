@@ -1,0 +1,147 @@
+{
+  "full_name": "SSHOOTING/dsh-plugin-benchmark",
+  "originalPosition": 111,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 111,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-24T20:49:48.374Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "6641999138853a345fc594ba659c6ddf82491a4299c10a5beeaa9b7743d7d012",
+      "url": "https://github.com/SSHOOTING/dsh-plugin-benchmark/blob/849b191f026d0dff5ffab03d78f874200d06753d/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "dsh-plugin-benchmark",
+          "command": "dsh plugin --profile web add dsh-plugin-benchmark",
+          "profile": "web"
+        }
+      ]
+    },
+    {
+      "path": "README.zh.md",
+      "sha256": "6994e601eba192f8efc6857ca78cb1a0081ac5c4765b72cd7b57f75af6687bae",
+      "url": "https://github.com/SSHOOTING/dsh-plugin-benchmark/blob/849b191f026d0dff5ffab03d78f874200d06753d/README.zh.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "dsh-plugin-benchmark",
+          "command": "dsh plugin --profile web add dsh-plugin-benchmark",
+          "profile": "web"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-plugin-benchmark",
+      "version": "0.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/SSHOOTING/dsh-plugin-benchmark",
+        "commit": "849b191f026d0dff5ffab03d78f874200d06753d"
+      },
+      "manifestSha256": "c5b28ea800c34a7511716d787767a9b7f8ddac31edcf62d8802fb2c60f53f399",
+      "manifestUrl": "https://github.com/SSHOOTING/dsh-plugin-benchmark/blob/849b191f026d0dff5ffab03d78f874200d06753d/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.0-rc.2 <0.3.0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-plugin-benchmark",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1795928698,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/SSHOOTING/dsh-plugin-benchmark",
+              "commit": "849b191f026d0dff5ffab03d78f874200d06753d"
+            },
+            "engines": {
+              "dsh": ">=0.2.0-rc.2 <0.3.0"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "target": "dsh-plugin-benchmark",
+      "origin": "npm",
+      "name": "dsh-plugin-benchmark",
+      "status": "eligible_metadata",
+      "plugin": {
+        "name": "dsh-plugin-benchmark",
+        "title": "dsh-plugin-benchmark",
+        "description": "DSH plugin: Read-only benchmark view: compares observed runs by token cost, error count and step count to spot regressions.",
+        "homepage": "https://github.com/SSHOOTING/dsh-plugin-benchmark#readme",
+        "repository": {
+          "url": "https://github.com/SSHOOTING/dsh-plugin-benchmark"
+        },
+        "metadata": {
+          "keywords": [
+            "deepseek-harness",
+            "dsh",
+            "dsh-plugin",
+            "agent-lifecycle",
+            "benchmark",
+            "compare",
+            "cost",
+            "latency",
+            "regression"
+          ]
+        },
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1796007001,
+            "source": {
+              "type": "npm"
+            },
+            "engines": {
+              "dsh": ">=0.2.0-rc.2 <0.3.0"
+            }
+          }
+        ]
+      },
+      "registrySha256": "56ed4ad88dbb5e6a5bacb715bfc9eb50035aa7383c6f45c7b9dc1248bca4e82f",
+      "evidence": [
+        {
+          "name": "dsh-plugin-benchmark",
+          "version": "0.1.0",
+          "tarball": "https://registry.npmjs.org/dsh-plugin-benchmark/-/dsh-plugin-benchmark-0.1.0.tgz",
+          "integrity": "sha512-Gt8TNTon6Tsml0I5IL8LPEC7/ISiwDvrwVioD6shCwmQR8m1PLv8mNKqntDbvm62zu3pL7c/23Exn3nGY8/nSw=="
+        }
+      ],
+      "diagnostics": [],
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "dsh-plugin-benchmark",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/SSHOOTING/dsh-plugin-benchmark",
+    "commit": "849b191f026d0dff5ffab03d78f874200d06753d",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-24T20:49:50.035Z"
+}

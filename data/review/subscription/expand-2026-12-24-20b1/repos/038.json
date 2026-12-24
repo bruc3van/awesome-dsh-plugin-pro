@@ -1,0 +1,66 @@
+{
+  "full_name": "MeliodasYa/dsh-astro-hardener",
+  "originalPosition": 38,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 38,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-24T20:49:32.818Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "6cdb67ed7eaf0d21781134f5c31fab3048d1473bec8d9af2eb3736eb755dc1b0",
+      "url": "https://github.com/MeliodasYa/dsh-astro-hardener/blob/3f6e28e5cda83d88a835d827dce5c8f2dcb8d203/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-astro-hardener",
+      "version": "0.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/MeliodasYa/dsh-astro-hardener",
+        "commit": "3f6e28e5cda83d88a835d827dce5c8f2dcb8d203"
+      },
+      "manifestSha256": "5ef5a25262a40cc8058368bba02214367c8639cfae81261f5e72e5674d19a0eb",
+      "manifestUrl": "https://github.com/MeliodasYa/dsh-astro-hardener/blob/3f6e28e5cda83d88a835d827dce5c8f2dcb8d203/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-astro-hardener",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1797658608,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/MeliodasYa/dsh-astro-hardener",
+              "commit": "3f6e28e5cda83d88a835d827dce5c8f2dcb8d203"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/MeliodasYa/dsh-astro-hardener",
+    "commit": "3f6e28e5cda83d88a835d827dce5c8f2dcb8d203",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-24T20:49:33.992Z"
+}

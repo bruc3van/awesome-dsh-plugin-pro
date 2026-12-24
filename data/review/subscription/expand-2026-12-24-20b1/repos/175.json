@@ -1,0 +1,58 @@
+{
+  "full_name": "Shad0wwa1ker/dsh-per-request-cost",
+  "originalPosition": 175,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 175,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-24T20:50:04.265Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "b24b8a5ffaa485dfd0ddb379ce740de77c58e7075e13f86a5ef7cf1ebf3aea6a",
+      "url": "https://github.com/Shad0wwa1ker/dsh-per-request-cost/blob/022b6986b36ace7c00cadcc358a318a20988019f/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "README.en.md",
+      "sha256": "69f2049612cd448c1843d71ba452d63a10a12a0910d9a74db09bc32bbf639198",
+      "url": "https://github.com/Shad0wwa1ker/dsh-per-request-cost/blob/022b6986b36ace7c00cadcc358a318a20988019f/README.en.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-per-request-cost",
+      "version": "1.9.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Shad0wwa1ker/dsh-per-request-cost",
+        "commit": "022b6986b36ace7c00cadcc358a318a20988019f"
+      },
+      "manifestSha256": "1affde86baced059107e4125d1311636e5e9d9b2f1fab63b58e70c5c2ebaceda",
+      "manifestUrl": "https://github.com/Shad0wwa1ker/dsh-per-request-cost/blob/022b6986b36ace7c00cadcc358a318a20988019f/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Shad0wwa1ker/dsh-per-request-cost",
+    "commit": "022b6986b36ace7c00cadcc358a318a20988019f",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-24T20:50:05.865Z"
+}

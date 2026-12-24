@@ -1,0 +1,74 @@
+{
+  "full_name": "ShenXuAkaEkstasis/dsh-ai-shopping-assistant",
+  "originalPosition": 188,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 188,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-24T20:50:07.789Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "fbbedcdfac55d997261bad722937fd8f6eadb6529d5e491522960fa98322784c",
+      "url": "https://github.com/ShenXuAkaEkstasis/dsh-ai-shopping-assistant/blob/264ab80734d993597ddb399a2d11f005efae46e1/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    },
+    {
+      "path": "README.zh-CN.md",
+      "sha256": "8a972188d4e442fbf2dac3b7a05e7c376e21981daa75c101f6adf6d41455a540",
+      "url": "https://github.com/ShenXuAkaEkstasis/dsh-ai-shopping-assistant/blob/264ab80734d993597ddb399a2d11f005efae46e1/README.zh-CN.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-ai-shopping-assistant",
+      "version": "2.0.1-dsh.2",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/ShenXuAkaEkstasis/dsh-ai-shopping-assistant",
+        "commit": "264ab80734d993597ddb399a2d11f005efae46e1"
+      },
+      "manifestSha256": "3ed5fd3adff7a01ea7e4340237218008b48f9468bca4319f182a39fb5bb3787c",
+      "manifestUrl": "https://github.com/ShenXuAkaEkstasis/dsh-ai-shopping-assistant/blob/264ab80734d993597ddb399a2d11f005efae46e1/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-ai-shopping-assistant",
+        "versions": [
+          {
+            "version": "2.0.1-dsh.2",
+            "publishTimestamp": 1793332629,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/ShenXuAkaEkstasis/dsh-ai-shopping-assistant",
+              "commit": "264ab80734d993597ddb399a2d11f005efae46e1"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/ShenXuAkaEkstasis/dsh-ai-shopping-assistant",
+    "commit": "264ab80734d993597ddb399a2d11f005efae46e1",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-24T20:50:09.378Z"
+}

@@ -1,0 +1,50 @@
+{
+  "full_name": "Sakura050512/dsh-github-hub",
+  "originalPosition": 134,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 134,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-24T20:49:53.716Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "aba9f472495af292cfd53f13e0b014068f376412b1da9e8d89afec2a2fc70e8a",
+      "url": "https://github.com/Sakura050512/dsh-github-hub/blob/f3b5761b1ad854ee1f2b20d7281360a412995ebd/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-github-hub",
+      "version": "0.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Sakura050512/dsh-github-hub",
+        "commit": "f3b5761b1ad854ee1f2b20d7281360a412995ebd"
+      },
+      "manifestSha256": "85213bee48f8e11d06c477f813d3005a6c2203a892683394a6ce888077b67255",
+      "manifestUrl": "https://github.com/Sakura050512/dsh-github-hub/blob/f3b5761b1ad854ee1f2b20d7281360a412995ebd/package.json",
+      "status": "private_package",
+      "reason": "包声明 private: true，不作为订阅安装候选"
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Sakura050512/dsh-github-hub",
+    "commit": "f3b5761b1ad854ee1f2b20d7281360a412995ebd",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "no_eligible_bundle_found",
+  "finishedAt": "2026-12-24T20:49:54.949Z"
+}

@@ -1,0 +1,69 @@
+{
+  "full_name": "Shang-ZZ/dsh-computer-use",
+  "originalPosition": 179,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 179,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-24T20:50:05.656Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "7e9b6cdb9308314e7823869403cac18661792d5e4856be042f9b577a7325cdb8",
+      "url": "https://github.com/Shang-ZZ/dsh-computer-use/blob/7f7eb3d92b9ea66435f617db4a2b67028617c52a/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-computer-use",
+      "version": "0.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Shang-ZZ/dsh-computer-use",
+        "commit": "7f7eb3d92b9ea66435f617db4a2b67028617c52a"
+      },
+      "manifestSha256": "0e803926e7c75f6948a34a589785f9b0f944c15a15bb22db23a1d2f8993a42e0",
+      "manifestUrl": "https://github.com/Shang-ZZ/dsh-computer-use/blob/7f7eb3d92b9ea66435f617db4a2b67028617c52a/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.1-rc.2 <0.3",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-computer-use",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1792980681,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Shang-ZZ/dsh-computer-use",
+              "commit": "7f7eb3d92b9ea66435f617db4a2b67028617c52a"
+            },
+            "engines": {
+              "dsh": ">=0.2.1-rc.2 <0.3"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Shang-ZZ/dsh-computer-use",
+    "commit": "7f7eb3d92b9ea66435f617db4a2b67028617c52a",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-24T20:50:06.961Z"
+}

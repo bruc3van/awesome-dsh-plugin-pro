@@ -1,0 +1,79 @@
+{
+  "full_name": "Sai-suki/dsh-helm",
+  "originalPosition": 132,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 132,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-24T20:49:53.130Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "71d98bbf48a0cd3e80fffd4db3175eaee38fcb95dcbba1db2c8f54717cd1f764",
+      "url": "https://github.com/Sai-suki/dsh-helm/blob/682f68cb752b482331f604e6d5715ec4f76c44a9/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "plugins/dsh-helm/README.md",
+      "sha256": "107af05b18fad18a1d8d86219265f3efed0aab0c35b8ffc61cb98d01aaa8202a",
+      "url": "https://github.com/Sai-suki/dsh-helm/blob/682f68cb752b482331f604e6d5715ec4f76c44a9/plugins/dsh-helm/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-helm",
+      "version": "0.2.0",
+      "path": "plugins/dsh-helm",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Sai-suki/dsh-helm",
+        "commit": "682f68cb752b482331f604e6d5715ec4f76c44a9",
+        "path": "plugins/dsh-helm"
+      },
+      "manifestSha256": "7d0f1ed8f2100ad364c02c1b70423e2a2ba6d881090353912e7e0d0d451a6eae",
+      "manifestUrl": "https://github.com/Sai-suki/dsh-helm/blob/682f68cb752b482331f604e6d5715ec4f76c44a9/plugins/dsh-helm/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.1-rc.2",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-helm",
+        "versions": [
+          {
+            "version": "0.2.0",
+            "publishTimestamp": 1797595548,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Sai-suki/dsh-helm",
+              "commit": "682f68cb752b482331f604e6d5715ec4f76c44a9",
+              "path": "plugins/dsh-helm"
+            },
+            "engines": {
+              "dsh": ">=0.2.1-rc.2"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Sai-suki/dsh-helm",
+    "commit": "682f68cb752b482331f604e6d5715ec4f76c44a9",
+    "releaseTags": 3,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-24T20:49:56.018Z"
+}

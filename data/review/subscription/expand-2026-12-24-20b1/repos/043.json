@@ -1,0 +1,66 @@
+{
+  "full_name": "MeliodasYa/dsh-billing-ledger-doctor",
+  "originalPosition": 43,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 43,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-24T20:49:33.922Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "779438066a0f1dced4500f061ba127581c41b6e0f3b49c0e3cbdfaf12f78cc87",
+      "url": "https://github.com/MeliodasYa/dsh-billing-ledger-doctor/blob/c4441c32c436155ba2646193ee99b8d285b03832/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-billing-ledger-doctor",
+      "version": "0.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/MeliodasYa/dsh-billing-ledger-doctor",
+        "commit": "c4441c32c436155ba2646193ee99b8d285b03832"
+      },
+      "manifestSha256": "6e50b3fe88a319375b2e41750f3102d99c33c87183260fbea23a22f731906cbf",
+      "manifestUrl": "https://github.com/MeliodasYa/dsh-billing-ledger-doctor/blob/c4441c32c436155ba2646193ee99b8d285b03832/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-billing-ledger-doctor",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1797658641,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/MeliodasYa/dsh-billing-ledger-doctor",
+              "commit": "c4441c32c436155ba2646193ee99b8d285b03832"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/MeliodasYa/dsh-billing-ledger-doctor",
+    "commit": "c4441c32c436155ba2646193ee99b8d285b03832",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-24T20:49:35.173Z"
+}

@@ -1,0 +1,147 @@
+{
+  "full_name": "SSHOOTING/dsh-plugin-market-launch",
+  "originalPosition": 114,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 114,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-24T20:49:48.858Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "42668c020da935fb0a3d9f314e7d75dd6f247cdd0d9244659728260079078021",
+      "url": "https://github.com/SSHOOTING/dsh-plugin-market-launch/blob/1d073bf94bf2e60ce87c759497ea593546e55af6/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "dsh-plugin-market-launch",
+          "command": "dsh plugin --profile web add dsh-plugin-market-launch",
+          "profile": "web"
+        }
+      ]
+    },
+    {
+      "path": "README.zh.md",
+      "sha256": "e26e8ae3ded5d3781535eeab16c1f0ac76e8898775cb34922988a7bf52b1cb8d",
+      "url": "https://github.com/SSHOOTING/dsh-plugin-market-launch/blob/1d073bf94bf2e60ce87c759497ea593546e55af6/README.zh.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "dsh-plugin-market-launch",
+          "command": "dsh plugin --profile web add dsh-plugin-market-launch",
+          "profile": "web"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-plugin-market-launch",
+      "version": "0.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/SSHOOTING/dsh-plugin-market-launch",
+        "commit": "1d073bf94bf2e60ce87c759497ea593546e55af6"
+      },
+      "manifestSha256": "1852fbcde7b71b280b3ef33f4c22d64882832fb22ca187a0af46f44ebe8fc703",
+      "manifestUrl": "https://github.com/SSHOOTING/dsh-plugin-market-launch/blob/1d073bf94bf2e60ce87c759497ea593546e55af6/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.0-rc.2 <0.3.0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-plugin-market-launch",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1795928639,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/SSHOOTING/dsh-plugin-market-launch",
+              "commit": "1d073bf94bf2e60ce87c759497ea593546e55af6"
+            },
+            "engines": {
+              "dsh": ">=0.2.0-rc.2 <0.3.0"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "target": "dsh-plugin-market-launch",
+      "origin": "npm",
+      "name": "dsh-plugin-market-launch",
+      "status": "eligible_metadata",
+      "plugin": {
+        "name": "dsh-plugin-market-launch",
+        "title": "dsh-plugin-market-launch",
+        "description": "DSH plugin: Read-only generator of market-submission material: summarizes plugin name, category, install command and evidence from session metadata.",
+        "homepage": "https://github.com/SSHOOTING/dsh-plugin-market-launch#readme",
+        "repository": {
+          "url": "https://github.com/SSHOOTING/dsh-plugin-market-launch"
+        },
+        "metadata": {
+          "keywords": [
+            "deepseek-harness",
+            "dsh",
+            "dsh-plugin",
+            "agent-lifecycle",
+            "market",
+            "launch",
+            "submission",
+            "PR",
+            "distribution"
+          ]
+        },
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1796008021,
+            "source": {
+              "type": "npm"
+            },
+            "engines": {
+              "dsh": ">=0.2.0-rc.2 <0.3.0"
+            }
+          }
+        ]
+      },
+      "registrySha256": "02e85e0b256c173b79b38c43dee291cb94f23e05a1cebb052f90deca5ad84545",
+      "evidence": [
+        {
+          "name": "dsh-plugin-market-launch",
+          "version": "0.1.0",
+          "tarball": "https://registry.npmjs.org/dsh-plugin-market-launch/-/dsh-plugin-market-launch-0.1.0.tgz",
+          "integrity": "sha512-q7iBYBA57RKzA7BVqgA5iD62YD0V2zXwZLYxFzJ6Zi7wiG0aAm+KGALH7Tt1cAZ33mb4hicD9wzs6gGJ+vAs9w=="
+        }
+      ],
+      "diagnostics": [],
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "dsh-plugin-market-launch",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/SSHOOTING/dsh-plugin-market-launch",
+    "commit": "1d073bf94bf2e60ce87c759497ea593546e55af6",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-24T20:49:50.466Z"
+}

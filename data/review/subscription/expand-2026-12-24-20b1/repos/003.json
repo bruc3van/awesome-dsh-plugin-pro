@@ -1,0 +1,117 @@
+{
+  "full_name": "junhuangdev/dsh-plugins",
+  "originalPosition": 3,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 3,
+  "batch": 1,
+  "stargazers_count": 1,
+  "startedAt": "2026-12-24T20:49:24.017Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "91589e9745ef347e3ccb8ae061eeaf486626a3547eef01d9d860556808307a96",
+      "url": "https://github.com/junhuangdev/dsh-plugins/blob/57d18ffb1ea8edd3fb77f8e0a44f20335b669742/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "plugins/dsh-quota-board/README.md",
+      "sha256": "97aa481e2cff241ef1a8838fd4df44364f50cb19524b1f6f2aa9790a10b704ec",
+      "url": "https://github.com/junhuangdev/dsh-plugins/blob/57d18ffb1ea8edd3fb77f8e0a44f20335b669742/plugins/dsh-quota-board/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    },
+    {
+      "path": "plugins/dsh-sync/README.md",
+      "sha256": "ff0366b124789b34340954740aab626639fbff658c77988e6511b290a5e30df0",
+      "url": "https://github.com/junhuangdev/dsh-plugins/blob/57d18ffb1ea8edd3fb77f8e0a44f20335b669742/plugins/dsh-sync/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-quota-board",
+      "version": "0.5.0",
+      "path": "plugins/dsh-quota-board",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/junhuangdev/dsh-plugins",
+        "commit": "57d18ffb1ea8edd3fb77f8e0a44f20335b669742",
+        "path": "plugins/dsh-quota-board"
+      },
+      "manifestSha256": "be125f03762e563b1148740f489295ad0555420aa654a39746f916659657e22c",
+      "manifestUrl": "https://github.com/junhuangdev/dsh-plugins/blob/57d18ffb1ea8edd3fb77f8e0a44f20335b669742/plugins/dsh-quota-board/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-quota-board",
+        "versions": [
+          {
+            "version": "0.5.0",
+            "publishTimestamp": 1798024550,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/junhuangdev/dsh-plugins",
+              "commit": "57d18ffb1ea8edd3fb77f8e0a44f20335b669742",
+              "path": "plugins/dsh-quota-board"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-sync",
+      "version": "0.3.1",
+      "path": "plugins/dsh-sync",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/junhuangdev/dsh-plugins",
+        "commit": "57d18ffb1ea8edd3fb77f8e0a44f20335b669742",
+        "path": "plugins/dsh-sync"
+      },
+      "manifestSha256": "04ccdd0fb80942331702fc501c7861183c79abb7911dfb6862103a0cab93840e",
+      "manifestUrl": "https://github.com/junhuangdev/dsh-plugins/blob/57d18ffb1ea8edd3fb77f8e0a44f20335b669742/plugins/dsh-sync/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-sync",
+        "versions": [
+          {
+            "version": "0.3.1",
+            "publishTimestamp": 1798024550,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/junhuangdev/dsh-plugins",
+              "commit": "57d18ffb1ea8edd3fb77f8e0a44f20335b669742",
+              "path": "plugins/dsh-sync"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/junhuangdev/dsh-plugins",
+    "commit": "57d18ffb1ea8edd3fb77f8e0a44f20335b669742",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-24T20:49:26.281Z"
+}

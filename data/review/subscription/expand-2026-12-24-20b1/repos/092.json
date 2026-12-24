@@ -1,0 +1,151 @@
+{
+  "full_name": "RogerYu/dsh-viaim-connector",
+  "originalPosition": 92,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 92,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-24T20:49:43.981Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "bf8cbb390c6f64bd80346d9957131abd6b3c9ff81e681819f0c657ee6bb740c9",
+      "url": "https://github.com/RogerYu/dsh-viaim-connector/blob/13a2e96a1189173c6d3fcc21355342742bf6aa2a/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "dsh-viaim-connector@1.1.1",
+          "command": "dsh plugin --profile desktop add dsh-viaim-connector@1.1.1",
+          "profile": "desktop"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-viaim-connector",
+      "version": "1.1.1",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/RogerYu/dsh-viaim-connector",
+        "commit": "13a2e96a1189173c6d3fcc21355342742bf6aa2a"
+      },
+      "manifestSha256": "f7e33f21fc6897cad94ee0b888fa6cf02a562ff0633ed2f0f8634708a7b6a56a",
+      "manifestUrl": "https://github.com/RogerYu/dsh-viaim-connector/blob/13a2e96a1189173c6d3fcc21355342742bf6aa2a/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": "^0.3.0-rc.1",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": false,
+      "plugin": {
+        "name": "dsh-viaim-connector",
+        "versions": [
+          {
+            "version": "1.1.1",
+            "publishTimestamp": 1798079203,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/RogerYu/dsh-viaim-connector",
+              "commit": "13a2e96a1189173c6d3fcc21355342742bf6aa2a"
+            },
+            "engines": {
+              "dsh": "^0.3.0-rc.1"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "target": "dsh-viaim-connector@1.1.1",
+      "origin": "npm",
+      "name": "dsh-viaim-connector",
+      "status": "eligible_metadata",
+      "plugin": {
+        "name": "dsh-viaim-connector",
+        "title": {
+          "en": "viaim connector",
+          "zh": "viaim 连接器"
+        },
+        "description": {
+          "en": "Give DSH context from your viaim records. Compare conversations, cite what changed and draft a follow-up with read-only OAuth access.",
+          "zh": "用 viaim 记录为对话补充个人上下文。只读授权后，让 DSH 对照多次谈话，找出变化，引用原话，起草跟进。"
+        },
+        "homepage": "https://rogeryu.github.io/dsh-viaim-connector/",
+        "repository": {
+          "url": "https://github.com/RogerYu/dsh-viaim-connector"
+        },
+        "metadata": {
+          "keywords": [
+            "dsh",
+            "dsh-plugin",
+            "dsh-bundle",
+            "deepseek-harness",
+            "mcp",
+            "personal-context",
+            "transcripts",
+            "viaim-rise",
+            "viaim"
+          ]
+        },
+        "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCIgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiByb2xlPSJpbWciIGFyaWEtbGFiZWw9InZpYWltIGNvbm5lY3RvciI+PHJlY3Qgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiByeD0iMTQiIGZpbGw9IiMxQzFCMUEiLz48ZyBzdHJva2U9IiNGRjZCM0QiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIj48cGF0aCBkPSJNMTcgMjZ2MTIiLz48cGF0aCBkPSJNMjUgMjB2MjQiLz48cGF0aCBkPSJNMzMgMjd2MTAiLz48cGF0aCBkPSJNNDEgMjN2MTgiLz48L2c+PGNpcmNsZSBjeD0iNTAiIGN5PSIzMiIgcj0iNSIgZmlsbD0iI0ZGNkIzRCIvPjwvc3ZnPg==",
+        "versions": [
+          {
+            "version": "1.1.1",
+            "publishTimestamp": 1798078963,
+            "source": {
+              "type": "npm"
+            },
+            "engines": {
+              "dsh": "^0.3.0-rc.1"
+            }
+          }
+        ]
+      },
+      "registrySha256": "0562b066e7d69578542a75de992774698ace55b7a333b9e4673dafd73157a662",
+      "evidence": [
+        {
+          "name": "dsh-viaim-connector",
+          "version": "1.1.1",
+          "tarball": "https://registry.npmjs.org/dsh-viaim-connector/-/dsh-viaim-connector-1.1.1.tgz",
+          "integrity": "sha512-myWIXyggNvbonIK2CUno07/xC5cBv7uBzSWb+9dbpZ4bRNKUnLSJvtuhnTZesMKhwbhBxTah+jnH81yLVgRdHA=="
+        }
+      ],
+      "diagnostics": [
+        {
+          "name": "dsh-viaim-connector",
+          "code": "icon_optimized",
+          "status": "info",
+          "reason": "内嵌 SVG 图标精简或转为不超过 72px 的 WebP",
+          "inputSha256": "7d0300d1d8f179fbdb95a134c5fc95aaa79b2db08b5e5a1ea3e09fdc2affd66f",
+          "outputSha256": "638dc14da512fc3d84d528ed6e81116e7508273f501f02b50093515e32a712c1",
+          "inputBytes": 410,
+          "outputBytes": 376
+        }
+      ],
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": false
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "dsh-viaim-connector@1.1.1",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/RogerYu/dsh-viaim-connector",
+    "commit": "13a2e96a1189173c6d3fcc21355342742bf6aa2a",
+    "releaseTags": 2,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-24T20:49:45.350Z"
+}

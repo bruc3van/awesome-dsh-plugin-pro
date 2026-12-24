@@ -1,0 +1,66 @@
+{
+  "full_name": "SherinG-official/dsh-siyuan-api",
+  "originalPosition": 191,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 191,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-24T20:50:08.461Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "6c60ee24c6964b4fac6992571ab54bfd08f465dac8fd750538203f87525dadbc",
+      "url": "https://github.com/SherinG-official/dsh-siyuan-api/blob/c9355336c0cce115edb7d9816eeedccbabcd4d38/README.md",
+      "ambiguous": false,
+      "localOnly": true,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-siyuan-api",
+      "version": "0.1.4",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/SherinG-official/dsh-siyuan-api",
+        "commit": "c9355336c0cce115edb7d9816eeedccbabcd4d38"
+      },
+      "manifestSha256": "9d2725d6ff87a07346607a7bcff4cf32b69c21d8d73e1d91fd02f6da6b9b0b12",
+      "manifestUrl": "https://github.com/SherinG-official/dsh-siyuan-api/blob/c9355336c0cce115edb7d9816eeedccbabcd4d38/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-siyuan-api",
+        "versions": [
+          {
+            "version": "0.1.4",
+            "publishTimestamp": 1791095178,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/SherinG-official/dsh-siyuan-api",
+              "commit": "c9355336c0cce115edb7d9816eeedccbabcd4d38"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/SherinG-official/dsh-siyuan-api",
+    "commit": "c9355336c0cce115edb7d9816eeedccbabcd4d38",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-24T20:50:09.803Z"
+}

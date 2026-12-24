@@ -1,74 +1,114 @@
 {
-  "generated_at": "2026-12-23T20:54:25.766Z",
+  "generated_at": "2026-12-24T20:50:14.358Z",
   "min_stars": 0,
   "scanned": 0,
   "scan_review": 0,
-  "carried_forward": 9,
+  "carried_forward": 15,
   "applied": [],
   "review": [
     {
-      "slug": "ThinkArtWork/Print3D",
-      "stars": 18,
+      "slug": "flufy3d/MemKernel",
+      "stars": 240,
       "reason": "no install command extracted; no package.json",
       "hint": "",
       "candidates": []
     },
     {
-      "slug": "sakuranoerii/forget-the-names",
-      "stars": 9,
-      "reason": "no install command extracted; no package.json",
-      "hint": "",
-      "candidates": []
-    },
-    {
-      "slug": "haikuist/pressure-repair",
-      "stars": 3,
-      "reason": "no install command extracted; no package.json",
-      "hint": "",
-      "candidates": []
-    },
-    {
-      "slug": "3parr0w/dsh-plugins",
-      "stars": 1,
-      "reason": "no install command extracted; no package.json",
-      "hint": "dsh plugin --profile <profile> add link:<absolute-path-to-plugin>",
-      "candidates": []
-    },
-    {
-      "slug": "hllsg/dsh-plugins",
+      "slug": "Jarcem/S.E.A.N.",
       "stars": 1,
       "reason": "no install command extracted; no package.json",
       "hint": "",
       "candidates": []
     },
     {
-      "slug": "Dangerous828/dsh-kt-rewind",
+      "slug": "mono-kit/dsh-sidechat-enhancements",
+      "stars": 1,
+      "reason": "no install command extracted; package.json declares no dsh bundle",
+      "hint": "dsh plugin --profile web add ./packages/sidechat-enhancements",
+      "candidates": []
+    },
+    {
+      "slug": "starpickerr/dsh-fudan-elearning",
+      "stars": 1,
+      "reason": "no install command extracted; no package.json",
+      "hint": "",
+      "candidates": []
+    },
+    {
+      "slug": "coco-moker/malfoy-desktop",
       "stars": 0,
-      "reason": "npm dsh-kt-rewind@0.3.0 pins a version that was never published; no package.json",
-      "hint": "dsh plugin --profile desktop add dsh-kt-rewind@0.3.0 （装完重启 DSH 桌面端）；或见 [ plugin/README.md ](plugin/README.md#安装生产)。",
+      "reason": "unsupported source url:https://github.com/op7418/malfoy-desktop/releases/latest/download/dsh-malfoy-desktop.tgz; no package.json",
+      "hint": "dsh plugin --profile web add https://github.com/op7418/malfoy-desktop/releases/latest/download/dsh-malfoy-desktop.tgz",
       "candidates": [
-        "npm:dsh-kt-rewind@0.3.0"
+        "url:https://github.com/op7418/malfoy-desktop/releases/latest/download/dsh-malfoy-desktop.tgz"
       ]
     },
     {
-      "slug": "dustonight/dsh-beyond7s-memory-plugin",
+      "slug": "copypasteltd/dsh-agent-wallet",
+      "stars": 0,
+      "reason": "no install command extracted; package.json declares no dsh bundle",
+      "hint": "",
+      "candidates": []
+    },
+    {
+      "slug": "fadhriza/dsh-plugin",
+      "stars": 0,
+      "reason": "README unreachable on main",
+      "hint": ""
+    },
+    {
+      "slug": "HaiYu-22/dsh-session-purge",
       "stars": 0,
       "reason": "no install command extracted; no package.json",
       "hint": "",
       "candidates": []
     },
     {
-      "slug": "guraul/self-dsh-plugins",
-      "stars": 0,
-      "reason": "no install command extracted; no package.json",
-      "hint": "dsh plugin --profile web add ，装完重启 dsh web）+ Chrome 扩展",
-      "candidates": []
-    },
-    {
-      "slug": "guytogay/dsh-addon-kit",
+      "slug": "HalcyonAzure/dsh-plugin-index",
       "stars": 0,
       "reason": "no install command extracted; no package.json",
       "hint": "",
+      "candidates": []
+    },
+    {
+      "slug": "hanfang5057-byte/co-space",
+      "stars": 0,
+      "reason": "no install command extracted; package.json declares no dsh bundle",
+      "hint": "dsh plugin add dsh-plugin-space@<version> （将 <version> 替换为[官网](https://cospace.hakov.cn/)或 npm 显示的版本；旧稳定版 0.2.5 仅支持 0.2.3-alpha.3 ）。 |",
+      "candidates": []
+    },
+    {
+      "slug": "hanhan9999999999999999999/remote-connect-dsh",
+      "stars": 0,
+      "reason": "no install command extracted; no package.json",
+      "hint": "",
+      "candidates": []
+    },
+    {
+      "slug": "hanwang-ai/dsh-uml-drawio",
+      "stars": 0,
+      "reason": "README unreachable on main",
+      "hint": ""
+    },
+    {
+      "slug": "hanzhangzzz/dsh-computer-use",
+      "stars": 0,
+      "reason": "no install command extracted; package.json declares no dsh bundle",
+      "hint": "",
+      "candidates": []
+    },
+    {
+      "slug": "haohaiHuang/Design-Agent",
+      "stars": 0,
+      "reason": "no install command extracted; no package.json",
+      "hint": "",
+      "candidates": []
+    },
+    {
+      "slug": "happyDABAI7/jiafang-plugins",
+      "stars": 0,
+      "reason": "no install command extracted; package.json declares no dsh bundle",
+      "hint": "dsh plugin --profile <name> add file:./jiafang-vision",
       "candidates": []
     }
   ]

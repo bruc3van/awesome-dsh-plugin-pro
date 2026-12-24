@@ -1,0 +1,66 @@
+{
+  "full_name": "MeliodasYa/dsh-airflow-dag-doctor",
+  "originalPosition": 33,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 33,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-24T20:49:31.504Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "5d89700d41c8d2a7f2218db095de8f77d81eb168b0a3c9d6a66a412ac6ee8d5c",
+      "url": "https://github.com/MeliodasYa/dsh-airflow-dag-doctor/blob/691477317bf29981f3096e99a490653d88c23329/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-airflow-dag-doctor",
+      "version": "0.1.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/MeliodasYa/dsh-airflow-dag-doctor",
+        "commit": "691477317bf29981f3096e99a490653d88c23329"
+      },
+      "manifestSha256": "b5cc52fae93ee7fa98ad5b9f505714aa4953cd8f37433aa7deb18dec5eb389fc",
+      "manifestUrl": "https://github.com/MeliodasYa/dsh-airflow-dag-doctor/blob/691477317bf29981f3096e99a490653d88c23329/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": null,
+      "compatibilityUnconstrained": true,
+      "declaredCompatibleWithHost": null,
+      "plugin": {
+        "name": "dsh-airflow-dag-doctor",
+        "versions": [
+          {
+            "version": "0.1.0",
+            "publishTimestamp": 1798001394,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/MeliodasYa/dsh-airflow-dag-doctor",
+              "commit": "691477317bf29981f3096e99a490653d88c23329"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/MeliodasYa/dsh-airflow-dag-doctor",
+    "commit": "691477317bf29981f3096e99a490653d88c23329",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-24T20:49:32.818Z"
+}

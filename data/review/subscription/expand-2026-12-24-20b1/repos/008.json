@@ -1,0 +1,69 @@
+{
+  "full_name": "HeguiDai/dsh-async-compact",
+  "originalPosition": 8,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 8,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-24T20:49:25.916Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "cfa3bafa77bff5ecd84edf4f37dc37f80923523850786f6c6009fdfb4943c843",
+      "url": "https://github.com/HeguiDai/dsh-async-compact/blob/28d02ecdac234bef9bcb4d80193d05b8e721ceab/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": []
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-async-compact",
+      "version": "0.5.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/HeguiDai/dsh-async-compact",
+        "commit": "28d02ecdac234bef9bcb4d80193d05b8e721ceab"
+      },
+      "manifestSha256": "630a7e761853b9d19f96faee496b3e1b6b5bf1c0c007b0fc90085552677ba68c",
+      "manifestUrl": "https://github.com/HeguiDai/dsh-async-compact/blob/28d02ecdac234bef9bcb4d80193d05b8e721ceab/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.2-rc.1",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-async-compact",
+        "versions": [
+          {
+            "version": "0.5.0",
+            "publishTimestamp": 1798019178,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/HeguiDai/dsh-async-compact",
+              "commit": "28d02ecdac234bef9bcb4d80193d05b8e721ceab"
+            },
+            "engines": {
+              "dsh": ">=0.2.2-rc.1"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/HeguiDai/dsh-async-compact",
+    "commit": "28d02ecdac234bef9bcb4d80193d05b8e721ceab",
+    "releaseTags": 0,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-24T20:49:27.175Z"
+}

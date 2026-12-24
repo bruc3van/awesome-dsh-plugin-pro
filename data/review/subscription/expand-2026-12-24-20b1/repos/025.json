@@ -1,0 +1,81 @@
+{
+  "full_name": "Lgg558/dsh-balance-token-meter",
+  "originalPosition": 25,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 25,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-24T20:49:30.015Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "385cda5e1ce9b082ea2b70db497d99c6b0e34dcba742a40883e8425bfb64f599",
+      "url": "https://github.com/Lgg558/dsh-balance-token-meter/blob/0ea28186f2e48e6be3b76defd8f6f5f30390906b/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "https://github.com/Lgg558/dsh-balance-token-meter",
+          "command": "dsh plugin --profile desktop add github:Lgg558/dsh-balance-token-meter",
+          "profile": "desktop"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-balance-token-meter",
+      "version": "1.0.0",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Lgg558/dsh-balance-token-meter",
+        "commit": "0ea28186f2e48e6be3b76defd8f6f5f30390906b"
+      },
+      "manifestSha256": "cdd9c7c803404c0559815dfb01733c62b21681ce0e79d1f47692a90ce3232f66",
+      "manifestUrl": "https://github.com/Lgg558/dsh-balance-token-meter/blob/0ea28186f2e48e6be3b76defd8f6f5f30390906b/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": "^0.3.0-rc.4",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": false,
+      "plugin": {
+        "name": "dsh-balance-token-meter",
+        "versions": [
+          {
+            "version": "1.0.0",
+            "publishTimestamp": 1798016232,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/Lgg558/dsh-balance-token-meter",
+              "commit": "0ea28186f2e48e6be3b76defd8f6f5f30390906b"
+            },
+            "engines": {
+              "dsh": "^0.3.0-rc.4"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "https://github.com/Lgg558/dsh-balance-token-meter",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/Lgg558/dsh-balance-token-meter",
+    "commit": "0ea28186f2e48e6be3b76defd8f6f5f30390906b",
+    "releaseTags": 1,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-24T20:49:31.313Z"
+}

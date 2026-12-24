@@ -1,0 +1,155 @@
+{
+  "full_name": "SCBear-space/dsh-chatdemo",
+  "originalPosition": 94,
+  "inputMode": "unmapped",
+  "mappedTargets": [],
+  "manualNote": null,
+  "ordinal": 94,
+  "batch": 1,
+  "stargazers_count": 0,
+  "startedAt": "2026-12-24T20:49:44.282Z",
+  "scope": "默认分支、README 已提取目标及已有安装映射；不穷举历史版本、不安装或执行插件",
+  "readmes": [
+    {
+      "path": "README.md",
+      "sha256": "38ee0804a6e34249d28bc64f3d73c3e6900bee1e8850863931a285a1b80cb8ce",
+      "url": "https://github.com/SCBear-space/dsh-chatdemo/blob/8721ddc5628308cc191bc82806df2588901f305c/README.md",
+      "ambiguous": false,
+      "localOnly": false,
+      "targets": [
+        {
+          "install": "dsh-chatdemo-preset",
+          "command": "dsh plugin --profile desktop add dsh-chatdemo-preset",
+          "profile": "desktop"
+        },
+        {
+          "install": "dsh-chatdemo-preset",
+          "command": "dsh plugin --profile web add dsh-chatdemo-preset",
+          "profile": "web"
+        }
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "origin": "repository_discovery",
+      "name": "dsh-chatdemo-preset",
+      "version": "0.1.1",
+      "path": "",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/SCBear-space/dsh-chatdemo",
+        "commit": "8721ddc5628308cc191bc82806df2588901f305c"
+      },
+      "manifestSha256": "a3d0ff61febcd261741a4fbf7d68ac0eb182a31464dc72acd419988c2c4119a8",
+      "manifestUrl": "https://github.com/SCBear-space/dsh-chatdemo/blob/8721ddc5628308cc191bc82806df2588901f305c/package.json",
+      "status": "eligible_metadata",
+      "declaredRange": ">=0.2.2-rc.1 <0.3.0-0",
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true,
+      "plugin": {
+        "name": "dsh-chatdemo-preset",
+        "versions": [
+          {
+            "version": "0.1.1",
+            "publishTimestamp": 1795603316,
+            "source": {
+              "type": "git",
+              "url": "https://github.com/SCBear-space/dsh-chatdemo",
+              "commit": "8721ddc5628308cc191bc82806df2588901f305c"
+            },
+            "engines": {
+              "dsh": ">=0.2.2-rc.1 <0.3.0-0"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "target": "dsh-chatdemo-preset",
+      "origin": "npm",
+      "name": "dsh-chatdemo-preset",
+      "status": "eligible_metadata",
+      "plugin": {
+        "name": "dsh-chatdemo-preset",
+        "title": {
+          "en": "ChatDemo 1:1",
+          "zh": "ChatDemo 1:1"
+        },
+        "description": {
+          "en": "Chat inside DSH with the exact request shape of DeepSeek's open-source chat-demo: one-line system prompt, server-side web search and citations, no client tools. Adds a ChatDemo preset and the chatdemo provider; choosing the preset selects the model automatically. Uses your signed-in DSH account or the DEEPSEEK_API_KEY credential reference, and sends requests only to api.deepseek.com.",
+          "zh": "在 DSH 里按 DeepSeek 官方开源前端 chat-demo 的请求形状对话：一句话 system、服务端搜索与引用、无客户端工具。新增「ChatDemo 语气」预设与 chatdemo 路由，选中预设即自动选择模型。凭据复用 DSH 登录态或 DEEPSEEK_API_KEY 引用，请求只发往 api.deepseek.com。"
+        },
+        "homepage": "https://github.com/nmgmeng/dsh-chatdemo#readme",
+        "repository": {
+          "url": "https://github.com/nmgmeng/dsh-chatdemo"
+        },
+        "metadata": {
+          "keywords": [
+            "dsh-plugin",
+            "deepseek-harness",
+            "dsh",
+            "chat-demo",
+            "deepseek",
+            "chat",
+            "preset",
+            "provider"
+          ]
+        },
+        "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgdmlld0JveD0iMCAwIDY0IDY0IiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IkNoYXREZW1vIDE6MSI+PGRlZnM+PGxpbmVhckdyYWRpZW50IGlkPSJnIiB4MT0iMCIgeTE9IjAiIHgyPSIxIiB5Mj0iMSI+PHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjMjU2M2ViIi8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjMGIxZTVhIi8+PC9saW5lYXJHcmFkaWVudD48L2RlZnM+PHJlY3QgeD0iMiIgeT0iMiIgd2lkdGg9IjYwIiBoZWlnaHQ9IjYwIiByeD0iMTQiIGZpbGw9InVybCgjZykiLz48cGF0aCBkPSJNMTcgMjBoMzBhNSA1IDAgMCAxIDUgNXYxNGE1IDUgMCAwIDEtNSA1SDMxbC05IDd2LTdoLTVhNSA1IDAgMCAxLTUtNVYyNWE1IDUgMCAwIDEgNS01eiIgZmlsbD0iI2ZmZiIgb3BhY2l0eT0iMC45NSIvPjxyZWN0IHg9IjIzIiB5PSIyNyIgd2lkdGg9IjQiIGhlaWdodD0iMTAiIHJ4PSIyIiBmaWxsPSIjMWQ0ZWQ4Ii8+PGNpcmNsZSBjeD0iMzIiIGN5PSIyOC41IiByPSIxLjgiIGZpbGw9IiMxZDRlZDgiLz48Y2lyY2xlIGN4PSIzMiIgY3k9IjM0LjUiIHI9IjEuOCIgZmlsbD0iIzFkNGVkOCIvPjxyZWN0IHg9IjM3IiB5PSIyNyIgd2lkdGg9IjQiIGhlaWdodD0iMTAiIHJ4PSIyIiBmaWxsPSIjMWQ0ZWQ4Ii8+PC9zdmc+",
+        "versions": [
+          {
+            "version": "0.1.1",
+            "publishTimestamp": 1795603419,
+            "source": {
+              "type": "npm"
+            },
+            "engines": {
+              "dsh": ">=0.2.2-rc.1 <0.3.0-0"
+            }
+          }
+        ]
+      },
+      "registrySha256": "e68e00d6cab6c4c00aefacdf512feae5ea596e314de1a358561a1113439d862d",
+      "evidence": [
+        {
+          "name": "dsh-chatdemo-preset",
+          "version": "0.1.1",
+          "tarball": "https://registry.npmjs.org/dsh-chatdemo-preset/-/dsh-chatdemo-preset-0.1.1.tgz",
+          "integrity": "sha512-sL9WBRuzAiUzzwVUTb2QUVxhT/UsNGHelRCs5qa59qJTkD0jQs5OKW+fvz5tiyBbP3cbCtZro9ZKcCzjiPgodg=="
+        }
+      ],
+      "diagnostics": [
+        {
+          "name": "dsh-chatdemo-preset",
+          "code": "icon_optimized",
+          "status": "info",
+          "reason": "内嵌 SVG 图标精简或转为不超过 72px 的 WebP",
+          "inputSha256": "98981dca0dbd0899cf8cf1e727e336e33189ac8d625e0f3769ba22dc0de668c7",
+          "outputSha256": "4105fa8aa02c57e299fb3776e1f707039e4d5f8081240507002a06593f246a4c",
+          "inputBytes": 755,
+          "outputBytes": 705
+        }
+      ],
+      "compatibilityUnconstrained": false,
+      "declaredCompatibleWithHost": true
+    }
+  ],
+  "mappingFindings": [
+    {
+      "code": "documented_target_not_mapped",
+      "target": "dsh-chatdemo-preset",
+      "action": "核实下列来源结果后由维护者补录，不自动覆盖映射"
+    }
+  ],
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/SCBear-space/dsh-chatdemo",
+    "commit": "8721ddc5628308cc191bc82806df2588901f305c",
+    "releaseTags": 2,
+    "reader": "github_objects_api"
+  },
+  "discoveryWarnings": [],
+  "outcome": "mapping_can_be_added",
+  "finishedAt": "2026-12-24T20:49:45.775Z"
+}
