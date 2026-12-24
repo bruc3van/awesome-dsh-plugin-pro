@@ -4,9 +4,9 @@ DSH 插件全量目录的「网页与浏览器（A–M）」分册 / The "Web & 
 
 [← 目录总览 / Catalog index](../CATALOG.md) · [中文首页](../README.md) · [English home](../README_EN.md) · [Star Top 200](../TOP200.md) · [JSON data](../data/repositories.json)
 
-- 本册收录 / Entries in this volume: **700**
+- 本册收录 / Entries in this volume: **704**
 - 快照日期 / Snapshot date: **2026-12-23 UTC**
-- 最近人工复核 / Last review merge: **2026-12-23**
+- 最近人工复核 / Last review merge: **2026-12-24**
 
 | Project | Description | Language | Stars | License | Updated |
 | --- | --- | --- | ---: | --- | --- |
@@ -219,6 +219,7 @@ DSH 插件全量目录的「网页与浏览器（A–M）」分册 / The "Web & 
 | [173787247/dsh-wsl-obscura](https://github.com/173787247/dsh-wsl-obscura) | DeepSeek Harness tools: drive Obscura headless browser from WSL. | JavaScript | 1 | MIT | 2026-11-12 |
 | [173787247/dsh-wsl-playwright](https://github.com/173787247/dsh-wsl-playwright) | Headless Playwright fetch (title + body text) in WSL. | JavaScript | 1 | MIT | 2026-11-12 |
 | [1bailan/dsh-plugin-boss-zhipin](https://github.com/1bailan/dsh-plugin-boss-zhipin) | DeepSeek Harness plugin: BOSS鐩磋仒 automated job application skill (profile-driven screening, Kimi WebBridge, resumable runs, HTML reports). | Python | 1 | MIT | 2026-11-20 |
+| [2308087369/dsh-egolite](https://github.com/2308087369/dsh-egolite) | Embed the real ego(lite) browser in DeepSeek Harness’s right sidebar — interactive, high-fidelity, with an agent tool. | JavaScript | 1 | MIT | 2026-12-23 |
 | [3309602454/dsh-edge-pilot](https://github.com/3309602454/dsh-edge-pilot) | Drive the system Microsoft Edge from DeepSeek Harness: observe, click, type, scroll, screenshot, save-as, download, and replay saved skills. | JavaScript | 1 | MIT | 2026-11-30 |
 | [42ans/dsh-plugin-ipsenav-browser](https://github.com/42ans/dsh-plugin-ipsenav-browser) | Ipsenav 的 DeepSeek Harness 适配插件：注册 14 个 ipsenav_* 工具，经核心驱动真实 Chromium，并在 Linux x64 可选 Firefox；包含设置页、分章手册与 skills。 | JavaScript | 1 | GPL-3.0 | 2026-12-20 |
 | [42ans/Ipsenav-browser](https://github.com/42ans/Ipsenav-browser) | 面向脚本与 AI 智能体的浏览器自动化核心：隔离显示、拟人输入、CLI 与 stdio JSON-RPC；支持 Windows 与 Linux x64，Linux x64 可选 Firefox 后端。 | JavaScript | 1 | GPL-3.0 | 2026-12-20 |
@@ -495,6 +496,7 @@ DSH 插件全量目录的「网页与浏览器（A–M）」分册 / The "Web & 
 | [erkanguven/dsh-web-search-magpie](https://github.com/erkanguven/dsh-web-search-magpie) | DSH 0.3+ plugin: web search provider backed by the embedded Magpie engine and its configured search APIs | JavaScript | 0 | MIT | 2026-12-16 |
 | [EXarchive/DshLauncher](https://github.com/EXarchive/DshLauncher) | DeepSeek Harness (DSH) 桌面控制台 —— 单文件便携，双击即用 | C# | 0 | — | 2026-11-08 |
 | [explorrrr/dsh-ollama-web](https://github.com/explorrrr/dsh-ollama-web) | Ollama Cloud web search provider for DeepSeek Harness (DSH) with a Web UI settings card. | JavaScript | 0 | MIT | 2026-11-11 |
+| [fadhriza/dsh-plugin](https://github.com/fadhriza/dsh-plugin) | DeepSeek Harness plugin source, including the DeepSeek in Chrome bridge. | JavaScript | 0 | — | 2026-12-23 |
 | [fangqiing/dsh-plugin-metaso-verify](https://github.com/fangqiing/dsh-plugin-metaso-verify) | DeepSeek Harness 插件：让 DSH 在用户要求核实/验证/查证时调用秘塔AI(metaso.cn)搜索并核对事实。 | JavaScript | 0 | MIT | 2026-11-14 |
 | [feely0208/dsh-site-audit](https://github.com/feely0208/dsh-site-audit) | 站点体检：上线前一次查清内部链接 4xx、图片过大、SEO 缺件、robots/sitemap、混合内容与重定向链，出三档可读报告 | JavaScript | 0 | MIT | 2026-11-30 |
 | [feely0208/dsh-web-snapshot](https://github.com/feely0208/dsh-web-snapshot) | 网页快照：URL / 批量 / sitemap → Markdown（标题、正文、日期、来源），离线可测 | JavaScript | 0 | MIT | 2026-10-23 |
@@ -580,6 +582,7 @@ DSH 插件全量目录的「网页与浏览器（A–M）」分册 / The "Web & 
 | [JeremyGuo/dsh-playwright](https://github.com/JeremyGuo/dsh-playwright) | Use one shared Playwright browser together with your DeepSeek Harness AI | TypeScript | 0 | MIT | 2026-10-02 |
 | [jerryxugit-2026/dsh-web-companion](https://github.com/jerryxugit-2026/dsh-web-companion) | Chrome side panel that puts the DeepSeek Harness (DSH) agent next to the page you are reading — read it, or let the agent work it. Built on DeepSeek Harness; not affiliated with or endorsed by DeepSeek. | JavaScript | 0 | MIT | 2026-09-14 |
 | [jesspig/deepseek-harness-desktop](https://github.com/jesspig/deepseek-harness-desktop) | 这是一个独立的 Cordis 应用:不改动上游仓库,以官方扩展方式(自定义 profile + bundle + Cordis 插件)把 dsh 跑成原生桌面应用。 | TypeScript | 0 | MIT | 2026-09-11 |
+| [jetecho/dsh-side-browser](https://github.com/jetecho/dsh-side-browser) | DSH plugin: replaces the Sidebar Browser with a free-size viewport mode, 11 chat-driven browser_* tools and a floating chat card over the fullscreen page | JavaScript | 0 | MIT | 2026-12-23 |
 | [Jfreey/dsh-searxng-search](https://github.com/Jfreey/dsh-searxng-search) | One-click local search engine: no API key, free, no tracking. Aggregates several fast engines and picks the best route for your network. | JavaScript | 0 | MIT | 2026-11-06 |
 | [JHPatchouli/dsh-wechat-gateway-compat](https://github.com/JHPatchouli/dsh-wechat-gateway-compat) | Compatibility snapshot of dsh-wechat-gateway for DeepSeek Harness 0.3.0-rc.2 (archived, not maintained) | TypeScript | 0 | NOASSERTION | 2026-12-16 |
 | [JialeHao/dsh-built-in-browser](https://github.com/JialeHao/dsh-built-in-browser) | DeepSeek Harness桌面端内置浏览器插件，让 DSH自主操作右侧栏浏览器，支持网页导航、页面读取、输入与点击。 | TypeScript | 0 | MIT | 2026-12-19 |
@@ -628,6 +631,7 @@ DSH 插件全量目录的「网页与浏览器（A–M）」分册 / The "Web & 
 | [leeyoung1/dsh-web-search-opencode-go](https://github.com/leeyoung1/dsh-web-search-opencode-go) | Fix DSH web_search through OpenCode Go / Zen: auto-inject x-opencode-session. Drop-in patched fork of @deepseek-ai/dsh-web-search-deepseek. | JavaScript | 0 | MIT | 2026-09-10 |
 | [lefinite/dsh-contextbridge](https://github.com/lefinite/dsh-contextbridge) | DeepSeek Harness 桌面插件：在内置浏览器中连续标注网页元素，把备注和元素上下文作为会话草稿卡片。 | JavaScript | 0 | MIT | 2026-12-01 |
 | [lemonhall/dsh-rss-dock](https://github.com/lemonhall/dsh-rss-dock) | DSH 右侧栏 RSS 阅读器：订阅源在配置里，未读/收藏双向状态，Agent 也能读（rss_panel 工具）。 | JavaScript | 0 | NOASSERTION | 2026-10-06 |
+| [leolee9086/dsh-plugin-web-fetch](https://github.com/leolee9086/dsh-plugin-web-fetch) | DSH web_fetch · 基于 Rebec 的网页正文、Markdown 章节、源码行号与同会话快照阅读工具 | JavaScript | 0 | AGPL-3.0 | 2026-12-23 |
 | [leolee9086/dsh-tool-websearch](https://github.com/leolee9086/dsh-tool-websearch) | DSH metasearch plugin: 200+ engines, no API key | JavaScript | 0 | MIT | 2026-10-08 |
 | [Lh1314-China/douyin-tide](https://github.com/Lh1314-China/douyin-tide) | 抖音潮（douyin-tide）—— 把抖音接进 DeepSeek Harness：搜索、作品详情、评论、博主、发现流、CDP 图文/视频发布（默认干跑）、巡检历史/记忆/日记、风控熔断与会话唤醒；专用 Edge profile + 端口 9344，零 npm 依赖。 | JavaScript | 0 | MIT | 2026-12-20 |
 | [Lh1314-China/kuaishou-tide](https://github.com/Lh1314-China/kuaishou-tide) | 快手潮（kuaishou-tide）—— 把快手接进 DeepSeek Harness：热榜、搜索、作品、评论、博主、面板扫码登录、图文发布（真机校准，首次可能需手机号验证）、赞/取消赞/评论互动（真机校准，默认关）、巡检历史/记忆/日记、模型线路、风控熔断与会话唤醒；专用 Edge profile + 端口 9345，零 npm 依赖。 | JavaScript | 0 | MIT | 2026-12-20 |
