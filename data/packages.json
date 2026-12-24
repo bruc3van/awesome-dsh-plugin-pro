@@ -92213,19 +92213,6 @@
       "verified_date": "2026-11-21",
       "verified_via": "README@main"
     },
-    "amer-cn/zcode-usage-stats": {
-      "packages": [
-        {
-          "profile": "web",
-          "install": "https://github.com/Amer-CN/zcode-usage-stats",
-          "source": "github:Amer-CN/zcode-usage-stats",
-          "command": "dsh plugin --profile web add github:Amer-CN/zcode-usage-stats"
-        }
-      ],
-      "status": "readme-verified",
-      "verified_date": "2026-11-21",
-      "verified_via": "README@main"
-    },
     "nmhwsygxb/dsh-tools": {
       "packages": [
         {
@@ -304088,20 +304075,6 @@
       "verified_via": "manifest@package.json (npm repository match) @main",
       "verified_by": "ci-auto"
     },
-    "xian-yu-zhao/dsh-team-janitor": {
-      "packages": [
-        {
-          "profile": "web",
-          "source": "npm:@xian-yu-zhao/dsh-team-janitor",
-          "command": "dsh plugin --profile web add @xian-yu-zhao/dsh-team-janitor",
-          "install": "@xian-yu-zhao/dsh-team-janitor"
-        }
-      ],
-      "status": "repo-fallback",
-      "verified_date": "2026-12-12",
-      "verified_via": "manifest@package.json (npm repository match) @main",
-      "verified_by": "ci-auto"
-    },
     "xianfeng1012/dsh-fleet-monitor": {
       "packages": [
         {
@@ -334835,20 +334808,6 @@
           "source": "npm:dsh-chat-code-interpreter",
           "command": "dsh plugin --profile web add dsh-chat-code-interpreter",
           "install": "dsh-chat-code-interpreter"
-        }
-      ],
-      "status": "repo-fallback",
-      "verified_date": "2026-12-16",
-      "verified_via": "manifest@package.json (npm repository match) @main",
-      "verified_by": "ci-auto"
-    },
-    "dawn-lc/dsh-manual-brake": {
-      "packages": [
-        {
-          "profile": "web",
-          "source": "npm:dsh-manual-brake",
-          "command": "dsh plugin --profile web add dsh-manual-brake",
-          "install": "dsh-manual-brake"
         }
       ],
       "status": "repo-fallback",
@@ -377095,19 +377054,6 @@
       "verified_via": "review",
       "verified_by": "review"
     },
-    "muyangplus/oi-workbench": {
-      "packages": [
-        {
-          "profile": "web",
-          "install": "https://github.com/muyangplus/oi-workbench",
-          "source": "github:muyangplus/oi-workbench",
-          "command": "dsh plugin --profile web add github:muyangplus/oi-workbench"
-        }
-      ],
-      "status": "readme-verified",
-      "verified_date": "2026-11-21",
-      "verified_via": "README@main"
-    },
     "perrylink/dsh-claim-verify": {
       "packages": [],
       "status": "readme-verified",
@@ -381921,6 +381867,60 @@
       "verified_by": "review",
       "install_mode": "manual",
       "manual_instructions": "混合 addon 工具包，非单一插件：按 Install matrix 复制 skills/ 到 ~/.dsh/skills/、把 mcp/ 的 cordis-patch.yaml 片段接入主配置并运行 install.ps1、用 generate-keys.ps1 部署 bridges/a2a-peer-bridge；plugins/dsh-file-attach 需放入 <profile>/node_modules/dsh-file-attach 并在 cordis.yml 添加 file-attach 条目，plugins/dsh-mobile-sidebar 用本地绝对路径 dsh plugin --profile <profile> add 安装。无 npm/GitHub 裸地址目标。"
+    },
+    "amer-cn/dsh-token-insights": {
+      "packages": [
+        {
+          "profile": "web",
+          "install": "https://github.com/Amer-CN/dsh-token-insights",
+          "source": "github:Amer-CN/dsh-token-insights",
+          "command": "dsh plugin --profile web add github:Amer-CN/dsh-token-insights"
+        }
+      ],
+      "status": "readme-verified",
+      "verified_date": "2026-11-21",
+      "verified_via": "README@main"
+    },
+    "xian-yu-zhao/dsh-team-deliveries": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "npm:@xian-yu-zhao/dsh-team-janitor",
+          "command": "dsh plugin --profile web add @xian-yu-zhao/dsh-team-janitor",
+          "install": "@xian-yu-zhao/dsh-team-janitor"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-12",
+      "verified_via": "manifest@package.json (npm repository match) @main",
+      "verified_by": "ci-auto"
+    },
+    "dawn-lc/dsh-brake": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "npm:dsh-manual-brake",
+          "command": "dsh plugin --profile web add dsh-manual-brake",
+          "install": "dsh-manual-brake"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-16",
+      "verified_via": "manifest@package.json (npm repository match) @main",
+      "verified_by": "ci-auto"
+    },
+    "muyangplus/algohone": {
+      "packages": [
+        {
+          "profile": "web",
+          "install": "https://github.com/muyangplus/algohone",
+          "source": "github:muyangplus/algohone",
+          "command": "dsh plugin --profile web add github:muyangplus/algohone"
+        }
+      ],
+      "status": "readme-verified",
+      "verified_date": "2026-11-21",
+      "verified_via": "README@main"
     }
   }
 }
