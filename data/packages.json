@@ -271313,19 +271313,6 @@
       "verified_date": "2026-12-03",
       "verified_via": "README@main"
     },
-    "chenlihao19950428/dsh-qwen-catalog-sync": {
-      "packages": [
-        {
-          "profile": "web",
-          "install": "https://github.com/chenlihao19950428/dsh-qwen-catalog-sync",
-          "source": "github:chenlihao19950428/dsh-qwen-catalog-sync",
-          "command": "dsh plugin --profile web add github:chenlihao19950428/dsh-qwen-catalog-sync"
-        }
-      ],
-      "status": "repo-fallback",
-      "verified_date": "2026-12-25",
-      "verified_via": "manifest@main"
-    },
     "chillydusk/dsh-diagram-studio": {
       "packages": [
         {
@@ -283028,20 +283015,6 @@
           "source": "github:mzhz666/dsh-plugin-lingxi",
           "command": "dsh plugin --profile desktop add github:mzhz666/dsh-plugin-lingxi",
           "install": "https://github.com/mzhz666/dsh-plugin-lingxi"
-        }
-      ],
-      "status": "readme-verified",
-      "verified_date": "2026-12-05",
-      "verified_via": "README@main",
-      "verified_by": "ci-auto"
-    },
-    "persistentjzh/dsh-memory-bond": {
-      "packages": [
-        {
-          "profile": "desktop",
-          "source": "npm:dsh-memory-bond",
-          "command": "dsh plugin --profile desktop add dsh-memory-bond --registry=https://registry.npmjs.org",
-          "install": "dsh-memory-bond"
         }
       ],
       "status": "readme-verified",
@@ -296745,20 +296718,6 @@
       "verified_by": "review",
       "install_mode": "manual",
       "manual_instructions": "按上游 README：npm 包 dsh-ocr-light 当前在 registry 不存在（404），README 首选安装路径不可用。可用 README 记录的手工方式：git clone 后 pnpm install，按 README「手工装」一节把插件以 link 挂入 desktop profile（在 profile 目录执行 pnpm install 并登记 bundle），重启 DSH。"
-    },
-    "lee2277-t/dsh-tool-gate": {
-      "packages": [
-        {
-          "profile": "web",
-          "source": "github:Lee2277-t/dsh-tool-gate",
-          "command": "dsh plugin --profile web add github:Lee2277-t/dsh-tool-gate",
-          "install": "https://github.com/Lee2277-t/dsh-tool-gate"
-        }
-      ],
-      "status": "readme-verified",
-      "verified_date": "2026-12-11",
-      "verified_via": "README@review",
-      "verified_by": "ai-review"
     },
     "lore-hex/dsh-trustedrouter": {
       "packages": [
@@ -342338,20 +342297,6 @@
       "verified_via": "manifest@package.json (npm repository match) @main",
       "verified_by": "ci-auto"
     },
-    "epocheran/modelmanager": {
-      "packages": [
-        {
-          "profile": "web",
-          "source": "github:epocheran/modelmanager",
-          "command": "dsh plugin --profile web add github:epocheran/modelmanager",
-          "install": "https://github.com/epocheran/modelmanager"
-        }
-      ],
-      "status": "repo-fallback",
-      "verified_date": "2026-12-16",
-      "verified_via": "manifest@package.json#dsh @main",
-      "verified_by": "ci-auto"
-    },
     "erek303/dsh-quick-translate": {
       "packages": [
         {
@@ -359226,32 +359171,6 @@
       "verified_via": "manifest@8c12649013e6",
       "note": "README 未提供可用的安装命令；按已核验来源写入跟踪式目标，每日重新核验并把线上输出固定到精确版本或 commit。"
     },
-    "lee2277-t/dsh-aigc-label": {
-      "packages": [
-        {
-          "profile": "default",
-          "install": "https://github.com/Lee2277-t/dsh-aigc-label",
-          "source": "github:Lee2277-t/dsh-aigc-label",
-          "command": "dsh plugin --profile default add github:Lee2277-t/dsh-aigc-label"
-        }
-      ],
-      "status": "repo-fallback",
-      "verified_date": "2026-12-25",
-      "verified_via": "manifest@main"
-    },
-    "lee2277-t/dsh-repo-audit": {
-      "packages": [
-        {
-          "profile": "web",
-          "source": "github:Lee2277-t/dsh-repo-audit",
-          "install": "https://github.com/Lee2277-t/dsh-repo-audit",
-          "command": "dsh plugin --profile web add github:Lee2277-t/dsh-repo-audit"
-        }
-      ],
-      "status": "readme-verified",
-      "verified_date": "2026-12-18",
-      "verified_via": "README + Git commit"
-    },
     "lee2277-t/dsh-subagent-bridge": {
       "packages": [
         {
@@ -362340,71 +362259,6 @@
       "verified_via": "manifest@f112f1c2adb6",
       "note": "官方 dshRange 下未声明 engines.dsh 视为不受限；身份由仓库/包名/README 对应关系核实，不是实机兼容验收。"
     },
-    "lee2277-t/dsh-miniapp-audit": {
-      "packages": [
-        {
-          "profile": "web",
-          "source": "github:Lee2277-t/dsh-miniapp-audit",
-          "install": "https://github.com/Lee2277-t/dsh-miniapp-audit",
-          "command": "dsh plugin --profile web add github:Lee2277-t/dsh-miniapp-audit"
-        }
-      ],
-      "status": "readme-verified",
-      "verified_date": "2026-12-19",
-      "verified_via": "README + Git commit"
-    },
-    "lee2277-t/dsh-font-subset": {
-      "packages": [
-        {
-          "profile": "web",
-          "source": "github:Lee2277-t/dsh-font-subset",
-          "install": "https://github.com/Lee2277-t/dsh-font-subset",
-          "command": "dsh plugin --profile web add github:Lee2277-t/dsh-font-subset"
-        }
-      ],
-      "status": "readme-verified",
-      "verified_date": "2026-12-19",
-      "verified_via": "README + Git commit"
-    },
-    "lee2277-t/dsh-project-tools": {
-      "packages": [
-        {
-          "profile": "desktop",
-          "install": "https://github.com/Lee2277-t/dsh-project-tools",
-          "source": "github:Lee2277-t/dsh-project-tools",
-          "command": "dsh plugin --profile desktop add github:Lee2277-t/dsh-project-tools"
-        }
-      ],
-      "status": "repo-fallback",
-      "verified_date": "2026-12-25",
-      "verified_via": "manifest@main"
-    },
-    "lee2277-t/dsh-skill-index": {
-      "packages": [
-        {
-          "profile": "default",
-          "install": "https://github.com/Lee2277-t/dsh-skill-index",
-          "source": "github:Lee2277-t/dsh-skill-index",
-          "command": "dsh plugin --profile default add github:Lee2277-t/dsh-skill-index"
-        }
-      ],
-      "status": "repo-fallback",
-      "verified_date": "2026-12-25",
-      "verified_via": "manifest@main"
-    },
-    "lee2277-t/dsh-zip-verify": {
-      "packages": [
-        {
-          "profile": "web",
-          "source": "github:Lee2277-t/dsh-zip-verify",
-          "install": "https://github.com/Lee2277-t/dsh-zip-verify",
-          "command": "dsh plugin --profile web add github:Lee2277-t/dsh-zip-verify"
-        }
-      ],
-      "status": "readme-verified",
-      "verified_date": "2026-12-19",
-      "verified_via": "README + Git commit"
-    },
     "lee2277-t/pbip-forge": {
       "packages": [
         {
@@ -364826,20 +364680,6 @@
       "status": "readme-verified",
       "verified_date": "2026-12-21",
       "verified_via": "README@main",
-      "verified_by": "ci-auto"
-    },
-    "fubaobei73-tech/dsh-advisor": {
-      "packages": [
-        {
-          "profile": "web",
-          "source": "github:fubaobei73-tech/dsh-advisor",
-          "command": "dsh plugin --profile web add github:fubaobei73-tech/dsh-advisor",
-          "install": "https://github.com/fubaobei73-tech/dsh-advisor"
-        }
-      ],
-      "status": "repo-fallback",
-      "verified_date": "2026-12-21",
-      "verified_via": "manifest@package.json#dsh @main",
       "verified_by": "ci-auto"
     },
     "gaiyinxiarui/dsh-codex-persistent": {
@@ -386277,6 +386117,166 @@
       "requirements": [
         "DSH ^0.3.0-rc.5"
       ]
+    },
+    "lee2277-t/aigc-label": {
+      "packages": [
+        {
+          "profile": "default",
+          "install": "https://github.com/Lee2277-t/aigc-label",
+          "source": "github:Lee2277-t/aigc-label",
+          "command": "dsh plugin --profile default add github:Lee2277-t/aigc-label"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-25",
+      "verified_via": "manifest@main"
+    },
+    "lee2277-t/font-subset": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:Lee2277-t/font-subset",
+          "install": "https://github.com/Lee2277-t/font-subset",
+          "command": "dsh plugin --profile web add github:Lee2277-t/font-subset"
+        }
+      ],
+      "status": "readme-verified",
+      "verified_date": "2026-12-19",
+      "verified_via": "README + Git commit"
+    },
+    "lee2277-t/miniapp-audit": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:Lee2277-t/miniapp-audit",
+          "install": "https://github.com/Lee2277-t/miniapp-audit",
+          "command": "dsh plugin --profile web add github:Lee2277-t/miniapp-audit"
+        }
+      ],
+      "status": "readme-verified",
+      "verified_date": "2026-12-19",
+      "verified_via": "README + Git commit"
+    },
+    "lee2277-t/repo-audit": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:Lee2277-t/repo-audit",
+          "install": "https://github.com/Lee2277-t/repo-audit",
+          "command": "dsh plugin --profile web add github:Lee2277-t/repo-audit"
+        }
+      ],
+      "status": "readme-verified",
+      "verified_date": "2026-12-18",
+      "verified_via": "README + Git commit"
+    },
+    "lee2277-t/skill-index": {
+      "packages": [
+        {
+          "profile": "default",
+          "install": "https://github.com/Lee2277-t/skill-index",
+          "source": "github:Lee2277-t/skill-index",
+          "command": "dsh plugin --profile default add github:Lee2277-t/skill-index"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-25",
+      "verified_via": "manifest@main"
+    },
+    "lee2277-t/zip-verify": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:Lee2277-t/zip-verify",
+          "install": "https://github.com/Lee2277-t/zip-verify",
+          "command": "dsh plugin --profile web add github:Lee2277-t/zip-verify"
+        }
+      ],
+      "status": "readme-verified",
+      "verified_date": "2026-12-19",
+      "verified_via": "README + Git commit"
+    },
+    "epocheran/dshmodelmanager": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:EpocheRan/DSHModelManager",
+          "command": "dsh plugin --profile web add github:EpocheRan/DSHModelManager",
+          "install": "https://github.com/EpocheRan/DSHModelManager"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-16",
+      "verified_via": "manifest@package.json#dsh @main",
+      "verified_by": "ci-auto"
+    },
+    "chenlihao19950428/dsh-maintenance": {
+      "packages": [
+        {
+          "profile": "web",
+          "install": "https://github.com/chenlihao19950428/dsh-maintenance",
+          "source": "github:chenlihao19950428/dsh-maintenance",
+          "command": "dsh plugin --profile web add github:chenlihao19950428/dsh-maintenance"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-25",
+      "verified_via": "manifest@main"
+    },
+    "persistentjzh/dsh-cobot": {
+      "packages": [
+        {
+          "profile": "desktop",
+          "source": "npm:dsh-memory-bond",
+          "command": "dsh plugin --profile desktop add dsh-memory-bond --registry=https://registry.npmjs.org",
+          "install": "dsh-memory-bond"
+        }
+      ],
+      "status": "readme-verified",
+      "verified_date": "2026-12-05",
+      "verified_via": "README@main",
+      "verified_by": "ci-auto"
+    },
+    "lee2277-t/tool-gate": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:Lee2277-t/tool-gate",
+          "command": "dsh plugin --profile web add github:Lee2277-t/tool-gate",
+          "install": "https://github.com/Lee2277-t/tool-gate"
+        }
+      ],
+      "status": "readme-verified",
+      "verified_date": "2026-12-11",
+      "verified_via": "README@review",
+      "verified_by": "ai-review"
+    },
+    "lee2277-t/project-tools": {
+      "packages": [
+        {
+          "profile": "desktop",
+          "install": "https://github.com/Lee2277-t/project-tools",
+          "source": "github:Lee2277-t/project-tools",
+          "command": "dsh plugin --profile desktop add github:Lee2277-t/project-tools"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-25",
+      "verified_via": "manifest@main"
+    },
+    "fubaobei73-tech/dsh-sidekick": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:fubaobei73-tech/dsh-sidekick",
+          "command": "dsh plugin --profile web add github:fubaobei73-tech/dsh-sidekick",
+          "install": "https://github.com/fubaobei73-tech/dsh-sidekick"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-21",
+      "verified_via": "manifest@package.json#dsh @main",
+      "verified_by": "ci-auto"
     }
   }
 }
