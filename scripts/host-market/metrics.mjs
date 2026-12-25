@@ -18,7 +18,7 @@ export async function applyDownloadMetrics(
   fetcher = fetch,
   {
     intervalMs = 300,
-    concurrency = 3,
+    concurrency = 1,
     maxRateLimitRetries = 2,
     cache = null,
     today = new Date().toISOString().slice(0, 10),

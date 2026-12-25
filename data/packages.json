@@ -166290,14 +166290,14 @@
       "packages": [
         {
           "profile": "web",
-          "install": "@weibaohui/dsh-sidebar-tidy",
-          "source": "npm:@weibaohui/dsh-sidebar-tidy",
-          "command": "dsh plugin --profile web add @weibaohui/dsh-sidebar-tidy -w"
+          "install": "https://github.com/weibaohui/dsh-sidebar-tidy",
+          "source": "github:weibaohui/dsh-sidebar-tidy",
+          "command": "dsh plugin --profile web add github:weibaohui/dsh-sidebar-tidy"
         }
       ],
-      "status": "readme-verified",
-      "verified_date": "2026-11-21",
-      "verified_via": "review",
+      "status": "repo-fallback",
+      "verified_date": "2026-12-25",
+      "verified_via": "manifest@main",
       "verified_by": "review"
     },
     "seven0813/dsh-jump-button": {
