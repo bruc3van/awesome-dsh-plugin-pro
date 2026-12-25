@@ -46,51 +46,51 @@
 ## 🗺️ 生态全景
 
 <!-- dsh:panorama:start -->
-截至 2026-12-24 共收录 **37982** 个经核实的仓库。它们长这样：
+截至 2026-12-24 共收录 **38281** 个经核实的仓库。它们长这样：
 
 ```mermaid
 mindmap
-  root((DSH 插件生态 37982))
-    界面与体验 · 9446
+  root((DSH 插件生态 38281))
+    界面与体验 · 9536
       用量与计费面板
       侧边栏工作台
       皮肤与桌面宠物
       通知与输入增强
-    Agent 自动化与工作流 · 6343
+    Agent 自动化与工作流 · 6398
       会话与上下文管理
       定时循环与事件唤醒
       审批、预算与检查点
-    开发者工具 · 6031
+    开发者工具 · 6071
       Git 与 diff
       模型网关与密钥
       调试与诊断
-    实用工具与其他 · 4242
+    实用工具与其他 · 4270
       文件与编码
       格式转换
-    知识与研究 · 2613
+    知识与研究 · 2624
       知识库与跨会话记忆
       深度研究
       学术与数学
-    设计媒体与视觉 · 2604
+    设计媒体与视觉 · 2623
       图片理解与 OCR
       设计画布与 UI 还原
       语音合成与识别
-    集成与分享 · 2249
+    集成与分享 · 2269
       会话导入与分享
       远程访问
       IM 与外部集成
-    生态与资源 · 1976
+    生态与资源 · 1986
       插件市场与注册表
       技能库与插件管家
       开发模板与脚手架
-    网页与浏览器 · 1240
-      浏览器桥接与页面操作
-      网页搜索与引用
-      归档与网页取证
-    多 Agent 编排协作 · 1238
+    多 Agent 编排协作 · 1255
       子代理与编排看板
       舰队与团队协作
       角色分工与任务验收
+    网页与浏览器 · 1249
+      浏览器桥接与页面操作
+      网页搜索与引用
+      归档与网页取证
 ```
 <!-- dsh:panorama:end -->
 
@@ -341,7 +341,7 @@ mindmap
 | 43 | [zenstory-ai/oh-story-dsh](https://github.com/zenstory-ai/oh-story-dsh) | 小说写作与短剧生产插件，由 Oh Story 与 Drama Skills 驱动。 | 951 | MIT |
 | 44 | [toby-bridges/api-relay-audit](https://github.com/toby-bridges/api-relay-audit) | AI API 中继与 LLM 代理的本地安全审计：检测提示注入、模型替换、工具调用改写、SSE 异常、错误泄露与 Web3 钱包风险。 | 944 | AGPL-3.0 |
 | 45 | [Aisland-SJL/dsh-worktable](https://github.com/Aisland-SJL/dsh-worktable) | 面向 DeepSeek Harness 的 Agent 项目管理台：侧边栏应用抽屉 + 可停靠分屏工作区 + 实时监控所有项目的控制室。 | 934 | MIT |
-| 46 | [modelgo/dsh-modelgo-provider](https://github.com/modelgo/dsh-modelgo-provider) | ModelGo provider for DeepSeek Harness (dsh): ModelGo chat models in the… | 930 | MIT |
+| 46 | [modelgo/dsh-modelgo-provider](https://github.com/modelgo/dsh-modelgo-provider) | DSH 模型 provider 插件：填入一个 ModelGo Key 即可在模型选择器中调用 ModelGo 聚合的 100+ 模型，兼容… | 930 | MIT |
 | 47 | [6shenhonghong9/dsh-startup-screen](https://github.com/6shenhonghong9/dsh-startup-screen) | 启动动画插件：黑幕厂牌 → 过曝洗白 → 暖白档案底板 → 五步访问授权 → 色散揭幕，真声台词、液态玻璃底板与 33 项实时设置，暖白/暗色… | 923 | MIT |
 | 48 | [Nwflower/dsh-claude-style](https://github.com/Nwflower/dsh-claude-style) | 把 DeepSeek Harness 界面复刻成 Claude Code Desktop 风格与交互体验的主题插件。 | 919 | NOASSERTION |
 | 49 | [SAOS-3624/dsh-see-now](https://github.com/SAOS-3624/dsh-see-now) | See Now 实时视觉插件：让 AI 直接看见你的屏幕、摄像头或视频文件——按变化量筛选帧、多帧拼进一张图再交给模型，静止画面几乎不花 to… | 896 | Apache-2.0 |
@@ -356,14 +356,14 @@ mindmap
 
 | 项目 | 简介 | 创建日期 |
 | --- | --- | --- |
-| [ReefRuan/tonerelay-portal](https://github.com/ReefRuan/tonerelay-portal) | 为 DSH 连接本机 ToneRelay，经 MCP 在 Lightroom Classic 比较选片、仿色与调整蒙版。 | 2026-09-21 |
-| [nanocell-labs/nanocell](https://github.com/nanocell-labs/nanocell) | 提供 Wasm 与 SQLite CoW 跨平台 Bash 和策略隔离文件系统，含只读挂载、交互授权与 PTC 运行时。 | 2026-12-13 |
-| [2308087369/dsh-egolite](https://github.com/2308087369/dsh-egolite) | 将本机 ego(lite) 浏览器嵌入右侧边栏供直接交互，并提供 egolite 工具让 Agent 驱动同一页面。 | 2026-12-20 |
-| [ZixinYZX/dsh-yunxiao-appstack](https://github.com/ZixinYZX/dsh-yunxiao-appstack) | 在 DSH 侧栏批量触发云效 AppStack 发布、跟踪流水线与日志、自动建部署单，并按计划流转工作项。 | 2026-12-22 |
-| [Hayaweh/dsh-workstreams](https://github.com/Hayaweh/dsh-workstreams) | 把任务交给多角色 Agent 团队，在独立 Git worktree 中规划、构建与评审，由看板展示并人工决定合并。 | 2026-12-23 |
-| [beyongnd/dsh-wristhub](https://github.com/beyongnd/dsh-wristhub) | 以零安装 PWA、快捷指令动作链接与通知镜像接入三平台手表，支持看会话、审批与可穿戴健康汇总。 | 2026-12-23 |
-| [Makk9609/dsh-agent-office](https://github.com/Makk9609/dsh-agent-office) | 在侧栏用俯视角像素办公室展示各会话与子代理的实时状态，含审批等待、报错和空闲活动。 | 2026-12-23 |
-| [Makk9609/dsh-jobs-durable](https://github.com/Makk9609/dsh-jobs-durable) | 让 DSH 后台 Bash 作业在重启后继续运行，保留作业编号、状态与输出，支持读取和终止。 | 2026-12-23 |
+| [cyanseek/OpenSkydive-Windows](https://github.com/cyanseek/OpenSkydive-Windows) | 通过 Windows UIA 与本地 OCR 后台操控桌面，提供零鼠标占用、分屏停靠、语音控制与 Office 图表编辑。 | 2026-12-16 |
+| [y0unge2114514-bit/dsh-project-docs-and-discipline](https://github.com/y0unge2114514-bit/dsh-project-docs-and-discipline) | 为多 Agent 协作提供带 CAS 与认领机制的项目文档中心，以代码门禁约束读写、证据与重试纪律。 | 2026-11-22 |
+| [baiwusanyu-c/feishu-bug-doctor](https://github.com/baiwusanyu-c/feishu-bug-doctor) | 定时拉取飞书项目缺陷，在独立 Git worktree 启动 DSH 代理修复并提交 MR，次日晨间验收。 | 2026-12-24 |
+| [zhouxiaoxu0521/dsh-plugin-dingtalk-zhida](https://github.com/zhouxiaoxu0521/dsh-plugin-dingtalk-zhida) | 实时接收钉钉私信与群 @，由只读 Agent 读绑定工作区起草回复，按置信度与名单自动发送或待确认。 | 2026-12-24 |
+| [DanZai233/dsh-huaying](https://github.com/DanZai233/dsh-huaying) | 在对话窗口背景实时绘制蓝紫花瓣与星光，支持深浅主题与花色、浓度、速度调节。 | 2026-12-24 |
+| [ihuajiu/dsh-code-security](https://github.com/ihuajiu/dsh-code-security) | 提供 13 项审计技能与 5 个本地扫描工具，并在新插件安装前自动审计，无需 API Key。 | 2026-08-15 |
+| [duduk233/BGMHub](https://github.com/duduk233/BGMHub) | 按剧情情绪与段落时长检索 207 首配乐的 2,473 个标注片段，跨曲拼接并做接缝检查。 | 2026-12-24 |
+| [Crazyjosens/dsh-plugin-moxia](https://github.com/Crazyjosens/dsh-plugin-moxia) | 右侧栏小说创作工作台，支持拆书素材卡、设定与大纲版本管理、五角色审稿及多格式导出。 | 2026-12-24 |
 
 
 ## 📣 作者自荐
@@ -395,7 +395,7 @@ mindmap
 - **市场数据（npm feed）：** [awesome-dsh-plugin-feed](https://www.npmjs.com/package/awesome-dsh-plugin-feed) 发布 `market-catalog-v4.json`（schema 4 紧凑目录：含安装状态与映射、官方订阅及编辑精选）和 `packages.json`（安装映射源）；由 `scripts/safe-market-catalog.mjs` 投影、`publish-npm-feed.mjs` 打包，国内经 npmmirror 镜像分发。schema 3 已下线。字段见下游的[消费协议](https://github.com/bruc3van/dsh-market-pro/blob/master/docs/market-json-spec.md)。
 - **中文默认，中英双语：** 普通用户可以直接理解，英文读者也有独立入口。
 
-截至 2026-12-24，全量目录收录 **37982** 个仓库、**46** 种主要语言；其中 **35016** 个声明了许可证，**37475** 个未归档且未禁用（目录随审核合并更新，最新统计以 [CATALOG.md](./CATALOG.md) 为准）。
+截至 2026-12-24，全量目录收录 **38281** 个仓库、**46** 种主要语言；其中 **35292** 个声明了许可证，**37774** 个未归档且未禁用（目录随审核合并更新，最新统计以 [CATALOG.md](./CATALOG.md) 为准）。
 
 ## ⚠️ 使用与安全
 

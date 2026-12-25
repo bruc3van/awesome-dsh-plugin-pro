@@ -4,9 +4,9 @@ DSH 插件全量目录的「开发者工具（A–F）」分册 / The "Developer
 
 [← 目录总览 / Catalog index](../CATALOG.md) · [中文首页](../README.md) · [English home](../README_EN.md) · [Star Top 200](../TOP200.md) · [JSON data](../data/repositories.json)
 
-- 本册收录 / Entries in this volume: **1674**
+- 本册收录 / Entries in this volume: **1680**
 - 快照日期 / Snapshot date: **2026-12-24 UTC**
-- 最近人工复核 / Last review merge: **2026-12-24**
+- 最近人工复核 / Last review merge: **2026-12-25**
 
 | Project | Description | Language | Stars | License | Updated |
 | --- | --- | --- | ---: | --- | --- |
@@ -645,6 +645,7 @@ DSH 插件全量目录的「开发者工具（A–F）」分册 / The "Developer
 | [BitDG/dsh-cloud-model-providers](https://github.com/BitDG/dsh-cloud-model-providers) | 接入 Ant Digital MaaS 与 NVIDIA NIM 流式模型路由 / Streaming model routes for DSH | TypeScript | 1 | MIT | 2026-10-23 |
 | [Blank-not-black/dsh-threadlight](https://github.com/Blank-not-black/dsh-threadlight) | A DSH plugin for documenting Git projects and exploring source-linked workflows. | JavaScript | 1 | MIT | 2026-11-22 |
 | [BLueMooneer/dsh-tracelens](https://github.com/BLueMooneer/dsh-tracelens) | DSH TraceLens 是基于 DeepSeek Harness 的可视化执行探索器。将当前已加载的 Session 转换成交互式地图，集中呈现用户输入、模型回复、工具调用、系统活动、错误以及每次模型调用的 Token 用量 | TypeScript | 1 | MIT | 2026-09-21 |
+| [bobjia/dsh-context-milvus](https://github.com/bobjia/dsh-context-milvus) | claude-context-milvus like plugin for Deepseek Harness (DSH)  and codex | TypeScript | 1 | MIT | 2026-12-23 |
 | [boldandigital/dsh-free-subagents](https://github.com/boldandigital/dsh-free-subagents) | Route delegated subagents and Agent Teams over free-tier models in DeepSeek Harness | JavaScript | 1 | MIT | 2026-11-15 |
 | [BoltBlue121/kimi-for-dsh](https://github.com/BoltBlue121/kimi-for-dsh) | Kimi K3 routing fixes for DeepSeek Harness: recover context/quota errors and rescue premature natural turn endings. | TypeScript | 1 | BSD-3-Clause | 2026-10-31 |
 | [borncode-app/dsh-minimax-kit](https://github.com/borncode-app/dsh-minimax-kit) | The five MiniMax plugins as one Plugins entry: credit failover, daily check-in, model-list sync, the composer quota chip, and the MiniMax Code bridge. | JavaScript | 1 | MIT | 2026-11-20 |
@@ -1142,6 +1143,7 @@ DSH 插件全量目录的「开发者工具（A–F）」分册 / The "Developer
 | [baldovinmarques391-design/dsh-qoder-provider](https://github.com/baldovinmarques391-design/dsh-qoder-provider) | 把 Qoder CN 的免费模型接进 DSH（qoder / Qwen3.8-Flash）。 | JavaScript | 0 | — | 2026-10-17 |
 | [BambooRoute/dsh-provider](https://github.com/BambooRoute/dsh-provider) | BambooRoute provider for DeepSeek Harness | JavaScript | 0 | — | 2026-11-16 |
 | [baolunshu/dsh-struct-guard](https://github.com/baolunshu/dsh-struct-guard) | 结构嵌入协议验证工具，用于检查信任边界、方向漂移和言行一致性。 | JavaScript | 0 | — | 2026-09-07 |
+| [BassYes/dsh-vercel-gateway](https://github.com/BassYes/dsh-vercel-gateway) | Vercel AI Gateway plugin for DeepSeek Harness: team model eligibility, Web settings, budgets and local usage ledger | TypeScript | 0 | MIT | 2026-12-24 |
 | [BAYUNZIYUE/local-lan-gate](https://github.com/BAYUNZIYUE/local-lan-gate) | dsh-go 插件：把本机引擎的网页版带口令地临时开放到局域网（原生开关、自定义密码、定时关闭） | JavaScript | 0 | MIT | 2026-11-19 |
 | [bbaz123/dsh-openviking-autostart](https://github.com/bbaz123/dsh-openviking-autostart) | DSH OpenViking 自动启动与恢复插件：会话前确保本机记忆服务可用。 | JavaScript | 0 | Apache-2.0 | 2026-10-22 |
 | [bbboy31/dsh-terminal-tabs](https://github.com/bbboy31/dsh-terminal-tabs) | Terminals view tab for DeepSeek Harness web UI — live background job count, streaming output, one-click kill | JavaScript | 0 | MIT | 2026-09-05 |
@@ -1207,6 +1209,7 @@ DSH 插件全量目录的「开发者工具（A–F）」分册 / The "Developer
 | [Bruvis625/dsh-peakshift](https://github.com/Bruvis625/dsh-peakshift) | DeepSeek Harness 错峰插件：高峰时段自动切换备用供应商，低谷用回 DeepSeek / Peak-shift plugin for DeepSeek Harness | JavaScript | 0 | MIT | 2026-08-19 |
 | [Bryan-cmf/dsh-infra-bootstrap](https://github.com/Bryan-cmf/dsh-infra-bootstrap) | DSH-Plugin: minimal infrastructure entry - infra_status/infra_bootstrap probes for the mounted agent-infrastructure stack. | TypeScript | 0 | MIT | 2026-08-15 |
 | [Bryan-cmf/dsh-infra-observability](https://github.com/Bryan-cmf/dsh-infra-observability) | DSH-Plugin: structural observability layer - real tool/skill usage recording (tools/result), skill-catalog audit, watchdog. No model self-reporting. | TypeScript | 0 | MIT | 2026-09-12 |
+| [bsfc-tech/dsh-plugin-portainer](https://github.com/bsfc-tech/dsh-plugin-portainer) | 在 DeepSeek Harness（DSH）里管理 Portainer：通过 Portainer REST API 查看环境、容器、Stack、镜像、网络与卷，执行启停、日志、Stack 部署与镜像操作。 | JavaScript | 0 | MIT | 2026-12-24 |
 | [btsd321/dsh-remote-explorer](https://github.com/btsd321/dsh-remote-explorer) | 远程开发启动器：把 dsh 装到远程主机并在本机浏览器中使用，凭据不离开本机 | TypeScript | 0 | NOASSERTION | 2026-12-21 |
 | [buguoshixc/dsh-doctor](https://github.com/buguoshixc/dsh-doctor) | AI Code Doctor for DeepSeek Harness: zero-dependency judge core (doctor_judge/doctor_gate) + 「诊断模式」 agent preset + Socratic skill. MIT. | Python | 0 | MIT | 2026-11-05 |
 | [buguoshixc/dsh-thinking-effort](https://github.com/buguoshixc/dsh-thinking-effort) | Adjustable thinking intensity (reasoning effort) for third-party API-key providers in DeepSeek Harness (dsh). Declares 推理等级 for custom OpenAI-compatible routes so the composer picker works again. | TypeScript | 0 | MIT | 2026-12-24 |
@@ -1308,6 +1311,7 @@ DSH 插件全量目录的「开发者工具（A–F）」分册 / The "Developer
 | [cnHuaShao/dsh-gitee-enterprise](https://github.com/cnHuaShao/dsh-gitee-enterprise) | Gitee Enterprise work-item workbench for DeepSeek Harness | JavaScript | 0 | MIT | 2026-10-29 |
 | [cnHuaShao/dsh-remote-server-manager](https://github.com/cnHuaShao/dsh-remote-server-manager) | DSH plugin for managing Linux servers over SSH: containers, images, Docker registry mirrors, firewall, apt software sources, installed developer tools, and files. | JavaScript | 0 | MIT | 2026-10-31 |
 | [cnPauLi/dsh-kexplorer](https://github.com/cnPauLi/dsh-kexplorer) | DeepSeek Harness 侧栏文件管理插件：将当前会话工作区挂载为 KExplorer 文件管理器，支持目录树、文件预览、代码编辑、上传下载、压缩包解压、权限管理和毛玻璃主题；Host API 基于 Node.js，附带 Vue 3 独立预览模式与 Playwright 端到端测试。 | TypeScript | 0 | — | 2026-12-17 |
+| [CNunicorn6/dsh-plugin-phoenix-trace](https://github.com/CNunicorn6/dsh-plugin-phoenix-trace) | A DeepSeek Harness plugin bundle that streams turns, model calls and tool calls to Arize Phoenix as OpenInference OTLP spans. | JavaScript | 0 | MIT | 2026-12-24 |
 | [CNyaotian-Lunar/dsh-peak-gate](https://github.com/CNyaotian-Lunar/dsh-peak-gate) | DSH 插件：按 DeepSeek 峰谷分时计价，在高峰时段给 token 花销踩刹车（拦大任务 / 压缩输出上限 / 让模型少说废话），并提供一键放行口令 | JavaScript | 0 | MIT | 2026-11-12 |
 | [CodeDice1024/dsh-log-viewer](https://github.com/CodeDice1024/dsh-log-viewer) | DSH 日志分析插件：Java 服务日志分析，AI 工具与 Web 仪表盘 | TypeScript | 0 | — | 2026-09-15 |
 | [CodeIdeal/dsh_review](https://github.com/CodeIdeal/dsh_review) | Interactive Codex CLI-style code review plugin for DeepSeek Harness | TypeScript | 0 | MIT | 2026-09-12 |
@@ -1577,6 +1581,7 @@ DSH 插件全量目录的「开发者工具（A–F）」分册 / The "Developer
 | [Fast-Editor/lynkr-dsh-plugin](https://github.com/Fast-Editor/lynkr-dsh-plugin) | DeepSeek Harness (dsh) plugin: registers Lynkr as a custom OpenAI-compatible provider | TypeScript | 0 | MIT | 2026-08-28 |
 | [fatatalia/dsh-credentials-admin](https://github.com/fatatalia/dsh-credentials-admin) | DSH 凭据管理设置页插件：列出/新增/删除 ~/.dsh/.credentials.yaml 的 refs（值只进不出） | JavaScript | 0 | — | 2026-10-18 |
 | [fatefgo2050/dsh-mcp-scanner](https://github.com/fatefgo2050/dsh-mcp-scanner) | 在 DeepSeek Harness 设置页扫描并管理本地 MCP 服务器与工具 | JavaScript | 0 | MIT | 2026-09-21 |
+| [FaustDream/dsh-smart-model-router](https://github.com/FaustDream/dsh-smart-model-router) | Smart model router for DeepSeek Harness (DSH): scenario-based cheaper model routing, pure opt-in. | JavaScript | 0 | MIT | 2026-12-24 |
 | [faxble/dsh-open-with-vscode](https://github.com/faxble/dsh-open-with-vscode) | 在 VS Code 中打开当前工作区：修复内置 open-in-app 因 ELECTRON_RUN_AS_NODE 环境变量泄漏而无法启动 VS Code（HTTP 502）的问题。Open the current workspace directory in VS Code, fixing the built-in open-in-app ELECTRON_RUN_AS_NODE launch failure. | JavaScript | 0 | MIT | 2026-11-06 |
 | [fbzz/readproof](https://github.com/fbzz/readproof) | Readproof — the lockfile and replay primitive for what AI agents read: stable identity, freshness policy, content-addressed snapshots, per-run manifests, diff, byte-exact replay, evidence bundles. | Go | 0 | Apache-2.0 | 2026-08-21 |
 | [fdfdfdfgbfdgfdg-star/dsh-terminal-vision](https://github.com/fdfdfdfgbfdgfdg-star/dsh-terminal-vision) | Terminal semantic vision plugin for DeepSeek Harness: PTY sessions with a structured screen model (text, cursor, active line) via @xterm/headless — drive vim/htop/lazygit-style TUIs from the agent. | JavaScript | 0 | MIT | 2026-10-17 |
@@ -1645,6 +1650,7 @@ DSH 插件全量目录的「开发者工具（A–F）」分册 / The "Developer
 | [fishOfOUC/dsh-self-analyze](https://github.com/fishOfOUC/dsh-self-analyze) | AI自我总结开销,无gui还没做 | TypeScript | 0 | — | 2026-08-18 |
 | [FJCPC-EDU/dsh-magpie-connector](https://github.com/FJCPC-EDU/dsh-magpie-connector) | DeepSeek Harness Magpie connector plugin | JavaScript | 0 | MIT | 2026-12-13 |
 | [Flan246/dsh-latex-guard](https://github.com/Flan246/dsh-latex-guard) | LaTeX compile check and BibTeX lint/fill/audit tools for DeepSeek Harness and any agent. dsh plugin + CLI + SKILL.md. | TypeScript | 0 | MIT | 2026-09-09 |
+| [Fleey/dsh-machine-manager](https://github.com/Fleey/dsh-machine-manager) | DSH SSH 机器管理插件：新增和编辑机器配置，自动备份与冲突检测。 | JavaScript | 0 | MIT | 2026-12-24 |
 | [Float-dream1/dsh-sudo-mode](https://github.com/Float-dream1/dsh-sudo-mode) | 给 DeepSeek Harness 增加 Sudo 访问权限模式：root 命令前弹窗输入密码，支持黑名单/模型评分二次确认、终端 sudo 和 npm 安装。 | JavaScript | 0 | MIT | 2026-11-27 |
 | [Flonger/dsh-balance-vision](https://github.com/Flonger/dsh-balance-vision) | DeepSeek balance &amp; session cost for DSH web UI, with official weekday peak/off-peak pricing and deepseek-v4-flash-vision-exp vision model support (same rate as flash) | JavaScript | 0 | — | 2026-08-25 |
 | [flyer103/dsh-effort-lab](https://github.com/flyer103/dsh-effort-lab) | DSH effort lab: A/B a prompt variant against reasoning effort on one session, recording per-turn tokens, wall time, subagents and compaction as JSONL. | JavaScript | 0 | MIT | 2026-11-17 |
