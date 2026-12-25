@@ -1,114 +1,329 @@
 {
-  "generated_at": "2026-12-24T20:50:14.358Z",
+  "generated_at": "2026-12-25T20:51:57.566Z",
   "min_stars": 0,
   "scanned": 0,
   "scan_review": 0,
-  "carried_forward": 15,
+  "deferred_review": 0,
+  "carried_forward": 44,
   "applied": [],
   "review": [
     {
-      "slug": "flufy3d/MemKernel",
-      "stars": 240,
-      "reason": "no install command extracted; no package.json",
-      "hint": "",
-      "candidates": []
-    },
-    {
-      "slug": "Jarcem/S.E.A.N.",
-      "stars": 1,
-      "reason": "no install command extracted; no package.json",
-      "hint": "",
-      "candidates": []
-    },
-    {
-      "slug": "mono-kit/dsh-sidechat-enhancements",
-      "stars": 1,
-      "reason": "no install command extracted; package.json declares no dsh bundle",
-      "hint": "dsh plugin --profile web add ./packages/sidechat-enhancements",
-      "candidates": []
-    },
-    {
-      "slug": "starpickerr/dsh-fudan-elearning",
-      "stars": 1,
-      "reason": "no install command extracted; no package.json",
-      "hint": "",
-      "candidates": []
-    },
-    {
-      "slug": "coco-moker/malfoy-desktop",
+      "slug": "baihui3311/dsh-mrp",
       "stars": 0,
-      "reason": "unsupported source url:https://github.com/op7418/malfoy-desktop/releases/latest/download/dsh-malfoy-desktop.tgz; no package.json",
-      "hint": "dsh plugin --profile web add https://github.com/op7418/malfoy-desktop/releases/latest/download/dsh-malfoy-desktop.tgz",
+      "reason": "no install command extracted; package.json declares no dsh bundle",
+      "hint": "",
+      "candidates": []
+    },
+    {
+      "slug": "ganglier/dsh-brigade",
+      "stars": 0,
+      "reason": "command is not a concrete paste-safe `dsh plugin` invocation; no package.json",
+      "hint": "dsh plugin --profile <profile> add github:ganglier/dsh-brigade#path:/packages/dsh-brigade",
       "candidates": [
-        "url:https://github.com/op7418/malfoy-desktop/releases/latest/download/dsh-malfoy-desktop.tgz"
+        "github:ganglier/dsh-brigade#path:/packages/dsh-brigade"
       ]
     },
     {
-      "slug": "copypasteltd/dsh-agent-wallet",
+      "slug": "hardcandydemoralisation573/dsh-xiaoyao-skins",
+      "stars": 0,
+      "reason": "no install command extracted; no package.json",
+      "hint": "",
+      "candidates": []
+    },
+    {
+      "slug": "HarryKong824/fde-copilot",
       "stars": 0,
       "reason": "no install command extracted; package.json declares no dsh bundle",
       "hint": "",
       "candidates": []
     },
     {
-      "slug": "fadhriza/dsh-plugin",
+      "slug": "Harrypotttttttter/agent-skills-showcase",
+      "stars": 0,
+      "reason": "npm package @Harrypotttttttter/agent-skills-showcase does not exist; no package.json",
+      "hint": "npx -y @deepseek-ai/dsh plugin add @Harrypotttttttter/agent-skills-showcase",
+      "candidates": [
+        "npm:@Harrypotttttttter/agent-skills-showcase"
+      ]
+    },
+    {
+      "slug": "hccccc01333/dsh-report-card",
+      "stars": 0,
+      "reason": "no install command extracted; package.json declares no dsh bundle",
+      "hint": "dsh plugin --profile web add dsh-client-ui-report-panel",
+      "candidates": []
+    },
+    {
+      "slug": "henry1996-yl/dsh-work-notes",
       "stars": 0,
       "reason": "README unreachable on main",
       "hint": ""
     },
     {
-      "slug": "HaiYu-22/dsh-session-purge",
+      "slug": "hero-jianghaojie/research-paper-style",
       "stars": 0,
       "reason": "no install command extracted; no package.json",
-      "hint": "",
+      "hint": "dsh plugin --profile desktop add \"<本仓库路径>\\plugin\"",
       "candidates": []
     },
     {
-      "slug": "HalcyonAzure/dsh-plugin-index",
-      "stars": 0,
-      "reason": "no install command extracted; no package.json",
-      "hint": "",
-      "candidates": []
-    },
-    {
-      "slug": "hanfang5057-byte/co-space",
+      "slug": "HHH84h/deepseek-harness-side-chat",
       "stars": 0,
       "reason": "no install command extracted; package.json declares no dsh bundle",
-      "hint": "dsh plugin add dsh-plugin-space@<version> （将 <version> 替换为[官网](https://cospace.hakov.cn/)或 npm 显示的版本；旧稳定版 0.2.5 仅支持 0.2.3-alpha.3 ）。 |",
+      "hint": "",
       "candidates": []
     },
     {
-      "slug": "hanhan9999999999999999999/remote-connect-dsh",
+      "slug": "HHpetra/dsh-hk-craft",
+      "stars": 0,
+      "reason": "no install command extracted; package.json declares no dsh bundle",
+      "hint": "dsh plugin --profile craft-smoke add ./packages/dsh-hk-craft",
+      "candidates": []
+    },
+    {
+      "slug": "hinanawiQ-hys/dsh-amadeus-pet",
+      "stars": 0,
+      "reason": "no install command extracted; package.json declares no dsh bundle",
+      "hint": "",
+      "candidates": []
+    },
+    {
+      "slug": "hiqishen/dsh-plugins",
+      "stars": 0,
+      "reason": "unsupported source url:git+https://github.com/hiqishen/dsh-plugins.git#install/dsh-webref; package.json declares no dsh bundle",
+      "hint": "dsh plugin --profile web add 'git+https://github.com/hiqishen/dsh-plugins.git#install/dsh-webref'",
+      "candidates": [
+        "url:git+https://github.com/hiqishen/dsh-plugins.git#install/dsh-webref"
+      ]
+    },
+    {
+      "slug": "hiyisen/dsh-plugin",
       "stars": 0,
       "reason": "no install command extracted; no package.json",
       "hint": "",
       "candidates": []
     },
     {
-      "slug": "hanwang-ai/dsh-uml-drawio",
+      "slug": "HKYukina/dsh-star-pet",
+      "stars": 0,
+      "reason": "no install command extracted; no package.json",
+      "hint": "",
+      "candidates": []
+    },
+    {
+      "slug": "holderlink/blue-fat-fish-toolkit",
+      "stars": 0,
+      "reason": "github target holderlink/fishclick is not this repository; github target holderlink/dsh-video-preflight is not this repository; github target holderlink/dsh-plugin-release is not this repository; no package.json",
+      "hint": "dsh plugin --profile desktop add github:holderlink/fishclick",
+      "candidates": [
+        "github:holderlink/fishclick",
+        "github:holderlink/dsh-video-preflight",
+        "github:holderlink/dsh-plugin-release"
+      ]
+    },
+    {
+      "slug": "hoogte-oile/gh-gitlab",
+      "stars": 0,
+      "reason": "no install command extracted; package.json declares no dsh bundle",
+      "hint": "",
+      "candidates": []
+    },
+    {
+      "slug": "hsajdh/dsh-codearts-task-queue",
+      "stars": 0,
+      "reason": "no install command extracted; package.json declares no dsh bundle",
+      "hint": "",
+      "candidates": []
+    },
+    {
+      "slug": "huangye0623-creator/dsh-web-search-router",
+      "stars": 0,
+      "reason": "no install command extracted; no package.json",
+      "hint": "",
+      "candidates": []
+    },
+    {
+      "slug": "huangzhilin-hzl/dsh-web-search-searxng",
+      "stars": 0,
+      "reason": "no install command extracted; package.json declares no dsh bundle",
+      "hint": "dsh plugin --profile web add link:/path/to/dsh-web-search-searxng",
+      "candidates": []
+    },
+    {
+      "slug": "huanlanmie/dsh-era",
+      "stars": 0,
+      "reason": "no install command extracted; no package.json",
+      "hint": "dsh plugin --profile desktop add \"link:$(pwd)/plugin\"",
+      "candidates": []
+    },
+    {
+      "slug": "huanlin-labs/dsh-policy-validator",
+      "stars": 0,
+      "reason": "no install command extracted; package.json declares no dsh bundle",
+      "hint": "",
+      "candidates": []
+    },
+    {
+      "slug": "HuayiDudu/Pixel-agent-studio",
+      "stars": 0,
+      "reason": "no install command extracted; package.json declares no dsh bundle",
+      "hint": "",
+      "candidates": []
+    },
+    {
+      "slug": "hugo2046/dsh-ascii-sharks-skin",
+      "stars": 0,
+      "reason": "no install command extracted; no package.json",
+      "hint": "",
+      "candidates": []
+    },
+    {
+      "slug": "huihui4399/dsh-ssh-explorer",
+      "stars": 0,
+      "reason": "no install command extracted; no package.json",
+      "hint": "",
+      "candidates": []
+    },
+    {
+      "slug": "huiyaoxingkong/dsh-privacy-mode",
+      "stars": 0,
+      "reason": "no install command extracted; no package.json",
+      "hint": "",
+      "candidates": []
+    },
+    {
+      "slug": "hvdxxx/deepseek-harness-ru",
+      "stars": 0,
+      "reason": "no install command extracted; no package.json",
+      "hint": "dsh plugin add сам подключает его к профилю",
+      "candidates": []
+    },
+    {
+      "slug": "hy-sde/dsh-llm-slots",
+      "stars": 0,
+      "reason": "no install command extracted; package.json declares no dsh bundle",
+      "hint": "dsh plugin add is not an",
+      "candidates": []
+    },
+    {
+      "slug": "hy-sde/dsh-openwiki",
+      "stars": 0,
+      "reason": "no install command extracted; package.json declares no dsh bundle",
+      "hint": "dsh plugin add route: install both as plain dependencies (the tool",
+      "candidates": []
+    },
+    {
+      "slug": "hyssshnbbis/dsh-local-model-supervisor",
+      "stars": 0,
+      "reason": "no install command extracted; no package.json",
+      "hint": "dsh plugin --profile desktop add link:<this repo>/plugin",
+      "candidates": []
+    },
+    {
+      "slug": "hZsFN/dsh-image-bridge",
+      "stars": 0,
+      "reason": "no install command extracted; package.json declares no dsh bundle",
+      "hint": "",
+      "candidates": []
+    },
+    {
+      "slug": "hzzzcyn/dsh-notice-helper",
+      "stars": 0,
+      "reason": "no install command extracted; no package.json",
+      "hint": "dsh plugin add 接的是本地路径或 git 地址，裸包名会去 npm registry 找。",
+      "candidates": []
+    },
+    {
+      "slug": "iamvinico/dsh",
+      "stars": 0,
+      "reason": "command is not a concrete paste-safe `dsh plugin` invocation; no package.json",
+      "hint": "dsh plugin --profile <name> add @iamvinico/dsh",
+      "candidates": [
+        "npm:@iamvinico/dsh"
+      ]
+    },
+    {
+      "slug": "ibz13145210/dsh-plugin-package",
       "stars": 0,
       "reason": "README unreachable on main",
       "hint": ""
     },
     {
-      "slug": "hanzhangzzz/dsh-computer-use",
+      "slug": "ICE03E/dsh-ecosystem-audit",
+      "stars": 0,
+      "reason": "README unreachable on main",
+      "hint": ""
+    },
+    {
+      "slug": "icrefin/dsh-mcp-mgr",
       "stars": 0,
       "reason": "no install command extracted; package.json declares no dsh bundle",
       "hint": "",
       "candidates": []
     },
     {
-      "slug": "haohaiHuang/Design-Agent",
+      "slug": "ihodorchenko/dsh-futuristic-themes",
       "stars": 0,
       "reason": "no install command extracted; no package.json",
       "hint": "",
       "candidates": []
     },
     {
-      "slug": "happyDABAI7/jiafang-plugins",
+      "slug": "iibyteCoder/dsh-plugins",
       "stars": 0,
       "reason": "no install command extracted; package.json declares no dsh bundle",
-      "hint": "dsh plugin --profile <name> add file:./jiafang-vision",
+      "hint": "dsh plugin --profile <name> add link:D:\\myprojects\\code\\dsh-plugins\\packages\\control-hub",
+      "candidates": []
+    },
+    {
+      "slug": "ikomom/dsh-a-share-assistant",
+      "stars": 0,
+      "reason": "no install command extracted; package.json declares no dsh bundle",
+      "hint": "",
+      "candidates": []
+    },
+    {
+      "slug": "ilharp/dsh-im-more",
+      "stars": 0,
+      "reason": "npm @deepseek-ai/dsh-im-bundle belongs to deepseek-ai/deepseek-harness; package.json declares no dsh bundle",
+      "hint": "dsh plugin --profile web add @deepseek-ai/dsh-im-bundle dsh-im-more <平台插件>",
+      "candidates": [
+        "npm:@deepseek-ai/dsh-im-bundle"
+      ]
+    },
+    {
+      "slug": "imcaibaicai/outbox",
+      "stars": 0,
+      "reason": "no install command extracted; package.json declares no dsh bundle",
+      "hint": "",
+      "candidates": []
+    },
+    {
+      "slug": "imwhatiam/dsh-plugins",
+      "stars": 0,
+      "reason": "no install command extracted; package.json declares no dsh bundle",
+      "hint": "",
+      "candidates": []
+    },
+    {
+      "slug": "inficc/xiaohan-desktop-companion",
+      "stars": 0,
+      "reason": "no install command extracted; no package.json",
+      "hint": "dsh plugin --profile desktop add \"link:./pet\"",
+      "candidates": []
+    },
+    {
+      "slug": "InformationDS/DSHAIKanBan",
+      "stars": 0,
+      "reason": "no install command extracted; package.json declares no dsh bundle",
+      "hint": "",
+      "candidates": []
+    },
+    {
+      "slug": "invu1318/dsh-pet-ko",
+      "stars": 0,
+      "reason": "no install command extracted; no package.json",
+      "hint": "",
       "candidates": []
     }
   ]
