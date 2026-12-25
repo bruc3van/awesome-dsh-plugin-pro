@@ -48689,9 +48689,9 @@
       "packages": [
         {
           "profile": "web",
-          "install": "https://github.com/Highjobop/dsh-gadgets#path=dsh-skin",
-          "source": "github:Highjobop/dsh-gadgets#path=dsh-skin",
-          "command": "dsh plugin --profile web add github:Highjobop/dsh-gadgets#path=dsh-skin"
+          "install": "https://github.com/Highjobop/dsh-gadgets#path:dsh-skin",
+          "source": "github:Highjobop/dsh-gadgets#path:dsh-skin",
+          "command": "dsh plugin --profile web add github:Highjobop/dsh-gadgets#path:dsh-skin"
         }
       ],
       "status": "readme-verified",
@@ -51662,9 +51662,9 @@
       "packages": [
         {
           "profile": "web",
-          "install": "https://github.com/taxueseek/dsh-snippets#path:.",
-          "source": "github:taxueseek/dsh-snippets#path:.",
-          "command": "dsh plugin --profile web add github:taxueseek/dsh-snippets#path:."
+          "install": "https://github.com/taxueseek/dsh-snippets",
+          "source": "github:taxueseek/dsh-snippets",
+          "command": "dsh plugin --profile web add github:taxueseek/dsh-snippets"
         }
       ],
       "status": "readme-verified",
@@ -51792,9 +51792,9 @@
       "packages": [
         {
           "profile": "web",
-          "install": "https://github.com/taxueseek/dsh-healthcheck#path:.",
-          "source": "github:taxueseek/dsh-healthcheck#path:.",
-          "command": "dsh plugin --profile web add github:taxueseek/dsh-healthcheck#path:."
+          "install": "https://github.com/taxueseek/dsh-healthcheck",
+          "source": "github:taxueseek/dsh-healthcheck",
+          "command": "dsh plugin --profile web add github:taxueseek/dsh-healthcheck"
         }
       ],
       "status": "readme-verified",
@@ -119323,9 +119323,9 @@
       "packages": [
         {
           "profile": "web",
-          "install": "https://github.com/moyudamowang/dsh-plugins#path=hover-index",
-          "source": "github:moyudamowang/dsh-plugins#path=hover-index",
-          "command": "dsh plugin --profile web add github:moyudamowang/dsh-plugins#path=hover-index"
+          "install": "https://github.com/moyudamowang/dsh-plugins#path:hover-index",
+          "source": "github:moyudamowang/dsh-plugins#path:hover-index",
+          "command": "dsh plugin --profile web add github:moyudamowang/dsh-plugins#path:hover-index"
         }
       ],
       "status": "readme-verified",

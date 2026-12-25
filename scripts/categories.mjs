@@ -37,7 +37,12 @@ export const categoryRules = [
     'Design, Media & Vision',
     /vision|photo|canvas|aigc|visual|multimodal|qwen-mm|image|openpencil|design|tts|asr|speech/i,
   ],
-  ['web-browser', '网页与浏览器', 'Web & Browser', /web|browser|archive|computer-use|spotlight|launcher|desktop|deeplink|drag-and-drop/i],
+  [
+    'web-browser',
+    '网页与浏览器',
+    'Web & Browser',
+    /web[-_ ]?(?:search|fetch|scrape|scraper|scraping|crawl|crawler|browse|browsing|clip|clipper|page|pages|capture|reader|extract|automation|surf)|webpage|website|browser|puppeteer|playwright|selenium|chrome[-_ ]?devtools|fetch[-_ ]?url|computer-use|spotlight|launcher|deeplink|drag-and-drop/i,
+  ],
   [
     'integrations-sharing',
     '集成与分享',

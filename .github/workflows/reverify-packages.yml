@@ -26,21 +26,29 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          fetch-depth: 5
       - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7
         with:
           node-version: 22
       - name: Re-verify every mapped entry against its upstream README
         run: node scripts/reverify-packages.mjs --json-report="$RUNNER_TEMP/reverify-packages-report.json"
+      - name: Correlate consecutively confirmed host-market terminal diagnostics
+        if: always()
+        run: node scripts/host-market-terminal-feedback.mjs --min-consecutive=2 --json-out="$RUNNER_TEMP/terminal-feedback.json" --markdown-out="$RUNNER_TEMP/terminal-feedback.md"
 
       - name: Upload the machine-readable drift report
         if: always()
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: reverify-packages-report
-          path: ${{ runner.temp }}/reverify-packages-report.json
+          path: |
+            ${{ runner.temp }}/reverify-packages-report.json
+            ${{ runner.temp }}/terminal-feedback.json
+            ${{ runner.temp }}/terminal-feedback.md
           if-no-files-found: ignore
       - name: Run the extractor and reverify unit tests
-        run: node --test scripts/test-readme-install.mjs scripts/test-reverify-packages.mjs
+        run: node --test scripts/test-readme-install.mjs scripts/test-reverify-packages.mjs scripts/test-host-market-terminal-feedback.mjs
 
   report-drift:
     needs: reverify
@@ -109,6 +117,10 @@ jobs:
           ];
           if (autoFixable.length > 80 || manualReview.length > 120) {
             lines.push('', '_List truncated; inspect the `reverify-packages-report` artifact for the full JSON._');
+          }
+          const terminalMdPath = 'drift-report/terminal-feedback.md';
+          if (fs.existsSync(terminalMdPath)) {
+            lines.push('', fs.readFileSync(terminalMdPath, 'utf8').trim());
           }
           process.stdout.write(`${lines.join('\n')}\n`);
           NODE

@@ -4,7 +4,7 @@ DSH 插件全量目录的「开发者工具（T–Z）」分册 / The "Developer
 
 [← 目录总览 / Catalog index](../CATALOG.md) · [中文首页](../README.md) · [English home](../README_EN.md) · [Star Top 200](../TOP200.md) · [JSON data](../data/repositories.json)
 
-- 本册收录 / Entries in this volume: **1444**
+- 本册收录 / Entries in this volume: **1445**
 - 快照日期 / Snapshot date: **2026-12-24 UTC**
 - 最近人工复核 / Last review merge: **2026-12-25**
 
@@ -1168,6 +1168,7 @@ DSH 插件全量目录的「开发者工具（T–Z）」分册 / The "Developer
 | [xMasterSolidx/security-audit-dsh](https://github.com/xMasterSolidx/security-audit-dsh) | Cloudflare's security-audit skill for DeepSeek Harness: reconnaissance, coverage-led hunting, adversarial validation, and verified reporting, vendored verbatim from cloudflare/security-audit-skill. | JavaScript | 0 | MIT | 2026-11-27 |
 | [xmjerryyy/dsh-ghh-workbuddy](https://github.com/xmjerryyy/dsh-ghh-workbuddy) | DeepSeek Harness plugin: a local loopback relay that lets a WorkBuddy API key drive WorkBuddy models from DSH. Scrubs the client fingerprint and prompt fragments the gateway rejects (400/11128). | JavaScript | 0 | MIT | 2026-11-11 |
 | [xobexo/dsh-smart-scenario-router](https://github.com/xobexo/dsh-smart-scenario-router) | 国产模型优先，按任务类型自动切换模型，支持可视化配置面板 | JavaScript | 0 | MIT | 2026-09-01 |
+| [XPQHyue/dsh-web-split](https://github.com/XPQHyue/dsh-web-split) | DeepSeek 免费网页版分屏插件：本地反向代理 + DSH 内 iframe 面板，不打断当前任务。\| DeepSeek web split: local reverse proxy + in-DSH iframe panel. | JavaScript | 0 | MIT | 2026-08-17 |
 | [Xraytion-Git/DshProfileSync-Open](https://github.com/Xraytion-Git/DshProfileSync-Open) | Open-source DSH profile sync: plugins, settings and persona through your own private git repo. Plain UTF-8 only; no encryption handling. | JavaScript | 0 | MIT | 2026-12-22 |
 | [Xs1KVerOA/dsh-service-manage](https://github.com/Xs1KVerOA/dsh-service-manage) | DeepSeek Harness service manager for SSH, FTP, databases, Docker and S3, with proxy support, SSH file transfer, remote terminals, and @server references. | JavaScript | 0 | NOASSERTION | 2026-08-17 |
 | [xsluck/dsh-llm-pi-ai-headers](https://github.com/xsluck/dsh-llm-pi-ai-headers) | 为dsh提供商添加自定义请求头 | JavaScript | 0 | MIT | 2026-10-02 |

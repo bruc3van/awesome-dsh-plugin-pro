@@ -7,8 +7,31 @@
 import { fetchWithRetry } from './github.mjs';
 
 export const RECONCILE_GRAPHQL_BATCH = 50;
+export const NODES_GRAPHQL_BATCH = 50;
+export const HYBRID_NODE_ID_MIN_COVERAGE = 0.95;
 
 const SLUG_PATTERN = /^[A-Za-z0-9._-]+\/[A-Za-z0-9._-]+$/;
+const REPOSITORY_NODE_FIELDS = `
+      id
+      databaseId
+      nameWithOwner
+      url
+      description
+      homepageUrl
+      primaryLanguage { name }
+      stargazerCount
+      forkCount
+      issues(states: OPEN) { totalCount }
+      licenseInfo { spdxId }
+      isArchived
+      isDisabled
+      isPrivate
+      createdAt
+      updatedAt
+      pushedAt
+      defaultBranchRef { name }
+      diskUsage
+      repositoryTopics(first: 20) { nodes { topic { name } } }`;
 
 export function normalizeGraphqlRepository(node) {
   if (!node || typeof node !== 'object' || !Number.isSafeInteger(node.databaseId)) {
@@ -20,6 +43,7 @@ export function normalizeGraphqlRepository(node) {
   const spdx = node.licenseInfo?.spdxId ?? null;
   return {
     id: node.databaseId,
+    ...(typeof node.id === 'string' && node.id ? { node_id: node.id } : {}),
     full_name: node.nameWithOwner,
     html_url: node.url,
     description: node.description ?? null,
@@ -46,29 +70,119 @@ export function buildReconcileQuery(slugs) {
     const slash = slug.indexOf('/');
     const owner = JSON.stringify(slug.slice(0, slash));
     const name = JSON.stringify(slug.slice(slash + 1));
-    return `r${index}: repository(owner: ${owner}, name: ${name}) {
-      databaseId
-      nameWithOwner
-      url
-      description
-      homepageUrl
-      primaryLanguage { name }
-      stargazerCount
-      forkCount
-      issues(states: OPEN) { totalCount }
-      licenseInfo { spdxId }
-      isArchived
-      isDisabled
-      isPrivate
-      createdAt
-      updatedAt
-      pushedAt
-      defaultBranchRef { name }
-      diskUsage
-      repositoryTopics(first: 20) { nodes { topic { name } } }
+    return `r${index}: repository(owner: ${owner}, name: ${name}) {${REPOSITORY_NODE_FIELDS}
     }`;
   });
   return `query { ${selections.join('\n')} }`;
+}
+
+const NODES_BATCH_QUERY = `query($ids: [ID!]!) {
+  nodes(ids: $ids) {
+    ... on Repository {${REPOSITORY_NODE_FIELDS}
+    }
+  }
+}`;
+
+export function shouldRunFullSearchCrawl(
+  previousRepositories,
+  now = new Date(),
+  {
+    hasAuth = false,
+    forceFull = false,
+    fullCrawlWeekday = 0,
+    minCoverage = HYBRID_NODE_ID_MIN_COVERAGE,
+  } = {},
+) {
+  if (forceFull) return { full: true, reason: 'forced' };
+  if (!hasAuth) return { full: true, reason: 'unauthenticated' };
+  if (!Array.isArray(previousRepositories) || previousRepositories.length === 0) {
+    return { full: true, reason: 'no-previous-snapshot' };
+  }
+  if (now.getUTCDay() === fullCrawlWeekday) {
+    return { full: true, reason: 'weekly-full-sweep' };
+  }
+  let withNodeId = 0;
+  for (const repo of previousRepositories) {
+    if (typeof repo?.node_id === 'string' && repo.node_id.length > 0) withNodeId += 1;
+  }
+  const coverage = withNodeId / previousRepositories.length;
+  if (coverage < minCoverage) {
+    return { full: true, reason: `node_id-coverage-${(coverage * 100).toFixed(1)}%` };
+  }
+  return { full: false, reason: 'hybrid', coverage };
+}
+
+/**
+ * Batch-fetch repositories by immutable GitHub global node_id via `nodes(ids:)`.
+ * Returns `{ resolved: Map<nodeId, restShapedRepo>, missing: string[], failed: string[] }`.
+ * `missing` means GraphQL returned null for that node (deleted or made private);
+ * `failed` means the HTTP/GraphQL batch itself errored after retries.
+ */
+export async function batchFetchNodesGraphql(
+  nodeIds,
+  {
+    headers = {},
+    fetcher = fetchWithRetry,
+    endpoint = 'https://api.github.com/graphql',
+    batchSize = NODES_GRAPHQL_BATCH,
+    concurrency = 4,
+  } = {},
+) {
+  const resolved = new Map();
+  const missing = [];
+  const failed = [];
+  const uniqueIds = [...new Set(nodeIds.filter((id) => typeof id === 'string' && id.length > 0))];
+  const hasAuth = Boolean(headers.Authorization || headers.authorization);
+  if (!hasAuth || uniqueIds.length === 0) {
+    return { resolved, missing, failed: uniqueIds };
+  }
+
+  const batches = [];
+  for (let start = 0; start < uniqueIds.length; start += batchSize) {
+    batches.push(uniqueIds.slice(start, start + batchSize));
+  }
+
+  let cursor = 0;
+  const workerCount = Math.min(Math.max(1, concurrency), batches.length);
+  await Promise.all(
+    Array.from({ length: workerCount }, async () => {
+      while (cursor < batches.length) {
+        const batch = batches[cursor++];
+        try {
+          const response = await fetcher(endpoint, {
+            method: 'POST',
+            headers: {
+              ...headers,
+              'Content-Type': 'application/json',
+            },
+            body: JSON.stringify({ query: NODES_BATCH_QUERY, variables: { ids: batch } }),
+          });
+          if (!response.ok) {
+            failed.push(...batch);
+            continue;
+          }
+          const payload = await response.json();
+          const nodes = payload?.data?.nodes;
+          if (!Array.isArray(nodes) || nodes.length !== batch.length) {
+            failed.push(...batch);
+            continue;
+          }
+          for (let i = 0; i < batch.length; i += 1) {
+            const requestedId = batch[i];
+            const normalized = normalizeGraphqlRepository(nodes[i]);
+            if (normalized) {
+              resolved.set(requestedId, normalized);
+            } else {
+              missing.push(requestedId);
+            }
+          }
+        } catch {
+          failed.push(...batch);
+        }
+      }
+    }),
+  );
+  return { resolved, missing, failed };
 }
 
 /**

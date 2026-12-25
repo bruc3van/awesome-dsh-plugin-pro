@@ -4,7 +4,7 @@ DSH 插件全量目录的「开发者工具（G–M）」分册 / The "Developer
 
 [← 目录总览 / Catalog index](../CATALOG.md) · [中文首页](../README.md) · [English home](../README_EN.md) · [Star Top 200](../TOP200.md) · [JSON data](../data/repositories.json)
 
-- 本册收录 / Entries in this volume: **1883**
+- 本册收录 / Entries in this volume: **1885**
 - 快照日期 / Snapshot date: **2026-12-24 UTC**
 - 最近人工复核 / Last review merge: **2026-12-25**
 
@@ -46,7 +46,7 @@ DSH 插件全量目录的「开发者工具（G–M）」分册 / The "Developer
 | [Lenonss/DSH_VsCodeMode](https://github.com/Lenonss/DSH_VsCodeMode) | VSCode-style coding inside DeepSeek Harness: Monaco editor, agent diff review (Keep/Undo/archive), LSP intelligence, DAP debugging, SVN integration | TypeScript | 41 | MIT | 2026-12-18 |
 | [hyqhyq3/dsh-mcp-manager](https://github.com/hyqhyq3/dsh-mcp-manager) | MCP server manager plugin for DeepSeek Harness: Settings → MCP page, OAuth (PKCE + dynamic client registration) or static-token auth, tools registered as mcp__&lt;name&gt;__* | JavaScript | 40 | MIT | 2026-12-23 |
 | [islibaodong/dsh-login](https://github.com/islibaodong/dsh-login) | Multi-user login gateway plugin for the DeepSeek Harness Web GUI: login wall, per-user conversation isolation, in-GUI user management | TypeScript | 40 | MIT | 2026-12-24 |
-| [loadingvx/deepseek-harness-workbench-plugin](https://github.com/loadingvx/deepseek-harness-workbench-plugin) | Deepseek-harness-workbench-plugin  | TypeScript | 38 | MIT | 2026-11-27 |
+| [loadingvx/deepseek-harness-workbench-plugin](https://github.com/loadingvx/deepseek-harness-workbench-plugin) | 三栏工作台插件：集成编辑器、Git、智能终端、用量面板、执行轨迹与画布预览。 | TypeScript | 38 | MIT | 2026-11-27 |
 | [mo-n/dsh-provider-qoder](https://github.com/mo-n/dsh-provider-qoder) | DSH provider plugin for Qoder subscriptions. | TypeScript | 38 | MIT | 2026-12-24 |
 | [MoFeng2223/dsh-claude-provider](https://github.com/MoFeng2223/dsh-claude-provider) | Custom Claude provider support for DeepSeek Harness | JavaScript | 35 | MIT | 2026-12-05 |
 | [loongsuite/dsh-plugin](https://github.com/loongsuite/dsh-plugin) | OpenTelemetry tracing for DeepSeek Harness (dsh): turns each agent turn into a GenAI span tree — steps, LLM calls with TTFT, tool executions, token usage — exported over standard OTLP to Jaeger, Grafana Tempo, SigNoz, Langfuse, or any compatible backend. | TypeScript | 34 | Apache-2.0 | 2026-12-16 |
@@ -860,6 +860,7 @@ DSH 插件全量目录的「开发者工具（G–M）」分册 / The "Developer
 | [monotykamary/dsh-multiprovider](https://github.com/monotykamary/dsh-multiprovider) | Provider-neutral multi-account scheduling, affinity, health, and Settings UI for DeepSeek Harness | TypeScript | 1 | MIT | 2026-10-21 |
 | [monster-30cl/dsh-db-workspace](https://github.com/monster-30cl/dsh-db-workspace) | 让dsh更简单的连接数据库 | JavaScript | 1 | — | 2026-11-19 |
 | [MoonlitDropOfBlood/dsh-git-manager](https://github.com/MoonlitDropOfBlood/dsh-git-manager) | DSH的git管理插件 | JavaScript | 1 | MIT | 2026-10-22 |
+| [MorseWayne/dsh-team-router](https://github.com/MorseWayne/dsh-team-router) | \[Archived\] Moved to https://github.com/MorseWayne/dsh-octopus (npm: dsh-octopus). | TypeScript | 1 | MIT | 2026-12-09 |
 | [morstl/dsh-steam-guard](https://github.com/morstl/dsh-steam-guard) | Steam game guard - a DeepSeek Harness plugin that blocks shell commands which could kill a game running on Steam. | JavaScript | 1 | MIT | 2026-12-22 |
 | [mouse33333/dsh-quota-monitor](https://github.com/mouse33333/dsh-quota-monitor) | 对DSH里的OpenCode的Go套餐，以及DeepSeek官方API的额度监控 | JavaScript | 1 | MIT | 2026-08-27 |
 | [mqnu00/dsh-undici-timeout](https://github.com/mqnu00/dsh-undici-timeout) | A configurable direct channel for the DeepSeek Harness LLM egress: a keep-alive undici Agent with adjustable connect/headers/body/keep-alive timeouts, IPv4-forcing, HTTP/2 off by default, automatic stand-down behind a proxy, and a read-only status route. A minimal patch, one file, zero dependencies. | JavaScript | 1 | MIT | 2026-11-11 |
@@ -1842,6 +1843,7 @@ DSH 插件全量目录的「开发者工具（G–M）」分册 / The "Developer
 | [MorseWayne/dsh-mcp-manage](https://github.com/MorseWayne/dsh-mcp-manage) | Drop-in upgrade for DSH Web Connectors: unified mcp_search on-demand gateway (less prompt bloat, per-agent isolation, cache-stable reconnects), remote manual OAuth callback, and Codex plugin/skill import with 3-way diff updates. | JavaScript | 0 | MIT | 2026-12-03 |
 | [MosaicAccount/dsh-mcp-rack](https://github.com/MosaicAccount/dsh-mcp-rack) | 在 DeepSeek Harness 里挂载外部 MCP 服务：用一份 \`mcp.json\` 或一行 \`cordis.yml\` 配置，并在 Web 设置面板的 MCP 页面里增删改。 | TypeScript | 0 | — | 2026-12-22 |
 | [mosenlab/dsh-deploy-nginx](https://github.com/mosenlab/dsh-deploy-nginx) | DSH plugin: nginx site base, TLS status, safe reload for ops portal | JavaScript | 0 | — | 2026-10-12 |
+| [mosenlab/dsh-deploy-web](https://github.com/mosenlab/dsh-deploy-web) | DSH plugin: publish /app/&lt;slug&gt;/ and /demo/&lt;slug&gt;/ static or proxy sites | JavaScript | 0 | — | 2026-10-12 |
 | [mosenlab/dsh-manage-server](https://github.com/mosenlab/dsh-manage-server) | DSH plugin: server summary, alerts, read-only security baseline | JavaScript | 0 | — | 2026-10-12 |
 | [moshenspirit/dsh-superagent-windows-setup](https://github.com/moshenspirit/dsh-superagent-windows-setup) | 在 Windows 上用 WSL2 装好 DeepSeek Harness 的 superagent —— 九阶段路线图 + 三个脚本，装完就能让 agent 自己开 PR。 | Shell | 0 | MIT | 2026-11-13 |
 | [mouyase/dsh-hashline](https://github.com/mouyase/dsh-hashline) | dsh plugin wrapping hashline line-addressed editor as a native tool | JavaScript | 0 | MIT | 2026-08-18 |

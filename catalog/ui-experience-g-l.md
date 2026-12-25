@@ -4,7 +4,7 @@ DSH 插件全量目录的「界面与体验（G–L）」分册 / The "UI & Expe
 
 [← 目录总览 / Catalog index](../CATALOG.md) · [中文首页](../README.md) · [English home](../README_EN.md) · [Star Top 200](../TOP200.md) · [JSON data](../data/repositories.json)
 
-- 本册收录 / Entries in this volume: **2270**
+- 本册收录 / Entries in this volume: **2272**
 - 快照日期 / Snapshot date: **2026-12-24 UTC**
 - 最近人工复核 / Last review merge: **2026-12-25**
 
@@ -91,6 +91,7 @@ DSH 插件全量目录的「界面与体验（G–L）」分册 / The "UI & Expe
 | [heartmove/dsh-side-chat](https://github.com/heartmove/dsh-side-chat) | 一个 DSH 网页插件，Codex 式侧边聊天的强化版本： 在右侧面板提供按主会话隔离的独立聊天，具备 Codex 式的智能体能力——继承主会话的 工具集、模型、思考难度与权限预设，能感知所在工作目录；选中对话内容即可提问，AI 回复 也能带回主会话（直接带回或摘要后带回，写入草稿或注入为折叠提示行）。  在 Codex 式能力之上，它额外支持：当主会话的智能体弹出问题弹框向你提问时，可以 把问题与各个选项带入侧边聊天、让 AI 帮你分析，不必打断当前流程——想清楚后把答案 带回，再回答弹框即可。 | TypeScript | 15 | MIT | 2026-11-19 |
 | [jaychang1989/dsh-webchat](https://github.com/jaychang1989/dsh-webchat) | Opens the official chat.deepseek.com web app inside DeepSeek Harness: one sidebar entry renders the real page in the center column through the desktop shell's native browser guest, and keeps you signed in across restarts. No chat UI, no agent tools, no runtime dependencies. | JavaScript | 15 | Apache-2.0 | 2026-12-15 |
 | [kelemiao/dsh-animation-optimization](https://github.com/kelemiao/dsh-animation-optimization) | DSH 动画优化：输出流式动画与 Claude Code 风格外观插件 | JavaScript | 14 | — | 2026-12-24 |
+| [Leni-More/dsh-market-watching](https://github.com/Leni-More/dsh-market-watching) | DSH 侧栏行情卡片：加密货币、股票、外汇、黄金和指数的实时价格，可设置买入/做空价格与数量，实时显示盈亏金额；标的在 DSH 设置页里自选，无需登录。 | JavaScript | 14 | MIT | 2026-12-24 |
 | [gxinxing/deepseek-harness-tui](https://github.com/gxinxing/deepseek-harness-tui) | Terminal-native interactive TUI for DeepSeek Harness (dsh) — built with Ink, React for terminals | JavaScript | 13 | MIT | 2026-11-30 |
 | [Hotsteel2901/dsh-client-ui-mobile-adapt](https://github.com/Hotsteel2901/dsh-client-ui-mobile-adapt) | \[Slow down\]Allow Mobie Developer to use DeepSeek Harness. | JavaScript | 13 | MIT | 2026-11-28 |
 | [HuanLinOTO/dsh-plugin-ya-workspace-sidebar](https://github.com/HuanLinOTO/dsh-plugin-ya-workspace-sidebar) | DSH Web 工作区侧栏替代，顶部全局最近会话 + Workspace→Session 二级菜单 + 面包屑 \| DSH Web workspace sidebar replacement: top global recent sessions + Workspace→Session two-level menu + breadcrumbs | TypeScript | 13 | NOASSERTION | 2026-12-14 |
@@ -208,6 +209,7 @@ DSH 插件全量目录的「界面与体验（G–L）」分册 / The "UI & Expe
 | [Lionad-Morotar/dsh-jump](https://github.com/Lionad-Morotar/dsh-jump) | Keyboard jump navigation for the DeepSeek Harness Web GUI: press a chord, type a letter label, and the labelled element is clicked or focused. | TypeScript | 5 | MIT | 2026-11-17 |
 | [lizhouai/dsh-provider-usage](https://github.com/lizhouai/dsh-provider-usage) | Live balance &amp; usage for every LLM provider, one glance away — a draggable floating ball for DeepSeek Harness / dsh 插件：可拖动悬浮用量球，一眼看清所有 Provider 余额与用量 | TypeScript | 5 | MIT | 2026-11-23 |
 | [Loping151/dsh-vibeos](https://github.com/Loping151/dsh-vibeos) | VibeOS inside DeepSeek Harness: the whole web UI becomes a virtual desktop whose app windows are HTML the model writes as you use them. | TypeScript | 5 | NOASSERTION | 2026-12-21 |
+| [loyalchiiina/dsh-font-enhancer](https://github.com/loyalchiiina/dsh-font-enhancer) | DSH 界面字体与配色定制插件（Web + Desktop）：按 15 个区域自定义中英文字体、字号、字重与颜色，支持框选建区、主题切换、自定义字体上传与 128 款共享皮肤。 | JavaScript | 5 | MIT | 2026-12-19 |
 | [loyalchiiina/dsh-model-fold](https://github.com/loyalchiiina/dsh-model-fold) | DSH plugin: model picker grouped by provider — sources listed first, click a source to open its models in a slide-in side panel (or inline fold), double-click a source to switch modes, current-model badge, theme-aware, DOM-only enhancement, zero network requests. 模型选择菜单按来源分组：来源列表+右侧滑出面板/行内折叠双模式+双击切换+当前选中徽标，纯 DOM 增强零网络请求的 DSH 插件。 | JavaScript | 5 | MIT | 2026-12-23 |
 | [lsdt45/dsh-workspace-plus](https://github.com/lsdt45/dsh-workspace-plus) | DSH web plugin: hierarchical workspace tree + time-bucket view + session pinning. Fork of KannaKuron/dsh-better-workspace | TypeScript | 5 | MIT | 2026-11-16 |
 | [lumine-423/dsh-session-popout](https://github.com/lumine-423/dsh-session-popout) | 让你可以从侧边栏拖拽会话，使其成为一个独立窗口，省得来回切换会话的插件！ | JavaScript | 5 | NOASSERTION | 2026-10-21 |

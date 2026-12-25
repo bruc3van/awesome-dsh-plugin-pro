@@ -4,7 +4,7 @@ DSH 插件全量目录的「界面与体验（T–Z）」分册 / The "UI & Expe
 
 [← 目录总览 / Catalog index](../CATALOG.md) · [中文首页](../README.md) · [English home](../README_EN.md) · [Star Top 200](../TOP200.md) · [JSON data](../data/repositories.json)
 
-- 本册收录 / Entries in this volume: **2226**
+- 本册收录 / Entries in this volume: **2228**
 - 快照日期 / Snapshot date: **2026-12-24 UTC**
 - 最近人工复核 / Last review merge: **2026-12-25**
 
@@ -115,6 +115,7 @@ DSH 插件全量目录的「界面与体验（T–Z）」分册 / The "UI & Expe
 | [WeiyangPro/dsh-deepseek-usage-panel](https://github.com/WeiyangPro/dsh-deepseek-usage-panel) | 一个用于DeepSeek Harness（DSH）的用量监测面板（目前仅支持DeepSeek官方模型） | JavaScript | 9 | MIT | 2026-10-24 |
 | [WWFZS/dsh-ui-stage](https://github.com/WWFZS/dsh-ui-stage) | 开机动画 / Startup Animation — full-screen animated startup screen for DeepSeek Harness with a built-in video/wallpaper/audio library | JavaScript | 9 | NOASSERTION | 2026-11-28 |
 | [xiang-deng/moumantai](https://github.com/xiang-deng/moumantai) | Self-hosted runtime for personal apps that combine reliable code with LLM agents and adapt across every screen. | TypeScript | 9 | MIT | 2026-12-17 |
+| [xrn1997/dsh-novel](https://github.com/xrn1997/dsh-novel) | deepseek-harness嵌入一个小说阅读功能，防止打瞌睡 | TypeScript | 9 | Apache-2.0 | 2026-12-22 |
 | [yicun0316/dsh-claude-slider](https://github.com/yicun0316/dsh-claude-slider) | DSH / DeepSeek Harness 液态玻璃推理滑块插件，支持自定义 Canvas 2D / WebGL GLSL 动效、莫奈取色、像素萌宠和自定义游标。Claude-style reasoning slider for DSH. | HTML | 9 | MIT | 2026-12-24 |
 | [yuxino/dsh-blue-whale-maid](https://github.com/yuxino/dsh-blue-whale-maid) | DeepSeek Harness Web 桌宠插件：任务状态提醒、交互动画与费用估算。Blue Whale Maid companion with task notifications and cost estimates. | JavaScript | 9 | NOASSERTION | 2026-11-30 |
 | [ziui1008/dsh-chat-pro](https://github.com/ziui1008/dsh-chat-pro) | DeepSeek Harness 插件：用官方网页版界面聊天，可切换 DSH 里已配置的供应商、模型与思考档位。 | JavaScript | 9 | MIT | 2026-12-11 |
@@ -170,6 +171,7 @@ DSH 插件全量目录的「界面与体验（T–Z）」分册 / The "UI & Expe
 | [ttmouse/dsh-model-picker](https://github.com/ttmouse/dsh-model-picker) | Enhanced model picker for the dsh web GUI — replaces the composer's model seat | JavaScript | 5 | — | 2026-11-12 |
 | [tyche66/DSH-money-view](https://github.com/tyche66/DSH-money-view) | DeepSeek Harness 社区插件：在侧栏实时显示 API 余额、每日基准与剩余进度，按官方缓存节奏智能查询，密钥不进前端。 | TypeScript | 5 | NOASSERTION | 2026-09-12 |
 | [valuz-ai/dsh-valuz-genui](https://github.com/valuz-ai/dsh-valuz-genui) | DeepSeek Harness plugin: generate_ui — the model authors A2UI documents rendered as interactive surfaces in the chat (valuz genui) | TypeScript | 5 | MIT | 2026-11-06 |
+| [w-j-y-wjy/dsh-glass-weather](https://github.com/w-j-y-wjy/dsh-glass-weather) | DeepSeek Harness（DSH）原生 Cordis 插件：在会话顶栏放一颗 30px 玻璃天气胶囊，并注册 get_weather 工具 | JavaScript | 5 | MIT | 2026-10-21 |
 | [wallpap/dsh-compact-activity](https://github.com/wallpap/dsh-compact-activity) | compact reasoning, tool activity groups and pictures for DeepSeek Harness Web and DeepSeek Harness Desktop. | TypeScript | 5 | MIT | 2026-10-22 |
 | [wangwei-wade/dsh-quote-annotate](https://github.com/wangwei-wade/dsh-quote-annotate) | DSH 会话选区引用与锚点批注插件：选中文字 → 批注 → 引用锚点 chip（点击跳回原文、悬停显示原文）。Contextual selection &amp; anchored annotation plugin for DeepSeek Harness. | JavaScript | 5 | — | 2026-11-30 |
 | [wawo77/dsh-opencode-go-usage](https://github.com/wawo77/dsh-opencode-go-usage) | dsh的桌宠插件，爱吃白饭的可爱大肥鱼 | JavaScript | 5 | MIT | 2026-10-26 |

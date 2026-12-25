@@ -12,6 +12,7 @@ import {
 } from './verify-cache.mjs'
 import { verifyNpmPlugin } from './npm.mjs'
 import { readGitTarget } from './git.mjs'
+import { serializeReportJson } from './generate.mjs'
 
 test('npmVerifyCacheKey invalidates on version, dsh range, tarball, or integrity change', () => {
   const plugin = {
@@ -121,4 +122,16 @@ test('verifyNpmPlugin and readGitTarget skip remote extraction on cache hits', a
   assert.equal(openObjectsCalled, false)
   assert.equal(gitResult.plugins[0].name, 'cached-git')
   assert.equal(cache.stats.gitHits, 1)
+})
+
+test('serializeReportJson preserves JSON semantics while placing array items on individual lines', () => {
+  const sample = {
+    schema: 1,
+    diagnostics: [{ name: 'a', code: 'x' }, { name: 'b', code: 'y' }],
+    empty: [],
+    summary: { included: 2 },
+  }
+  const text = serializeReportJson(sample)
+  assert.deepEqual(JSON.parse(text), sample)
+  assert.ok(text.split('\n').length >= 8)
 })

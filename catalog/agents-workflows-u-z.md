@@ -4,7 +4,7 @@ DSH 插件全量目录的「Agent、自动化与工作流（U–Z）」分册 / 
 
 [← 目录总览 / Catalog index](../CATALOG.md) · [中文首页](../README.md) · [English home](../README_EN.md) · [Star Top 200](../TOP200.md) · [JSON data](../data/repositories.json)
 
-- 本册收录 / Entries in this volume: **1202**
+- 本册收录 / Entries in this volume: **1204**
 - 快照日期 / Snapshot date: **2026-12-24 UTC**
 - 最近人工复核 / Last review merge: **2026-12-25**
 
@@ -646,6 +646,7 @@ DSH 插件全量目录的「Agent、自动化与工作流（U–Z）」分册 / 
 | [wangblem/dsh-progress-assistant](https://github.com/wangblem/dsh-progress-assistant) | Adds optional progress check-ins and a small participation inbox to DeepSeek Harness sessions. | JavaScript | 0 | MIT | 2026-12-24 |
 | [wangbulinxi/dsh-meta-theory](https://github.com/wangbulinxi/dsh-meta-theory) | 把随口一句需求翻译成该领域的成熟方法论再开工：开工前定主理论与辅助理论并给出组合链路，写完后按 8 条翻车模式逐项校验，防止只堆理论名词而不改变做法。附带理论前置技能与 AGENTS.md 规则注入。 | JavaScript | 0 | MIT | 2026-11-22 |
 | [WangDai1/dsh-harness2](https://github.com/WangDai1/dsh-harness2) | Harness2-style self-improvement for DeepSeek Harness with Propose-Probe-Compose | JavaScript | 0 | Apache-2.0 | 2026-12-22 |
+| [wanghs09/dsh-plugin-kindle-book](https://github.com/wanghs09/dsh-plugin-kindle-book) | 把网页新闻抓成 EPUB/AZW3：Web 界面粘贴链接即可编书，同时向 Agent 提供一个 kindle_book 工具。 | JavaScript | 0 | MIT | 2026-10-27 |
 | [wangjiaxi/dsh-scheduled-send](https://github.com/wangjiaxi/dsh-scheduled-send) | 在 DSH 输入框里定时发送消息：发送按钮旁的箭头 → 选时间 → 由宿主到点投递一条真实的用户消息（关掉页面、重启宿主都照发）。 | JavaScript | 0 | MIT | 2026-11-02 |
 | [WangLemna/dsh-recycle-bin](https://github.com/WangLemna/dsh-recycle-bin) | DSH 会话回收站：删除即移入可恢复的回收站，子会话随父会话整树处理，支持批量归档/恢复/彻底删除，仅彻底清除才销毁数据。 | JavaScript | 0 | MIT | 2026-10-22 |
 | [wangtianyi00001-pixel/dsh-go-caveman](https://github.com/wangtianyi00001-pixel/dsh-go-caveman) | 🐒 dsh plugin: make the agent say less and read less — fold tool output, restore originals, shorter replies (inspired by caveman) | JavaScript | 0 | MIT | 2026-12-05 |
@@ -797,6 +798,7 @@ DSH 插件全量目录的「Agent、自动化与工作流（U–Z）」分册 / 
 | [xianyu1220/dsh-archive-cleaner](https://github.com/xianyu1220/dsh-archive-cleaner) | Archived-session cleanup plugin for DeepSeek Harness: list archived sessions and permanently delete their local storage. | JavaScript | 0 | MIT | 2026-12-22 |
 | [xiao-hans/dsh-session-auto-archive](https://github.com/xiao-hans/dsh-session-auto-archive) | DeepSeek Harness（DSH）插件：按闲置天数自动归档会话，补齐 DSH 只有手动 Archive 的缺口；回到会话自动取消归档，配合「按最近活跃」排序让老会话回到顶部。支持演练模式、置顶保护、排除清单、跟随主题的折叠设置卡片、归档历史与逐条撤销，归档走原生状态，不删任何数据。A DSH plugin that auto-archives idle sessions; returning unarchives. Dry-run, pin protection, exclusions, history and per-item undo; native state, deletes nothing. | JavaScript | 0 | MIT | 2026-11-13 |
 | [xiao0o0/dsh-workflow-execute](https://github.com/xiao0o0/dsh-workflow-execute) | 工作流创建、执行 | JavaScript | 0 | MIT | 2026-11-22 |
+| [xiaobaiyg09/dsh-pickdom](https://github.com/xiaobaiyg09/dsh-pickdom) | PickDOM - 在 DSH 中框选本地 HTML 与 Web 页面元素，并将结构化引用交给 Agent | JavaScript | 0 | MIT | 2026-08-23 |
 | [xiaofang1998/dsh-automation-run-settings](https://github.com/xiaofang1998/dsh-automation-run-settings) | 为 DSH 自动化任务单独设置模型、思考强度、访问模式、Agent 预设和会话方式。 | JavaScript | 0 | — | 2026-12-14 |
 | [xiaofang1998/dsh-context-lite](https://github.com/xiaofang1998/dsh-context-lite) | Context lite for DeepSeek Harness: choose which tool groups and skills each session loads, with plain-language explanations. | JavaScript | 0 | — | 2026-12-16 |
 | [xiaofang1998/dsh-session-wipe](https://github.com/xiaofang1998/dsh-session-wipe) | Permanently delete DSH sessions and all archived sessions from the sidebar context menu, including logs, caches, search records, and workspace references. | JavaScript | 0 | MIT | 2026-12-22 |

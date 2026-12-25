@@ -4,7 +4,7 @@ DSH 插件全量目录的「开发者工具（A–F）」分册 / The "Developer
 
 [← 目录总览 / Catalog index](../CATALOG.md) · [中文首页](../README.md) · [English home](../README_EN.md) · [Star Top 200](../TOP200.md) · [JSON data](../data/repositories.json)
 
-- 本册收录 / Entries in this volume: **1679**
+- 本册收录 / Entries in this volume: **1680**
 - 快照日期 / Snapshot date: **2026-12-24 UTC**
 - 最近人工复核 / Last review merge: **2026-12-25**
 
@@ -73,7 +73,7 @@ DSH 插件全量目录的「开发者工具（A–F）」分册 / The "Developer
 | [dshanpi/dsh-lynx-releases](https://github.com/dshanpi/dsh-lynx-releases) | LYNX (dsh-lynx) 面向 DeepSeek Harness 的嵌入式硬件 AI 工作台插件：公开发行仓库，仅存放编译发行包、安装说明与问题反馈。 | — | 20 | — | 2026-12-23 |
 | [dsh-ssh/dsh-ssh](https://github.com/dsh-ssh/dsh-ssh) | SSH remote workspaces for DeepSeek Harness — run bash, file, and search tools on any remote machine. | JavaScript | 19 | MIT | 2026-12-19 |
 | [dushaobindoudou/dsh-freeroute](https://github.com/dushaobindoudou/dsh-freeroute) | dsh free token route | JavaScript | 19 | MIT | 2026-12-08 |
-| [fu827707013/dsh-codebuddy-cli](https://github.com/fu827707013/dsh-codebuddy-cli) | dsh-codebuddy-cli | TypeScript | 19 | MIT | 2026-12-16 |
+| [fu827707013/dsh-codebuddy-cli](https://github.com/fu827707013/dsh-codebuddy-cli) | 复用 CodeBuddy CLI 登录态，将其包含的多种模型零配置接入 DSH 对话。 | TypeScript | 19 | MIT | 2026-12-16 |
 | [beihzb/dsh-opencode-session-header](https://github.com/beihzb/dsh-opencode-session-header) | Per-conversation x-opencode-session injection for OpenCode Go in DeepSeek Harness - fixes 400 MissingSessionID without breaking other providers | JavaScript | 18 | MIT | 2026-12-05 |
 | [chengzhi-c/dsh-wtq-pool](https://github.com/chengzhi-c/dsh-wtq-pool) | 把本机 WorkBuddy、Trae、Qoder 的桌面登录接入 DeepSeek Harness：每家一个 OpenAI 兼容的本地端点，账号池、自动换号与设置面板。 | TypeScript | 18 | MIT | 2026-12-15 |
 | [finogeeks/finsafe](https://github.com/finogeeks/finsafe) | Zero trust. Zero rewrites. Low latency. Drop-in, OS-enforced sandboxing for your existing AI agents. | JavaScript | 18 | NOASSERTION | 2026-12-21 |
@@ -914,6 +914,7 @@ DSH 插件全量目录的「开发者工具（A–F）」分册 / The "Developer
 | [2867297362mjb-sketch/dsh-teamorouter](https://github.com/2867297362mjb-sketch/dsh-teamorouter) | TeamoRouter provider for DeepSeek Harness (dsh): one key for Claude, GPT, Gemini, DeepSeek, Kimi, GLM, Qwen and more, with the model list read live from /v1/models. | JavaScript | 0 | MIT | 2026-11-09 |
 | [3133269645/dsh-vault](https://github.com/3133269645/dsh-vault) | DeepSeek Harness 的只写密钥保险库：密钥注入为环境变量，工具输出自动打码 | JavaScript | 0 | MIT | 2026-12-21 |
 | [3223698962/dsh-msys2-bash-executor](https://github.com/3223698962/dsh-msys2-bash-executor) | Standalone configurable MSYS2/UCRT64 and Git Bash executor for DeepSeek Harness, with global or per-preset activation | JavaScript | 0 | MIT | 2026-08-15 |
+| [324641aliyun/dsh-full-permission-real](https://github.com/324641aliyun/dsh-full-permission-real) | 提供无沙箱高权限 PowerShell 运行模式，跳过逐条审批和 UAC 提示 | JavaScript | 0 | NOASSERTION | 2026-11-13 |
 | [3289192-bot/dsh-cache-bricks](https://github.com/3289192-bot/dsh-cache-bricks) | DeepSeek Harness 缓存命中率与请求活动可视化插件（默认完整版）：请求详情、对话定位、类型翻面与历史回看。已在 DSH 0.1.7-rc.2 测试使用，其他版本不保证兼容。 | TypeScript | 0 | NOASSERTION | 2026-09-27 |
 | [3360474914/dsh-net-doctor](https://github.com/3360474914/dsh-net-doctor) | Find out which layer breaks when a site will not open: DNS, port, TLS, HTTP, or the proxy in between. 中文三行结论 + 一条建议，零依赖，跨平台。 | JavaScript | 0 | MIT | 2026-11-28 |
 | [3360474914/dsh-net-doctor-ai](https://github.com/3360474914/dsh-net-doctor-ai) | dsh-net-doctor AI 版：网络分层诊断 + 代理环境识别 | JavaScript | 0 | MIT | 2026-11-28 |

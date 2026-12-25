@@ -882,7 +882,7 @@ async function main() {
     npmEvidence: result.npmEvidence,
     npmDownloadEvidence,
   }
-  const reportText = JSON.stringify(report) + '\n'
+  const reportText = serializeReportJson(report)
   if (
     Buffer.byteLength(serialized) > 5 * 1024 * 1024 ||
     Buffer.byteLength(reportText) > 5 * 1024 * 1024
@@ -907,6 +907,24 @@ async function main() {
       `(${result.selection.droppedByLimit} beyond the index byte budget) ` +
       `from ${result.verifiedCandidates}/${result.candidates} verified sources; ${result.diagnostics.length} diagnostics. ${outputPath}`,
   )
+}
+
+// Put each top-level entry and large array item on its own line without indentation
+// so Git pack deltas stay small while keeping the file well within the 5 MiB limit.
+export function serializeReportJson(report) {
+  const keys = Object.keys(report)
+  const parts = []
+  for (const key of keys) {
+    const value = report[key]
+    if (value === undefined) continue
+    if (Array.isArray(value) && value.length > 0) {
+      const items = value.map((item) => JSON.stringify(item)).join(',\n')
+      parts.push(`${JSON.stringify(key)}:[\n${items}\n]`)
+    } else {
+      parts.push(`${JSON.stringify(key)}:${JSON.stringify(value)}`)
+    }
+  }
+  return `{\n${parts.join(',\n')}\n}\n`
 }
 
 if (

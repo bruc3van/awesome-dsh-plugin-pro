@@ -14,7 +14,11 @@ import { fileURLToPath } from 'node:url';
 import { fetchWithRetry, githubHeaders } from './github.mjs';
 import { formatHealSummary, healCuratedOverrides } from './curated-heal.mjs';
 import { formatSelectionMeta } from './build-selection-meta.mjs';
-import { batchReconcileGraphql } from './reconcile-graphql.mjs';
+import {
+  batchFetchNodesGraphql,
+  batchReconcileGraphql,
+  shouldRunFullSearchCrawl,
+} from './reconcile-graphql.mjs';
 import { applyRenames, detectIdentityChanges } from './rename-sync.mjs';
 import { loadState, writePending } from './render.mjs';
 import { formatStarAnomalySummary } from './star-anomaly.mjs';
@@ -22,6 +26,8 @@ import { formatStarAnomalySummary } from './star-anomaly.mjs';
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const query = 'topic:dsh-plugin';
 const fromSnapshot = process.argv.includes('--from-snapshot');
+const forceFullCrawl =
+  process.argv.includes('--full-crawl') || process.env.SNAPSHOT_FULL_CRAWL === '1';
 const argValue = (flag) => {
   const index = process.argv.indexOf(flag);
   return index >= 0 ? process.argv[index + 1] : undefined;
@@ -135,9 +141,9 @@ function makeSplitter(previousRepositories) {
 // partition's total_count; the remaining pages are fetched only for partitions that
 // turn out to be small enough to keep, so branches that get bisected further don't
 // waste requests pulling pages that will just be discarded.
-async function fetchRange(baseQuery, minDate, maxDate, splitAt) {
+async function fetchRange(baseQuery, minDate, maxDate, splitAt, qualifier = 'created') {
   if (minDate.getTime() > maxDate.getTime()) return [];
-  const rangeQuery = `${baseQuery} created:${toGithubDate(minDate)}..${toGithubDate(maxDate)}`;
+  const rangeQuery = `${baseQuery} ${qualifier}:${toGithubDate(minDate)}..${toGithubDate(maxDate)}`;
   const first = await fetchPage(rangeQuery, 1);
   const total = first.total_count;
   if (total <= 1000) {
@@ -160,13 +166,13 @@ async function fetchRange(baseQuery, minDate, maxDate, splitAt) {
   const rightMin = new Date(mid.getTime() + 1000);
   if (spanMs < 2000 || rightMin.getTime() > maxDate.getTime()) {
     partitionWarnings.push(
-      `${total} repositories were created within ${toGithubDate(minDate)}..${toGithubDate(maxDate)}, a window too narrow (1-second search resolution) to split further; only the first 1000 were fetched for this window.`,
+      `${total} repositories matched ${qualifier} within ${toGithubDate(minDate)}..${toGithubDate(maxDate)}, a window too narrow (1-second search resolution) to split further; only the first 1000 were fetched for this window.`,
     );
     return first.items;
   }
   const [left, right] = await Promise.all([
-    fetchRange(baseQuery, minDate, mid, splitAt),
-    fetchRange(baseQuery, rightMin, maxDate, splitAt),
+    fetchRange(baseQuery, minDate, mid, splitAt, qualifier),
+    fetchRange(baseQuery, rightMin, maxDate, splitAt, qualifier),
   ]);
   return [...left, ...right];
 }
@@ -174,6 +180,7 @@ async function fetchRange(baseQuery, minDate, maxDate, splitAt) {
 function normalizeRepository(repo) {
   return {
     id: repo.id,
+    ...(typeof repo.node_id === 'string' && repo.node_id ? { node_id: repo.node_id } : {}),
     full_name: repo.full_name,
     html_url: repo.html_url,
     description: repo.description,
@@ -243,13 +250,14 @@ async function readOptionalJson(path, fallback) {
   return JSON.parse(text);
 }
 
-async function reconcileSnapshot(items, previousRepositories) {
+async function reconcileSnapshot(items, previousRepositories, extraCandidates = []) {
   const seenIds = new Set(items.map((item) => item.id));
   const seenNames = new Set(items.map((item) => item.full_name.toLowerCase()));
   const candidates = new Map();
   const addCandidate = (name) => {
     if (!seenNames.has(name.toLowerCase())) candidates.set(name.toLowerCase(), name);
   };
+  for (const name of extraCandidates) addCandidate(name);
   const [approved, curated, packages, featured] = await Promise.all([
     readFile(resolve(root, 'data/approved.json'), 'utf8').then(JSON.parse),
     readFile(resolve(root, 'data/curated.json'), 'utf8').then(JSON.parse),
@@ -323,6 +331,70 @@ async function reconcileSnapshot(items, previousRepositories) {
   return { recovered, renames, overrideProbes, failures, checked: candidates.size };
 }
 
+const HYBRID_INCREMENTAL_OVERLAP_MS = 48 * 3600 * 1000;
+const HYBRID_INCREMENTAL_MAX_LOOKBACK_MS = 14 * 24 * 3600 * 1000;
+
+async function crawlHybrid(previousSnapshot, previousRepositories, fetchedAt) {
+  const startedAt = Date.now();
+  const withNodeId = [];
+  const withoutNodeIdSlugs = [];
+  const prevByNodeId = new Map();
+  for (const repo of previousRepositories) {
+    if (typeof repo?.node_id === 'string' && repo.node_id.length > 0) {
+      withNodeId.push(repo.node_id);
+      prevByNodeId.set(repo.node_id, repo);
+    } else if (typeof repo?.full_name === 'string' && repo.full_name) {
+      withoutNodeIdSlugs.push(repo.full_name);
+    }
+  }
+  const nodeResult = await batchFetchNodesGraphql(withNodeId, {
+    headers: apiHeaders,
+    concurrency: 4,
+  });
+  if (nodeResult.failed.length > withNodeId.length * 0.05) {
+    throw new SnapshotCollapse(
+      `GraphQL node refresh failed for ${nodeResult.failed.length}/${withNodeId.length} repositories (>5%) — refusing to overwrite snapshot.`,
+    );
+  }
+  const byId = new Map();
+  const extraCandidates = [...withoutNodeIdSlugs];
+  for (const failedId of nodeResult.failed) {
+    const prev = prevByNodeId.get(failedId);
+    if (prev?.full_name) extraCandidates.push(prev.full_name);
+  }
+  let topicMatched = 0;
+  for (const [nodeId, repo] of nodeResult.resolved) {
+    if (repo.private) continue;
+    if (repo.topics?.includes('dsh-plugin')) {
+      byId.set(repo.id, repo);
+      topicMatched += 1;
+    } else {
+      const prev = prevByNodeId.get(nodeId);
+      if (prev?.full_name) extraCandidates.push(prev.full_name);
+    }
+  }
+
+  const prevMs = Date.parse(previousSnapshot.fetched_at ?? '');
+  const fallbackSince = fetchedAt.getTime() - HYBRID_INCREMENTAL_OVERLAP_MS;
+  const rawSince = Number.isFinite(prevMs) ? prevMs - HYBRID_INCREMENTAL_OVERLAP_MS : fallbackSince;
+  const sinceDate = new Date(Math.max(rawSince, fetchedAt.getTime() - HYBRID_INCREMENTAL_MAX_LOOKBACK_MS));
+  const timeMidpoint = (minMs, maxMs) => minMs + Math.floor((maxMs - minMs) / 2);
+
+  let incrementalCount = 0;
+  for (const qualifier of ['created', 'pushed', 'updated']) {
+    const found = await fetchRange(query, sinceDate, fetchedAt, timeMidpoint, qualifier);
+    incrementalCount += found.length;
+    for (const repo of found) {
+      byId.set(repo.id, repo);
+    }
+  }
+  const elapsedSec = ((Date.now() - startedAt) / 1000).toFixed(1);
+  console.log(
+    `[crawl] mode=hybrid elapsed=${elapsedSec}s graphql=${topicMatched}/${withNodeId.length} missing=${nodeResult.missing.length} failed=${nodeResult.failed.length} incremental=${incrementalCount} merged=${byId.size}`,
+  );
+  return { items: [...byId.values()], extraCandidates };
+}
+
 async function refreshSnapshot() {
   const fetchedAt = new Date();
   let previousSnapshot = { repositories: [], fetched_at: null };
@@ -332,13 +404,29 @@ async function refreshSnapshot() {
     // first run — nothing to reconcile against
   }
   const previousRepositories = previousSnapshot.repositories ?? [];
-  const items = await fetchRange(
-    query,
-    new Date('2008-01-01T00:00:00Z'),
-    fetchedAt,
-    makeSplitter(previousRepositories),
+  const hasAuth = Boolean(apiHeaders.Authorization || apiHeaders.authorization);
+  const decision = shouldRunFullSearchCrawl(previousRepositories, fetchedAt, {
+    hasAuth,
+    forceFull: forceFullCrawl,
+  });
+  let items;
+  let extraCandidates = [];
+  if (decision.full) {
+    console.log(`[crawl] mode=full-search reason=${decision.reason}`);
+    items = await fetchRange(
+      query,
+      new Date('2008-01-01T00:00:00Z'),
+      fetchedAt,
+      makeSplitter(previousRepositories),
+    );
+  } else {
+    ({ items, extraCandidates } = await crawlHybrid(previousSnapshot, previousRepositories, fetchedAt));
+  }
+  const { recovered, renames, overrideProbes, failures, checked } = await reconcileSnapshot(
+    items,
+    previousRepositories,
+    extraCandidates,
   );
-  const { recovered, renames, overrideProbes, failures, checked } = await reconcileSnapshot(items, previousRepositories);
   // Aggregated into one line: a rate-limited run can fail hundreds of probes,
   // and hundreds of warnings would bury the renames above.
   if (failures.length) {

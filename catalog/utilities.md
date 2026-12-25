@@ -4,7 +4,7 @@ DSH 插件全量目录的「实用工具与其他（A–L）」分册 / The "Uti
 
 [← 目录总览 / Catalog index](../CATALOG.md) · [中文首页](../README.md) · [English home](../README_EN.md) · [Star Top 200](../TOP200.md) · [JSON data](../data/repositories.json)
 
-- 本册收录 / Entries in this volume: **1717**
+- 本册收录 / Entries in this volume: **1733**
 - 快照日期 / Snapshot date: **2026-12-24 UTC**
 - 最近人工复核 / Last review merge: **2026-12-25**
 
@@ -26,7 +26,6 @@ DSH 插件全量目录的「实用工具与其他（A–L）」分册 / The "Uti
 | [Dushiqi1987/dsh-sweeper](https://github.com/Dushiqi1987/dsh-sweeper) | DSH plugin: audit and safely clean up what tool execution leaves behind in your sessions. Report-only by default, everything removable is restorable. | JavaScript | 121 | MIT | 2026-12-24 |
 | [lemonhall/asd-ste100-skill-zh](https://github.com/lemonhall/asd-ste100-skill-zh) | 受控中文技术写作技能：ASD-STE100 的中文对应物，含 stdlib-only 确定性 linter。Controlled Chinese technical writing skill for agents. | Python | 112 | NOASSERTION | 2026-12-24 |
 | [Awu12277/dsh-stock-watch](https://github.com/Awu12277/dsh-stock-watch) | A股自选股实时行情盯盘插件 - DeepSeek Harness Web 右上角可折叠弹窗 | JavaScript | 89 | MIT | 2026-12-24 |
-| [c3ll256/dsh-toy](https://github.com/c3ll256/dsh-toy) | Toy Control Protocol for DSH | TypeScript | 84 | BSD-3-Clause | 2026-12-15 |
 | [dclichang2022/dsh-green-meter](https://github.com/dclichang2022/dsh-green-meter) | Desktop app for DeepSeek Harness with a live energy/carbon console: measure local GPU inference, estimate cloud APIs via published coefficients, alert on waste | JavaScript | 81 | MIT | 2026-12-24 |
 | [huangziyuan-general/dsh-novel-forge](https://github.com/huangziyuan-general/dsh-novel-forge) | AI 写长篇的四个死法：设定崩、看不见前文、水文超字数、满屏 AI 味——这个插件全用代码堵死。细纲不批准就不给写章，设定改值直接拒绝，重复句段机审拦下，八维去 AI 味扫描零 token。右侧栏锻炉面板带听书、全书体检、批量起草断点续跑；24 个 novel_* 工具，你只管讲故事，把关交给代码。Novel-writing guardrails plugin for DeepSeek Harness (DSH). | JavaScript | 75 | Apache-2.0 | 2026-12-24 |
 | [dhicoc/dsh-chinese-traditional-wisdom-skill](https://github.com/dhicoc/dsh-chinese-traditional-wisdom-skill) | 中华传统智慧（玄枢）AI Agent 技能包的 DeepSeek Harness（dsh）Cordis 插件：八字/紫微/六爻/梅花/奇门/风水/五运六气/体质全融合，本地确定性引擎 + 可视化 Dashboard，一行 dsh plugin add 安装。 | TypeScript | 74 | — | 2026-12-24 |
@@ -62,7 +61,6 @@ DSH 插件全量目录的「实用工具与其他（A–L）」分册 / The "Uti
 | [Exception-H/dsh-speak-plain](https://github.com/Exception-H/dsh-speak-plain) | DSH 插件：用你选的模型把最终回答润色成大白话，默认显示润色版、原回答可折叠。 | JavaScript | 15 | MIT | 2026-12-15 |
 | [HaoyanZhang123/dsh-plugin-control-your-schedule](https://github.com/HaoyanZhang123/dsh-plugin-control-your-schedule) | DSH 侧栏里的纸面工作台：便签、可插图的纸页笔记、日历待办、画纸与提示词库 \| Paper Isle puts sticky notes, picture-friendly paper pages, calendar tasks, drawings and a prompt library into DeepSeek Harness (DSH) | HTML | 15 | MIT | 2026-12-21 |
 | [chenproton/dsh-history](https://github.com/chenproton/dsh-history) | DeepSeek Harness 长对话消息的查看/搜索/跳转工具 | TypeScript | 14 | MIT | 2026-09-22 |
-| [Leni-More/dsh-market-watching](https://github.com/Leni-More/dsh-market-watching) | DSH 侧栏行情卡片：加密货币、股票、外汇、黄金和指数的实时价格，可设置买入/做空价格与数量，实时显示盈亏金额；标的在 DSH 设置页里自选，无需登录。 | JavaScript | 14 | MIT | 2026-12-24 |
 | [bloodtmai-cmyk/dsh-harness-enterprise](https://github.com/bloodtmai-cmyk/dsh-harness-enterprise) | 面向企业内部管控的 DeepSeek Harness 统一智能工作台入口 | TypeScript | 13 | MIT | 2026-11-26 |
 | [fuzhengwei/walioffice-dsh-plugin](https://github.com/fuzhengwei/walioffice-dsh-plugin) | Deepseek Harness Walioffice 办公软件 插件 | TypeScript | 13 | — | 2026-12-09 |
 | [AusertDream/TravelPlanner](https://github.com/AusertDream/TravelPlanner) | 旅行规划助手：DeepSeek Harness (DSH) 的中文旅行规划 agent，实时查 12306 / 飞猪 / 途牛 / 高德，交付单文件 HTML 路书 | JavaScript | 12 | MIT | 2026-12-23 |
@@ -70,6 +68,7 @@ DSH 插件全量目录的「实用工具与其他（A–L）」分册 / The "Uti
 | [jiefing/HDSL](https://github.com/jiefing/HDSL) | HDSL — Manage DeepSeek Harness instances like a Minecraft launcher. 像Minecraft 启动器一样管理DeepSeek Harness实例。 | Java | 12 | GPL-3.0 | 2026-11-18 |
 | [avdergh/poe2-exile-architect](https://github.com/avdergh/poe2-exile-architect) | Research, create, and understand Path of Exile 2 builds with AI agents and Path of Building. | Python | 11 | MIT | 2026-12-14 |
 | [chenkai2/dsh-daemon](https://github.com/chenkai2/dsh-daemon) | dsh daemon: register the DeepSeek Harness web server (dsh web) as an auto-start, self-healing background service (LaunchAgent / systemd / cron + watchdog) | JavaScript | 11 | MIT | 2026-12-05 |
+| [chunbo824-tech/dsh-rp-card](https://github.com/chunbo824-tech/dsh-rp-card) | dsh-rp-card的codex测试版本，当前支持风月（fengyue.ai）平台 | JavaScript | 11 | MIT | 2026-12-20 |
 | [EchoUser005/dsh-fate-spectrum](https://github.com/EchoUser005/dsh-fate-spectrum) | DeepSeek Harness plugin for Bazi &amp; Zi Wei Dou Shu — deterministic, offline fate-chart calculation for AI agents. | TypeScript | 11 | MIT | 2026-10-19 |
 | [Fisfzy/dsh-cae-agent](https://github.com/Fisfzy/dsh-cae-agent) | 让 DeepSeek Harness (DSH) 通过原生工具直接操控本机 Abaqus/CAE 的 Cordis 插件。21 个 DSH 原生工具覆盖完整建模链（几何/材料/网格/接触/分析步/载荷/边界/作业/ODB），TypeScript 编写，socket bridge 直连本机（不走 MCP）。 | JavaScript | 11 | MIT | 2026-12-09 |
 | [HorusJiang/dsh-map-tools](https://github.com/HorusJiang/dsh-map-tools) | 给 DeepSeek Harness 的原生地图工具：驾车/公交/步行/骑行路线、地理编码、逆地理编码、POI 搜索。 Map &amp; routing tools for DeepSeek Harness — native tools (no MCP) with a real map card in every answer, via Amap (高德) or free OSM/OSRM. | TypeScript | 11 | MIT | 2026-12-23 |
@@ -77,7 +76,6 @@ DSH 插件全量目录的「实用工具与其他（A–L）」分册 / The "Uti
 | [liangdabiao/dsh-invest-radar](https://github.com/liangdabiao/dsh-invest-radar) | dsh-invest-radar · 投资雷达 DeepSeek Harness（dsh）插件：A股投资者的全球产业链资讯看板。12 大赛道一一对应 A股板块，106 个海外权威 RSS 源本地抓取（去重 + 合规红线过滤），会话模型按 news-digest 技能提炼中文「今日要点」+ 标题翻译，侧栏「投资雷达」面板呈现。零 API key——提炼由 dsh 会话模型完成。 | JavaScript | 11 | NOASSERTION | 2026-12-09 |
 | [linhut/dsh-stock-terminal](https://github.com/linhut/dsh-stock-terminal) | 股市行情皮肤+功能插件：DSH Web GUI 全局交易终端视觉 + 实时行情面板（A股/港股/美股/加密/外汇），自选跑马灯、首字母模糊搜索、持仓盈亏管理 | JavaScript | 11 | NOASSERTION | 2026-12-24 |
 | [linxichen/dsh-rigorquant](https://github.com/linxichen/dsh-rigorquant) | Adds capability to Deepseek harness to do rigorous quant finance work | Python | 11 | MIT | 2026-12-03 |
-| [liuup/dsh-latex-tools](https://github.com/liuup/dsh-latex-tools) | ♾️ Copy and export the LaTeX in DeepSeek Harness 悬停任意 LaTeX 公式即可复制 TeX 源码或导出为独立的 SVG 文件 | TypeScript | 11 | MIT | 2026-12-15 |
 | [baiye1997/MEB-DSH](https://github.com/baiye1997/MEB-DSH) | 工程造价人的 DSH 工作台：台账、计算、图纸与项目助手。 | JavaScript | 10 | MIT | 2026-12-20 |
 | [Fouxiuan/dsh-free-xianyu](https://github.com/Fouxiuan/dsh-free-xianyu) | Free Xianyu (闲鱼) monitor as a DeepSeek Harness plugin: hosts ai-goofish-monitor, adds goofish_* agent tools and a sidebar panel, and analyzes listings with dsh-our-free-model free lanes. MIT. | HTML | 10 | MIT | 2026-12-11 |
 | [haiting202-web/jiufeng-invest](https://github.com/haiting202-web/jiufeng-invest) | 玖峰金融工作台 (Jiufeng FinBox) - 把散落的金融工具装进一个桌面端 \| Finance workbench plugin set for DeepSeek Harness: 7 workflows, 101 skills, 21 zero-key A-share data tools | JavaScript | 10 | MIT | 2026-12-24 |
@@ -117,15 +115,12 @@ DSH 插件全量目录的「实用工具与其他（A–L）」分册 / The "Uti
 | [jiaoqsh/dsh-document](https://github.com/jiaoqsh/dsh-document) | DeepSeek Harness plugin: read_document tool — Word, PowerPoint, Excel, OpenDocument, RTF, EPUB, CSV, and PDF as Markdown for the model | TypeScript | 7 | MIT | 2026-12-14 |
 | [KAIROSLLL/dsh-users-open-source](https://github.com/KAIROSLLL/dsh-users-open-source) | DSH（DeepSeek Harness）插件「开源用户」：修复了deepseek harness不能自动开源用户代码的问题的插件。（并非） | JavaScript | 7 | MIT | 2026-11-25 |
 | [LeiSureYu/dsh-smart-download](https://github.com/LeiSureYu/dsh-smart-download) | DSH 多线程下载插件：内置 aria2、自动探测并回退 curl；断点续传、摘要校验、批量/后台下载、可取消重试的下载管理器。Windows / Linux / macOS 六平台完整支持，HarmonyOS 1.9.1 起可用。 | TypeScript | 7 | MIT | 2026-11-21 |
-| [liangdabiao/dsh-amazon-skills](https://github.com/liangdabiao/dsh-amazon-skills) | dsh-amazon-skills · 亚马逊卖家工具箱 DeepSeek Harness（dsh）插件：54 个亚马逊运营技能随包分发（选品调研、Listing 优化、FBA 计算、PPC 广告、评论策略、关税计算……），外加两个真实数据工具（关键词长尾扩展、商品页结构化抓取）与一个侧栏工作台面板。Amazon seller toolkit dsh plugin: 54 skills + keyword expander + listing scraper | JavaScript | 7 | MIT | 2026-12-22 |
 | [LisonEvf/dsh-stock-panel](https://github.com/LisonEvf/dsh-stock-panel) | 把 DSH 会话窗口变成 A 股盯盘执行台：行情仪表盘 · 盘后复盘七步 · 模型作战思路 · 自挖板块（无监督共动聚类 + LLM 命名）· 个股工作台 · 选股筛选 · 监控提醒 | TypeScript | 7 | MIT | 2026-12-02 |
-| [BHXiang/auto-pwa](https://github.com/BHXiang/auto-pwa) | AI驱动的分波分析自动化。 | TypeScript | 6 | MIT | 2026-11-19 |
 | [bruc3van/bruce-md2word](https://github.com/bruc3van/bruce-md2word) | 面向 AI Agent 的 Markdown 转 Word 工具：中文排版、Mermaid 图表、可编辑数学公式，提供 Skill、独立 CLI 和 DSH 插件。 | TypeScript | 6 | MIT | 2026-12-15 |
 | [c-ling/dsh-plugin-goldboard](https://github.com/c-ling/dsh-plugin-goldboard) | DeepSeek Harness 黄金实时看板与策略诊断插件：Au99.99/XAU/CMB 行情、独立交易日历、招行双边历史、持仓建议与探索性回放。 | JavaScript | 6 | MIT | 2026-11-26 |
 | [causebefore/dsh-pomodoro](https://github.com/causebefore/dsh-pomodoro) | DeepSeek Harness Web 番茄钟插件：可配置专注与休息时长，提供侧栏入口和可拖动浮动面板 | JavaScript | 6 | MIT | 2026-11-16 |
 | [cdllI/dsh-gee](https://github.com/cdllI/dsh-gee) | Google Earth Engine agent plugin for DeepSeek Harness | JavaScript | 6 | — | 2026-11-07 |
 | [Darianliu23/dsh-civ6](https://github.com/Darianliu23/dsh-civ6) | DSH plugin: let the session's own model play Civilization VI via civ6-mcp. Presets for AI plays / advisor / co-op with takeover, plus a civ6 gateway tool for any session. | JavaScript | 6 | MIT | 2026-12-22 |
-| [gx18391303625-afk/xander-zaozao-xiaban](https://github.com/gx18391303625-afk/xander-zaozao-xiaban) | Xander（自用）早早下班小助手 | JavaScript | 6 | MIT | 2026-11-29 |
 | [huangziyuan-general/dsh-xuanji](https://github.com/huangziyuan-general/dsh-xuanji) | 玄机阁 dsh-xuanji — DeepSeek Harness 玄学算命插件：八字/紫微/梅花/黄历/称骨/择日/风水/起名/人生K线/塔罗/小六壬，全本地确定性引擎，模型只解读 \| Fortune-telling plugin for DeepSeek Harness with deterministic local engines | JavaScript | 6 | MIT | 2026-12-15 |
 | [isheng-eqi/dsh-educoder](https://github.com/isheng-eqi/dsh-educoder) | 头歌（EduCoder）作业自动化 DSH 插件：全量扫描未完成作业并一次做完。选择题零 token（平台在提交响应里回吐答案键），只有代码题调用模型。 | JavaScript | 6 | MIT | 2026-12-19 |
 | [LipingAn04/dsh-index-fund-guide](https://github.com/LipingAn04/dsh-index-fund-guide) | 《指数基金投资指南》(银行螺丝钉) 的估值—定投—卖出体系，DSH 插件：9 份参考文档 + 4 个零依赖脚本 + 34 项保真测试 | Python | 6 | NOASSERTION | 2026-11-28 |
@@ -150,7 +145,6 @@ DSH 插件全量目录的「实用工具与其他（A–L）」分册 / The "Uti
 | [0xRabit/dsh-crypto-portfolio](https://github.com/0xRabit/dsh-crypto-portfolio) | A free, 100% self-hosted DeepSeek Harness plugin that unifies your on-chain and CEX assets. | Python | 4 | MIT | 2026-11-04 |
 | [3361805598-gif/dsh-md-annotator](https://github.com/3361805598-gif/dsh-md-annotator) | DSH Markdown sidebar viewer and editor with block- and text-range annotations for structured revision requests. | JavaScript | 4 | MIT | 2026-11-13 |
 | [arcmosin/dsh-wordbox](https://github.com/arcmosin/dsh-wordbox) | DSH Web GUI常用词箱子，方便项目常用词的存储和粘贴 \| DSH Web GUI Common Words Box – for storing and pasting frequently used project terms." | JavaScript | 4 | MIT | 2026-11-05 |
-| [Asianfleet/dsh-message-copy-enhance](https://github.com/Asianfleet/dsh-message-copy-enhance) | Copy dsh assistant output as Markdown, preserving links, LaTeX sources and code fences. | TypeScript | 4 | MIT | 2026-10-04 |
 | [bwndlct/dsh-session-export](https://github.com/bwndlct/dsh-session-export) | Export DeepSeek Harness (DSH) sessions to portable Markdown and JSON — dsh plugin | JavaScript | 4 | MIT | 2026-12-16 |
 | [Chaosheng-yiwc/qvasp-skill](https://github.com/Chaosheng-yiwc/qvasp-skill) | qvasp skill bundle + MCP server for DeepSeek Harness: VASP input preparation, post-processing workflows, structure checks and result analysis | Python | 4 | MIT | 2026-12-22 |
 | [chenjiajungithub/dsh-doc-generator](https://github.com/chenjiajungithub/dsh-doc-generator) | DeepSeekharness agent预设模式文档生成助手 | JavaScript | 4 | MIT | 2026-10-07 |
@@ -180,7 +174,6 @@ DSH 插件全量目录的「实用工具与其他（A–L）」分册 / The "Uti
 | [kyoukas/dsh-gm-toolkit](https://github.com/kyoukas/dsh-gm-toolkit) | DSH 插件：单机游戏存档 / 程序集修改工具箱。常驻零 token，只在「存档修改」模式挂载 9 个工具 | Python | 4 | MIT | 2026-12-09 |
 | [lacrimosa-da/dsh-etf-monitor](https://github.com/lacrimosa-da/dsh-etf-monitor) | DeepSeek Harness panel: national-team ETF intraday monitor (pure Node, zero deps) | JavaScript | 4 | MIT | 2026-12-07 |
 | [Libraqg/ultra-documents](https://github.com/Libraqg/ultra-documents) | Artifacts-like documents for DeepSeek Harness: comment, send to AI, edit, every change a new version. | JavaScript | 4 | AGPL-3.0 | 2026-11-08 |
-| [lindog114514/dsh-dglab](https://github.com/lindog114514/dsh-dglab) | Deepseek harness的DG-LAB 控制插件为 AI 提供 dglab-kit 工具集 | JavaScript | 4 | MIT | 2026-11-18 |
 | [ling-long-ling/dsh-novel-writer](https://github.com/ling-long-ling/dsh-novel-writer) | DSH Desktop 插件：小说创作搭档 —— 边提问边完善世界观/人物/情节，每章先写大纲给作者改，定稿后再写正文。 | JavaScript | 4 | MIT | 2026-12-10 |
 | [linkingoscar/dsh-attachment-formats](https://github.com/linkingoscar/dsh-attachment-formats) | Codex-style attachment formats for the DeepSeek Harness Web GUI: PDF text-layer extraction, Office text extraction, scanned-PDF OCR, long-document spill + index cards, image-to-PNG. | JavaScript | 4 | Apache-2.0 | 2026-09-30 |
 | [lolitakawayi/dsh-harness-autostart](https://github.com/lolitakawayi/dsh-harness-autostart) | Makes DeepSeek Harness start automatically with Windows: a Settings → General switch plus a dsh_autostart tool to inspect, enable or disable the startup entry. | JavaScript | 4 | MIT | 2026-11-22 |
@@ -194,6 +187,7 @@ DSH 插件全量目录的「实用工具与其他（A–L）」分册 / The "Uti
 | [ashareapi/ashareapi-dsh-plugin](https://github.com/ashareapi/ashareapi-dsh-plugin) | A股数据 API 官方 DeepSeek Harness 插件 —— 桌面端 / Web UI 输个包名即装，94 个 A股工具（行情 / K线 / L2 大单 / 财务 / 资金 / 龙虎榜 / 板块 / 因子选股 / 量化回测 / 期货外汇 / 资讯公告），免费工具无需 Key｜Official DSH plugin, 94 A-share tools, free tools need no key | JavaScript | 3 | MIT | 2026-12-22 |
 | [astrakhantseva/skills](https://github.com/astrakhantseva/skills) | Навыки DeepSeek Harness для оценки недвижимости | Python | 3 | MIT | 2026-12-07 |
 | [big0lives/dsh-win-quick-launcher](https://github.com/big0lives/dsh-win-quick-launcher) | DSH 的 Windows 便捷启动器：双击桌面图标启动 DeepSeek Harness Web，关掉浏览器窗口即停服务。支持源码安装与 npm 安装。 | JavaScript | 3 | MIT | 2026-09-28 |
+| [bill9109/dsh-webbridge](https://github.com/bill9109/dsh-webbridge) | DSH 结合 Kimi WebBridge | JavaScript | 3 | BSD-3-Clause | 2026-09-12 |
 | [bingomu/dsh-sticky-wall](https://github.com/bingomu/dsh-sticky-wall) | Sticky-note wall for DeepSeek Harness: capture, categorize, archive, turn into to-dos, and let the agent read and write。    便签墙是给 DeepSeek Harness 做的侧边栏便签墙：九种纸色随手贴，分类筛选、今天/本周/更早、手动归档、待办清单和删除撤销都在一面墙上；agent 可以通过工具读写便签，数据只在本机 JSON，无账号、无网络请求。 | JavaScript | 3 | MIT | 2026-12-16 |
 | [BlackBearCC/dsh-pet-sprite](https://github.com/BlackBearCC/dsh-pet-sprite) | A playable pixel companion plugin for DeepSeek Harness (DSH): platform-jumps over chat messages, WASD controllable, with a full nurture system fed by your agent's real token usage. | TypeScript | 3 | MIT | 2026-10-28 |
 | [Bob-Bo1/dsh-stock-watch](https://github.com/Bob-Bo1/dsh-stock-watch) | DeepSeek Harness (DSH) plugin for local A-share portfolio tracking. Reads a local holdings.json and shows quotes and P&amp;L in the sidebar. | JavaScript | 3 | MIT | 2026-09-18 |
@@ -242,7 +236,6 @@ DSH 插件全量目录的「实用工具与其他（A–L）」分册 / The "Uti
 | [1220XXX/dsh-pluging](https://github.com/1220XXX/dsh-pluging) | DocGit：基于 DeepSeek Harness 的 Word (.docx) 多版本智能合并原生插件，支持自动合并、AI 语义冲突分析、本地 Web 交互仲裁与保留格式导出。 | TypeScript | 2 | — | 2026-12-16 |
 | [1738348785/dsh-plugin-text-translation](https://github.com/1738348785/dsh-plugin-text-translation) | DSH plugin: text &amp; document localization with tag-protected extraction, batch slicing and lossless assembly (game scripts + long documents) | Python | 2 | MIT | 2026-11-22 |
 | [21hbguo/dsh-sysmon](https://github.com/21hbguo/dsh-sysmon) | DSH Web GUI 系统性能看板：小悬浮窗实时展示 CPU/内存/磁盘/网络/负载/GPU，host 零依赖采集，占用极小 | TypeScript | 2 | MIT | 2026-09-27 |
-| [3250mingxiang-maker/zujuan](https://github.com/3250mingxiang-maker/zujuan) | 组卷网（zujuan.xkw.com）选题插件：自动过阿里云滑块、按知识点/真卷仿卷选题、抓答案解析、导出教师版/学生版讲义（HTML/PDF/Word/Markdown） | JavaScript | 2 | MIT | 2026-12-24 |
 | [379858263/dsh-sticky-notes-lite](https://github.com/379858263/dsh-sticky-notes-lite) | 极简便签墙 for DeepSeek Harness: 左侧栏一键记录灵感，支持草稿、编辑与撤销；仅保存在浏览器本机。 | JavaScript | 2 | MIT | 2026-12-24 |
 | [88514205-oss/dsh-ryoshu-slash](https://github.com/88514205-oss/dsh-ryoshu-slash) | DSH plugin: 天殺拔刀斬——带斩击特效的文件删除工具，强制审查防误删；official bundle, install via \`dsh plugin --profile web add\` github:88514205-oss/dsh-ryoshu-slash | JavaScript | 2 | MIT | 2026-08-25 |
 | [988hj7tczd-oss/dsh-invoice-tools](https://github.com/988hj7tczd-oss/dsh-invoice-tools) | DSH native tools: parse Chinese e-invoice PDFs into structured JSON with amount cross-check, and generate expense reports (Markdown / xlsx) | TypeScript | 2 | MIT | 2026-11-14 |
@@ -400,6 +393,7 @@ DSH 插件全量目录的「实用工具与其他（A–L）」分册 / The "Uti
 | [173787247/dsh-wsl-service](https://github.com/173787247/dsh-wsl-service) | Read Windows service state from WSL: list services and inspect one by name. | JavaScript | 1 | MIT | 2026-11-12 |
 | [185183/dsh-chunk-downloader](https://github.com/185183/dsh-chunk-downloader) | Multi-threaded HTTP Range downloader for DeepSeek Harness: background chunked pool, resume, auto-split slow chunks, sha256 check. Uses system curl. | JavaScript | 1 | MIT | 2026-12-19 |
 | [18569663yz-web/dsh-plugin-crypto-ticker](https://github.com/18569663yz-web/dsh-plugin-crypto-ticker) | DSH 侧边栏左下角的实时加密货币行情卡片：BTC / ETH / SOL / JUP 的价格、24h 涨跌幅与 24 点迷你走势图，价格跳动带脉冲反馈，零依赖、免密钥。A live crypto ticker card in the DeepSeek Harness sidebar footer, above the balance and Settings - zero dependencies, no API key. | JavaScript | 1 | MIT | 2026-09-26 |
+| [1bailan/dsh-plugin-boss-zhipin](https://github.com/1bailan/dsh-plugin-boss-zhipin) | DeepSeek Harness plugin: BOSS鐩磋仒 automated job application skill (profile-driven screening, Kimi WebBridge, resumable runs, HTML reports). | Python | 1 | MIT | 2026-11-20 |
 | [2310770803/dsh-session-copy](https://github.com/2310770803/dsh-session-copy) | One button in the DSH session header: copy a deep link, the whole conversation as Markdown, or the working directory. · DSH 会话标题栏一键复制：深度链接、整段对话 Markdown、工作目录。 | JavaScript | 1 | MIT | 2026-11-05 |
 | [2672243194/dsh-tally](https://github.com/2672243194/dsh-tally) | Personal bookkeeping for DeepSeek Harness: record expenses/income (single or batch), list, monthly/annual stats with trends, budgets with progress/over-limit alerts, soft-delete restore, CSV &amp; self-contained HTML report. Zero deps, local JSON. 个人记账插件 | JavaScript | 1 | MIT | 2026-08-16 |
 | [27Synthesis/dsh-xiumi-studio](https://github.com/27Synthesis/dsh-xiumi-studio) | 把 Word 文稿变成排好版的公众号推文：DSH 插件 + 桌面 exe，成品进秀米「我的图文」 | JavaScript | 1 | NOASSERTION | 2026-11-25 |
@@ -420,6 +414,7 @@ DSH 插件全量目录的「实用工具与其他（A–L）」分册 / The "Uti
 | [AATINF/pdf-extractor-dsh-plugin](https://github.com/AATINF/pdf-extractor-dsh-plugin) | 让 AI Agent 直接处理 PDF：提取/拆分/合并/旋转，100% 纯本地执行。DeepSeek Harness 插件，三种接入方式：DSH Skill / MCP Server / 原生 Cordis 插件。\| PDF tools for AI agents - extract, split, merge, rotate, fully local. 3 integration paths for DeepSeek Harness: Skill, MCP Server, native Cordis plugin. | TypeScript | 1 | MIT | 2026-08-15 |
 | [abwp2/dsh-session-grep](https://github.com/abwp2/dsh-session-grep) | Read DeepSeek Harness session transcripts (multi-frame zstd): list, title, find, dump, around by seq. | JavaScript | 1 | MIT | 2026-11-06 |
 | [accors/dsh-home-router](https://github.com/accors/dsh-home-router) | Read-only home router tools for AI agents: DeepSeek Harness plugin with per-brand drivers | TypeScript | 1 | MIT | 2026-12-04 |
+| [Ackerman0/dsh-desktop](https://github.com/Ackerman0/dsh-desktop) | DeepSeek Harness桌面版 | JavaScript | 1 | MIT | 2026-08-16 |
 | [Aclguh/dsh-web-close](https://github.com/Aclguh/dsh-web-close) | DeepSeek-Harness插件，用于关闭dsh的web进程 | JavaScript | 1 | MIT | 2026-11-27 |
 | [acsxzz/dsh-selection-translate](https://github.com/acsxzz/dsh-selection-translate) | DSH划词翻译插件（DeepSeek Harness）：选中英文，点一下就地显示中文。两个文件 790 行、零依赖零构建、免密钥免账号，Win/mac/Linux/ARM64 通用。Select-to-translate plugin for DeepSeek Harness. | JavaScript | 1 | MIT | 2026-12-11 |
 | [AeolusJack/d01-suite](https://github.com/AeolusJack/d01-suite) | D-01 suite: market board + quant machine as DeepSeek Harness plugins | JavaScript | 1 | MIT | 2026-11-29 |
@@ -492,9 +487,12 @@ DSH 插件全量目录的「实用工具与其他（A–L）」分册 / The "Uti
 | [chenxxx666666/dsh-huanling-balance](https://github.com/chenxxx666666/dsh-huanling-balance) | DeepSeek Harness 浮窗余额挂件：幻灵钱包余额 + 手动 API 账户，按币种汇总。A floating balance widget for DeepSeek Harness. | JavaScript | 1 | MIT | 2026-12-14 |
 | [cheso-ai-platform/dsh-cheso-translate](https://github.com/cheso-ai-platform/dsh-cheso-translate) | Cheso File Translator supports research papers, PDFs, images, HTML, Markdown, and other formats. Preview the original and translation side by side. | TypeScript | 1 | MIT | 2026-12-18 |
 | [CHET-LI/DSH-galgame-galbook](https://github.com/CHET-LI/DSH-galgame-galbook) | galbook：让 agent 像人一样玩 galgame 的库——逐句读、自己选并写理由、存档回溯、多周目解锁；HTTP / MCP / CLI 四种接法，纯标准库，带网页观战与剧本导入 | Python | 1 | MIT | 2026-11-07 |
+| [chiinsight/dsh-social-trace](https://github.com/chiinsight/dsh-social-trace) | Social Trace：微博与雪球增量监控、可视化拓扑、历史缓存与本地检索 | JavaScript | 1 | MIT | 2026-11-12 |
 | [Chriszzx/dsh-bookberth](https://github.com/Chriszzx/dsh-bookberth) | A local PDF/EPUB bookshelf plugin for DeepSeek Harness with built-in readers and a native Books right sidebar. | JavaScript | 1 | MIT | 2026-12-15 |
 | [Chungor/owlx-mcp](https://github.com/Chungor/owlx-mcp) | OwlX MCP server - live crypto structure scores, MemeSniper, token financials and recorded signal hit-rate as MCP tools for Claude, Cursor, DeepSeek Harness, Grok and any MCP client. | — | 1 | — | 2026-09-18 |
 | [cipher2026/dsh-idle-deepcompute](https://github.com/cipher2026/dsh-idle-deepcompute) | 深算 DeepCompute —— 终端风 AI 时代挂机游戏（DSH Web GUI 插件） | JavaScript | 1 | Apache-2.0 | 2026-09-21 |
+| [CloudWoR/dsh-bilibili](https://github.com/CloudWoR/dsh-bilibili) | dsh-web嵌入B站视频插件，可登录，但建议使用小号。 | JavaScript | 1 | MIT | 2026-10-15 |
+| [clumsy-dot/dsh-plugin-conversation-archive](https://github.com/clumsy-dot/dsh-plugin-conversation-archive) | 把 DeepSeek Harness 每次对话的产出文件归入一个 日期_主题 文件夹，而不是散落在工作区根目录。 | JavaScript | 1 | MIT | 2026-11-26 |
 | [cmmnhm/DeepSeek-Harness-Desktop](https://github.com/cmmnhm/DeepSeek-Harness-Desktop) | 把 DeepSeek Harness 的 \`dsh web\` 运行时以原生窗口形式交付的 **Electron 薄外壳** | JavaScript | 1 | Apache-2.0 | 2026-08-15 |
 | [CNLing0728/dsh-cot-auto-translate](https://github.com/CNLing0728/dsh-cot-auto-translate) | DSH plugin: auto-translate expanded reasoning (thinking) into the interface language with Microsoft Bing | JavaScript | 1 | MIT | 2026-11-17 |
 | [cococo1ng/dsh-sorceress-widget](https://github.com/cococo1ng/dsh-sorceress-widget) | 塔罗女巫挂件：7 种牌阵（多张必写所问）、真月相今日星座、心情与许愿瓶、13 张站姿自动轮转、加密档案（四柱/周期/婚配）、计费账单与月相提醒。全本地，素材内联，零外部进程。 / Tarot witch for DeepSeek Harness: 7 spreads, moon-phase horoscope, mood journal, wish jar, encrypted archive, usage bill. | JavaScript | 1 | MIT | 2026-11-21 |
@@ -539,6 +537,7 @@ DSH 插件全量目录的「实用工具与其他（A–L）」分册 / The "Uti
 | [ericddm/dsh-ToDoList](https://github.com/ericddm/dsh-ToDoList) | a dsh-plugin about ToDoList | JavaScript | 1 | MIT | 2026-11-18 |
 | [Escap1ng/dsh-novel-break](https://github.com/Escap1ng/dsh-novel-break) | DSH plugin: read novels between reasoning chunks. TXT/EPUB import, reading progress, display-only with zero context cost. \| 思维链分块间隙插小说的 DSH 插件，支持 txt/epub 导入与阅读进度记忆，纯显示层零上下文开销。 | TypeScript | 1 | Apache-2.0 | 2026-11-20 |
 | [EvenZ2001/dsh-desk](https://github.com/EvenZ2001/dsh-desk) | DSH 桌面助手 · 划词翻译与追问、Alt+Space 快捷对话、截图问答、Everything 文件搜索 \| Windows desktop companion for DeepSeek Harness | JavaScript | 1 | MIT | 2026-12-17 |
+| [extrastu/pinterest-collect](https://github.com/extrastu/pinterest-collect) | Your Pinterest saves on the left, a personalized Pinterest feed on the right. Hit ♥ on anything you like and it lands in your collection. | JavaScript | 1 | MIT | 2026-11-13 |
 | [Fahaoxi/dsh-tdx-tools](https://github.com/Fahaoxi/dsh-tdx-tools) | DeepSeek Harness 插件：将通达信 MCP 行情服务注册为 13 个原生工具，覆盖实时行情、K 线、期权链、条件选股、F10 财务、新闻公告、研报与宏观数据；共用常驻会话，服务端回收时自动重新握手。 | JavaScript | 1 | MIT | 2026-12-02 |
 | [fanyingnie2163663/dsh-whale-care](https://github.com/fanyingnie2163663/dsh-whale-care) | 会看天，也会关心你：给 DeepSeek Harness 的关心引擎。天气是第一个来源——体感/湿度、穿衣与带伞建议、每日关心（可开关、跟随作息）、极端天气预警与提醒；偏好只存本地。MIT，无需 API Key。 | JavaScript | 1 | MIT | 2026-11-26 |
 | [FashichyMaxire/dsh-batch-operations](https://github.com/FashichyMaxire/dsh-batch-operations) | Batch update, manage, and maintain DeepSeek Harness plugins from one policy-aware page. | JavaScript | 1 | MIT | 2026-12-17 |
@@ -588,6 +587,7 @@ DSH 插件全量目录的「实用工具与其他（A–L）」分册 / The "Uti
 | [hanwang-ai/quantitativeTrading-source-reliable](https://github.com/hanwang-ai/quantitativeTrading-source-reliable) | Verified, agent-collectable sources for quantitative finance and crypto trading: regulator filings, PIT fundamentals, macro, exchange APIs, on-chain data and archives, each with authority tier and freshness probes. · 量化金融与加密交易信源注册表：监管原始文件、PIT 基本面、宏观、交易所 API、链上数据与归档，带权威分级与时效探测。 | JavaScript | 1 | MIT | 2026-11-28 |
 | [hatter123/dsh-math](https://github.com/hatter123/dsh-math) | Scientific computing plugin for DeepSeek Harness: numeric + symbolic math (mathjs + Algebrite) | JavaScript | 1 | MIT | 2026-08-19 |
 | [hatter123/dsh-wolfram](https://github.com/hatter123/dsh-wolfram) | Call Wolfram Mathematica from DeepSeek Harness | JavaScript | 1 | MIT | 2026-09-27 |
+| [having5548/deepseek-harness-desktop](https://github.com/having5548/deepseek-harness-desktop) | DeepSeek Harness 桌面客户端（Rust + Tauri 2，跨 Windows / macOS / Linux）：dsh 自动安装升级、插件市场、崩溃自愈 | Rust | 1 | MIT | 2026-10-01 |
 | [HeIIoAgain/dsh-csmar-api](https://github.com/HeIIoAgain/dsh-csmar-api) | DeepSeek Harness 插件与技能：用国泰安 CSMAR 官方 Python SDK 取数，20 万条自动分页、30 分钟缓存（CSMAR data client） | Python | 1 | MIT | 2026-12-08 |
 | [helays/dsh-tray](https://github.com/helays/dsh-tray) | 🐳 dsh-tray：DeepSeek Harness 一键托盘启动器 —— 双击即启动 Web GUI 并最小化到系统托盘，单文件、自包含、免安装的 C# 托盘小程序。 | C# | 1 | MIT | 2026-08-20 |
 | [helibeiqi/dsh-industry-graph-mcp](https://github.com/helibeiqi/dsh-industry-graph-mcp) | 零依赖本地优先的 A股 产业链/申万行业/概念板块 知识图谱 MCP server (dsh-plugin) | Python | 1 | MIT | 2026-12-01 |
@@ -596,6 +596,7 @@ DSH 插件全量目录的「实用工具与其他（A–L）」分册 / The "Uti
 | [hengyun721/dsh-finalize](https://github.com/hengyun721/dsh-finalize) | Pre-delivery finalize pass for DSH: strips docx/pptx/xlsx/odf tool fingerprints, recomputes real statistics, and reports what it will not fabricate. | JavaScript | 1 | MIT | 2026-11-07 |
 | [henry1996-yl/dsh-weather-badge](https://github.com/henry1996-yl/dsh-weather-badge) | Weather tool + clock/weather badge for DeepSeek Harness: weather tool for agents (Open-Meteo, no API key) plus a glass badge beside the sidebar account row with analog clock, date and weather; click to open the full weather panel. | JavaScript | 1 | MIT | 2026-11-15 |
 | [heswy/dsh-game-market](https://github.com/heswy/dsh-game-market) | A game marketplace and runtime for DeepSeek Harness. | JavaScript | 1 | MIT | 2026-11-08 |
+| [high0/dsh-brave-search](https://github.com/high0/dsh-brave-search) | DeepSeek Harness bundle providing Brave Search API access and a unified brave_search tool | TypeScript | 1 | Apache-2.0 | 2026-08-26 |
 | [hireseeker/hireseeker-cli](https://github.com/hireseeker/hireseeker-cli) | Клиент для сайта https://hireseeker.ru позволяет искать вакансии на платформе с помощью собственной среды разработки, без необходимости открывать сайт и браузер | JavaScript | 1 | MIT | 2026-12-24 |
 | [hnmrxz/dsh-plugin-sysmon](https://github.com/hnmrxz/dsh-plugin-sysmon) | Local system resource monitor (CPU / memory / disk / load / uptime) for the DeepSeek Harness bottom status bar. | JavaScript | 1 | MIT | 2026-09-12 |
 | [Hochan666/dsh-tiedan-update](https://github.com/Hochan666/dsh-tiedan-update) | 在 DSH 通用设置里检测并安装新版本、一键重启服务，带防双进程保护与存活诊断。个人可用，禁止商用。 | JavaScript | 1 | NOASSERTION | 2026-11-10 |
@@ -611,9 +612,11 @@ DSH 插件全量目录的「实用工具与其他（A–L）」分册 / The "Uti
 | [huajikano/dsh-qibi](https://github.com/huajikano/dsh-qibi) | QiBi writing desk for DeepSeek Harness with a native panel, manuscript tools, and revision backups. | JavaScript | 1 | MIT | 2026-11-19 |
 | [huangxn29/dsh-shooter](https://github.com/huangxn29/dsh-shooter) | Top-down arena shooter panel for the DSH sidebar: autopilot watch mode, dsh-pet narration, bosses, combos, upgrades, leaderboard, skins and a floating desk fish. | JavaScript | 1 | MIT | 2026-11-08 |
 | [Huaqiu-Electronics/dsh-pcb-parts-search](https://github.com/Huaqiu-Electronics/dsh-pcb-parts-search) | DSH PCB 元器件搜索工具插件，用于 PCB 设计与 EDA 选型 | TypeScript | 1 | MIT | 2026-09-02 |
+| [Hungry-M/dsh-deepseek-import](https://github.com/Hungry-M/dsh-deepseek-import) | DeepSeek web chat -&gt; DSH session migration (Edge extension + importer CLI) | JavaScript | 1 | MIT | 2026-11-15 |
 | [hy-0003/dsh-resume-latex](https://github.com/hy-0003/dsh-resume-latex) | Jianmo (简墨) — a Chinese LaTeX resume workbench for DeepSeek Harness with five templates, form editing, in-panel DSH chat, live PDF preview and source editing. Requires local XeLaTeX. | JavaScript | 1 | MIT | 2026-12-21 |
 | [hyx-cn/dsh-plugin-garmin-dashboard](https://github.com/hyx-cn/dsh-plugin-garmin-dashboard) | 只读查询佳明手表数据，在DeepSeek Harness里显示步数、睡眠、心率、压力和近期活动。 | TypeScript | 1 | — | 2026-12-23 |
 | [iceleaf916/dsh-meeting-notes](https://github.com/iceleaf916/dsh-meeting-notes) | DeepSeek Harness 会议记录插件：系统声音 + 麦克风混音录音、本地离线转写、一键生成会议纪要（不联网、不上传音频） | JavaScript | 1 | MIT | 2026-11-12 |
+| [IKEASven69/AnyFind](https://github.com/IKEASven69/AnyFind) | Windows 全盘即时检索：文件名 / 文档内容 / 六家 AI harness 会话统一索引（击键→结果 &lt;50ms）；文件工作台 + MCP 检索底座。Rust + Tauri。 | JavaScript | 1 | MIT | 2026-12-07 |
 | [ilyskyo/Word-Hover-dsh](https://github.com/ilyskyo/Word-Hover-dsh) | 在 DeepSeek Harness 里读 AI 英文回复时，鼠标悬停任意英文单词 → 单词出现「被选中」高亮 → 自动弹出音标、词性、中文释义、英文释义、双语例句。 | JavaScript | 1 | MIT | 2026-10-01 |
 | [inceCheng/dsh-pdf-panel](https://github.com/inceCheng/dsh-pdf-panel) | DSH 右侧栏 PDF 阅读插件：拖入即预览，选中文字右键「解读 / 翻译」，原文 + 提示词直达会话输入框。Right-sidebar PDF reader for DeepSeek Harness. | TypeScript | 1 | MIT | 2026-11-06 |
 | [irerc/dsh-sync](https://github.com/irerc/dsh-sync) | DSH 多设备文件型同步插件：本地目录 / WebDAV / peer 直连，支持 .dshsync 导入导出与自动同步 | JavaScript | 1 | MIT | 2026-11-23 |
@@ -623,6 +626,7 @@ DSH 插件全量目录的「实用工具与其他（A–L）」分册 / The "Uti
 | [Jack11843121/stockmaster](https://github.com/Jack11843121/stockmaster) | 一站式 A股/港股智能投研终端：涨跌停扫描、连板与反转概率、右侧机会挖掘、涨停板策略回测、宏观政策研判、AI 对话投顾与自选持仓——数据与决策一体化，零外部行情依赖。 | JavaScript | 1 | MIT | 2026-11-11 |
 | [JackRBlack/dsh-xiaomi-air-purifier](https://github.com/JackRBlack/dsh-xiaomi-air-purifier) | Control and monitor a Xiaomi air purifier over the local miIO protocol, with a right-sidebar panel, history, and a read-only model probe. | JavaScript | 1 | MIT | 2026-12-05 |
 | [JackWangSIA/dsh-ai-notepad](https://github.com/JackWangSIA/dsh-ai-notepad) | DeepSeek Harness 的 AI 原生文本编辑器：准确/模糊/智能搜索、正文高亮、交互式 HTML 预览、YAML 高亮、静默会话恢复、选区 AI、全文处理、F11 专注模式与 Windows 文件关联。 / AI-native text editor for DeepSeek Harness. | JavaScript | 1 | MIT | 2026-12-21 |
+| [Jakcet/dsh-dschat](https://github.com/Jakcet/dsh-dschat) | 把 DeepSeek 网页版聊天装进 DSH 桌面版面板：侧栏入口 + 工具栏 + 本地登录快照。 \| Embed the DeepSeek web chat in a DSH Desktop main panel. | JavaScript | 1 | MIT | 2026-10-21 |
 | [janpauldahlke/dsh-gpu-monitor-nvml](https://github.com/janpauldahlke/dsh-gpu-monitor-nvml) | DeepSeek Harness (dsh) plugin: live NVIDIA GPU monitor in the web rightbar. NVML-first on Linux (nvidia-smi fallback). NVIDIA only! Not AMD/Intel/macOS. Multi-GPU util/VRAM/power/temp, processes, sparklines. Installable dsh.bundle. | TypeScript | 1 | MIT | 2026-10-15 |
 | [Jeffine322/dsh-tool-pdf](https://github.com/Jeffine322/dsh-tool-pdf) | DeepSeek Harness (dsh) plugin - read_pdf tool for PDF text extraction. Read and extract text from PDF files with AI agents / LLM tools, built on PDF.js (unpdf). | TypeScript | 1 | — | 2026-08-16 |
 | [Jegozhou/dsh-plugin-bidkit](https://github.com/Jegozhou/dsh-plugin-bidkit) | BidKit — a native DeepSeek Harness (dsh) plugin for the tender/bid lifecycle: 18-item tender parsing, score-aligned outlines, fact-anchored long-form drafting, compliance review and pure-JS .docx export. MIT. | JavaScript | 1 | MIT | 2026-11-10 |
@@ -647,6 +651,7 @@ DSH 插件全量目录的「实用工具与其他（A–L）」分册 / The "Uti
 | [JuntaoXiao/PDF-electronic-signature](https://github.com/JuntaoXiao/PDF-electronic-signature) | 生成签名图 + 盖章 + 可选数字证书签名 | JavaScript | 1 | MIT | 2026-10-30 |
 | [junyisunme/dsh-plugin-my-earth](https://github.com/junyisunme/dsh-plugin-my-earth) | 把地点数据变成可分享的 My Earth 交互地图的 DeepSeek Harness 插件（公开测试版）。Public-beta DSH bundle with a create_map tool. | JavaScript | 1 | MIT | 2026-11-19 |
 | [justinzyc271828-sys/dsh-ai-jobs](https://github.com/justinzyc271828-sys/dsh-ai-jobs) | AI hiring radar for DeepSeek Harness: index AI job boards (Greenhouse/Ashby/Lever), rank postings, mine hiring requirements, push a daily digest. | JavaScript | 1 | MIT | 2026-11-07 |
+| [jw0507/dsh-shell](https://github.com/jw0507/dsh-shell) | dsh桌面端，windows版，无依赖，纯壳启动器，DSH原生更新，免维护，独立视窗 | JavaScript | 1 | MIT | 2026-09-10 |
 | [jx70/dsh-cloudmusic-player](https://github.com/jx70/dsh-cloudmusic-player) | DSH 悬浮播放器：联动本机网易云音乐客户端，调音量 / 切歌 / 滚动歌词（含译文），适配 Web / CLI / 桌面版 | JavaScript | 1 | MIT | 2026-11-14 |
 | [jyz48prsbr-netizen/dsh-screen-control](https://github.com/jyz48prsbr-netizen/dsh-screen-control) | Control the Mac screen state while DSH tasks run: keep the display on, or let it go dark while the system and all processes keep running. Never suspends processes or sleeps the machine. macOS only. | JavaScript | 1 | — | 2026-11-23 |
 | [kaiqiangzhao/dsh-side-reader](https://github.com/kaiqiangzhao/dsh-side-reader) | DeepSeek Harness 右侧栏阅读器：打开 PDF、EPUB、Markdown、和 CSV 等文件，划词后翻译、解释、总结、复制或发送到输入框。 | JavaScript | 1 | MIT | 2026-11-21 |
@@ -658,6 +663,7 @@ DSH 插件全量目录的「实用工具与其他（A–L）」分册 / The "Uti
 | [kimaky/dsh-copy-as](https://github.com/kimaky/dsh-copy-as) | dsh会话内容格式化复制，编译日常文案编写、代码复制提供便利 | JavaScript | 1 | MIT | 2026-11-15 |
 | [kissfirembx/dsh-skill-map](https://github.com/kissfirembx/dsh-skill-map) | 把 DSH 里的 skill 分好类，一眼找到要用的那个，还能用你自己的语言。 | TypeScript | 1 | MIT | 2026-12-22 |
 | [kittimzhe/dsh-session-export](https://github.com/kittimzhe/dsh-session-export) | Human-readable session transcript export for DeepSeek Harness — /transcript writes Markdown/JSON to a host path via ctx.sessionQuery (dsh-plugin) | TypeScript | 1 | MIT | 2026-11-22 |
+| [KKhxr/dsh-plugin-bilibili](https://github.com/KKhxr/dsh-plugin-bilibili) | dsh-plugin-bilibili | Python | 1 | MIT | 2026-11-15 |
 | [knlght/DSH-update-check](https://github.com/knlght/DSH-update-check) | 让 DeepSeek Harness 拥有版本可见性：dsh_check_updates 模型工具 + Settings 更新检查页 + 周期复查，只报告不升级 | JavaScript | 1 | MIT | 2026-09-11 |
 | [kobenfang/BigFish](https://github.com/kobenfang/BigFish) | 🎣 BigFish AI钓鱼助手 - 钓点分析·鱼情分析·钓点分享 \| Fishing spot analysis, fish activity, bait &amp; lure | JavaScript | 1 | MIT | 2026-10-01 |
 | [kobenfang/BigFocus](https://github.com/kobenfang/BigFocus) | 🎯 BigFocus 追踪管家 - 商品价格/明星动态/行业追踪 \| Price tracking, monitoring, alerts | Python | 1 | MIT | 2026-10-01 |
@@ -681,6 +687,7 @@ DSH 插件全量目录的「实用工具与其他（A–L）」分册 / The "Uti
 | [LHGL0309/dsh-technical-bid-lite](https://github.com/LHGL0309/dsh-technical-bid-lite) | 施工技术标（施工组织设计）生成插件·公开精简版：出件方法论执行本 + SKILL 路由 + 引擎骨架，不含客户样本与证据库。 | Python | 1 | NOASSERTION | 2026-12-24 |
 | [lhh666-6/dsh-update-check](https://github.com/lhh666-6/dsh-update-check) | DSH update checker for the DSH Desktop installer channel and GitHub source releases, with one-click download/update. | TypeScript | 1 | MIT | 2026-09-30 |
 | [LI-Huaa/dsh-workspace-upload](https://github.com/LI-Huaa/dsh-workspace-upload) | A simple plugin to address the pain point of inconvenient file management when deploying DeepSeek Harness in the cloud. 一个简单的插件，用于在云端部署deepseek harness时管理文件。 | JavaScript | 1 | MIT | 2026-08-15 |
+| [liangdabiao/dsh-ks-ai-feed](https://github.com/liangdabiao/dsh-ks-ai-feed) | dsh 插件：AI 快手日报 — 多关键词批量扫描 + 六步智能聚类 + AI 情报洞察 + 深色快手橙 HTML 日报 | JavaScript | 1 | MIT | 2026-11-15 |
 | [liangdabiao/dsh-stock-research](https://github.com/liangdabiao/dsh-stock-research) | dsh-stock-research · 股票投资尽调 DeepSeek Harness（dsh）插件：8 阶段投资尽调研究框架——公司事实底座、行业周期分析、业务拆解、财务质量、股权治理、市场分歧、估值与护城河、综合报告（含信号评级),Stock due diligence dsh plugin: 8-phase framework, 7 skills, pure skill no API key | JavaScript | 1 | MIT | 2026-11-18 |
 | [liangdabiao/dsh-xhs-validator](https://github.com/liangdabiao/dsh-xhs-validator) | dsh-xhs-validator · 小红书商业验证 DeepSeek Harness（dsh）插件：小红书商业创意验证——5 阶段流程（关键词生成 → 数据抓取 → 痛点分析 → 竞争分析 → 验证报告）+ TikHub API 工具获取真实笔记与评论数据。XHS business validation dsh plugin: 5-stage methodology + TikHub API tools | JavaScript | 1 | — | 2026-12-08 |
 | [LiangshouX/dsh-realtime-interview](https://github.com/LiangshouX/dsh-realtime-interview) | DSH里的模拟面试间，把一份简历和一份岗位 JD，变成一场有准备的模拟面试。 | JavaScript | 1 | NOASSERTION | 2026-11-27 |
@@ -711,6 +718,7 @@ DSH 插件全量目录的「实用工具与其他（A–L）」分册 / The "Uti
 | [loyalchiiina/dsh-piliaurora-wall](https://github.com/loyalchiiina/dsh-piliaurora-wall) | DSH 插件：PiliAurora 视频墙 —— 侧边栏一键搜索 B 站视频，并行开 N 个播放窗口并自动网格排列，带依赖自检与设置页。 | JavaScript | 1 | MIT | 2026-12-02 |
 | [loyalchiiina/dsh-schedule-calendar](https://github.com/loyalchiiina/dsh-schedule-calendar) | DSH 日程助手：多城市天气/黄历/农历日历/日程提醒/待办/日报周报/星座运势/签到，侧边栏展开 | JavaScript | 1 | MIT | 2026-11-12 |
 | [LPRabdusamat/dsh-gh-downloader](https://github.com/LPRabdusamat/dsh-gh-downloader) | GitHub 资源加速下载管理插件 for DSH - 下载面板 + Agent 自动调用 | JavaScript | 1 | — | 2026-12-01 |
+| [lrhero/dsh-quick-chat](https://github.com/lrhero/dsh-quick-chat) | DeepSeek Harness 插件：会话头部一排厂家头像，点一下从右侧滑出该厂家自己的网页聊天（DeepSeek / 豆包 / Gemini），主界面同时收窄让位。 | JavaScript | 1 | MIT | 2026-11-17 |
 | [LTSapling/genshin-daily](https://github.com/LTSapling/genshin-daily) | 原神每日任务自动化 DSH 插件：封装 BetterGI 脚本完成每日委托与领取，自动安装依赖并带任务日志面板。 | JavaScript | 1 | NOASSERTION | 2026-11-24 |
 | [lu123bing/dsh-wordcraft](https://github.com/lu123bing/dsh-wordcraft) | WordCraft editor panel for DeepSeek Harness: live DOCX editing in the right Sidebar Browser, synchronized with agent tool calls. | JavaScript | 1 | Apache-2.0 | 2026-10-24 |
 | [Luke-Yong/dsh-plugin-project-management](https://github.com/Luke-Yong/dsh-plugin-project-management) | A DeepSeek Harness plugin that interviews the user about a project, generates a project timeline / Gantt chart, and exports it as Word or Excel. | TypeScript | 1 | MIT | 2026-09-12 |
@@ -760,7 +768,6 @@ DSH 插件全量目录的「实用工具与其他（A–L）」分册 / The "Uti
 | [2212323/dsh-ssh-gpu-monitor](https://github.com/2212323/dsh-ssh-gpu-monitor) | DeepSeek Harness (DSH) GPU monitor for remote NVIDIA servers over SSH. 在原生右侧栏查看显存、利用率趋势和进程归属。 | Python | 0 | MIT | 2026-12-13 |
 | [240xu/dsh-session-lazy-view](https://github.com/240xu/dsh-session-lazy-view) | DSH web plugin: read-only lazy session viewer — lists sessions (stat-only) and peeks at the last N zstd frames without full decompression. 会话惰性查看器（纯只读） | JavaScript | 0 | MIT | 2026-10-21 |
 | [2744317644/nihongo-lyrics-match](https://github.com/2744317644/nihongo-lyrics-match) | Japanese/Chinese lyric splitter with centralized LRC backups, DSH plugin, interactive HTML report, and CLI. | JavaScript | 0 | MIT | 2026-11-19 |
-| [324641aliyun/dsh-full-permission-real](https://github.com/324641aliyun/dsh-full-permission-real) | 提供无沙箱高权限 PowerShell 运行模式，跳过逐条审批和 UAC 提示 | JavaScript | 0 | NOASSERTION | 2026-11-13 |
 | [3452908025/dsh-go-drink-water](https://github.com/3452908025/dsh-go-drink-water) | dsh-go 原生插件：每轮回复的回合尾注里加一行喝水提醒 | JavaScript | 0 | MIT | 2026-12-13 |
 | [3570479069-ops/dsh-campus-map](https://github.com/3570479069-ops/dsh-campus-map) | DeepSeek Harness 校园 3D 地图插件：高德底图 + 2D/3D 切换 + 待办/行程标记 + 搜索定位 + 路线指引 | JavaScript | 0 | MIT | 2026-11-29 |
 | [3wz/dsh-zh-thinking-prompt](https://github.com/3wz/dsh-zh-thinking-prompt) | DSH 全局 System Prompt 段插件：要求模型全程使用简体中文思考 | JavaScript | 0 | MIT | 2026-12-17 |
@@ -878,6 +885,7 @@ DSH 插件全量目录的「实用工具与其他（A–L）」分册 / The "Uti
 | [AsakuraAOI/dsh-todo](https://github.com/AsakuraAOI/dsh-todo) | DSH 待办清单：左侧导航、Agent 工具与可置顶的独立窗口。 | JavaScript | 0 | MIT | 2026-11-03 |
 | [AsILAnn/dsh-update-checker](https://github.com/AsILAnn/dsh-update-checker) | dsh (DeepSeek Harness) 插件：在设置页检查并更新 dsh 官方版本 | TypeScript | 0 | — | 2026-09-14 |
 | [astelirons-ai/dsh-local-monitor](https://github.com/astelirons-ai/dsh-local-monitor) | monitoring temperature, frequence, memory usage etc... of both cpu and gpu for local AI usage | JavaScript | 0 | MIT | 2026-11-11 |
+| [Astral-Yang/dsh-plugin-link-resolver](https://github.com/Astral-Yang/dsh-plugin-link-resolver) | DeepSeek Harness 插件：B站 / 抖音 / 小红书 / 微博 / X / YouTube 链接一步解析、下载并交付到 Web 或 IM，模型只负责播报结果。 | TypeScript | 0 | AGPL-3.0 | 2026-11-18 |
 | [Astryve/dsh-desk-todo](https://github.com/Astryve/dsh-desk-todo) | DSH desktop todo widget: pin this-week todos and long-term tasks on your desktop, with popup + chime reminders. | JavaScript | 0 | MIT | 2026-11-13 |
 | [atticuswx/dsh-pomodoro](https://github.com/atticuswx/dsh-pomodoro) | A Pomodoro timer for the DeepSeek Harness Web GUI: a draggable floating window that stays visible without an open session, plus an optional dock pill. | JavaScript | 0 | MIT | 2026-11-04 |
 | [atzx/dsh-plugin-pomodoro](https://github.com/atzx/dsh-plugin-pomodoro) | Pomodoro focus timer plugin for DeepSeek Harness (DSH): a floating overlay timer with a Plugins-page configuration page, break cycles and desktop notifications. Browser-only DSH client plugin. | JavaScript | 0 | MIT | 2026-10-19 |
@@ -974,6 +982,7 @@ DSH 插件全量目录的「实用工具与其他（A–L）」分册 / The "Uti
 | [chendaxian78/dsh-model-arena](https://github.com/chendaxian78/dsh-model-arena) | DSH 模型擂台：同题多模型并排评测、编号盲评、手动排名、评委席、客观测试、存档与总榜；兼容 DSH 0.2.1–3.x。 | JavaScript | 0 | MIT | 2026-12-15 |
 | [chenfongchong7-pixel/dsh-workspace-clean](https://github.com/chenfongchong7-pixel/dsh-workspace-clean) | DeepSeek Harness 工作区清理工具：智能体结束编码/探索任务后按流程清理残留文件，删除命令须经用户确认才执行 | JavaScript | 0 | MIT | 2026-12-02 |
 | [cheng-wj/dsh-app-control](https://github.com/cheng-wj/dsh-app-control) | DSH plugin: restart / update / inspect the DeepSeek Harness desktop app from the model side (Windows) | JavaScript | 0 | MIT | 2026-10-21 |
+| [ChengMioa/dsh-deepseek-web-panel](https://github.com/ChengMioa/dsh-deepseek-web-panel) | DeepSeek web panel for DSH | JavaScript | 0 | MIT | 2026-10-19 |
 | [chengyingshe/dsh-client-app](https://github.com/chengyingshe/dsh-client-app) | Authenticated DeepSeek Harness Web client with Tauri 2, dsh-auth, and optional Cloudflare Tunnel plugins. | TypeScript | 0 | MIT | 2026-11-03 |
 | [chenmohan123/dsh-plugin-system-status](https://github.com/chenmohan123/dsh-plugin-system-status) | DeepSeek Harness plugin (dsh-plugin): live CPU/GPU/memory/VRAM/temperature readout under the composer, plus history charts behind a sidebar entry. | JavaScript | 0 | MIT | 2026-11-19 |
 | [ChenneyZhuang/email-deliverability-audit](https://github.com/ChenneyZhuang/email-deliverability-audit) | Email deliverability audit skill: four sequential DNS gates classify addresses as sendable/risky/dead — every verdict traces to a query run that session. CN/EN. | — | 0 | MIT | 2026-09-23 |
@@ -1069,7 +1078,6 @@ DSH 插件全量目录的「实用工具与其他（A–L）」分册 / The "Uti
 | [dnmsrc/dsh-lead-gen](https://github.com/dnmsrc/dsh-lead-gen) | DSH 插件：多平台评论获客线索挖掘与分级筛选 | JavaScript | 0 | MIT | 2026-12-24 |
 | [DNZJSJ/dsh-odestudyplug](https://github.com/DNZJSJ/dsh-odestudyplug) | Type an ODE system in a DeepSeek Harness sidebar panel and watch its phase portrait or a rotatable 3D trajectory, side by side with the chat. The model can read and drive the panel through three agent tools. | JavaScript | 0 | MIT | 2026-11-03 |
 | [DoctorxPriestess/dsh-status-indicator](https://github.com/DoctorxPriestess/dsh-status-indicator) | A Windows system-tray indicator that monitors and controls a local DeepSeek Harness (DSH) web instance — the process started by dsh web | PowerShell | 0 | NOASSERTION | 2026-09-12 |
-| [DogEgg-alR/dsh-scan-to-pdf](https://github.com/DogEgg-alR/dsh-scan-to-pdf) | 把拍照/扫描的图片逐页抄录成文字并排版成 PDF——在 DeepSeek Harness 插件页内直接完成；支持图片、ZIP、Word 与 PDF 导入，逐页校对后导出。 | JavaScript | 0 | MIT | 2026-11-20 |
 | [Dogwind221/Dw-LiveWorkbench](https://github.com/Dogwind221/Dw-LiveWorkbench) | Zero-dependency AI workbench for livestream content: self-built RAG (BM25 + hashed n-gram vectors, recall@5 0.974), hand-written ReAct agent with 7 tools, multi-tenant RBAC, 372 automated assertions. 零依赖 AI 直播工作台 · RAG + Agent + 多租户 | JavaScript | 0 | MIT | 2026-10-27 |
 | [dominiklogan/dsh-brilliance-monitor](https://github.com/dominiklogan/dsh-brilliance-monitor) | Real-time Brilliance / Radiance GPU &amp; LLM telemetry monitor plugin for DeepSeek Harness (floating live pill + expandable dashboard) | JavaScript | 0 | MIT | 2026-12-17 |
 | [DonGeeo87/cg-shell-janitor](https://github.com/DonGeeo87/cg-shell-janitor) | Closes DeepSeek Harness runner processes that stay alive after their shell command finished, reclaiming ~140 MB each. Windows only. | JavaScript | 0 | MIT | 2026-11-04 |
@@ -1183,6 +1191,7 @@ DSH 插件全量目录的「实用工具与其他（A–L）」分册 / The "Uti
 | [feely0208/dsh-pptx-batch](https://github.com/feely0208/dsh-pptx-batch) | PPT 批量处理：填模板占位符 / 替换图片 / 提取文本 / 查看结构信息（python-pptx） | Python | 0 | MIT | 2026-11-05 |
 | [feely0208/dsh-session-artifacts](https://github.com/feely0208/dsh-session-artifacts) | 会话产物归拢与命名：每个会话一个专属文件夹，收尾按实际内容改名并刷新索引 —— 解决「产物散落」和「过后记不清」。附三个不依赖 DSH 的纯 bash 脚本。 | Shell | 0 | MIT | 2026-10-21 |
 | [feely0208/dsh-terms-glossary](https://github.com/feely0208/dsh-terms-glossary) | 深鲸术语统一：扫描文档中同一概念的多种写法（如 深鲸/DeepWhale），按文件列出出现次数 | JavaScript | 0 | MIT | 2026-11-05 |
+| [feely0208/dsh-web-snapshot](https://github.com/feely0208/dsh-web-snapshot) | 网页快照：URL / 批量 / sitemap → Markdown（标题、正文、日期、来源），离线可测 | JavaScript | 0 | MIT | 2026-10-23 |
 | [feely0208/dsh-xlsx-batch](https://github.com/feely0208/dsh-xlsx-batch) | Excel 批量处理：合并 / 清洗空行 / 汇总 / 导出 CSV，一次处理整目录 | Python | 0 | MIT | 2026-11-04 |
 | [feiniao1933/dsh-minigames](https://github.com/feiniao1933/dsh-minigames) | Mini games box for the DSH Web right sidebar: Gomoku vs an easy/normal/hard AI, placement sounds and a victory celebration. | JavaScript | 0 | MIT | 2026-11-12 |
 | [femnn/dsh-markdown-docs](https://github.com/femnn/dsh-markdown-docs) | Markdown workbench for the DeepSeek Harness right sidebar: browse, preview, edit, drop files and folders in, and follow the documents a file references. | JavaScript | 0 | MIT | 2026-11-18 |
@@ -1209,11 +1218,13 @@ DSH 插件全量目录的「实用工具与其他（A–L）」分册 / The "Uti
 | [fotlim/dsh-plugin-offline-reasoning-translator](https://github.com/fotlim/dsh-plugin-offline-reasoning-translator) | Local, offline English-to-Chinese translation for the reasoning text of DSH sessions (ONNX NMT, model downloaded on first use). | JavaScript | 0 | Apache-2.0 | 2026-11-09 |
 | [fqscfqj/dsh-moss-multimodal](https://github.com/fqscfqj/dsh-moss-multimodal) | MOSS multimodal workbench and Agent tools for DeepSeek Harness | JavaScript | 0 | MIT | 2026-12-15 |
 | [frankfurtlin/dsh-fun](https://github.com/frankfurtlin/dsh-fun) | Poker, mahjong and bartending tabs in one DeepSeek Harness panel, with an AI coach that reads the current game | JavaScript | 0 | MIT | 2026-12-09 |
+| [frankfurtlin/dsh-tavern](https://github.com/frankfurtlin/dsh-tavern) | ARCHIVED (2026-12-04): character-card chat app for DeepSeek Harness. No longer maintained — kept read-only for reference. | JavaScript | 0 | MIT | 2026-12-04 |
 | [frankfurtlin/dsh-wallstreet](https://github.com/frankfurtlin/dsh-wallstreet) | Market panel for DeepSeek Harness: indices, breadth, turnover, valuation | JavaScript | 0 | MIT | 2026-11-23 |
 | [frankfurtlin/dsh-ziwei](https://github.com/frankfurtlin/dsh-ziwei) | Zi Wei Dou Shu charting for DeepSeek Harness | TypeScript | 0 | MIT | 2026-11-23 |
 | [Franklinyung/dsh-anna-seeding](https://github.com/Franklinyung/dsh-anna-seeding) | DSH plugin and cross-platform runbook for volunteer seeding after Anna's Archive's December 2026 shutdown notice. | JavaScript | 0 | MIT | 2026-12-23 |
 | [Fransice/dsh-mchose-battery](https://github.com/Fransice/dsh-mchose-battery) | DSH 插件：在侧边栏用 WebHID 实时显示迈从（Mchose）鼠标电量与连接模式（2.4G/USB） | JavaScript | 0 | — | 2026-08-18 |
 | [FrogFlaying/dsh-deskresume](https://github.com/FrogFlaying/dsh-deskresume) | 桌面续开 (DeskResume): snapshot the Windows desktop session and restore open apps, documents, folders and window positions after a restart or power loss. | JavaScript | 0 | — | 2026-11-03 |
+| [FrogFlaying/dsh-desktop-organizer](https://github.com/FrogFlaying/dsh-desktop-organizer) | 归类桌面快捷方式、发现未建快捷方式的程序、检测失效链接。 | JavaScript | 0 | — | 2026-10-22 |
 | [fubenhao/dsh-office-magic-box](https://github.com/fubenhao/dsh-office-magic-box) | dsh-office-magic-box | JavaScript | 0 | — | 2026-11-20 |
 | [fufufuwa/dsh-workspace-sync](https://github.com/fufufuwa/dsh-workspace-sync) | Automatically track and synchronize local project/workspace directory renames in DeepSeek Harness (dsh) via filesystem inode identity. | JavaScript | 0 | — | 2026-11-18 |
 | [fuguier001/dsh-procguard](https://github.com/fuguier001/dsh-procguard) | DSH 进程看护管家：launchd 保活 + preflight 启动闸 + 内存哨兵 + 断链自愈的四层防御插件（macOS 实测 / Linux 骨架 / 不支持 Windows） | Shell | 0 | MIT | 2026-09-13 |
@@ -1273,6 +1284,7 @@ DSH 插件全量目录的「实用工具与其他（A–L）」分册 / The "Uti
 | [github-yousen/dsh-novel-mode](https://github.com/github-yousen/dsh-novel-mode) | 小说模式 (Novel Mode): a one-click DSH plugin that runs the complete long-form novel writing workflow | PowerShell | 0 | NOASSERTION | 2026-11-11 |
 | [GJY-cmd/dsh-cn-dict](https://github.com/GJY-cmd/dsh-cn-dict) | 给 DeepSeek Harness 用的本地离线汉语词典模式：字/词/成语/歇后语/汉英对译，零依赖插件 + 自带建库脚本 | JavaScript | 0 | NOASSERTION | 2026-10-17 |
 | [glentao-dev/dsh-gongcheng-suanliang](https://github.com/glentao-dev/dsh-gongcheng-suanliang) | Construction cost estimation skill bundle for DeepSeek Harness: evidence-traced takeoff, quota consumption, market prices and bid checks. | JavaScript | 0 | MIT | 2026-12-19 |
+| [glider9999/dsh-plugin-take](https://github.com/glider9999/dsh-plugin-take) | Search and read all of take.hk inside DeepSeek Harness — 1400+ AI-film news items, daily briefings, topic archives. Read-only DSH plugin. | JavaScript | 0 | MIT | 2026-11-06 |
 | [Gliese-876/dsh-pelican-router](https://github.com/Gliese-876/dsh-pelican-router) | Pelican Cycling: a DeepSeek Harness plugin using genuine AI classification, local Pelican PRO inference, and transparent UI-only workflow status. | TypeScript | 0 | AGPL-3.0 | 2026-10-14 |
 | [GNX001/dsh-system-monitor](https://github.com/GNX001/dsh-system-monitor) | DeepSeek Harness 的悬浮状态条：一行纯文字显示 CPU、内存、多 GPU 的温度与占用率，以及实时网速。零运行时依赖，数据仅在本机回环地址读取。 | JavaScript | 0 | Unlicense | 2026-09-22 |
 | [GOhaochen/dsh-document-mode](https://github.com/GOhaochen/dsh-document-mode) | DSH 公文模式：按 GB/T 9704-2012 呈递公文、圈阅批示与 DOCX 导出，支持热启用/禁用 | JavaScript | 0 | GPL-3.0 | 2026-11-10 |
@@ -1372,6 +1384,7 @@ DSH 插件全量目录的「实用工具与其他（A–L）」分册 / The "Uti
 | [Horizonepn/dsh-energy-patent](https://github.com/Horizonepn/dsh-energy-patent) | Energy-storage patent workbench for DeepSeek Harness: drafting, figures, docket, office actions, mailbox replies | Python | 0 | MIT | 2026-11-09 |
 | [hoshF/dsh-md-export](https://github.com/hoshF/dsh-md-export) | Export DeepSeek Harness conversations as clean Markdown | JavaScript | 0 | MIT | 2026-11-09 |
 | [hoshino114/dsh-server-box](https://github.com/hoshino114/dsh-server-box) | DeepSeek Harness 的服务器卡片仪表盘：在线状态/CPU/内存/磁盘/延迟卡片 + xterm.js 交互终端 + 趋势视图。 | JavaScript | 0 | MIT | 2026-10-05 |
+| [howIdobetter/dsh-deepseek-web-embed](https://github.com/howIdobetter/dsh-deepseek-web-embed) | 把 chat.deepseek.com 原样嵌进 DeepSeek Harness：本机回环反代 + 独立站点 iframe，登录一次即可在界面里直接对话，不必再开浏览器。 | JavaScript | 0 | MIT | 2026-10-24 |
 | [howtimeschange/dsh-crawshrimp-office](https://github.com/howtimeschange/dsh-crawshrimp-office) | 抓虾 Office 插件｜DeepSeek Harness（DSH）Word / PowerPoint 生成、文本提取与 OOXML 检查校验。独立运行，无需 Python 或抓虾后端。 | JavaScript | 0 | MIT | 2026-10-16 |
 | [hpyer/dsh-personal-workspace](https://github.com/hpyer/dsh-personal-workspace) | 一款面向个人日常办公的 DeepSeek Harness (DSH) 原生插件，以 Bento 看板形式将项目管理、任务分类跟踪与日报/周报/月报逐级聚合归档融为一体。 | TypeScript | 0 | — | 2026-12-17 |
 | [hsushjk/dsh-traffic-statistics](https://github.com/hsushjk/dsh-traffic-statistics) | DSH 公网流量统计插件 | JavaScript | 0 | MIT | 2026-11-15 |
@@ -1458,6 +1471,7 @@ DSH 插件全量目录的「实用工具与其他（A–L）」分册 / The "Uti
 | [Jerry426-131/dsh-pc-monitor](https://github.com/Jerry426-131/dsh-pc-monitor) | Live CPU/RAM/GPU gauges for the DeepSeek Harness web UI sidebar: neon rings, percentage inside, labels follow the UI language. | JavaScript | 0 | MIT | 2026-11-23 |
 | [jesongit/dsh-todolist](https://github.com/jesongit/dsh-todolist) | Workspace-scoped todo lists and sticky notes for DeepSeek Harness: floating panel + aggregate board grouped by workspace. | JavaScript | 0 | MIT | 2026-11-07 |
 | [Jessicaisleep/dsh-windows-toolbox](https://github.com/Jessicaisleep/dsh-windows-toolbox) | WINDOWS toolbox for DeepSeek Harness: 11 Windows registration points plus 25 maintenance capabilities, all local, every write a dry run first. | PowerShell | 0 | NOASSERTION | 2026-11-18 |
+| [jesspig/deepseek-harness-desktop](https://github.com/jesspig/deepseek-harness-desktop) | 这是一个独立的 Cordis 应用:不改动上游仓库,以官方扩展方式(自定义 profile + bundle + Cordis 插件)把 dsh 跑成原生桌面应用。 | TypeScript | 0 | MIT | 2026-09-11 |
 | [jh1016248/dsh-save-session](https://github.com/jh1016248/dsh-save-session) | DSH（DeepSeek Harness）插件：会话标题栏一键导出当前会话 —— 「保存 MD」下载纯净 Markdown，「保存 HTML」下载带左侧目录、表格与代码块渲染的网页。自动过滤模型思考过程与工具调用记录，只保留用户与助手的正文，适合归档、分享与撰写报告。安装：dsh plugin --profile web add dsh-save-session | JavaScript | 0 | MIT | 2026-09-11 |
 | [jiavenzhong/dsh-tool-markitdown](https://github.com/jiavenzhong/dsh-tool-markitdown) | DSH 插件：发送文件先转 Markdown — 让大模型直接读懂 PDF/Word/Excel/PPT/HTML/CSV/EPUB，基于 Microsoft MarkItDown | JavaScript | 0 | MIT | 2026-08-18 |
 | [jiawood2006/de-ai-writer](https://github.com/jiawood2006/de-ai-writer) | Rewrite AI-generated copy into natural human tone. AI文案去AI味，自然化改写。 | Python | 0 | MIT | 2026-10-13 |
@@ -1496,6 +1510,7 @@ DSH 插件全量目录的「实用工具与其他（A–L）」分册 / The "Uti
 | [joshfeng/dsh-keep-awake](https://github.com/joshfeng/dsh-keep-awake) | Keep Windows awake while a DeepSeek Harness agent is running. | JavaScript | 0 | MIT | 2026-12-19 |
 | [JourniOne-ai/JourniOne-DSH-Plugin](https://github.com/JourniOne-ai/JourniOne-DSH-Plugin) | JourniOne 是 DeepSeek Harness 的旅行规划插件，支持在对话中规划和调整逐日行程、查询酒店与航班，并将确认的路线生成带地图、可分享的图文路书。 | Python | 0 | MIT | 2026-12-03 |
 | [joyboy-yy/dsh-windows-monitor](https://github.com/joyboy-yy/dsh-windows-monitor) | System monitor overlay for DeepSeek Harness: a corner pill showing live CPU and memory, expanding into disk activity and throughput, per-volume capacity, network state, uptime and battery. Windows collector. | TypeScript | 0 | MIT | 2026-10-30 |
+| [jozhn/dsh-webmate](https://github.com/jozhn/dsh-webmate) | DSH网页助手，读取、操作右边栏的网页 | JavaScript | 0 | — | 2026-11-18 |
 | [jqlong17/influence-net](https://github.com/jqlong17/influence-net) | 影响网：A股影响分析 DeepSeek Harness（dsh）插件（自然语言累积调研进影响网） | TypeScript | 0 | MIT | 2026-11-08 |
 | [jr-create/dsh-session-vault](https://github.com/jr-create/dsh-session-vault) | Browse, export, import and carry DeepSeek Harness sessions as portable archives. DSH 会话保管库：浏览、导出、导入与跨机器搬运会话。 | JavaScript | 0 | MIT | 2026-10-14 |
 | [jstudio1024/dsh-office-helper](https://github.com/jstudio1024/dsh-office-helper) | DSH 办公助手插件：工作时间追踪、空闲检测、喝水提醒、休息提醒与每日统计 | TypeScript | 0 | MIT | 2026-08-17 |
@@ -1726,6 +1741,7 @@ DSH 插件全量目录的「实用工具与其他（A–L）」分册 / The "Uti
 | [lyuwen/dsh-as-service](https://github.com/lyuwen/dsh-as-service) | Running DSH as a service on the background | Shell | 0 | — | 2026-08-26 |
 | [LZ-jun/dsh-session-porter](https://github.com/LZ-jun/dsh-session-porter) | Export the conversations you pick to a folder you choose (OneDrive works) and import them back on another machine. · 把挑中的对话导出到你指定的目录（可以OneDrive），换台电脑再一键导回来。 | JavaScript | 0 | MIT | 2026-11-02 |
 | [LZHMS/dsh-latex-studio](https://github.com/LZHMS/dsh-latex-studio) | Overleaf-style LaTeX editing, compiling and preview inside DeepSeek Harness (DSH) — right in the Sidebar. | JavaScript | 0 | MIT | 2026-11-23 |
+| [lzxcs/archive-vault-pro](https://github.com/lzxcs/archive-vault-pro) | 归档会话库：查看所有工作区的已归档会话、只读回看内容、右键取消归档（不影响官方逻辑）。 | JavaScript | 0 | MIT | 2026-08-26 |
 | [lzyxczw-cyber/dafish-clean](https://github.com/lzyxczw-cyber/dafish-clean) | 大肥鱼 clean — unofficial Mole CLI panel for DeepSeek Harness (system health, cleanup previews, disk analysis, app inventory, maintenance, history) | JavaScript | 0 | MIT | 2026-11-08 |
 
 ## 其他分册 / Other volumes
