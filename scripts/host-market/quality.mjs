@@ -8,9 +8,9 @@ import { VALUE_LABELS } from './value-labels.mjs'
 // next minor's alpha line (0.2.3-alpha.x — no user on the release line can
 // install plugins that only declare it). check-host-drift.mjs warns daily
 // when npm latest moves past the tail of this list.
-export const DISCOVERY_HOST_VERSIONS = ['0.2.1-rc.2', '0.2.2-rc.1', '0.2.2-rc.3', '0.2.2-rc.5']
+export const DISCOVERY_HOST_VERSIONS = ['0.2.1-rc.2', '0.2.2-rc.1', '0.2.2-rc.3', '0.2.2-rc.5', '0.3.0-rc.4']
 export const DISCOVERY_HOST_VERSION = DISCOVERY_HOST_VERSIONS.at(-1)
-export const COMPATIBILITY_HOSTS = [...new Set([...DISCOVERY_HOST_VERSIONS, '0.3.0-rc.1'])]
+export const COMPATIBILITY_HOSTS = [...new Set(DISCOVERY_HOST_VERSIONS)]
 
 export function presentationQuality(index) {
   const plugins = index.plugins

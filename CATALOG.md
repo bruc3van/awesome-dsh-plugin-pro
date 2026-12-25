@@ -39,7 +39,8 @@ The catalog is split into one volume per category — the full list outgrew GitH
 | [Agent、自动化与工作流（G–M） / Agents, Automation & Workflows (G–M)](./catalog/agents-workflows-g-m.md) | 1968 |
 | [Agent、自动化与工作流（N–T） / Agents, Automation & Workflows (N–T)](./catalog/agents-workflows-n-t.md) | 1458 |
 | [Agent、自动化与工作流（U–Z） / Agents, Automation & Workflows (U–Z)](./catalog/agents-workflows-u-z.md) | 1202 |
-| [实用工具与其他 / Utilities & Other](./catalog/utilities.md) | 4270 |
+| [实用工具与其他（A–L） / Utilities & Other (A–L)](./catalog/utilities.md) | 1716 |
+| [实用工具与其他（M–Z） / Utilities & Other (M–Z)](./catalog/utilities-m-z.md) | 2554 |
 
 ## Data source
 

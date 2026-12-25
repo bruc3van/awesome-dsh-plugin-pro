@@ -408,6 +408,12 @@ const VOLUME_SPLITS = {
     { key: 'ui-experience-m-s', upTo: 's', label: 'M–S' },
     { key: 'ui-experience-t-z', upTo: 'z', label: 'T–Z' },
   ],
+  // Split as of 2026-12-25: the single page reached 977 KiB (1,000,398 bytes),
+  // approaching GitHub's 1 MB render cliff. Owner-letter byte share: A–L 45% / M–Z 55%.
+  'utilities': [
+    { key: 'utilities', upTo: 'l', label: 'A–L' },
+    { key: 'utilities-m-z', upTo: 'z', label: 'M–Z' },
+  ],
 };
 
 // Assign a repository to one of a category's letter-range volumes: the first

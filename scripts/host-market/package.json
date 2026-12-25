@@ -6,8 +6,8 @@
     "test": "node --import tsx --test test.mjs git.test.mjs audit.test.mjs candidates.test.mjs discovery.test.mjs generate.test.mjs metrics.test.mjs quality.test.mjs presentation.test.mjs publication.test.mjs publish-r2.test.mjs expand-mappings.test.mjs workflows.test.mjs"
   },
   "dependencies": {
-    "@deepseek-ai/cordis": "4.1.0",
-    "@deepseek-ai/dsh-plugin-market-index": "0.2.2-rc.5",
+    "@deepseek-ai/cordis": "4.2.1",
+    "@deepseek-ai/dsh-plugin-market-index": "0.3.0-rc.4",
     "hosted-git-info": "9.0.3",
     "resolve.exports": "2.0.3",
     "semver": "7.8.5",
