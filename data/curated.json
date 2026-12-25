@@ -110142,6 +110142,1093 @@
         "记忆合并",
         "session management"
       ]
+    },
+    "pu-han/recallnest": {
+      "s": "本地长期记忆插件，提供向量、词法与事件图谱 4 路召回、能力诊断、AI 自动调参、默认 PII 加密与审计链",
+      "k": [
+        "长期记忆",
+        "recallnest",
+        "memory",
+        "事件图谱",
+        "pii加密",
+        "向量召回"
+      ]
+    },
+    "starcried/starlite-desktop": {
+      "s": "Windows 轻量 VRM 桌面伴侣插件，支持 DSH、Codex 与 Antigravity 的动作映射、多 Agent 切换与交互气泡",
+      "k": [
+        "桌面宠物",
+        "vrm",
+        "desktop companion",
+        "多agent切换",
+        "windows",
+        "tauri"
+      ]
+    },
+    "eastnexus-dev/dsh-llamacpp-bridge": {
+      "s": "将本地 llama.cpp（llama-server）接入为 DSH 模型提供方，支持进程路由管理、视觉 mmproj 配对与侧栏终端监控",
+      "k": [
+        "llama.cpp",
+        "llama-server",
+        "本地模型",
+        "gguf",
+        "模型提供方",
+        "mmproj"
+      ]
+    },
+    "stijnus/dsh-workspace-studio": {
+      "s": "DSH 侧边栏工作区整理插件，支持可折叠分区、AI 自动归类、会话移动、批量整理与删除",
+      "k": [
+        "工作区管理",
+        "sidebar",
+        "侧边栏整理",
+        "会话移动",
+        "workspace",
+        "organizer"
+      ]
+    },
+    "sergey-akhalkov/dsh-studio": {
+      "s": "便携式 DSH 多插件组合方案，包含 16 个分步验证插件（双模型评审、循环恢复、延迟加载 MCP 与本地记忆）与一键安装器",
+      "k": [
+        "插件组合",
+        "dsh-studio",
+        "工作流",
+        "双模型评审",
+        "循环恢复",
+        "lazy mcp"
+      ]
+    },
+    "williamjinq/dsh-companion": {
+      "s": "已归档的 DSH 配套组件版本，项目已迁移至 drewnekota/cetus 仓库继续维护",
+      "k": [
+        "companion",
+        "dsh-companion",
+        "cetus",
+        "archived",
+        "归档迁移"
+      ]
+    },
+    "yousj-cc/dsh-audio-converter": {
+      "s": "音频解密与格式转换工具，支持网易云 NCM、酷我 KWM、酷狗 KGM 与 QQ 音乐 QMC 解密、互转及 EBU R128 响度归一化",
+      "k": [
+        "音频转换",
+        "ncm解密",
+        "audio converter",
+        "ffmpeg",
+        "响度归一化",
+        "格式互转"
+      ]
+    },
+    "xiabanxueai/dsh-theme": {
+      "s": "零依赖 DSH Web UI 主题插件包，内置 30 款即插即用客户端主题与独立 CSS 样式",
+      "k": [
+        "主题皮肤",
+        "theme",
+        "css",
+        "界面美化",
+        "webui",
+        "多主题"
+      ]
+    },
+    "muyangplus/algohone": {
+      "s": "算砚算法竞赛出题工作台，配合 AI Agent 完成出题、验题与组卷，并打包发布到 Hydro、HOJ 与 DOMjudge 等 OJ 平台",
+      "k": [
+        "算法竞赛",
+        "出题",
+        "oj",
+        "hydro",
+        "domjudge",
+        "competitive programming"
+      ]
+    },
+    "world-geniuses/whaledraw": {
+      "s": "WhaleDraw 无限画布 AI 创作工作台，提供 DeepSeek Harness 插件集成与 MCP 协作能力",
+      "k": [
+        "无限画布",
+        "whaledraw",
+        "infinite canvas",
+        "ai创作",
+        "绘图工作台",
+        "mcp"
+      ]
+    },
+    "paulspacelab/dsh-balance-chip": {
+      "s": "零依赖 Web GUI 费用提示插件，在输入框下方显示账户余额、会话累计、本轮消耗与峰谷时段并按钱包切换币种",
+      "k": [
+        "余额显示",
+        "费用统计",
+        "峰谷时段",
+        "balance",
+        "billing",
+        "成本提示"
+      ]
+    },
+    "0x33a/dsh-autofill-model-metadata": {
+      "s": "从 models.dev 按显式预声明映射自动填充自定义模型元数据，采用 fail-closed 策略并提供图形化设置页",
+      "k": [
+        "模型元数据",
+        "models.dev",
+        "autofill",
+        "上下文窗口",
+        "model metadata",
+        "自定义模型"
+      ]
+    },
+    "msz-legend/dsh-mobile-agent": {
+      "s": "手机浏览器安全远程接入 DSH Desktop 插件，支持密码绑定、复用现有 Web UI、流式回复回显与移动端工具审批",
+      "k": [
+        "手机远程",
+        "mobile remote",
+        "工具审批",
+        "cloudflare tunnel",
+        "移动端访问",
+        "流式回复"
+      ]
+    },
+    "perrylink/dsh-claim-verify": {
+      "s": "确定性断言核验插件，对照引文执行原文片段匹配、数值校验、否定与极性检测，并输出 REP v1 与 SARIF 报告",
+      "k": [
+        "事实核验",
+        "claim verification",
+        "引文校验",
+        "sarif",
+        "科研验证",
+        "evidence"
+      ]
+    },
+    "perrylink/dsh-research-pack": {
+      "s": "面向 DeepSeek Harness 的一键式科研插件套件包，集成 research_doctor 环境诊断与可复现研究工具集",
+      "k": [
+        "科研套件",
+        "research pack",
+        "可复现研究",
+        "research doctor",
+        "bundle",
+        "学术工具"
+      ]
+    },
+    "emmettlu/emtfs": {
+      "s": "面向 AI Agent 的版本化分支文件系统（tracefs），由内核模块与用户态守护进程构成以隔离与追踪文件变更",
+      "k": [
+        "分支文件系统",
+        "tracefs",
+        "filesystem",
+        "btrfs",
+        "版本隔离",
+        "agent沙箱"
+      ]
+    },
+    "officesdk/officesdk-plugin": {
+      "s": "OfficeSDK 办公文档插件，为 AI Agent 工作区引入 Word、Excel 与 PowerPoint 文件的读写编辑能力",
+      "k": [
+        "office",
+        "word",
+        "excel",
+        "powerpoint",
+        "文档编辑",
+        "officesdk"
+      ]
+    },
+    "zhuowenzhang288-web/dsh-research-agent": {
+      "s": "DSH 科研模式 Agent 预设，内置现象驱动工作流、科研侦探人格与 6 个零依赖辅助脚本作为常驻研究规范",
+      "k": [
+        "科研agent",
+        "agent preset",
+        "科研工作流",
+        "ai scientist",
+        "自主科研",
+        "预设人格"
+      ]
+    },
+    "ddtcorex/dsh-maestro-supervisor": {
+      "s": "DSH Web 进程守护插件，提供健康轮询守护、平滑重启交接、持久化设置存储与 Supervisor 设置面板",
+      "k": [
+        "进程守护",
+        "supervisor",
+        "健康检查",
+        "自动重启",
+        "maestro",
+        "resilience"
+      ]
+    },
+    "wangqiqi/planrun": {
+      "s": "DSH 原生 Agent 标准作业流程插件，围绕计划、执行、验证与发布四个阶段规范化交付流程",
+      "k": [
+        "工作流sop",
+        "planrun",
+        "任务规划",
+        "验证发布",
+        "agent workflow",
+        "交付流程"
+      ]
+    },
+    "sysrogue/dsh-plugin-locale-tr": {
+      "s": "DeepSeek Harness Web GUI 土耳其语（tr）语言包，覆盖 45 个命名空间共 1,870 条界面词条且无需改动宿主内核",
+      "k": [
+        "土耳其语",
+        "语言包",
+        "turkish",
+        "locale",
+        "i18n",
+        "界面翻译"
+      ]
+    },
+    "dreamtraveller-tech/dsh-token-frugal": {
+      "s": "长会话输入 Token 降本插件，在 tools/post-execute 源端压缩工具输出并按 Agent 控制工具目录可见性，附带度量脚本",
+      "k": [
+        "token优化",
+        "输出压缩",
+        "token frugal",
+        "上下文节省",
+        "降本",
+        "context window"
+      ]
+    },
+    "dingchenhui0618-arch/dsh-plugin-daily": {
+      "s": "DSH 插件市场每日简报，按下载量与星标筛选改进靶点与空白方向，经纯函数证据校验后可一键发起新会话交付",
+      "k": [
+        "每日简报",
+        "市场分析",
+        "选题生成",
+        "daily report",
+        "plugin market",
+        "需求挖掘"
+      ]
+    },
+    "stijnus/dsh-prompt-rewrite": {
+      "s": "输入框提示词改写插件，支持三种风格预览、应用与撤销改写，已发布至 npm（dsh-prompt-rewrite）",
+      "k": [
+        "提示词改写",
+        "prompt rewrite",
+        "prompt优化",
+        "输入框增强",
+        "撤销预览",
+        "prompt engineering"
+      ]
+    },
+    "captainelon/dsh-dock": {
+      "s": "类 Codex 风格 DSH 界面插件，提供可自定义左侧常驻 Dock、跨工作区置顶会话、草稿优先首页与右侧视频预览",
+      "k": [
+        "dock栏",
+        "ui布局",
+        "置顶会话",
+        "视频预览",
+        "codex风格",
+        "界面定制"
+      ]
+    },
+    "xiaobaga281/dsh-spend-ledger": {
+      "s": "DSH 消费与账本插件，侧栏展示 DeepSeek 余额与峰谷状态，设置页提供含已删除会话的 Token 热力图与消费明细",
+      "k": [
+        "token账本",
+        "余额监控",
+        "峰谷状态",
+        "用量热力图",
+        "spend ledger",
+        "费用明细"
+      ]
+    },
+    "regeneratuslabs/minicpm-cook": {
+      "s": "OpenBMB MiniCPM 模型实战指南插件，涵盖模型选型、LoRA 微调、vLLM 部署与发布流程，并附许可证与版本基线",
+      "k": [
+        "minicpm",
+        "模型微调",
+        "lora",
+        "vllm",
+        "openbmb",
+        "cookbook"
+      ]
+    },
+    "loftspire/dsh-extension-inventory": {
+      "s": "DSH 设置页本地扩展清单插件，集中查看从 GitHub 安装的扩展来源、功能、安装路径与版本更新，支持一键停用技能",
+      "k": [
+        "扩展清单",
+        "插件管理",
+        "extension inventory",
+        "版本检查",
+        "技能开关",
+        "github扩展"
+      ]
+    },
+    "shinji00222/collective-intelligence": {
+      "s": "开源 Windows 群体智能数字孪生工作台，支持创建多角色、追溯长期记忆并让角色独立表态后再协同讨论",
+      "k": [
+        "群体智能",
+        "多角色讨论",
+        "数字孪生",
+        "长期记忆",
+        "collective intelligence",
+        "windows"
+      ]
+    },
+    "todrinkcho/dsh-chime": {
+      "s": "Windows 桌面端提示音与任务栏角标插件，在 DSH 对话轮次结束或等待用户回复时触发声画提醒",
+      "k": [
+        "桌面提醒",
+        "提示音",
+        "任务栏角标",
+        "notification",
+        "windows",
+        "chime"
+      ]
+    },
+    "railan1314/dsh-plugin-ai-hub": {
+      "s": "DSH 左侧边栏调度器插件，提供任务并发调度、空闲池管理以及铁锈战争地图、贴图与数值平衡模组工具",
+      "k": [
+        "任务调度",
+        "并发管理",
+        "铁锈战争",
+        "rusted warfare",
+        "modding",
+        "左侧栏"
+      ]
+    },
+    "zzr-rui-997/dsh-skill-switchboard": {
+      "s": "DSH 侧边栏技能总控台，支持查看自定义技能、切换调用权限、校验修复规范、编辑 SKILL.md、打标及恢复已删技能",
+      "k": [
+        "技能管理",
+        "skill switchboard",
+        "skill.md",
+        "侧边栏",
+        "规范校验",
+        "技能开关"
+      ]
+    },
+    "ai-graveyard/dsh-skin-com": {
+      "s": "面向 DeepSeek Harness 界面的独立视觉皮肤集合，用于定制客户端外观风格",
+      "k": [
+        "界面皮肤",
+        "visual skins",
+        "ui美化",
+        "外观主题",
+        "dsh skin"
+      ]
+    },
+    "22-ai-00/dsh-ray": {
+      "s": "基于 DeepSeek Harness 构建的自助成长个人助理插件，支持自主演进与日常个人事务辅助",
+      "k": [
+        "个人助理",
+        "personal assistant",
+        "自助成长",
+        "rsi",
+        "superagent",
+        "dsh-ray"
+      ]
+    },
+    "amer-cn/dsh-token-insights": {
+      "s": "DSH 设置页全量会话 Token 统计插件，提供日历点阵热力图、多模型趋势折线、刻度环仪表盘与深浅主题适配",
+      "k": [
+        "token统计",
+        "热力图",
+        "趋势折线",
+        "usage statistics",
+        "仪表盘",
+        "用量分析"
+      ]
+    },
+    "ceruleancode/dsh-backup": {
+      "s": "DSH 一键备份与恢复插件，将工作区、字节级完整对话、附件、设置及 dsh-mnemon 记忆数据打包为单个 zip 文件",
+      "k": [
+        "备份恢复",
+        "backup",
+        "restore",
+        "zip导出",
+        "会话备份",
+        "记忆备份"
+      ]
+    },
+    "bigricedumpling/typocket": {
+      "s": "面向人与 Agent 协作的本地浏览器 Markdown 编辑器，支持经 MCP 连接 Agent 并审阅其文件修改",
+      "k": [
+        "markdown编辑器",
+        "typocket",
+        "本地文档",
+        "mcp协作",
+        "变更审阅",
+        "浏览器编辑"
+      ]
+    },
+    "jin-shuo/joycode-proxy": {
+      "s": "将京东云 JoyCode（JoyCoder）额度暴露为 OpenAI 兼容 API 的本地代理，附带 DSH 模型提供方插件",
+      "k": [
+        "joycode",
+        "joycoder",
+        "openai代理",
+        "模型提供方",
+        "local proxy",
+        "京东云"
+      ]
+    },
+    "jin-shuo/qoder-proxy": {
+      "s": "将 Qoder CN 额度暴露为 /v1/chat/completions OpenAI 兼容接口的本地代理，附带 DSH 模型提供方插件",
+      "k": [
+        "qoder",
+        "openai代理",
+        "模型提供方",
+        "local proxy",
+        "chat completions",
+        "api转发"
+      ]
+    },
+    "nonconvex-tech/dsh-plugin-acn": {
+      "s": "面向 DeepSeek Harness 的 ACN 知识协作插件，使多 Agent 能够共享并复用可追溯的团队经验",
+      "k": [
+        "知识协作",
+        "acn",
+        "团队经验",
+        "knowledge sharing",
+        "multi-agent",
+        "经验复用"
+      ]
+    },
+    "rinmoe404/dsh-cot-translation-reader": {
+      "s": "阅读视图增强插件，在 dsh-better-display 阅读页中展示官方思考过程机器翻译译文",
+      "k": [
+        "思考过程翻译",
+        "cot翻译",
+        "translation",
+        "dsh-better-display",
+        "阅读增强",
+        "译文展示"
+      ]
+    },
+    "xiaobaga281/dsh-archive-sessions": {
+      "s": "DSH 设置页归档会话管理插件，支持搜索已归档会话、查看磁盘占用、多选恢复或彻底删除与残留清理",
+      "k": [
+        "归档会话",
+        "会话管理",
+        "archive sessions",
+        "磁盘清理",
+        "批量恢复",
+        "永久删除"
+      ]
+    },
+    "xiaobaga281/dsh-rea-restore": {
+      "s": "逆向分析 DSH 插件，延迟加载 207 个 REA 逆向工具至 Agent 工具表，内置运行时解包与 Ghidra/JADX/Apktool 环境准备",
+      "k": [
+        "逆向分析",
+        "ghidra",
+        "jadx",
+        "apktool",
+        "reverse engineering",
+        "安全工具"
+      ]
+    },
+    "linghedev/dsh-canvas": {
+      "s": "Figma 风格无限画布 DSH 插件，内置 AI UI 设计技能、开放 JSON Schema、设计规范审计与图像生成能力",
+      "k": [
+        "无限画布",
+        "ui设计",
+        "figma",
+        "canvas",
+        "设计审计",
+        "图像生成"
+      ]
+    },
+    "qcy-good/dsh-cost-footer": {
+      "s": "DSH 对话页脚费用显示插件，依据本地价格表从会话日志聚合计算每轮实际人民币消耗",
+      "k": [
+        "单轮费用",
+        "人民币成本",
+        "cost footer",
+        "价格表",
+        "会话开销",
+        "账单统计"
+      ]
+    },
+    "voidenso/dsh-english-prompt": {
+      "s": "提示词英译插件，使用用户自有模型将输入提示词自动译为英文提交推理，同时保持回答使用用户原语言",
+      "k": [
+        "提示词翻译",
+        "english prompt",
+        "中译英",
+        "多语言推理",
+        "翻译代理",
+        "prompt优化"
+      ]
+    },
+    "swrabbit/dsh-omni-keeper": {
+      "s": "DSH 综合管理插件，集成跨工作区会话搜索、归档回收站、空会话自动整理、统计导出、插件更新检查、桌面通知与备份恢复",
+      "k": [
+        "会话管家",
+        "omni keeper",
+        "会话搜索",
+        "回收站",
+        "插件更新",
+        "备份恢复"
+      ]
+    },
+    "xiaoge480/coopanion-dsh-qzone-diary": {
+      "s": "结合 Ego 浏览器与 Coopanion 扩展的 QQ 空间自动化插件，支持经注入会话自动撰写并发布空间动态日记",
+      "k": [
+        "qq空间",
+        "qzone",
+        "自动发动态",
+        "coopanion",
+        "ego浏览器",
+        "社交自动化"
+      ]
+    },
+    "miopsyduck/dsh-session-manager": {
+      "s": "DSH 轻量会话管理插件，提供单条会话删除、重要会话锁定保护、回收站缓冲与一键恢复能力",
+      "k": [
+        "会话管理",
+        "session manager",
+        "会话锁定",
+        "回收站",
+        "防误删",
+        "会话恢复"
+      ]
+    },
+    "ddt2501/dsh-arupa": {
+      "s": "机制与数据分离的双层人格记忆插件，融合 SQLite 事实记忆、Wiki 人格抽象、按需工具召回与主动对话能力",
+      "k": [
+        "人格记忆",
+        "persona",
+        "sqlite记忆",
+        "wiki抽象",
+        "agent memory",
+        "主动对话"
+      ]
+    },
+    "xian-yu-zhao/dsh-team-deliveries": {
+      "s": "面向多 Agent 团队的结果导向清理插件，提供跨重启持久化的子 Agent 树产出视图与子树级可逆归档恢复",
+      "k": [
+        "多agent团队",
+        "subagent",
+        "子代理树",
+        "结果视图",
+        "可逆归档",
+        "agent teams"
+      ]
+    },
+    "pordlm/dsh-antigravity-bridge": {
+      "s": "将 Antigravity 官方 agy ACP 接入 DeepSeek Harness，无上游代理直连提供任务工具、Web 面板与原生 Gemini 提供方",
+      "k": [
+        "antigravity",
+        "acp",
+        "gemini",
+        "模型提供方",
+        "bridge",
+        "agy"
+      ]
+    },
+    "state-blomm/dsh-skill-forge": {
+      "s": "DSH 左侧栏技能工坊插件，集成已装技能管理、make-skill 创建预设与 GitHub 技能搜索发现",
+      "k": [
+        "技能管理",
+        "skill forge",
+        "创建技能",
+        "github搜索",
+        "左侧栏",
+        "skills"
+      ]
+    },
+    "cccjdbvn/dsh-bridge-to-world": {
+      "s": "DSH QQ 桥接插件，经 OneBot/NapCat 对接固定会话，并扩展网页阅读、搜索、B 站/抖音抽帧看视频、QQ 空间与音频听写",
+      "k": [
+        "qq桥接",
+        "onebot",
+        "napcat",
+        "b站抖音",
+        "视频抽帧",
+        "音频听写"
+      ]
+    },
+    "dshworkspace/dsh-fixes": {
+      "s": "DSH Web 前端交互修复插件，解决输入框多行粘贴异常、输入法高度跳动、Firefox 折行退格及扫光重影问题",
+      "k": [
+        "前端修复",
+        "输入框bug",
+        "firefox兼容",
+        "ime修复",
+        "ui fixes",
+        "交互修复"
+      ]
+    },
+    "not-average-joe/dsh-mindwrite": {
+      "s": "导图写作长文本插件，面向论文、研究报告与方案等结构化长文创作，支持思维导图编排、修订追踪与 DOCX 导出",
+      "k": [
+        "长文写作",
+        "思维导图",
+        "论文报告",
+        "mindwrite",
+        "docx",
+        "修订审校"
+      ]
+    },
+    "g-ty/dsh-restart-refresh": {
+      "s": "DSH 快捷控制插件，在侧栏标志旁提供重启与退出桌面端图标，并在对话右上角增加页面刷新与插件代码热更新按钮",
+      "k": [
+        "快捷重启",
+        "热更新",
+        "hot reload",
+        "页面刷新",
+        "桌面控制",
+        "开发调试"
+      ]
+    },
+    "houyanchao/dsh-chat-exporter": {
+      "s": "DSH 对话导出与长图工具，支持将对话导出为 Markdown、TXT、JSON、CSV、PNG 与 PDF，并可选中消息生成高清截图",
+      "k": [
+        "对话导出",
+        "高清截图",
+        "chat export",
+        "markdown",
+        "pdf导出",
+        "png截图"
+      ]
+    },
+    "xiaochouxia11/dsh-hindsight-workbench": {
+      "s": "Hindsight 记忆工作台插件，为 DeepSeek Harness 提供跨会话长期记忆、选择性学习、任务复盘、Skill 草稿与 AI 知识库",
+      "k": [
+        "长期记忆",
+        "hindsight",
+        "任务复盘",
+        "知识库",
+        "skill草稿",
+        "记忆工作台"
+      ]
+    },
+    "lh1314-china/dsh-yebian": {
+      "s": "面向 DeepSeek Harness 的对话小说与角色扮演创作工作室，支持双房间、按会话与角色隔离记忆、毛玻璃 UI 及本地存储",
+      "k": [
+        "角色扮演",
+        "对话小说",
+        "interactive fiction",
+        "roleplay",
+        "角色记忆",
+        "本地数据"
+      ]
+    },
+    "sysusicily/dsh-context-track": {
+      "s": "DeepSeek Harness 上下文链路追踪插件，将单次 Agent 会话的执行步骤与上下文折叠呈现为可展开树状视图",
+      "k": [
+        "上下文追踪",
+        "链路追踪",
+        "context track",
+        "树状视图",
+        "会话调试",
+        "可观测性"
+      ]
+    },
+    "williamjinq/dsh-artifact": {
+      "s": "DSH 文件交付协议插件，通过 send_artifact 工具在 tool/result meta 中附带结构化描述子以供任意客户端统一渲染",
+      "k": [
+        "文件交付",
+        "artifact",
+        "send_artifact",
+        "协议扩展",
+        "结构化渲染",
+        "客户端渲染"
+      ]
+    },
+    "dkjsiogu-lab/dsh-file-path": {
+      "s": "输入框文件拖拽辅助插件，支持将不受直接上传支持的文件拖入输入框并自动转换为工作区路径引用",
+      "k": [
+        "拖拽路径",
+        "file path",
+        "附件引用",
+        "输入框增强",
+        "工作区路径",
+        "file attachments"
+      ]
+    },
+    "dkjsiogu-lab/dsh-path-browser": {
+      "s": "Web 输入框宿主机文件浏览器插件，支持直接浏览本地文件与目录并快速插入绝对路径",
+      "k": [
+        "文件浏览",
+        "path browser",
+        "绝对路径",
+        "宿主机文件",
+        "输入框增强",
+        "目录选择"
+      ]
+    },
+    "imshangli/dsh-desktop-browser": {
+      "s": "Cordis 启动辅助插件，以无地址栏的浏览器应用模式（--app）打开 DeepSeek Harness Web 界面",
+      "k": [
+        "应用模式",
+        "无地址栏",
+        "app mode",
+        "桌面窗口",
+        "浏览器壳",
+        "cordis"
+      ]
+    },
+    "bingyuanshangdexianmiao/dsp-deepseek-peak": {
+      "s": "DeepSeek API 峰谷计费提示插件，实时展示当前峰谷时段，并在高峰期执行 V4 Pro 任务前弹出二次确认",
+      "k": [
+        "峰谷计费",
+        "高峰确认",
+        "v4 pro",
+        "deepseek api",
+        "费用防护",
+        "peak hours"
+      ]
+    },
+    "tokensapi/tokens_dshwebsearch_code": {
+      "s": "零配置 DeepSeek Harness 联网搜索插件，内置多搜索源自动故障回退机制",
+      "k": [
+        "联网搜索",
+        "web search",
+        "零配置",
+        "自动回退",
+        "多源搜索",
+        "搜索工具"
+      ]
+    },
+    "ceruleancode/dsh-notify": {
+      "s": "通用通知插件，支持应用内 Toast、Windows 原生系统通知，以及在操作中心一键完成工具审批",
+      "k": [
+        "系统通知",
+        "windows toast",
+        "一键审批",
+        "dsh-notify",
+        "操作中心",
+        "消息提醒"
+      ]
+    },
+    "jonah791/dsh-model-test": {
+      "s": "模型与上下文编排评测插件，提供逐字节可验装配单、单轮 Token 与产出质量量化读数及原子回退能力",
+      "k": [
+        "模型评测",
+        "llm evaluation",
+        "上下文测试",
+        "可复现测试",
+        "token计量",
+        "原子回退"
+      ]
+    },
+    "lc69282940/dsh-resend": {
+      "s": "DSH 桌面端重新生成与编辑插件，调用宿主真实 V4 替换协议修改上下文并隐藏旧轮，同时保留完整轨迹与磁盘日志",
+      "k": [
+        "重新生成",
+        "消息编辑",
+        "resend",
+        "v4替换协议",
+        "上下文编辑",
+        "桌面端"
+      ]
+    },
+    "chenxy-dev/collab-canvas": {
+      "s": "人机协作 Markdown 画布插件（话布），AI 通过 canvas_* 工具读写文档，支持版本冲突检测、可撤销历史与本地持久化",
+      "k": [
+        "协作画布",
+        "markdown共写",
+        "collab canvas",
+        "冲突检测",
+        "撤销历史",
+        "文档协作"
+      ]
+    },
+    "ceruleancode/dsh-downloader": {
+      "s": "DSH 智能下载代理插件，自带代理内核实现境外文件自动代理与境内直连，内置 SHA256 校验、大小上限、停滞检测与管理面板",
+      "k": [
+        "下载代理",
+        "智能分流",
+        "downloader",
+        "sha256校验",
+        "内置代理",
+        "网络下载"
+      ]
+    },
+    "wayblink/kanbanplus": {
+      "s": "事件溯源共享看板与多模型持续交付循环工具（/kb、/kb-loop），面向人类与编码 Agent，支持 CLI、MCP、Web UI 与 DSH",
+      "k": [
+        "看板管理",
+        "kanban",
+        "持续交付",
+        "event sourcing",
+        "多模型协作",
+        "mcp"
+      ]
+    },
+    "mosenlab/dsh-deploy-nginx": {
+      "s": "运维门户 Nginx 管理插件，提供站点基础配置管理、TLS 证书状态检查与安全热重载能力",
+      "k": [
+        "nginx",
+        "tls状态",
+        "安全重载",
+        "站点运维",
+        "ops",
+        "web服务器"
+      ]
+    },
+    "mosenlab/dsh-deploy-web": {
+      "s": "Web 应用部署插件，支持将静态站点或反向代理服务快速发布到 /app/<slug>/ 与 /demo/<slug>/ 路径",
+      "k": [
+        "web部署",
+        "静态发布",
+        "反向代理",
+        "deploy",
+        "站点发布",
+        "运维工具"
+      ]
+    },
+    "mosenlab/dsh-manage-server": {
+      "s": "服务器运维概览插件，提供主机状态摘要、告警查看与只读安全基线核查功能",
+      "k": [
+        "服务器管理",
+        "监控告警",
+        "安全基线",
+        "server ops",
+        "只读巡检",
+        "主机概览"
+      ]
+    },
+    "drwang1/dsh-mode-cycle-by-tab": {
+      "s": "快捷键模式切换插件，按 Tab/Shift+Tab 调用官方 /plan 处理器在 normal 与 plan 模式间循环切换且不污染命令历史",
+      "k": [
+        "tab切换",
+        "plan模式",
+        "快捷键",
+        "mode cycle",
+        "输入模式",
+        "效率增强"
+      ]
+    },
+    "ldyty/dsh-context-forgetting": {
+      "s": "模型驱动的上下文遗忘插件，提供 forget 工具、精炼记忆与每轮提醒机制（需配合 DSH 宿主补丁使用）",
+      "k": [
+        "上下文遗忘",
+        "context forgetting",
+        "记忆精炼",
+        "上下文压缩",
+        "宿主补丁",
+        "context management"
+      ]
+    },
+    "minjian-meng/dsh-harness-evolve": {
+      "s": "Harness 自演进插件，引导 DSH 从实际任务中提炼改进策略，经真实重跑验证后热加载生效",
+      "k": [
+        "自演进",
+        "self evolution",
+        "重跑验证",
+        "策略热载",
+        "harness优化",
+        "ai agent"
+      ]
+    },
+    "rushxai/dsh-camera": {
+      "s": "局域网手机扫码传图插件，支持手机拍照或选图后经人工确认将多图合并为单条消息发送至当前 DSH 对话",
+      "k": [
+        "手机传图",
+        "扫码拍照",
+        "局域网传图",
+        "camera",
+        "多图上传",
+        "mobile"
+      ]
+    },
+    "wanghongji0205/dsh-float": {
+      "s": "基于 Electron 的 Windows 桌面悬浮助手插件，用于在系统桌面常驻快速呼出与交互 DeepSeek Harness",
+      "k": [
+        "悬浮助手",
+        "floating assistant",
+        "electron",
+        "windows",
+        "桌面悬浮窗",
+        "快捷呼出"
+      ]
+    },
+    "zhirai-labs/dsh-token-manager": {
+      "s": "ControlX Token 与成本管理插件，提供用量与开销监控、效率分析、自动推理力度调节与可逆上下文压缩",
+      "k": [
+        "token管理",
+        "成本监控",
+        "controlx",
+        "上下文压缩",
+        "推理力度",
+        "可观测性"
+      ]
+    },
+    "starlit-sky-code/dsh-plugin-trim": {
+      "s": "DSH 插件开销与兼容性审计工具，评估已装插件的 Token 占用与兼容状态并生成可回滚的精简方案",
+      "k": [
+        "插件审计",
+        "token开销",
+        "兼容性检查",
+        "plugin trim",
+        "可逆精简",
+        "性能优化"
+      ]
+    },
+    "linghedev/dsh-chat-dock": {
+      "s": "DSH 右侧栏浮动网页对话停靠窗，可嵌入 DeepSeek Chat 等网页对话并支持最新回复镜像与一键插入输入框",
+      "k": [
+        "侧栏聊天",
+        "chat dock",
+        "网页对话",
+        "deepseek chat",
+        "回复镜像",
+        "输入框插入"
+      ]
+    },
+    "lipengdev/dsh-pikachu-pet": {
+      "s": "面向 DeepSeek Harness Web GUI 的非官方皮卡丘桌面宠物装饰插件",
+      "k": [
+        "桌面宠物",
+        "皮卡丘",
+        "pikachu",
+        "desktop pet",
+        "界面装饰",
+        "webui"
+      ]
+    },
+    "andrejzheng/dsh-quadrant-todos": {
+      "s": "DeepSeek Harness Web UI 四象限（艾森豪威尔矩阵）待办事项管理插件",
+      "k": [
+        "四象限待办",
+        "艾森豪威尔矩阵",
+        "todo",
+        "任务管理",
+        "quadrant",
+        "效率工具"
+      ]
+    },
+    "xuduxiu/g0np-evzp-29sf-qe3a_xlab-dsh": {
+      "s": "xLab-DSH 综合工具箱，整合科研协作工作流、多栏工作区布局、明日方舟风格主题与便携式 Windows 安装器",
+      "k": [
+        "工具箱",
+        "科研工作流",
+        "多栏工作区",
+        "明日方舟主题",
+        "windows安装器",
+        "xlab"
+      ]
+    },
+    "williamjinq/dsh-screen": {
+      "s": "macOS 本地屏幕感知插件，允许 DSH Agent 查看当前屏幕内容并按需记录历史视野以回答近期操作回顾问题",
+      "k": [
+        "屏幕感知",
+        "macos",
+        "screen context",
+        "本地隐私",
+        "操作回顾",
+        "视觉上下文"
+      ]
+    },
+    "williamjinq/dsh-native-runtimes": {
+      "s": "原生第三方运行时桥接插件，让 DSH Agent 将子任务委派给本机已安装的 Claude Code、Codex 与 ACP Agent 并持续跟进",
+      "k": [
+        "多agent委派",
+        "claude code",
+        "codex",
+        "acp",
+        "native runtimes",
+        "任务编排"
+      ]
+    },
+    "lanhjun/dsh-peak-trough-visual-plugin": {
+      "s": "DSH 标题栏北京时间峰谷状态胶囊插件，自动联动国务院法定节假日与调休工作日历实时切换显示",
+      "k": [
+        "峰谷胶囊",
+        "标题栏",
+        "法定节假日",
+        "调休日历",
+        "北京时间",
+        "status pill"
+      ]
+    },
+    "0xramin/deepseek-rtl": {
+      "s": "面向 DeepSeek Harness 的波斯语 RTL 排版插件，提供智能双向文本支持、内置 Vazirmatn 字体与 npx 一键安装",
+      "k": [
+        "rtl排版",
+        "波斯语",
+        "双向文本",
+        "bidi",
+        "vazirmatn",
+        "persian"
+      ]
+    },
+    "miorin-chan/dsh-repo-atelier": {
+      "s": "DSH 右侧栏 Git/Jujutsu 仓库工作台，支持变更列表、Diff 查看、泳道提交图、分支标签操作与一键同步上游",
+      "k": [
+        "git面板",
+        "jujutsu",
+        "代码diff",
+        "分支管理",
+        "提交历史图",
+        "右侧栏"
+      ]
+    },
+    "asthestarsfalll/answer-card": {
+      "s": "macOS 通用 AI Agent 置顶悬浮回答卡片，支持 Antigravity、DSH 与 Zed 免切窗审批、作答、追问及全键盘自适应主题控制",
+      "k": [
+        "悬浮卡片",
+        "macos",
+        "免切窗审批",
+        "antigravity",
+        "zed",
+        "键盘控制"
+      ]
+    },
+    "oldcat-cn/dsh-pricing-window": {
+      "s": "DSH 会话标题栏峰谷提示插件，实时标注当前 DeepSeek API 处于高峰或低谷计费窗口",
+      "k": [
+        "峰谷提示",
+        "标题栏",
+        "计费窗口",
+        "pricing window",
+        "deepseek api",
+        "费用状态"
+      ]
+    },
+    "miint-sunny/dsh-desks": {
+      "s": "DSH 桌面端四合一工作台插件集，分别提供会话台、代码评审台、模型用量台与权限管理台",
+      "k": [
+        "桌面工作台",
+        "代码评审",
+        "会话台",
+        "用量台",
+        "权限管理",
+        "dsh desks"
+      ]
+    },
+    "c225820h/dsh-smb": {
+      "s": "SMB/CIFS 共享图片直选插件，可在宿主机直接浏览局域网 NAS 共享目录并将图片附加入输入框而无需先下载到手机",
+      "k": [
+        "smb",
+        "cifs",
+        "nas共享",
+        "局域网图片",
+        "附件直选",
+        "文件共享"
+      ]
+    },
+    "xkshct198570/dsh-tied-memory": {
+      "s": "Whale Memory 本地长期记忆与规则源插件，为 DeepSeek Harness 提供持久化的本地记忆检索与约束规则管理",
+      "k": [
+        "长期记忆",
+        "规则源",
+        "whale memory",
+        "本地记忆",
+        "memory",
+        "rule source"
+      ]
+    },
+    "miorin-chan/dsh-agent-preset-switch": {
+      "s": "会话空闲期 Agent 预设切换插件，支持平滑切换运行模式并在新模式移除或禁用已有插件时给出定向告警",
+      "k": [
+        "预设切换",
+        "agent preset",
+        "模式切换",
+        "插件告警",
+        "会话管理",
+        "session"
+      ]
+    },
+    "howell5/dsh-little-widgets": {
+      "s": "Little Widgets 看板插件，将 DeepSeek Harness 中栏改造为可自由拖拽排布的 Bento 数据卡片墙",
+      "k": [
+        "数据卡片墙",
+        "拖拽看板",
+        "bento",
+        "widgets",
+        "dashboard",
+        "中栏定制"
+      ]
     }
   }
 }
