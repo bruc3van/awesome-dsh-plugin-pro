@@ -51,12 +51,12 @@ As of 2026-12-24 the catalog lists **38,281** verified repositories. Here is the
 ```mermaid
 mindmap
   root((DSH ecosystem 38281))
-    UI and experience · 9536
+    UI and experience · 9535
       Usage and billing panels
       Sidebar workbenches
       Skins and desktop pets
       Notifications and input
-    Agents automation workflows · 6398
+    Agents automation workflows · 6400
       Session and context management
       Scheduled loops and event wakeups
       Approval budget and checkpoints
@@ -67,11 +67,11 @@ mindmap
     Utilities and more · 4271
       Files and encodings
       Format conversion
-    Knowledge and research · 2624
+    Knowledge and research · 2623
       Knowledge bases and cross-session memory
       Deep research
       Academia and math
-    Design media and vision · 2623
+    Design media and vision · 2622
       Image understanding and OCR
       Design canvas and UI restoration
       Speech synthesis and recognition
@@ -87,7 +87,7 @@ mindmap
       Subagents and orchestration boards
       Fleets and agent teams
       Role division and acceptance checks
-    Web and browser · 1249
+    Web and browser · 1250
       Browser bridge and page control
       Web search with citations
       Archiving and web forensics

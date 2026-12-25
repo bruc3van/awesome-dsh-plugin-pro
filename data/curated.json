@@ -26527,7 +26527,17 @@
     "yeahmahao/dsh-fish-notes": "记录浏览过的内容和思考过程，在侧栏中作为小型笔记日志回看",
     "yehuoshun/dsh-agent-man": "新会话首条消息到来时，从同工作区旧会话检索字面命中并注入带来源的回忆。",
     "zhuzhuxie/dsh-job-hunter": "把求职调研固化为技能流程：读简历、收集八项约束、四路并行子代理查政策与岗位，输出带来源链接的报告。",
-    "zzw-lab/llm-workbench": "在桌面工作台统一接入各平台模型、统计 token，并用带时效的 API Key 对外开放 MCP 与 HTTP"
+    "zzw-lab/llm-workbench": "在桌面工作台统一接入各平台模型、统计 token，并用带时效的 API Key 对外开放 MCP 与 HTTP",
+    "PlutoKeating/dsh-lark-bot": "DeepSeek Harness 飞书/Lark 扫码接入机器人：流式卡片、项目工作区、并行任务、多角色 Agent、跨会话通知、对话内模型与密钥管理及崩溃自救守护。",
+    "PerryLink/dsh-library": "Local SQLite document knowledge base for DeepSeek Harness: hybrid semantic+keyword search with diversity re-ranking, citation-aware injection, cite checks and diagnostics (local embedding, zero model downloads).",
+    "ma-pony/deepspider": "AI 原生智能爬虫与 JavaScript 逆向工程平台，基于 DSH、Patchright/CDP 与独立语义运行时，从浏览器证据恢复参数生成逻辑并交付可验证 Solver。",
+    "PerryLink/dsh-composer-history": "Terminal-style input history for the DeepSeek Harness web composer: edge-first arrow navigation with draft/caret restore, local persistence, Ctrl+R reverse search, workspace recall and compaction awareness.",
+    "TecFancy/dsh-deeptutor": "面向 DeepSeek Harness 的 DeepTutor 学习辅助扩展，提供深度讲解、自测题、学习路径规划、个人知识库检索（RAG）与笔记归档。",
+    "jcaiagent7143-ui/linkdigest-mcp": "多平台内容解析 MCP 与 DSH 插件：将小红书、抖音、B站、快手、微博、公众号、TikTok 与 YouTube 链接转为文本，支持视频转文字、图片 OCR、评论与要点提取。",
+    "AKS1st/dock-files": "DSH 文件浏览插件（需 dock 基座）：提供类 VSCode 目录树、新建/重命名/复制粘贴/删除、拖放导入、剪贴板图片粘贴、上传进度条与右键菜单。",
+    "loyalchiiina/dsh-font-enhancer": "DSH 界面字体与配色定制插件（Web + Desktop）：按 15 个区域自定义中英文字体、字号、字重与颜色，支持框选建区、主题切换、自定义字体上传与 128 款共享皮肤。",
+    "Kaiji-Z/dsh-plugin-stardeck": "RTS-style multi-agent orchestration board for DeepSeek Harness: draft acceptance-checked orders from plain language, deploy typed subagents on isolated workspaces with 3D campaign view and append-only event logs.",
+    "NeutronStar714/dsh-budget-watcher": "DeepSeek Harness API 预算监视器插件：悬浮窗实时展示账户余额、当前轮与会话花费及消耗速率，辅助预警并阻断异常高额消耗。"
   },
   "leaderboard_exclusions": {
     "091022yyj/deepseek-harness-desktop": "Kept out of the star board: a desktop shell/launcher/client, not an installable DSH plugin. Stays in the catalog.",

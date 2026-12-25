@@ -4,7 +4,7 @@ DSH 插件全量目录的「Agent、自动化与工作流（N–T）」分册 / 
 
 [← 目录总览 / Catalog index](../CATALOG.md) · [中文首页](../README.md) · [English home](../README_EN.md) · [Star Top 200](../TOP200.md) · [JSON data](../data/repositories.json)
 
-- 本册收录 / Entries in this volume: **1458**
+- 本册收录 / Entries in this volume: **1459**
 - 快照日期 / Snapshot date: **2026-12-24 UTC**
 - 最近人工复核 / Last review merge: **2026-12-25**
 
@@ -68,6 +68,7 @@ DSH 插件全量目录的「Agent、自动化与工作流（N–T）」分册 / 
 | [pan17/dsh-tool-manager](https://github.com/pan17/dsh-tool-manager) | DSH 工具管理插件：按 Agent Preset 开关和分组工具，像 Skill 一样按需加载工具，减少模型上下文占用。 | JavaScript | 17 | MIT | 2026-12-19 |
 | [PerryLink/dsh-output-styles](https://github.com/PerryLink/dsh-output-styles) | Claude Code outputStyles for DeepSeek Harness - session-scoped, durable, runtime-switchable model output styles (/style command, output_style storage domain, systemPrompt injection) | TypeScript | 17 | Apache-2.0 | 2026-11-24 |
 | [Seetraum/harness-session-delete](https://github.com/Seetraum/harness-session-delete) | Deepseek Harness 删除会话 | JavaScript | 17 | MIT | 2026-12-20 |
+| [TecFancy/dsh-deeptutor](https://github.com/TecFancy/dsh-deeptutor) | 面向 DeepSeek Harness 的 DeepTutor 学习辅助扩展，提供深度讲解、自测题、学习路径规划、个人知识库检索（RAG）与笔记归档。 | TypeScript | 17 | MIT | 2026-12-22 |
 | [TsFreddie/dsh-compaction-instant](https://github.com/TsFreddie/dsh-compaction-instant) | LLM-free lossless* compaction engine for DeepSeek Harness | JavaScript | 17 | MIT | 2026-10-25 |
 | [titanwings/dsh-plannotator](https://github.com/titanwings/dsh-plannotator) | DSH 计划批注插件：选中计划原文、逐条批注，并把结构化反馈送回 Agent。 / A DSH plan-review plugin for anchored annotations and structured Agent feedback. | TypeScript | 16 | MIT | 2026-12-15 |
 | [Tkingxiao/I-am-Yuike](https://github.com/Tkingxiao/I-am-Yuike) | 一个猫娘人格扮演插件（软破限），去除dsh强制加入的附加提示词，只附带工具链和猫娘基准人格的插件 | JavaScript | 16 | NOASSERTION | 2026-12-09 |

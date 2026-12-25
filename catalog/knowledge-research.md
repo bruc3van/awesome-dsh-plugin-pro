@@ -4,7 +4,7 @@ DSH 插件全量目录的「知识与研究」分册 / The "Knowledge & Research
 
 [← 目录总览 / Catalog index](../CATALOG.md) · [中文首页](../README.md) · [English home](../README_EN.md) · [Star Top 200](../TOP200.md) · [JSON data](../data/repositories.json)
 
-- 本册收录 / Entries in this volume: **2624**
+- 本册收录 / Entries in this volume: **2623**
 - 快照日期 / Snapshot date: **2026-12-24 UTC**
 - 最近人工复核 / Last review merge: **2026-12-25**
 
@@ -99,7 +99,7 @@ DSH 插件全量目录的「知识与研究」分册 / The "Knowledge & Research
 | [lemoncat7/dsh-knowledge](https://github.com/lemoncat7/dsh-knowledge) | Installable DeepSeek Harness knowledge base plugin | JavaScript | 35 | MIT | 2026-12-24 |
 | [linner1224/dsh-video-coursemap](https://github.com/linner1224/dsh-video-coursemap) | 视频课程知识地图 Agent（DeepSeek Harness 插件） | JavaScript | 35 | MIT | 2026-12-22 |
 | [omdsh-dev/dsh-deep-research](https://github.com/omdsh-dev/dsh-deep-research) | Adaptive deep-research orchestrator plugin for DeepSeek Harness (official workflow engine, cybernetics/information-theory design) | TypeScript | 35 | MIT | 2026-12-11 |
-| [PerryLink/dsh-library](https://github.com/PerryLink/dsh-library) | Local document knowledge base for DeepSeek Harness: library_add/remove/list, hybrid semantic+keyword library_search with diversity re-ranking, relevance filtering and lost-in-the-middle avoidance, citation-aware injection, library_cite_check and library_diagnose — SQLite-backed index via the storage domain, local embedding, zero model downloads. | JavaScript | 35 | Apache-2.0 | 2026-12-21 |
+| [PerryLink/dsh-library](https://github.com/PerryLink/dsh-library) | Local SQLite document knowledge base for DeepSeek Harness: hybrid semantic+keyword search with diversity re-ranking, citation-aware injection, cite checks and diagnostics (local embedding, zero model downloads). | JavaScript | 35 | Apache-2.0 | 2026-12-21 |
 | [lovezi0/dsh-memory-palace](https://github.com/lovezi0/dsh-memory-palace) | 把 WorkBuddy 的文件式记忆系统移植进 DeepSeek Harness —— 为 Harness 提供跨会话持久化、人类可直接编辑的 Markdown 记忆。 | JavaScript | 33 | MIT | 2026-12-18 |
 | [Researchzy/Researchzy-academic-skills](https://github.com/Researchzy/Researchzy-academic-skills) | Agent skills for academic research: search 250M real papers, get lawful full text, read papers closely, build Paper Cards, review statistics and draft reviewer responses. For Claude Code, Codex, Cursor and any Agent Skills host. | Python | 33 | Apache-2.0 | 2026-12-24 |
 | [DSH-Raising-Plan/dsh-mnemosyne](https://github.com/DSH-Raising-Plan/dsh-mnemosyne) | Mnemosyne：证据、时间、情境、状态演化、情绪与纠错演化记忆系统 | Python | 32 | AGPL-3.0 | 2026-12-19 |
@@ -144,7 +144,6 @@ DSH 插件全量目录的「知识与研究」分册 / The "Knowledge & Research
 | [ai-tools-mtl/Aurify](https://github.com/ai-tools-mtl/Aurify) | dsh（DeepSeek Harness）的第三方专利撰写插件：先检索中国专利给出「建议写 / 收窄后写 / 不建议写」评估及公开号证据，再走仓库挖掘、访谈、交底书、附图、实验、审查与导出全流程。 | HTML | 17 | — | 2026-12-21 |
 | [bonerush/dsh-obsidian-mem](https://github.com/bonerush/dsh-obsidian-mem) | DeepSeek Harness host plugin that keeps project documents and long-term memory as plain Markdown in a dedicated Obsidian vault. | JavaScript | 17 | MIT | 2026-12-18 |
 | [EarzuChan/DshVibeLearning](https://github.com/EarzuChan/DshVibeLearning) | A Vibe Learning Plugin made for DeepSeek Harness | TypeScript | 17 | MIT | 2026-12-02 |
-| [TecFancy/dsh-deeptutor](https://github.com/TecFancy/dsh-deeptutor) | Learning assistant extension for DeepSeek Harness (dsh): brings DeepTutor tutoring to your agent — deep explanations, self-test questions, learning paths, personal knowledge-base search (RAG), and note archiving. \| 面向 DeepSeek Harness 的学习辅助扩展:为 agent 接入 DeepTutor 辅导能力 —— 深度讲解、自测题、学习路径规划、个人知识库检索(RAG)与笔记归档。 | TypeScript | 17 | MIT | 2026-12-22 |
 | [Thanksgiver233/comm-protocol-hub](https://github.com/Thanksgiver233/comm-protocol-hub) | 将分散在 3GPP Release 15~18 的 70+ 条通信协议规范，按 TN/NTN/全息/近远场/混合/安全等 8 个维度结构化整理，为通信工程师和 AI 助手提供一键式协议查询能力。通过三个 DSH 工具（关键词搜索、分类浏览、单条详情），取代人工翻阅数百页 PDF 的繁琐过程，让大模型在通信领域回答更准确、有据可查。本项目填补了通信工程专业知识在 AI 助手中的空白，是首个面向通信领域的 DSH 协议知识库插件。 | TypeScript | 17 | MIT | 2026-12-08 |
 | [toustifer/dsh-harvest](https://github.com/toustifer/dsh-harvest) | DSH 原生多平台深度调研流水线插件：scout多源发现 / deep_research长篇研报 / extract穿透抓取 / verify交叉验证 / audit可信度审计，支持作为原生 Skill 一键调度 | JavaScript | 17 | MIT | 2026-11-21 |
 | [Zilize/parallax-dsh](https://github.com/Zilize/parallax-dsh) | DeepSeek Harness (dsh) plugin for comprehensive arXiv literature search, with Jev-powered AI screening and classification. | TypeScript | 17 | Apache-2.0 | 2026-12-19 |

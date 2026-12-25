@@ -4,7 +4,7 @@ DSH 插件全量目录的「Agent、自动化与工作流（G–M）」分册 / 
 
 [← 目录总览 / Catalog index](../CATALOG.md) · [中文首页](../README.md) · [English home](../README_EN.md) · [Star Top 200](../TOP200.md) · [JSON data](../data/repositories.json)
 
-- 本册收录 / Entries in this volume: **1968**
+- 本册收录 / Entries in this volume: **1969**
 - 快照日期 / Snapshot date: **2026-12-24 UTC**
 - 最近人工复核 / Last review merge: **2026-12-25**
 
@@ -180,6 +180,7 @@ DSH 插件全量目录的「Agent、自动化与工作流（G–M）」分册 / 
 | [HakureiMonika/dsh-better-tips](https://github.com/HakureiMonika/dsh-better-tips) | 更好的DSH报错提示与自动重试 \| Better DSH error messages and automatic retries | JavaScript | 6 | MIT | 2026-12-23 |
 | [i1j/context-assembler-DSH](https://github.com/i1j/context-assembler-DSH) | Context Assembler DSH — DeepSeek Harness 上下文汇编插件：按话题块编排上下文，最大化每 token 互信息密度 | JavaScript | 6 | MIT | 2026-09-12 |
 | [jaaty/dsh-gsd-bundle](https://github.com/jaaty/dsh-gsd-bundle) | A DeepSeek Harness bundle reimplementing opengsd-core (Git Ship Done) as host-plane Cordis plugins, replacing the default agent-loop behaviour with the GSD phase loop. | JavaScript | 6 | MIT | 2026-12-21 |
+| [jcaiagent7143-ui/linkdigest-mcp](https://github.com/jcaiagent7143-ui/linkdigest-mcp) | 多平台内容解析 MCP 与 DSH 插件：将小红书、抖音、B站、快手、微博、公众号、TikTok 与 YouTube 链接转为文本，支持视频转文字、图片 OCR、评论与要点提取。 | Python | 6 | MIT | 2026-12-24 |
 | [jinhuang712/dsh-survey](https://github.com/jinhuang712/dsh-survey) | Questionnaire-style batch questioning plugin for DeepSeek Harness: 10+ questions at once (single/multi/yes-no toggle/compare/open), per-question skip, fullscreen overlay, two-column recap after submit | JavaScript | 6 | MIT | 2026-12-23 |
 | [Jonah-Wu23/dsh-gungnir](https://github.com/Jonah-Wu23/dsh-gungnir) | Lock the goal. Adapt the loop. Prove the hit. | JavaScript | 6 | Apache-2.0 | 2026-10-27 |
 | [jsshwqz/cua-hub](https://github.com/jsshwqz/cua-hub) | Rust multi-engine Computer Use Agent orchestration platform | Rust | 6 | MIT | 2026-12-15 |

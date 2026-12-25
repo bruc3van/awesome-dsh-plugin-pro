@@ -4,7 +4,7 @@ DSH 插件全量目录的「界面与体验（G–L）」分册 / The "UI & Expe
 
 [← 目录总览 / Catalog index](../CATALOG.md) · [中文首页](../README.md) · [English home](../README_EN.md) · [Star Top 200](../TOP200.md) · [JSON data](../data/repositories.json)
 
-- 本册收录 / Entries in this volume: **2271**
+- 本册收录 / Entries in this volume: **2270**
 - 快照日期 / Snapshot date: **2026-12-24 UTC**
 - 最近人工复核 / Last review merge: **2026-12-25**
 
@@ -208,7 +208,6 @@ DSH 插件全量目录的「界面与体验（G–L）」分册 / The "UI & Expe
 | [Lionad-Morotar/dsh-jump](https://github.com/Lionad-Morotar/dsh-jump) | Keyboard jump navigation for the DeepSeek Harness Web GUI: press a chord, type a letter label, and the labelled element is clicked or focused. | TypeScript | 5 | MIT | 2026-11-17 |
 | [lizhouai/dsh-provider-usage](https://github.com/lizhouai/dsh-provider-usage) | Live balance &amp; usage for every LLM provider, one glance away — a draggable floating ball for DeepSeek Harness / dsh 插件：可拖动悬浮用量球，一眼看清所有 Provider 余额与用量 | TypeScript | 5 | MIT | 2026-11-23 |
 | [Loping151/dsh-vibeos](https://github.com/Loping151/dsh-vibeos) | VibeOS inside DeepSeek Harness: the whole web UI becomes a virtual desktop whose app windows are HTML the model writes as you use them. | TypeScript | 5 | NOASSERTION | 2026-12-21 |
-| [loyalchiiina/dsh-font-enhancer](https://github.com/loyalchiiina/dsh-font-enhancer) | DIY your DSH UI: per-region CN/EN font, size, weight, italic, colour (15 calibrated regions), pick-region drag, unified overrides, theme save/switch, random font/colour, one-click cute-font install with progress, upload your own font, 128 shared skins, Web + Desktop. 按区域自定义中英文字体字号字重颜色、框选建区、全局统一、主题保存切换、随机配色、一键装可爱字体的 DSH 界面 DIY 插件。 | JavaScript | 5 | MIT | 2026-12-19 |
 | [loyalchiiina/dsh-model-fold](https://github.com/loyalchiiina/dsh-model-fold) | DSH plugin: model picker grouped by provider — sources listed first, click a source to open its models in a slide-in side panel (or inline fold), double-click a source to switch modes, current-model badge, theme-aware, DOM-only enhancement, zero network requests. 模型选择菜单按来源分组：来源列表+右侧滑出面板/行内折叠双模式+双击切换+当前选中徽标，纯 DOM 增强零网络请求的 DSH 插件。 | JavaScript | 5 | MIT | 2026-12-23 |
 | [lsdt45/dsh-workspace-plus](https://github.com/lsdt45/dsh-workspace-plus) | DSH web plugin: hierarchical workspace tree + time-bucket view + session pinning. Fork of KannaKuron/dsh-better-workspace | TypeScript | 5 | MIT | 2026-11-16 |
 | [lumine-423/dsh-session-popout](https://github.com/lumine-423/dsh-session-popout) | 让你可以从侧边栏拖拽会话，使其成为一个独立窗口，省得来回切换会话的插件！ | JavaScript | 5 | NOASSERTION | 2026-10-21 |

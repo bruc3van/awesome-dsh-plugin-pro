@@ -4,7 +4,7 @@ DSH 插件全量目录的「设计、媒体与视觉」分册 / The "Design, Med
 
 [← 目录总览 / Catalog index](../CATALOG.md) · [中文首页](../README.md) · [English home](../README_EN.md) · [Star Top 200](../TOP200.md) · [JSON data](../data/repositories.json)
 
-- 本册收录 / Entries in this volume: **2623**
+- 本册收录 / Entries in this volume: **2622**
 - 快照日期 / Snapshot date: **2026-12-24 UTC**
 - 最近人工复核 / Last review merge: **2026-12-25**
 
@@ -295,7 +295,6 @@ DSH 插件全量目录的「设计、媒体与视觉」分册 / The "Design, Med
 | [guguthecoder/dsh-tool-see-image](https://github.com/guguthecoder/dsh-tool-see-image) | see_image tool for DSH: lets text-only models 'see' images by routing them to a configurable vision model (default Zhipu GLM-4V-Flash, free) | JavaScript | 6 | MIT | 2026-11-23 |
 | [HaoyanZhang123/dsh-plugin-control-your-capture](https://github.com/HaoyanZhang123/dsh-plugin-control-your-capture) | 按物理像素截屏的 DSH 插件 \| Native-pixel screenshots for DSH | JavaScript | 6 | MIT | 2026-12-21 |
 | [hongxin/tim-3d-studio](https://github.com/hongxin/tim-3d-studio) | AI-native 3D workbench for DeepSeek Harness: exact NURBS, semantic C–C/Loop subdivision, and Sculta watertight solids in one live document shared with the chat agent. | TypeScript | 6 | GPL-3.0 | 2026-12-24 |
-| [jcaiagent7143-ui/linkdigest-mcp](https://github.com/jcaiagent7143-ui/linkdigest-mcp) | Xiaohongshu (RedNote) MCP server &amp; API, Douyin MCP, Bilibili transcript: read 小红书 / 抖音 / B站 / 快手 / 微博 / 公众号, TikTok and YouTube links as text for AI agents. Video to text (视频转文字, 文案提取), image OCR, comments, key points. Hosted MCP, SDKs, 48 agent skills; plugin for DeepSeek Harness (让大肥鱼看懂抖音、B站视频). By LinkDigest. | Python | 6 | MIT | 2026-12-24 |
 | [joeseesun/qiaomu-subcast-dsh](https://github.com/joeseesun/qiaomu-subcast-dsh) | 声渡 · 在 DeepSeek Harness 里听播客、读双语字幕、问单集。 · Podcasts, bilingual transcripts, and episode Q&amp;A for DeepSeek Harness. | TypeScript | 6 | AGPL-3.0 | 2026-12-13 |
 | [KeLearns/dsh-navigation-bar](https://github.com/KeLearns/dsh-navigation-bar) | Piano-key style conversation navigation bar for the DeepSeek Harness web GUI | JavaScript | 6 | MIT | 2026-10-01 |
 | [Leaveing00001/dsh-fusion360](https://github.com/Leaveing00001/dsh-fusion360) | Drive Autodesk Fusion 360 from DeepSeek Harness (DSH) - 13 MCP tools including arbitrary Fusion API Python. Vibe-coded end to end by DSH; every modelling command measured against closed-form volumes. | Python | 6 | MIT | 2026-12-09 |
