@@ -22,6 +22,7 @@ on:
     paths:
       - 'data/approved.json'
       - 'data/curated.json'
+      - 'data/plugin-selection-meta.json'
   workflow_dispatch:
 
 permissions:

@@ -29,7 +29,7 @@ test('one daily mapping job feeds the host index once, then the npm feed', () =>
   assert.ok(!fill.on.workflow_run, 'the mapping job must not form a publication feedback loop')
   assert.deepEqual(fill.on.schedule.map((entry) => entry.cron), ['40 15 * * *'], 'mapping runs once a day, after the snapshot')
   const runs = fill.jobs.fill.steps.map((step) => step.run ?? '').join('\n')
-  assert.match(runs, /catalog-mappings\.mjs [^\n]*--limit 200/)
+  assert.match(runs, /catalog-mappings\.mjs [^\n]*--limit 600[^\n]*--max-new-review 50/)
   assert.match(runs, /expand-mappings\.mjs --fill --size 200/)
   assert.doesNotMatch(runs, /for batch in/, 'one expansion batch per day')
   assert.match(runs, /git add [^\n]*data\/review\/subscription/, 'the subscription review queue is committed with the mappings')
@@ -50,13 +50,18 @@ test('reviewed source changes reach host index first, then cascade to npm feed a
   assert.match(host.jobs['publish-r2']['continue-on-error'], /!startsWith\(inputs\.repair_key, 'r2:'\)/)
   const publish = workflows.get('publish-npm-feed.yml')
   assert.ok(publish.on.workflow_run.workflows.includes(host.name))
+  assert.ok(publish.on.workflow_run.workflows.includes(workflows.get('update-catalog.yml').name))
+  assert.ok(publish.on.workflow_run.workflows.includes(workflows.get('fill-catalog-mappings.yml').name))
   assert.match(publish.jobs.publish.if, /conclusion == 'success'/)
   assert.doesNotMatch(publish.jobs.publish.if, /failure|cancelled|skipped/)
   const gate = publish.jobs.publish.steps.find((step) => step.id === 'release')
   assert.match(gate.run, /git diff --quiet FETCH_HEAD HEAD/)
   assert.match(gate.run, /source-inputs\.mjs/)
+  assert.match(gate.run, /feedPublishable/)
   assert.equal(publish.jobs.publish.steps.find((step) => step.id === 'publish').if, "steps.release.outputs.ready == 'true'")
-  assert.ok(publish.on.push.paths.includes('scripts/safe-market-catalog.mjs'))
+  for (const path of ['data/approved.json', 'data/curated.json', 'data/packages.json', 'data/featured.json', 'scripts/safe-market-catalog.mjs']) {
+    assert.ok(publish.on.push.paths.includes(path), `${path} must trigger decoupled npm feed publication`)
+  }
 })
 
 test('publishers follow main and npm publication is not cancelled midway', () => {
@@ -89,14 +94,16 @@ test('the feed publisher runs only fast data gates; the heavy regression suite g
   for (const file of heavy) assert.ok(!runs.includes(file), `${file} must not run inside the npm publish job`)
   assert.doesNotMatch(runs, /node --test/, 'no regression suite inside the npm publish job')
   assert.match(runs, /publish-npm-feed\.mjs --publish/, 'the publisher (which spawns validate-packages / validate-market-catalog) still runs')
-  // The cap exists to bound a stuck job; it is wider than the old 10 minutes
-  // because the npmmirror verification poll legitimately needs its budget.
-  assert.ok(publish['timeout-minutes'] <= 30, 'the publish job cap must stay bounded even with the mirror-sync poll')
+  // The cap sits above the combined sequential mirror-sync (22m) and jsDelivr
+  // purge (15m) budgets so neither step gets cancelled by the outer job cap.
+  assert.ok(publish['timeout-minutes'] <= 45, 'the publish job cap must stay bounded even with the mirror-sync and purge steps')
   const verify = publish.steps.find((step) => step.name === 'Verify npmmirror serves the published feed')
+  const purge = publish.steps.find((step) => step.name === 'Refresh jsDelivr feed aliases')
   assert.ok(verify, 'the mirror verification step must exist')
+  assert.ok(purge, 'the jsDelivr purge step must exist')
   assert.ok(
-    verify['timeout-minutes'] < publish['timeout-minutes'],
-    'the verification step timeout must sit strictly below the job timeout so a stuck poll fails the step rather than cancelling the job',
+    verify['timeout-minutes'] + purge['timeout-minutes'] < publish['timeout-minutes'],
+    'combined step timeouts must sit strictly below the job timeout so a stuck step fails cleanly rather than cancelling the job',
   )
 
   const curated = workflows.get('validate-curated.yml')
@@ -119,10 +126,12 @@ test('npmmirror sync verification polls the consumer-facing endpoint and fails l
   const publish = workflows.get('publish-npm-feed.yml').jobs.publish
   const publishStep = publish.steps.find((step) => step.run?.includes('publish-npm-feed.mjs --publish'))
   assert.equal(publishStep?.id, 'publish', 'the publish step must export its outputs for the verification step')
+  const verifyStep = publish.steps.find((step) => step.name === 'Verify npmmirror serves the published feed')
+  assert.equal(verifyStep?.env?.FEED_VERSION, '${{ steps.publish.outputs.feed_version }}', 'feed_version passes through env rather than inline interpolation')
   const runs = publish.steps.map((step) => step.run ?? '').join('\n')
   assert.match(
     runs,
-    /await-npm-mirror-sync\.mjs "\$\{\{ steps\.publish\.outputs\.feed_version \}\}"/,
+    /await-npm-mirror-sync\.mjs "\$FEED_VERSION"/,
     'the verification step polls for the exact version the publisher reported',
   )
   const script = readFileSync(new URL('../await-npm-mirror-sync.mjs', import.meta.url), 'utf8')
@@ -164,4 +173,31 @@ test('bot-triggered host market refresh dispatches npm feed publication and rele
   assert.ok(gate, 'release gate step must exist')
   assert.match(gate.run, /completed/)
   assert.match(gate.run, /conclusion" = success/)
+})
+
+test('stage-0 workflow hardening guards selection-meta staging, host-drift issue permissions, and non-overlapping schedules', () => {
+  const update = workflows.get('update-catalog.yml')
+  assert.equal(typeof update.jobs.update['timeout-minutes'], 'number')
+  const updateRuns = update.jobs.update.steps.map((step) => step.run ?? '').join('\n')
+  assert.match(updateRuns, /data\/plugin-selection-meta\.json/, 'rename sync must stage data/plugin-selection-meta.json')
+  const driftJob = update.jobs['report-host-drift']
+  assert.ok(driftJob, 'isolated report-host-drift job must exist')
+  assert.equal(driftJob.permissions?.issues, 'write')
+  assert.equal(driftJob['continue-on-error'], true)
+
+  const fill = workflows.get('fill-catalog-mappings.yml')
+  const fillRuns = fill.jobs.fill.steps.map((step) => step.run ?? '').join('\n')
+  assert.match(fillRuns, /node scripts\/validate-market-catalog\.mjs/, 'mapping job runs the market-catalog gate before committing')
+
+  const host = workflows.get('refresh-host-market.yml')
+  assert.equal(host.on.schedule, undefined, 'refresh-host-market must not collide with the daily snapshot schedule')
+  const publishCheckout = host.jobs.publish.steps.find((step) => String(step.uses ?? '').startsWith('actions/checkout@'))
+  assert.equal(publishCheckout?.with?.['fetch-depth'], 0, 'publish job keeps full history so market-release fast-forwards atomically')
+
+  const reverify = workflows.get('reverify-packages.yml')
+  assert.equal(reverify.permissions?.contents, 'read', 'reverify workflow stays read-only on repository contents')
+  const reverifyReport = reverify.jobs['report-drift']
+  assert.ok(reverifyReport, 'isolated report-drift job must exist on reverify-packages.yml')
+  assert.equal(reverifyReport.permissions?.issues, 'write')
+  assert.equal(reverifyReport['continue-on-error'], true)
 })

@@ -18,6 +18,8 @@ run-name: ${{ inputs.repair_key && format('Repair {0}', inputs.repair_key) || 'P
 on:
   workflow_run:
     workflows:
+      - 'Refresh snapshot and review queue'
+      - 'Fill catalog install mappings'
       - 'Refresh the official DSH market index'
       - 'Refresh V4 npm + npmmirror weekly downloads'
     types:
@@ -30,6 +32,10 @@ on:
   push:
     branches: [main]
     paths:
+      - 'data/approved.json'
+      - 'data/curated.json'
+      - 'data/packages.json'
+      - 'data/featured.json'
       - 'data/catalog-mapping-skips.json'
       - 'data/ecosystem.json'
       - 'data/npm-downloads.json'
@@ -63,10 +69,10 @@ jobs:
     # spawned by publish-npm-feed.mjs) and the npm publish run here. The heavy
     # regression suite (~14 mocked npm publishes, ~20 min) gates code changes in
     # validate-curated.yml on PRs and on pushes to scripts/** and workflows.
-    # The mirror-sync verification poll dominates the budget: npm's own
-    # published-timestamp lag plus the r.cnpmjs.org upstream hop were observed
-    # costing 10-15 minutes before the sync task could even see the version.
-    timeout-minutes: 30
+    # The mirror-sync verification poll (22m) plus the jsDelivr metadata window
+    # and purge verification (15m) run sequentially, so the job timeout sits
+    # strictly above their sum to avoid premature job cancellation.
+    timeout-minutes: 45
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
         with:
@@ -75,20 +81,24 @@ jobs:
         with:
           node-version: 22
           registry-url: 'https://registry.npmjs.org'
-      - name: Verify the subscription release for these inputs
+      - name: Verify the subscription release is valid and blacklist-clean
         id: release
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
           status="$(node scripts/host-market/source-inputs.mjs)"
-          if ! jq -e '.matches' <<< "$status" > /dev/null; then
-            echo "::notice::Waiting for a subscription release built from the current source files."
+          if ! jq -e '.feedPublishable' <<< "$status" > /dev/null; then
+            if jq -e '(.subscriptionBlacklistViolations | length) > 0' <<< "$status" > /dev/null; then
+              echo "::notice::Current subscription index still contains newly blocked repositories; waiting for refresh-host-market."
+            else
+              echo "::notice::Waiting for a valid subscription release on main."
+            fi
             exit 0
           fi
           git fetch --depth=1 origin market-release
           if ! git diff --quiet FETCH_HEAD HEAD -- data/dsh-market-index.json data/dsh-market-index.report.json data/dsh-market-release.json; then
-            echo "::notice::The matching subscription has not reached the market-release branch."
+            echo "::notice::The current subscription snapshot has not reached the market-release branch."
             exit 0
           fi
           run_id="$(jq -er '.runId' <<< "$status")"
@@ -125,7 +135,9 @@ jobs:
       - name: Verify npmmirror serves the published feed
         if: steps.release.outputs.ready == 'true'
         timeout-minutes: 22
-        run: node scripts/await-npm-mirror-sync.mjs "${{ steps.publish.outputs.feed_version }}"
+        env:
+          FEED_VERSION: ${{ steps.publish.outputs.feed_version }}
+        run: node scripts/await-npm-mirror-sync.mjs "$FEED_VERSION"
       # jsDelivr resolves @latest through a version-metadata cache whose upper
       # lag is ten minutes. Purging before that window can cache the previous
       # release as latest again for twelve hours, so the purge is gated on the
@@ -133,4 +145,6 @@ jobs:
       - name: Refresh jsDelivr feed aliases
         if: steps.release.outputs.ready == 'true'
         timeout-minutes: 15
-        run: node scripts/purge-jsdelivr-feed.mjs "${{ steps.publish.outputs.feed_version }}"
+        env:
+          FEED_VERSION: ${{ steps.publish.outputs.feed_version }}
+        run: node scripts/purge-jsdelivr-feed.mjs "$FEED_VERSION"

@@ -2,8 +2,6 @@ name: Refresh the official DSH market index
 run-name: ${{ inputs.repair_key && format('Repair {0}', inputs.repair_key) || 'Refresh the official DSH market index' }}
 
 on:
-  schedule:
-    - cron: '47 14 * * *'
   workflow_run:
     workflows:
       - 'Refresh snapshot and review queue'

@@ -60,15 +60,16 @@ jobs:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           map_all() {
-            node scripts/catalog-mappings.mjs --min-stars "$MIN_STARS" --limit 200 --apply --write-report
+            node scripts/catalog-mappings.mjs --min-stars "$MIN_STARS" --limit 600 --max-new-review 50 --apply --write-report
             node --import ./scripts/host-market/node_modules/tsx/dist/loader.mjs               scripts/host-market/expand-mappings.mjs --fill --size 200 --github-api               --write-pending --label "-$(date -u +%H)b1"
             # The deep pass may have mapped entries the README scan just queued
             # for review; prune those rows immediately instead of carrying a
             # stale queue overnight. This refresh does no scanning/network.
             node scripts/catalog-mappings.mjs --refresh-report --write-report
             # Upgrade active single-package Git mappings whose repos later published verified npm packages.
-            node scripts/upgrade-git-to-npm.mjs --limit 150 --apply
+            node scripts/upgrade-git-to-npm.mjs --limit 300 --apply
             node scripts/validate-packages.mjs
+            node scripts/validate-market-catalog.mjs
           }
           map_all
           declare -f map_all > "$RUNNER_TEMP/map_all.sh"
