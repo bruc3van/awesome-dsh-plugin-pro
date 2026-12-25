@@ -140,6 +140,9 @@ jobs:
       contents: read
       issues: write
     steps:
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7
+        with:
+          node-version: 22
       - name: Create or update host-drift tracking issue
         env:
           GH_TOKEN: ${{ github.token }}
@@ -151,10 +154,24 @@ jobs:
           set -euo pipefail
           gh label create host-drift --color D93F0B --description "DSH host compatibility baseline drift" --force
           title="Host baseline drift: @deepseek-ai/dsh ${HOST_LATEST} vs ${HOST_TAIL}"
-          body="$(printf 'Detected by scheduled host-baseline probe.\n\n- npm `@deepseek-ai/dsh` latest: `%s`\n- `DISCOVERY_HOST_VERSIONS` tail: `%s`\n- Detail: %s\n\nUpdate `scripts/host-market/quality.mjs`, `scripts/host-market/package.json`, and `scripts/host-market/quality.test.mjs` after verifying the release line.' "$HOST_LATEST" "$HOST_TAIL" "$HOST_MESSAGE")"
+          node <<'NODE' > drift-body.md
+          const latest = process.env.HOST_LATEST ?? '';
+          const tail = process.env.HOST_TAIL ?? '';
+          const message = process.env.HOST_MESSAGE ?? '';
+          const lines = [
+            'Detected by scheduled host-baseline probe.',
+            '',
+            `- npm \`@deepseek-ai/dsh\` latest: \`${latest}\``,
+            `- \`DISCOVERY_HOST_VERSIONS\` tail: \`${tail}\``,
+            `- Detail: ${message}`,
+            '',
+            'Update `scripts/host-market/quality.mjs`, `scripts/host-market/package.json`, and `scripts/host-market/quality.test.mjs` after verifying the release line.',
+          ];
+          process.stdout.write(`${lines.join('\n')}\n`);
+          NODE
           existing="$(gh issue list --label host-drift --state open --limit 1 --json number --jq '.[0].number // ""')"
           if [ -n "$existing" ]; then
-            gh issue edit "$existing" --title "$title" --body "$body"
+            gh issue edit "$existing" --title "$title" --body-file drift-body.md
           else
-            gh issue create --label host-drift --title "$title" --body "$body"
+            gh issue create --label host-drift --title "$title" --body-file drift-body.md
           fi
