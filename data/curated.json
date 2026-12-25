@@ -26338,7 +26338,8 @@
     "zycskylove520/dsh-weave": "multi-agents",
     "zyvrel/dsh-prompt-optimizer": "agents-workflows",
     "wlyzqm/DSH-Tool-Interrupt": "agents-workflows",
-    "FuzzyDevil/dsh-language-guard": "agents-workflows"
+    "FuzzyDevil/dsh-language-guard": "agents-workflows",
+    "jackyu118719/dsh-split-sessions": "ui-experience"
   },
   "description_overrides": {
     "43456-awa/dsh-notepad": "钉在 DeepSeek Harness Web GUI 的常驻记事本插件，可拖动、可固定。",
@@ -109796,15 +109797,14 @@
       ]
     },
     "zhangting0228/dsh-opencode-go-hud": {
-      "s": "在桌面右下角提供可拖拽缩放的悬浮仪表盘，展示 OpenCode Go 配额、用量及 DSH 会话花费。",
+      "s": "OpenCode Go 配额、官方 Console 用量花费与 DSH 会话分析悬浮仪表盘插件，支持拖拽缩放、多 Key 配额与 CSV 导出",
       "k": [
-        "仪表盘",
+        "opencode go",
+        "用量监控",
+        "花费仪表盘",
         "hud",
-        "用量",
-        "quota",
-        "opencode",
-        "花费",
-        "dashboard"
+        "配额查询",
+        "csv导出"
       ]
     },
     "zhouxiaoxu0521/dsh-plugin-dingtalk-zhida": {
@@ -111238,6 +111238,17 @@
         "widgets",
         "dashboard",
         "中栏定制"
+      ]
+    },
+    "jackyu118719/dsh-split-sessions": {
+      "s": "DSH 双栏会话页插件，将最近两个会话左右并排显示，支持独立切换会话与对话/轨迹/技能视图、系统监控与余额显示",
+      "k": [
+        "双栏会话",
+        "split sessions",
+        "分屏对话",
+        "并排对比",
+        "系统监控",
+        "余额显示"
       ]
     }
   }
