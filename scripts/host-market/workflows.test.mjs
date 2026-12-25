@@ -191,6 +191,10 @@ test('stage-0 workflow hardening guards selection-meta staging, host-drift issue
 
   const host = workflows.get('refresh-host-market.yml')
   assert.equal(host.on.schedule, undefined, 'refresh-host-market must not collide with the daily snapshot schedule')
+  const cacheStep = host.jobs.refresh.steps.find((step) => String(step.uses ?? '').startsWith('actions/cache@'))
+  assert.ok(cacheStep, 'refresh job restores and saves the cross-run verification cache')
+  const genStep = host.jobs.refresh.steps.find((step) => step.name === 'Generate and validate without write credentials')
+  assert.equal(genStep?.env?.HOST_MARKET_VERIFY_CACHE, 'Temp/host-market-cache/verify-cache.json')
   const publishCheckout = host.jobs.publish.steps.find((step) => String(step.uses ?? '').startsWith('actions/checkout@'))
   assert.equal(publishCheckout?.with?.['fetch-depth'], 0, 'publish job keeps full history so market-release fast-forwards atomically')
 

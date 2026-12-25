@@ -14,6 +14,7 @@ import { fileURLToPath } from 'node:url';
 import { fetchWithRetry, githubHeaders } from './github.mjs';
 import { formatHealSummary, healCuratedOverrides } from './curated-heal.mjs';
 import { formatSelectionMeta } from './build-selection-meta.mjs';
+import { batchReconcileGraphql } from './reconcile-graphql.mjs';
 import { applyRenames, detectIdentityChanges } from './rename-sync.mjs';
 import { loadState, writePending } from './render.mjs';
 import { formatStarAnomalySummary } from './star-anomaly.mjs';
@@ -273,18 +274,34 @@ async function reconcileSnapshot(items, previousRepositories) {
   const renames = [];
   const overrideProbes = [];
   const failures = [];
-  for (const name of candidates.values()) {
-    const result = await fetchRepo(name);
-    if (!result.ok) {
-      failures.push(`${name}: ${result.reason}`);
-      continue;
+  const candidateNames = [...candidates.values()];
+  const { resolved: graphqlResolved, fallback: restCandidates } = await batchReconcileGraphql(
+    candidateNames,
+    { headers: apiHeaders },
+  );
+  if (graphqlResolved.size > 0) {
+    console.log(
+      `GraphQL reconciliation pre-pass resolved ${graphqlResolved.size}/${candidateNames.length} candidates (${restCandidates.length} left for REST).`,
+    );
+  }
+  const restSet = new Set(restCandidates.map((n) => n.toLowerCase()));
+  for (const name of candidateNames) {
+    const slug = name.toLowerCase();
+    let repo;
+    if (!restSet.has(slug) && graphqlResolved.has(slug)) {
+      repo = graphqlResolved.get(slug);
+    } else {
+      const result = await fetchRepo(name);
+      if (!result.ok) {
+        failures.push(`${name}: ${result.reason}`);
+        continue;
+      }
+      repo = result.repo;
     }
-    const repo = result.repo;
     if (!repo || repo.private) {
       overrideProbes.push({ name, status: 'missing' });
       continue;
     }
-    const slug = name.toLowerCase();
     const retained = approvedNames.has(slug) && retainedIds.get(slug) === repo.id;
     if (!repo.topics?.includes('dsh-plugin') && !retained) {
       overrideProbes.push({ name, status: 'missing-topic', currentName: repo.full_name });

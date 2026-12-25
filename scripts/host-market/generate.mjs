@@ -13,6 +13,7 @@ import { applyDownloadMetrics } from './metrics.mjs'
 import { verifyNpmPlugin } from './npm.mjs'
 import { retryOnce } from './retry.mjs'
 import { classifyTarget, readGitTarget } from './git.mjs'
+import { loadVerificationCache, saveVerificationCache } from './verify-cache.mjs'
 import { blockedPluginRepository, rankedRepository, repositorySlug } from './repository-policy.mjs'
 import { isBundle, isPrivate, dshRange } from './vendor/packages.ts'
 import { assertPublishable, MAX_PLUGINS, SELECTION_POLICY, PINNED_SELECTION_POLICY, SUBSCRIPTION_PICK, SUBSCRIPTION_PICK_PRESENTATION, INDEX_TARGET_BYTES } from './policy.mjs'
@@ -684,6 +685,8 @@ async function main() {
   const startedAt = Date.now()
   const raw = await readFile(feedPath)
   const feed = JSON.parse(raw)
+  const cachePath = process.env.HOST_MARKET_VERIFY_CACHE?.trim() || ''
+  const verifyCache = cachePath ? await loadVerificationCache(cachePath) : null
   const evidence = []
   const result = await generateIndex(
     feed,
@@ -704,16 +707,28 @@ async function main() {
       })
       return JSON.parse(body)
     },
-    readGitTarget,
+    (target) => readGitTarget(target, verifyCache ? { cache: verifyCache } : undefined),
     (plugin, packument) =>
-      verifyNpmPlugin(plugin, packument, {
-        // Large-but-valid tarballs need more than the reader's default 60s
-        // on slow registry links; the 64 MiB size cap still applies.
-        timeoutMs: 180_000,
-        maxTarballBytes: 64 * 1024 * 1024,
-      }),
+      verifyNpmPlugin(
+        plugin,
+        packument,
+        {
+          // Large-but-valid tarballs need more than the reader's default 60s
+          // on slow registry links; the 64 MiB size cap still applies.
+          timeoutMs: 180_000,
+          maxTarballBytes: 64 * 1024 * 1024,
+        },
+        verifyCache ? { cache: verifyCache } : undefined,
+      ),
     { targetBytes: INDEX_TARGET_BYTES },
   )
+  if (verifyCache && cachePath) {
+    await saveVerificationCache(cachePath, verifyCache)
+    console.log(
+      `[cache] npm=${verifyCache.stats.npmHits}/${verifyCache.stats.npmHits + verifyCache.stats.npmMisses} ` +
+        `git=${verifyCache.stats.gitHits}/${verifyCache.stats.gitHits + verifyCache.stats.gitMisses} (${cachePath})`,
+    )
+  }
   const verifiedAt = Date.now()
   await mkdir(dirname(resolve(outputPath)), { recursive: true })
   // Pre-trim before fetching npm download metrics so only plugins near the

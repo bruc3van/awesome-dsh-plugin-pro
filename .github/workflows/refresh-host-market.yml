@@ -71,12 +71,21 @@ jobs:
         if: steps.source.outputs.regenerate == 'true'
       - run: node scripts/validate-packages.mjs
         if: steps.source.outputs.regenerate == 'true'
+      - name: Restore cross-run verification cache
+        if: steps.source.outputs.regenerate == 'true'
+        uses: actions/cache@0057852bfaa89a56745cba8c7296529d2fc39830 # v4
+        with:
+          path: Temp/host-market-cache
+          key: host-market-verify-v1-${{ github.run_id }}
+          restore-keys: |
+            host-market-verify-v1-
       - name: Generate and validate without write credentials
         if: steps.source.outputs.regenerate == 'true'
         timeout-minutes: 50
         env:
           GITHUB_TOKEN: ${{ github.token }}
           GH_TOKEN: ${{ github.token }}
+          HOST_MARKET_VERIFY_CACHE: Temp/host-market-cache/verify-cache.json
         run: |
           # Authenticate GitHub HTTPS git lookups with the read-only token so
           # anonymous runner IP rate limits do not turn public repos into 401 prompts.

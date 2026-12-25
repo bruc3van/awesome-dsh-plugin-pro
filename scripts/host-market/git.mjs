@@ -15,6 +15,7 @@ import {
 } from './vendor/packages.ts'
 import { readDisplayMetadata } from './vendor/metadata.ts'
 import { inlineIcon } from './icons.mjs'
+import { gitVerifyCacheKey } from './verify-cache.mjs'
 const run = promisify(execFile)
 const limits = { timeoutMs: 60_000, maxTarballBytes: 64 * 1024 * 1024 }
 export function classifyTarget(spec) {
@@ -154,6 +155,7 @@ export async function readGitTarget(
     transports = ['https'],
     resolve = resolveRef,
     openObjects = withGitObjects,
+    cache,
   } = {},
 ) {
   const diagnostics = [],
@@ -162,6 +164,11 @@ export async function readGitTarget(
   const warn = (reason) =>
     diagnostics.push({ code: 'metadata_warning', status: 'warning', reason })
   const refs = await resolve(target.url, target.ref, transports)
+  const cacheKey = cache ? gitVerifyCacheKey(target, refs.head) : null
+  if (cache && cacheKey) {
+    const cached = cache.getGit(cacheKey)
+    if (cached !== undefined) return cached
+  }
   await openObjects(target.url, refs, transports, limits, async (objects) => {
     const files = await objects.tree(refs.head, '')
     const paths =
@@ -246,5 +253,7 @@ export async function readGitTarget(
       })
     }
   })
-  return { plugins, diagnostics, evidence }
+  const result = { plugins, diagnostics, evidence }
+  if (cache && cacheKey) cache.setGit(cacheKey, result)
+  return result
 }

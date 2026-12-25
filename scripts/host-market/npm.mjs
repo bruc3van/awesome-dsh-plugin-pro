@@ -5,6 +5,7 @@ import { isBundle, isPrivate, dshRange } from './vendor/packages.ts'
 import { readDisplayMetadata } from './vendor/metadata.ts'
 import { inlineIcon } from './icons.mjs'
 import { retryOnce } from './retry.mjs'
+import { npmVerifyCacheKey } from './verify-cache.mjs'
 /** Bounded size and "no tarball in the registry entry" are policy/input failures, not transient. */
 function permanentTarballFailure(error) {
   return /(?:^|: )(?:registry lists no tarball with integrity|(?:unpacked )?tarball exceeds \d+ bytes)$/.test(
@@ -16,7 +17,13 @@ export async function verifyNpmPlugin(
   plugin,
   packument,
   limits = { timeoutMs: 60000, maxTarballBytes: 64 * 1024 * 1024 },
+  { cache } = {},
 ) {
+  const cacheKey = cache ? npmVerifyCacheKey(plugin, packument) : null
+  if (cache && cacheKey) {
+    const cached = cache.getNpm(cacheKey)
+    if (cached !== undefined) return cached
+  }
   const diagnostics = [],
     evidence = [],
     kept = []
@@ -66,7 +73,11 @@ export async function verifyNpmPlugin(
     })
   }
   // Every listed version was excluded: no plugin, diagnostics only (not a fetch failure).
-  if (!kept.length) return { diagnostics, evidence }
+  if (!kept.length) {
+    const excludedResult = { diagnostics, evidence }
+    if (cache && cacheKey) cache.setNpm(cacheKey, excludedResult)
+    return excludedResult
+  }
   const { display, iconFile } = await readDisplayMetadata(
     highest.files,
     highest.manifest,
@@ -82,9 +93,11 @@ export async function verifyNpmPlugin(
     },
   )
   await inlineIcon(display, iconFile, (detail) => diagnostics.push({ name: plugin.name, ...detail }))
-  return {
+  const result = {
     plugin: { name: plugin.name, ...display, versions: kept },
     diagnostics,
     evidence,
   }
+  if (cache && cacheKey) cache.setNpm(cacheKey, result)
+  return result
 }
