@@ -19,6 +19,7 @@ async function fixture(t) {
     await cp(resolve(repo, 'scripts', file), resolve(root, 'scripts', file));
   }
   await cp(resolve(repo, 'scripts/host-market/source-inputs.mjs'), resolve(root, 'scripts/host-market/source-inputs.mjs'));
+  await cp(resolve(repo, 'scripts/host-market/policy.mjs'), resolve(root, 'scripts/host-market/policy.mjs'));
   const hash = (bytes) => createHash('sha256').update(bytes).digest('hex');
   const reportPath = resolve(root, 'data/dsh-market-index.report.json');
   const report = JSON.parse(await readFile(reportPath));
@@ -71,7 +72,23 @@ test('invalid install mappings never reach npm', async (t) => {
   await writeFile(file, JSON.stringify(packages));
   const result = await run(root, 'return {status:404,ok:false}');
   assert.notEqual(result.status, 0);
-  assert.match(result.stderr, /Waiting for a validated subscription.*data\/packages\.json/);
+  assert.match(result.stderr, /install must be/);
+  assert.doesNotMatch(result.stdout, /MOCK_NPM_PUBLISH/);
+});
+
+test('newly blacklisted subscription plugins block decoupled feed publication until host index refreshes', async (t) => {
+  const root = await fixture(t);
+  const index = JSON.parse(await readFile(resolve(root, 'data/dsh-market-index.json'), 'utf8'));
+  const target = index.plugins.find((plugin) => plugin.repository?.url && !plugin.metadata?.labels?.includes('featured'));
+  assert.ok(target, 'fixture must include a non-featured plugin with a repository URL');
+  const slug = target.repository.url.match(/^https:\/\/github\.com\/([^/]+\/[^/#?]+)/i)[1].replace(/\.git$/, '').toLowerCase();
+  const curatedFile = resolve(root, 'data/curated.json');
+  const curated = JSON.parse(await readFile(curatedFile, 'utf8'));
+  curated.excluded_repos[slug] = 'excluded in test';
+  await writeFile(curatedFile, JSON.stringify(curated));
+  const result = await run(root, 'return {status:404,ok:false}');
+  assert.notEqual(result.status, 0);
+  assert.match(result.stderr, /newly blocked repositories/);
   assert.doesNotMatch(result.stdout, /MOCK_NPM_PUBLISH/);
 });
 
@@ -93,8 +110,17 @@ test('first publication, unchanged feed no-op and homepage correction', async (t
   const first = await run(root, 'return {status:404,ok:false}');
   assert.equal(first.status, 0, first.stderr);
   assert.match(first.stdout, /MOCK_NPM_PUBLISH/);
-  assert.deepEqual((await readdir(resolve(root, 'dist-npm/data'))).sort(), ['market-catalog-v4.json', 'packages.json', 'plugin-selection-meta.json', 'web-details-v1.json']);
+  assert.deepEqual(
+    (await readdir(resolve(root, 'dist-npm/data'))).sort(),
+    ['catalog-v5', 'dsh-market-index.json', 'market-catalog-v4.json', 'packages.json', 'plugin-selection-meta.json', 'web-details-v1.json'],
+  );
+  const v5Manifest = JSON.parse(await readFile(resolve(root, 'dist-npm/data/catalog-v5/manifest.json'), 'utf8'));
+  assert.equal(v5Manifest.schema_version, 5);
+  assert.equal(v5Manifest.subscription_path, 'data/dsh-market-index.json');
+  assert.ok(v5Manifest.chunks.length >= 10);
   const manifest = JSON.parse(await readFile(resolve(root, 'dist-npm/package.json'), 'utf8'));
+  assert.match(manifest.feedCatalogV5Sha256, /^[a-f0-9]{64}$/);
+  assert.equal(v5Manifest.feed_version, manifest.version);
   const webDetailsBytes = await readFile(resolve(root, 'dist-npm/data/web-details-v1.json'));
   assert.equal(manifest.feedWebDetailsSha256, createHash('sha256').update(webDetailsBytes).digest('hex'));
   assert.equal(JSON.parse(webDetailsBytes).feedVersion, manifest.version);

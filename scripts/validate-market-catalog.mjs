@@ -7,19 +7,29 @@
 // market exclusion list (market_exclusions / self), the install_status
 // contract, plugin-level copy limits, and the subscription envelope.
 
+import { createHash } from 'node:crypto';
 import { readFile } from 'node:fs/promises';
 import { categoryKeys } from './categories.mjs';
 import { TEXT_LIMITS, cleanText, marketBlockedRepoNames } from './market-pool.mjs';
 import { loadState } from './render.mjs';
-import { buildCompactMarketCatalog, readSafeMarketCatalog } from './safe-market-catalog.mjs';
+import {
+  buildCompactMarketCatalog,
+  buildShardedMarketCatalog,
+  decodeShardedMarketEntry,
+  readSafeMarketCatalog,
+  subscriptionBlockedViolations,
+  V5_MAX_CHUNK_BYTES,
+  V5_SUBSCRIPTION_PATH,
+} from './safe-market-catalog.mjs';
 
 const errors = [];
 const warnings = [];
 
-const [catalog, state, indexBytes] = await Promise.all([
+const [catalog, state, indexBytes, packagesData] = await Promise.all([
   readSafeMarketCatalog(new URL('../', import.meta.url)),
   loadState(),
   readFile(new URL('../data/dsh-market-index.json', import.meta.url)).then((buffer) => buffer.byteLength).catch(() => 0),
+  readFile(new URL('../data/packages.json', import.meta.url), 'utf8').then(JSON.parse),
 ]);
 const approved = new Set(Object.keys(state.approved).map((key) => key.toLowerCase()));
 const approvedDates = new Map(
@@ -44,6 +54,17 @@ if (catalog.repository_count !== catalog.entries.length) {
 }
 if (!Array.isArray(catalog.subscription?.plugins) || catalog.subscription.plugins.length === 0) {
   errors.push('subscription.plugins must be a non-empty array');
+} else {
+  const blockedViolations = subscriptionBlockedViolations(
+    catalog.subscription,
+    state.curated,
+    state.snapshot,
+    catalog.featured,
+    { approved: state.approved, packages: packagesData },
+  );
+  for (const violation of blockedViolations.slice(0, 10)) {
+    errors.push(`subscription plugin "${violation.plugin}" references ${violation.reason} repository "${violation.repo}" — refresh the official index before publishing`);
+  }
 }
 // The editorial shortlist is an explicit endorsement shelf: a pick may be a
 // repository the market rows exclude (the subscription marks such picks
@@ -265,9 +286,12 @@ if (compactCatalog.entries.length !== catalog.entries.length) {
 // so the shipped payload gets an explicit byte budget. The legacy schema-3
 // file was retired on 2026-11-22 (its projection crossed the 24 MB ceiling —
 // AGENTS.md); only the compact schema-4 feed ships.
+// Temporary transition buffer through 2027-01-31 while Schema 5 sharding rolls
+// out across dsh-market-pro and dsh-market-pro.com; warn at 20 MB and cap at
+// 24 MB so daily publication does not halt mid-migration.
 const compactBytes = Buffer.byteLength(`${JSON.stringify(compactCatalog)}\n`, 'utf8');
-const WARN_BYTES = 18 * 1000 * 1000;
-const MAX_BYTES = 20 * 1000 * 1000;
+const WARN_BYTES = 20 * 1000 * 1000;
+const MAX_BYTES = 24 * 1000 * 1000;
 if (compactBytes > MAX_BYTES) {
   errors.push(`compact market-catalog-v4.json is ${compactBytes} bytes — over the ${MAX_BYTES}-byte CDN cap; split or slim it before publishing`);
 } else if (compactBytes > WARN_BYTES) {
@@ -277,6 +301,54 @@ if (indexBytes > 0) {
   const INDEX_LIMIT = 5 * 1024 * 1024;
   const ratio = indexBytes / INDEX_LIMIT;
   if (ratio > 0.9) warnings.push(`subscription index is ${indexBytes} bytes — ${Math.round(ratio * 100)}% of the gateway's 5 MiB limit`);
+}
+
+// Validate the sharded schema-5 projection alongside schema 4.
+const sharded = buildShardedMarketCatalog(catalog);
+if (sharded.manifest.schema_version !== 5) {
+  errors.push(`sharded schema_version must be 5, got ${JSON.stringify(sharded.manifest.schema_version)}`);
+}
+if (sharded.manifest.subscription_path !== V5_SUBSCRIPTION_PATH) {
+  errors.push(`sharded subscription_path must be ${V5_SUBSCRIPTION_PATH}`);
+}
+if (!Array.isArray(sharded.chunks) || sharded.chunks.length === 0) {
+  errors.push('sharded catalog must contain at least one chunk');
+}
+let shardedEntriesTotal = 0;
+let maxChunkBytes = 0;
+let shardedTotalBytes = Buffer.byteLength(`${JSON.stringify(sharded.manifest)}\n`, 'utf8');
+const decodedBySlug = new Map();
+for (const chunk of sharded.chunks) {
+  shardedTotalBytes += chunk.bytes;
+  if (chunk.bytes > maxChunkBytes) maxChunkBytes = chunk.bytes;
+  if (chunk.bytes > V5_MAX_CHUNK_BYTES) {
+    errors.push(`sharded chunk ${chunk.id} is ${chunk.bytes} bytes — exceeds the ${V5_MAX_CHUNK_BYTES}-byte chunk cap`);
+  }
+  const actualSha = createHash('sha256').update(chunk.body, 'utf8').digest('hex');
+  if (actualSha !== chunk.sha256) {
+    errors.push(`sharded chunk ${chunk.id} sha256 mismatch`);
+  }
+  const parsed = JSON.parse(chunk.body);
+  if (!Array.isArray(parsed.entries) || parsed.entries.length !== chunk.count) {
+    errors.push(`sharded chunk ${chunk.id} entry count mismatch`);
+    continue;
+  }
+  shardedEntriesTotal += parsed.entries.length;
+  for (const entry of parsed.entries) {
+    const decoded = decodeShardedMarketEntry(entry, sharded.manifest);
+    decodedBySlug.set(decoded.n.toLowerCase(), decoded);
+  }
+}
+if (shardedEntriesTotal !== compactCatalog.entries.length) {
+  errors.push(`sharded catalog entries (${shardedEntriesTotal}) disagree with schema-4 entries (${compactCatalog.entries.length})`);
+} else {
+  for (const row of compactCatalog.entries) {
+    const decoded = decodedBySlug.get(row.n.toLowerCase());
+    if (!decoded || JSON.stringify(decoded) !== JSON.stringify(row)) {
+      errors.push(`sharded round-trip mismatch for ${row.n}`);
+      break;
+    }
+  }
 }
 
 if (errors.length) {
@@ -291,5 +363,7 @@ console.log(
   `market catalog is valid — ${total} repositories ` +
     `(${counts.command} installable, ${counts.manual} manual, ${counts.none} catalog-only), ` +
     `${catalog.subscription.plugins.length} subscription plugins, ` +
-    `v4=${(compactBytes / 1e6).toFixed(2)} MB (schema 3 retired 2026-11-22), snapshot ${catalog.source_fetched_at}.`,
+    `v4=${(compactBytes / 1e6).toFixed(2)} MB, ` +
+    `v5=${(shardedTotalBytes / 1e6).toFixed(2)} MB across ${sharded.chunks.length} chunks (max ${(maxChunkBytes / 1e6).toFixed(2)} MB), ` +
+    `snapshot ${catalog.source_fetched_at}.`,
 );

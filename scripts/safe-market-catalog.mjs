@@ -10,6 +10,7 @@ import { readFile } from 'node:fs/promises'
 import { catalogRepositories, loadState } from './render.mjs'
 import { buildEntry, categoryForRepo, cleanText, marketBlockedRepoNames, TEXT_LIMITS } from './market-pool.mjs'
 import { packagesBlockFor } from './market-wire.mjs'
+import { SUBSCRIPTION_PICK } from './host-market/policy.mjs'
 import {
   extractDuplicateNpmPackages,
   extractNpmPackageName,
@@ -372,6 +373,309 @@ export function buildCompactMarketCatalog(catalog) {
     ...(catalog.ecosystem === undefined ? {} : { ecosystem: catalog.ecosystem }),
     subscription: catalog.subscription,
   }
+}
+
+export const V5_DEFAULT_CHUNK_BYTES = 2_500_000
+export const V5_MAX_CHUNK_BYTES = 3_000_000
+export const V5_SUBSCRIPTION_PATH = 'data/dsh-market-index.json'
+
+function encodeV5Install(install, repoFullName) {
+  const bareGithub = `https://github.com/${repoFullName.toLowerCase()}`
+  return install === bareGithub ? 1 : install
+}
+
+function decodeV5Install(encoded, repoFullName) {
+  return encoded === 1 ? `https://github.com/${repoFullName.toLowerCase()}` : encoded
+}
+
+function encodeV5Packages(pkg, repoFullName) {
+  if (!pkg) return undefined
+  const hasExtras = Boolean(pkg.requirements?.length || pkg.tasks?.length || pkg.note)
+  if (pkg.mode === 'command' && !hasExtras && Array.isArray(pkg.targets) && pkg.targets.length === 1) {
+    const [only] = pkg.targets
+    if (only.profile === 'web' && !only.note && !only.dshEngine) {
+      return encodeV5Install(only.install, repoFullName)
+    }
+  }
+  const out = {}
+  if (pkg.mode === 'manual') {
+    out.mi = pkg.manual_instructions
+  } else {
+    out.t = pkg.targets.map((target) => {
+      const i = encodeV5Install(target.install, repoFullName)
+      if (target.profile === 'web' && !target.note && !target.dshEngine) return i
+      const item = { i }
+      if (target.profile !== 'web') item.p = target.profile
+      if (target.note) item.n = target.note
+      if (target.dshEngine) item.e = target.dshEngine
+      return item
+    })
+  }
+  if (pkg.requirements?.length) out.r = pkg.requirements
+  if (pkg.tasks?.length) out.tk = pkg.tasks
+  if (pkg.note) out.nt = pkg.note
+  return out
+}
+
+export function decodeShardedPackages(encoded, mode, repoFullName) {
+  if (encoded === undefined) return undefined
+  if (typeof encoded === 'string' || encoded === 1) {
+    return {
+      mode: mode || 'command',
+      targets: [{ profile: 'web', install: decodeV5Install(encoded, repoFullName) }],
+    }
+  }
+  const block = { mode: mode || (encoded.mi ? 'manual' : 'command') }
+  if (block.mode === 'manual') {
+    block.manual_instructions = encoded.mi
+  } else {
+    block.targets = encoded.t.map((item) => {
+      if (typeof item === 'string' || item === 1) {
+        return { profile: 'web', install: decodeV5Install(item, repoFullName) }
+      }
+      const target = {
+        profile: item.p ?? 'web',
+        install: decodeV5Install(item.i, repoFullName),
+      }
+      if (item.n) target.note = item.n
+      if (item.e) target.dshEngine = item.e
+      return target
+    })
+  }
+  if (encoded.r?.length) block.requirements = encoded.r
+  if (encoded.tk?.length) block.tasks = encoded.tk
+  if (encoded.nt) block.note = encoded.nt
+  return block
+}
+
+export function decodeShardedMarketEntry(entry, manifest) {
+  const mode = entry.is ?? 'none'
+  const out = {
+    n: entry.n,
+    d: entry.d,
+    s: entry.s,
+    c: entry.c,
+  }
+  if (entry.p) out.p = entry.p
+  if (entry.a) out.a = entry.a
+  if (Number.isInteger(entry.l)) out.l = manifest.language_table[entry.l]
+  if (Number.isInteger(entry.lic)) out.lic = manifest.license_table[entry.lic]
+  if (entry.b) out.b = entry.b
+  if (mode !== 'none') out.is = mode
+  if (entry.pkg !== undefined) out.pkg = decodeShardedPackages(entry.pkg, mode, entry.n)
+  if (entry.tz) out.tz = entry.tz
+  if (entry.te) out.te = entry.te
+  if (entry.de) out.de = entry.de
+  if (entry.ar) out.ar = entry.ar
+  if (entry.di) out.di = entry.di
+  if (entry.dw !== undefined) out.dw = entry.dw
+  if (entry.dm !== undefined) out.dm = entry.dm
+  return out
+}
+
+/**
+ * Schema 5 sharded projection (`data/catalog-v5/manifest.json` +
+ * `data/catalog-v5/chunks/*.json` + sibling `data/dsh-market-index.json`):
+ * splits entries by category (sub-sharding large categories under 3 MB),
+ * removes embedded subscription payload, dictionary-indexes language/license,
+ * and compacts single-target default-profile packages losslessly.
+ */
+export function buildShardedMarketCatalog(catalog, { maxChunkBytes = V5_DEFAULT_CHUNK_BYTES } = {}) {
+  if (catalog?.schema_version !== 3 || !Array.isArray(catalog.entries)) {
+    throw new Error('buildShardedMarketCatalog requires a schema-3 catalog')
+  }
+  const categoryTable = []
+  const categoryIndex = new Map()
+  const languageTable = []
+  const languageIndex = new Map()
+  const licenseTable = []
+  const licenseIndex = new Map()
+  const byCategory = new Map()
+
+  const intern = (table, indexMap, value) => {
+    let idx = indexMap.get(value)
+    if (idx === undefined) {
+      idx = table.length
+      indexMap.set(value, idx)
+      table.push(value)
+    }
+    return idx
+  }
+
+  for (const row of catalog.entries) {
+    let catIdx = categoryIndex.get(row.category)
+    if (catIdx === undefined) {
+      catIdx = categoryTable.length
+      categoryIndex.set(row.category, catIdx)
+      categoryTable.push([row.category, row.category_zh || row.category, row.category_en || row.category])
+      byCategory.set(catIdx, [])
+    }
+    const compact = {
+      n: row.full_name,
+      d: row.description,
+      s: row.stargazers_count,
+      c: catIdx,
+    }
+    if (row.pushed_at) compact.p = row.pushed_at.slice(0, 10)
+    const addedAt = approvedDayOf(row.added_at)
+    if (addedAt !== '') compact.a = addedAt
+    if (row.language) compact.l = intern(languageTable, languageIndex, row.language)
+    if (row.license) compact.lic = intern(licenseTable, licenseIndex, row.license)
+    if (row.default_branch && row.default_branch !== 'main') compact.b = row.default_branch
+    if (row.install_status && row.install_status !== 'none') compact.is = row.install_status
+    if (row.packages) compact.pkg = encodeV5Packages(row.packages, row.full_name)
+    if (row.title_zh) compact.tz = row.title_zh
+    if (row.title_en) compact.te = row.title_en
+    if (row.description_en) compact.de = row.description_en
+    if (row.archived) compact.ar = 1
+    if (row.disabled) compact.di = 1
+    if (Number.isSafeInteger(row.npm_weekly_downloads) && row.npm_weekly_downloads > 0) {
+      compact.dw = row.npm_weekly_downloads
+      if (
+        Number.isSafeInteger(row.npm_weekly_downloads_mirror) &&
+        row.npm_weekly_downloads_mirror > 0 &&
+        row.npm_weekly_downloads_mirror <= row.npm_weekly_downloads
+      ) {
+        compact.dm = row.npm_weekly_downloads_mirror
+      }
+    }
+    byCategory.get(catIdx).push(compact)
+  }
+
+  const chunks = []
+  const chunkMeta = []
+  for (const [catIdx, rows] of byCategory.entries()) {
+    const catKey = categoryTable[catIdx][0]
+    let part = 0
+    let current = []
+    const emptyBytes = () => Buffer.byteLength(
+      `${JSON.stringify({ schema_version: 5, id: `${catKey}-${part}`, category: catIdx, entries: [] })}\n`,
+      'utf8',
+    )
+    let currentBytes = emptyBytes()
+    const flush = () => {
+      if (current.length === 0) return
+      const id = `${catKey}-${part}`
+      const path = `data/catalog-v5/chunks/${id}.json`
+      const body = `${JSON.stringify({ schema_version: 5, id, category: catIdx, entries: current })}\n`
+      const bytes = Buffer.byteLength(body, 'utf8')
+      const sha256 = createHash('sha256').update(body, 'utf8').digest('hex')
+      chunks.push({ id, category: catIdx, path, count: current.length, bytes, sha256, body })
+      chunkMeta.push({ id, category: catIdx, path, count: current.length, bytes, sha256 })
+      part += 1
+      current = []
+      currentBytes = emptyBytes()
+    }
+    for (const entry of rows) {
+      const entryBytes = Buffer.byteLength(JSON.stringify(entry), 'utf8') + (current.length > 0 ? 1 : 0)
+      if (current.length > 0 && currentBytes + entryBytes > maxChunkBytes) flush()
+      current.push(entry)
+      currentBytes += entryBytes
+    }
+    flush()
+  }
+
+  const manifest = {
+    schema_version: 5,
+    source_fetched_at: catalog.source_fetched_at,
+    source_repo_count: catalog.source_repo_count,
+    repository_count: catalog.entries.length,
+    subscription_sha256: catalog.subscription_sha256,
+    subscription_updated_at: catalog.subscription_updated_at,
+    subscription_path: V5_SUBSCRIPTION_PATH,
+    category_table: categoryTable,
+    language_table: languageTable,
+    license_table: licenseTable,
+    ...(catalog.featured === undefined ? {} : { featured: catalog.featured }),
+    ...(catalog.ecosystem === undefined ? {} : { ecosystem: catalog.ecosystem }),
+    chunks: chunkMeta,
+  }
+  return { manifest, chunks }
+}
+
+// Guard against leaking newly blacklisted or unapproved repositories through a
+// reused subscription index when npm feed publication runs independently of
+// refresh-host-market. Featured repositories mirror generate.mjs exemption.
+export function subscriptionBlockedViolations(
+  index,
+  curated,
+  snapshot,
+  featured = null,
+  { approved = null, packages = null } = {},
+) {
+  const blocked = marketBlockedRepoNames(curated)
+  for (const slug of Object.keys(curated?.excluded_repos || {})) {
+    blocked.add(slug.toLowerCase())
+  }
+  const excludedIds = new Set(
+    Object.keys(curated?.excluded_repo_ids || {}).map(Number).filter((id) => Number.isInteger(id)),
+  )
+  for (const repo of snapshot?.repositories ?? []) {
+    if (excludedIds.has(repo.id) && typeof repo.full_name === 'string') {
+      blocked.add(repo.full_name.toLowerCase())
+    }
+  }
+  const approvedSet = approved
+    ? new Set(Object.keys(approved).map((slug) => slug.toLowerCase()))
+    : null
+  const reposByNpmName = new Map()
+  const reposByGithubSource = new Map()
+  const addLink = (map, key, slug) => {
+    const set = map.get(key) ?? new Set()
+    set.add(slug)
+    map.set(key, set)
+  }
+  if (packages?.entries) {
+    for (const [slug, record] of Object.entries(packages.entries)) {
+      const lowerSlug = slug.toLowerCase()
+      for (const pkg of record?.packages ?? []) {
+        const pkgName = extractNpmPackageName(pkg?.source) ?? extractNpmPackageName(pkg?.install)
+        if (pkgName) addLink(reposByNpmName, pkgName, lowerSlug)
+        const src = typeof pkg?.source === 'string' ? pkg.source.trim() : ''
+        if (src.startsWith('github:')) {
+          const targetSlug = src.slice(7).split('#')[0].replace(/\.git$/i, '').toLowerCase()
+          if (targetSlug) addLink(reposByGithubSource, targetSlug, lowerSlug)
+        }
+      }
+    }
+  }
+  const featuredExempt = new Set([
+    SUBSCRIPTION_PICK.full_name.toLowerCase(),
+    ...(featured?.entries ?? [])
+      .map((entry) => (typeof entry?.full_name === 'string' ? entry.full_name.toLowerCase() : ''))
+      .filter(Boolean),
+  ])
+  const violations = []
+  for (const plugin of index?.plugins ?? []) {
+    const match = plugin?.repository?.url?.match(/^https:\/\/github\.com\/([^/]+\/[^/#?]+)/i)
+    const repoSlug = match ? match[1].replace(/\.git$/, '').toLowerCase() : null
+    const linkedRepos = new Set()
+    if (typeof plugin?.name === 'string') {
+      for (const slug of reposByNpmName.get(plugin.name.toLowerCase()) ?? []) linkedRepos.add(slug)
+    }
+    if (repoSlug) {
+      for (const slug of reposByGithubSource.get(repoSlug) ?? []) linkedRepos.add(slug)
+    }
+    const checkBlocked = new Set([...(repoSlug ? [repoSlug] : []), ...linkedRepos])
+    if ([...checkBlocked].some((slug) => featuredExempt.has(slug))) continue
+    let flagged = false
+    for (const slug of checkBlocked) {
+      if (blocked.has(slug)) {
+        violations.push({ plugin: plugin.name, repo: slug, reason: 'blocked' })
+        flagged = true
+      }
+    }
+    if (flagged || !approvedSet) continue
+    // A subscription plugin is backed by either its own GitHub repository or
+    // an approved catalog repository mapped to that npm/GitHub target.
+    const approvalCandidates = linkedRepos.size > 0
+      ? [...(repoSlug ? [repoSlug] : []), ...linkedRepos]
+      : (repoSlug ? [repoSlug] : [])
+    if (approvalCandidates.length > 0 && !approvalCandidates.some((slug) => approvedSet.has(slug))) {
+      violations.push({ plugin: plugin.name, repo: approvalCandidates[0], reason: 'unapproved' })
+    }
+  }
+  return violations
 }
 
 export async function readSafeMarketCatalog(root) {

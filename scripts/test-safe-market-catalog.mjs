@@ -1,7 +1,15 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
 import { readFile } from 'node:fs/promises'
-import { buildCompactMarketCatalog, buildSafeMarketCatalog, readSafeMarketCatalog } from './safe-market-catalog.mjs'
+import {
+  buildCompactMarketCatalog,
+  buildSafeMarketCatalog,
+  buildShardedMarketCatalog,
+  decodeShardedMarketEntry,
+  readSafeMarketCatalog,
+  subscriptionBlockedViolations,
+  V5_MAX_CHUNK_BYTES,
+} from './safe-market-catalog.mjs'
 import { marketBlockedRepoNames, SELF_EXCLUDED_REPOS, TEXT_LIMITS } from './market-pool.mjs'
 import { catalogRepositories, loadState } from './render.mjs'
 
@@ -232,4 +240,62 @@ test('ecosystem builder rejects invalid categories, duplicate slugs, bad homepag
     ...baseEco,
     entries: [{ ...baseEntry, notice: { level: 'danger', zh: 'x', en: 'y' } }],
   }), /invalid notice/)
+})
+
+test('V5 sharded catalog stays under 3 MB per chunk and round-trips every V4 entry losslessly', async () => {
+  const catalog = await readSafeMarketCatalog(root)
+  const compact = buildCompactMarketCatalog(catalog)
+  const sharded = buildShardedMarketCatalog(catalog)
+  assert.equal(sharded.manifest.schema_version, 5)
+  assert.equal(sharded.manifest.repository_count, compact.entries.length)
+  assert.equal(sharded.manifest.subscription_path, 'data/dsh-market-index.json')
+  assert.ok(sharded.chunks.length >= 10)
+  const decoded = new Map()
+  for (const chunk of sharded.chunks) {
+    assert.ok(chunk.bytes <= V5_MAX_CHUNK_BYTES, `${chunk.id} exceeds 3 MB chunk cap (${chunk.bytes} B)`)
+    const parsed = JSON.parse(chunk.body)
+    for (const entry of parsed.entries) {
+      const restored = decodeShardedMarketEntry(entry, sharded.manifest)
+      decoded.set(restored.n.toLowerCase(), restored)
+    }
+  }
+  assert.equal(decoded.size, compact.entries.length)
+  for (const row of compact.entries) {
+    assert.deepEqual(decoded.get(row.n.toLowerCase()), row, `round-trip mismatch for ${row.n}`)
+  }
+})
+
+test('subscriptionBlockedViolations catches market_exclusions, excluded_repos, unapproved, and package-linked plugins while respecting featured exemptions', async () => {
+  const [state, indexRaw, packages] = await Promise.all([
+    loadState(),
+    readFile(new URL('data/dsh-market-index.json', root), 'utf8'),
+    readFile(new URL('data/packages.json', root), 'utf8').then(JSON.parse),
+  ])
+  const index = JSON.parse(indexRaw)
+  const sample = index.plugins.find((plugin) => plugin.repository?.url && !plugin.metadata?.labels?.includes('featured'))
+  assert.ok(sample, 'expected a non-featured plugin with a repository URL')
+  const slug = sample.repository.url.match(/^https:\/\/github\.com\/([^/]+\/[^/#?]+)/i)[1].replace(/\.git$/, '').toLowerCase()
+  const curatedWithMarketBlock = {
+    ...state.curated,
+    market_exclusions: { ...state.curated.market_exclusions, [slug]: 'newly blocked test entry' },
+  }
+  assert.ok(subscriptionBlockedViolations(index, curatedWithMarketBlock, state.snapshot, null).some((v) => v.repo === slug && v.plugin === sample.name))
+  const curatedWithExcludedRepo = {
+    ...state.curated,
+    excluded_repos: { ...state.curated.excluded_repos, [slug]: 'newly excluded repo test' },
+  }
+  assert.ok(subscriptionBlockedViolations(index, curatedWithExcludedRepo, state.snapshot, null).some((v) => v.repo === slug && v.reason === 'blocked'))
+  const approvedWithoutSlug = Object.fromEntries(Object.entries(state.approved).filter(([key]) => key.toLowerCase() !== slug))
+  assert.ok(
+    subscriptionBlockedViolations(index, state.curated, state.snapshot, null, { approved: approvedWithoutSlug, packages })
+      .some((v) => v.repo === slug && v.reason === 'unapproved'),
+  )
+  const exemptViolations = subscriptionBlockedViolations(
+    index,
+    curatedWithExcludedRepo,
+    state.snapshot,
+    { entries: [{ full_name: slug }] },
+    { approved: approvedWithoutSlug, packages },
+  )
+  assert.ok(!exemptViolations.some((v) => v.repo === slug))
 })

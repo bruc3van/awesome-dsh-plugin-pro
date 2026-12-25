@@ -16,11 +16,13 @@ const propagationAlertMinutes = 360;
 const repositoryApi = 'https://api.github.com/repos/bruc3van/awesome-dsh-plugin-pro';
 const feedPackage = 'awesome-dsh-plugin-feed';
 const catalogPath = 'data/market-catalog-v4.json';
+const catalogV5ManifestPath = 'data/catalog-v5/manifest.json';
 const feedUrls = {
   jsdelivr: `https://cdn.jsdelivr.net/npm/${feedPackage}@latest/${catalogPath}`,
   unpkg: `https://unpkg.com/${feedPackage}@latest/${catalogPath}`,
   websiteProxy: 'https://dsh-market-pro.com/api/catalog-v4.json',
 };
+const catalogV5ManifestUrl = `https://cdn.jsdelivr.net/npm/${feedPackage}@latest/${catalogV5ManifestPath}`;
 const indexUrls = {
   market: 'https://dsh-market-pro.com/index.json',
   bruc3vanDshPlugins: 'https://bruc3van.com/dsh-plugins/index.json',
@@ -150,6 +152,7 @@ function packageSummary(probe) {
     modifiedAt: packument.time?.modified ?? null,
     sourceFetchedAt: packument.versions?.[version]?.feedSourceFetchedAt ?? null,
     subscriptionSha256: packument.versions?.[version]?.feedSubscriptionSha256 ?? null,
+    catalogV5Sha256: packument.versions?.[version]?.feedCatalogV5Sha256 ?? null,
   };
 }
 
@@ -233,11 +236,17 @@ if (npmLatest) {
   const feedSnapshot = published.sourceFetchedAt ?? feedIdentity?.sourceFetchedAt;
   const subscriptionHash = published.subscriptionSha256 ?? feedIdentity?.subscriptionSha256;
   const indexAge = ageMinutes(inputs.indexGeneratedAt);
-  const npmOutdated = inputs.matches && feedSnapshot &&
-    (feedSnapshot !== inputs.snapshotFetchedAt || subscriptionHash !== inputs.indexSha256);
+  // Directory freshness and subscription freshness are decoupled: once the
+  // local subscription is blacklist-clean (feedPublishable), npm latest must
+  // match the latest snapshot even while refresh-host-market is still running;
+  // subscription hash parity is only enforced once inputs.matches is true.
+  const snapshotBehind = inputs.feedPublishable && feedSnapshot && feedSnapshot !== inputs.snapshotFetchedAt;
+  const subscriptionBehind = inputs.matches && subscriptionHash && subscriptionHash !== inputs.indexSha256;
+  const npmOutdated = Boolean(snapshotBehind || subscriptionBehind);
   if (npmOutdated) {
-    recordLag(`npm latest ${npmLatest} is not built from the current snapshot and subscription`,
-      indexAge, `feed:${inputs.inputsDigest}-${inputs.indexSha256}`);
+    const lagAge = snapshotBehind ? snapshotAge : indexAge;
+    recordLag(`npm latest ${npmLatest} is behind the current ${snapshotBehind ? 'snapshot' : 'subscription'}`,
+      lagAge, `feed:${inputs.inputsDigest}-${inputs.indexSha256}`);
   }
   const mirrorRepair = npmOutdated ? undefined : `mirrors:${npmLatest}`;
   for (const [name, catalog] of Object.entries(report.catalogs)) {
@@ -246,6 +255,33 @@ if (npmLatest) {
         published.publishedAgeMinutes, mirrorRepair);
     else if (feedSnapshot && (catalog.sourceFetchedAt !== feedSnapshot || catalog.subscriptionSha256 !== subscriptionHash))
       recordLag(`${name} serves different data for feed ${npmLatest}`, published.publishedAgeMinutes, mirrorRepair);
+  }
+  if (published.catalogV5Sha256) {
+    const v5Manifest = await probeJson(catalogV5ManifestUrl);
+    report.catalogs.jsdelivrV5Manifest = {
+      ok: v5Manifest.ok,
+      status: v5Manifest.status,
+      bytes: v5Manifest.bytes,
+      error: v5Manifest.error,
+      ...catalogSummary(v5Manifest),
+    };
+    if (!v5Manifest.ok) {
+      if (v5Manifest.status === 404) {
+        recordLag(`jsdelivrV5Manifest is not yet served (HTTP 404), npm latest is ${npmLatest}`,
+          published.publishedAgeMinutes, mirrorRepair);
+      } else {
+        failures.push(`jsdelivrV5Manifest: ${v5Manifest.error ?? `HTTP ${v5Manifest.status}`}`);
+      }
+    } else if (v5Manifest.json?.feed_version !== npmLatest) {
+      recordLag(`jsdelivrV5Manifest serves feed ${v5Manifest.json?.feed_version ?? 'unknown'}, npm latest is ${npmLatest}`,
+        published.publishedAgeMinutes, mirrorRepair);
+    } else if (feedSnapshot && (
+      v5Manifest.json?.source_fetched_at !== feedSnapshot ||
+      v5Manifest.json?.subscription_sha256 !== subscriptionHash
+    )) {
+      recordLag(`jsdelivrV5Manifest serves different data for feed ${npmLatest}`,
+        published.publishedAgeMinutes, mirrorRepair);
+    }
   }
   if (report.registries.npmmirror.latest !== npmLatest) {
     recordLag(`npmmirror latest is ${report.registries.npmmirror.latest}, npm latest is ${npmLatest}`,

@@ -1,6 +1,7 @@
 import { createHash } from 'node:crypto'
 import { readFile } from 'node:fs/promises'
 import { pathToFileURL } from 'node:url'
+import { subscriptionBlockedViolations } from '../safe-market-catalog.mjs'
 
 export const inputFiles = {
   snapshot: 'data/repositories.json',
@@ -21,22 +22,36 @@ export async function marketInputStatus() {
     read('data/dsh-market-release.json'),
   ])
   const report = JSON.parse(reportRaw)
+  const index = JSON.parse(indexRaw)
   const release = JSON.parse(releaseRaw)
   const hashes = {}
+  const parsedInputs = {}
   let snapshotFetchedAt
   for (const [name, file] of Object.entries(inputFiles)) {
     const bytes = await read(file)
     hashes[file] = sha256(bytes)
-    if (name === 'snapshot') snapshotFetchedAt = JSON.parse(bytes).fetched_at
+    parsedInputs[name] = JSON.parse(bytes)
+    if (name === 'snapshot') snapshotFetchedAt = parsedInputs.snapshot.fetched_at
   }
   const mismatchedInputs = Object.keys(hashes).filter(
     (file) => hashes[file] !== report.candidateSelection?.sourceSha256?.[file],
   )
   const releaseValid = release.format === 1 && Number.isSafeInteger(release.runId) && release.runId > 0 &&
-    report.fetchFailures === 0 && report.indexSha256 === sha256(indexRaw) &&
+    report.fetchFailures === 0 && report.starSource === 'repository' &&
+    report.indexSha256 === sha256(indexRaw) &&
     release.indexSha256 === report.indexSha256 && release.auditSha256 === sha256(reportRaw)
+  const subscriptionBlacklistViolations = subscriptionBlockedViolations(
+    index,
+    parsedInputs.curated,
+    parsedInputs.snapshot,
+    parsedInputs.featured,
+    { approved: parsedInputs.approved, packages: parsedInputs.packages },
+  )
   return {
-    matches: releaseValid && report.starSource === 'repository' && mismatchedInputs.length === 0,
+    matches: releaseValid && mismatchedInputs.length === 0,
+    releaseValid,
+    feedPublishable: releaseValid && subscriptionBlacklistViolations.length === 0,
+    subscriptionBlacklistViolations,
     inputsDigest: sha256(JSON.stringify(hashes)),
     snapshotSha256: hashes[inputFiles.snapshot],
     snapshotFetchedAt,

@@ -3,7 +3,14 @@
 import { pathToFileURL } from 'node:url';
 
 const PKG_NAME = 'awesome-dsh-plugin-feed';
-const FEED_FILES = ['data/market-catalog-v4.json', 'data/packages.json', 'data/plugin-selection-meta.json'];
+const FEED_FILES = [
+  'data/market-catalog-v4.json',
+  'data/catalog-v5/manifest.json',
+  'data/dsh-market-index.json',
+  'data/packages.json',
+  'data/plugin-selection-meta.json',
+  'data/web-details-v1.json',
+];
 const FEED_ALIASES = [`${PKG_NAME}@latest`, PKG_NAME];
 const DEFAULT_REGISTRY_PACKUMENT = `https://registry.npmjs.org/${PKG_NAME}`;
 const DEFAULT_PURGE_BASE = 'https://purge.jsdelivr.net/npm';
@@ -14,12 +21,41 @@ const VERIFY_DELAY_MS = 30 * 1000;
 const VERIFY_ATTEMPTS = 5;
 const MAX_THROTTLE_WAIT_MS = 5 * 60 * 1000;
 const THROTTLE_PADDING_MS = 5 * 1000;
+const HTTP_RETRY_ATTEMPTS = 3;
+const HTTP_RETRY_BASE_DELAY_MS = 2000;
 
 const realSleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
 
-async function fetchJson(url, fetchImpl, init = {}) {
-  const res = await fetchImpl(url, { signal: AbortSignal.timeout(20000), ...init });
-  if (!res.ok) throw new Error(`HTTP ${res.status} for ${url}`);
+function isRetryableStatus(status) {
+  return status === 408 || status === 429 || status >= 500;
+}
+
+async function fetchWithRetry(url, fetchImpl, { init = {}, attempts = HTTP_RETRY_ATTEMPTS, baseDelayMs = HTTP_RETRY_BASE_DELAY_MS, sleep = realSleep, log = () => {} } = {}) {
+  let lastError;
+  for (let attempt = 1; attempt <= attempts; attempt++) {
+    let res;
+    try {
+      res = await fetchImpl(url, { signal: AbortSignal.timeout(20000), ...init });
+    } catch (error) {
+      lastError = error;
+      if (attempt === attempts) throw lastError;
+      const delayMs = baseDelayMs * (2 ** (attempt - 1));
+      log(`transient network failure for ${url} (attempt ${attempt}/${attempts}: ${lastError.message}); retrying in ${delayMs}ms`);
+      await sleep(delayMs);
+      continue;
+    }
+    if (res.ok) return res;
+    lastError = new Error(`HTTP ${res.status} for ${url}`);
+    if (!isRetryableStatus(res.status) || attempt === attempts) throw lastError;
+    const delayMs = baseDelayMs * (2 ** (attempt - 1));
+    log(`retryable HTTP ${res.status} for ${url} (attempt ${attempt}/${attempts}); retrying in ${delayMs}ms`);
+    await sleep(delayMs);
+  }
+  throw lastError;
+}
+
+async function fetchJson(url, fetchImpl, retryOptions = {}) {
+  const res = await fetchWithRetry(url, fetchImpl, retryOptions);
   return res.json();
 }
 
@@ -32,10 +68,10 @@ export function feedAliasFileUrls(purgeBaseUrl = DEFAULT_PURGE_BASE) {
   return FEED_ALIASES.flatMap((alias) => FEED_FILES.map((file) => `${purgeBaseUrl}/${alias}/${file}`));
 }
 
-async function purgeUrls(urls, fetchImpl) {
+async function purgeUrls(urls, fetchImpl, retryOptions) {
   const results = [];
   for (const url of urls) {
-    const body = await fetchJson(url, fetchImpl);
+    const body = await fetchJson(url, fetchImpl, retryOptions);
     const info = Object.values(body?.paths ?? {})[0] ?? {};
     results.push({
       url,
@@ -46,9 +82,8 @@ async function purgeUrls(urls, fetchImpl) {
   return results;
 }
 
-async function servedVersion(url, fetchImpl) {
-  const res = await fetchImpl(url, { method: 'HEAD', signal: AbortSignal.timeout(20000) });
-  if (!res.ok) throw new Error(`HTTP ${res.status} for ${url}`);
+async function servedVersion(url, fetchImpl, retryOptions) {
+  const res = await fetchWithRetry(url, fetchImpl, { ...retryOptions, init: { method: 'HEAD' } });
   return res.headers.get('x-jsd-version') ?? '';
 }
 
@@ -63,6 +98,8 @@ export async function purgeJsDelivrFeed({
   verifyAttempts = VERIFY_ATTEMPTS,
   maxThrottleWaitMs = MAX_THROTTLE_WAIT_MS,
   throttlePaddingMs = THROTTLE_PADDING_MS,
+  httpRetryAttempts = HTTP_RETRY_ATTEMPTS,
+  httpRetryBaseDelayMs = HTTP_RETRY_BASE_DELAY_MS,
   fetchImpl = fetch,
   sleep = realSleep,
   now = () => Date.now(),
@@ -70,8 +107,9 @@ export async function purgeJsDelivrFeed({
 }) {
   if (!targetVersion) throw new Error('a target version is required');
   const started = now();
+  const retryOptions = { attempts: httpRetryAttempts, baseDelayMs: httpRetryBaseDelayMs, sleep, log };
   return (async () => {
-    const packument = await fetchJson(registryPackumentUrl, fetchImpl);
+    const packument = await fetchJson(registryPackumentUrl, fetchImpl, retryOptions);
     const publishedAt = Date.parse(packument?.time?.[targetVersion] ?? '');
     if (Number.isFinite(publishedAt)) {
       const earliestPurgeAt = publishedAt + minAliasAgeMs;
@@ -88,7 +126,7 @@ export async function purgeJsDelivrFeed({
     let pending = feedAliasFileUrls(purgeBaseUrl);
     const purged = [];
     for (let round = 1; round <= 3 && pending.length; round++) {
-      const results = await purgeUrls(pending, fetchImpl);
+      const results = await purgeUrls(pending, fetchImpl, retryOptions);
       const throttled = results.filter((result) => result.throttled);
       purged.push(...results.filter((result) => !result.throttled).map((result) => result.url));
       if (!throttled.length) {
@@ -110,15 +148,26 @@ export async function purgeJsDelivrFeed({
     if (pending.length) throw new Error('jsDelivr purge did not complete for every feed alias');
 
     await sleep(postPurgeDelayMs);
-    const verifyUrl = `${cdnBaseUrl}/${PKG_NAME}@latest/data/market-catalog-v4.json`;
+    const verifyUrls = [
+      `${cdnBaseUrl}/${PKG_NAME}@latest/data/market-catalog-v4.json`,
+      `${cdnBaseUrl}/${PKG_NAME}@latest/data/catalog-v5/manifest.json`,
+    ];
     let served = '';
     for (let probe = 1; probe <= verifyAttempts; probe++) {
-      try {
-        served = await servedVersion(verifyUrl, fetchImpl);
-      } catch (error) {
-        log(`verification probe ${probe} failed (${error.message})`);
+      let allMatched = true;
+      for (const verifyUrl of verifyUrls) {
+        try {
+          served = await servedVersion(verifyUrl, fetchImpl, retryOptions);
+        } catch (error) {
+          log(`verification probe ${probe} failed for ${verifyUrl} (${error.message})`);
+          served = '';
+        }
+        if (served !== targetVersion) {
+          allMatched = false;
+          break;
+        }
       }
-      if (served === targetVersion) {
+      if (allMatched) {
         return { purged: purged.length, probes: probe, elapsedMs: now() - started };
       }
       if (probe < verifyAttempts) {

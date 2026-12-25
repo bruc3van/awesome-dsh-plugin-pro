@@ -25,7 +25,7 @@ import { appendFileSync } from 'node:fs';
 import { mkdir, readFile, rm, writeFile } from 'node:fs/promises';
 import { dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { buildCompactMarketCatalog, readSafeMarketCatalog } from './safe-market-catalog.mjs';
+import { buildCompactMarketCatalog, buildShardedMarketCatalog, readSafeMarketCatalog } from './safe-market-catalog.mjs';
 import { marketInputStatus } from './host-market/source-inputs.mjs';
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '..');
@@ -37,8 +37,16 @@ const DIST = resolve(root, 'dist-npm');
 
 if (PUBLISH) {
   const status = await marketInputStatus();
-  if (!status.matches) {
-    console.error(`Waiting for a validated subscription for the current input files: ${status.mismatchedInputs.join(', ') || 'release or Star evidence differs'}.`);
+  if (!status.feedPublishable) {
+    if (status.subscriptionBlacklistViolations.length > 0) {
+      const sample = status.subscriptionBlacklistViolations
+        .slice(0, 5)
+        .map((item) => `${item.plugin} (${item.repo})`)
+        .join(', ');
+      console.error(`Waiting for a refreshed subscription index: current index still includes newly blocked repositories (${sample}).`);
+    } else {
+      console.error('Waiting for a valid subscription release: local index, report, or release metadata failed integrity checks.');
+    }
     process.exit(1);
   }
 }
@@ -50,13 +58,18 @@ for (const script of ['validate-packages.mjs', 'validate-market-catalog.mjs']) {
 }
 
 const webDetailsPath = 'data/web-details-v1.json';
-const files = ['data/packages.json', 'data/market-catalog-v4.json', webDetailsPath];
+const files = ['data/packages.json', 'data/market-catalog-v4.json', 'data/catalog-v5/manifest.json', 'data/dsh-market-index.json', webDetailsPath];
 const catalog = await readSafeMarketCatalog(new URL('../', import.meta.url));
 const compactCatalog = buildCompactMarketCatalog(catalog);
-const packagesRaw = await readFile(resolve(root, 'data/packages.json'), 'utf8');
-const selectionMetaRaw = await readFile(resolve(root, 'data/plugin-selection-meta.json'), 'utf8');
+const shardedCatalog = buildShardedMarketCatalog(catalog);
+const [packagesRaw, indexRaw, selectionMetaRaw, webDetailsRaw] = await Promise.all([
+  readFile(resolve(root, 'data/packages.json'), 'utf8'),
+  readFile(resolve(root, 'data/dsh-market-index.json'), 'utf8'),
+  readFile(resolve(root, 'data/plugin-selection-meta.json'), 'utf8'),
+  readFile(resolve(root, webDetailsPath), 'utf8'),
+]);
 const selectionMeta = JSON.parse(selectionMetaRaw);
-const webDetails = JSON.parse(await readFile(resolve(root, webDetailsPath), 'utf8'));
+const webDetails = JSON.parse(webDetailsRaw);
 if (webDetails.schemaVersion !== 1) throw new Error('Invalid web details schema version');
 const detailTypes = { plugins: /^[a-z0-9._-]+\/[a-z0-9._-]+$/, skills: /^[a-z0-9._-]+\/[a-z0-9._-]+\/[a-z0-9._-]+$/, mcp: /^[a-z0-9._-]+$/ };
 for (const [kind, idPattern] of Object.entries(detailTypes)) {
@@ -108,7 +121,19 @@ if (selectionMetaErrors.length) {
 // digest is fixed — including them here would make every rebuild a new
 // version even when nothing in the data changed.
 const catalogContentRaw = `${JSON.stringify(compactCatalog)}\n`;
-const reads = [packagesRaw, catalogContentRaw, selectionMetaRaw, webDetailsContent];
+const shardedManifestContentRaw = `${JSON.stringify(shardedCatalog.manifest)}\n`;
+const catalogV5Sha256 = createHash('sha256')
+  .update([shardedManifestContentRaw, ...shardedCatalog.chunks.map((chunk) => chunk.body)].join('\n'))
+  .digest('hex');
+const reads = [
+  packagesRaw,
+  catalogContentRaw,
+  shardedManifestContentRaw,
+  ...shardedCatalog.chunks.map((chunk) => chunk.body),
+  indexRaw,
+  selectionMetaRaw,
+  webDetailsContent,
+];
 const digest = createHash('sha256').update(reads.join('\n')).digest('hex');
 
 const generatedAt = new Date().toISOString();
@@ -175,7 +200,7 @@ function firstFreePatch(versions, extra = []) {
 }
 
 await rm(DIST, { recursive: true, force: true });
-await mkdir(resolve(DIST, 'data'), { recursive: true });
+await mkdir(resolve(DIST, 'data/catalog-v5/chunks'), { recursive: true });
 
 // The shipped catalog carries its own publish identity so consumers can
 // compare freshness across mirrors that answer at different times
@@ -184,6 +209,10 @@ await mkdir(resolve(DIST, 'data'), { recursive: true });
 // Stamped per attempt because an E409 retry bumps the version.
 function stampedCatalogRaw(version) {
   return `${JSON.stringify({ schema_version: 4, feed_version: version, published_at: generatedAt, ...compactCatalog })}\n`;
+}
+
+function stampedShardedManifestRaw(version) {
+  return `${JSON.stringify({ schema_version: 5, feed_version: version, published_at: generatedAt, ...shardedCatalog.manifest })}\n`;
 }
 
 function stampedSelectionMetaRaw(version) {
@@ -199,6 +228,9 @@ async function writeDataFiles(version) {
   await Promise.all([
     writeFile(resolve(DIST, 'data/packages.json'), packagesRaw),
     writeFile(resolve(DIST, 'data/market-catalog-v4.json'), stampedCatalogRaw(version)),
+    writeFile(resolve(DIST, 'data/dsh-market-index.json'), indexRaw),
+    writeFile(resolve(DIST, 'data/catalog-v5/manifest.json'), stampedShardedManifestRaw(version)),
+    ...shardedCatalog.chunks.map((chunk) => writeFile(resolve(DIST, chunk.path), chunk.body)),
     writeFile(resolve(DIST, 'data/plugin-selection-meta.json'), stampedSelectionMetaRaw(version)),
     writeFile(resolve(DIST, webDetailsPath), stampedWebDetailsRaw(version)),
   ]);
@@ -217,6 +249,7 @@ function writeDist(version) {
     feedGeneratedAt: generatedAt,
     feedSourceFetchedAt: compactCatalog.source_fetched_at,
     feedSubscriptionSha256: compactCatalog.subscription_sha256,
+    feedCatalogV5Sha256: catalogV5Sha256,
     feedWebDetailsSha256: createHash('sha256').update(stampedWebDetailsRaw(version)).digest('hex'),
   };
   return writeFile(resolve(DIST, 'package.json'), `${JSON.stringify(packageJson, null, 2)}\n`);
@@ -241,8 +274,12 @@ async function writeReadme(version) {
     '',
     '| File | What it is |',
     '| --- | --- |',
-    '| `data/market-catalog-v4.json` | Primary compact market catalog (schema 4): dictionary-indexed categories, short row keys, omitted defaults, and no duplicated subscription icons/keywords plus the embedded subscription and editorial shortlist. Sole catalog feed — schema 3 was retired on 2026-11-22 when the projection crossed the 24 MB ceiling (see AGENTS.md). |',
-    '| `data/packages.json` | the hand-maintained install-target source of truth behind every `packages` block |',
+    '| `data/catalog-v5/manifest.json` + `data/catalog-v5/chunks/*.json` | Sharded compact market catalog (schema 5): category-sharded chunks (< 3 MB each), dictionary-indexed categories/languages/licenses, and lossless compact install blocks. Consumers reading chunks over CDN must pin chunk URLs to `@<manifest.feed_version>` to avoid cross-version cache skew. |',
+    '| `data/dsh-market-index.json` | Standalone validated DSH format-1 subscription index referenced by `manifest.subscription_path` and `subscription_sha256` |',
+    '| `data/market-catalog-v4.json` | Legacy compact market catalog (schema 4) kept during the dual-track migration window for existing `dsh-market-pro` clients (schema 3 was retired on 2026-11-22) |',
+    '| `data/packages.json` | Hand-maintained install-target source of truth behind every `packages` block |',
+    '| `data/plugin-selection-meta.json` | Normalized Chinese functional summaries and bilingual search keywords for `/market-pro` AI selection |',
+    '| `data/web-details-v1.json` | Curated bilingual detail content for the `dsh-market-pro.com` website |',
     '',
     '## Fetching',
     '',
@@ -279,6 +316,8 @@ for (let attempt = 1; ; attempt++) {
   console.log(`built ${PKG_NAME}@${version} in dist-npm/ — digest ${digest.slice(0, 12)}…`);
   console.log(`  ${files[0]}: ${Buffer.byteLength(packagesRaw)} bytes`);
   console.log(`  ${files[1]}: ${Buffer.byteLength(stampedCatalogRaw(version))} bytes`);
+  console.log(`  ${files[2]}: ${Buffer.byteLength(stampedShardedManifestRaw(version))} bytes (${shardedCatalog.chunks.length} chunks)`);
+  console.log(`  ${files[3]}: ${Buffer.byteLength(indexRaw)} bytes`);
   console.log(`  ${webDetailsPath}: ${Buffer.byteLength(stampedWebDetailsRaw(version))} bytes`);
 
   if (!PUBLISH) {
