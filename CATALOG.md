@@ -30,7 +30,7 @@ The catalog is split into one volume per category — the full list outgrew GitH
 | [网页与浏览器（N–Z） / Web & Browser (N–Z)](./catalog/web-browser-n-z.md) | 542 |
 | [集成与分享 / Integrations & Sharing](./catalog/integrations-sharing.md) | 2269 |
 | [知识与研究 / Knowledge & Research](./catalog/knowledge-research.md) | 2624 |
-| [开发者工具（A–F） / Developer Tools (A–F)](./catalog/developer-tools.md) | 1680 |
+| [开发者工具（A–F） / Developer Tools (A–F)](./catalog/developer-tools.md) | 1679 |
 | [开发者工具（G–M） / Developer Tools (G–M)](./catalog/developer-tools-g-m.md) | 1883 |
 | [开发者工具（N–S） / Developer Tools (N–S)](./catalog/developer-tools-n-s.md) | 1064 |
 | [开发者工具（T–Z） / Developer Tools (T–Z)](./catalog/developer-tools-t-z.md) | 1444 |
@@ -39,7 +39,7 @@ The catalog is split into one volume per category — the full list outgrew GitH
 | [Agent、自动化与工作流（G–M） / Agents, Automation & Workflows (G–M)](./catalog/agents-workflows-g-m.md) | 1968 |
 | [Agent、自动化与工作流（N–T） / Agents, Automation & Workflows (N–T)](./catalog/agents-workflows-n-t.md) | 1458 |
 | [Agent、自动化与工作流（U–Z） / Agents, Automation & Workflows (U–Z)](./catalog/agents-workflows-u-z.md) | 1202 |
-| [实用工具与其他（A–L） / Utilities & Other (A–L)](./catalog/utilities.md) | 1716 |
+| [实用工具与其他（A–L） / Utilities & Other (A–L)](./catalog/utilities.md) | 1717 |
 | [实用工具与其他（M–Z） / Utilities & Other (M–Z)](./catalog/utilities-m-z.md) | 2554 |
 
 ## Data source

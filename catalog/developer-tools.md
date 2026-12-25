@@ -4,7 +4,7 @@ DSH 插件全量目录的「开发者工具（A–F）」分册 / The "Developer
 
 [← 目录总览 / Catalog index](../CATALOG.md) · [中文首页](../README.md) · [English home](../README_EN.md) · [Star Top 200](../TOP200.md) · [JSON data](../data/repositories.json)
 
-- 本册收录 / Entries in this volume: **1680**
+- 本册收录 / Entries in this volume: **1679**
 - 快照日期 / Snapshot date: **2026-12-24 UTC**
 - 最近人工复核 / Last review merge: **2026-12-25**
 
@@ -914,7 +914,6 @@ DSH 插件全量目录的「开发者工具（A–F）」分册 / The "Developer
 | [2867297362mjb-sketch/dsh-teamorouter](https://github.com/2867297362mjb-sketch/dsh-teamorouter) | TeamoRouter provider for DeepSeek Harness (dsh): one key for Claude, GPT, Gemini, DeepSeek, Kimi, GLM, Qwen and more, with the model list read live from /v1/models. | JavaScript | 0 | MIT | 2026-11-09 |
 | [3133269645/dsh-vault](https://github.com/3133269645/dsh-vault) | DeepSeek Harness 的只写密钥保险库：密钥注入为环境变量，工具输出自动打码 | JavaScript | 0 | MIT | 2026-12-21 |
 | [3223698962/dsh-msys2-bash-executor](https://github.com/3223698962/dsh-msys2-bash-executor) | Standalone configurable MSYS2/UCRT64 and Git Bash executor for DeepSeek Harness, with global or per-preset activation | JavaScript | 0 | MIT | 2026-08-15 |
-| [324641aliyun/dsh-full-permission-real](https://github.com/324641aliyun/dsh-full-permission-real) | DSH bundle: the ????(??) permission mode - no sandbox, no approvals, real elevated Windows administrator PowerShell with no per-command UAC. | JavaScript | 0 | NOASSERTION | 2026-11-13 |
 | [3289192-bot/dsh-cache-bricks](https://github.com/3289192-bot/dsh-cache-bricks) | DeepSeek Harness 缓存命中率与请求活动可视化插件（默认完整版）：请求详情、对话定位、类型翻面与历史回看。已在 DSH 0.1.7-rc.2 测试使用，其他版本不保证兼容。 | TypeScript | 0 | NOASSERTION | 2026-09-27 |
 | [3360474914/dsh-net-doctor](https://github.com/3360474914/dsh-net-doctor) | Find out which layer breaks when a site will not open: DNS, port, TLS, HTTP, or the proxy in between. 中文三行结论 + 一条建议，零依赖，跨平台。 | JavaScript | 0 | MIT | 2026-11-28 |
 | [3360474914/dsh-net-doctor-ai](https://github.com/3360474914/dsh-net-doctor-ai) | dsh-net-doctor AI 版：网络分层诊断 + 代理环境识别 | JavaScript | 0 | MIT | 2026-11-28 |
@@ -1406,7 +1405,7 @@ DSH 插件全量目录的「开发者工具（A–F）」分册 / The "Developer
 | [DeZhou123/dsh-free-model](https://github.com/DeZhou123/dsh-free-model) | Free-model console for DSH: CodeBuddy + WorkBuddy account lanes, local service lanes (OpenCode free tier, FreeLLMAPI gateway, Ollama) with HTTP probes, and 21 bring-your-own-key / keyless channels 鈥?one settings page, three tabs. Channel data is a three-layer catalog so new channels arrive without a release. | JavaScript | 0 | MIT | 2026-11-05 |
 | [dfhxxc666/dsh-llm-mimo](https://github.com/dfhxxc666/dsh-llm-mimo) | Xiaomi MiMo v2.5 adapter for DeepSeek Harness — fixed fork (sanitize tool args, dsh-llm 0.1.1-rc.2, prepareCall, keepalive) | TypeScript | 0 | MIT | 2026-08-27 |
 | [DFLyan/dsh-gpu-lab](https://github.com/DFLyan/dsh-gpu-lab) | GPU Lab for DeepSeek Harness — Real-time multi-node GPU monitoring, training progress tracking, experiment scheduling and SSH node discovery. | JavaScript | 0 | MIT | 2026-12-16 |
-| [Dhappier/dsh-zhixiaohang-connect](https://github.com/Dhappier/dsh-zhixiaohang-connect) | DeepSeek Harness plugin: self-contained ??? (NUAA token.nuaa.edu.cn) provider - in-process gateway with 28 RPM pacing, 429 cooldown retry, circuit breaker, outbound sanitizing and campus-network tunnel. | JavaScript | 0 | AGPL-3.0 | 2026-12-16 |
+| [Dhappier/dsh-zhixiaohang-connect](https://github.com/Dhappier/dsh-zhixiaohang-connect) | 把南航智小航接进模型选择器，进程内网关负责限速、429 重试、熔断与出站脱敏。 | JavaScript | 0 | AGPL-3.0 | 2026-12-16 |
 | [DimonHo/dsh-vpn](https://github.com/DimonHo/dsh-vpn) | Subscription-driven VPN/proxy plugin for DeepSeek Harness | JavaScript | 0 | — | 2026-11-05 |
 | [dingchenhui0618-arch/dsh-changelog-zh](https://github.com/dingchenhui0618-arch/dsh-changelog-zh) | 从真实 git 历史生成两份中文变更日志的 DeepSeek Harness 插件：每条带 commit SHA、分类依据与「已验证/未验证」证据标记，不翻译、不编造。 | JavaScript | 0 | MIT | 2026-10-27 |
 | [dingchenhui0618-arch/dsh-cost-ledger](https://github.com/dingchenhui0618-arch/dsh-cost-ledger) | Auditable token-cost ledger for DeepSeek Harness: per-call model/token/CNY records, hour/day/session aggregates, JSON\|CSV export, dry-run, and manual platform-bill reconciliation. | JavaScript | 0 | MIT | 2026-10-27 |

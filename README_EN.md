@@ -60,11 +60,11 @@ mindmap
       Session and context management
       Scheduled loops and event wakeups
       Approval budget and checkpoints
-    Developer tools · 6071
+    Developer tools · 6070
       Git and diff
       Model gateways and keys
       Debugging and diagnostics
-    Utilities and more · 4270
+    Utilities and more · 4271
       Files and encodings
       Format conversion
     Knowledge and research · 2624

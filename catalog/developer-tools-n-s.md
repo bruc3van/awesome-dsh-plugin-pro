@@ -520,7 +520,7 @@ DSH 插件全量目录的「开发者工具（N–S）」分册 / The "Developer
 | [Sombrer0-1/dsh-git-dashboard](https://github.com/Sombrer0-1/dsh-git-dashboard) | DeepSeek Harness的仓外只读 Git 工作区看板。显示分支与变更摘要，可展开查看文件列表、分支比较，并对小改动做 unified diff 预览。 | JavaScript | 1 | MIT | 2026-08-19 |
 | [songrui111/dsh-agent-bench](https://github.com/songrui111/dsh-agent-bench) | Regression benchmark for DSH agents: run fixed cases in isolated sandboxes and diff two runs. | JavaScript | 1 | MIT | 2026-10-26 |
 | [songrui111/dsh-fine-tune](https://github.com/songrui111/dsh-fine-tune) | DSH plugin: local LoRA/QLoRA fine-tuning with a Web panel — dataset → train → evaluate, GPU or SSH backend. DeepSeek Harness 本地微调插件：数据集→训练→评测，支持本机与远程 GPU。 | JavaScript | 1 | MIT | 2026-11-13 |
-| [Sonnet360/dsh-gigachat-provider](https://github.com/Sonnet360/dsh-gigachat-provider) | GigaChat (Sber) provider for DeepSeek Harness: local OpenAI-compatible gateway with automatic OAuth token refresh. ?????? ?????? ??? ?????????? LLM ? ??????? DSH. | JavaScript | 1 | MIT | 2026-12-12 |
+| [Sonnet360/dsh-gigachat-provider](https://github.com/Sonnet360/dsh-gigachat-provider) | 本机拉起兼容网关对接俄罗斯 GigaChat，自动刷新授权令牌并登记为模型供应商 | JavaScript | 1 | MIT | 2026-12-12 |
 | [soyorinhhh/dsh-cookie-doctor](https://github.com/soyorinhhh/dsh-cookie-doctor) | DSH 桌面版「Web authentication failed」崩溃治理插件：清理堆积的 dsh-auth-* cookie 并阻止复发 | JavaScript | 1 | MIT | 2026-11-10 |
 | [spdw666/dsh-credit-hub](https://github.com/spdw666/dsh-credit-hub) | DSH 原生多平台账号、模型路由、错峰签到、事件通知与额度预测插件 | JavaScript | 1 | MIT | 2026-11-12 |
 | [spike-faye-lei/dsh-harmonyos-arkts](https://github.com/spike-faye-lei/dsh-harmonyos-arkts) | HarmonyOS NEXT / ArkTS development skills plugin for DeepSeek Harness | JavaScript | 1 | NOASSERTION | 2026-09-29 |
@@ -635,7 +635,7 @@ DSH 插件全量目录的「开发者工具（N–S）」分册 / The "Developer
 | [oppnc/dsh-kernel-codex](https://github.com/oppnc/dsh-kernel-codex) | Codex CLI written in DSH form: the OpenAI Codex tool surface re-registered as native DeepSeek Harness tools. | JavaScript | 0 | MIT | 2026-09-12 |
 | [optttt/dsh-auth](https://github.com/optttt/dsh-auth) | deepseek harness web  登录认证插件 | JavaScript | 0 | MIT | 2026-09-12 |
 | [OrangeNekoo/dsh-mcp_and_skills-manager](https://github.com/OrangeNekoo/dsh-mcp_and_skills-manager) | 在DSH中可视化的管理MCP和Skills/Management MCP and Skills visualized in DSH | JavaScript | 0 | Apache-2.0 | 2026-12-02 |
-| [orphiczhou/dsh-mroute](https://github.com/orphiczhou/dsh-mroute) | DSH ???????????????(advisory-only):???????????????????????????????? | TypeScript | 0 | NOASSERTION | 2026-12-21 |
+| [orphiczhou/dsh-mroute](https://github.com/orphiczhou/dsh-mroute) | 按套餐、余额与能力给子会话派发排模型清单，提供模型路由查询、模型同步与派发预检工具，默认只建议不拦截。 | TypeScript | 0 | NOASSERTION | 2026-12-21 |
 | [orphiczhou/dsh-region-probe](https://github.com/orphiczhou/dsh-region-probe) | Read-only Cordis Inspect provider for DeepSeek Harness: which UI regions the running shell actually rendered, their occupancy and geometry, and a failure history for regions that broke and recovered. | JavaScript | 0 | MIT | 2026-10-02 |
 | [orzgithub/dsh-ollama](https://github.com/orzgithub/dsh-ollama) | A plugin to use ollama in Deepseek Harness. | JavaScript | 0 | GPL-3.0 | 2026-10-30 |
 | [osman3n/dsh-auto-git](https://github.com/osman3n/dsh-auto-git) | Value-first auto-commit and multi-account Git push for DeepSeek Harness, outside the main conversation. | JavaScript | 0 | MIT | 2026-12-22 |

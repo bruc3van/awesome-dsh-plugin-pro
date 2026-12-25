@@ -2402,7 +2402,7 @@ DSH 插件全量目录的「实用工具与其他（M–Z）」分册 / The "Uti
 | [yangfei222666-9/dsh-paper-trade](https://github.com/yangfei222666-9/dsh-paper-trade) | Zero-dependency paper-trading CLI for the DeepSeek Harness ecosystem: virtual 100k, hash-chained tamper-evident trade ledger — paper only, never a real brokerage. | Python | 0 | MIT | 2026-10-10 |
 | [yangfei222666-9/memory-auditor](https://github.com/yangfei222666-9/memory-auditor) | Zero-dependency AI memory auditor: flags overclaims, evidence-free completion claims, and duplicate rules. Candidates, not verdicts. | Python | 0 | MIT | 2026-10-10 |
 | [yangjh0127/dsh-stock-quotes-plus](https://github.com/yangjh0127/dsh-stock-quotes-plus) | DeepSeek Harness stock quotes panel with an optional top ticker. | JavaScript | 0 | MIT | 2026-11-16 |
-| [YanLu9/dsh-pdf-academic-translate](https://github.com/YanLu9/dsh-pdf-academic-translate) | DeepSeek Harness ??:PDF ???,???,????(???????????) | Python | 0 | — | 2026-11-19 |
+| [YanLu9/dsh-pdf-academic-translate](https://github.com/YanLu9/dsh-pdf-academic-translate) | 解析 PDF 学术文档并进行翻译，面向论文阅读与跨语言资料处理 | Python | 0 | — | 2026-11-19 |
 | [yanmoren/dsh-whale-letter](https://github.com/yanmoren/dsh-whale-letter) | 鲸鲸信箱 — DeepSeek Harness 插件：本地离线 AI 手写信件，蓝发鲸鱼娘人设，随机延迟回信，牛皮信纸与拆信封仪式 | JavaScript | 0 | NOASSERTION | 2026-11-16 |
 | [YaoleWu/dsh-context-badge](https://github.com/YaoleWu/dsh-context-badge) | Local-first context notes and todos for DeepSeek Harness, with an optional macOS foreground-window companion. | JavaScript | 0 | MIT | 2026-08-17 |
 | [YarXVI/dsh-disaster-recovery](https://github.com/YarXVI/dsh-disaster-recovery) | 忆匣 / Casket：实时快照整个 DSH_HOME、一键回滚与隔离的 DSH 灾备插件（内容寻址去重 · 缺块拒绝恢复 · DSH 起不来也能恢复 · 异地加密副本）。 | JavaScript | 0 | MIT | 2026-10-30 |

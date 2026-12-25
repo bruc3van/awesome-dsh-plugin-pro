@@ -1934,7 +1934,7 @@ DSH 插件全量目录的「集成与分享」分册 / The "Integrations & Shari
 | [Sillykjs/dsh-ntfy](https://github.com/Sillykjs/dsh-ntfy) | DSH 插件：回合结束后向自托管 ntfy 推送一条通知（Host-only bundle） | JavaScript | 0 | MIT | 2026-11-03 |
 | [SilverKurali/dsh-mesh-access](https://github.com/SilverKurali/dsh-mesh-access) | DSH 插件：用手机远程控制电脑上的 DSH。手机浏览器打开就是你在电脑上用的那个界面——同一实例、同一份会话，不用 SSH、不用第二个 dsh（也支持笔记本 / NAS / 电视盒子） | JavaScript | 0 | NOASSERTION | 2026-11-09 |
 | [silverze/dsh-work-plugin](https://github.com/silverze/dsh-work-plugin) | 基于DSH的工作插件 | TypeScript | 0 | MIT | 2026-11-13 |
-| [simonartt/dsh-peerlink](https://github.com/simonartt/dsh-peerlink) | DSH ????:? ZeroTier/??????? DSH ???????,??????????? | JavaScript | 0 | MIT | 2026-12-09 |
+| [simonartt/dsh-peerlink](https://github.com/simonartt/dsh-peerlink) | 把 ZeroTier 或局域网上的其它 DSH 拉进左侧联机区，按对方工作区分组展示并在本机继续那些会话 | JavaScript | 0 | MIT | 2026-12-09 |
 | [simonsxxs/dsh-aa-bridge-doctor](https://github.com/simonsxxs/dsh-aa-bridge-doctor) | Detect &amp; auto-recover Agents Anywhere bridge wedge for DeepSeek Harness — 桥接医生：手机端设备永久离线的自动检测与恢复 | TypeScript | 0 | MIT | 2026-11-09 |
 | [sindo-s/dsh-qq-bot](https://github.com/sindo-s/dsh-qq-bot) | DeepSeek Harness plugin bridging QQ official Bot API to dsh agents (no third-party bot framework) | TypeScript | 0 | MIT | 2026-09-21 |
 | [Sinterdial/HandyHarness](https://github.com/Sinterdial/HandyHarness) | 在手机、平板与浏览器上安全远程操控你的 Harness (目前仅支持DSH) (无任何服务器交互，纯本地服务) | TypeScript | 0 | MIT | 2026-11-21 |
@@ -2072,7 +2072,7 @@ DSH 插件全量目录的「集成与分享」分册 / The "Integrations & Shari
 | [wayblink/dsh-feishu-sync](https://github.com/wayblink/dsh-feishu-sync) | DeepSeek Harness plugin: sync Feishu group messages into local SQLite and browse/search them in a chat-style right-sidebar panel. | JavaScript | 0 | MIT | 2026-12-18 |
 | [waynehamadi/dsh-datacircle](https://github.com/waynehamadi/dsh-datacircle) | DeepSeek Harness plugin: four tools on Datacircle's open API to find the best GTM APIs. No key. | TypeScript | 0 | MIT | 2026-11-29 |
 | [weapon111/dsh-github-plugin](https://github.com/weapon111/dsh-github-plugin) | Give your DeepSeek Harness agent and Web UI one shared GitHub panel and tool — browse, upload, download, copy, and deploy repositories without leaving the harness. | JavaScript | 0 | MIT | 2026-12-22 |
-| [WEATER604/dsh-listen-together](https://github.com/WEATER604/dsh-listen-together) | ??????????:??? cookie ??,????????,??????????,????? DSH ??,??????????? | JavaScript | 0 | MIT | 2026-10-31 |
+| [WEATER604/dsh-listen-together](https://github.com/WEATER604/dsh-listen-together) | 围绕网易云一起听能力进行账号 cookie 配置和音乐共享连接。 | JavaScript | 0 | MIT | 2026-10-31 |
 | [Weaxs/dsh-knot](https://github.com/Weaxs/dsh-knot) | Connect DeepSeek Harness (dsh) directly with any ACP v1 agent, Hermes, OpenClaw, and remote dsh over SSH, Tailscale, or local transports — with a built-in Web UI and read-only MCP sharing. No cloud relay. | TypeScript | 0 | MIT | 2026-11-25 |
 | [weichuangxin420/dsh-codex-bridge](https://github.com/weichuangxin420/dsh-codex-bridge) | DeepSeek Harness Desktop plugin (VPS Codex) for remote SSH Codex sessions with local workspace tools and ORAC integration. | JavaScript | 0 | MIT | 2026-12-12 |
 | [weichuangxin420/dsh-orac](https://github.com/weichuangxin420/dsh-orac) | Run MiniMax Code, VPS Codex, Antigravity CLI, Claude Code CLI, Codex CLI &amp; custom ACP agents inside native DeepSeek Harness sessions. | JavaScript | 0 | MIT | 2026-12-12 |
@@ -2277,7 +2277,7 @@ DSH 插件全量目录的「集成与分享」分册 / The "Integrations & Shari
 | [zyw294/cloud189-mcp](https://github.com/zyw294/cloud189-mcp) | Tianyi Cloud (cloud.189.cn) MCP server + DSH plugin: list, search, download links, upload, mkdir, delete, recycle bin, quota. Zero runtime deps. | JavaScript | 0 | MIT | 2026-11-26 |
 | [zzAbel/dsh-lighthouse-expert](https://github.com/zzAbel/dsh-lighthouse-expert) | 🚀体验轻量云插件 — 腾讯云轻量应用服务器（Lighthouse）连接器 for DeepSeek Harness | JavaScript | 0 | MIT | 2026-12-04 |
 | [zzc775/CoMakeAI-MCP](https://github.com/zzc775/CoMakeAI-MCP) | DeepSeek Harness plugin that exposes CoMake AI (sigmaStar technical Q&amp;A) as an agent tool. | JavaScript | 0 | MIT | 2026-12-16 |
-| [zzw-lab/llm-workbench](https://github.com/zzw-lab/llm-workbench) | LLM ????????????????? token ??????????? SKILLS ?? | JavaScript | 0 | MIT | 2026-12-17 |
+| [zzw-lab/llm-workbench](https://github.com/zzw-lab/llm-workbench) | 在桌面工作台统一接入各平台模型、统计 token，并用带时效的 API Key 对外开放 MCP 与 HTTP | JavaScript | 0 | MIT | 2026-12-17 |
 | [zzx1010010001-wq/dsh-plugin-console-oh](https://github.com/zzx1010010001-wq/dsh-plugin-console-oh) | DSH 控制台：鸿蒙端手机远程使用桌面端 DSH | JavaScript | 0 | — | 2026-11-21 |
 
 ## 其他分册 / Other volumes

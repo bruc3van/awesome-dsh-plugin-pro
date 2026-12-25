@@ -4,7 +4,7 @@ DSH 插件全量目录的「实用工具与其他（A–L）」分册 / The "Uti
 
 [← 目录总览 / Catalog index](../CATALOG.md) · [中文首页](../README.md) · [English home](../README_EN.md) · [Star Top 200](../TOP200.md) · [JSON data](../data/repositories.json)
 
-- 本册收录 / Entries in this volume: **1716**
+- 本册收录 / Entries in this volume: **1717**
 - 快照日期 / Snapshot date: **2026-12-24 UTC**
 - 最近人工复核 / Last review merge: **2026-12-25**
 
@@ -760,6 +760,7 @@ DSH 插件全量目录的「实用工具与其他（A–L）」分册 / The "Uti
 | [2212323/dsh-ssh-gpu-monitor](https://github.com/2212323/dsh-ssh-gpu-monitor) | DeepSeek Harness (DSH) GPU monitor for remote NVIDIA servers over SSH. 在原生右侧栏查看显存、利用率趋势和进程归属。 | Python | 0 | MIT | 2026-12-13 |
 | [240xu/dsh-session-lazy-view](https://github.com/240xu/dsh-session-lazy-view) | DSH web plugin: read-only lazy session viewer — lists sessions (stat-only) and peeks at the last N zstd frames without full decompression. 会话惰性查看器（纯只读） | JavaScript | 0 | MIT | 2026-10-21 |
 | [2744317644/nihongo-lyrics-match](https://github.com/2744317644/nihongo-lyrics-match) | Japanese/Chinese lyric splitter with centralized LRC backups, DSH plugin, interactive HTML report, and CLI. | JavaScript | 0 | MIT | 2026-11-19 |
+| [324641aliyun/dsh-full-permission-real](https://github.com/324641aliyun/dsh-full-permission-real) | 提供无沙箱高权限 PowerShell 运行模式，跳过逐条审批和 UAC 提示 | JavaScript | 0 | NOASSERTION | 2026-11-13 |
 | [3452908025/dsh-go-drink-water](https://github.com/3452908025/dsh-go-drink-water) | dsh-go 原生插件：每轮回复的回合尾注里加一行喝水提醒 | JavaScript | 0 | MIT | 2026-12-13 |
 | [3570479069-ops/dsh-campus-map](https://github.com/3570479069-ops/dsh-campus-map) | DeepSeek Harness 校园 3D 地图插件：高德底图 + 2D/3D 切换 + 待办/行程标记 + 搜索定位 + 路线指引 | JavaScript | 0 | MIT | 2026-11-29 |
 | [3wz/dsh-zh-thinking-prompt](https://github.com/3wz/dsh-zh-thinking-prompt) | DSH 全局 System Prompt 段插件：要求模型全程使用简体中文思考 | JavaScript | 0 | MIT | 2026-12-17 |
@@ -1666,7 +1667,7 @@ DSH 插件全量目录的「实用工具与其他（A–L）」分册 / The "Uti
 | [liuhange789/dsh-prompt-snippets](https://github.com/liuhange789/dsh-prompt-snippets) | Searchable prompt snippet manager: 10 built-in templates, {{placeholder}} fill, categories and tags, JSON import/export, stored in your workspace. No config, no API key.｜可搜索的提示词片段库，10 个内置模板，支持占位符填充 | JavaScript | 0 | MIT | 2026-12-20 |
 | [liuhange789/dsh-quick-copy](https://github.com/liuhange789/dsh-quick-copy) | Export a conversation as a structured document: Markdown, plain text or Word .docx with title and timestamp, keeping code blocks, tables and list levels. No config, no API key.｜把当前对话一键导出为 Markdown、纯文本或真正的 .docx | JavaScript | 0 | MIT | 2026-12-20 |
 | [liuhange789/dsh-run-story](https://github.com/liuhange789/dsh-run-story) | Export one DSH session as a single offline HTML page with keys, emails and absolute paths stripped.｜把一次会话导出为可分享的离线 HTML 复盘页，自动脱敏 | JavaScript | 0 | MIT | 2026-12-20 |
-| [liuhange789/dsh-sop-runner](https://github.com/liuhange789/dsh-sop-runner) | DSH plugin: store SOP self-check. Today's checklist, pass/fail/photo per item, append-only JSONL records, and a plain-text daily report. ?? SOP ????:?????????????????? | JavaScript | 0 | MIT | 2026-11-16 |
+| [liuhange789/dsh-sop-runner](https://github.com/liuhange789/dsh-sop-runner) | 按门店 SOP 生成今日检查清单，逐项记录通过、失败和照片并输出日报 | JavaScript | 0 | MIT | 2026-11-16 |
 | [liuhange789/dsh-store-inspection](https://github.com/liuhange789/dsh-store-inspection) | 门店巡店报告生成 — 预先定义检查项与拍照要求，店长按项上传照片，自动归类问题、生成整改任务（责任人/截止时间），输出可打印可转发的巡店报告。纯本地，不做 AI 识图。 | JavaScript | 0 | MIT | 2026-12-07 |
 | [liuhange789/dsh-supplier-reconciler](https://github.com/liuhange789/dsh-supplier-reconciler) | 供应商对账差异标记 — 导入送货单、发票、采购订单三组数据，按单号精确匹配，单号缺失时按供应商+金额+日期模糊匹配，自动输出漏发票、金额差异、日期延迟、数量差异清单，对得上的自动过。 | JavaScript | 0 | MIT | 2026-12-07 |
 | [liuhange789/dsh-wechat-deal-logger](https://github.com/liuhange789/dsh-wechat-deal-logger) | 微信熟人交易留痕整理：粘贴聊天片段，提取对方、事项、金额与约定时间，存本地 SQLite，可关键词检索。 | JavaScript | 0 | MIT | 2026-12-07 |

@@ -646,7 +646,7 @@ DSH 插件全量目录的「网页与浏览器（A–M）」分册 / The "Web & 
 | [liangdabiao/dsh-douyin-ai-feed](https://github.com/liangdabiao/dsh-douyin-ai-feed) | AI 抖音日报 · dsh 插件：每日扫描抖音热门作品，type/topic 两轮自动聚类、互动量排序、深色青风 HTML 日报（封面图/作品直链）+ 侧栏看板 | JavaScript | 0 | MIT | 2026-11-12 |
 | [liangdabiao/dsh-tiktok-topic](https://github.com/liangdabiao/dsh-tiktok-topic) | TikTok 话题雷达 · dsh 插件：按 TikTok 话题 ID 查询话题作品列表（播放/点赞/评论/分享+完整链接），排序切换与游标翻页 + 侧栏看板。无 SNI TLS 传输。 | JavaScript | 0 | MIT | 2026-11-12 |
 | [liangdabiao/dsh-xhs-weeklytop](https://github.com/liangdabiao/dsh-xhs-weeklytop) | 小红书七日爆款雷达 · dsh 插件：近7天热门笔记 TOP50，24 分类关键词匹配、19:00 日期规则、互动/新增双行榜单、小红书风 HTML 报告（导出 PDF/图片）+ 侧栏看板 | JavaScript | 0 | MIT | 2026-11-12 |
-| [liangzz1998/dsh-web-devtools](https://github.com/liangzz1998/dsh-web-devtools) | DeepSeek Harness ??:??? F12(??? / DOM / ?? / ????? / ??? / ??)?? agent,??????????????????? CDP,???,???????? | JavaScript | 0 | MIT | 2026-10-29 |
+| [liangzz1998/dsh-web-devtools](https://github.com/liangzz1998/dsh-web-devtools) | 通过浏览器调试协议读取页面 DOM、网络、控制台和存储，辅助抓取与自动化 | JavaScript | 0 | MIT | 2026-10-29 |
 | [LianyeSheng/dsh-hyprscope](https://github.com/LianyeSheng/dsh-hyprscope) | Hyprland desktop observation and consent-gated control for AI agents — screenshots, events and UI plans behind a consent lease, with a native DeepSeek Harness (DSH) plugin. | TypeScript | 0 | MIT | 2026-11-19 |
 | [liberiooo/dsh-laimao-site](https://github.com/liberiooo/dsh-laimao-site) | LiMao AI official site panel for DeepSeek Harness: browse the LiMaoTV feed and jump into the limaoai.tv workspace. | JavaScript | 0 | Apache-2.0 | 2026-11-30 |
 | [liccq/dsh-page-context](https://github.com/liccq/dsh-page-context) | 右侧栏网页浏览器：把页面元素选成上下文插入输入框，并提供给智能体读取网页的浏览器工具。 | JavaScript | 0 | MIT | 2026-10-20 |
