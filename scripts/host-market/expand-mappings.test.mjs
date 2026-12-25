@@ -1,12 +1,18 @@
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
+import { mkdtemp, mkdir, writeFile, rm } from 'node:fs/promises'
+import { tmpdir } from 'node:os'
+import { resolve } from 'node:path'
 import {
   applyProposals,
+  compactEvidenceRecord,
   evidenceProposals,
+  evidenceRecords,
   githubSlugFromUrl,
   identityClear,
   planOutsidePool,
   proposeRecord,
+  renderPendingMarkdown,
 } from './expand-mappings.mjs'
 
 const commit = 'b'.repeat(40)
@@ -198,7 +204,7 @@ test('unconstrained Git and matching npm become applyable mappings; incompatible
         name: 'demo',
         status: 'eligible_metadata',
         declaredCompatibleWithHost: false,
-        plugin: npmPlugin('demo', { repository: { url: 'https://github.com/Owner/Demo' } }, '>=0.3.0'),
+        plugin: npmPlugin('demo', { repository: { url: 'https://github.com/Owner/Demo' } }, '>=99.0.0'),
       },
     ],
     outcome: 'mapping_can_be_added',
@@ -273,6 +279,109 @@ test('opaque npm identity and templates wait for review; apply never overwrites'
   assert.equal(applied.packages.entries['owner/existing'].packages[0].source, 'npm:old')
   assert.ok(applied.packages.entries['owner/demo'])
   assert.deepEqual(applied.applied, ['Owner/Demo'])
+  assert.deepEqual(applied.rejected, [])
+})
+
+test('admission gate isolates malformed, duplicate, or excluded proposals without aborting valid siblings', () => {
+  const dupPkg = { profile: 'web', source: 'npm:dup-pkg', install: 'dup-pkg', command: 'dsh plugin --profile web add dup-pkg' }
+  const result = applyProposals(
+    { schema_version: 1, entries: {} },
+    [
+      {
+        repository: 'Owner/Mismatched',
+        decision: 'apply',
+        packages: [{ profile: 'web', source: 'github:owner/mismatched', install: 'https://github.com/owner/mismatched', command: 'dsh plugin --profile web add github:other/repo' }],
+        status: 'readme-verified',
+        verified_via: 'README',
+      },
+      {
+        repository: 'Owner/Duplicate',
+        decision: 'apply',
+        packages: [dupPkg, { ...dupPkg }],
+        status: 'readme-verified',
+        verified_via: 'README',
+      },
+      {
+        repository: 'Owner/Excluded',
+        decision: 'apply',
+        packages: [{ profile: 'web', source: 'npm:excluded-pkg', install: 'excluded-pkg', command: 'dsh plugin --profile web add excluded-pkg' }],
+        status: 'readme-verified',
+        verified_via: 'README',
+      },
+      {
+        repository: 'Owner/Valid',
+        decision: 'apply',
+        packages: [{ profile: 'web', source: 'npm:valid-pkg', install: 'valid-pkg', command: 'dsh plugin --profile web add valid-pkg' }],
+        status: 'readme-verified',
+        verified_via: 'README',
+      },
+    ],
+    '2026-12-25',
+    { excludedNames: new Set(['owner/excluded']) },
+  )
+  assert.deepEqual(result.applied, ['Owner/Valid'])
+  assert.ok(result.packages.entries['owner/valid'])
+  assert.equal(result.packages.entries['owner/mismatched'], undefined)
+  assert.equal(result.packages.entries['owner/duplicate'], undefined)
+  assert.equal(result.packages.entries['owner/excluded'], undefined)
+  assert.deepEqual(result.rejected.map((item) => item.repository), ['Owner/Mismatched', 'Owner/Duplicate', 'Owner/Excluded'])
+})
+
+test('compactEvidenceRecord preserves all fields needed for host-upgrade offline replay', () => {
+  const fullRecord = {
+    full_name: 'Owner/Demo',
+    inputMode: 'unmapped',
+    outcome: 'mapping_can_be_added',
+    errors: [],
+    extraAuditNoise: 'x'.repeat(5000),
+    repository: { commit: '0123456789abcdef0123456789abcdef01234567', branch: 'main', tree: ['a', 'b'] },
+    readmes: [{ path: 'README.md', sha256: 'abc', targets: [{ install: 'demo@next', line: 'dsh plugin add demo@next' }] }],
+    candidates: [
+      {
+        origin: 'npm',
+        name: 'demo',
+        status: 'eligible_metadata',
+        declaredRange: '>=0.2.1-rc.2 <0.4.0',
+        declaredCompatibleWithHost: false,
+        plugin: {
+          name: 'demo',
+          description: 'verbose description dropped on compaction',
+          repository: { url: 'https://github.com/Owner/Demo' },
+          versions: [{ version: '1.2.3', source: { type: 'npm' }, engines: { dsh: '>=0.2.1-rc.2 <0.4.0' }, extra: 1 }],
+        },
+      },
+    ],
+  }
+  const compacted = compactEvidenceRecord(fullRecord, '2026-12-25')
+  assert.equal(compacted.audited_date, '2026-12-25')
+  assert.equal(compacted.extraAuditNoise, undefined)
+  assert.deepEqual(proposeRecord(compacted), proposeRecord(fullRecord))
+})
+
+test('evidenceRecords prioritizes newer monthly JSONL records over legacy per-batch directories', async (t) => {
+  const dir = await mkdtemp(resolve(tmpdir(), 'evidence-order-test-'))
+  t.after(() => rm(dir, { recursive: true, force: true }))
+  await mkdir(resolve(dir, '28cd5ad09527/repos'), { recursive: true })
+  await writeFile(
+    resolve(dir, '28cd5ad09527/repos/001.json'),
+    JSON.stringify({ full_name: 'Owner/Demo', outcome: 'needs_upstream_declaration', errors: [] }),
+  )
+  await writeFile(
+    resolve(dir, 'evidence-2026-11.jsonl'),
+    `${JSON.stringify({ full_name: 'Owner/Demo', audited_date: '2026-11-17', outcome: 'mapping_can_be_added', errors: [] })}\n`,
+  )
+  const records = await evidenceRecords(dir)
+  assert.equal(records.length, 1)
+  assert.equal(records[0].outcome, 'mapping_can_be_added')
+  assert.equal(records[0].audited_date, '2026-11-17')
+})
+
+test('renderPendingMarkdown preserves top-level reason for admission-rejected proposals', () => {
+  const md = renderPendingMarkdown(
+    [{ repository: 'Owner/Bad', decision: 'identity_review', reason: 'admission gate rejected: bad install' }],
+    '2026-12-25',
+  )
+  assert.match(md, /\| Owner\/Bad \| admission gate rejected: bad install \|/)
 })
 
 test('outside pool is star-ranked unmapped approved plugins', () => {

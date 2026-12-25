@@ -19,6 +19,7 @@ import {
   updateReadmePages,
   writePending,
 } from './render.mjs';
+import { syncSelectionMeta } from './build-selection-meta.mjs';
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const TOP_N = Number(process.env.TOP_N ?? 200);
@@ -213,6 +214,16 @@ if (checkOnly) {
   else if (publishedStats.repositories !== stats.repositories) {
     indexErrors.push(`data/stats.json reports ${publishedStats.repositories} repositories, but the curation data yields ${stats.repositories}`);
   }
+  const selectionCheck = syncSelectionMeta(root, { checkOnly: true });
+  if (!selectionCheck.sidecarExists) {
+    indexErrors.push('data/plugin-selection-meta.json is missing — run "node scripts/merge.mjs"');
+  } else if (selectionCheck.missing.length || selectionCheck.mismatched.length) {
+    const sampleKeys = [...selectionCheck.missing, ...selectionCheck.mismatched];
+    indexErrors.push(
+      `data/plugin-selection-meta.json is out of sync with curated.selection_metadata ` +
+        `(${selectionCheck.missing.length} missing, ${selectionCheck.mismatched.length} mismatched):\n${sample(sampleKeys)}`,
+    );
+  }
   if (checkStars) {
     const snapshotStars = new Map(state.snapshot.repositories.map((repo) => [repo.full_name, repo.stargazers_count]));
     const mismatches = [...expected.keys()].filter((name) => stars.get(name) !== String(snapshotStars.get(name)));
@@ -309,13 +320,14 @@ for (const name of await readdir(resolve(root, CATALOG_DIR))) {
 }
 await writeFile(resolve(root, 'TOP200.md'), board);
 await writeStats();
+const selectionSync = syncSelectionMeta(root);
 const written = await writePending(state);
 const pendingCount = written.pending.length;
 const missingCount = written.missing.length;
 const alertCount = written.starAnomalies?.alerts?.length ?? 0;
 
 console.log(
-  `Review merge done — catalog lists ${stats.repositories} repositories (${stats.languages} languages, ${stats.licenses} licensed, ${stats.active} active) across ${stats.volumes} volumes under ${CATALOG_DIR}/, board holds ${TOP_N} entries, README data islands refreshed in ${readme.updated.join(', ') || 'no files'} (panorama total ${readme.total}, leaderboard top ${readme.top50}, showcase preview ${readme.showcase}), review queue holds ${pendingCount} pending, ${missingCount} approved repositories missing from the snapshot${alertCount ? `, ${alertCount} star-growth alert(s)` : ''}.`,
+  `Review merge done — catalog lists ${stats.repositories} repositories (${stats.languages} languages, ${stats.licenses} licensed, ${stats.active} active) across ${stats.volumes} volumes under ${CATALOG_DIR}/, board holds ${TOP_N} entries, README data islands refreshed in ${readme.updated.join(', ') || 'no files'} (panorama total ${readme.total}, leaderboard top ${readme.top50}, showcase preview ${readme.showcase}), selection-meta ${selectionSync.written ? `updated (${selectionSync.total} rows, +${selectionSync.missing.length}/${selectionSync.mismatched.length})` : `unchanged (${selectionSync.total} rows)`}, review queue holds ${pendingCount} pending, ${missingCount} approved repositories missing from the snapshot${alertCount ? `, ${alertCount} star-growth alert(s)` : ''}.`,
 );
 
 for (const warning of oversized) {

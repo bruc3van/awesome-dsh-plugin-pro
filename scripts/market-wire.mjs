@@ -25,9 +25,16 @@ export const WIRE_TEXT_LIMITS = {
 };
 
 const SOURCE_KIND = /^(npm|github|url|link):(.+)$/;
+const LOWER_SLUG = /^[a-z0-9._-]+\/[a-z0-9._-]+$/;
 const DATE_PATTERN = /^\d{4}-\d{2}-\d{2}$/;
 const STATUSES = new Set(['readme-verified', 'install-verified', 'repo-fallback', 'unverified']);
 const CONTROL_CHARS = /[\u0000-\u001f\u007f]/;
+
+const canonicalPackageObject = (pkg) => JSON.stringify(
+  Object.keys(pkg ?? {})
+    .sort()
+    .map((key) => [key, pkg[key]]),
+);
 
 const fold = (value) => String(value).replace(/\s+/g, ' ').trim();
 const codePoints = (value) => [...value].length;
@@ -164,4 +171,55 @@ export function packagesBlockFor(record) {
     prose(record.verified_via, WIRE_TEXT_LIMITS.verified_via, 'verified_via');
   }
   return block;
+}
+
+// Single-entry admission gate shared by automated mappers before appending to
+// data/packages.json: combines offline validate-packages checks (slug, future
+// date, exact duplicate package objects, excluded_repos) with packagesBlockFor
+// wire validation so one bad candidate never aborts an entire batch.
+export function validatePackageEntryForAdmission(slug, record, { today, excludedNames } = {}) {
+  const normalizedSlug = String(slug ?? '');
+  if (!LOWER_SLUG.test(normalizedSlug)) {
+    return { ok: false, reason: `key must be a lowercase owner/repo slug, got ${JSON.stringify(slug)}` };
+  }
+  if (excludedNames?.has(normalizedSlug)) {
+    return { ok: false, reason: 'excluded_repos entry must not carry a packages mapping' };
+  }
+  if (record === null || typeof record !== 'object' || Array.isArray(record)) {
+    return { ok: false, reason: 'entry must be an object' };
+  }
+  const currentDay = today ?? new Date().toISOString().slice(0, 10);
+  if (record.status !== 'unverified' && DATE_PATTERN.test(record.verified_date ?? '') && record.verified_date > currentDay) {
+    return { ok: false, reason: `verified_date ${record.verified_date} is in the future` };
+  }
+  for (const field of ['note', 'manual_instructions']) {
+    if (field in record && (typeof record[field] !== 'string' || !record[field].trim())) {
+      return { ok: false, reason: `${field} must be a non-empty string when present` };
+    }
+  }
+  const installMode = record.install_mode ?? 'command';
+  if (installMode === 'manual' && Array.isArray(record.packages) && record.packages.length > 0) {
+    return { ok: false, reason: 'install_mode "manual" must not declare packages' };
+  }
+  if (installMode === 'command' && Array.isArray(record.packages)) {
+    const seen = new Set();
+    for (const [index, pkg] of record.packages.entries()) {
+      if (typeof pkg?.command !== 'string' || !pkg.command.includes('plugin')) {
+        return { ok: false, reason: `packages[${index}].command must be a dsh plugin install command` };
+      }
+      if (pkg && typeof pkg === 'object' && !Array.isArray(pkg)) {
+        const canonical = canonicalPackageObject(pkg);
+        if (seen.has(canonical)) {
+          return { ok: false, reason: `packages[${index}] duplicates an earlier package entry` };
+        }
+        seen.add(canonical);
+      }
+    }
+  }
+  try {
+    packagesBlockFor(record);
+  } catch (error) {
+    return { ok: false, reason: error instanceof Error ? error.message : String(error) };
+  }
+  return { ok: true };
 }

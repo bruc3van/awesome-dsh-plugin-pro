@@ -97,6 +97,7 @@ const touchesScripts = (path) => path === 'scripts' || path.startsWith('scripts/
 const touchesWorkflow = (path) => path === '.github' || path.startsWith('.github/');
 const isCatalogPage = (path) =>
   path === 'CATALOG.md' || path === 'TOP200.md' || path === 'data/stats.json' ||
+  path === 'data/plugin-selection-meta.json' ||
   path === 'catalog' || path.startsWith('catalog/');
 const isFeedFile = (path) =>
   path === 'data/dsh-market-index.json' || path === 'data/dsh-market-index.report.json' ||

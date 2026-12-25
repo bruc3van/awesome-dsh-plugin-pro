@@ -13,6 +13,7 @@ import { dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { fetchWithRetry, githubHeaders } from './github.mjs';
 import { formatHealSummary, healCuratedOverrides } from './curated-heal.mjs';
+import { formatSelectionMeta } from './build-selection-meta.mjs';
 import { applyRenames, detectIdentityChanges } from './rename-sync.mjs';
 import { loadState, writePending } from './render.mjs';
 import { formatStarAnomalySummary } from './star-anomaly.mjs';
@@ -432,7 +433,10 @@ async function syncRenames(renames, repositories, previousRepositories) {
       save('data/leaderboard-descriptions-zh.json', sync.descriptions[0]),
       save('data/leaderboard-descriptions-en.json', sync.descriptions[1]),
       save('data/featured.json', { ...featured, entries: sync.featuredEntries }),
-      save('data/plugin-selection-meta.json', { ...selectionMeta, meta: sync.selectionMeta }),
+      writeFile(
+        resolve(root, 'data/plugin-selection-meta.json'),
+        formatSelectionMeta(selectionMeta.source_fetched_at ?? null, sync.selectionMeta),
+      ),
     ]);
   }
   return { applied: sync.applied, review: sync.review, identityChanges };

@@ -77,17 +77,47 @@ for (const [fullName, category] of Object.entries(curated.category_overrides || 
 }
 const overrideCount = referenced.size;
 
+const SELECTION_SLUG = /^[a-z0-9._-]+\/[a-z0-9._-]+$/;
 for (const [fullName, entry] of Object.entries(curated.selection_metadata || {})) {
-  if (!/^[^/\s]+\/[^/\s]+$/.test(fullName) || fullName !== fullName.toLowerCase()) {
+  if (!SELECTION_SLUG.test(fullName)) {
     errors.push(`selection_metadata key "${fullName}" is not a valid lowercase owner/repo reference`);
     continue;
   }
   if (!entry || typeof entry.s !== 'string' || entry.s.length < 10 || entry.s.length > 200) {
     errors.push(`selection_metadata["${fullName}"].s: summary must be a string of 10-200 chars`);
   }
-  if (!Array.isArray(entry.k) || entry.k.length < 2 || entry.k.length > 15 || entry.k.some((x) => typeof x !== 'string' || x.length === 0 || x.length > 50)) {
-    errors.push(`selection_metadata["${fullName}"].k: keywords must be 2-15 strings of <=50 chars`);
+  if (!Array.isArray(entry.k) || entry.k.length < 2 || entry.k.length > 15 || entry.k.some((x) => typeof x !== 'string' || !x.trim() || x.length > 50)) {
+    errors.push(`selection_metadata["${fullName}"].k: keywords must be 2-15 non-empty strings of <=50 chars`);
   }
+}
+
+let selectionMetaCount = 0;
+try {
+  const selectionMeta = JSON.parse(await readFile(resolve(root, 'data/plugin-selection-meta.json'), 'utf8'));
+  if (!selectionMeta || typeof selectionMeta !== 'object' || Array.isArray(selectionMeta) ||
+      !selectionMeta.meta || typeof selectionMeta.meta !== 'object' || Array.isArray(selectionMeta.meta)) {
+    errors.push('data/plugin-selection-meta.json: top-level meta must be an object');
+  } else {
+    let invalidMeta = 0;
+    for (const [key, entry] of Object.entries(selectionMeta.meta)) {
+      selectionMetaCount += 1;
+      const badKey = !SELECTION_SLUG.test(key);
+      const badSummary = !entry || typeof entry.s !== 'string' || entry.s.length < 10 || entry.s.length > 200;
+      const badKeywords = !Array.isArray(entry?.k) || entry.k.length < 2 || entry.k.length > 15 ||
+        entry.k.some((x) => typeof x !== 'string' || !x.trim() || x.length > 50);
+      if (badKey || badSummary || badKeywords) {
+        invalidMeta += 1;
+        if (invalidMeta <= 10) {
+          errors.push(`data/plugin-selection-meta.json["${key}"]: invalid slug, summary (10-200 chars), or keywords (2-15 non-empty strings <=50 chars)`);
+        }
+      }
+    }
+    if (invalidMeta > 10) {
+      errors.push(`data/plugin-selection-meta.json: ${invalidMeta - 10} additional invalid entries omitted`);
+    }
+  }
+} catch (error) {
+  errors.push(`data/plugin-selection-meta.json could not be read: ${error.message}`);
 }
 
 for (const [fullName, description] of Object.entries(curated.description_overrides || {})) {
@@ -315,6 +345,15 @@ const checkCasing = (fullName, repo, label) => {
   }
 };
 
+let archivedOverrideCount = 0;
+const recordArchivedOrDisabled = (fullName, repo, refLabel) => {
+  if (repo.disabled) {
+    warnings.push(`${fullName}: disabled in the stored snapshot (${refLabel})`);
+  } else if (repo.archived) {
+    archivedOverrideCount += 1;
+  }
+};
+
 if (fromSnapshot) {
   let snapshot;
   try {
@@ -340,9 +379,7 @@ if (fromSnapshot) {
     if (!(repo.topics || []).includes('dsh-plugin') && retainedIds.get(fullName.toLowerCase()) !== repo.id) {
       errors.push(`${fullName}: missing the "dsh-plugin" topic in the stored snapshot (${label(fullName)})`);
     }
-    if (repo.archived || repo.disabled) {
-      warnings.push(`${fullName}: archived or disabled in the stored snapshot (${label(fullName)})`);
-    }
+    recordArchivedOrDisabled(fullName, repo, label(fullName));
   }
 } else {
   // Live mode. The 2026-11-18 category recalibration pushed category_overrides
@@ -374,9 +411,7 @@ if (fromSnapshot) {
     if (!(repo.topics || []).includes('dsh-plugin') && retainedIds.get(fullName.toLowerCase()) !== repo.id) {
       errors.push(`${fullName}: missing the "dsh-plugin" topic in the stored snapshot (${label})`);
     }
-    if (repo.archived || repo.disabled) {
-      warnings.push(`${fullName}: archived or disabled in the stored snapshot (${label})`);
-    }
+    recordArchivedOrDisabled(fullName, repo, label);
   }
   // Transient API failures (rate limit / 504) are retried with backoff inside
   // fetchWithRetry (scripts/github.mjs, shared with update.mjs), and degrade to
@@ -429,6 +464,10 @@ if (snapshotNamesForCasing) {
   }
 }
 
+if (archivedOverrideCount > 0) {
+  warnings.push(`${archivedOverrideCount} archived repositories retain curation overrides in the stored snapshot (kept intentionally)`);
+}
+
 if (errors.length) {
   console.error(`validation failed with ${errors.length} problem(s):\n`);
   for (const error of errors) console.error(`  - ${error}`);
@@ -441,4 +480,4 @@ if (warnings.length) {
 }
 
 const mode = fromSnapshot ? 'the stored snapshot' : 'the GitHub API';
-console.log(`data/curated.json, data/approved.json, and the showcase sections are valid — ${overrideCount} category overrides, ${descriptionOverrideCount} description overrides, ${approvedNames.length} approved repositories, and ${showcaseCount} showcase repositories checked against ${mode} (${errors.length} errors, ${warnings.length} warnings).`);
+console.log(`data/curated.json, data/approved.json, data/plugin-selection-meta.json (${selectionMetaCount} rows), and the showcase sections are valid — ${overrideCount} category overrides, ${descriptionOverrideCount} description overrides, ${approvedNames.length} approved repositories, and ${showcaseCount} showcase repositories checked against ${mode} (${errors.length} errors, ${warnings.length} warnings).`);

@@ -32,6 +32,7 @@ import { dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { escapeCell } from './markdown.mjs';
 import { decideMapping, manifestFallbackTarget, npmRepositorySlug } from './catalog-mapping-rules.mjs';
+import { validatePackageEntryForAdmission } from './market-wire.mjs';
 import { extractInstallTargets } from './readme-install.mjs';
 import { readSafeMarketCatalog } from './safe-market-catalog.mjs';
 import { MAPPING_MIN_STARS, mappingGate } from './mapping-gate.mjs';
@@ -51,6 +52,7 @@ const WRITE_REPORT = has('--write-report');
 const REFRESH_REPORT = has('--refresh-report');
 const MIN_STARS = Number(valueOf('--min-stars', '0'));
 const LIMIT = Number(valueOf('--limit', '0')) || Infinity;
+const MAX_NEW_REVIEW = Number(valueOf('--max-new-review', '0')) || Infinity;
 const ONLY = new Set(
   valueOf('--only', '')
     .split(',')
@@ -72,11 +74,13 @@ if (!Number.isFinite(MIN_STARS) || MIN_STARS < 0) {
   process.exit(1);
 }
 
-const [catalog, packages, snapshot] = await Promise.all([
+const [catalog, packages, snapshot, curated] = await Promise.all([
   readSafeMarketCatalog(new URL('../', import.meta.url)),
   readFile(resolve(root, 'data/packages.json'), 'utf8').then(JSON.parse),
   readFile(resolve(root, 'data/repositories.json'), 'utf8').then(JSON.parse),
+  readFile(resolve(root, 'data/curated.json'), 'utf8').then(JSON.parse),
 ]);
+const excludedNames = new Set(Object.keys(curated.excluded_repos || {}).map((key) => key.toLowerCase()));
 const branchBySlug = new Map(
   (snapshot.repositories || []).map((repo) => [String(repo.full_name).toLowerCase(), repo.default_branch || 'main']),
 );
@@ -238,6 +242,73 @@ async function hasCordisPatch(slug) {
   return found;
 }
 
+// Batch-fetch default-branch README.md, package.json, and cordis.patch.yml via
+// GitHub GraphQL when a token is available (40 repos per request against the
+// 5,000 req/h core quota). Missing/non-standard README names transparently fall
+// back to the raw.githubusercontent.com probe below.
+async function prefetchViaGraphQL(rows) {
+  const token = process.env.GITHUB_TOKEN || process.env.GH_TOKEN;
+  if (!token || rows.length === 0) return;
+  const BATCH = 40;
+  let prefetched = 0;
+  for (let start = 0; start < rows.length; start += BATCH) {
+    const batch = rows.slice(start, start + BATCH);
+    const fields = batch.map((row, idx) => {
+      const slug = row.full_name.toLowerCase();
+      const [owner, name] = row.full_name.split('/');
+      const branch = branchBySlug.get(slug) ?? 'main';
+      return `r${idx}: repository(owner: ${JSON.stringify(owner)}, name: ${JSON.stringify(name)}) {
+        readme: object(expression: ${JSON.stringify(`${branch}:README.md`)}) { ... on Blob { isBinary isTruncated text } }
+        pkg: object(expression: ${JSON.stringify(`${branch}:package.json`)}) { ... on Blob { isBinary isTruncated text } }
+        patch: object(expression: ${JSON.stringify(`${branch}:cordis.patch.yml`)}) { ... on Blob { __typename } }
+      }`;
+    }).join('\n');
+    try {
+      const res = await fetch('https://api.github.com/graphql', {
+        method: 'POST',
+        signal: AbortSignal.timeout(25000),
+        headers: {
+          Authorization: `Bearer ${token}`,
+          'Content-Type': 'application/json',
+          'User-Agent': 'awesome-dsh-plugin-pro catalog-mappings',
+        },
+        body: JSON.stringify({ query: `query {\n${fields}\n}` }),
+      });
+      if (!res.ok) break;
+      const body = await res.json();
+      const data = body?.data;
+      if (!data || typeof data !== 'object') continue;
+      for (let idx = 0; idx < batch.length; idx += 1) {
+        const repoData = data[`r${idx}`];
+        if (!repoData) continue;
+        const slug = batch[idx].full_name.toLowerCase();
+        prefetched += 1;
+        if (repoData.readme && !repoData.readme.isBinary && !repoData.readme.isTruncated && typeof repoData.readme.text === 'string' && repoData.readme.text.length >= 40) {
+          readmeCache.set(slug, repoData.readme.text);
+        }
+        if (repoData.pkg === null) {
+          packageCache.set(slug, null);
+        } else if (repoData.pkg && !repoData.pkg.isBinary && !repoData.pkg.isTruncated && typeof repoData.pkg.text === 'string') {
+          try {
+            const parsed = JSON.parse(repoData.pkg.text.replace(/^\uFEFF/, ''));
+            if (parsed && typeof parsed === 'object' && !Array.isArray(parsed)) {
+              packageCache.set(slug, parsed);
+            }
+          } catch {
+            // Leave uncached so fetchPackageJson can fall back to raw.githubusercontent.com.
+          }
+        }
+        patchCache.set(slug, repoData.patch?.__typename === 'Blob');
+      }
+    } catch {
+      break;
+    }
+  }
+  if (prefetched > 0) {
+    console.log(`  … prefetched ${prefetched}/${rows.length} repositories via GraphQL`);
+  }
+}
+
 const npmCache = new Map();
 async function checkNpm(spec, slug) {
   const cacheKey = `${slug} ${spec}`;
@@ -276,6 +347,8 @@ async function checkNpm(spec, slug) {
   npmCache.set(cacheKey, result);
   return result;
 }
+
+await prefetchViaGraphQL(gaps);
 
 const applied = [];
 let processed = 0;
@@ -345,23 +418,57 @@ const workers = Array.from({ length: CONCURRENCY }, async () => {
 });
 await Promise.all(workers);
 
+const buildPackageEntry = (item) => ({
+  packages: item.packages.map((pkg) => ({ profile: pkg.profile, source: pkg.source, command: pkg.command, install: pkg.install })),
+  status: item.via === 'manifest' ? 'repo-fallback' : 'readme-verified',
+  verified_date: TODAY,
+  verified_via: item.via === 'manifest' ? `${item.evidence} @${item.branches}` : `README@${item.branches}`,
+  verified_by: 'ci-auto',
+});
+
+const admittedApplied = [];
+for (const item of applied) {
+  const slug = item.slug.toLowerCase();
+  const entry = buildPackageEntry(item);
+  const check = validatePackageEntryForAdmission(slug, entry, { today: TODAY, excludedNames });
+  if (check.ok) {
+    admittedApplied.push({ ...item, entry });
+    continue;
+  }
+  scanReview.push({
+    slug: item.slug,
+    stars: item.stars,
+    reason: `admission gate rejected: ${check.reason}`,
+    hint: String(item.packages?.[0]?.command ?? '').slice(0, 200),
+    candidates: item.packages.map((pkg) => pkg.source),
+  });
+}
+applied.length = 0;
+applied.push(...admittedApplied);
+
 applied.sort((a, b) => b.stars - a.stars || a.slug.localeCompare(b.slug));
 scanReview.sort((a, b) => b.stars - a.stars || a.slug.localeCompare(b.slug));
+const cappedScanReview = Number.isFinite(MAX_NEW_REVIEW) ? scanReview.slice(0, MAX_NEW_REVIEW) : scanReview;
+const deferredScanReviewCount = scanReview.length - cappedScanReview.length;
 
 if (shardCount > 1) {
-  await writeFile(resolve(root, SHARD_OUT), `${JSON.stringify({ shard: SHARD, generated_at: new Date().toISOString(), applied, review: scanReview })}\n`);
-  console.log(`shard ${SHARD}: wrote ${applied.length} mappings and ${scanReview.length} review entries to ${SHARD_OUT}`);
+  await writeFile(resolve(root, SHARD_OUT), `${JSON.stringify({ shard: SHARD, generated_at: new Date().toISOString(), applied, review: cappedScanReview })}\n`);
+  console.log(`shard ${SHARD}: wrote ${applied.length} mappings and ${cappedScanReview.length} review entries to ${SHARD_OUT}`);
   process.exit(0);
 }
 
-const scanReviewNames = new Set(scanReview.map((item) => item.slug.toLowerCase()));
+const scanReviewNames = new Set(cappedScanReview.map((item) => item.slug.toLowerCase()));
 const carriedReview = previousReview
   .filter(stillOpenPreviousReview)
   .filter((item) => !scanReviewNames.has(item.slug.toLowerCase()));
-const review = [...scanReview, ...carriedReview]
+const review = [...cappedScanReview, ...carriedReview]
   .sort((a, b) => b.stars - a.stars || a.slug.localeCompare(b.slug));
 
-console.log(`auto-mappable: ${applied.length}, needs review: ${scanReview.length} new + ${carriedReview.length} carried = ${review.length}`);
+console.log(
+  `auto-mappable: ${applied.length}, needs review: ${cappedScanReview.length} new` +
+    (deferredScanReviewCount > 0 ? ` (${deferredScanReviewCount} deferred by --max-new-review ${MAX_NEW_REVIEW})` : '') +
+    ` + ${carriedReview.length} carried = ${review.length}`,
+);
 for (const item of applied) {
   console.log(`  ✓ ${item.slug} (${item.stars}★) → ${item.packages.map((pkg) => pkg.source).join(', ')} [${item.via}]${item.note ? `  [dropped: ${item.note}]` : ''}`);
 }
@@ -375,13 +482,7 @@ if (APPLY && applied.length > 0) {
   for (const item of applied) {
     const slug = item.slug.toLowerCase();
     if (packages.entries[slug] !== undefined) continue;
-    packages.entries[slug] = {
-      packages: item.packages.map((pkg) => ({ profile: pkg.profile, source: pkg.source, command: pkg.command, install: pkg.install })),
-      status: item.via === 'manifest' ? 'repo-fallback' : 'readme-verified',
-      verified_date: TODAY,
-      verified_via: item.via === 'manifest' ? `${item.evidence} @${item.branches}` : `README@${item.branches}`,
-      verified_by: 'ci-auto',
-    };
+    packages.entries[slug] = item.entry ?? buildPackageEntry(item);
     added.push(slug);
   }
   if (added.length > 0) {
@@ -410,7 +511,7 @@ if (WRITE_REPORT) {
     '',
     `- 本次扫描 / scanned: **${gaps.length}**`,
     `- 自动补充 / auto-applied: **${applied.length}**（manifest 证据 ${applied.filter((item) => item.via === 'manifest').length}）`,
-    `- 本轮新增待裁决 / new review: **${scanReview.length}**`,
+    `- 本轮新增待裁决 / new review: **${cappedScanReview.length}**${deferredScanReviewCount > 0 ? `（另 ${deferredScanReviewCount} 条受 \`--max-new-review ${MAX_NEW_REVIEW}\` 限制顺延至后续批次）` : ''}`,
     `- 结转待裁决 / carried forward: **${carriedReview.length}**`,
     `- 待裁决总计 / total review: **${review.length}**`,
     '',
@@ -434,7 +535,8 @@ if (WRITE_REPORT) {
       generated_at: new Date().toISOString(),
       min_stars: MIN_STARS,
       scanned: gaps.length,
-      scan_review: scanReview.length,
+      scan_review: cappedScanReview.length,
+      deferred_review: deferredScanReviewCount,
       carried_forward: carriedReview.length,
       applied,
       review,
