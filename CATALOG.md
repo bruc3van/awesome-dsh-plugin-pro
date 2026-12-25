@@ -22,22 +22,22 @@ The catalog is split into one volume per category — the full list outgrew GitH
 | --- | ---: |
 | [生态与资源 / Ecosystem & Resources](./catalog/ecosystem-resources.md) | 1986 |
 | [界面与体验（A–F） / UI & Experience (A–F)](./catalog/ui-experience.md) | 2655 |
-| [界面与体验（G–L） / UI & Experience (G–L)](./catalog/ui-experience-g-l.md) | 2271 |
+| [界面与体验（G–L） / UI & Experience (G–L)](./catalog/ui-experience-g-l.md) | 2270 |
 | [界面与体验（M–S） / UI & Experience (M–S)](./catalog/ui-experience-m-s.md) | 2384 |
 | [界面与体验（T–Z） / UI & Experience (T–Z)](./catalog/ui-experience-t-z.md) | 2226 |
-| [设计、媒体与视觉 / Design, Media & Vision](./catalog/media-vision.md) | 2623 |
-| [网页与浏览器（A–M） / Web & Browser (A–M)](./catalog/web-browser.md) | 707 |
+| [设计、媒体与视觉 / Design, Media & Vision](./catalog/media-vision.md) | 2622 |
+| [网页与浏览器（A–M） / Web & Browser (A–M)](./catalog/web-browser.md) | 708 |
 | [网页与浏览器（N–Z） / Web & Browser (N–Z)](./catalog/web-browser-n-z.md) | 542 |
 | [集成与分享 / Integrations & Sharing](./catalog/integrations-sharing.md) | 2269 |
-| [知识与研究 / Knowledge & Research](./catalog/knowledge-research.md) | 2624 |
+| [知识与研究 / Knowledge & Research](./catalog/knowledge-research.md) | 2623 |
 | [开发者工具（A–F） / Developer Tools (A–F)](./catalog/developer-tools.md) | 1679 |
 | [开发者工具（G–M） / Developer Tools (G–M)](./catalog/developer-tools-g-m.md) | 1883 |
 | [开发者工具（N–S） / Developer Tools (N–S)](./catalog/developer-tools-n-s.md) | 1064 |
 | [开发者工具（T–Z） / Developer Tools (T–Z)](./catalog/developer-tools-t-z.md) | 1444 |
 | [多 Agent 编排与协作 / Multi-Agent Orchestration & Teams](./catalog/multi-agents.md) | 1255 |
 | [Agent、自动化与工作流（A–F） / Agents, Automation & Workflows (A–F)](./catalog/agents-workflows.md) | 1770 |
-| [Agent、自动化与工作流（G–M） / Agents, Automation & Workflows (G–M)](./catalog/agents-workflows-g-m.md) | 1968 |
-| [Agent、自动化与工作流（N–T） / Agents, Automation & Workflows (N–T)](./catalog/agents-workflows-n-t.md) | 1458 |
+| [Agent、自动化与工作流（G–M） / Agents, Automation & Workflows (G–M)](./catalog/agents-workflows-g-m.md) | 1969 |
+| [Agent、自动化与工作流（N–T） / Agents, Automation & Workflows (N–T)](./catalog/agents-workflows-n-t.md) | 1459 |
 | [Agent、自动化与工作流（U–Z） / Agents, Automation & Workflows (U–Z)](./catalog/agents-workflows-u-z.md) | 1202 |
 | [实用工具与其他（A–L） / Utilities & Other (A–L)](./catalog/utilities.md) | 1717 |
 | [实用工具与其他（M–Z） / Utilities & Other (M–Z)](./catalog/utilities-m-z.md) | 2554 |
