@@ -722,13 +722,6 @@ async function main() {
       ),
     { targetBytes: INDEX_TARGET_BYTES },
   )
-  if (verifyCache && cachePath) {
-    await saveVerificationCache(cachePath, verifyCache)
-    console.log(
-      `[cache] npm=${verifyCache.stats.npmHits}/${verifyCache.stats.npmHits + verifyCache.stats.npmMisses} ` +
-        `git=${verifyCache.stats.gitHits}/${verifyCache.stats.gitHits + verifyCache.stats.gitMisses} (${cachePath})`,
-    )
-  }
   const verifiedAt = Date.now()
   await mkdir(dirname(resolve(outputPath)), { recursive: true })
   // Pre-trim before fetching npm download metrics so only plugins near the
@@ -746,8 +739,20 @@ async function main() {
     result.index = preTrimmed.index
     serialized = preTrimmed.text
   }
-  const downloadMetrics = await applyDownloadMetrics(result.index)
+  const downloadMetrics = await applyDownloadMetrics(
+    result.index,
+    fetch,
+    verifyCache ? { cache: verifyCache } : undefined,
+  )
   const metricsAt = Date.now()
+  if (verifyCache && cachePath) {
+    await saveVerificationCache(cachePath, verifyCache)
+    console.log(
+      `[cache] npm=${verifyCache.stats.npmHits}/${verifyCache.stats.npmHits + verifyCache.stats.npmMisses} ` +
+        `git=${verifyCache.stats.gitHits}/${verifyCache.stats.gitHits + verifyCache.stats.gitMisses} ` +
+        `metrics=${verifyCache.stats.metricHits}/${verifyCache.stats.metricHits + verifyCache.stats.metricMisses} (${cachePath})`,
+    )
+  }
   result.diagnostics.push(...downloadMetrics.diagnostics)
   // Compact JSON serialization eliminates ~20% indentation whitespace, reclaiming
   // ~1 MiB of the 5 MiB gateway byte budget for verified plugins.

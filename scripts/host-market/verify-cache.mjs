@@ -65,9 +65,12 @@ export class VerificationCache {
       typeof initial.git === 'object'
     this._npm = valid ? { ...initial.npm } : {}
     this._git = valid ? { ...initial.git } : {}
+    this._metricsDay = valid && typeof initial.metricsDay === 'string' ? initial.metricsDay : ''
+    this._metrics = valid && initial.metrics && typeof initial.metrics === 'object' ? { ...initial.metrics } : {}
     this._touchedNpm = new Set()
     this._touchedGit = new Set()
-    this.stats = { npmHits: 0, npmMisses: 0, gitHits: 0, gitMisses: 0 }
+    this._touchedMetrics = new Set()
+    this.stats = { npmHits: 0, npmMisses: 0, gitHits: 0, gitMisses: 0, metricHits: 0, metricMisses: 0 }
   }
 
   getNpm(key) {
@@ -102,6 +105,27 @@ export class VerificationCache {
     this._touchedGit.add(key)
   }
 
+  getMetric(day, name) {
+    if (!day || !name || this._metricsDay !== day || !Object.prototype.hasOwnProperty.call(this._metrics, name)) {
+      this.stats.metricMisses += 1
+      return undefined
+    }
+    this._touchedMetrics.add(name)
+    this.stats.metricHits += 1
+    return clone(this._metrics[name])
+  }
+
+  setMetric(day, name, entry) {
+    if (!day || !name) return
+    if (this._metricsDay !== day) {
+      this._metricsDay = day
+      this._metrics = {}
+      this._touchedMetrics.clear()
+    }
+    this._metrics[name] = clone(entry)
+    this._touchedMetrics.add(name)
+  }
+
   /**
    * Persist only entries touched during this run so retired packages and
    * superseded versions are pruned automatically without unbounded cache growth.
@@ -119,11 +143,19 @@ export class VerificationCache {
         git[key] = this._git[key]
       }
     }
+    const metrics = {}
+    for (const key of [...this._touchedMetrics].sort()) {
+      if (Object.prototype.hasOwnProperty.call(this._metrics, key)) {
+        metrics[key] = this._metrics[key]
+      }
+    }
     return JSON.stringify({
       format: VERIFY_CACHE_FORMAT,
       algo: VERIFY_CACHE_ALGO,
       npm,
       git,
+      metricsDay: this._metricsDay,
+      metrics,
     }) + '\n'
   }
 }

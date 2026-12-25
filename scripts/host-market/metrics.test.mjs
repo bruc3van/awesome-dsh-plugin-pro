@@ -87,3 +87,41 @@ test('npm download reads retry HTTP 429 and degrade gracefully once retries are 
   assert.equal(result.diagnostics.length, 1)
   assert.match(result.diagnostics[0].reason, /HTTP 429/)
 })
+
+test('applyDownloadMetrics reuses same-day cached counts and invalidates on a new UTC day', async () => {
+  const { VerificationCache } = await import('./verify-cache.mjs')
+  const cache = new VerificationCache()
+  let calls = 0
+  const fetcher = async (url) => {
+    calls += 1
+    const name = decodeURIComponent(new URL(url).pathname.split('/').at(-1))
+    return new Response(JSON.stringify({
+      package: name, downloads: calls * 100, start: '2026-12-18', end: '2026-12-24',
+    }), { status: 200, headers: { 'content-type': 'application/json' } })
+  }
+  const makeIndex = () => ({
+    format: 1,
+    title: 'Test',
+    metadata: { sortKeys: {} },
+    plugins: [{
+      name: '@acme/cached-pkg',
+      metadata: { sortKeys: {} },
+      versions: [{ version: '1.0.0', publishTimestamp: 1, source: { type: 'npm', registry: 'https://registry.npmjs.org/' } }],
+    }],
+  })
+  const first = makeIndex()
+  await applyDownloadMetrics(first, fetcher, { intervalMs: 0, cache, today: '2026-12-25' })
+  assert.equal(calls, 1)
+  assert.equal(first.plugins[0].metadata.sortKeys.npm_weekly_downloads, 100)
+
+  const second = makeIndex()
+  await applyDownloadMetrics(second, fetcher, { intervalMs: 0, cache, today: '2026-12-25' })
+  assert.equal(calls, 1)
+  assert.equal(second.plugins[0].metadata.sortKeys.npm_weekly_downloads, 100)
+  assert.equal(cache.stats.metricHits, 1)
+
+  const nextDay = makeIndex()
+  await applyDownloadMetrics(nextDay, fetcher, { intervalMs: 0, cache, today: '2026-12-26' })
+  assert.equal(calls, 2)
+  assert.equal(nextDay.plugins[0].metadata.sortKeys.npm_weekly_downloads, 200)
+})
