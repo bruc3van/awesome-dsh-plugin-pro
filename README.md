@@ -46,48 +46,48 @@
 ## 🗺️ 生态全景
 
 <!-- dsh:panorama:start -->
-截至 2026-12-25 共收录 **38241** 个经核实的仓库。它们长这样：
+截至 2026-12-25 共收录 **38562** 个经核实的仓库。它们长这样：
 
 ```mermaid
 mindmap
-  root((DSH 插件生态 38241))
-    界面与体验 · 9538
+  root((DSH 插件生态 38562))
+    界面与体验 · 9629
       用量与计费面板
       侧边栏工作台
       皮肤与桌面宠物
       通知与输入增强
-    Agent 自动化与工作流 · 6404
+    Agent 自动化与工作流 · 6459
       会话与上下文管理
       定时循环与事件唤醒
       审批、预算与检查点
-    开发者工具 · 6069
+    开发者工具 · 6118
       Git 与 diff
       模型网关与密钥
       调试与诊断
-    实用工具与其他 · 4300
+    实用工具与其他 · 4327
       文件与编码
       格式转换
-    知识与研究 · 2629
+    知识与研究 · 2663
       知识库与跨会话记忆
       深度研究
       学术与数学
-    设计媒体与视觉 · 2622
+    设计媒体与视觉 · 2639
       图片理解与 OCR
       设计画布与 UI 还原
       语音合成与识别
-    集成与分享 · 2279
+    集成与分享 · 2294
       会话导入与分享
       远程访问
       IM 与外部集成
-    生态与资源 · 1980
+    生态与资源 · 1996
       插件市场与注册表
       技能库与插件管家
       开发模板与脚手架
-    多 Agent 编排协作 · 1252
+    多 Agent 编排协作 · 1265
       子代理与编排看板
       舰队与团队协作
       角色分工与任务验收
-    网页与浏览器 · 1168
+    网页与浏览器 · 1172
       浏览器桥接与页面操作
       网页搜索与引用
       归档与网页取证
@@ -334,18 +334,18 @@ mindmap
 | 36 | [BotHarness/DeepSeekBot](https://github.com/BotHarness/DeepSeekBot) | 开源 GrokBot 平替：在 DSH 上组建带长期记忆、身份权限与插件扩展能力的个人 Bot 团队。 | 1134 | MIT |
 | 37 | [liustack/modsearch](https://github.com/liustack/modsearch) | 全网最强 DeepSeek Harness 免费联网搜索插件：免注册免 API key，为不能联网的模型补上搜索，拿回结构化 JSON 证据。 | 1121 | MIT |
 | 38 | [WNLUO/dsh-mobile-plugin](https://github.com/WNLUO/dsh-mobile-plugin) | 手机远程操控 DSH 的 iOS/Android 客户端：中转隧道与局域网配对免公网 IP，看会话、续聊、点审批、管文件实时同步。 | 1116 | MIT |
-| 39 | [modelgo/dsh-modelgo-provider](https://github.com/modelgo/dsh-modelgo-provider) | DSH 模型 provider 插件：填入一个 ModelGo Key 即可在模型选择器中调用 ModelGo 聚合的 100+ 模型，兼容… | 1078 | MIT |
-| 40 | [Alice-Marx/dsh-model-router](https://github.com/Alice-Marx/dsh-model-router) | DSH 桌面端的成本感知模型路由工作台：本地规划、对比已配置路由、检查执行权限，经模型 API 或官方 CLI 运行依赖工作包；附 GALGa… | 1038 | MIT |
-| 41 | [csyangwen/dsh-memory-evolve](https://github.com/csyangwen/dsh-memory-evolve) | 跨会话长期记忆 + 后台自我进化：五轨记忆、git 分支感知、技能自我进化与四轨待办，零核心修改。 | 1038 | MIT |
-| 42 | [SeaOf0/dsh-redteam-model](https://github.com/SeaOf0/dsh-redteam-model) | 基于 dsh web 的多模式红队工作台：覆盖渗透测试、红队评估与代码审计的授权安全研究插件 | 967 | MIT |
-| 43 | [Anionex/dsh-vision-toolkit](https://github.com/Anionex/dsh-vision-toolkit) | 为纯文本模型设计更强大的视觉工具箱：一行安装使用、粘贴图片直接识别、多张图片问答、截图到前端 UI 还原等。 | 961 | MIT |
-| 44 | [zenstory-ai/oh-story-dsh](https://github.com/zenstory-ai/oh-story-dsh) | 小说写作与短剧生产插件，由 Oh Story 与 Drama Skills 驱动。 | 953 | MIT |
-| 45 | [toby-bridges/api-relay-audit](https://github.com/toby-bridges/api-relay-audit) | AI API 中继与 LLM 代理的本地安全审计：检测提示注入、模型替换、工具调用改写、SSE 异常、错误泄露与 Web3 钱包风险。 | 944 | AGPL-3.0 |
-| 46 | [Aisland-SJL/dsh-worktable](https://github.com/Aisland-SJL/dsh-worktable) | 面向 DeepSeek Harness 的 Agent 项目管理台：侧边栏应用抽屉 + 可停靠分屏工作区 + 实时监控所有项目的控制室。 | 933 | MIT |
-| 47 | [6shenhonghong9/dsh-startup-screen](https://github.com/6shenhonghong9/dsh-startup-screen) | 启动动画插件：黑幕厂牌 → 过曝洗白 → 暖白档案底板 → 五步访问授权 → 色散揭幕，真声台词、液态玻璃底板与 33 项实时设置，暖白/暗色… | 925 | MIT |
-| 48 | [Nwflower/dsh-claude-style](https://github.com/Nwflower/dsh-claude-style) | 把 DeepSeek Harness 界面复刻成 Claude Code Desktop 风格与交互体验的主题插件。 | 923 | NOASSERTION |
-| 49 | [meka-im/google-trends-for-agent](https://github.com/meka-im/google-trends-for-agent) | Open-source (MIT) pytrends alternative for AI agents, CLI &amp; MCP — calib… | 922 | MIT |
-| 50 | [SAOS-3624/dsh-see-now](https://github.com/SAOS-3624/dsh-see-now) | See Now 实时视觉插件：让 AI 直接看见你的屏幕、摄像头或视频文件——按变化量筛选帧、多帧拼进一张图再交给模型，静止画面几乎不花 to… | 899 | Apache-2.0 |
+| 39 | [Alice-Marx/dsh-model-router](https://github.com/Alice-Marx/dsh-model-router) | DSH 桌面端的成本感知模型路由工作台：本地规划、对比已配置路由、检查执行权限，经模型 API 或官方 CLI 运行依赖工作包；附 GALGa… | 1038 | MIT |
+| 40 | [csyangwen/dsh-memory-evolve](https://github.com/csyangwen/dsh-memory-evolve) | 跨会话长期记忆 + 后台自我进化：五轨记忆、git 分支感知、技能自我进化与四轨待办，零核心修改。 | 1038 | MIT |
+| 41 | [SeaOf0/dsh-redteam-model](https://github.com/SeaOf0/dsh-redteam-model) | 基于 dsh web 的多模式红队工作台：覆盖渗透测试、红队评估与代码审计的授权安全研究插件 | 967 | MIT |
+| 42 | [Anionex/dsh-vision-toolkit](https://github.com/Anionex/dsh-vision-toolkit) | 为纯文本模型设计更强大的视觉工具箱：一行安装使用、粘贴图片直接识别、多张图片问答、截图到前端 UI 还原等。 | 961 | MIT |
+| 43 | [zenstory-ai/oh-story-dsh](https://github.com/zenstory-ai/oh-story-dsh) | 小说写作与短剧生产插件，由 Oh Story 与 Drama Skills 驱动。 | 953 | MIT |
+| 44 | [toby-bridges/api-relay-audit](https://github.com/toby-bridges/api-relay-audit) | AI API 中继与 LLM 代理的本地安全审计：检测提示注入、模型替换、工具调用改写、SSE 异常、错误泄露与 Web3 钱包风险。 | 944 | AGPL-3.0 |
+| 45 | [Aisland-SJL/dsh-worktable](https://github.com/Aisland-SJL/dsh-worktable) | 面向 DeepSeek Harness 的 Agent 项目管理台：侧边栏应用抽屉 + 可停靠分屏工作区 + 实时监控所有项目的控制室。 | 933 | MIT |
+| 46 | [6shenhonghong9/dsh-startup-screen](https://github.com/6shenhonghong9/dsh-startup-screen) | 启动动画插件：黑幕厂牌 → 过曝洗白 → 暖白档案底板 → 五步访问授权 → 色散揭幕，真声台词、液态玻璃底板与 33 项实时设置，暖白/暗色… | 925 | MIT |
+| 47 | [Nwflower/dsh-claude-style](https://github.com/Nwflower/dsh-claude-style) | 把 DeepSeek Harness 界面复刻成 Claude Code Desktop 风格与交互体验的主题插件。 | 923 | NOASSERTION |
+| 48 | [meka-im/google-trends-for-agent](https://github.com/meka-im/google-trends-for-agent) | 面向 AI Agent、CLI 与 MCP 的开源 pytrends 替代方案：通过 59 个 Google Ads 锚点校准每日搜索量趋势。 | 922 | MIT |
+| 49 | [SAOS-3624/dsh-see-now](https://github.com/SAOS-3624/dsh-see-now) | See Now 实时视觉插件：让 AI 直接看见你的屏幕、摄像头或视频文件——按变化量筛选帧、多帧拼进一张图再交给模型，静止画面几乎不花 to… | 899 | Apache-2.0 |
+| 50 | [aureth-labs/dsh-aurabot](https://github.com/aureth-labs/dsh-aurabot) | Aurabot · 大肥鱼：让 DSH 里的 AI 以有人格、有心情、有记忆的「人」住进 QQ——聊天、看图、语音、表情、唱歌、写空间、刷 B… | 885 | MIT |
 <!-- dsh:leaderboard:end -->
 
 [查看完整 Star Top 200 →](./TOP200.md)
@@ -356,14 +356,14 @@ mindmap
 
 | 项目 | 简介 | 创建日期 |
 | --- | --- | --- |
-| [cyanseek/OpenSkydive-Windows](https://github.com/cyanseek/OpenSkydive-Windows) | 通过 Windows UIA 与本地 OCR 后台操控桌面，提供零鼠标占用、分屏停靠、语音控制与 Office 图表编辑。 | 2026-12-16 |
-| [y0unge2114514-bit/dsh-project-docs-and-discipline](https://github.com/y0unge2114514-bit/dsh-project-docs-and-discipline) | 为多 Agent 协作提供带 CAS 与认领机制的项目文档中心，以代码门禁约束读写、证据与重试纪律。 | 2026-11-22 |
-| [baiwusanyu-c/feishu-bug-doctor](https://github.com/baiwusanyu-c/feishu-bug-doctor) | 定时拉取飞书项目缺陷，在独立 Git worktree 启动 DSH 代理修复并提交 MR，次日晨间验收。 | 2026-12-24 |
-| [zhouxiaoxu0521/dsh-plugin-dingtalk-zhida](https://github.com/zhouxiaoxu0521/dsh-plugin-dingtalk-zhida) | 实时接收钉钉私信与群 @，由只读 Agent 读绑定工作区起草回复，按置信度与名单自动发送或待确认。 | 2026-12-24 |
-| [DanZai233/dsh-huaying](https://github.com/DanZai233/dsh-huaying) | 在对话窗口背景实时绘制蓝紫花瓣与星光，支持深浅主题与花色、浓度、速度调节。 | 2026-12-24 |
-| [ihuajiu/dsh-code-security](https://github.com/ihuajiu/dsh-code-security) | 提供 13 项审计技能与 5 个本地扫描工具，并在新插件安装前自动审计，无需 API Key。 | 2026-08-15 |
-| [duduk233/BGMHub](https://github.com/duduk233/BGMHub) | 按剧情情绪与段落时长检索 207 首配乐的 2,473 个标注片段，跨曲拼接并做接缝检查。 | 2026-12-24 |
-| [Crazyjosens/dsh-plugin-moxia](https://github.com/Crazyjosens/dsh-plugin-moxia) | 右侧栏小说创作工作台，支持拆书素材卡、设定与大纲版本管理、五角色审稿及多格式导出。 | 2026-12-24 |
+| [Cong0707/dsh-lubric](https://github.com/Cong0707/dsh-lubric) | DeepSeek Harness 会话加载加速层，保持原有磁盘存储格式不变。 | 2026-12-12 |
+| [aliangAI-Lab/jingsao](https://github.com/aliangAI-Lab/jingsao) | 鲸扫 C 盘清理插件：先扫描、经用户确认后再清理，支持一键还原。 | 2026-11-13 |
+| [YQing0123/dsh-recording-minutes](https://github.com/YQing0123/dsh-recording-minutes) | 本地优先会议录音与纪要插件：支持系统音频与麦克风录制、实时转写、声纹命名及离线导出。 | 2026-12-23 |
+| [aazjzkskkw/dsh-subagent-office](https://github.com/aazjzkskkw/dsh-subagent-office) | 子代理办公室：以工位视图可视化展示多智能体的运行、待审批与完成状态，点击直达对应会话。 | 2026-12-25 |
+| [MarchYuanx/dsh-curvo](https://github.com/MarchYuanx/dsh-curvo) | 工作区内置轻量 HTTP/API 调试客户端：支持导入 cURL、编辑请求参数与浏览 JSON 响应。 | 2026-12-25 |
+| [TuiTee/dsh-btw](https://github.com/TuiTee/dsh-btw) | 输入框旁的 `/btw` 多轮旁白问答面板，不污染主会话上下文并支持一键复制或插入回复。 | 2026-12-25 |
+| [wuyifan-code/DSH-swarm](https://github.com/wuyifan-code/DSH-swarm) | 协调者驱动的子代理蜂群插件，提供共享消息板、并行工作者与实时像素蜂巢界面。 | 2026-12-25 |
+| [rumilhz/chimera-memory](https://github.com/rumilhz/chimera-memory) | 持久化长期记忆插件，支持四路召回、可插拔 Reranker/本地模型与 3D 神经记忆可视化。 | 2026-12-21 |
 
 
 ## 📣 作者自荐
@@ -395,7 +395,7 @@ mindmap
 - **市场数据（npm feed）：** [awesome-dsh-plugin-feed](https://www.npmjs.com/package/awesome-dsh-plugin-feed) 发布 `market-catalog-v4.json`（schema 4 紧凑目录：含安装状态与映射、官方订阅及编辑精选）和 `packages.json`（安装映射源）；由 `scripts/safe-market-catalog.mjs` 投影、`publish-npm-feed.mjs` 打包，国内经 npmmirror 镜像分发。schema 3 已下线。字段见下游的[消费协议](https://github.com/bruc3van/dsh-market-pro/blob/master/docs/market-json-spec.md)。
 - **中文默认，中英双语：** 普通用户可以直接理解，英文读者也有独立入口。
 
-截至 2026-12-25，全量目录收录 **38241** 个仓库、**46** 种主要语言；其中 **35275** 个声明了许可证，**37731** 个未归档且未禁用（目录随审核合并更新，最新统计以 [CATALOG.md](./CATALOG.md) 为准）。
+截至 2026-12-25，全量目录收录 **38562** 个仓库、**46** 种主要语言；其中 **35571** 个声明了许可证，**38046** 个未归档且未禁用（目录随审核合并更新，最新统计以 [CATALOG.md](./CATALOG.md) 为准）。
 
 ## ⚠️ 使用与安全
 

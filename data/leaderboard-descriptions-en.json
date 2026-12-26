@@ -36,6 +36,7 @@
   "liustack/modlens": "External vision for text-only models: paste an image and get structured JSON evidence back (OCR, layout, semantics).",
   "liustack/modsearch": "Free web search for DSH: no signup, no API key — brings structured JSON evidence with citations to models that cannot go online.",
   "Mars-Sea/dsh-commandcode-provider": "Command Code provider plugin: direct models with a live catalog, plan-aware model selection, reasoning effort, image input, web search, and account rotation.",
+  "meka-im/google-trends-for-agent": "Open-source pytrends alternative for AI agents, CLI and MCP: calibrated daily search volume trends via 59 Google Ads anchors.",
   "mem9-ai/mem9": "Unlimited memory for OpenClaw.",
   "MeteorNOX/DeepSeek-Balance-Whale-Widget": "A bouncy whale-girl widget in the bottom-right corner of the DSH UI tracking your DeepSeek API balance, with drag-and-snap edges, left-edge flip, and rolling number animations.",
   "Miaotofu01/Study-Mate": "AI study partner that plans, explains, and builds projects with you — learn a subject by doing, as a DSH mode preset.",

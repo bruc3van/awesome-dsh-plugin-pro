@@ -48,6 +48,7 @@
   "liustack/modsearch": "全网最强 DeepSeek Harness 免费联网搜索插件：免注册免 API key，为不能联网的模型补上搜索，拿回结构化 JSON 证据。",
   "Lum1104/dsh-browser": "一款 Chrome 侧边栏扩展程序，可让 DeepSeek Harness 直接操控您的浏览器，无需视觉能力。",
   "Mars-Sea/dsh-commandcode-provider": "Command Code 服务商接入插件：模型直连与实时目录、套餐感知的模型选择、推理力度、图片输入、联网搜索与多账号轮换。",
+  "meka-im/google-trends-for-agent": "面向 AI Agent、CLI 与 MCP 的开源 pytrends 替代方案：通过 59 个 Google Ads 锚点校准每日搜索量趋势。",
   "mem9-ai/mem9": "为 OpenClaw 提供无限记忆。",
   "MeteorNOX/DeepSeek-Balance-Whale-Widget": "住在 DSH 界面右下角的小鲸鱼娘，帮你盯着 DeepSeek 账户余额：QQ 弹弹、拖拽吸附、左吸附翻转、数字滚动动画，随界面自动启用。",
   "Miaotofu01/Study-Mate": "AI 学习搭档：定计划、讲知识、做项目，边学边做学透一门科目的 DSH 学习模式预设",

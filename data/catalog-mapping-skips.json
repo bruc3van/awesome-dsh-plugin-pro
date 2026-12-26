@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-25",
+  "updated_at": "2026-12-26",
   "entries": {
     "daha1216/dsh-adult-tension": {
       "reason": "Agent Skill（原生 SKILL）：`skill/adult-tension/` 含 SKILL.md + references + 运行时，安装方式是把该目录复制进 ~/.dsh/skills/，没有 cordis 插件或 dsh bundle 清单",
@@ -897,6 +897,30 @@
     "halcyonazure/dsh-plugin-index": {
       "reason": "个人 DSH 插件市场索引（format 1 index.json），只提供自定义索引源供 Discover 浏览，本身不含可安装的 DSH 插件或 bundle；索引站/市场类应走剔除流程。",
       "date": "2026-12-25"
+    },
+    "hardcandydemoralisation573/dsh-xiaoyao-skins": {
+      "reason": "仓库无 package.json、cordis.patch.yml 或插件源码，仅包含 README 与 moph/ 下的 zip 压缩包下载链接，不是可安装的 DSH 插件。",
+      "date": "2026-12-26"
+    },
+    "harrypotttttttter/agent-skills-showcase": {
+      "reason": "纯 Agent Skills 作品集（附带 OpenClaw 插件），无 DSH package.json/cordis.patch.yml 清单，README 所写 npm 包 @Harrypotttttttter/agent-skills-showcase 在 npm registry 不存在。",
+      "date": "2026-12-26"
+    },
+    "holderlink/blue-fat-fish-toolkit": {
+      "reason": "仅包含 README.md 与 LICENSE 的插件合集导航页，仓库本身无插件代码与清单，各插件托管在独立仓库。",
+      "date": "2026-12-26"
+    },
+    "hoogte-oile/gh-gitlab": {
+      "reason": "独立的 gh 兼容 GitLab API CLI 桥接工具（bin/gh-gitlab），无 DSH 插件清单，不是可安装的 DSH 插件。",
+      "date": "2026-12-26"
+    },
+    "huanlin-labs/dsh-policy-validator": {
+      "reason": "离线 CLI 静态校验工具与 DSH Skill（SKILL.md），无 DSH 插件清单，不是可安装的 DSH 插件。",
+      "date": "2026-12-26"
+    },
+    "invu1318/dsh-pet-ko": {
+      "reason": "Python patch script (patch_dsh_pet_ko.py) that directly modifies files inside an existing dsh-pet installation; not an installable DSH plugin package",
+      "date": "2026-12-26"
     }
   }
 }

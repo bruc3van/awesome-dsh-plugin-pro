@@ -4,9 +4,9 @@ DSH 插件全量目录的「网页与浏览器（N–Z）」分册 / The "Web & 
 
 [← 目录总览 / Catalog index](../CATALOG.md) · [中文首页](../README.md) · [English home](../README_EN.md) · [Star Top 200](../TOP200.md) · [JSON data](../data/repositories.json)
 
-- 本册收录 / Entries in this volume: **503**
+- 本册收录 / Entries in this volume: **505**
 - 快照日期 / Snapshot date: **2026-12-25 UTC**
-- 最近人工复核 / Last review merge: **2026-12-25**
+- 最近人工复核 / Last review merge: **2026-12-26**
 
 | Project | Description | Language | Stars | License | Updated |
 | --- | --- | --- | ---: | --- | --- |
@@ -403,6 +403,7 @@ DSH 插件全量目录的「网页与浏览器（N–Z）」分册 / The "Web & 
 | [Wandering233/dsh-keyless-search](https://github.com/Wandering233/dsh-keyless-search) | 免 API key 的多引擎搜索 provider for DeepSeek Harness (ctx.web)：真实浏览器 Google + 国际版 Bing + 中文 Bing，带代理自动探测、语言感知与浏览器空闲回收 | JavaScript | 0 | MIT | 2026-09-14 |
 | [wang-junjian/dsh-github-trending](https://github.com/wang-junjian/dsh-github-trending) | DeepSeek Harness 插件 GitHub Trending | TypeScript | 0 | MIT | 2026-08-29 |
 | [wanghj040530/dsh-local-web](https://github.com/wanghj040530/dsh-local-web) | Local web fetch provider for DeepSeek Harness: web_fetch via local Ollama model (fetch page -&gt; summarize/parse locally -&gt; return to agent) | JavaScript | 0 | — | 2026-08-18 |
+| [WangShuai-Alan/dsh-bili-tech-radar](https://github.com/WangShuai-Alan/dsh-bili-tech-radar) | A compact DeepSeek Harness plugin that pushes three Bilibili technology-project videos at a time. | JavaScript | 0 | MIT | 2026-12-25 |
 | [wangtheme-coder/dsh-dragon-control](https://github.com/wangtheme-coder/dsh-dragon-control) | Windows x64 only: self-contained DOM/CDP browser and UI Automation control for DSH Desktop. | JavaScript | 0 | MIT | 2026-10-22 |
 | [wangtianyi00001-pixel/dsh-heat-panel](https://github.com/wangtianyi00001-pixel/dsh-heat-panel) | dsh-go native panel: GitHub / Hugging Face / npm open-source heat rankings, with one-tap tarball download | JavaScript | 0 | MIT | 2026-12-05 |
 | [Wanhang95/dsh-browser-control](https://github.com/Wanhang95/dsh-browser-control) | Edge / 360 / QQ browser control plugins for DSH, sharing one CDP core. | JavaScript | 0 | — | 2026-12-03 |
@@ -496,6 +497,7 @@ DSH 插件全量目录的「网页与浏览器（N–Z）」分册 / The "Web & 
 | [ZhenMoon/browser-auto](https://github.com/ZhenMoon/browser-auto) | Real-browser automation for DeepSeek Harness: 12 browser model tools (open/snapshot/click/type/press/navigate/screenshot/eval/wait/status/close/launch) over a zero-dependency CDP driver, structured page snapshots, trusted input for JS-managed forms, live screenshot panel in the DSH GUI, ephemeral privacy-safe profiles. | JavaScript | 0 | MIT | 2026-08-16 |
 | [ZhijiangTang/dsh-dead-links](https://github.com/ZhijiangTang/dsh-dead-links) | DSH plugin: scan Markdown docs for dead links (HEAD with GET fallback, bounded concurrency) | JavaScript | 0 | MIT | 2026-09-18 |
 | [ZhijiangTang/dsh-url-tools](https://github.com/ZhijiangTang/dsh-url-tools) | DSH plugin: URL parse / tracking-param cleanup / encode-decode / redirect expansion | JavaScript | 0 | MIT | 2026-09-18 |
+| [zhishi7u7/xiaohongshu-note-exporter](https://github.com/zhishi7u7/xiaohongshu-note-exporter) | 小红书笔记全量提取器（油猴脚本）+ DSH 总结技能：导出标题/正文/原图/全量评论为 Markdown 与 JSON，并生成可核查的总结报告。Xiaohongshu note exporter (userscript) + summarization skill. | JavaScript | 0 | MIT | 2026-12-25 |
 | [zhitiaojun/dsh-anysearch](https://github.com/zhitiaojun/dsh-anysearch) | AnySearch 实时搜索的 DeepSeek Harness 原生插件：web/垂直域搜索、批量并行、网页提取 + API key 设置面板，优先于内置 web_search | TypeScript | 0 | Apache-2.0 | 2026-09-13 |
 | [zhouhaitao-cherry/ai-news-dsh](https://github.com/zhouhaitao-cherry/ai-news-dsh) | Latest AI news for DeepSeek Harness, with DeepSeek-related items ranked first. | JavaScript | 0 | MIT | 2026-11-12 |
 | [zhuweiyou/dsh-web-fetch-fix](https://github.com/zhuweiyou/dsh-web-fetch-fix) | 修复 DSH web_fetch：在开了 VPN/TUN（如 Clash fake-ip）的机器上，抓取公网网页会被误判成内网地址而拒绝。 | TypeScript | 0 | MIT | 2026-10-31 |

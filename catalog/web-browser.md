@@ -4,9 +4,9 @@ DSH 插件全量目录的「网页与浏览器（A–M）」分册 / The "Web & 
 
 [← 目录总览 / Catalog index](../CATALOG.md) · [中文首页](../README.md) · [English home](../README_EN.md) · [Star Top 200](../TOP200.md) · [JSON data](../data/repositories.json)
 
-- 本册收录 / Entries in this volume: **665**
+- 本册收录 / Entries in this volume: **667**
 - 快照日期 / Snapshot date: **2026-12-25 UTC**
-- 最近人工复核 / Last review merge: **2026-12-25**
+- 最近人工复核 / Last review merge: **2026-12-26**
 
 | Project | Description | Language | Stars | License | Updated |
 | --- | --- | --- | ---: | --- | --- |
@@ -429,6 +429,7 @@ DSH 插件全量目录的「网页与浏览器（A–M）」分册 / The "Web & 
 | [Chenghui-Liang/dsh-web-pick](https://github.com/Chenghui-Liang/dsh-web-pick) | Pick elements or frame regions inside DSH Desktop's built-in browser and send the batch to the conversation. · DSH 桌面版内置浏览器取元素 / 框选区域，整批发进对话 | JavaScript | 0 | MIT | 2026-11-08 |
 | [Chengyunlai/dsh-ai-quick-links](https://github.com/Chengyunlai/dsh-ai-quick-links) | DeepSeek Harness 插件：固定在窗口右下角的 AI 快捷入口，20 个国产/海外 AI 对话网站，点开即用默认浏览器打开。 | JavaScript | 0 | MIT | 2026-11-12 |
 | [chenhaolove89/dsh-chrome-control](https://github.com/chenhaolove89/dsh-chrome-control) | DSH 插件:通过 CDP 控制专用 Chrome 实例(标签页/导航/DOM 快照/点击/输入/截图/求值,16 个 chrome_* 工具) | JavaScript | 0 | — | 2026-08-14 |
+| [chenwei2027/dsh-gzh-radar](https://github.com/chenwei2027/dsh-gzh-radar) | 公众号雷达 — 每日抓取微信公众号和今日头条爆款，按关键词追踪垂类，风格卡片与技能库一键生成稿件。 | JavaScript | 0 | MIT | 2026-12-25 |
 | [chenxuuu/dsh-playwright-cli](https://github.com/chenxuuu/dsh-playwright-cli) | wraps microsoft/playwright-cli | JavaScript | 0 | NOASSERTION | 2026-10-20 |
 | [chenyuhao0628/dsh-web-search-router](https://github.com/chenyuhao0628/dsh-web-search-router) | Free multi-provider web search router for DeepSeek Harness (DSH) | JavaScript | 0 | MIT | 2026-09-30 |
 | [Chip-G0202/dsh-deepseek-search-account](https://github.com/Chip-G0202/dsh-deepseek-search-account) | DeepSeek account-backed web search for DeepSeek Harness sessions whose chat model runs through a third-party subscription or gateway (e.g. OpenCode Go). Keeps web_search working without a DEEPSEEK_API_KEY. | JavaScript | 0 | MIT | 2026-11-06 |
@@ -511,6 +512,7 @@ DSH 插件全量目录的「网页与浏览器（A–M）」分册 / The "Web & 
 | [HeZaoCha-DSH/dsh-plugin-anysearch-loop](https://github.com/HeZaoCha-DSH/dsh-plugin-anysearch-loop) | Quota-aware multi-endpoint AnySearch rotation plugin for DeepSeek Harness (DSH) 0.3 — Rust N-API core + bilingual settings UI. | TypeScript | 0 | MIT | 2026-12-21 |
 | [hezheyihuan/dsh-open-deepseek-web](https://github.com/hezheyihuan/dsh-open-deepseek-web) | Open chat.deepseek.com in a standalone Chrome app window from a DSH sidebar button. | JavaScript | 0 | MIT | 2026-11-09 |
 | [hiqishen/dsh-plugins](https://github.com/hiqishen/dsh-plugins) | DeepSeek Harness 插件集合 \| dsh-webref：在 macOS 上引用 Chrome 标签页 | TypeScript | 0 | — | 2026-12-14 |
+| [hiwujie/dsh-rss-reader](https://github.com/hiwujie/dsh-rss-reader) | DSH RSS Reader — personal RSS/Atom subscriptions, reading panel, AI companion and agent tools for DeepSeek Harness | JavaScript | 0 | GPL-3.0 | 2026-12-25 |
 | [hiyisen/dsh-plugin](https://github.com/hiyisen/dsh-plugin) | DSH 插件合集：dsh-downloader 资源下载（小红书/抖音/HLS/yt-dlp，DSH 左栏面板） | JavaScript | 0 | — | 2026-12-04 |
 | [hjnvv00v/dsh-web-search-tavily-relay](https://github.com/hjnvv00v/dsh-web-search-tavily-relay) | Tavily-compatible web search provider for the DeepSeek Harness web seam (ctx.web): the official Tavily API, a Tavily-shaped relay, or an OpenAI-compatible gateway, all from configuration | JavaScript | 0 | MIT | 2026-10-09 |
 | [Hornjin/Microsoft-rewards-dsh](https://github.com/Hornjin/Microsoft-rewards-dsh) | 微软奖励 DeepSeek Harness 自动化插件 \| Microsoft Rewards automation as a DSH plugin. Upstream: TheNetsky/Microsoft-Rewards-Script (GPL-3.0) | JavaScript | 0 | GPL-3.0 | 2026-11-25 |
