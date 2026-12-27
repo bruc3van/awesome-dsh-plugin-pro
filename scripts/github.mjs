@@ -36,11 +36,11 @@ export function githubHeaders(extra = {}) {
 // Returns the Response. Throws only when the network itself keeps failing
 // after every retry — a retryable status that survives the retries is handed
 // back to the caller so it can decide between warning and error.
-export async function fetchWithRetry(url, { headers, retries = DEFAULT_RETRIES } = {}) {
+export async function fetchWithRetry(url, { retries = DEFAULT_RETRIES, ...init } = {}) {
   for (let attempt = 0; ; attempt++) {
     let response;
     try {
-      response = await fetch(url, { headers });
+      response = await fetch(url, init);
     } catch (error) {
       if (attempt < retries) {
         await delay(1000 * 2 ** attempt);

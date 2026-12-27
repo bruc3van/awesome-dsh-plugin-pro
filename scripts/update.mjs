@@ -352,8 +352,9 @@ async function crawlHybrid(previousSnapshot, previousRepositories, fetchedAt) {
     concurrency: 4,
   });
   if (nodeResult.failed.length > withNodeId.length * 0.05) {
+    const sampleErrors = nodeResult.errors?.length ? ` (${nodeResult.errors.join('; ')})` : '';
     throw new SnapshotCollapse(
-      `GraphQL node refresh failed for ${nodeResult.failed.length}/${withNodeId.length} repositories (>5%) — refusing to overwrite snapshot.`,
+      `GraphQL node refresh failed for ${nodeResult.failed.length}/${withNodeId.length} repositories (>5%)${sampleErrors} — refusing to overwrite snapshot.`,
     );
   }
   const byId = new Map();

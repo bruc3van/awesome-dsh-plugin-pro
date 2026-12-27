@@ -175,6 +175,112 @@ test('batchFetchNodesGraphql fetches nodes by global id and separates missing vs
     assert.equal(result.resolved.get('R_OK').node_id, 'R_OK');
     assert.deepEqual(result.missing, ['R_GONE']);
     assert.deepEqual(result.failed, ['R_FAIL']);
+    assert.deepEqual(result.errors, ['HTTP 502']);
+  } finally {
+    await new Promise((resolve) => server.close(resolve));
+  }
+});
+
+test('batchFetchNodesGraphql and batchReconcileGraphql forward POST method and body through default fetchWithRetry', async () => {
+  let attempts = 0;
+  const server = createServer((req, res) => {
+    let body = '';
+    req.on('data', (chunk) => { body += chunk; });
+    req.on('end', () => {
+      if (req.method !== 'POST') {
+        res.writeHead(405, { 'content-type': 'application/json' });
+        res.end(JSON.stringify({ message: 'Method Not Allowed' }));
+        return;
+      }
+      const parsed = JSON.parse(body);
+      attempts += 1;
+      if (attempts === 1) {
+        res.writeHead(502, { 'content-type': 'application/json', 'retry-after': '0' });
+        res.end('{}');
+        return;
+      }
+      res.writeHead(200, { 'content-type': 'application/json' });
+      if (parsed.variables?.ids) {
+        res.end(JSON.stringify({
+          data: {
+            nodes: parsed.variables.ids.map((id) => ({
+              id,
+              databaseId: 4242,
+              nameWithOwner: 'Acme/Retry-Node',
+              url: 'https://github.com/Acme/Retry-Node',
+              description: 'Recovered after retry',
+              homepageUrl: '',
+              primaryLanguage: { name: 'TypeScript' },
+              stargazerCount: 15,
+              forkCount: 1,
+              issues: { totalCount: 0 },
+              licenseInfo: { spdxId: 'MIT' },
+              isArchived: false,
+              isDisabled: false,
+              isPrivate: false,
+              createdAt: '2026-01-01T00:00:00Z',
+              updatedAt: '2026-12-26T00:00:00Z',
+              pushedAt: '2026-12-26T00:00:00Z',
+              defaultBranchRef: { name: 'main' },
+              diskUsage: 12,
+              repositoryTopics: { nodes: [{ topic: { name: 'dsh-plugin' } }] },
+            })),
+          },
+        }));
+        return;
+      }
+      res.end(JSON.stringify({
+        data: {
+          r0: {
+            databaseId: 4243,
+            nameWithOwner: 'Acme/Retry-Slug',
+            url: 'https://github.com/Acme/Retry-Slug',
+            description: 'Slug resolved via default fetchWithRetry',
+            homepageUrl: '',
+            primaryLanguage: { name: 'JavaScript' },
+            stargazerCount: 9,
+            forkCount: 0,
+            issues: { totalCount: 0 },
+            licenseInfo: { spdxId: 'MIT' },
+            isArchived: false,
+            isDisabled: false,
+            isPrivate: false,
+            createdAt: '2026-01-01T00:00:00Z',
+            updatedAt: '2026-12-26T00:00:00Z',
+            pushedAt: '2026-12-26T00:00:00Z',
+            defaultBranchRef: { name: 'main' },
+            diskUsage: 8,
+            repositoryTopics: { nodes: [{ topic: { name: 'dsh-plugin' } }] },
+          },
+        },
+      }));
+    });
+  });
+  await new Promise((resolve) => server.listen(0, '127.0.0.1', resolve));
+  const { port } = server.address();
+  const endpoint = `http://127.0.0.1:${port}/graphql`;
+  try {
+    const nodeResult = await batchFetchNodesGraphql(['R_RETRY'], {
+      headers: { Authorization: 'Bearer test-token' },
+      endpoint,
+      batchSize: 10,
+      concurrency: 1,
+    });
+    assert.equal(attempts, 2);
+    assert.equal(nodeResult.resolved.size, 1);
+    assert.equal(nodeResult.resolved.get('R_RETRY').id, 4242);
+    assert.deepEqual(nodeResult.failed, []);
+    assert.deepEqual(nodeResult.errors, []);
+
+    const reconcileResult = await batchReconcileGraphql(['acme/retry-slug'], {
+      headers: { Authorization: 'Bearer test-token' },
+      endpoint,
+      batchSize: 10,
+    });
+    assert.equal(attempts, 3);
+    assert.equal(reconcileResult.resolved.size, 1);
+    assert.equal(reconcileResult.resolved.get('acme/retry-slug').id, 4243);
+    assert.deepEqual(reconcileResult.fallback, []);
   } finally {
     await new Promise((resolve) => server.close(resolve));
   }

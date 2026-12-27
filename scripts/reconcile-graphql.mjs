@@ -131,10 +131,14 @@ export async function batchFetchNodesGraphql(
   const resolved = new Map();
   const missing = [];
   const failed = [];
+  const errors = [];
+  const recordError = (reason) => {
+    if (errors.length < 5 && !errors.includes(reason)) errors.push(reason);
+  };
   const uniqueIds = [...new Set(nodeIds.filter((id) => typeof id === 'string' && id.length > 0))];
   const hasAuth = Boolean(headers.Authorization || headers.authorization);
   if (!hasAuth || uniqueIds.length === 0) {
-    return { resolved, missing, failed: uniqueIds };
+    return { resolved, missing, failed: uniqueIds, errors };
   }
 
   const batches = [];
@@ -158,12 +162,15 @@ export async function batchFetchNodesGraphql(
             body: JSON.stringify({ query: NODES_BATCH_QUERY, variables: { ids: batch } }),
           });
           if (!response.ok) {
+            recordError(`HTTP ${response.status}`);
             failed.push(...batch);
             continue;
           }
           const payload = await response.json();
           const nodes = payload?.data?.nodes;
           if (!Array.isArray(nodes) || nodes.length !== batch.length) {
+            const detail = payload?.errors?.[0]?.message || 'unexpected GraphQL response shape';
+            recordError(detail);
             failed.push(...batch);
             continue;
           }
@@ -176,13 +183,14 @@ export async function batchFetchNodesGraphql(
               missing.push(requestedId);
             }
           }
-        } catch {
+        } catch (error) {
+          recordError(error?.message || String(error));
           failed.push(...batch);
         }
       }
     }),
   );
-  return { resolved, missing, failed };
+  return { resolved, missing, failed, errors };
 }
 
 /**
