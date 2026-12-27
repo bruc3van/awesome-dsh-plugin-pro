@@ -4,7 +4,7 @@ DSH 插件全量目录的「界面与体验（G–L）」分册 / The "UI & Expe
 
 [← 目录总览 / Catalog index](../CATALOG.md) · [中文首页](../README.md) · [English home](../README_EN.md) · [Star Top 200](../TOP200.md) · [JSON data](../data/repositories.json)
 
-- 本册收录 / Entries in this volume: **2298**
+- 本册收录 / Entries in this volume: **2297**
 - 快照日期 / Snapshot date: **2026-12-25 UTC**
 - 最近人工复核 / Last review merge: **2026-12-26**
 
@@ -1612,7 +1612,6 @@ DSH 插件全量目录的「界面与体验（G–L）」分册 / The "UI & Expe
 | [jer67107-cyber/dsh-skin-chengzi](https://github.com/jer67107-cyber/dsh-skin-chengzi) | 橙子 · 深海蓝调 — DSH Web 皮肤中心深海蓝护眼皮肤（Deep sea blue skin for DSH web skin-center） | CSS | 0 | MIT | 2026-08-24 |
 | [jeremytenjo/dsh-plugin-always-on-top](https://github.com/jeremytenjo/dsh-plugin-always-on-top) | Pin the DeepSeek Harness desktop window above every other app from a button beside source control. | JavaScript | 0 | MIT | 2026-10-24 |
 | [jeremytenjo/dsh-plugin-balance-indicator](https://github.com/jeremytenjo/dsh-plugin-balance-indicator) | Shows your remaining DeepSeek Platform balance in the DeepSeek Harness composer status row. | JavaScript | 0 | MIT | 2026-11-07 |
-| [jeremytenjo/dsh-plugin-infinite-split-tabs](https://github.com/jeremytenjo/dsh-plugin-infinite-split-tabs) | Infinite split tabs for the DeepSeek Harness right sidebar — split down, nest both ways, persist layouts. | Shell | 0 | MIT | 2026-10-25 |
 | [jerodji/dsh-plugin-turn-cost](https://github.com/jerodji/dsh-plugin-turn-cost) | 在 DSH 每轮对话底部显示本轮与会话累计费用：预算/余额提醒、会话计费统计、Excel 导出，人民币/美元双币种。 | JavaScript | 0 | MIT | 2026-11-11 |
 | [JerryMazeyu/dsh-collapsible-answer](https://github.com/JerryMazeyu/dsh-collapsible-answer) | DeepSeek Harness plugin: keeps a complete, concise answer visible and folds optional detail under clickable headings. | JavaScript | 0 | MIT | 2026-10-26 |
 | [JerryPhoenixCKY/dsh-plugin-wallpaper](https://github.com/JerryPhoenixCKY/dsh-plugin-wallpaper) | DeepSeek Harness Web wallpaper plugin: upload and crop a local image as the web workspace desktop background. | JavaScript | 0 | MIT | 2026-09-14 |

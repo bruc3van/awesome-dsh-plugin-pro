@@ -4,7 +4,7 @@ DSH 插件全量目录的「设计、媒体与视觉」分册 / The "Design, Med
 
 [← 目录总览 / Catalog index](../CATALOG.md) · [中文首页](../README.md) · [English home](../README_EN.md) · [Star Top 200](../TOP200.md) · [JSON data](../data/repositories.json)
 
-- 本册收录 / Entries in this volume: **2639**
+- 本册收录 / Entries in this volume: **2635**
 - 快照日期 / Snapshot date: **2026-12-25 UTC**
 - 最近人工复核 / Last review merge: **2026-12-26**
 
@@ -1806,7 +1806,6 @@ DSH 插件全量目录的「设计、媒体与视觉」分册 / The "Design, Med
 | [JackZo400/dsh-sticker-library](https://github.com/JackZo400/dsh-sticker-library) | dsh 插件：聊天表情包库——收图去重、视觉打标、按含义挑图，脏话与烂梗在入库那一刻拦掉 · Sticker library for dsh: dedup, vision tagging, pick by meaning; unsafe stickers rejected at ingest. | JavaScript | 0 | MIT | 2026-09-28 |
 | [JaMoLpE88/dsh-desktop-windowstatus-saving](https://github.com/JaMoLpE88/dsh-desktop-windowstatus-saving) | DeepSeek Harness Desktop plugin: remembers the main window's size, position and maximized state and restores it before the first frame. | JavaScript | 0 | MIT | 2026-11-08 |
 | [janewas/dsh-image-annotate](https://github.com/janewas/dsh-image-annotate) | Annotate a pending composer image in place (pen / box / arrow / typed text) and insert the PNG back next to the original. Minimal footprint: nothing in DSH UI is restyled, no host routes, no dependencies. | JavaScript | 0 | MIT | 2026-09-14 |
-| [janosseaworthy466/dsh-diagram](https://github.com/janosseaworthy466/dsh-diagram) | Turn any DeepSeek Harness article into an editable Excalidraw canvas—structure from the agent, refinement in your hands. | — | 0 | — | 2026-10-14 |
 | [JAYcodr/dsh-aipais-image](https://github.com/JAYcodr/dsh-aipais-image) | DSH 生图插件：一次工具调用完成 gpt-image-2.6 出图 + 落盘 + 会话内联图片卡 | JavaScript | 0 | MIT | 2026-11-16 |
 | [Jd44chs/dsh-question-voice](https://github.com/Jd44chs/dsh-question-voice) | Voice input for the DSH question card: record, transcribe locally with SenseVoice, insert the text into the answer field. | JavaScript | 0 | MIT | 2026-11-12 |
 | [jeasonstudio/dsh-slides-workbench](https://github.com/jeasonstudio/dsh-slides-workbench) | DeepSeek Harness 演示文稿工作台 | JavaScript | 0 | MIT | 2026-11-24 |
@@ -1823,9 +1822,6 @@ DSH 插件全量目录的「设计、媒体与视觉」分册 / The "Design, Med
 | [jianghu-lao-yao/sh-volume-knob](https://github.com/jianghu-lao-yao/sh-volume-knob) | Read the agent's newest reply aloud and control volume from the DSH composer. | JavaScript | 0 | MIT | 2026-10-17 |
 | [jiangzhenguo/dsh-lottie](https://github.com/jiangzhenguo/dsh-lottie) | Lottie and dotLottie player plugin for DeepSeek Harness | JavaScript | 0 | MIT | 2026-11-24 |
 | [jianyuepei/dsh-session-mindmap](https://github.com/jianyuepei/dsh-session-mindmap) | DSH plugin: turn a session into a self-contained interactive HTML mind map. | JavaScript | 0 | MIT | 2026-10-04 |
-| [jiawood2006/doc-ocr](https://github.com/jiawood2006/doc-ocr) | Local OCR for PDFs/scans/images using macOS Vision. 本地OCR文档识别。 | Python | 0 | MIT | 2026-10-13 |
-| [jiawood2006/ecommerce-material-studio](https://github.com/jiawood2006/ecommerce-material-studio) | Batch e-commerce product image compositing tool. 电商批量合成素材。 | Python | 0 | MIT | 2026-10-13 |
-| [jiawood2006/video-to-text](https://github.com/jiawood2006/video-to-text) | Extract transcripts from Douyin/Kuaishou share links or local video files. 抖音/快手视频转文字。 | Python | 0 | MIT | 2026-10-13 |
 | [Jiazliang/dsh-doubao-paint](https://github.com/Jiazliang/dsh-doubao-paint) | DSH 插件：用本机浏览器（ego lite 优先 / Chrome 回落）操控豆包网页版生成 AI 图片，落盘高清原图并注入对话附件 | JavaScript | 0 | NOASSERTION | 2026-11-07 |
 | [jipika/dsh-psd-preview](https://github.com/jipika/dsh-psd-preview) | Minimal PSD/PSB preview plugin for DeepSeek Harness right sidebar | JavaScript | 0 | MIT | 2026-12-16 |
 | [jjjdfy/dsh-voice-realtime](https://github.com/jjjdfy/dsh-voice-realtime) | DeepSeek Harness 的实时语音输入插件：边说边出字，静音断句后复核并自动发送。 | JavaScript | 0 | MIT | 2026-12-19 |

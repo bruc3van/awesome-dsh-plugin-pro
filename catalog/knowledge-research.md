@@ -4,7 +4,7 @@ DSH 插件全量目录的「知识与研究」分册 / The "Knowledge & Research
 
 [← 目录总览 / Catalog index](../CATALOG.md) · [中文首页](../README.md) · [English home](../README_EN.md) · [Star Top 200](../TOP200.md) · [JSON data](../data/repositories.json)
 
-- 本册收录 / Entries in this volume: **2663**
+- 本册收录 / Entries in this volume: **2661**
 - 快照日期 / Snapshot date: **2026-12-25 UTC**
 - 最近人工复核 / Last review merge: **2026-12-26**
 
@@ -1729,7 +1729,6 @@ DSH 插件全量目录的「知识与研究」分册 / The "Knowledge & Research
 | [interrice/dsh-paper-workbench](https://github.com/interrice/dsh-paper-workbench) | Paper revision workbench plugin for DeepSeek Harness: multi-project paper library, pre-submission checks, review responses. | JavaScript | 0 | MIT | 2026-11-30 |
 | [inxups/dsh-memento-tab](https://github.com/inxups/dsh-memento-tab) | Session-scoped memory tab for DeepSeek Harness — a companion plugin to dsh-memento. | JavaScript | 0 | MIT | 2026-09-13 |
 | [isdou/dsh-journal](https://github.com/isdou/dsh-journal) | DSH 日记 · Concise Chinese work reports from DeepSeek Harness conversations and recorded file operations. | JavaScript | 0 | NOASSERTION | 2026-11-14 |
-| [Islamify-ai/islamify-deepseek-plugin](https://github.com/Islamify-ai/islamify-deepseek-plugin) | Official Islamify.ai MCP plugin for DeepSeek Harness (dsh), Cherry Studio &amp; LobeChat — verified Islamic primary sources. | — | 0 | MIT | 2026-11-30 |
 | [iuuuuuuuu/dsh-agent-notes](https://github.com/iuuuuuuuu/dsh-agent-notes) | DSH plugin: decision notes (Agent Notes) — 把「为什么这样改、放弃了什么」沉淀成可机械校验的仓库笔记：技能、会话开关、真门禁、上游合并 | JavaScript | 0 | NOASSERTION | 2026-11-12 |
 | [iv3rins/dsh-memory](https://github.com/iv3rins/dsh-memory) | Project-level knowledge and development-state memory for DeepSeek Harness: Markdown docs as source of truth, a state system (task/progress/git/handoff) that survives restarts, compaction, and branch switches, and memory atoms recalled by sparse routing. Host-side cordis plugin plus one sidebar panel. | JavaScript | 0 | MIT | 2026-11-07 |
 | [IvenKooLab/loci-dsh](https://github.com/IvenKooLab/loci-dsh) | 🧠 loci second brain as a DeepSeek Harness (dsh) web plugin — search / ask / remember your local knowledge base from the sidebar | JavaScript | 0 | MIT | 2026-11-10 |
@@ -1751,7 +1750,6 @@ DSH 插件全量目录的「知识与研究」分册 / The "Knowledge & Research
 | [jf143757-max/dsh-tech-companion](https://github.com/jf143757-max/dsh-tech-companion) | A gentle technical learning companion for DeepSeek Harness and Hermes | JavaScript | 0 | MIT | 2026-11-03 |
 | [JhengFire/dsh-memory-anchor](https://github.com/JhengFire/dsh-memory-anchor) | Agent memory for DSH that keeps only decisions and gotchas — and reports where it failed. | JavaScript | 0 | MIT | 2026-11-23 |
 | [jiapengkong27-cmyk/dsh-notebook](https://github.com/jiapengkong27-cmyk/dsh-notebook) | Page-grounded study notebook for DeepSeek Harness: answers cite your own material, quizzes and spaced review from the pages you uploaded. | JavaScript | 0 | MIT | 2026-12-03 |
-| [jiawood2006/construction-project-management](https://github.com/jiawood2006/construction-project-management) | Generic construction/engineering project full-lifecycle management skill (ITO-OTR, PMBOK). 施工/工程/建设/配套设施项目全流程管理。 | — | 0 | MIT | 2026-10-13 |
 | [jiemixi/dsh-bili-kb](https://github.com/jiemixi/dsh-bili-kb) | 把 B 站 UP 主的视频批量转成可检索文字库的 DeepSeek Harness 插件 | Python | 0 | MIT | 2026-12-01 |
 | [JiessieM/dsh-memory-organizer](https://github.com/JiessieM/dsh-memory-organizer) | DSH 记忆本自动整理插件 | JavaScript | 0 | MIT | 2026-11-03 |
 | [jiexusheng2121/dsh-chinglish](https://github.com/jiexusheng2121/dsh-chinglish) | 把 AI 中文回复里的几个词换成你词库里的英文单词 · Sprinkle your English words into Chinese replies (DSH plugin, zero extra tokens) | JavaScript | 0 | MIT | 2026-11-22 |

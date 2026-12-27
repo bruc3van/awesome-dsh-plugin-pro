@@ -46,17 +46,17 @@ No extra plugin required — add the curated index directly to DSH's built-in Di
 ## 🗺️ Ecosystem at a glance
 
 <!-- dsh:panorama:start -->
-As of 2026-12-25 the catalog lists **38,562** verified repositories. Here is the shape of it:
+As of 2026-12-25 the catalog lists **38,552** verified repositories. Here is the shape of it:
 
 ```mermaid
 mindmap
-  root((DSH ecosystem 38562))
-    UI and experience · 9629
+  root((DSH ecosystem 38552))
+    UI and experience · 9628
       Usage and billing panels
       Sidebar workbenches
       Skins and desktop pets
       Notifications and input
-    Agents automation workflows · 6459
+    Agents automation workflows · 6458
       Session and context management
       Scheduled loops and event wakeups
       Approval budget and checkpoints
@@ -64,14 +64,14 @@ mindmap
       Git and diff
       Model gateways and keys
       Debugging and diagnostics
-    Utilities and more · 4327
+    Utilities and more · 4326
       Files and encodings
       Format conversion
-    Knowledge and research · 2663
+    Knowledge and research · 2661
       Knowledge bases and cross-session memory
       Deep research
       Academia and math
-    Design media and vision · 2639
+    Design media and vision · 2635
       Image understanding and OCR
       Design canvas and UI restoration
       Speech synthesis and recognition
@@ -79,7 +79,7 @@ mindmap
       Chat import and sharing
       Remote access
       IM and external integrations
-    Ecosystem and resources · 1996
+    Ecosystem and resources · 1995
       Plugin markets and registries
       Skill libraries and plugin managers
       Templates and scaffolds
@@ -395,7 +395,7 @@ Self-submitted recommendations from plugin authors, following the [contributing 
 - **Market data (npm feed):** [awesome-dsh-plugin-feed](https://www.npmjs.com/package/awesome-dsh-plugin-feed) publishes `market-catalog-v4.json` (schema 4 compact catalog with install status and mappings, the subscription, and editorial picks) and `packages.json` (the install-mapping source). It is projected by `scripts/safe-market-catalog.mjs`, packaged by `publish-npm-feed.mjs`, and mirrored through npmmirror. Schema 3 has been retired. See the [consumer specification](https://github.com/bruc3van/dsh-market-pro/blob/master/docs/market-json-spec.md).
 - **Chinese by default, bilingual:** native readability for the main audience, with a dedicated English entry point.
 
-As of 2026-12-25, the catalog lists **38,562** repositories across **46** primary languages; **35,571** declare a license and **38,046** are neither archived nor disabled (the catalog updates after each review merge — see [CATALOG.md](./CATALOG.md) for current numbers).
+As of 2026-12-25, the catalog lists **38,552** repositories across **46** primary languages; **35,563** declare a license and **38,036** are neither archived nor disabled (the catalog updates after each review merge — see [CATALOG.md](./CATALOG.md) for current numbers).
 
 ## ⚠️ Usage & safety
 

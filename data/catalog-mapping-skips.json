@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-26",
+  "updated_at": "2026-12-27",
   "entries": {
     "daha1216/dsh-adult-tension": {
       "reason": "Agent Skill（原生 SKILL）：`skill/adult-tension/` 含 SKILL.md + references + 运行时，安装方式是把该目录复制进 ~/.dsh/skills/，没有 cordis 插件或 dsh bundle 清单",
@@ -921,6 +921,10 @@
     "invu1318/dsh-pet-ko": {
       "reason": "Python patch script (patch_dsh_pet_ko.py) that directly modifies files inside an existing dsh-pet installation; not an installable DSH plugin package",
       "date": "2026-12-26"
+    },
+    "jensen-yao/dsh-deepexcel": {
+      "reason": "面向第三方皮肤中心（@linxin666/dsh-client-ui-skin-center）的 skin-manifest-v2 纯皮肤资产包（skin.json/skin.css/hooks.mjs），通过 python tools/install.py 安装，无 package.json 或 DSH 插件 bundle。",
+      "date": "2026-12-27"
     }
   }
 }

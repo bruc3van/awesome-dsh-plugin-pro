@@ -4,7 +4,7 @@ DSH 插件全量目录的「Agent、自动化与工作流（G–M）」分册 / 
 
 [← 目录总览 / Catalog index](../CATALOG.md) · [中文首页](../README.md) · [English home](../README_EN.md) · [Star Top 200](../TOP200.md) · [JSON data](../data/repositories.json)
 
-- 本册收录 / Entries in this volume: **1990**
+- 本册收录 / Entries in this volume: **1989**
 - 快照日期 / Snapshot date: **2026-12-25 UTC**
 - 最近人工复核 / Last review merge: **2026-12-26**
 
@@ -1310,7 +1310,6 @@ DSH 插件全量目录的「Agent、自动化与工作流（G–M）」分册 / 
 | [jingyingruodi/dsh-headless-display](https://github.com/jingyingruodi/dsh-headless-display) | 隔离的 headless 虚拟 X display：默认桌面上零窗口、零干扰；面板里可实时查看与操作，按需弹出真实窗口。给 Agent 9 个工具 + HTTP API。仅 2D/X11。 | JavaScript | 0 | MIT | 2026-10-21 |
 | [jinhaian-1/dsh-ledger](https://github.com/jinhaian-1/dsh-ledger) | ThinkAid（dsh-ledger）：DSH 的辅助思考插件。重灌历史时先看到最近几行，知道刚才在做什么；顺带把会话逐轮记成本地 jsonl。只写本地文件，不联网，不额外调用模型。 | JavaScript | 0 | — | 2026-12-10 |
 | [jinhuang712/dsh-session-link](https://github.com/jinhuang712/dsh-session-link) | Link and read DSH sessions: one-click @session-id reference, an @ mention menu by title, and a session_read tool that projects any session to readable text. DeepSeek Harness plugin. | JavaScript | 0 | MIT | 2026-08-27 |
-| [Jinleichuangshi/dsh-normalization](https://github.com/Jinleichuangshi/dsh-normalization) | DeepSeek Harness 的发送前改写与需求澄清插件：让草稿更容易被理解，确认规范稿后再执行。 | JavaScript | 0 | MIT | 2026-12-24 |
 | [Jinliyun-Hub/dsh-mc-toolkit-plugin](https://github.com/Jinliyun-Hub/dsh-mc-toolkit-plugin) | 我的世界预设 | Python | 0 | MIT | 2026-11-29 |
 | [Jinquan-Leung/dsh-control](https://github.com/Jinquan-Leung/dsh-control) | Desktop and CDP browser control for DeepSeek Harness agents: screenshots, mouse, keyboard, windows, plus selector-based page driving. | JavaScript | 0 | MIT | 2026-11-21 |
 | [JinRuiAMOPhy/dsh-branch-handoff](https://github.com/JinRuiAMOPhy/dsh-branch-handoff) | Scissors + package for DSH: cut long sessions into portable seeds and carry materials into a fresh conversation. | JavaScript | 0 | MIT | 2026-12-12 |

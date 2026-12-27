@@ -4,7 +4,7 @@ DSH 插件全量目录的「生态与资源」分册 / The "Ecosystem & Resource
 
 [← 目录总览 / Catalog index](../CATALOG.md) · [中文首页](../README.md) · [English home](../README_EN.md) · [Star Top 200](../TOP200.md) · [JSON data](../data/repositories.json)
 
-- 本册收录 / Entries in this volume: **1996**
+- 本册收录 / Entries in this volume: **1995**
 - 快照日期 / Snapshot date: **2026-12-25 UTC**
 - 最近人工复核 / Last review merge: **2026-12-26**
 
@@ -1390,7 +1390,6 @@ DSH 插件全量目录的「生态与资源」分册 / The "Ecosystem & Resource
 | [JMweitao/dsh-local-plugin-installer](https://github.com/JMweitao/dsh-local-plugin-installer) | 从 DSH Web 设置页安装并构建本地插件 / Install and build local DeepSeek Harness plugins from the Web settings page. | JavaScript | 0 | MIT | 2026-09-12 |
 | [joao-paulo-santos/dsh-bouncing-squares-example](https://github.com/joao-paulo-santos/dsh-bouncing-squares-example) | Example plugin for dsh-granular-settings: three bouncing squares, one per settings scope (session, workspace, global). Switch sessions and workspaces to watch each scope behave differently | JavaScript | 0 | MIT | 2026-08-26 |
 | [joao-paulo-santos/dsh-granular-settings](https://github.com/joao-paulo-santos/dsh-granular-settings) | Granular settings platform: one Granular Settings page (Workspace/Session/Plugin tabs) where other DSH plugins register scoped, namespaced controls (session, workspace, global). Nine control types, doorbell-only push via dsh-event-relay | JavaScript | 0 | MIT | 2026-09-30 |
-| [joe214214/harness-upgrade](https://github.com/joe214214/harness-upgrade) | upgrade harness system | TypeScript | 0 | — | 2026-11-25 |
 | [JOJO-Adam/dsh-release](https://github.com/JOJO-Adam/dsh-release) | One-command release pipeline for DSH plugins: check, bump, test, push, publish, verify, install. | JavaScript | 0 | MIT | 2026-10-20 |
 | [jonah791/dsh-agent-plugin-manager](https://github.com/jonah791/dsh-agent-plugin-manager) | 插件管理器：档案库、生命周期管理、漂移审计与规范自检，让每个插件可查、可控、可验证。 | TypeScript | 0 | NOASSERTION | 2026-12-17 |
 | [jonah791/dsh-agent-preflight](https://github.com/jonah791/dsh-agent-preflight) | 沙盒预检：重启或启动前统一校验插件构建、配置、磁盘与组合可加载性。 | TypeScript | 0 | NOASSERTION | 2026-12-17 |

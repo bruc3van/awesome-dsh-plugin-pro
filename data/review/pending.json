@@ -1,7 +1,31 @@
 {
-  "generated_at": "2026-12-26T03:13:01.013Z",
+  "generated_at": "2026-12-27T02:34:42.455Z",
   "snapshot_date": "2026-12-25",
-  "pending": [],
+  "pending": [
+    {
+      "first_seen": "2026-12-27",
+      "full_name": "Jinleichuangshi/dsh-normalization",
+      "html_url": "https://github.com/Jinleichuangshi/dsh-normalization",
+      "description": "DeepSeek Harness 的发送前改写与需求澄清插件：让草稿更容易被理解，确认规范稿后再执行。",
+      "language": "JavaScript",
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "license": "MIT",
+      "created_at": "2026-12-24T04:09:01Z",
+      "pushed_at": "2026-12-24T09:12:44Z",
+      "topics": [
+        "chinese",
+        "clarification",
+        "conversation",
+        "deepseek",
+        "deepseek-harness",
+        "dsh",
+        "dsh-plugin",
+        "guardrails",
+        "prompt-rewrite"
+      ]
+    }
+  ],
   "missing": [],
   "star_anomalies": {
     "snapshot_date": "2026-12-25",

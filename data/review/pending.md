@@ -4,9 +4,9 @@
 >
 > Repositories newly added to the `dsh-plugin` topic that the maintainer has not verified yet. Refreshed daily by `scripts/update.mjs`; review-only, not a user-facing page.
 
-- 生成时间 / Generated: **2026-12-26**
+- 生成时间 / Generated: **2026-12-27**
 - 快照日期 / Snapshot date: **2026-12-25 (UTC)**
-- 待审核 / Pending: **0**
+- 待审核 / Pending: **1**
 - 从快照消失的已核准仓库 / Approved repositories missing from the snapshot: **0**
 - Star 异常增长 / Star-growth alerts: **7** — 先看下方告警节 / see the alert section first
 - 改名/身份待复核 / Renames pending review: **18**
@@ -97,7 +97,7 @@ Same-owner, same-repository-id renames were synced automatically across approved
 
 | # | Project | Stars | Created | First seen | Description |
 | ---: | --- | ---: | ---: | ---: | --- |
-
+| 1 | [Jinleichuangshi/dsh-normalization](https://github.com/Jinleichuangshi/dsh-normalization) | 0 | 2026-12-24 | 2026-12-27 | DeepSeek Harness 的发送前改写与需求澄清插件：让草稿更容易被理解，确认规范稿后再执行。 |
 
 ## 从快照消失的已核准仓库 / Approved repositories missing from the snapshot
 

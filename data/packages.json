@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-26",
+  "updated_at": "2026-12-27",
   "entries": {
     "0-atom/dsh-session-delete-plus": {
       "packages": [
@@ -407409,6 +407409,464 @@
       "status": "readme-verified",
       "verified_date": "2026-12-26",
       "verified_via": "README + npm registry"
+    },
+    "xsnj-9527/plugins": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:xsnj-9527/plugins#path:dsh-swarm",
+          "command": "dsh plugin --profile web add https://github.com/xsnj-9527/plugins#path:dsh-swarm",
+          "install": "https://github.com/xsnj-9527/plugins#path:dsh-swarm"
+        },
+        {
+          "profile": "desktop",
+          "source": "github:xsnj-9527/plugins#path:dsh-claude-plugins/dsh-data",
+          "command": "dsh plugin --profile desktop add https://github.com/xsnj-9527/plugins#path:dsh-claude-plugins/dsh-data",
+          "install": "https://github.com/xsnj-9527/plugins#path:dsh-claude-plugins/dsh-data"
+        },
+        {
+          "profile": "desktop",
+          "source": "github:xsnj-9527/plugins#path:dsh-claude-plugins/dsh-sheets",
+          "command": "dsh plugin --profile desktop add https://github.com/xsnj-9527/plugins#path:dsh-claude-plugins/dsh-sheets",
+          "install": "https://github.com/xsnj-9527/plugins#path:dsh-claude-plugins/dsh-sheets"
+        },
+        {
+          "profile": "desktop",
+          "source": "github:xsnj-9527/plugins#path:dsh-claude-plugins/dsh-whiteboards",
+          "command": "dsh plugin --profile desktop add https://github.com/xsnj-9527/plugins#path:dsh-claude-plugins/dsh-whiteboards",
+          "install": "https://github.com/xsnj-9527/plugins#path:dsh-claude-plugins/dsh-whiteboards"
+        },
+        {
+          "profile": "desktop",
+          "source": "github:xsnj-9527/plugins#path:infinite-canvas",
+          "command": "dsh plugin --profile desktop add https://github.com/xsnj-9527/plugins#path:infinite-canvas",
+          "install": "https://github.com/xsnj-9527/plugins#path:infinite-canvas"
+        }
+      ],
+      "status": "readme-verified",
+      "verified_date": "2026-12-27",
+      "verified_via": "review",
+      "verified_by": "review"
+    },
+    "cherrchen/dsh-fusion-preset": {
+      "packages": [],
+      "status": "readme-verified",
+      "verified_date": "2026-12-27",
+      "verified_via": "review",
+      "verified_by": "review",
+      "install_mode": "manual",
+      "manual_instructions": "仓库尚未发布 npm 包，且 README 明确声明不支持从 GitHub 直接安装（packages/bundle 自身无 prepare 脚本，需在仓库根目录执行 pnpm install 触发 workspace 构建）。请本地克隆仓库后运行 `pnpm install`，再执行 `dsh plugin --profile web add /path/to/repo/packages/bundle` 安装。"
+    },
+    "curreg/audit-fast": {
+      "packages": [
+        {
+          "profile": "desktop",
+          "source": "npm:@curreg/dsh-audit-fast",
+          "command": "dsh plugin --profile desktop add @curreg/dsh-audit-fast",
+          "install": "@curreg/dsh-audit-fast"
+        }
+      ],
+      "status": "readme-verified",
+      "verified_date": "2026-12-27",
+      "verified_via": "review",
+      "verified_by": "review"
+    },
+    "dc165015/dsh-plugins": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "npm:dsh-session-queue-badge",
+          "command": "dsh plugin --profile web add dsh-session-queue-badge",
+          "install": "dsh-session-queue-badge"
+        },
+        {
+          "profile": "web",
+          "source": "npm:dsh-vis-env-strip",
+          "command": "dsh plugin --profile web add dsh-vis-env-strip",
+          "install": "dsh-vis-env-strip"
+        },
+        {
+          "profile": "web",
+          "source": "npm:dsh-rev-patrol-strip",
+          "command": "dsh plugin --profile web add dsh-rev-patrol-strip",
+          "install": "dsh-rev-patrol-strip"
+        },
+        {
+          "profile": "web",
+          "source": "npm:dsh-ind-patrol-strip",
+          "command": "dsh plugin --profile web add dsh-ind-patrol-strip",
+          "install": "dsh-ind-patrol-strip"
+        },
+        {
+          "profile": "web",
+          "source": "npm:dsh-topic-card",
+          "command": "dsh plugin --profile web add dsh-topic-card",
+          "install": "dsh-topic-card"
+        },
+        {
+          "profile": "web",
+          "source": "npm:dsh-ui-session-groups",
+          "command": "dsh plugin --profile web add dsh-ui-session-groups",
+          "install": "dsh-ui-session-groups"
+        },
+        {
+          "profile": "web",
+          "source": "npm:@dc165015/dsh-group-chat",
+          "command": "dsh plugin --profile web add @dc165015/dsh-group-chat",
+          "install": "@dc165015/dsh-group-chat"
+        },
+        {
+          "profile": "web",
+          "source": "npm:@dc165015/dsh-session-groups",
+          "command": "dsh plugin --profile web add @dc165015/dsh-session-groups",
+          "install": "@dc165015/dsh-session-groups"
+        }
+      ],
+      "status": "readme-verified",
+      "verified_date": "2026-12-27",
+      "verified_via": "review",
+      "verified_by": "review"
+    },
+    "electra-pleiades/crystal-ice-cursors": {
+      "packages": [
+        {
+          "profile": "desktop",
+          "source": "github:electra-pleiades/crystal-ice-cursors#path:crystal-app-cursors",
+          "command": "dsh plugin --profile desktop add https://github.com/electra-pleiades/crystal-ice-cursors#path:crystal-app-cursors",
+          "install": "https://github.com/electra-pleiades/crystal-ice-cursors#path:crystal-app-cursors"
+        }
+      ],
+      "status": "readme-verified",
+      "verified_date": "2026-12-27",
+      "verified_via": "review",
+      "verified_by": "review"
+    },
+    "hajmya/dsh-shell-pool": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:hajmya/dsh-shell-pool#path:packages/dsh-shell-pool",
+          "command": "dsh plugin --profile web add https://github.com/hajmya/dsh-shell-pool#path:packages/dsh-shell-pool",
+          "install": "https://github.com/hajmya/dsh-shell-pool#path:packages/dsh-shell-pool"
+        },
+        {
+          "profile": "web",
+          "source": "github:hajmya/dsh-shell-pool#path:packages/dsh-tool-pwsh-pool",
+          "command": "dsh plugin --profile web add https://github.com/hajmya/dsh-shell-pool#path:packages/dsh-tool-pwsh-pool",
+          "install": "https://github.com/hajmya/dsh-shell-pool#path:packages/dsh-tool-pwsh-pool"
+        },
+        {
+          "profile": "web",
+          "source": "github:hajmya/dsh-shell-pool#path:packages/daily-preset",
+          "command": "dsh plugin --profile web add https://github.com/hajmya/dsh-shell-pool#path:packages/daily-preset",
+          "install": "https://github.com/hajmya/dsh-shell-pool#path:packages/daily-preset"
+        }
+      ],
+      "status": "readme-verified",
+      "verified_date": "2026-12-27",
+      "verified_via": "review",
+      "verified_by": "review"
+    },
+    "iona095/dsh_addy-agent": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:iona095/dsh_addy-agent#path:addy-agent-1.0.3.r2-Install",
+          "command": "dsh plugin --profile web add https://github.com/iona095/dsh_addy-agent#path:addy-agent-1.0.3.r2-Install",
+          "install": "https://github.com/iona095/dsh_addy-agent#path:addy-agent-1.0.3.r2-Install"
+        }
+      ],
+      "status": "readme-verified",
+      "verified_date": "2026-12-27",
+      "verified_via": "review",
+      "verified_by": "review"
+    },
+    "ixww/dsh-plugins": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:ixww/dsh-plugins#path:dsh-scapi-media",
+          "command": "dsh plugin --profile web add https://github.com/ixww/dsh-plugins#path:dsh-scapi-media",
+          "install": "https://github.com/ixww/dsh-plugins#path:dsh-scapi-media"
+        }
+      ],
+      "status": "readme-verified",
+      "verified_date": "2026-12-27",
+      "verified_via": "review",
+      "verified_by": "review"
+    },
+    "jack-chai-work/dsh-work-window": {
+      "packages": [
+        {
+          "profile": "desktop",
+          "source": "github:jack-chai-work/dsh-work-window#path:plugins/work-window",
+          "command": "dsh plugin --profile desktop add https://github.com/jack-chai-work/dsh-work-window#path:plugins/work-window",
+          "install": "https://github.com/jack-chai-work/dsh-work-window#path:plugins/work-window"
+        }
+      ],
+      "status": "readme-verified",
+      "verified_date": "2026-12-27",
+      "verified_via": "review",
+      "verified_by": "review"
+    },
+    "jackiezyj0623-sudo/dsh-memory-audit": {
+      "packages": [],
+      "status": "readme-verified",
+      "verified_date": "2026-12-27",
+      "verified_via": "review",
+      "verified_by": "review",
+      "install_mode": "manual",
+      "manual_instructions": "仓库无 dsh.bundle 清单且未提交 lib/ 构建产物，需先克隆仓库并执行 `npm install --legacy-peer-deps && npm run build`，将 cordis.yml 中的路径替换为本地 lib/index.js 绝对路径后，通过 `pnpm dsh web --patch /absolute/path/to/dsh-memory-audit/cordis.yml` 手动挂载。"
+    },
+    "jegozhou/dsh-scale-commander": {
+      "packages": [],
+      "status": "readme-verified",
+      "verified_date": "2026-12-27",
+      "verified_via": "review",
+      "verified_by": "review",
+      "install_mode": "manual",
+      "manual_instructions": "package/ 子目录未提交 lib/ 构建产物且未配置 prepare 脚本，未发布 npm。请本地克隆仓库，进入 package/ 目录执行 `npm run build` 生成 lib/，再通过 `dsh plugin --profile web add <绝对路径>/package`（或 `plugin_manager action=install_bundle target=<绝对路径>/package`）本地安装。"
+    },
+    "jinghoor/dsh-remote-workspaces": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:jinghoor/dsh-remote-workspaces#path:plugin",
+          "command": "dsh plugin --profile web add https://github.com/jinghoor/dsh-remote-workspaces#path:plugin",
+          "install": "https://github.com/jinghoor/dsh-remote-workspaces#path:plugin"
+        }
+      ],
+      "status": "readme-verified",
+      "verified_date": "2026-12-27",
+      "verified_via": "review",
+      "verified_by": "review"
+    },
+    "jinlinhu77-maker/dsh-qinglan-skin": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:jinlinhu77-maker/dsh-qinglan-skin#path:packages/qinglan-skin",
+          "command": "dsh plugin --profile web add https://github.com/jinlinhu77-maker/dsh-qinglan-skin#path:packages/qinglan-skin",
+          "install": "https://github.com/jinlinhu77-maker/dsh-qinglan-skin#path:packages/qinglan-skin"
+        },
+        {
+          "profile": "web",
+          "source": "github:jinlinhu77-maker/dsh-qinglan-skin#path:packages/christmas-snow",
+          "command": "dsh plugin --profile web add https://github.com/jinlinhu77-maker/dsh-qinglan-skin#path:packages/christmas-snow",
+          "install": "https://github.com/jinlinhu77-maker/dsh-qinglan-skin#path:packages/christmas-snow"
+        }
+      ],
+      "status": "readme-verified",
+      "verified_date": "2026-12-27",
+      "verified_via": "review",
+      "verified_by": "review"
+    },
+    "jjdonald/dsh-telegram-login-approval": {
+      "packages": [],
+      "status": "readme-verified",
+      "verified_date": "2026-12-27",
+      "verified_via": "review",
+      "verified_by": "review",
+      "install_mode": "manual",
+      "manual_instructions": "克隆仓库 https://github.com/JJDonald/dsh-telegram-login-approval，按 README 准备 Telegram Bot 与 600 权限的 /etc/dsh/web-secret.key，在自定义 cordis.yml overlay 中指向本地 src/index.ts 并通过 dsh --profile web --patch /path/to/cordis.yml 启动。"
+    },
+    "johnetordoff/osf-open": {
+      "packages": [],
+      "status": "readme-verified",
+      "verified_date": "2026-12-27",
+      "verified_via": "review",
+      "verified_by": "review",
+      "install_mode": "manual",
+      "manual_instructions": "按 study-ledger/clients/DEEPSEEK.md，在 DSH MCP 设置中添加 Streamable HTTP 服务 https://open-scholarship-analytics.john-e-tordoff.workers.dev/mcp/deepseek；或下载 study-ledger-deepseek.zip 解压后执行 dsh plugin --profile web add \"file:$PWD/harness\" 安装本地 bundle。"
+    },
+    "jonah791/dsh-agent-ask-timeout": {
+      "packages": [],
+      "status": "readme-verified",
+      "verified_date": "2026-12-27",
+      "verified_via": "review",
+      "verified_by": "review",
+      "install_mode": "manual",
+      "manual_instructions": "克隆仓库 https://github.com/jonah791/dsh-agent-ask-timeout，运行 pnpm install && pnpm build 编译 lib/index.js，随后在对应 DSH profile 的 cordis.patch.yml 中手动挂载本地插件并重启。"
+    },
+    "jonah791/dsh-agent-context-steward": {
+      "packages": [],
+      "status": "readme-verified",
+      "verified_date": "2026-12-27",
+      "verified_via": "review",
+      "verified_by": "review",
+      "install_mode": "manual",
+      "manual_instructions": "克隆仓库 https://github.com/jonah791/dsh-agent-context-steward，运行 pnpm install && pnpm build 编译 lib/index.js，确认已挂载提供 contextMeter 的 dsh-agent-context 后，在 profile 的 cordis.patch.yml 中手动挂载并重启。"
+    },
+    "jonah791/dsh-agent-emotion": {
+      "packages": [],
+      "status": "readme-verified",
+      "verified_date": "2026-12-27",
+      "verified_via": "review",
+      "verified_by": "review",
+      "install_mode": "manual",
+      "manual_instructions": "克隆仓库 https://github.com/jonah791/dsh-agent-emotion，运行 pnpm install && pnpm build 编译 lib/index.js，随后在对应 DSH profile 的 cordis.patch.yml 中手动挂载本地插件并重启。"
+    },
+    "jonah791/dsh-agent-lifecycle": {
+      "packages": [],
+      "status": "readme-verified",
+      "verified_date": "2026-12-27",
+      "verified_via": "review",
+      "verified_by": "review",
+      "install_mode": "manual",
+      "manual_instructions": "克隆仓库 https://github.com/jonah791/dsh-agent-lifecycle，运行 pnpm install && pnpm build 编译 lib/index.js，确认已挂载 preflight/agentRuntime/webman 服务后，在 watch profile 的 cordis.patch.yml 中手动挂载并重启。"
+    },
+    "jonah791/dsh-agent-memsample": {
+      "packages": [],
+      "status": "readme-verified",
+      "verified_date": "2026-12-27",
+      "verified_via": "review",
+      "verified_by": "review",
+      "install_mode": "manual",
+      "manual_instructions": "克隆仓库 https://github.com/jonah791/dsh-agent-memsample，运行 pnpm install && pnpm build 编译 lib/index.js，随后在对应 DSH profile 的 cordis.patch.yml 中手动挂载本地插件并重启。"
+    },
+    "jonah791/dsh-agent-nodeforge": {
+      "packages": [],
+      "status": "readme-verified",
+      "verified_date": "2026-12-27",
+      "verified_via": "review",
+      "verified_by": "review",
+      "install_mode": "manual",
+      "manual_instructions": "克隆仓库 https://github.com/jonah791/dsh-agent-nodeforge，运行 pnpm install && pnpm build 编译 lib/index.js，随后在对应 DSH profile 的 cordis.patch.yml 中手动挂载本地插件并重启。"
+    },
+    "jonah791/dsh-agent-preflight": {
+      "packages": [],
+      "status": "readme-verified",
+      "verified_date": "2026-12-27",
+      "verified_via": "review",
+      "verified_by": "review",
+      "install_mode": "manual",
+      "manual_instructions": "克隆至工作区 self-plugins/dsh-agent-preflight，执行 npm install && npm run build，在目标 profile（典型为 watch）的 package.json 添加 \"dsh-agent-preflight\": \"link:<工作区>/self-plugins/dsh-agent-preflight\"，再在 cordis.patch.yml 挂接 dsh-agent-preflight。"
+    },
+    "jonah791/dsh-agent-reflection": {
+      "packages": [],
+      "status": "readme-verified",
+      "verified_date": "2026-12-27",
+      "verified_via": "review",
+      "verified_by": "review",
+      "install_mode": "manual",
+      "manual_instructions": "克隆至工作区 self-plugins/dsh-agent-reflection，执行 npm install && npm run build，在 web profile 的 package.json 添加 \"dsh-agent-reflection\": \"link:<工作区>/self-plugins/dsh-agent-reflection\"，再在 cordis.patch.yml 挂接 dsh-agent-reflection。"
+    },
+    "jonah791/dsh-agent-repair": {
+      "packages": [],
+      "status": "readme-verified",
+      "verified_date": "2026-12-27",
+      "verified_via": "review",
+      "verified_by": "review",
+      "install_mode": "manual",
+      "manual_instructions": "克隆至工作区 self-plugins/dsh-agent-repair，执行 npm install && npm run build，在目标 profile 的 package.json 添加 \"dsh-agent-repair\": \"link:<工作区>/self-plugins/dsh-agent-repair\"，再在 cordis.patch.yml 挂接 dsh-agent-repair。"
+    },
+    "jonah791/dsh-agent-skill-lifecycle": {
+      "packages": [],
+      "status": "readme-verified",
+      "verified_date": "2026-12-27",
+      "verified_via": "review",
+      "verified_by": "review",
+      "install_mode": "manual",
+      "manual_instructions": "克隆至工作区 self-plugins/dsh-agent-skill-lifecycle，执行 npm install && npm run build，在目标 profile 的 package.json 添加 \"dsh-agent-skill-lifecycle\": \"link:<工作区>/self-plugins/dsh-agent-skill-lifecycle\"，再在 cordis.patch.yml 挂接 dsh-agent-skill-lifecycle。"
+    },
+    "jonah791/dsh-agent-speculate": {
+      "packages": [],
+      "status": "readme-verified",
+      "verified_date": "2026-12-27",
+      "verified_via": "review",
+      "verified_by": "review",
+      "install_mode": "manual",
+      "manual_instructions": "克隆仓库至本地执行 npm install && npm run build，在目标 profile 的 package.json 添加本地 link 依赖，并在 cordis.patch.yml 中挂接 dsh-agent-speculate。"
+    },
+    "jonah791/dsh-agent-toolface": {
+      "packages": [],
+      "status": "readme-verified",
+      "verified_date": "2026-12-27",
+      "verified_via": "review",
+      "verified_by": "review",
+      "install_mode": "manual",
+      "manual_instructions": "克隆至工作区 self-plugins/dsh-agent-toolface，执行 npm install && npm run build，在目标 profile 的 package.json 添加 \"dsh-agent-toolface\": \"link:<工作区>/self-plugins/dsh-agent-toolface\"，再按 README 挂接在 agent preset 所有工具行之后。"
+    },
+    "jonah791/dsh-agent-trigger": {
+      "packages": [],
+      "status": "readme-verified",
+      "verified_date": "2026-12-27",
+      "verified_via": "review",
+      "verified_by": "review",
+      "install_mode": "manual",
+      "manual_instructions": "克隆仓库至本地执行 npm install && npm run build，在目标 profile 的 package.json 添加本地 link 依赖，并在 cordis.patch.yml 中挂接 dsh-agent-trigger。"
+    },
+    "jonah791/dsh-agent-watchdog": {
+      "packages": [],
+      "status": "readme-verified",
+      "verified_date": "2026-12-27",
+      "verified_via": "review",
+      "verified_by": "review",
+      "install_mode": "manual",
+      "manual_instructions": "克隆仓库至本地执行 npm install && npm run build，在目标 profile 的 package.json 添加本地 link 依赖，并在 cordis.patch.yml 中挂接 dsh-agent-watchdog。"
+    },
+    "jonah791/dsh-ask-evidence-gate": {
+      "packages": [],
+      "status": "readme-verified",
+      "verified_date": "2026-12-27",
+      "verified_via": "review",
+      "verified_by": "review",
+      "install_mode": "manual",
+      "manual_instructions": "克隆至工作区 self-plugins/dsh-ask-evidence-gate，执行 npm install && npm run build，在目标 profile 的 package.json 添加 \"dsh-ask-evidence-gate\": \"link:<工作区>/self-plugins/dsh-ask-evidence-gate\"，再在 cordis.patch.yml 挂接 dsh-ask-evidence-gate。"
+    },
+    "jonah791/dsh-closure-ledger": {
+      "packages": [],
+      "status": "readme-verified",
+      "verified_date": "2026-12-27",
+      "verified_via": "review",
+      "verified_by": "review",
+      "install_mode": "manual",
+      "manual_instructions": "克隆仓库至本地执行 npm install && npm run build，在目标 profile 的 package.json 添加本地 link 依赖，并在 cordis.patch.yml 中挂接 dsh-closure-ledger。"
+    },
+    "jonah791/dsh-download-pro": {
+      "packages": [],
+      "status": "readme-verified",
+      "verified_date": "2026-12-27",
+      "verified_via": "review",
+      "verified_by": "review",
+      "install_mode": "manual",
+      "manual_instructions": "克隆至工作区 self-plugins/dsh-download-pro，执行 npm install && npm run build，确保系统 PATH 中已安装 aria2c，在 web profile 的 package.json 添加 \"dsh-download-pro\": \"link:<工作区>/self-plugins/dsh-download-pro\"，再在 cordis.patch.yml 挂接 dsh-download-pro。"
+    },
+    "jonah791/dsh-durable-task": {
+      "packages": [],
+      "status": "readme-verified",
+      "verified_date": "2026-12-27",
+      "verified_via": "review",
+      "verified_by": "review",
+      "install_mode": "manual",
+      "manual_instructions": "克隆仓库至本地执行 npm install && npm run build，在目标 profile 的 package.json 添加本地 link 依赖，并在 cordis.patch.yml 中挂接 dsh-durable-task。"
+    },
+    "jonah791/dsh-evidence-router": {
+      "packages": [],
+      "status": "readme-verified",
+      "verified_date": "2026-12-27",
+      "verified_via": "review",
+      "verified_by": "review",
+      "install_mode": "manual",
+      "manual_instructions": "克隆至工作区 self-plugins/dsh-evidence-router，执行 npm install && npm run build，在目标 profile 的 package.json 添加 \"dsh-evidence-router\": \"link:<工作区>/self-plugins/dsh-evidence-router\"，再在 cordis.patch.yml 挂接 dsh-evidence-router。"
+    },
+    "jonah791/dsh-evolution-core": {
+      "packages": [],
+      "status": "readme-verified",
+      "verified_date": "2026-12-27",
+      "verified_via": "review",
+      "verified_by": "review",
+      "install_mode": "manual",
+      "manual_instructions": "克隆至工作区 self-plugins/dsh-evolution-core，执行 npm install && npm run build，在 web profile 的 package.json 添加 \"dsh-evolution-core\": \"link:<工作区>/self-plugins/dsh-evolution-core\"，再在 cordis.patch.yml 挂接 dsh-evolution-core。"
+    },
+    "jonah791/dsh-experience-policy": {
+      "packages": [],
+      "status": "readme-verified",
+      "verified_date": "2026-12-27",
+      "verified_via": "review",
+      "verified_by": "review",
+      "install_mode": "manual",
+      "manual_instructions": "克隆至工作区 self-plugins/dsh-experience-policy，执行 npm install && npm run build，在目标 profile 的 package.json 添加 \"dsh-experience-policy\": \"link:<工作区>/self-plugins/dsh-experience-policy\"，再在 cordis.patch.yml 挂接 dsh-experience-policy。"
     }
   }
 }
