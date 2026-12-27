@@ -34620,19 +34620,6 @@
       "verified_via": "manifest@package.json#dsh @main",
       "verified_by": "ci-auto"
     },
-    "arid-g1ft/ctx-handoff-sentinel": {
-      "packages": [
-        {
-          "profile": "desktop",
-          "install": "https://github.com/Arid-G1FT/ctx-handoff-sentinel#path:/dsh-plugin",
-          "source": "github:Arid-G1FT/ctx-handoff-sentinel#path:/dsh-plugin",
-          "command": "dsh plugin --profile desktop add github:Arid-G1FT/ctx-handoff-sentinel#path:/dsh-plugin"
-        }
-      ],
-      "status": "readme-verified",
-      "verified_date": "2026-11-21",
-      "verified_via": "README@main"
-    },
     "arienax/dsh-gxworks": {
       "packages": [
         {
@@ -55630,15 +55617,6 @@
       "verified_via": "manifest@package.json#dsh @main",
       "verified_by": "ci-auto"
     },
-    "camik86/dsh-minimal-balance": {
-      "packages": [],
-      "status": "readme-verified",
-      "verified_date": "2026-11-21",
-      "verified_via": "review",
-      "verified_by": "review",
-      "install_mode": "manual",
-      "manual_instructions": "README 文档化 npm 名 dsh-minimal-balance，registry 404（corpus sweep 2026-11-21 核验）；发布后可恢复 npm 映射。"
-    },
     "camik86/dsh-tarot-page": {
       "packages": [],
       "status": "readme-verified",
@@ -61785,20 +61763,6 @@
       "verified_via": "manifest@package.json (npm repository match) @main",
       "verified_by": "ci-auto"
     },
-    "chem-dylan/agent-chemdraw": {
-      "packages": [
-        {
-          "profile": "web",
-          "source": "github:chem-dylan/agent-chemdraw",
-          "command": "dsh plugin --profile web add github:chem-dylan/agent-chemdraw",
-          "install": "https://github.com/chem-dylan/agent-chemdraw"
-        }
-      ],
-      "status": "repo-fallback",
-      "verified_date": "2026-12-11",
-      "verified_via": "manifest@package.json#dsh @main",
-      "verified_by": "ci-auto"
-    },
     "chemiofitor4096/minecraft-dev-atlas": {
       "packages": [
         {
@@ -63055,20 +63019,6 @@
       "status": "repo-fallback",
       "verified_date": "2026-12-02",
       "verified_via": "manifest@package.json#dsh @main",
-      "verified_by": "ci-auto"
-    },
-    "chengyayu/dsh-cutdesk": {
-      "packages": [
-        {
-          "profile": "web",
-          "source": "npm:dsh-cutdesk",
-          "command": "dsh plugin --profile web add dsh-cutdesk",
-          "install": "dsh-cutdesk"
-        }
-      ],
-      "status": "readme-verified",
-      "verified_date": "2026-12-14",
-      "verified_via": "README@main",
       "verified_by": "ci-auto"
     },
     "chengyimingvb/dsh-silent-pwsh": {
@@ -125045,20 +124995,6 @@
       "verified_via": "manifest@package.json#dsh @main",
       "verified_by": "ci-auto"
     },
-    "gaudi-xix/dsbot-session-create": {
-      "packages": [
-        {
-          "profile": "web",
-          "source": "github:Gaudi-XIX/dsbot-session-create",
-          "install": "https://github.com/Gaudi-XIX/dsbot-session-create",
-          "command": "dsh plugin --profile web add github:Gaudi-XIX/dsbot-session-create"
-        }
-      ],
-      "status": "repo-fallback",
-      "verified_date": "2026-12-15",
-      "verified_via": "manifest@7ffa804a91ca",
-      "note": "官方 dshRange 下未声明 engines.dsh 视为不受限；身份由仓库/包名/README 对应关系核实，不是实机兼容验收。"
-    },
     "gaudi-xix/dsh-agy-cli": {
       "packages": [
         {
@@ -137594,15 +137530,6 @@
       "verified_by": "review",
       "install_mode": "manual",
       "manual_instructions": "README 安装命令含 shell 语法、非逐字可粘贴形式；转人工安装说明。"
-    },
-    "haikuist/pressure-repair": {
-      "packages": [],
-      "status": "readme-verified",
-      "verified_date": "2026-12-24",
-      "verified_via": "review",
-      "verified_by": "review",
-      "install_mode": "manual",
-      "manual_instructions": "按 adapters/dsh/README.md：先复制 adapters/dsh/skill/pressure-repair/ 到 ~/.dsh/skills/pressure-repair/；再在 DSH「插件 → 添加插件」输入本仓库 adapters/dsh/ 目录的绝对路径安装并启用（插件管理器自动注册 link: 依赖，勿手改 profile package.json），最后重启 DSH 并开新会话。adapters/dsh/package.json 标记 private=true，无 npm 包。"
     },
     "haikuotianko/dsh-toolboxes": {
       "packages": [
@@ -233708,20 +233635,6 @@
       "verified_via": "manifest@package.json#dsh @main",
       "verified_by": "ci-auto"
     },
-    "mono-kit/dsh-sidechat-enhancements": {
-      "packages": [
-        {
-          "profile": "web",
-          "source": "npm:@monozx/dsh-sidechat-enhancements",
-          "command": "dsh plugin --profile web add @monozx/dsh-sidechat-enhancements",
-          "install": "@monozx/dsh-sidechat-enhancements"
-        }
-      ],
-      "status": "repo-fallback",
-      "verified_date": "2026-12-25",
-      "verified_via": "manifest@main",
-      "verified_by": "review"
-    },
     "monokuna-hugo/dsh-kaoyan-english": {
       "packages": [],
       "status": "readme-verified",
@@ -288207,20 +288120,6 @@
       "verified_date": "2026-11-21",
       "verified_via": "README@main"
     },
-    "shijinke114514/dsh-tool-budget": {
-      "packages": [
-        {
-          "profile": "web",
-          "source": "github:shijinke114514/dsh-tool-budget",
-          "command": "dsh plugin --profile web add github:shijinke114514/dsh-tool-budget",
-          "install": "https://github.com/shijinke114514/dsh-tool-budget"
-        }
-      ],
-      "status": "repo-fallback",
-      "verified_date": "2026-12-16",
-      "verified_via": "manifest@package.json#dsh @main",
-      "verified_by": "ci-auto"
-    },
     "shijun537/dsh-noto-sans-jp-font": {
       "packages": [
         {
@@ -300494,20 +300393,6 @@
       "verified_date": "2026-12-24",
       "verified_via": "manifest@28ad3cd4a4d4",
       "note": "README 未提供可用的安装命令；按已核验来源写入跟踪式目标，每日重新核验并把线上输出固定到精确版本或 commit。"
-    },
-    "starpickerr/dsh-fudan-elearning": {
-      "packages": [
-        {
-          "profile": "web",
-          "source": "npm:@starpickerr/dsh-fudan-elearning",
-          "command": "dsh plugin --profile web add @starpickerr/dsh-fudan-elearning",
-          "install": "@starpickerr/dsh-fudan-elearning"
-        }
-      ],
-      "status": "repo-fallback",
-      "verified_date": "2026-12-25",
-      "verified_via": "manifest@main",
-      "verified_by": "review"
     },
     "starriv/dsh-session-dashboard": {
       "packages": [
@@ -364047,20 +363932,6 @@
       "verified_date": "2026-11-21",
       "verified_via": "README@main"
     },
-    "xin1223yue/dsh-cost-pill": {
-      "packages": [
-        {
-          "profile": "web",
-          "source": "github:xin1223yue/dsh-cost-pill",
-          "command": "dsh plugin --profile web add github:xin1223yue/dsh-cost-pill",
-          "install": "https://github.com/xin1223yue/dsh-cost-pill"
-        }
-      ],
-      "status": "repo-fallback",
-      "verified_date": "2026-12-12",
-      "verified_via": "manifest@package.json#dsh @main",
-      "verified_by": "ci-auto"
-    },
     "xin505/dsh-task-shelf": {
       "packages": [
         {
@@ -396939,20 +396810,6 @@
       "verified_via": "manifest@package.json#dsh @main",
       "verified_by": "ci-auto"
     },
-    "zyn3036501997-del/dsh-gtiit-moodle": {
-      "packages": [
-        {
-          "profile": "web",
-          "source": "github:zyn3036501997-del/dsh-gtiit-moodle",
-          "command": "dsh plugin --profile web add github:zyn3036501997-del/dsh-gtiit-moodle",
-          "install": "https://github.com/zyn3036501997-del/dsh-gtiit-moodle"
-        }
-      ],
-      "status": "repo-fallback",
-      "verified_date": "2026-12-23",
-      "verified_via": "manifest@package.json#dsh @main",
-      "verified_by": "ci-auto"
-    },
     "zyqchanel-06/dsh-model-hub": {
       "packages": [
         {
@@ -399480,20 +399337,6 @@
       "verified_via": "manifest@package.json (npm repository match) @main",
       "verified_by": "ci-auto"
     },
-    "camik86/dsh-ai-office": {
-      "packages": [
-        {
-          "profile": "web",
-          "source": "github:camik86/dsh-ai-office",
-          "command": "dsh plugin --profile web add github:camik86/dsh-ai-office",
-          "install": "https://github.com/camik86/dsh-ai-office"
-        }
-      ],
-      "status": "repo-fallback",
-      "verified_date": "2026-12-26",
-      "verified_via": "manifest@package.json#dsh @main",
-      "verified_by": "ci-auto"
-    },
     "camik86/dsh-astra-clock": {
       "packages": [
         {
@@ -399515,62 +399358,6 @@
           "source": "github:camik86/dsh-astra-voice",
           "command": "dsh plugin --profile web add github:camik86/dsh-astra-voice",
           "install": "https://github.com/camik86/dsh-astra-voice"
-        }
-      ],
-      "status": "repo-fallback",
-      "verified_date": "2026-12-26",
-      "verified_via": "manifest@package.json#dsh @main",
-      "verified_by": "ci-auto"
-    },
-    "camik86/dsh-receipt": {
-      "packages": [
-        {
-          "profile": "web",
-          "source": "github:camik86/dsh-receipt",
-          "command": "dsh plugin --profile web add github:camik86/dsh-receipt",
-          "install": "https://github.com/camik86/dsh-receipt"
-        }
-      ],
-      "status": "repo-fallback",
-      "verified_date": "2026-12-26",
-      "verified_via": "manifest@package.json#dsh @main",
-      "verified_by": "ci-auto"
-    },
-    "camik86/dsh-sound-notify": {
-      "packages": [
-        {
-          "profile": "web",
-          "source": "github:camik86/dsh-sound-notify",
-          "command": "dsh plugin --profile web add github:camik86/dsh-sound-notify",
-          "install": "https://github.com/camik86/dsh-sound-notify"
-        }
-      ],
-      "status": "repo-fallback",
-      "verified_date": "2026-12-26",
-      "verified_via": "manifest@package.json#dsh @main",
-      "verified_by": "ci-auto"
-    },
-    "camik86/dsh-theme-pack": {
-      "packages": [
-        {
-          "profile": "web",
-          "source": "github:camik86/dsh-theme-pack",
-          "command": "dsh plugin --profile web add github:camik86/dsh-theme-pack",
-          "install": "https://github.com/camik86/dsh-theme-pack"
-        }
-      ],
-      "status": "repo-fallback",
-      "verified_date": "2026-12-26",
-      "verified_via": "manifest@package.json#dsh @main",
-      "verified_by": "ci-auto"
-    },
-    "camik86/dsh-workbench": {
-      "packages": [
-        {
-          "profile": "web",
-          "source": "github:camik86/dsh-workbench",
-          "command": "dsh plugin --profile web add github:camik86/dsh-workbench",
-          "install": "https://github.com/camik86/dsh-workbench"
         }
       ],
       "status": "repo-fallback",
@@ -400289,20 +400076,6 @@
           "source": "github:hutiy001/dsh-skill-sw-drawing-workbench",
           "command": "dsh plugin --profile web add github:hutiy001/dsh-skill-sw-drawing-workbench",
           "install": "https://github.com/hutiy001/dsh-skill-sw-drawing-workbench"
-        }
-      ],
-      "status": "repo-fallback",
-      "verified_date": "2026-12-26",
-      "verified_via": "manifest@package.json#dsh @main",
-      "verified_by": "ci-auto"
-    },
-    "ikunops/dsh-sidebar-suite": {
-      "packages": [
-        {
-          "profile": "web",
-          "source": "github:ikunops/dsh-sidebar-suite",
-          "command": "dsh plugin --profile web add github:ikunops/dsh-sidebar-suite",
-          "install": "https://github.com/ikunops/dsh-sidebar-suite"
         }
       ],
       "status": "repo-fallback",
@@ -406053,19 +405826,6 @@
       "verified_via": "manifest@1fb056f0f6af",
       "note": "README 未提供可用的安装命令；按已核验来源写入跟踪式目标，每日重新核验并把线上输出固定到精确版本或 commit。"
     },
-    "ranevale/dsh-smart-memory": {
-      "packages": [
-        {
-          "profile": "web",
-          "source": "github:RaneVale/dsh-smart-memory",
-          "install": "https://github.com/RaneVale/dsh-smart-memory",
-          "command": "dsh plugin --profile web add github:RaneVale/dsh-smart-memory"
-        }
-      ],
-      "status": "readme-verified",
-      "verified_date": "2026-12-26",
-      "verified_via": "README + Git commit"
-    },
     "noname4me/dsh-intelligent-ui": {
       "packages": [
         {
@@ -407867,6 +407627,246 @@
       "verified_by": "review",
       "install_mode": "manual",
       "manual_instructions": "克隆至工作区 self-plugins/dsh-experience-policy，执行 npm install && npm run build，在目标 profile 的 package.json 添加 \"dsh-experience-policy\": \"link:<工作区>/self-plugins/dsh-experience-policy\"，再在 cordis.patch.yml 挂接 dsh-experience-policy。"
+    },
+    "arid-g1ft/anti-derailment-engineering": {
+      "packages": [
+        {
+          "profile": "desktop",
+          "install": "https://github.com/Arid-G1FT/anti-derailment-engineering#path:/dsh-plugin",
+          "source": "github:Arid-G1FT/anti-derailment-engineering#path:/dsh-plugin",
+          "command": "dsh plugin --profile desktop add github:Arid-G1FT/anti-derailment-engineering#path:/dsh-plugin"
+        }
+      ],
+      "status": "readme-verified",
+      "verified_date": "2026-11-21",
+      "verified_via": "README@main"
+    },
+    "camik86/dsh-astra-ai-office": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:camik86/dsh-astra-ai-office",
+          "command": "dsh plugin --profile web add github:camik86/dsh-astra-ai-office",
+          "install": "https://github.com/camik86/dsh-astra-ai-office"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-26",
+      "verified_via": "manifest@package.json#dsh @main",
+      "verified_by": "ci-auto"
+    },
+    "camik86/dsh-astra-minimal-balance": {
+      "packages": [],
+      "status": "readme-verified",
+      "verified_date": "2026-11-21",
+      "verified_via": "review",
+      "verified_by": "review",
+      "install_mode": "manual",
+      "manual_instructions": "README 文档化 npm 名 dsh-minimal-balance，registry 404（corpus sweep 2026-11-21 核验）；发布后可恢复 npm 映射。"
+    },
+    "camik86/dsh-astra-receipt": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:camik86/dsh-astra-receipt",
+          "command": "dsh plugin --profile web add github:camik86/dsh-astra-receipt",
+          "install": "https://github.com/camik86/dsh-astra-receipt"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-26",
+      "verified_via": "manifest@package.json#dsh @main",
+      "verified_by": "ci-auto"
+    },
+    "camik86/dsh-astra-sound-notify": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:camik86/dsh-astra-sound-notify",
+          "command": "dsh plugin --profile web add github:camik86/dsh-astra-sound-notify",
+          "install": "https://github.com/camik86/dsh-astra-sound-notify"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-26",
+      "verified_via": "manifest@package.json#dsh @main",
+      "verified_by": "ci-auto"
+    },
+    "camik86/dsh-astra-theme-pack": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:camik86/dsh-astra-theme-pack",
+          "command": "dsh plugin --profile web add github:camik86/dsh-astra-theme-pack",
+          "install": "https://github.com/camik86/dsh-astra-theme-pack"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-26",
+      "verified_via": "manifest@package.json#dsh @main",
+      "verified_by": "ci-auto"
+    },
+    "camik86/dsh-astra-workbench": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:camik86/dsh-astra-workbench",
+          "command": "dsh plugin --profile web add github:camik86/dsh-astra-workbench",
+          "install": "https://github.com/camik86/dsh-astra-workbench"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-26",
+      "verified_via": "manifest@package.json#dsh @main",
+      "verified_by": "ci-auto"
+    },
+    "chem-dylan/dsh-agent-chemdraw": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:CHEM-Dylan/dsh-agent-chemdraw",
+          "command": "dsh plugin --profile web add github:CHEM-Dylan/dsh-agent-chemdraw",
+          "install": "https://github.com/CHEM-Dylan/dsh-agent-chemdraw"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-11",
+      "verified_via": "manifest@package.json#dsh @main",
+      "verified_by": "ci-auto"
+    },
+    "chengyayu/dsh-cutroom": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "npm:dsh-cutdesk",
+          "command": "dsh plugin --profile web add dsh-cutdesk",
+          "install": "dsh-cutdesk"
+        }
+      ],
+      "status": "readme-verified",
+      "verified_date": "2026-12-14",
+      "verified_via": "README@main",
+      "verified_by": "ci-auto"
+    },
+    "gaudi-xix/dsh-worksession-create": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:Gaudi-XIX/dsh-worksession-create",
+          "install": "https://github.com/Gaudi-XIX/dsh-worksession-create",
+          "command": "dsh plugin --profile web add github:Gaudi-XIX/dsh-worksession-create"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-15",
+      "verified_via": "manifest@7ffa804a91ca",
+      "note": "官方 dshRange 下未声明 engines.dsh 视为不受限；身份由仓库/包名/README 对应关系核实，不是实机兼容验收。"
+    },
+    "haikuist/echoback": {
+      "packages": [],
+      "status": "readme-verified",
+      "verified_date": "2026-12-24",
+      "verified_via": "review",
+      "verified_by": "review",
+      "install_mode": "manual",
+      "manual_instructions": "按 adapters/dsh/README.md：先复制 adapters/dsh/skill/pressure-repair/ 到 ~/.dsh/skills/pressure-repair/；再在 DSH「插件 → 添加插件」输入本仓库 adapters/dsh/ 目录的绝对路径安装并启用（插件管理器自动注册 link: 依赖，勿手改 profile package.json），最后重启 DSH 并开新会话。adapters/dsh/package.json 标记 private=true，无 npm 包。"
+    },
+    "ikunops/dsh-sidebar-browser-suite": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:ikunops/dsh-sidebar-browser-suite",
+          "command": "dsh plugin --profile web add github:ikunops/dsh-sidebar-browser-suite",
+          "install": "https://github.com/ikunops/dsh-sidebar-browser-suite"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-26",
+      "verified_via": "manifest@package.json#dsh @main",
+      "verified_by": "ci-auto"
+    },
+    "mono-kit/dsh-enhancements": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "npm:@monozx/dsh-sidechat-enhancements",
+          "command": "dsh plugin --profile web add @monozx/dsh-sidechat-enhancements",
+          "install": "@monozx/dsh-sidechat-enhancements"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-25",
+      "verified_via": "manifest@main",
+      "verified_by": "review"
+    },
+    "ranevale/dsh-smart-memory-plus": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:RaneVale/dsh-smart-memory-plus",
+          "install": "https://github.com/RaneVale/dsh-smart-memory-plus",
+          "command": "dsh plugin --profile web add github:RaneVale/dsh-smart-memory-plus"
+        }
+      ],
+      "status": "readme-verified",
+      "verified_date": "2026-12-26",
+      "verified_via": "README + Git commit"
+    },
+    "shijinke114514/dsh-smart-budget": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:shijinke114514/dsh-smart-budget",
+          "command": "dsh plugin --profile web add github:shijinke114514/dsh-smart-budget",
+          "install": "https://github.com/shijinke114514/dsh-smart-budget"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-16",
+      "verified_via": "manifest@package.json#dsh @main",
+      "verified_by": "ci-auto"
+    },
+    "starpickerr/fudan-mcp": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "npm:@starpickerr/dsh-fudan-elearning",
+          "command": "dsh plugin --profile web add @starpickerr/dsh-fudan-elearning",
+          "install": "@starpickerr/dsh-fudan-elearning"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-25",
+      "verified_via": "manifest@main",
+      "verified_by": "review"
+    },
+    "xin1223yue/dsh-spend-lens": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:xin1223yue/dsh-spend-lens",
+          "command": "dsh plugin --profile web add github:xin1223yue/dsh-spend-lens",
+          "install": "https://github.com/xin1223yue/dsh-spend-lens"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-12",
+      "verified_via": "manifest@package.json#dsh @main",
+      "verified_by": "ci-auto"
+    },
+    "zyn3036501997-del/gtiit-moodle-plugin": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:zyn3036501997-del/gtiit-moodle-Plugin",
+          "command": "dsh plugin --profile web add github:zyn3036501997-del/gtiit-moodle-Plugin",
+          "install": "https://github.com/zyn3036501997-del/gtiit-moodle-Plugin"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-23",
+      "verified_via": "manifest@package.json#dsh @main",
+      "verified_by": "ci-auto"
     }
   }
 }
