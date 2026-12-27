@@ -425,7 +425,6 @@
     "2005-626/dsh-github-access-guide": "developer-tools",
     "20100803Kyle/dsh-cookie-guard-mac": "utilities",
     "2011126630z-commits/dsh-live-preview": "developer-tools",
-    "20130507Zll/dsh-adofai-cadence": "utilities",
     "2015215218/dsh-video-clone": "media-vision",
     "2018wzh/dsh-plugin-maskd": "developer-tools",
     "2019wakeup/dsh-reader": "knowledge-research",
@@ -2302,7 +2301,6 @@
     "Awesome-AI-Pedia/dsh-lark-web-auth": "integrations-sharing",
     "Awesome-AI-Pedia/dsh-plugin-desktop": "ecosystem-resources",
     "Awesome-DSH-Mods/dsh-humanize-prose": "utilities",
-    "Awesome-DSH-Mods/dsh-rea": "developer-tools",
     "Awesome-DSH-Mods/dsh-web-exa": "web-browser",
     "awesome-dsh-plugin/dsh-find-plugin": "ecosystem-resources",
     "AwesomeHou/dsh-doudizhu": "utilities",
@@ -3143,7 +3141,6 @@
     "BuvkB/dsh-ugreen-nas": "agents-workflows",
     "BuvkB/dsh-vaultwarden": "developer-tools",
     "buyou-claw/dsh-superagent-win": "agents-workflows",
-    "buyou-claw/dsh-ths-ai": "utilities",
     "buyuanlee/dsh-moodpaper": "ui-experience",
     "BuyukBang/dsh-browser-bookmarks": "web-browser",
     "BVCDFRTYUJM/dsh-requirements-checklist": "ui-experience",
@@ -3530,7 +3527,6 @@
     "chaos-03x/dsh-agy": "developer-tools",
     "chaos-miku/dsh-error-atlas": "knowledge-research",
     "Chaos-of-Nothingness/dsh-swarm-mode": "multi-agents",
-    "Chaos-of-Nothingness/dsh-zen-preset": "agents-workflows",
     "Chaos-Paradox/dsh-search-proxy": "web-browser",
     "chaosen315/dsh-forum": "knowledge-research",
     "Chaosheng-yiwc/qvasp-skill": "utilities",
@@ -4045,7 +4041,6 @@
     "cl2458228286-creator/dsh-plugin-workbuddy-checkin": "agents-workflows",
     "cl920401/interview-studio": "utilities",
     "CLAPEILL/dsh-skill-manager": "agents-workflows",
-    "clarkgyg/dsh-init": "developer-tools",
     "Clarklevis1995/dsh-mobile": "integrations-sharing",
     "Clarklevis1995/dsh-plugin-mobile-gateway": "integrations-sharing",
     "clarknu/dsh-gateway": "developer-tools",
@@ -5772,7 +5767,6 @@
     "Dynesshely/dsh-plugin-endurance": "agents-workflows",
     "Dynesshely/dsh-plugin-portara": "ui-experience",
     "Dynesshely/dsh-plugin-wakatime": "integrations-sharing",
-    "Dysfunctional-And-Arrogant/dsh-pdf-studio": "utilities",
     "dytom18/dsh-plugin-voice-dictation": "media-vision",
     "dzc55551-eng/dsh-headhunter-industry-ramp": "knowledge-research",
     "dzf-code/dsh-paste-doc": "ui-experience",
@@ -6954,7 +6948,6 @@
     "fredgeoO/dsh-screenshot": "media-vision",
     "Free-corner/dsh-chat-tools": "ui-experience",
     "Free-LZJ/free-dsh-plugins": "ecosystem-resources",
-    "free5394/dsh-prompt-optimizer-plus": "agents-workflows",
     "freehul/sgme": "knowledge-research",
     "freelearner666/dsh-preset-switch": "agents-workflows",
     "freeman745/dsh-janction-render": "media-vision",
@@ -10664,7 +10657,6 @@
     "KagurazakaNyaa/dsh-web-login": "developer-tools",
     "kagurazakayashi/dsh-delete-session": "agents-workflows",
     "kagurazakayashi/dsh-startup-command": "agents-workflows",
-    "kahomesl/dsh-client-ui-job-stats": "ui-experience",
     "Kai-Dreamer/dsh-delete-conversation": "agents-workflows",
     "KaibuchiShuuki/DSH-token-queue": "agents-workflows",
     "KaichenCurry/TabNexus-DSH": "web-browser",
@@ -12100,7 +12092,6 @@
     "liangzz1998/dsh-thinking-language": "agents-workflows",
     "liangzz1998/dsh-web-devtools": "web-browser",
     "liangzz1998/dsh-workspace-session-drag": "agents-workflows",
-    "lianmengmu697-source/dsh-context-aura": "ui-experience",
     "LianyeSheng/dsh-attentive": "integrations-sharing",
     "LianyeSheng/dsh-hyprscope": "web-browser",
     "Liao199/dsh-medical-device-skills": "knowledge-research",
@@ -18638,7 +18629,6 @@
     "shasha-2008/dsh-aliyun-student-coupon": "ui-experience",
     "shasha-2008/dsh-aliyun-student-coupon-web": "ui-experience",
     "shashanihumanth/nived-factory": "agents-workflows",
-    "shashanihumanth/shashani-factory": "agents-workflows",
     "shatyuka/dsh-llm-codebuddy": "developer-tools",
     "Shaw529/dsh-token-saver": "agents-workflows",
     "shawlj/dsh-data-export": "utilities",
@@ -19675,7 +19665,6 @@
     "Starlit-Sky-code/dsh-plugin-trim": "ecosystem-resources",
     "Starlit-Sky-code/dsh-prompt-starlight": "agents-workflows",
     "starnighter/dsh-rollback": "agents-workflows",
-    "starpickerr/dsh-alcor-secretary": "utilities",
     "StarPivotNet/dsh-plugins-public": "ecosystem-resources",
     "starriv/dsh-session-dashboard": "ui-experience",
     "starry-sky-blip/dsh-tri-model": "multi-agents",
@@ -20456,7 +20445,6 @@
     "the-qian/dsh-commit-review": "developer-tools",
     "the-syz/dsh-lit-hub": "knowledge-research",
     "The932/dsh-session-delete": "agents-workflows",
-    "theBigGavin/marketingdashboard": "knowledge-research",
     "theBigGavin/opc-office-view": "ui-experience",
     "TheChengXi/dsh-focus": "ui-experience",
     "TheChengXi/dsh-session-sync": "agents-workflows",
@@ -24563,7 +24551,6 @@
     "Yazzyk/dsh-file-shield": "agents-workflows",
     "yb-zhai/agent-memory": "knowledge-research",
     "YB313/dsh-branch-tree": "agents-workflows",
-    "ybbms777/dsh-deepseek-pricing": "developer-tools",
     "ybh1291747665/dsh-peer-bus": "multi-agents",
     "YBKIKL/dsh-clarify": "agents-workflows",
     "ybniaobu/dsh-3d-viewer": "media-vision",
@@ -26679,7 +26666,12 @@
     "DshSoftwareFactory/dsh-always-on": "developer-tools",
     "LuneInk/dsh-memos-panel": "ui-experience",
     "Cancer-C/dsh-deepseek-pro": "ui-experience",
-    "gravtide/niu-shell": "developer-tools"
+    "gravtide/niu-shell": "developer-tools",
+    "20130507Zll/adofai-cadence": "utilities",
+    "Chaos-of-Nothingness/dsh-zenith-mode": "agents-workflows",
+    "Dysfunctional-And-Arrogant/LitStack": "utilities",
+    "starpickerr/alcor": "utilities",
+    "jhlbzl/dsh-context-aura": "ui-experience"
   },
   "description_overrides": {
     "43456-awa/dsh-notepad": "钉在 DeepSeek Harness Web GUI 的常驻记事本插件，可拖动、可固定。",
@@ -31336,16 +31328,6 @@
         "popup"
       ]
     },
-    "chaos-of-nothingness/dsh-zen-preset": {
-      "s": "提供跨回合不带上下文的禅模式 Agent 预设，仅常驻终端与工具检索，按需装载其余工具。",
-      "k": [
-        "禅模式",
-        "Agent 预设",
-        "极简上下文",
-        "按需加载工具",
-        "zen preset"
-      ]
-    },
     "charles-mch/dsh-moss-concertante": {
       "s": "提供 MOSS-Live 全双工语音前台与桌面浮层，支持手机端经 Tailscale 远程审批与交互。",
       "k": [
@@ -34144,6 +34126,16 @@
         "技能进化",
         "smart-memory",
         "memory"
+      ]
+    },
+    "chaos-of-nothingness/dsh-zenith-mode": {
+      "s": "提供跨回合不带上下文的禅模式 Agent 预设，仅常驻终端与工具检索，按需装载其余工具。",
+      "k": [
+        "禅模式",
+        "Agent 预设",
+        "极简上下文",
+        "按需加载工具",
+        "zen preset"
       ]
     }
   }

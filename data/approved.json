@@ -552,7 +552,6 @@
   "2008924/dsh-progress-viz": "2026-08-15",
   "20100803Kyle/dsh-cookie-guard-mac": "2026-11-12",
   "2011126630z-commits/dsh-live-preview": "2026-10-19",
-  "20130507Zll/dsh-adofai-cadence": "2026-12-21",
   "20132556/dsh-aliyun-quota": "2026-11-05",
   "2015215218/dsh-video-clone": "2026-10-19",
   "2017java/dsh-md-overlay": "2026-08-26",
@@ -5015,7 +5014,6 @@
   "Chaos-Hyper/dsh-econ-tools": "2026-08-20",
   "chaos-miku/dsh-error-atlas": "2026-10-26",
   "Chaos-of-Nothingness/dsh-swarm-mode": "2026-12-13",
-  "Chaos-of-Nothingness/dsh-zen-preset": "2026-12-26",
   "Chaos-Paradox/dsh-search-proxy": "2026-10-07",
   "chaosen315/dsh-forum": "2026-11-03",
   "Chaosheng-yiwc/qvasp-skill": "2026-11-25",
@@ -8193,7 +8191,6 @@
   "Dynesshely/dsh-plugin-portara": "2026-11-13",
   "Dynesshely/dsh-plugin-wakatime": "2026-10-28",
   "dyrcjqlgcj/dsh-hindsight-local": "2026-10-29",
-  "Dysfunctional-And-Arrogant/dsh-pdf-studio": "2026-12-21",
   "dytom18/dsh-plugin-voice-dictation": "2026-09-19",
   "dyuan311/dsh-openai-codex-oauth": "2026-08-15",
   "dyx003/dsh-client-ui-aqua-patched": "2026-10-23",
@@ -27875,7 +27872,6 @@
   "StarMoon-win/dsh-restart-plugin": "2026-10-20",
   "starnighter/dsh-rollback": "2026-12-03",
   "Starp1ume/dsh-chat-mode": "2026-10-25",
-  "starpickerr/dsh-alcor-secretary": "2026-12-04",
   "StarPivotNet/dsh-plugins-public": "2026-08-17",
   "starriv/dsh-session-dashboard": "2026-11-09",
   "StarRob1n/dsh-account-balance": "2026-11-07",
@@ -38557,5 +38553,9 @@
   "starpickerr/fudan-mcp": "2026-12-04",
   "vecnode/dsh-ade": "2026-09-10",
   "xin1223yue/dsh-spend-lens": "2026-11-07",
-  "zyn3036501997-del/gtiit-moodle-Plugin": "2026-12-22"
+  "zyn3036501997-del/gtiit-moodle-Plugin": "2026-12-22",
+  "20130507Zll/adofai-cadence": "2026-12-21",
+  "Chaos-of-Nothingness/dsh-zenith-mode": "2026-12-26",
+  "Dysfunctional-And-Arrogant/LitStack": "2026-12-21",
+  "starpickerr/alcor": "2026-12-04"
 }

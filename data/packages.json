@@ -6864,20 +6864,6 @@
       "verified_via": "manifest@package.json#dsh @main",
       "verified_by": "ci-auto"
     },
-    "20130507zll/dsh-adofai-cadence": {
-      "packages": [
-        {
-          "profile": "web",
-          "source": "github:20130507zll/dsh-adofai-cadence",
-          "command": "dsh plugin --profile web add github:20130507zll/dsh-adofai-cadence",
-          "install": "https://github.com/20130507zll/dsh-adofai-cadence"
-        }
-      ],
-      "status": "repo-fallback",
-      "verified_date": "2026-12-21",
-      "verified_via": "manifest@package.json#dsh @main",
-      "verified_by": "ci-auto"
-    },
     "20132556/dsh-aliyun-quota": {
       "packages": [
         {
@@ -98987,20 +98973,6 @@
       "verified_date": "2026-12-16",
       "verified_via": "manifest@package.json#dsh @main",
       "verified_by": "ci-auto"
-    },
-    "dysfunctional-and-arrogant/dsh-pdf-studio": {
-      "packages": [
-        {
-          "profile": "web",
-          "source": "github:Dysfunctional-And-Arrogant/dsh-pdf-studio",
-          "install": "https://github.com/Dysfunctional-And-Arrogant/dsh-pdf-studio",
-          "command": "dsh plugin --profile web add github:Dysfunctional-And-Arrogant/dsh-pdf-studio"
-        }
-      ],
-      "status": "repo-fallback",
-      "verified_date": "2026-12-21",
-      "verified_via": "manifest@05860db19423",
-      "note": "官方 dshRange 下未声明 engines.dsh 视为不受限；身份由仓库/包名/README 对应关系核实，不是实机兼容验收。"
     },
     "dytom18/dsh-plugin-voice-dictation": {
       "packages": [
@@ -300362,38 +300334,6 @@
       "verified_via": "review",
       "verified_by": "review"
     },
-    "starpickerr/dsh-alcor-secretary": {
-      "packages": [
-        {
-          "profile": "web",
-          "source": "github:starpickerr/dsh-alcor-secretary#path:/packages/dsh-alcor-extension",
-          "install": "https://github.com/starpickerr/dsh-alcor-secretary#path:/packages/dsh-alcor-extension",
-          "command": "dsh plugin --profile web add \"github:starpickerr/dsh-alcor-secretary#path:/packages/dsh-alcor-extension\""
-        },
-        {
-          "profile": "web",
-          "source": "github:starpickerr/dsh-alcor-secretary#path:/packages/dsh-alcor-launcher",
-          "install": "https://github.com/starpickerr/dsh-alcor-secretary#path:/packages/dsh-alcor-launcher",
-          "command": "dsh plugin --profile web add \"github:starpickerr/dsh-alcor-secretary#path:/packages/dsh-alcor-launcher\""
-        },
-        {
-          "profile": "web",
-          "source": "github:starpickerr/dsh-alcor-secretary#path:/packages/dsh-alcor-plugin-information",
-          "install": "https://github.com/starpickerr/dsh-alcor-secretary#path:/packages/dsh-alcor-plugin-information",
-          "command": "dsh plugin --profile web add \"github:starpickerr/dsh-alcor-secretary#path:/packages/dsh-alcor-plugin-information\""
-        },
-        {
-          "profile": "web",
-          "source": "github:starpickerr/dsh-alcor-secretary#path:/packages/dsh-alcor-secretary",
-          "install": "https://github.com/starpickerr/dsh-alcor-secretary#path:/packages/dsh-alcor-secretary",
-          "command": "dsh plugin --profile web add \"github:starpickerr/dsh-alcor-secretary#path:/packages/dsh-alcor-secretary\""
-        }
-      ],
-      "status": "repo-fallback",
-      "verified_date": "2026-12-24",
-      "verified_via": "manifest@28ad3cd4a4d4",
-      "note": "README 未提供可用的安装命令；按已核验来源写入跟踪式目标，每日重新核验并把线上输出固定到精确版本或 commit。"
-    },
     "starriv/dsh-session-dashboard": {
       "packages": [
         {
@@ -399407,20 +399347,6 @@
       "verified_via": "README@main",
       "verified_by": "ci-auto"
     },
-    "chaos-of-nothingness/dsh-zen-preset": {
-      "packages": [
-        {
-          "profile": "web",
-          "source": "npm:dsh-zen-preset",
-          "command": "dsh plugin --profile web add dsh-zen-preset",
-          "install": "dsh-zen-preset"
-        }
-      ],
-      "status": "repo-fallback",
-      "verified_date": "2026-12-26",
-      "verified_via": "manifest@package.json (npm repository match) @main",
-      "verified_by": "ci-auto"
-    },
     "charles-mch/dsh-moss-concertante": {
       "packages": [
         {
@@ -407867,6 +407793,80 @@
       "verified_date": "2026-12-23",
       "verified_via": "manifest@package.json#dsh @main",
       "verified_by": "ci-auto"
+    },
+    "20130507zll/adofai-cadence": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:20130507Zll/adofai-cadence",
+          "command": "dsh plugin --profile web add github:20130507Zll/adofai-cadence",
+          "install": "https://github.com/20130507Zll/adofai-cadence"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-21",
+      "verified_via": "manifest@package.json#dsh @main",
+      "verified_by": "ci-auto"
+    },
+    "chaos-of-nothingness/dsh-zenith-mode": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "npm:dsh-zen-preset",
+          "command": "dsh plugin --profile web add dsh-zen-preset",
+          "install": "dsh-zen-preset"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-26",
+      "verified_via": "manifest@package.json (npm repository match) @main",
+      "verified_by": "ci-auto"
+    },
+    "dysfunctional-and-arrogant/litstack": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:Dysfunctional-And-Arrogant/LitStack",
+          "install": "https://github.com/Dysfunctional-And-Arrogant/LitStack",
+          "command": "dsh plugin --profile web add github:Dysfunctional-And-Arrogant/LitStack"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-21",
+      "verified_via": "manifest@05860db19423",
+      "note": "官方 dshRange 下未声明 engines.dsh 视为不受限；身份由仓库/包名/README 对应关系核实，不是实机兼容验收。"
+    },
+    "starpickerr/alcor": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:starpickerr/alcor#path:/packages/dsh-alcor-extension",
+          "install": "https://github.com/starpickerr/alcor#path:/packages/dsh-alcor-extension",
+          "command": "dsh plugin --profile web add \"github:starpickerr/alcor#path:/packages/dsh-alcor-extension\""
+        },
+        {
+          "profile": "web",
+          "source": "github:starpickerr/alcor#path:/packages/dsh-alcor-launcher",
+          "install": "https://github.com/starpickerr/alcor#path:/packages/dsh-alcor-launcher",
+          "command": "dsh plugin --profile web add \"github:starpickerr/alcor#path:/packages/dsh-alcor-launcher\""
+        },
+        {
+          "profile": "web",
+          "source": "github:starpickerr/alcor#path:/packages/dsh-alcor-plugin-information",
+          "install": "https://github.com/starpickerr/alcor#path:/packages/dsh-alcor-plugin-information",
+          "command": "dsh plugin --profile web add \"github:starpickerr/alcor#path:/packages/dsh-alcor-plugin-information\""
+        },
+        {
+          "profile": "web",
+          "source": "github:starpickerr/alcor#path:/packages/dsh-alcor-secretary",
+          "install": "https://github.com/starpickerr/alcor#path:/packages/dsh-alcor-secretary",
+          "command": "dsh plugin --profile web add \"github:starpickerr/alcor#path:/packages/dsh-alcor-secretary\""
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-24",
+      "verified_via": "manifest@28ad3cd4a4d4",
+      "note": "README 未提供可用的安装命令；按已核验来源写入跟踪式目标，每日重新核验并把线上输出固定到精确版本或 commit。"
     }
   }
 }
