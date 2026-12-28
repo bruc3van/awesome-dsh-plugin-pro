@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-27",
+  "updated_at": "2026-12-28",
   "entries": {
     "0-atom/dsh-session-delete-plus": {
       "packages": [
@@ -15231,20 +15231,6 @@
       "status": "repo-fallback",
       "verified_date": "2026-12-13",
       "verified_via": "manifest@package.json#dsh @main",
-      "verified_by": "ci-auto"
-    },
-    "a-molecule-of-atp/dsh-inherit-guard": {
-      "packages": [
-        {
-          "profile": "web",
-          "source": "github:a-molecule-of-ATP/dsh-inherit-guard",
-          "command": "dsh plugin --profile web add github:a-molecule-of-ATP/dsh-inherit-guard",
-          "install": "https://github.com/a-molecule-of-ATP/dsh-inherit-guard"
-        }
-      ],
-      "status": "readme-verified",
-      "verified_date": "2026-12-15",
-      "verified_via": "README@main",
       "verified_by": "ci-auto"
     },
     "a-molecule-of-atp/dsh-subagent-model-guard": {
@@ -38876,20 +38862,6 @@
       "verified_via": "README@main",
       "verified_by": "ci-auto"
     },
-    "awesome-dsh-mods/dsh-rea": {
-      "packages": [
-        {
-          "profile": "web",
-          "source": "github:awesome-dsh-mods/dsh-rea",
-          "command": "dsh plugin --profile web add github:awesome-dsh-mods/dsh-rea",
-          "install": "https://github.com/awesome-dsh-mods/dsh-rea"
-        }
-      ],
-      "status": "repo-fallback",
-      "verified_date": "2026-12-21",
-      "verified_via": "manifest@package.json#dsh @main",
-      "verified_by": "ci-auto"
-    },
     "awesome-dsh-mods/dsh-web-exa": {
       "packages": [
         {
@@ -45774,20 +45746,6 @@
       "status": "readme-verified",
       "verified_date": "2026-12-05",
       "verified_via": "README@main",
-      "verified_by": "ci-auto"
-    },
-    "bennett-dsh/dsh-plugin-novel": {
-      "packages": [
-        {
-          "profile": "web",
-          "source": "github:bennett-dsh/dsh-plugin-novel",
-          "command": "dsh plugin --profile web add github:bennett-dsh/dsh-plugin-novel",
-          "install": "https://github.com/bennett-dsh/dsh-plugin-novel"
-        }
-      ],
-      "status": "readme-verified",
-      "verified_date": "2026-12-24",
-      "verified_via": "README@master",
       "verified_by": "ci-auto"
     },
     "bennett-dsh/dsh-plugin-usage": {
@@ -53577,20 +53535,6 @@
       "verified_via": "manifest@package.json#dsh @main",
       "verified_by": "ci-auto"
     },
-    "buyou-claw/dsh-ths-ai": {
-      "packages": [
-        {
-          "profile": "web",
-          "source": "github:buyou-claw/dsh-ths-ai",
-          "command": "dsh plugin --profile web add github:buyou-claw/dsh-ths-ai",
-          "install": "https://github.com/buyou-claw/dsh-ths-ai"
-        }
-      ],
-      "status": "repo-fallback",
-      "verified_date": "2026-12-14",
-      "verified_via": "manifest@package.json#dsh @main",
-      "verified_by": "ci-auto"
-    },
     "buyuanlee/dsh-moodpaper": {
       "packages": [
         {
@@ -54939,20 +54883,6 @@
       "status": "readme-verified",
       "verified_date": "2026-11-21",
       "verified_via": "README@main"
-    },
-    "caixuf/dsh-prompt-armor": {
-      "packages": [
-        {
-          "profile": "web",
-          "source": "github:caixuf/dsh-prompt-armor",
-          "command": "dsh plugin --profile web add github:caixuf/dsh-prompt-armor",
-          "install": "https://github.com/caixuf/dsh-prompt-armor"
-        }
-      ],
-      "status": "repo-fallback",
-      "verified_date": "2026-12-14",
-      "verified_via": "manifest@package.json#dsh @main",
-      "verified_by": "ci-auto"
     },
     "caiyijohn/dsh-workspace-library": {
       "packages": [
@@ -59675,20 +59605,6 @@
       "verified_via": "manifest@package.json#dsh @main",
       "verified_by": "ci-auto"
     },
-    "ch88a/hds-teacher-workbench": {
-      "packages": [
-        {
-          "profile": "web",
-          "source": "npm:hds-teacher-workbench",
-          "command": "dsh plugin --profile web add hds-teacher-workbench",
-          "install": "hds-teacher-workbench"
-        }
-      ],
-      "status": "repo-fallback",
-      "verified_date": "2026-12-22",
-      "verified_via": "manifest@package.json (npm repository match) @main",
-      "verified_by": "ci-auto"
-    },
     "chaaaaa/dsh-devbench-plugin": {
       "packages": [
         {
@@ -59807,20 +59723,6 @@
       "status": "readme-verified",
       "verified_date": "2026-11-21",
       "verified_via": "README@main"
-    },
-    "chaizedong73-arch/dsh-reading-comfort": {
-      "packages": [
-        {
-          "profile": "web",
-          "source": "github:chaizedong73-arch/dsh-reading-comfort",
-          "command": "dsh plugin --profile web add github:chaizedong73-arch/dsh-reading-comfort",
-          "install": "https://github.com/chaizedong73-arch/dsh-reading-comfort"
-        }
-      ],
-      "status": "repo-fallback",
-      "verified_date": "2026-12-14",
-      "verified_via": "manifest@package.json#dsh @main",
-      "verified_by": "ci-auto"
     },
     "chameleonn4/dsh-codex-history": {
       "packages": [
@@ -69524,20 +69426,6 @@
       "verified_date": "2026-11-21",
       "verified_via": "review",
       "verified_by": "review"
-    },
-    "clarkgyg/dsh-init": {
-      "packages": [
-        {
-          "profile": "web",
-          "source": "github:clarkgyg/dsh-init",
-          "command": "dsh plugin --profile web add github:clarkgyg/dsh-init",
-          "install": "https://github.com/clarkgyg/dsh-init"
-        }
-      ],
-      "status": "repo-fallback",
-      "verified_date": "2026-12-15",
-      "verified_via": "manifest@package.json#dsh @main",
-      "verified_by": "ci-auto"
     },
     "clarklevis1995/dsh-plugin-mobile-gateway": {
       "packages": [
@@ -104288,19 +104176,6 @@
       "verified_via": "review",
       "verified_by": "review"
     },
-    "erbsen16/dsh-client-ui-dracula": {
-      "packages": [
-        {
-          "profile": "web",
-          "install": "https://github.com/Erbsen16/dsh-client-ui-dracula",
-          "source": "github:Erbsen16/dsh-client-ui-dracula",
-          "command": "dsh plugin --profile web add github:Erbsen16/dsh-client-ui-dracula"
-        }
-      ],
-      "status": "readme-verified",
-      "verified_date": "2026-11-21",
-      "verified_via": "README@main"
-    },
     "erdholion/dsh-loop-guard": {
       "packages": [
         {
@@ -120079,20 +119954,6 @@
       "verified_via": "manifest@0d46fa49106b",
       "note": "README 未提供可用的安装命令；按已核验来源写入跟踪式目标，每日重新核验并把线上输出固定到精确版本或 commit。"
     },
-    "free5394/dsh-prompt-optimizer-plus": {
-      "packages": [
-        {
-          "profile": "web",
-          "source": "github:free5394/dsh-prompt-optimizer-plus",
-          "command": "dsh plugin --profile web add github:free5394/dsh-prompt-optimizer-plus",
-          "install": "https://github.com/free5394/dsh-prompt-optimizer-plus"
-        }
-      ],
-      "status": "repo-fallback",
-      "verified_date": "2026-12-19",
-      "verified_via": "manifest@package.json#dsh @main",
-      "verified_by": "ci-auto"
-    },
     "freehul/sgme": {
       "packages": [
         {
@@ -121547,20 +121408,6 @@
       "verified_via": "manifest@package.json#dsh @main",
       "verified_by": "ci-auto"
     },
-    "full-aigc-plugins/cadcraft-plugin": {
-      "packages": [
-        {
-          "profile": "web",
-          "source": "github:full-aigc-plugins/cadcraft-plugin",
-          "command": "dsh plugin --profile web add github:full-aigc-plugins/cadcraft-plugin",
-          "install": "https://github.com/full-aigc-plugins/cadcraft-plugin"
-        }
-      ],
-      "status": "repo-fallback",
-      "verified_date": "2026-12-03",
-      "verified_via": "manifest@package.json#dsh @main",
-      "verified_by": "ci-auto"
-    },
     "full-aigc-plugins/comfy-design-plugin": {
       "packages": [
         {
@@ -121582,34 +121429,6 @@
           "source": "github:full-aigc-plugins/content-factory-plugin",
           "command": "dsh plugin --profile web add github:full-aigc-plugins/content-factory-plugin",
           "install": "https://github.com/full-aigc-plugins/content-factory-plugin"
-        }
-      ],
-      "status": "repo-fallback",
-      "verified_date": "2026-12-19",
-      "verified_via": "manifest@package.json#dsh @main",
-      "verified_by": "ci-auto"
-    },
-    "full-aigc-plugins/deckcraft-plugin": {
-      "packages": [
-        {
-          "profile": "web",
-          "source": "github:full-aigc-plugins/deckcraft-plugin",
-          "command": "dsh plugin --profile web add github:full-aigc-plugins/deckcraft-plugin",
-          "install": "https://github.com/full-aigc-plugins/deckcraft-plugin"
-        }
-      ],
-      "status": "repo-fallback",
-      "verified_date": "2026-12-19",
-      "verified_via": "manifest@package.json#dsh @main",
-      "verified_by": "ci-auto"
-    },
-    "full-aigc-plugins/designcraft-plugin": {
-      "packages": [
-        {
-          "profile": "web",
-          "source": "github:full-aigc-plugins/designcraft-plugin",
-          "command": "dsh plugin --profile web add github:full-aigc-plugins/designcraft-plugin",
-          "install": "https://github.com/full-aigc-plugins/designcraft-plugin"
         }
       ],
       "status": "repo-fallback",
@@ -121645,62 +121464,6 @@
       "verified_via": "manifest@package.json#dsh @main",
       "verified_by": "ci-auto"
     },
-    "full-aigc-plugins/effectcraft-plugin": {
-      "packages": [
-        {
-          "profile": "web",
-          "source": "github:full-aigc-plugins/effectcraft-plugin",
-          "command": "dsh plugin --profile web add github:full-aigc-plugins/effectcraft-plugin",
-          "install": "https://github.com/full-aigc-plugins/effectcraft-plugin"
-        }
-      ],
-      "status": "repo-fallback",
-      "verified_date": "2026-11-26",
-      "verified_via": "manifest@package.json#dsh @main",
-      "verified_by": "ci-auto"
-    },
-    "full-aigc-plugins/figcraft-plugin": {
-      "packages": [
-        {
-          "profile": "web",
-          "source": "github:full-aigc-plugins/figcraft-plugin",
-          "command": "dsh plugin --profile web add github:full-aigc-plugins/figcraft-plugin",
-          "install": "https://github.com/full-aigc-plugins/figcraft-plugin"
-        }
-      ],
-      "status": "repo-fallback",
-      "verified_date": "2026-12-19",
-      "verified_via": "manifest@package.json#dsh @main",
-      "verified_by": "ci-auto"
-    },
-    "full-aigc-plugins/filmcraft-plugin": {
-      "packages": [
-        {
-          "profile": "web",
-          "source": "github:full-aigc-plugins/filmcraft-plugin",
-          "command": "dsh plugin --profile web add github:full-aigc-plugins/filmcraft-plugin",
-          "install": "https://github.com/full-aigc-plugins/filmcraft-plugin"
-        }
-      ],
-      "status": "repo-fallback",
-      "verified_date": "2026-12-19",
-      "verified_via": "manifest@package.json#dsh @main",
-      "verified_by": "ci-auto"
-    },
-    "full-aigc-plugins/gridcraft-plugin": {
-      "packages": [
-        {
-          "profile": "web",
-          "source": "github:full-aigc-plugins/gridcraft-plugin",
-          "command": "dsh plugin --profile web add github:full-aigc-plugins/gridcraft-plugin",
-          "install": "https://github.com/full-aigc-plugins/gridcraft-plugin"
-        }
-      ],
-      "status": "repo-fallback",
-      "verified_date": "2026-12-19",
-      "verified_via": "manifest@package.json#dsh @main",
-      "verified_by": "ci-auto"
-    },
     "full-aigc-plugins/image-factory-plugin": {
       "packages": [
         {
@@ -121708,20 +121471,6 @@
           "source": "github:full-aigc-plugins/image-factory-plugin",
           "command": "dsh plugin --profile web add github:full-aigc-plugins/image-factory-plugin",
           "install": "https://github.com/full-aigc-plugins/image-factory-plugin"
-        }
-      ],
-      "status": "repo-fallback",
-      "verified_date": "2026-12-19",
-      "verified_via": "manifest@package.json#dsh @main",
-      "verified_by": "ci-auto"
-    },
-    "full-aigc-plugins/lightcraft-plugin": {
-      "packages": [
-        {
-          "profile": "web",
-          "source": "github:full-aigc-plugins/lightcraft-plugin",
-          "command": "dsh plugin --profile web add github:full-aigc-plugins/lightcraft-plugin",
-          "install": "https://github.com/full-aigc-plugins/lightcraft-plugin"
         }
       ],
       "status": "repo-fallback",
@@ -121757,62 +121506,6 @@
       "verified_via": "manifest@package.json#dsh @main",
       "verified_by": "ci-auto"
     },
-    "full-aigc-plugins/pdfcraft-plugin": {
-      "packages": [
-        {
-          "profile": "web",
-          "source": "github:full-aigc-plugins/pdfcraft-plugin",
-          "command": "dsh plugin --profile web add github:full-aigc-plugins/pdfcraft-plugin",
-          "install": "https://github.com/full-aigc-plugins/pdfcraft-plugin"
-        }
-      ],
-      "status": "repo-fallback",
-      "verified_date": "2026-12-19",
-      "verified_via": "manifest@package.json#dsh @main",
-      "verified_by": "ci-auto"
-    },
-    "full-aigc-plugins/photocraft-plugin": {
-      "packages": [
-        {
-          "profile": "web",
-          "source": "github:full-aigc-plugins/photocraft-plugin",
-          "command": "dsh plugin --profile web add github:full-aigc-plugins/photocraft-plugin",
-          "install": "https://github.com/full-aigc-plugins/photocraft-plugin"
-        }
-      ],
-      "status": "repo-fallback",
-      "verified_date": "2026-11-26",
-      "verified_via": "manifest@package.json#dsh @main",
-      "verified_by": "ci-auto"
-    },
-    "full-aigc-plugins/soundcraft-plugin": {
-      "packages": [
-        {
-          "profile": "web",
-          "source": "github:full-aigc-plugins/soundcraft-plugin",
-          "command": "dsh plugin --profile web add github:full-aigc-plugins/soundcraft-plugin",
-          "install": "https://github.com/full-aigc-plugins/soundcraft-plugin"
-        }
-      ],
-      "status": "repo-fallback",
-      "verified_date": "2026-12-19",
-      "verified_via": "manifest@package.json#dsh @main",
-      "verified_by": "ci-auto"
-    },
-    "full-aigc-plugins/vectorcraft-plugin": {
-      "packages": [
-        {
-          "profile": "web",
-          "source": "github:full-aigc-plugins/vectorcraft-plugin",
-          "command": "dsh plugin --profile web add github:full-aigc-plugins/vectorcraft-plugin",
-          "install": "https://github.com/full-aigc-plugins/vectorcraft-plugin"
-        }
-      ],
-      "status": "repo-fallback",
-      "verified_date": "2026-12-03",
-      "verified_via": "manifest@package.json#dsh @main",
-      "verified_by": "ci-auto"
-    },
     "full-aigc-plugins/video-factory-plugin": {
       "packages": [
         {
@@ -121834,20 +121527,6 @@
           "source": "github:full-aigc-plugins/volcengine-design-plugin",
           "command": "dsh plugin --profile web add github:full-aigc-plugins/volcengine-design-plugin",
           "install": "https://github.com/full-aigc-plugins/volcengine-design-plugin"
-        }
-      ],
-      "status": "repo-fallback",
-      "verified_date": "2026-12-19",
-      "verified_via": "manifest@package.json#dsh @main",
-      "verified_by": "ci-auto"
-    },
-    "full-aigc-plugins/wordcraft-plugin": {
-      "packages": [
-        {
-          "profile": "web",
-          "source": "github:full-aigc-plugins/wordcraft-plugin",
-          "command": "dsh plugin --profile web add github:full-aigc-plugins/wordcraft-plugin",
-          "install": "https://github.com/full-aigc-plugins/wordcraft-plugin"
         }
       ],
       "status": "repo-fallback",
@@ -146699,19 +146378,6 @@
       "verified_via": "manifest@package.json (npm repository match) @main",
       "verified_by": "ci-auto"
     },
-    "hiq-ai/dingtalk-dsh-assistant": {
-      "packages": [
-        {
-          "profile": "web",
-          "install": "dingtalk-dsh-assistant",
-          "source": "npm:dingtalk-dsh-assistant",
-          "command": "dsh plugin --profile web add dingtalk-dsh-assistant --save-exact"
-        }
-      ],
-      "status": "readme-verified",
-      "verified_date": "2026-10-20",
-      "verified_via": "README@main"
-    },
     "hireseeker/hireseeker-cli": {
       "packages": [
         {
@@ -164421,19 +164087,6 @@
       "verified_date": "2026-11-21",
       "verified_via": "README@master"
     },
-    "iwinoid/dsh-kde-tint": {
-      "packages": [
-        {
-          "profile": "web",
-          "install": "https://github.com/iwinoid/dsh-kde-tint",
-          "source": "github:iwinoid/dsh-kde-tint",
-          "command": "dsh plugin --profile web add github:iwinoid/dsh-kde-tint"
-        }
-      ],
-      "status": "readme-verified",
-      "verified_date": "2026-11-21",
-      "verified_via": "README@main"
-    },
     "iwixxx/dsh-experience-memory": {
       "packages": [
         {
@@ -179976,15 +179629,6 @@
       "verified_date": "2026-11-21",
       "verified_via": "review",
       "verified_by": "review"
-    },
-    "kaiyezeng/dsh-phone-bridge": {
-      "packages": [],
-      "status": "readme-verified",
-      "verified_date": "2026-11-21",
-      "verified_via": "review",
-      "verified_by": "review",
-      "install_mode": "manual",
-      "manual_instructions": "npm 名 dsh-phone-bridge 在 registry 无 repository 声明（作者身份未证，corpus sweep 2026-11-21 核验）——按策略不录。"
     },
     "kaiyuan0422/dsh-launcher": {
       "packages": [],
@@ -202331,20 +201975,6 @@
       "verified_via": "review",
       "verified_by": "review"
     },
-    "linseasea/dsh-mycat": {
-      "packages": [
-        {
-          "profile": "web",
-          "source": "github:linseasea/dsh-mycat",
-          "command": "dsh plugin --profile web add github:linseasea/dsh-mycat",
-          "install": "https://github.com/linseasea/dsh-mycat"
-        }
-      ],
-      "status": "repo-fallback",
-      "verified_date": "2026-12-05",
-      "verified_via": "manifest@package.json#dsh @main",
-      "verified_by": "ci-auto"
-    },
     "linshenyuan/dsh-memory": {
       "packages": [
         {
@@ -202466,20 +202096,6 @@
       "verified_date": "2026-11-18",
       "verified_via": "review",
       "verified_by": "review"
-    },
-    "linxi-1105/dsh-theme-cyrene": {
-      "packages": [
-        {
-          "profile": "web",
-          "source": "github:linxi-1105/dsh-theme-cyrene",
-          "command": "dsh plugin --profile web add github:linxi-1105/dsh-theme-cyrene",
-          "install": "https://github.com/linxi-1105/dsh-theme-cyrene"
-        }
-      ],
-      "status": "repo-fallback",
-      "verified_date": "2026-11-26",
-      "verified_via": "manifest@package.json#dsh @main",
-      "verified_by": "ci-auto"
     },
     "linxichen/dsh-rigorquant": {
       "packages": [
@@ -210445,20 +210061,6 @@
       "verified_date": "2026-10-17",
       "verified_via": "manifest@5bd2b983ebc6",
       "note": "README 未提供可用的固定发行版本或 npm 来源；按已核验的提交固定到 Git 来源，安装命令由标准语法构造。"
-    },
-    "louisremi/dsh-always-on": {
-      "packages": [
-        {
-          "profile": "web",
-          "install": "@louisremi/dsh-always-on",
-          "source": "npm:@louisremi/dsh-always-on",
-          "command": "dsh plugin --profile web add @louisremi/dsh-always-on"
-        }
-      ],
-      "status": "readme-verified",
-      "verified_date": "2026-11-21",
-      "verified_via": "review",
-      "verified_by": "review"
     },
     "louisyeaaah/dsh-doctor": {
       "packages": [
@@ -221915,20 +221517,6 @@
           "install": "dsh-plugin-opencode-local",
           "source": "npm:dsh-plugin-opencode-local",
           "command": "dsh plugin --profile web add dsh-plugin-opencode-local"
-        }
-      ],
-      "status": "readme-verified",
-      "verified_date": "2026-11-21",
-      "verified_via": "review",
-      "verified_by": "review"
-    },
-    "math-lrz/dsh-theme-pack": {
-      "packages": [
-        {
-          "profile": "web",
-          "install": "dsh-theme-pack",
-          "source": "npm:dsh-theme-pack",
-          "command": "dsh plugin --profile web add dsh-theme-pack"
         }
       ],
       "status": "readme-verified",
@@ -284460,20 +284048,6 @@
       "verified_via": "review",
       "verified_by": "review"
     },
-    "senmuuuuw/dsh-diagnostic-tutor": {
-      "packages": [
-        {
-          "profile": "web",
-          "install": "dsh-diagnostic-tutor",
-          "source": "npm:dsh-diagnostic-tutor",
-          "command": "dsh plugin --profile web add dsh-diagnostic-tutor"
-        }
-      ],
-      "status": "readme-verified",
-      "verified_date": "2026-11-21",
-      "verified_via": "review",
-      "verified_by": "review"
-    },
     "senmuuuuw/dsh-whale-report": {
       "packages": [
         {
@@ -289667,20 +289241,6 @@
       "verified_via": "review",
       "verified_by": "review"
     },
-    "shuangjiegao/dsh-mobiledive": {
-      "packages": [
-        {
-          "profile": "web",
-          "source": "github:ShuangjieGao/dsh-mobiledive",
-          "install": "https://github.com/ShuangjieGao/dsh-mobiledive",
-          "command": "dsh plugin --profile web add github:ShuangjieGao/dsh-mobiledive"
-        }
-      ],
-      "status": "readme-verified",
-      "verified_date": "2026-12-25",
-      "verified_via": "README + Git commit",
-      "note": "官方 dshRange 下未声明 engines.dsh 视为不受限；身份由仓库/包名/README 对应关系核实，不是实机兼容验收。"
-    },
     "shuanglongdujian/dsh-doubao-signin": {
       "packages": [
         {
@@ -292883,15 +292443,6 @@
       "verified_date": "2026-11-18",
       "verified_via": "review",
       "verified_by": "review"
-    },
-    "skurasshly/dsh-done-badge": {
-      "packages": [],
-      "status": "readme-verified",
-      "verified_date": "2026-11-21",
-      "verified_via": "review",
-      "verified_by": "review",
-      "install_mode": "manual",
-      "manual_instructions": "npm 名 dsh-done-badge 在 registry 无 repository 声明（作者身份未证，corpus sweep 2026-11-21 核验）——按策略不录。"
     },
     "sky-lll27/dsh-chat-keeper": {
       "packages": [],
@@ -305477,19 +305028,6 @@
       "verified_via": "README@review",
       "verified_by": "ai-review"
     },
-    "supralune/dsh-tailseek": {
-      "packages": [
-        {
-          "profile": "web",
-          "install": "https://github.com/supralune/dsh-tailseek",
-          "source": "github:supralune/dsh-tailseek",
-          "command": "dsh plugin --profile web add github:supralune/dsh-tailseek"
-        }
-      ],
-      "status": "readme-verified",
-      "verified_date": "2026-11-21",
-      "verified_via": "README@main"
-    },
     "suqianqiana/dsh-float-islands": {
       "packages": [
         {
@@ -306101,20 +305639,6 @@
       "verified_date": "2026-12-23",
       "verified_via": "README@main",
       "verified_by": "ci-auto"
-    },
-    "svcomplex-dev/dsh-svw-waveform": {
-      "packages": [
-        {
-          "profile": "web",
-          "install": "dsh-svw-waveform",
-          "source": "npm:dsh-svw-waveform",
-          "command": "dsh plugin --profile web add dsh-svw-waveform"
-        }
-      ],
-      "status": "readme-verified",
-      "verified_date": "2026-11-21",
-      "verified_via": "review",
-      "verified_by": "review"
     },
     "sven-mirana/dsh-recovery-right-wbr7": {
       "packages": [
@@ -311279,20 +310803,6 @@
       "verified_date": "2026-12-11",
       "verified_via": "manifest@26dc1619b4e4",
       "note": "官方 dshRange 下未声明 engines.dsh 视为不受限；身份由仓库/包名/README 对应关系核实，不是实机兼容验收。"
-    },
-    "thebiggavin/marketingdashboard": {
-      "packages": [
-        {
-          "profile": "web",
-          "source": "github:theBigGavin/marketingdashboard",
-          "command": "dsh plugin --profile web add github:theBigGavin/marketingdashboard",
-          "install": "https://github.com/theBigGavin/marketingdashboard"
-        }
-      ],
-      "status": "readme-verified",
-      "verified_date": "2026-12-10",
-      "verified_via": "README@main",
-      "verified_by": "ci-auto"
     },
     "thecarey/dsh-astrbot-memory-bridge": {
       "packages": [],
@@ -341009,15 +340519,6 @@
       "install_mode": "manual",
       "manual_instructions": "当前 README 说明从源码安装。克隆仓库并按安装及开发说明准备 bundle，将仓库本地目录添加到 web profile，随后在插件页启用。"
     },
-    "vincibeans/dsh-smooth-plugin": {
-      "packages": [],
-      "status": "readme-verified",
-      "verified_date": "2026-11-21",
-      "verified_via": "review",
-      "verified_by": "review",
-      "install_mode": "manual",
-      "manual_instructions": "npm 名 dsh-smooth-scroll 在 registry 无 repository 声明（作者身份未证，corpus sweep 2026-11-21 核验）——按策略不录。"
-    },
     "vincibeans/dsh-web-search-anysearch": {
       "packages": [
         {
@@ -352456,19 +351957,6 @@
       "verified_date": "2026-11-21",
       "verified_via": "README@main"
     },
-    "wonaren/dsh-upgrade": {
-      "packages": [
-        {
-          "profile": "web",
-          "install": "https://github.com/wonaren/dsh-upgrade",
-          "source": "github:wonaren/dsh-upgrade",
-          "command": "dsh plugin --profile web add github:wonaren/dsh-upgrade"
-        }
-      ],
-      "status": "readme-verified",
-      "verified_date": "2026-11-21",
-      "verified_via": "README@main"
-    },
     "wonderandyou/dsh-admin-mode": {
       "packages": [],
       "status": "readme-verified",
@@ -360662,20 +360150,6 @@
       "verified_via": "manifest@package.json (npm repository match) @main",
       "verified_by": "ci-auto"
     },
-    "xiaobaga281/dsh-rea-restore": {
-      "packages": [
-        {
-          "profile": "web",
-          "source": "github:xiaobaga281/dsh-rea-restore",
-          "command": "dsh plugin --profile web add github:xiaobaga281/dsh-rea-restore",
-          "install": "https://github.com/xiaobaga281/dsh-rea-restore"
-        }
-      ],
-      "status": "repo-fallback",
-      "verified_date": "2026-12-12",
-      "verified_via": "manifest@package.json#dsh @main",
-      "verified_by": "ci-auto"
-    },
     "xiaobaga281/dsh-spend-ledger": {
       "packages": [
         {
@@ -360855,20 +360329,6 @@
       "status": "readme-verified",
       "verified_date": "2026-11-21",
       "verified_via": "README@main"
-    },
-    "xiaobu573040026/dsh-xiaobu-style": {
-      "packages": [
-        {
-          "profile": "web",
-          "source": "github:xiaobu573040026/dsh-xiaobu-style",
-          "command": "dsh plugin --profile web add github:xiaobu573040026/dsh-xiaobu-style",
-          "install": "https://github.com/xiaobu573040026/dsh-xiaobu-style"
-        }
-      ],
-      "status": "repo-fallback",
-      "verified_date": "2026-12-24",
-      "verified_via": "manifest@package.json#dsh @main",
-      "verified_by": "ci-auto"
     },
     "xiaochaz/dsh-approval-gate": {
       "packages": [
@@ -370957,20 +370417,6 @@
       "verified_date": "2026-11-21",
       "verified_via": "README@main"
     },
-    "yangxu52/dsh-niu-shell": {
-      "packages": [
-        {
-          "profile": "web",
-          "source": "npm:dsh-niu-shell",
-          "command": "dsh plugin --profile web add dsh-niu-shell",
-          "install": "dsh-niu-shell"
-        }
-      ],
-      "status": "readme-verified",
-      "verified_date": "2026-12-21",
-      "verified_via": "README@main",
-      "verified_by": "ci-auto"
-    },
     "yangyangxia2-lab/dsh-wallpaper-engine": {
       "packages": [
         {
@@ -372110,19 +371556,6 @@
       "verified_date": "2026-11-21",
       "verified_via": "review",
       "verified_by": "review"
-    },
-    "ybbms777/dsh-deepseek-pricing": {
-      "packages": [
-        {
-          "profile": "web",
-          "install": "https://github.com/ybbms777/dsh-deepseek-pricing",
-          "source": "github:ybbms777/dsh-deepseek-pricing",
-          "command": "dsh plugin --profile web add \"github:ybbms777/dsh-deepseek-pricing\""
-        }
-      ],
-      "status": "readme-verified",
-      "verified_date": "2026-11-21",
-      "verified_via": "README@main"
     },
     "ybh1291747665/dsh-peer-bus": {
       "packages": [],
@@ -381790,20 +381223,6 @@
       "verified_date": "2026-12-14",
       "verified_via": "manifest@ec23475778aa",
       "note": "官方 dshRange 下未声明 engines.dsh 视为不受限；身份由仓库/包名/README 对应关系核实，不是实机兼容验收。"
-    },
-    "yuxino/dsh-blue-whale-maid": {
-      "packages": [
-        {
-          "profile": "web",
-          "source": "github:yuxino/dsh-blue-whale-maid",
-          "command": "npx @deepseek-ai/dsh plugin --profile web add github:yuxino/dsh-blue-whale-maid",
-          "install": "https://github.com/yuxino/dsh-blue-whale-maid"
-        }
-      ],
-      "status": "readme-verified",
-      "verified_date": "2026-11-18",
-      "verified_via": "review",
-      "verified_by": "review"
     },
     "yuyan-swift/dsh-ice-approval-alert": {
       "packages": [
@@ -398483,20 +397902,6 @@
       "verified_via": "README@main",
       "verified_by": "ci-auto"
     },
-    "lianmengmu697-source/dsh-context-aura": {
-      "packages": [
-        {
-          "profile": "desktop",
-          "source": "npm:dsh-context-aura",
-          "command": "dsh plugin --profile desktop add dsh-context-aura",
-          "install": "dsh-context-aura"
-        }
-      ],
-      "status": "readme-verified",
-      "verified_date": "2026-12-26",
-      "verified_via": "README@main",
-      "verified_by": "ci-auto"
-    },
     "lzzut/handy-voice": {
       "packages": [
         {
@@ -403548,20 +402953,6 @@
           "source": "github:kahomesl/dsh-chat-diff-summary-legacy",
           "command": "dsh plugin --profile web add github:kahomesl/dsh-chat-diff-summary-legacy",
           "install": "https://github.com/kahomesl/dsh-chat-diff-summary-legacy"
-        }
-      ],
-      "status": "repo-fallback",
-      "verified_date": "2026-12-26",
-      "verified_via": "manifest@package.json#dsh @main",
-      "verified_by": "ci-auto"
-    },
-    "kahomesl/dsh-client-ui-job-stats": {
-      "packages": [
-        {
-          "profile": "web",
-          "source": "github:kahomesl/dsh-client-ui-job-stats",
-          "command": "dsh plugin --profile web add github:kahomesl/dsh-client-ui-job-stats",
-          "install": "https://github.com/kahomesl/dsh-client-ui-job-stats"
         }
       ],
       "status": "repo-fallback",
@@ -416901,6 +416292,781 @@
       "verified_date": "2026-12-27",
       "verified_via": "manifest@8151d4b988ca",
       "note": "README 未提供可用的安装命令；按已核验来源写入跟踪式目标，每日重新核验并把线上输出固定到精确版本或 commit。"
+    },
+    "linnoot/dsh-co-pet": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:LINNoot/dsh-co-pet#path:plugin",
+          "command": "dsh plugin --profile web add github:LINNoot/dsh-co-pet#path:plugin",
+          "install": "https://github.com/LINNoot/dsh-co-pet#path:plugin"
+        }
+      ],
+      "status": "readme-verified",
+      "verified_date": "2026-12-28",
+      "verified_via": "review",
+      "verified_by": "review"
+    },
+    "jonah791/dsh-longhorizon": {
+      "packages": [],
+      "status": "readme-verified",
+      "verified_date": "2026-12-28",
+      "verified_via": "review",
+      "verified_by": "review",
+      "install_mode": "manual",
+      "manual_instructions": "克隆仓库后执行 pnpm install && pnpm build 编译 lib/，在目标 profile 的 package.json 中以 link: 路径添加依赖，并在 cordis.patch.yml 挂载 dsh-longhorizon 后重启。"
+    },
+    "jonah791/dsh-model-test": {
+      "packages": [],
+      "status": "readme-verified",
+      "verified_date": "2026-12-28",
+      "verified_via": "review",
+      "verified_by": "review",
+      "install_mode": "manual",
+      "manual_instructions": "克隆仓库后执行 pnpm install && pnpm build 编译 lib/，在目标 profile 中以 link: 路径添加依赖并在 cordis.patch.yml 挂载 dsh-model-test 与相关配置。"
+    },
+    "jonah791/dsh-plugin-forge": {
+      "packages": [],
+      "status": "readme-verified",
+      "verified_date": "2026-12-28",
+      "verified_via": "review",
+      "verified_by": "review",
+      "install_mode": "manual",
+      "manual_instructions": "克隆仓库后执行 pnpm install && pnpm build 编译 lib/，在目标 profile 中以 link: 路径添加依赖并在 cordis.patch.yml 挂载 dsh-plugin-forge 后重启。"
+    },
+    "jonah791/dsh-preset-ops": {
+      "packages": [],
+      "status": "readme-verified",
+      "verified_date": "2026-12-28",
+      "verified_via": "review",
+      "verified_by": "review",
+      "install_mode": "manual",
+      "manual_instructions": "克隆仓库并编译 lib/ 后，在目标 profile 的 package.json 添加 link: 本地依赖，并在 cordis.patch.yml 插入 dsh-preset-ops 节点后重启。"
+    },
+    "jonah791/dsh-project-orientation": {
+      "packages": [],
+      "status": "readme-verified",
+      "verified_date": "2026-12-28",
+      "verified_via": "review",
+      "verified_by": "review",
+      "install_mode": "manual",
+      "manual_instructions": "克隆仓库后执行 pnpm install && pnpm build 编译 lib/，在目标 profile 中以 link: 路径添加依赖并在 cordis.patch.yml 挂载 dsh-project-orientation。"
+    },
+    "jonah791/dsh-project-state": {
+      "packages": [],
+      "status": "readme-verified",
+      "verified_date": "2026-12-28",
+      "verified_via": "review",
+      "verified_by": "review",
+      "install_mode": "manual",
+      "manual_instructions": "克隆仓库后执行 pnpm install && pnpm build 编译 lib/，挂载本地依赖并在 cordis.patch.yml 添加 agent-project-state 节点后重启 DSH。"
+    },
+    "jonah791/dsh-reze-render": {
+      "packages": [],
+      "status": "readme-verified",
+      "verified_date": "2026-12-28",
+      "verified_via": "review",
+      "verified_by": "review",
+      "install_mode": "manual",
+      "manual_instructions": "克隆仓库并编译 lib/，执行 dsh plugin --profile web add link:<本仓库路径>，并在 cordis.patch.yml 挂载 dsh-reze-render 及配置 assetRoot/outDir。"
+    },
+    "jonah791/dsh-search-pro": {
+      "packages": [],
+      "status": "readme-verified",
+      "verified_date": "2026-12-28",
+      "verified_via": "review",
+      "verified_by": "review",
+      "install_mode": "manual",
+      "manual_instructions": "克隆仓库后执行 pnpm install && pnpm build 编译 lib/，在目标 profile 中以 link: 路径添加依赖并在 cordis.patch.yml 挂载 dsh-search-pro 后重启。"
+    },
+    "jonah791/dsh-semantic-docs": {
+      "packages": [],
+      "status": "readme-verified",
+      "verified_date": "2026-12-28",
+      "verified_via": "review",
+      "verified_by": "review",
+      "install_mode": "manual",
+      "manual_instructions": "克隆仓库后执行 pnpm install && pnpm build 编译 lib/，在目标 profile 中以 link: 路径添加依赖并在 cordis.patch.yml 挂载 dsh-semantic-docs 后重启。"
+    },
+    "jonah791/dsh-skill-router": {
+      "packages": [],
+      "status": "readme-verified",
+      "verified_date": "2026-12-28",
+      "verified_via": "review",
+      "verified_by": "review",
+      "install_mode": "manual",
+      "manual_instructions": "克隆仓库后编译 lib/，通过 link: 本地路径添加依赖并在目标 preset 的 cordis.patch.yml 挂载本插件，同时将官方 tool-skill 设为 disabled: true。"
+    },
+    "jonah791/dsh-task-journal": {
+      "packages": [],
+      "status": "readme-verified",
+      "verified_date": "2026-12-28",
+      "verified_via": "review",
+      "verified_by": "review",
+      "install_mode": "manual",
+      "manual_instructions": "克隆仓库后执行 pnpm install && pnpm build 编译 lib/，在目标 profile 中以 link: 路径添加依赖并在 cordis.patch.yml 挂载 dsh-task-journal 后重启。"
+    },
+    "jonascarv/dsh-plugins": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:jonascarv/dsh-plugins#path:locale-pt-br",
+          "command": "dsh plugin --profile web add github:jonascarv/dsh-plugins#path:locale-pt-br",
+          "install": "https://github.com/jonascarv/dsh-plugins#path:locale-pt-br"
+        }
+      ],
+      "status": "readme-verified",
+      "verified_date": "2026-12-28",
+      "verified_via": "review",
+      "verified_by": "review"
+    },
+    "joymitu/xuyi-memory-release": {
+      "packages": [
+        {
+          "profile": "desktop",
+          "source": "npm:dsh-xuyi-memory",
+          "command": "dsh plugin --profile desktop add dsh-xuyi-memory",
+          "install": "dsh-xuyi-memory"
+        }
+      ],
+      "status": "readme-verified",
+      "verified_date": "2026-12-28",
+      "verified_via": "review",
+      "verified_by": "review"
+    },
+    "julian0zzx/ai-novelist": {
+      "packages": [],
+      "status": "readme-verified",
+      "verified_date": "2026-12-28",
+      "verified_via": "review",
+      "verified_by": "review",
+      "install_mode": "manual",
+      "manual_instructions": "克隆仓库后执行 pnpm install && pnpm run dist，再运行 dsh plugin --profile web add -w dist/dsh-plugin/ai-novelist-<version>.tgz（或 -w packages/novelist-bundle）。"
+    },
+    "junchaomo/dsh-traffic-counter-downloads": {
+      "packages": [],
+      "status": "readme-verified",
+      "verified_date": "2026-12-28",
+      "verified_via": "review",
+      "verified_by": "review",
+      "install_mode": "manual",
+      "manual_instructions": "从 GitHub Releases（v0.7.0）下载 Windows x64 安装包并解压，运行 install-windows.ps1；若侧栏未出现入口，在 DSH「添加插件」选择解压目录中的 dsh-traffic-counter 子目录。"
+    },
+    "jungu123154/dsh-douyin-agent": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:jungu123154/dsh-douyin-agent#path:dist/dsh-douyin-browser-local",
+          "command": "dsh plugin --profile web add github:jungu123154/dsh-douyin-agent#path:dist/dsh-douyin-browser-local",
+          "install": "https://github.com/jungu123154/dsh-douyin-agent#path:dist/dsh-douyin-browser-local"
+        }
+      ],
+      "status": "readme-verified",
+      "verified_date": "2026-12-28",
+      "verified_via": "review",
+      "verified_by": "review"
+    },
+    "jxboop/dsh-game": {
+      "packages": [],
+      "status": "readme-verified",
+      "verified_date": "2026-12-28",
+      "verified_via": "review",
+      "verified_by": "review",
+      "install_mode": "manual",
+      "manual_instructions": "克隆仓库后执行 pnpm install && pnpm -C packages/dsh-game build 构建产物，再通过 dsh plugin --profile web add <仓库路径>/packages/dsh-game 安装。"
+    },
+    "kakassq/aibench": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:kakassq/AiBench#path:packages/aibench",
+          "command": "dsh plugin --profile web add github:kakassq/AiBench#path:packages/aibench",
+          "install": "https://github.com/kakassq/AiBench#path:packages/aibench"
+        }
+      ],
+      "status": "readme-verified",
+      "verified_date": "2026-12-28",
+      "verified_via": "review",
+      "verified_by": "review"
+    },
+    "kamiya7/dsh-shot-ask": {
+      "packages": [],
+      "status": "readme-verified",
+      "verified_date": "2026-12-28",
+      "verified_via": "review",
+      "verified_by": "review",
+      "install_mode": "manual",
+      "manual_instructions": "克隆仓库到固定目录，在 desktop/web profile 分别 add 本地 dsh-shot-ask 与 dsh-shot-bridge 目录，再进入 dsh-shot-ball 执行 pnpm install 后重启 DSH。"
+    },
+    "kbaynes/dsh-exploration-kit": {
+      "packages": [],
+      "status": "readme-verified",
+      "verified_date": "2026-12-28",
+      "verified_via": "review",
+      "verified_by": "review",
+      "install_mode": "manual",
+      "manual_instructions": "克隆仓库后进入 kit-plugins 执行 pnpm install，再运行 dsh plugin --profile kitdemo add link:$PWD/kit-plugins 安装练习 bundle。"
+    },
+    "kcufow/harness_project": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "npm:dangerous-op-precheck",
+          "command": "dsh plugin --profile web add dangerous-op-precheck",
+          "install": "dangerous-op-precheck"
+        },
+        {
+          "profile": "web",
+          "source": "npm:skill-usage-audit",
+          "command": "dsh plugin --profile web add skill-usage-audit",
+          "install": "skill-usage-audit"
+        }
+      ],
+      "status": "readme-verified",
+      "verified_date": "2026-12-28",
+      "verified_via": "review",
+      "verified_by": "review"
+    },
+    "kelingfeng9/dshcj": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:kelingfeng9/dshcj#path:dist/packages/dsh-plugin-token-cost",
+          "command": "dsh plugin --profile web add github:kelingfeng9/dshcj#path:dist/packages/dsh-plugin-token-cost",
+          "install": "https://github.com/kelingfeng9/dshcj#path:dist/packages/dsh-plugin-token-cost"
+        },
+        {
+          "profile": "web",
+          "source": "github:kelingfeng9/dshcj#path:dist/packages/dsh-plugin-live-think",
+          "command": "dsh plugin --profile web add github:kelingfeng9/dshcj#path:dist/packages/dsh-plugin-live-think",
+          "install": "https://github.com/kelingfeng9/dshcj#path:dist/packages/dsh-plugin-live-think"
+        }
+      ],
+      "status": "readme-verified",
+      "verified_date": "2026-12-28",
+      "verified_via": "review",
+      "verified_by": "review"
+    },
+    "kelvinxuande/dsh-apps": {
+      "packages": [],
+      "status": "readme-verified",
+      "verified_date": "2026-12-28",
+      "verified_via": "review",
+      "verified_by": "review",
+      "install_mode": "manual",
+      "manual_instructions": "仅支持 Apple Silicon Mac：通过 Release 安装器安装，或克隆仓库后运行 ./scripts/bootstrap.sh 构建并加载插件。"
+    },
+    "kevin-forge/dsh-plugins": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "npm:@kevin-forge/dsh-jingjing-pet",
+          "command": "dsh plugin --profile web add @kevin-forge/dsh-jingjing-pet",
+          "install": "@kevin-forge/dsh-jingjing-pet"
+        }
+      ],
+      "status": "readme-verified",
+      "verified_date": "2026-12-28",
+      "verified_via": "review",
+      "verified_by": "review"
+    },
+    "keyanc76/dsh-token-console": {
+      "packages": [],
+      "status": "readme-verified",
+      "verified_date": "2026-12-28",
+      "verified_via": "review",
+      "verified_by": "review",
+      "install_mode": "manual",
+      "manual_instructions": "克隆完整仓库后进入 ~/.dsh/profiles/<profile> 执行 pnpm add \"link:<仓库路径>/dsh-plugin\"，再在 cordis.patch.yml 追加 token-console 配置并重启。"
+    },
+    "keycapai/dsh-prompt-aio": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "npm:dsh-prompt-aio",
+          "command": "dsh plugin --profile web add dsh-prompt-aio",
+          "install": "dsh-prompt-aio"
+        }
+      ],
+      "status": "readme-verified",
+      "verified_date": "2026-12-28",
+      "verified_via": "review",
+      "verified_by": "review"
+    },
+    "kezi000/dsh-plugin-win-control": {
+      "packages": [],
+      "status": "readme-verified",
+      "verified_date": "2026-12-28",
+      "verified_via": "review",
+      "verified_by": "review",
+      "install_mode": "manual",
+      "manual_instructions": "克隆仓库并安装依赖后将其链接到 DSH profile 目录，参照 cordis.patch.example.yml 手动将配置追加到 cordis.patch.yml 后重启 DSH。"
+    },
+    "khalidalnujaidi/mr-meeseeks": {
+      "packages": [],
+      "status": "readme-verified",
+      "verified_date": "2026-12-28",
+      "verified_via": "review",
+      "verified_by": "review",
+      "install_mode": "manual",
+      "manual_instructions": "克隆仓库后进入 plugin 目录执行 pnpm install && pnpm build 构建，再运行 dsh plugin --profile web add . 安装。"
+    },
+    "kinyokun/dsh-web-gzip": {
+      "packages": [],
+      "status": "readme-verified",
+      "verified_date": "2026-12-28",
+      "verified_via": "review",
+      "verified_by": "review",
+      "install_mode": "manual",
+      "manual_instructions": "克隆仓库后将 `host.js` 和 `package.json` 复制到 `~/.dsh/profiles/web/dsh-web-gzip/`（桌面端用 `desktop`），并在该 profile 的 `cordis.patch.yml` 追加对应 insert 条目后重启宿主。"
+    },
+    "kipozannaki/dsh-headroom-plugin": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:kipozannaki/DSH-Headroom-Plugin#path:plugin",
+          "command": "dsh plugin --profile web add github:kipozannaki/DSH-Headroom-Plugin#path:plugin",
+          "install": "https://github.com/kipozannaki/DSH-Headroom-Plugin#path:plugin"
+        }
+      ],
+      "status": "readme-verified",
+      "verified_date": "2026-12-28",
+      "verified_via": "review",
+      "verified_by": "review"
+    },
+    "kleinblue60/dsh-workbench-foundation": {
+      "packages": [],
+      "status": "readme-verified",
+      "verified_date": "2026-12-28",
+      "verified_via": "review",
+      "verified_by": "review",
+      "install_mode": "manual",
+      "manual_instructions": "克隆仓库并在根目录执行 `pnpm install && pnpm run build`，再用 `dsh plugin --profile web add link:<路径>/packages/dsh-gateway` 挂载并配置 `cordis.patch.yml`。"
+    },
+    "kleinklein0824/dsh-obsidian-quote": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:kleinklein0824/dsh-obsidian-quote#path:harness-plugin",
+          "command": "dsh plugin --profile web add github:kleinklein0824/dsh-obsidian-quote#path:harness-plugin",
+          "install": "https://github.com/kleinklein0824/dsh-obsidian-quote#path:harness-plugin"
+        }
+      ],
+      "status": "readme-verified",
+      "verified_date": "2026-12-28",
+      "verified_via": "review",
+      "verified_by": "review"
+    },
+    "kolezka/agent-fleet": {
+      "packages": [],
+      "status": "readme-verified",
+      "verified_date": "2026-12-28",
+      "verified_via": "review",
+      "verified_by": "review",
+      "install_mode": "manual",
+      "manual_instructions": "克隆仓库后在 `dsh/` 目录执行 `bun install --frozen-lockfile`，再执行 `dsh plugin --profile web add file:<仓库路径>/dsh` 挂载适配器（需保留仓库根目录供运行时读取技能和脚本）。"
+    },
+    "kolezka/block-docs": {
+      "packages": [],
+      "status": "readme-verified",
+      "verified_date": "2026-12-28",
+      "verified_via": "review",
+      "verified_by": "review",
+      "install_mode": "manual",
+      "manual_instructions": "克隆仓库后进入 `dsh/` 目录执行 `bun install --frozen-lockfile`，再在仓库根目录执行 `dsh plugin --profile web add ./dsh` 挂载适配器。"
+    },
+    "kolezka/claude-agents-def": {
+      "packages": [],
+      "status": "readme-verified",
+      "verified_date": "2026-12-28",
+      "verified_via": "review",
+      "verified_by": "review",
+      "install_mode": "manual",
+      "manual_instructions": "克隆仓库后在 `dsh/` 目录执行 `bun install --frozen-lockfile`，再执行 `dsh plugin --profile web add file:<仓库路径>/dsh` 挂载适配器。"
+    },
+    "kolezka/claude-stealth-search-plugin": {
+      "packages": [],
+      "status": "readme-verified",
+      "verified_date": "2026-12-28",
+      "verified_via": "review",
+      "verified_by": "review",
+      "install_mode": "manual",
+      "manual_instructions": "克隆仓库后在 `dsh/` 目录执行 `bun install --frozen-lockfile`，配置 SearXNG/Crawl4AI 环境变量后执行 `dsh plugin --profile web add \"file:$PWD/dsh\"`。"
+    },
+    "kolezka/design-studio": {
+      "packages": [],
+      "status": "readme-verified",
+      "verified_date": "2026-12-28",
+      "verified_via": "review",
+      "verified_by": "review",
+      "install_mode": "manual",
+      "manual_instructions": "克隆仓库后在 `dsh/` 目录执行 `bun install --frozen-lockfile`，再执行 `dsh plugin --profile web add file:<仓库路径>/dsh` 挂载适配器（需保留仓库根目录资源）。"
+    },
+    "kolezka/docify": {
+      "packages": [],
+      "status": "readme-verified",
+      "verified_date": "2026-12-28",
+      "verified_via": "review",
+      "verified_by": "review",
+      "install_mode": "manual",
+      "manual_instructions": "克隆仓库后先按 README 安装并启动 `docify` 服务，进入 `integrations/claude-code/docify/dsh` 执行 `bun install --frozen-lockfile`，再通过 `file:` 路径挂载并配置 `DOCIFY_MCP_TOKEN`。"
+    },
+    "kolezka/repo-intel": {
+      "packages": [],
+      "status": "readme-verified",
+      "verified_date": "2026-12-28",
+      "verified_via": "review",
+      "verified_by": "review",
+      "install_mode": "manual",
+      "manual_instructions": "克隆仓库后在 `dsh/` 目录执行 `bun install --frozen-lockfile`，再执行 `dsh plugin --profile web add file:<仓库路径>/dsh` 挂载适配器。"
+    },
+    "kovey/dsh-engineering-suite": {
+      "packages": [],
+      "status": "readme-verified",
+      "verified_date": "2026-12-28",
+      "verified_via": "review",
+      "verified_by": "review",
+      "install_mode": "manual",
+      "manual_instructions": "克隆仓库后在根目录安装依赖并构建，运行 `bash scripts/install-into-dsh.sh` 挂载全部插件，或在子包目录 `pnpm install` 后用 `dsh plugin --profile <name> add <包路径>` 挂载。"
+    },
+    "kristoffliu/dsh-advisor": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:KristoffLiu/dsh-advisor#path:plugin",
+          "command": "dsh plugin --profile web add github:KristoffLiu/dsh-advisor#path:plugin",
+          "install": "https://github.com/KristoffLiu/dsh-advisor#path:plugin"
+        }
+      ],
+      "status": "readme-verified",
+      "verified_date": "2026-12-28",
+      "verified_via": "review",
+      "verified_by": "review"
+    },
+    "kshinekx/the-herta-atelier": {
+      "packages": [],
+      "status": "readme-verified",
+      "verified_date": "2026-12-28",
+      "verified_via": "review",
+      "verified_by": "review",
+      "install_mode": "manual",
+      "manual_instructions": "在 Windows 退出 DSH 后，执行仓库根目录 `install.ps1`，或从 GitHub Releases 下载主题压缩包校验 SHA-256 后解压运行 `Install.cmd` 安装。"
+    },
+    "ksmord/dsh-shadcn-ui": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:ksmord/dsh-shadcn-ui#path:plugin",
+          "command": "dsh plugin --profile web add github:ksmord/dsh-shadcn-ui#path:plugin",
+          "install": "https://github.com/ksmord/dsh-shadcn-ui#path:plugin"
+        }
+      ],
+      "status": "readme-verified",
+      "verified_date": "2026-12-28",
+      "verified_via": "review",
+      "verified_by": "review"
+    },
+    "kun111-web/dsh-youhua": {
+      "packages": [],
+      "status": "readme-verified",
+      "verified_date": "2026-12-28",
+      "verified_via": "review",
+      "verified_by": "review",
+      "install_mode": "manual",
+      "manual_instructions": "从 GitHub Releases 下载 `dsh-usage-stats-local` 或 `dsh-archive-manager-local` 的 `.tgz` 安装包，退出 DSH 桌面端后在插件页粘贴 `.tgz` 地址或本地路径安装。"
+    },
+    "h-love-c/hds-teacher-workbench": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "npm:hds-teacher-workbench",
+          "command": "dsh plugin --profile web add hds-teacher-workbench",
+          "install": "hds-teacher-workbench"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-22",
+      "verified_via": "manifest@package.json (npm repository match) @main",
+      "verified_by": "ci-auto"
+    },
+    "chairea/dsh-reading-comfort": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:chairea/dsh-reading-comfort",
+          "command": "dsh plugin --profile web add github:chairea/dsh-reading-comfort",
+          "install": "https://github.com/chairea/dsh-reading-comfort"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-14",
+      "verified_via": "manifest@package.json#dsh @main",
+      "verified_by": "ci-auto"
+    },
+    "uzero24/dsh-client-ui-dracula": {
+      "packages": [
+        {
+          "profile": "web",
+          "install": "https://github.com/UZero24/dsh-client-ui-dracula",
+          "source": "github:UZero24/dsh-client-ui-dracula",
+          "command": "dsh plugin --profile web add github:UZero24/dsh-client-ui-dracula"
+        }
+      ],
+      "status": "readme-verified",
+      "verified_date": "2026-11-21",
+      "verified_via": "README@main"
+    },
+    "full-work-plugins/cadcraft-plugin": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:full-work-plugins/cadcraft-plugin",
+          "command": "dsh plugin --profile web add github:full-work-plugins/cadcraft-plugin",
+          "install": "https://github.com/full-work-plugins/cadcraft-plugin"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-03",
+      "verified_via": "manifest@package.json#dsh @main",
+      "verified_by": "ci-auto"
+    },
+    "full-work-plugins/deckcraft-plugin": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:full-work-plugins/deckcraft-plugin",
+          "command": "dsh plugin --profile web add github:full-work-plugins/deckcraft-plugin",
+          "install": "https://github.com/full-work-plugins/deckcraft-plugin"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-19",
+      "verified_via": "manifest@package.json#dsh @main",
+      "verified_by": "ci-auto"
+    },
+    "full-work-plugins/designcraft-plugin": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:full-work-plugins/designcraft-plugin",
+          "command": "dsh plugin --profile web add github:full-work-plugins/designcraft-plugin",
+          "install": "https://github.com/full-work-plugins/designcraft-plugin"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-19",
+      "verified_via": "manifest@package.json#dsh @main",
+      "verified_by": "ci-auto"
+    },
+    "full-work-plugins/effectcraft-plugin": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:full-work-plugins/effectcraft-plugin",
+          "command": "dsh plugin --profile web add github:full-work-plugins/effectcraft-plugin",
+          "install": "https://github.com/full-work-plugins/effectcraft-plugin"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-11-26",
+      "verified_via": "manifest@package.json#dsh @main",
+      "verified_by": "ci-auto"
+    },
+    "full-work-plugins/figcraft-plugin": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:full-work-plugins/figcraft-plugin",
+          "command": "dsh plugin --profile web add github:full-work-plugins/figcraft-plugin",
+          "install": "https://github.com/full-work-plugins/figcraft-plugin"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-19",
+      "verified_via": "manifest@package.json#dsh @main",
+      "verified_by": "ci-auto"
+    },
+    "full-work-plugins/filmcraft-plugin": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:full-work-plugins/filmcraft-plugin",
+          "command": "dsh plugin --profile web add github:full-work-plugins/filmcraft-plugin",
+          "install": "https://github.com/full-work-plugins/filmcraft-plugin"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-19",
+      "verified_via": "manifest@package.json#dsh @main",
+      "verified_by": "ci-auto"
+    },
+    "full-work-plugins/gridcraft-plugin": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:full-work-plugins/gridcraft-plugin",
+          "command": "dsh plugin --profile web add github:full-work-plugins/gridcraft-plugin",
+          "install": "https://github.com/full-work-plugins/gridcraft-plugin"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-19",
+      "verified_via": "manifest@package.json#dsh @main",
+      "verified_by": "ci-auto"
+    },
+    "full-work-plugins/lightcraft-plugin": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:full-work-plugins/lightcraft-plugin",
+          "command": "dsh plugin --profile web add github:full-work-plugins/lightcraft-plugin",
+          "install": "https://github.com/full-work-plugins/lightcraft-plugin"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-19",
+      "verified_via": "manifest@package.json#dsh @main",
+      "verified_by": "ci-auto"
+    },
+    "full-work-plugins/pdfcraft-plugin": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:full-work-plugins/pdfcraft-plugin",
+          "command": "dsh plugin --profile web add github:full-work-plugins/pdfcraft-plugin",
+          "install": "https://github.com/full-work-plugins/pdfcraft-plugin"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-19",
+      "verified_via": "manifest@package.json#dsh @main",
+      "verified_by": "ci-auto"
+    },
+    "full-work-plugins/photocraft-plugin": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:full-work-plugins/photocraft-plugin",
+          "command": "dsh plugin --profile web add github:full-work-plugins/photocraft-plugin",
+          "install": "https://github.com/full-work-plugins/photocraft-plugin"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-11-26",
+      "verified_via": "manifest@package.json#dsh @main",
+      "verified_by": "ci-auto"
+    },
+    "full-work-plugins/soundcraft-plugin": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:full-work-plugins/soundcraft-plugin",
+          "command": "dsh plugin --profile web add github:full-work-plugins/soundcraft-plugin",
+          "install": "https://github.com/full-work-plugins/soundcraft-plugin"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-19",
+      "verified_via": "manifest@package.json#dsh @main",
+      "verified_by": "ci-auto"
+    },
+    "full-work-plugins/vectorcraft-plugin": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:full-work-plugins/vectorcraft-plugin",
+          "command": "dsh plugin --profile web add github:full-work-plugins/vectorcraft-plugin",
+          "install": "https://github.com/full-work-plugins/vectorcraft-plugin"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-03",
+      "verified_via": "manifest@package.json#dsh @main",
+      "verified_by": "ci-auto"
+    },
+    "full-work-plugins/wordcraft-plugin": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:full-work-plugins/wordcraft-plugin",
+          "command": "dsh plugin --profile web add github:full-work-plugins/wordcraft-plugin",
+          "install": "https://github.com/full-work-plugins/wordcraft-plugin"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-19",
+      "verified_via": "manifest@package.json#dsh @main",
+      "verified_by": "ci-auto"
+    },
+    "jhlbzl/dsh-context-aura": {
+      "packages": [
+        {
+          "profile": "desktop",
+          "source": "npm:dsh-context-aura",
+          "command": "dsh plugin --profile desktop add dsh-context-aura",
+          "install": "dsh-context-aura"
+        }
+      ],
+      "status": "readme-verified",
+      "verified_date": "2026-12-26",
+      "verified_via": "README@main",
+      "verified_by": "ci-auto"
+    },
+    "philia-ripple/dsh-theme-cyrene": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:Philia-ripple/dsh-theme-cyrene",
+          "command": "dsh plugin --profile web add github:Philia-ripple/dsh-theme-cyrene",
+          "install": "https://github.com/Philia-ripple/dsh-theme-cyrene"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-11-26",
+      "verified_via": "manifest@package.json#dsh @main",
+      "verified_by": "ci-auto"
+    },
+    "dshsoftwarefactory/dsh-always-on": {
+      "packages": [
+        {
+          "profile": "web",
+          "install": "@louisremi/dsh-always-on",
+          "source": "npm:@louisremi/dsh-always-on",
+          "command": "dsh plugin --profile web add @louisremi/dsh-always-on"
+        }
+      ],
+      "status": "readme-verified",
+      "verified_date": "2026-11-21",
+      "verified_via": "review",
+      "verified_by": "review"
+    },
+    "gravtide/niu-shell": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "npm:dsh-niu-shell",
+          "command": "dsh plugin --profile web add dsh-niu-shell",
+          "install": "dsh-niu-shell"
+        }
+      ],
+      "status": "readme-verified",
+      "verified_date": "2026-12-21",
+      "verified_via": "README@main",
+      "verified_by": "ci-auto"
+    },
+    "yutoys/dsh-blue-whale-maid": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:yutoys/dsh-blue-whale-maid",
+          "command": "npx @deepseek-ai/dsh plugin --profile web add github:yutoys/dsh-blue-whale-maid",
+          "install": "https://github.com/yutoys/dsh-blue-whale-maid"
+        }
+      ],
+      "status": "readme-verified",
+      "verified_date": "2026-11-18",
+      "verified_via": "review",
+      "verified_by": "review"
     }
   }
 }

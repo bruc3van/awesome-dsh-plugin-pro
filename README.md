@@ -46,48 +46,48 @@
 ## 🗺️ 生态全景
 
 <!-- dsh:panorama:start -->
-截至 2026-12-27 共收录 **38487** 个经核实的仓库。它们长这样：
+截至 2026-12-27 共收录 **39044** 个经核实的仓库。它们长这样：
 
 ```mermaid
 mindmap
-  root((DSH 插件生态 38487))
-    界面与体验 · 9612
+  root((DSH 插件生态 39044))
+    界面与体验 · 9758
       用量与计费面板
       侧边栏工作台
       皮肤与桌面宠物
       通知与输入增强
-    Agent 自动化与工作流 · 6451
+    Agent 自动化与工作流 · 6558
       会话与上下文管理
       定时循环与事件唤醒
       审批、预算与检查点
-    开发者工具 · 6107
+    开发者工具 · 6173
       Git 与 diff
       模型网关与密钥
       调试与诊断
-    实用工具与其他 · 4319
+    实用工具与其他 · 4374
       文件与编码
       格式转换
-    知识与研究 · 2657
+    知识与研究 · 2703
       知识库与跨会话记忆
       深度研究
       学术与数学
-    设计媒体与视觉 · 2625
+    设计媒体与视觉 · 2687
       图片理解与 OCR
       设计画布与 UI 还原
       语音合成与识别
-    集成与分享 · 2292
+    集成与分享 · 2312
       会话导入与分享
       远程访问
       IM 与外部集成
-    生态与资源 · 1990
+    生态与资源 · 2016
       插件市场与注册表
       技能库与插件管家
       开发模板与脚手架
-    多 Agent 编排协作 · 1261
+    多 Agent 编排协作 · 1279
       子代理与编排看板
       舰队与团队协作
       角色分工与任务验收
-    网页与浏览器 · 1173
+    网页与浏览器 · 1184
       浏览器桥接与页面操作
       网页搜索与引用
       归档与网页取证
@@ -356,14 +356,14 @@ mindmap
 
 | 项目 | 简介 | 创建日期 |
 | --- | --- | --- |
-| [Cong0707/dsh-lubric](https://github.com/Cong0707/dsh-lubric) | DeepSeek Harness 会话加载加速层，保持原有磁盘存储格式不变。 | 2026-12-12 |
-| [aliangAI-Lab/jingsao](https://github.com/aliangAI-Lab/jingsao) | 鲸扫 C 盘清理插件：先扫描、经用户确认后再清理，支持一键还原。 | 2026-11-13 |
-| [YQing0123/dsh-recording-minutes](https://github.com/YQing0123/dsh-recording-minutes) | 本地优先会议录音与纪要插件：支持系统音频与麦克风录制、实时转写、声纹命名及离线导出。 | 2026-12-23 |
-| [aazjzkskkw/dsh-subagent-office](https://github.com/aazjzkskkw/dsh-subagent-office) | 子代理办公室：以工位视图可视化展示多智能体的运行、待审批与完成状态，点击直达对应会话。 | 2026-12-25 |
-| [MarchYuanx/dsh-curvo](https://github.com/MarchYuanx/dsh-curvo) | 工作区内置轻量 HTTP/API 调试客户端：支持导入 cURL、编辑请求参数与浏览 JSON 响应。 | 2026-12-25 |
-| [TuiTee/dsh-btw](https://github.com/TuiTee/dsh-btw) | 输入框旁的 `/btw` 多轮旁白问答面板，不污染主会话上下文并支持一键复制或插入回复。 | 2026-12-25 |
-| [wuyifan-code/DSH-swarm](https://github.com/wuyifan-code/DSH-swarm) | 协调者驱动的子代理蜂群插件，提供共享消息板、并行工作者与实时像素蜂巢界面。 | 2026-12-25 |
-| [rumilhz/chimera-memory](https://github.com/rumilhz/chimera-memory) | 持久化长期记忆插件，支持四路召回、可插拔 Reranker/本地模型与 3D 神经记忆可视化。 | 2026-12-21 |
+| [SenmuuuuW/dsh-Grind](https://github.com/SenmuuuuW/dsh-Grind) | 面向 DSH 的费曼学习法白板导师插件：支持基础测评排课、可圈画打断的语音白板讲解与反讲纠错。 | 2026-12-25 |
+| [ZackO2o/dsh-focusdeck](https://github.com/ZackO2o/dsh-focusdeck) | DSH 多会话驾驶台与多智能体编排插件：支持并发队列调度、工作树隔离、两步验收与多渠道远程审批。 | 2026-12-26 |
+| [sidleo/llm-wiki](https://github.com/sidleo/llm-wiki) | 跨多宿主共享的 Markdown 知识库插件：提供检索、写入闸门、自动反向链接、一致性校验与 Git 同步。 | 2026-09-07 |
+| [siriustl/dsh-novelai-atelier](https://github.com/siriustl/dsh-novelai-atelier) | 在 DSH 内集成 NovelAI V5/V4.5 文生图与局部重绘，附带右侧画廊工作台、标签检索与定时生图。 | 2026-10-13 |
+| [Datus-ai/dosi-plugins](https://github.com/Datus-ai/dosi-plugins) | 为 DSH 接入 Dosi 本地数据语义层，支持连接数据仓库、构建指标与本体模型、校验编辑与血缘查询。 | 2026-10-16 |
+| [DumiFlex/pixel-mascots](https://github.com/DumiFlex/pixel-mascots) | 纯代码绘制像素桌宠并停驻于 DSH 输入框，实时反映对话与工具状态，支持喂食、换装与多宠物解锁。 | 2026-12-23 |
+| [EpocheRan/DSHCortexCV](https://github.com/EpocheRan/DSHCortexCV) | 将线性 DSH 对话转为有向会话星图，支持一键分叉独立子会话深挖概念并随时闪回主线上下文。 | 2026-12-25 |
+| [YaoYe129/dsh-valley-queue](https://github.com/YaoYe129/dsh-valley-queue) | 按模型谷价时段自动排期并错峰启动 DSH 任务，支持侧栏时间线、独立会话执行与花费预算控制。 | 2026-12-26 |
 
 
 ## 📣 作者自荐
@@ -395,7 +395,7 @@ mindmap
 - **市场数据（npm feed）：** [awesome-dsh-plugin-feed](https://www.npmjs.com/package/awesome-dsh-plugin-feed) 发布 `market-catalog-v4.json`（schema 4 紧凑目录：含安装状态与映射、官方订阅及编辑精选）和 `packages.json`（安装映射源）；由 `scripts/safe-market-catalog.mjs` 投影、`publish-npm-feed.mjs` 打包，国内经 npmmirror 镜像分发。schema 3 已下线。字段见下游的[消费协议](https://github.com/bruc3van/dsh-market-pro/blob/master/docs/market-json-spec.md)。
 - **中文默认，中英双语：** 普通用户可以直接理解，英文读者也有独立入口。
 
-截至 2026-12-27，全量目录收录 **38487** 个仓库、**46** 种主要语言；其中 **35507** 个声明了许可证，**37959** 个未归档且未禁用（目录随审核合并更新，最新统计以 [CATALOG.md](./CATALOG.md) 为准）。
+截至 2026-12-27，全量目录收录 **39044** 个仓库、**47** 种主要语言；其中 **36018** 个声明了许可证，**38515** 个未归档且未禁用（目录随审核合并更新，最新统计以 [CATALOG.md](./CATALOG.md) 为准）。
 
 ## ⚠️ 使用与安全
 

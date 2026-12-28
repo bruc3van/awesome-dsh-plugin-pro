@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-27",
+  "updated_at": "2026-12-28",
   "entries": {
     "daha1216/dsh-adult-tension": {
       "reason": "Agent Skill（原生 SKILL）：`skill/adult-tension/` 含 SKILL.md + references + 运行时，安装方式是把该目录复制进 ~/.dsh/skills/，没有 cordis 插件或 dsh bundle 清单",
@@ -416,10 +416,6 @@
     },
     "perrylink/dsh-plugin-ci": {
       "reason": "跨版本 CI 矩阵与 manifest 校验工具（CLI `npx dsh-plugin-ci` 与 GitHub Action `PerryLink/dsh-plugin-ci@v1`），用于检测其他 DSH 插件的 bundle 契约与多版本兼容性，本身无 `dsh` bundle 清单，不是可安装的 DSH 插件",
-      "date": "2026-12-03"
-    },
-    "asuramaya/osiris": {
-      "reason": "自托管 Python + PostgreSQL + Redis 多智能体记忆图谱 MCP 服务端（按 `uv sync` / `alembic upgrade head` / `src.mcp_server` 独立部署并通过 Streamable HTTP `:8790/mcp` 接入）；仓内 `dsh-plugin/osiris-bridge/` 为声明 `workspace:^` 内部依赖且 `repository` 指向 `deepseek-ai/deepseek-harness` 的源码桥接包，无 `dsh.bundle` 清单与面向用户的 DSH 插件安装路径",
       "date": "2026-12-03"
     },
     "chenyinrusi/dsh-repo-health": {
@@ -925,6 +921,18 @@
     "jensen-yao/dsh-deepexcel": {
       "reason": "面向第三方皮肤中心（@linxin666/dsh-client-ui-skin-center）的 skin-manifest-v2 纯皮肤资产包（skin.json/skin.css/hooks.mjs），通过 python tools/install.py 安装，无 package.json 或 DSH 插件 bundle。",
       "date": "2026-12-27"
+    },
+    "jusspound-netizen/dsh-plugin-scanner": {
+      "reason": "纯 Python CLI 与 Agent Skill（SKILL.md），不是可安装的 DSH 插件。",
+      "date": "2026-12-28"
+    },
+    "jusspound-netizen/dsh-token-optimizer": {
+      "reason": "纯 Python CLI 与 Agent Skill（SKILL.md），不是可安装的 DSH 插件。",
+      "date": "2026-12-28"
+    },
+    "kanzhenijuede/aurabot-mod-douyin-chat": {
+      "reason": "属于第三方插件 dsh-aurabot-qq 的子模块，不是可独立安装的 DSH 插件。",
+      "date": "2026-12-28"
     }
   }
 }
