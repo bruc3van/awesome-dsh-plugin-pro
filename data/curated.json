@@ -33,7 +33,8 @@
     "chunbo824-tech/dsh-rp-card": 1449020733,
     "renjiegod/godbot": 1466046072,
     "ranxianglei/billion-context": 1324949198,
-    "xuejinwei97/tianji-ziwei-skill": 1501415319
+    "xuejinwei97/tianji-ziwei-skill": 1501415319,
+    "theBigGavin/marketingdashboard": 1303848201
   },
   "category_overrides": {
     "0-atom/dsh-session-delete-plus": "ui-experience",
@@ -28511,7 +28512,8 @@
     "luyu-go/dsh-index-dedupe": "Aggregates and deduplicates multiple DSH plugin-market indexes and serves a local market index and detail/icon cache; the market cannot include another market.",
     "miorin-chan/dsh-atlas": "the market cannot include another market；组合打包 dsh-atlas-universe（插件发现、管理与更新中心）与 dsh-atlas-profile 的集成包，留目录不上榜不进市场",
     "st4awber/dsh-standard-project-folders": "Archived and merged into st4awber/dsh-project-folders; kept visible in the catalog for reference, excluded from leaderboard and market.",
-    "xytlx/LXDSHPlugins": "Plugin collection of 100 packages distributed with a custom Discover plugin index (market/index.json) and offline catalog; the market cannot include another market."
+    "xytlx/LXDSHPlugins": "Plugin collection of 100 packages distributed with a custom Discover plugin index (market/index.json) and offline catalog; the market cannot include another market.",
+    "theBigGavin/marketingdashboard": "Kept off the star board: stars accrued as a pre-existing generic project (blind re-review 2026-12-07). 557 星通用 React 仪表盘，根 cordis.patch.yml 桥接 mrd 行情 MCP（免费聚合源），DSH bundle 真实"
   },
   "excluded_repos": {
     "01men/CDPP": "Not a DSH plugin — a cross-border document-processing platform repo (no README, no DSH install path).",
