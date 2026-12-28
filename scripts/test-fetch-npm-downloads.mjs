@@ -2,6 +2,7 @@ import test from 'node:test'
 import assert from 'node:assert/strict'
 import {
   collectNpmDownloads,
+  denoiseMirrorDownloads,
   denoiseVersionSweepDownloads,
   extractAllNpmPackages,
   extractDuplicateNpmPackages,
@@ -294,6 +295,7 @@ test('collectNpmDownloads denoises anomalous high-volume packages and preserves 
     },
   )
   assert.equal(stats.denoised, 2)
+  assert.equal(stats.mirrorDenoised, 0)
   assert.deepEqual(data.packages['pkg-sweep'], {
     npm: 4500,
     mirror: 200,
@@ -311,4 +313,112 @@ test('collectNpmDownloads denoises anomalous high-volume packages and preserves 
     npm_raw: 25000,
     updated_at: '2026-12-08',
   })
+})
+
+test('denoiseMirrorDownloads is monotonic, preserves healthy mirrors on npm-swept packages, and caps spikes', () => {
+  // Normal high-star packages (mirror/npm <= 5) are untouched.
+  assert.deepEqual(denoiseMirrorDownloads(325_668, 82_923), { mirror: 82_923, denoised: false })
+  assert.deepEqual(denoiseMirrorDownloads(10_000, 35_000), { mirror: 35_000, denoised: false })
+
+  // Healthy mirror on a package whose npmjs was swept is preserved without false scaling.
+  assert.deepEqual(
+    denoiseMirrorDownloads(732, 460, { npmRaw: 201_951, denoised: true }),
+    { mirror: 460, denoised: false },
+  )
+
+  // Flagged npmjs sweep with inflated mirror scales down and caps at 3x denoised npm.
+  assert.deepEqual(
+    denoiseMirrorDownloads(15_502, 715_501, { npmRaw: 114_962, denoised: true }),
+    { mirror: 46_506, denoised: true, rawMirror: 715_501 },
+  )
+
+  // Unflagged extreme mirror spike (>= 2k and > 5x npm) caps monotonically to max(500, 3x npm).
+  assert.deepEqual(
+    denoiseMirrorDownloads(184, 14_600),
+    { mirror: 552, denoised: true, rawMirror: 14_600 },
+  )
+  assert.deepEqual(
+    denoiseMirrorDownloads(29, 4_362),
+    { mirror: 500, denoised: true, rawMirror: 4_362 },
+  )
+  // Monotonicity at npm=0 vs npm=1 vs npm=200.
+  const atZero = denoiseMirrorDownloads(0, 60_000)
+  const atOne = denoiseMirrorDownloads(1, 60_000)
+  const at200 = denoiseMirrorDownloads(200, 60_000)
+  assert.equal(atZero.mirror, 500)
+  assert.ok(atZero.mirror <= atOne.mirror && atOne.mirror <= at200.mirror)
+})
+
+test('collectNpmDownloads carry-forward is idempotent on denoised mirror and preserves zero-npm denoised records', async () => {
+  const fetcher = async (url) => {
+    if (url.startsWith('https://api.npmjs.org/downloads/point/last-week/')) {
+      return new Response('rate limited', { status: 429 })
+    }
+    if (url.startsWith('https://registry.npmmirror.com/downloads/point/')) {
+      return new Response('service unavailable', { status: 503 })
+    }
+    throw new Error(`Unexpected URL: ${url}`)
+  }
+  const previous = {
+    packages: {
+      'pkg-swept-both': {
+        npm: 15_502,
+        mirror: 46_506,
+        npm_raw: 114_962,
+        mirror_raw: 715_501,
+        updated_at: '2026-12-07',
+      },
+      'pkg-flat-zero': {
+        npm: 0,
+        mirror: 500,
+        npm_raw: 50_000,
+        mirror_raw: 30_000,
+        updated_at: '2026-12-07',
+      },
+    },
+  }
+  const { data, stats } = await collectNpmDownloads(
+    ['pkg-swept-both', 'pkg-flat-zero'],
+    {
+      fetcher,
+      previous,
+      subscriptionFallbackNpm: new Map([['pkg-flat-zero', 50_000]]),
+      now: new Date('2026-12-08T00:00:00Z'),
+      npmBatchDelayMs: 0,
+      npmScopedDelayMs: 0,
+      npmVersionsDelayMs: 0,
+      maxRetries: 0,
+      retryBaseMs: 0,
+    },
+  )
+  assert.equal(stats.mirrorDenoised, 2)
+  assert.deepEqual(data.packages['pkg-swept-both'], previous.packages['pkg-swept-both'])
+  assert.deepEqual(data.packages['pkg-flat-zero'], previous.packages['pkg-flat-zero'])
+})
+
+test('denoiseVersionSweepDownloads catches deep and background multi-version sweeps without touching normal releases', () => {
+  // 50 versions, median 22, top3 share ~8% (dsh-bnnqqbot pattern).
+  const deepSweep = {}
+  for (let i = 1; i <= 47; i += 1) deepSweep[`1.0.${i}`] = 22
+  deepSweep['2.0.0'] = 80
+  deepSweep['2.0.1'] = 75
+  deepSweep['2.0.2'] = 90
+  const result = denoiseVersionSweepDownloads(18_092, deepSweep)
+  assert.equal(result.denoised, true)
+  assert.equal(result.rawNpm, 18_092)
+  assert.ok(result.npm < 500)
+
+  // Mid-band sweep: 60 versions, median 99, top3 share 27% (previously fell between two rectangular rules).
+  const midSweep = { '2.0.0': 700, '2.0.1': 700, '2.0.2': 700 }
+  for (let i = 1; i <= 57; i += 1) midSweep[`1.0.${i}`] = 99
+  const midResult = denoiseVersionSweepDownloads(7_743, midSweep)
+  assert.equal(midResult.denoised, true)
+  assert.ok(midResult.npm < 2_000)
+
+  // Normal 25-version package with concentrated latest versions stays untouched.
+  const normal = { '2.0.0': 4000, '1.9.0': 1000, '1.8.0': 500 }
+  for (let i = 1; i <= 22; i += 1) normal[`1.0.${i}`] = 20
+  const normalResult = denoiseVersionSweepDownloads(5_940, normal)
+  assert.equal(normalResult.denoised, false)
+  assert.equal(normalResult.npm, 5_940)
 })

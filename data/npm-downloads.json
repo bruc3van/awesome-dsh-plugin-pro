@@ -1179,8 +1179,9 @@
     },
     "@chendb888/dsh-project-steward": {
       "npm": 26,
-      "mirror": 616,
+      "mirror": 500,
       "npm_raw": 7649,
+      "mirror_raw": 616,
       "updated_at": "2026-12-25"
     },
     "@chengxianglibra/dsh-data-analysis": {
@@ -8067,7 +8068,8 @@
     },
     "@shengsheng/dsh-taskboard": {
       "npm": 244,
-      "mirror": 7038,
+      "mirror": 732,
+      "mirror_raw": 7038,
       "updated_at": "2026-12-26"
     },
     "@shermanono/dsh-notify": {
@@ -13474,8 +13476,10 @@
       "updated_at": "2026-12-27"
     },
     "dsh-bnnqqbot": {
-      "npm": 18092,
-      "mirror": 5849,
+      "npm": 689,
+      "mirror": 500,
+      "npm_raw": 18092,
+      "mirror_raw": 5849,
       "updated_at": "2026-12-27"
     },
     "dsh-bob-studio": {
@@ -13660,8 +13664,9 @@
     },
     "dsh-browser-cdp": {
       "npm": 11260,
-      "mirror": 63467,
+      "mirror": 6198,
       "npm_raw": 115294,
+      "mirror_raw": 63467,
       "updated_at": "2026-12-27"
     },
     "dsh-browser-computer": {
@@ -14011,8 +14016,9 @@
     },
     "dsh-canvas-tsx-sidebar": {
       "npm": 1479,
-      "mirror": 61937,
+      "mirror": 4419,
       "npm_raw": 20728,
+      "mirror_raw": 61937,
       "updated_at": "2026-12-27"
     },
     "dsh-canvasmind": {
@@ -15862,7 +15868,8 @@
     },
     "dsh-content-width-ruler": {
       "npm": 204,
-      "mirror": 14598,
+      "mirror": 612,
+      "mirror_raw": 14598,
       "updated_at": "2026-12-27"
     },
     "dsh-context": {
@@ -16104,7 +16111,8 @@
     },
     "dsh-conversation-find": {
       "npm": 240,
-      "mirror": 2221,
+      "mirror": 720,
+      "mirror_raw": 2221,
       "updated_at": "2026-12-27"
     },
     "dsh-conversation-finder": {
@@ -16199,8 +16207,9 @@
     },
     "dsh-cookie-cleaner": {
       "npm": 1298,
-      "mirror": 59727,
+      "mirror": 3832,
       "npm_raw": 20229,
+      "mirror_raw": 59727,
       "updated_at": "2026-12-27"
     },
     "dsh-copilot-api": {
@@ -18987,8 +18996,9 @@
     },
     "dsh-follow": {
       "npm": 267,
-      "mirror": 852,
+      "mirror": 500,
       "npm_raw": 9363,
+      "mirror_raw": 852,
       "updated_at": "2026-12-27"
     },
     "dsh-followup-prompt": {
@@ -20739,8 +20749,9 @@
     },
     "dsh-im-union": {
       "npm": 10412,
-      "mirror": 143398,
+      "mirror": 17487,
       "npm_raw": 85379,
+      "mirror_raw": 143398,
       "updated_at": "2026-12-27"
     },
     "dsh-im-wechat": {
@@ -21071,8 +21082,9 @@
     },
     "dsh-input-traffic": {
       "npm": 991,
-      "mirror": 54283,
+      "mirror": 1847,
       "npm_raw": 29126,
+      "mirror_raw": 54283,
       "updated_at": "2026-12-27"
     },
     "dsh-inquiry": {
@@ -21422,7 +21434,8 @@
     },
     "dsh-just-chat": {
       "npm": 225,
-      "mirror": 10713,
+      "mirror": 675,
+      "mirror_raw": 10713,
       "updated_at": "2026-12-27"
     },
     "dsh-jvm-doctor": {
@@ -22358,8 +22371,9 @@
     },
     "dsh-llm-openai-completions": {
       "npm": 751,
-      "mirror": 67437,
+      "mirror": 500,
       "npm_raw": 105087,
+      "mirror_raw": 67437,
       "updated_at": "2026-12-27"
     },
     "dsh-llm-opencode-go": {
@@ -22750,8 +22764,9 @@
     },
     "dsh-manage-session": {
       "npm": 14763,
-      "mirror": 151112,
+      "mirror": 17274,
       "npm_raw": 129145,
+      "mirror_raw": 151112,
       "updated_at": "2026-12-27"
     },
     "dsh-managed-approval": {
@@ -23105,8 +23120,10 @@
       "updated_at": "2026-12-27"
     },
     "dsh-mcp-registry": {
-      "npm": 88511,
-      "mirror": 504569,
+      "npm": 12852,
+      "mirror": 38556,
+      "npm_raw": 88511,
+      "mirror_raw": 504569,
       "updated_at": "2026-12-27"
     },
     "dsh-mcp-servers-panel": {
@@ -23236,8 +23253,9 @@
     },
     "dsh-media-lens": {
       "npm": 2447,
-      "mirror": 101408,
+      "mirror": 7341,
       "npm_raw": 26935,
+      "mirror_raw": 101408,
       "updated_at": "2026-12-27"
     },
     "dsh-media-skills": {
@@ -25937,7 +25955,8 @@
     },
     "dsh-outsourcing-expert": {
       "npm": 582,
-      "mirror": 3944,
+      "mirror": 1746,
+      "mirror_raw": 3944,
       "updated_at": "2026-12-27"
     },
     "dsh-overleaf": {
@@ -26093,8 +26112,9 @@
     },
     "dsh-paste-dock": {
       "npm": 1138,
-      "mirror": 54650,
+      "mirror": 2329,
       "npm_raw": 26707,
+      "mirror_raw": 54650,
       "updated_at": "2026-12-27"
     },
     "dsh-paste-image": {
@@ -26114,8 +26134,9 @@
     },
     "dsh-patch-edit-plus": {
       "npm": 1985,
-      "mirror": 59717,
+      "mirror": 5422,
       "npm_raw": 21863,
+      "mirror_raw": 59717,
       "updated_at": "2026-12-27"
     },
     "dsh-patchouli": {
@@ -29120,8 +29141,9 @@
     },
     "dsh-progress-union": {
       "npm": 1436,
-      "mirror": 254762,
+      "mirror": 4308,
       "npm_raw": 71499,
+      "mirror_raw": 254762,
       "updated_at": "2026-12-27"
     },
     "dsh-projdict": {
@@ -29277,7 +29299,8 @@
     },
     "dsh-prompt-clarifier": {
       "npm": 287,
-      "mirror": 12181,
+      "mirror": 861,
+      "mirror_raw": 12181,
       "updated_at": "2026-12-27"
     },
     "dsh-prompt-coach": {
@@ -29438,7 +29461,8 @@
     },
     "dsh-prompt-trove": {
       "npm": 229,
-      "mirror": 14599,
+      "mirror": 687,
+      "mirror_raw": 14599,
       "updated_at": "2026-12-27"
     },
     "dsh-prompt-vault-plugin": {
@@ -30315,7 +30339,8 @@
     },
     "dsh-received-ack": {
       "npm": 184,
-      "mirror": 14600,
+      "mirror": 552,
+      "mirror_raw": 14600,
       "updated_at": "2026-12-27"
     },
     "dsh-recent-usage-metrics": {
@@ -30445,8 +30470,9 @@
     },
     "dsh-reference-session-collector": {
       "npm": 7091,
-      "mirror": 48380,
+      "mirror": 16512,
       "npm_raw": 20776,
+      "mirror_raw": 48380,
       "updated_at": "2026-12-27"
     },
     "dsh-refine": {
@@ -30647,7 +30673,8 @@
     },
     "dsh-remove-deepseek-logo": {
       "npm": 316,
-      "mirror": 14609,
+      "mirror": 948,
+      "mirror_raw": 14609,
       "updated_at": "2026-12-27"
     },
     "dsh-rename-chats": {
@@ -31532,8 +31559,9 @@
     },
     "dsh-search-index": {
       "npm": 11676,
-      "mirror": 365754,
+      "mirror": 35028,
       "npm_raw": 47725,
+      "mirror_raw": 365754,
       "updated_at": "2026-12-27"
     },
     "dsh-search-jump": {
@@ -31888,7 +31916,8 @@
     },
     "dsh-session-clean-delete": {
       "npm": 274,
-      "mirror": 4384,
+      "mirror": 822,
+      "mirror_raw": 4384,
       "updated_at": "2026-12-27"
     },
     "dsh-session-cleaner": {
@@ -32208,7 +32237,8 @@
     },
     "dsh-session-menu-plus": {
       "npm": 29,
-      "mirror": 4362,
+      "mirror": 500,
+      "mirror_raw": 4362,
       "updated_at": "2026-12-27"
     },
     "dsh-session-merge": {
@@ -32803,8 +32833,9 @@
     },
     "dsh-sidebar-fold": {
       "npm": 988,
-      "mirror": 28740,
+      "mirror": 1569,
       "npm_raw": 18097,
+      "mirror_raw": 28740,
       "updated_at": "2026-12-27"
     },
     "dsh-sidebar-folders": {
@@ -33089,8 +33120,9 @@
     },
     "dsh-skill-harbor": {
       "npm": 14499,
-      "mirror": 737958,
+      "mirror": 43497,
       "npm_raw": 161251,
+      "mirror_raw": 737958,
       "updated_at": "2026-12-27"
     },
     "dsh-skill-hub": {
@@ -33606,8 +33638,9 @@
     },
     "dsh-spirit": {
       "npm": 2366,
-      "mirror": 129549,
+      "mirror": 3900,
       "npm_raw": 78597,
+      "mirror_raw": 129549,
       "updated_at": "2026-12-27"
     },
     "dsh-split-panel": {
@@ -33712,7 +33745,8 @@
     },
     "dsh-ssh-workbench": {
       "npm": 315,
-      "mirror": 3488,
+      "mirror": 945,
+      "mirror_raw": 3488,
       "updated_at": "2026-12-27"
     },
     "dsh-ssh-workspaces": {
@@ -34237,7 +34271,8 @@
     },
     "dsh-summon": {
       "npm": 157,
-      "mirror": 3540,
+      "mirror": 500,
+      "mirror_raw": 3540,
       "updated_at": "2026-12-27"
     },
     "dsh-super-cards": {
@@ -34327,7 +34362,8 @@
     },
     "dsh-surcharge-guard": {
       "npm": 359,
-      "mirror": 3551,
+      "mirror": 1077,
+      "mirror_raw": 3551,
       "updated_at": "2026-12-27"
     },
     "dsh-surface": {
@@ -34878,7 +34914,8 @@
     },
     "dsh-terminal-hub": {
       "npm": 70,
-      "mirror": 3537,
+      "mirror": 500,
+      "mirror_raw": 3537,
       "updated_at": "2026-12-27"
     },
     "dsh-terminal-panel": {
@@ -34888,7 +34925,8 @@
     },
     "dsh-terminal-panel-prompt": {
       "npm": 167,
-      "mirror": 2208,
+      "mirror": 501,
+      "mirror_raw": 2208,
       "updated_at": "2026-12-27"
     },
     "dsh-terminal-sync": {
@@ -35203,8 +35241,9 @@
     },
     "dsh-thinking-levels": {
       "npm": 4467,
-      "mirror": 126270,
+      "mirror": 5249,
       "npm_raw": 107449,
+      "mirror_raw": 126270,
       "updated_at": "2026-12-27"
     },
     "dsh-thinking-toggle": {
@@ -35275,8 +35314,9 @@
     },
     "dsh-tidy-display": {
       "npm": 15502,
-      "mirror": 715501,
+      "mirror": 46506,
       "npm_raw": 114962,
+      "mirror_raw": 715501,
       "updated_at": "2026-12-27"
     },
     "dsh-tieba-dive": {
@@ -36041,7 +36081,8 @@
     },
     "dsh-tribot-team": {
       "npm": 107,
-      "mirror": 6475,
+      "mirror": 500,
+      "mirror_raw": 6475,
       "updated_at": "2026-12-27"
     },
     "dsh-trigger": {
@@ -36081,7 +36122,8 @@
     },
     "dsh-trust-suite": {
       "npm": 22,
-      "mirror": 2207,
+      "mirror": 500,
+      "mirror_raw": 2207,
       "updated_at": "2026-12-26"
     },
     "dsh-trustats-patent": {
@@ -36126,7 +36168,8 @@
     },
     "dsh-turn-badge": {
       "npm": 54,
-      "mirror": 3533,
+      "mirror": 500,
+      "mirror_raw": 3533,
       "updated_at": "2026-12-26"
     },
     "dsh-turn-bell": {
@@ -36271,7 +36314,8 @@
     },
     "dsh-tweaks-smart-list": {
       "npm": 126,
-      "mirror": 6999,
+      "mirror": 500,
+      "mirror_raw": 6999,
       "updated_at": "2026-12-26"
     },
     "dsh-tylina": {
@@ -36486,8 +36530,9 @@
     },
     "dsh-union-search": {
       "npm": 15130,
-      "mirror": 150708,
+      "mirror": 16562,
       "npm_raw": 137675,
+      "mirror_raw": 150708,
       "updated_at": "2026-12-26"
     },
     "dsh-union-workspace": {
@@ -36718,7 +36763,8 @@
     },
     "dsh-user-portrait": {
       "npm": 77,
-      "mirror": 3541,
+      "mirror": 500,
+      "mirror_raw": 3541,
       "updated_at": "2026-12-25"
     },
     "dsh-user-question-nav": {
@@ -38151,8 +38197,9 @@
     },
     "dsh-windows-parallel-mcp": {
       "npm": 16139,
-      "mirror": 77811,
+      "mirror": 11186,
       "npm_raw": 112264,
+      "mirror_raw": 77811,
       "updated_at": "2026-12-25"
     },
     "dsh-windows-shell-policy": {
@@ -39137,7 +39184,8 @@
     },
     "dsh-zoom-ui": {
       "npm": 158,
-      "mirror": 12211,
+      "mirror": 500,
+      "mirror_raw": 12211,
       "updated_at": "2026-12-25"
     },
     "dsh-zot-library": {
@@ -39512,7 +39560,8 @@
     },
     "lin-answer-now": {
       "npm": 247,
-      "mirror": 8605,
+      "mirror": 741,
+      "mirror_raw": 8605,
       "updated_at": "2026-12-25"
     },
     "local-browser-mcp": {
@@ -39662,7 +39711,8 @@
     },
     "muche-dsh-plugin": {
       "npm": 288,
-      "mirror": 14591,
+      "mirror": 864,
+      "mirror_raw": 14591,
       "updated_at": "2026-12-25"
     },
     "multiple-chat-panels": {
@@ -39957,7 +40007,8 @@
     },
     "reinventing-the-translation-wheel": {
       "npm": 652,
-      "mirror": 4301,
+      "mirror": 1956,
+      "mirror_raw": 4301,
       "updated_at": "2026-12-25"
     },
     "relay-dsh-plugin-claude": {
@@ -40312,7 +40363,8 @@
     },
     "workbuddy-to-dsh": {
       "npm": 379,
-      "mirror": 2333,
+      "mirror": 1137,
+      "mirror_raw": 2333,
       "updated_at": "2026-12-25"
     },
     "worklog-dsh": {

@@ -249,3 +249,31 @@ test('pending alerts sort ahead of approved ones', () => {
   assert.equal(result.alerts[0].queue, 'pending');
   assert.match(formatStarAnomalySummary(result), /star-growth alert/);
 });
+
+test('drip-fed star growth with zero or very low forks triggers star_drip, while steady, passive-entry, or mega-star low-rel repos stay quiet', () => {
+  const before = [
+    repo({ id: 71, full_name: 'drip/zero-fork', stargazers_count: 150, forks_count: 0 }),
+    repo({ id: 72, full_name: 'steady/low-fork', stargazers_count: 300, forks_count: 2 }),
+    repo({ id: 73, full_name: 'organic/growing', stargazers_count: 150, forks_count: 15 }),
+    repo({ id: 74, full_name: 'mega/consumer-plugin', stargazers_count: 10000, forks_count: 140 }),
+    repo({ id: 75, full_name: 'passive/backfill', stargazers_count: 160, forks_count: 0 }),
+  ];
+  const after = [
+    repo({ id: 71, full_name: 'drip/zero-fork', stargazers_count: 175, forks_count: 0 }),
+    repo({ id: 72, full_name: 'steady/low-fork', stargazers_count: 302, forks_count: 2 }),
+    repo({ id: 73, full_name: 'organic/growing', stargazers_count: 175, forks_count: 18 }),
+    repo({ id: 74, full_name: 'mega/consumer-plugin', stargazers_count: 10030, forks_count: 140 }),
+    repo({ id: 75, full_name: 'passive/backfill', stargazers_count: 160, forks_count: 0 }),
+  ];
+  // Fill boardSize=4 so passive/backfill sits outside previous board (rank 5) and enters at rank 4 when a top repo drops out.
+  const dropped = repo({ id: 76, full_name: 'dropped/top', stargazers_count: 500, forks_count: 20 });
+  const result = detect({
+    current: after,
+    previous: [dropped, ...before],
+    approved: ['dropped/top', 'drip/zero-fork', 'steady/low-fork', 'organic/growing', 'mega/consumer-plugin', 'passive/backfill'],
+    boardSize: 5,
+  });
+  assert.equal(result.alerts.length, 1);
+  assert.equal(result.alerts[0].full_name, 'drip/zero-fork');
+  assert.ok(result.alerts[0].signals.includes('star_drip'));
+});

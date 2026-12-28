@@ -26,6 +26,10 @@ export const TOP20_SIZE = 20;
 export const RANK_LEAP = 50;
 export const PENDING_STAR_FLOOR = 100;
 export const BOARD_ENTRY_DELTA = 50;
+export const DRIP_STAR_FLOOR = 150;
+export const DRIP_DELTA_FLOOR = 20;
+export const DRIP_STAR_FORK_RATIO = 50;
+export const DRIP_REL_GROWTH_FLOOR = 0.05;
 
 const lower = (name) => String(name || '').toLowerCase();
 
@@ -103,6 +107,11 @@ function reviewerNote(alert) {
       `lost ${-alert.delta} stars in one interval — the GitHub spam-account cleanup signature; the reclaimed stars were usually bought, so treat the remaining count as inflated too`,
     );
   }
+  if (alert.signals.includes('star_drip')) {
+    parts.push(
+      `growing under the single-day surge threshold with very low forks (${alert.forks} forks for ${alert.stars} stars) — check for drip-fed star farming`,
+    );
+  }
   if (alert.forks === 0 && alert.stars >= PENDING_STAR_FLOOR) parts.push('0 forks');
   if (alert.star_fork_ratio != null && alert.star_fork_ratio >= 100) {
     parts.push(`star/fork ${alert.star_fork_ratio}`);
@@ -115,6 +124,13 @@ function hints(alert) {
   const out = [];
   if (alert.signals.includes('star_surge')) out.push(`日增 ${alert.delta >= 0 ? '+' : ''}${alert.delta}★`);
   if (alert.signals.includes('star_clawback')) out.push(`单日 ${alert.delta}★，疑似批量清号回收（此前或为刷星）`);
+  if (alert.signals.includes('star_drip')) {
+    out.push(
+      alert.delta != null && alert.delta > 0
+        ? `日增 +${alert.delta}★ 且低 Fork 比（排查滴灌刷星）`
+        : '低 Fork 比入榜（排查滴灌刷星）',
+    );
+  }
   if (alert.signals.includes('top20_entry')) {
     out.push(
       alert.previous_rank && alert.rank ? `冲入 Top 20（${alert.previous_rank}→${alert.rank}）` : '冲入 Top 20',
@@ -203,6 +219,21 @@ export function detectStarAnomalies({
       if (enteredBoard) signals.push('board_entry');
       if (previousRank != null && rank != null && previousRank - rank >= RANK_LEAP) signals.push('board_leap');
       if ((previousTop20.get(name) == null) && currentTop20.has(name)) signals.push('top20_entry');
+      const forks = Number(repo.forks_count) || 0;
+      const lowForkProfile = forks === 0 || stars / forks >= DRIP_STAR_FORK_RATIO;
+      const relGrowthOk = previousStars == null || previousStars <= 0 || delta / previousStars >= DRIP_REL_GROWTH_FLOOR;
+      const dripGrowth = delta != null && delta >= DRIP_DELTA_FLOOR && relGrowthOk;
+      const dripEntry = previousRank == null && rank != null && (delta == null || delta >= DRIP_DELTA_FLOOR);
+      if (
+        rank != null
+        && stars >= DRIP_STAR_FLOOR
+        && lowForkProfile
+        && (dripGrowth || dripEntry)
+        && !signals.includes('star_surge')
+        && !signals.includes('star_clawback')
+      ) {
+        signals.push('star_drip');
+      }
     }
 
     let would = null;

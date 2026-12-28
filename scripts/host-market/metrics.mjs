@@ -13,6 +13,36 @@ function retryAfterMs(response, attempt, intervalMs) {
   return Math.min(30_000, Math.max(intervalMs * 2, 2000) * attempt)
 }
 
+const DENOISED_MAX_AGE_DAYS = 14
+const DAY_MS = 86_400_000
+const ISO_DAY_PATTERN = /^\d{4}-\d{2}-\d{2}$/
+
+function isFreshDenoisedEntry(updatedAt, today) {
+  if (typeof updatedAt !== 'string' || !ISO_DAY_PATTERN.test(updatedAt)) return true
+  if (typeof today !== 'string' || !ISO_DAY_PATTERN.test(today)) return true
+  const updatedMs = Date.parse(`${updatedAt}T00:00:00Z`)
+  const todayMs = Date.parse(`${today}T00:00:00Z`)
+  if (!Number.isFinite(updatedMs) || !Number.isFinite(todayMs)) return true
+  return todayMs - updatedMs <= DENOISED_MAX_AGE_DAYS * DAY_MS
+}
+
+function applyDenoisedCap(packageName, rawDownloads, denoisedDownloads, today) {
+  if (!denoisedDownloads || typeof denoisedDownloads !== 'object') return rawDownloads
+  const table = denoisedDownloads.packages && typeof denoisedDownloads.packages === 'object'
+    ? denoisedDownloads.packages
+    : denoisedDownloads
+  if (!Object.hasOwn(table, packageName)) return rawDownloads
+  const entry = table[packageName]
+  if (!entry || typeof entry !== 'object') return rawDownloads
+  if (!isFreshDenoisedEntry(entry.updated_at, today)) return rawDownloads
+  const denoisedNpm = Number.isSafeInteger(entry.npm) && entry.npm >= 0 ? entry.npm : null
+  const rawNpm = Number.isSafeInteger(entry.npm_raw) && entry.npm_raw > 0 ? entry.npm_raw : null
+  if (denoisedNpm !== null && rawNpm !== null && rawNpm > denoisedNpm) {
+    return Math.min(rawDownloads, denoisedNpm)
+  }
+  return rawDownloads
+}
+
 export async function applyDownloadMetrics(
   index,
   fetcher = fetch,
@@ -22,6 +52,7 @@ export async function applyDownloadMetrics(
     maxRateLimitRetries = 2,
     cache = null,
     today = new Date().toISOString().slice(0, 10),
+    denoisedDownloads = null,
   } = {},
 ) {
   const plugins = index.plugins.filter(plugin => plugin.versions.some(version =>
@@ -40,8 +71,9 @@ export async function applyDownloadMetrics(
       /^\d{4}-\d{2}-\d{2}$/.test(hit.start) &&
       /^\d{4}-\d{2}-\d{2}$/.test(hit.end)
     ) {
-      plugin.metadata.sortKeys.npm_weekly_downloads = hit.downloads
-      evidence.push({ name: plugin.name, downloads: hit.downloads, start: hit.start, end: hit.end })
+      const effectiveDownloads = applyDenoisedCap(plugin.name, hit.downloads, denoisedDownloads, today)
+      plugin.metadata.sortKeys.npm_weekly_downloads = effectiveDownloads
+      evidence.push({ name: plugin.name, downloads: effectiveDownloads, start: hit.start, end: hit.end })
     } else {
       uncached.push(plugin)
     }
@@ -105,8 +137,9 @@ export async function applyDownloadMetrics(
             diagnostics.push({ name: plugin.name, code: 'npm_downloads_unavailable', status: 'warning', reason: 'Invalid npm download window or count' })
             continue
           }
-          plugin.metadata.sortKeys.npm_weekly_downloads = value.downloads
-          const record = { name: plugin.name, downloads: value.downloads, start: value.start, end: value.end }
+          const effectiveDownloads = applyDenoisedCap(plugin.name, value.downloads, denoisedDownloads, today)
+          plugin.metadata.sortKeys.npm_weekly_downloads = effectiveDownloads
+          const record = { name: plugin.name, downloads: effectiveDownloads, start: value.start, end: value.end }
           evidence.push(record)
           if (cache) cache.setMetric(today, plugin.name, { downloads: value.downloads, start: value.start, end: value.end })
         }

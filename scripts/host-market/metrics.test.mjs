@@ -125,3 +125,42 @@ test('applyDownloadMetrics reuses same-day cached counts and invalidates on a ne
   assert.equal(calls, 2)
   assert.equal(nextDay.plugins[0].metadata.sortKeys.npm_weekly_downloads, 200)
 })
+
+test('applyDownloadMetrics caps flagged version-sweep packages using fresh denoisedDownloads across cache misses and hits', async () => {
+  const { VerificationCache } = await import('./verify-cache.mjs')
+  const cache = new VerificationCache()
+  const fetcher = async () => new Response(JSON.stringify({
+    'swept-pkg': { package: 'swept-pkg', downloads: 114962, start: '2026-12-20', end: '2026-12-26' },
+    'stale-swept': { package: 'stale-swept', downloads: 90000, start: '2026-12-20', end: '2026-12-26' },
+    'normal-pkg': { package: 'normal-pkg', downloads: 53000, start: '2026-12-20', end: '2026-12-26' },
+  }), { status: 200, headers: { 'content-type': 'application/json' } })
+  const makeIndex = () => ({
+    format: 1,
+    title: 'Test',
+    metadata: { sortKeys: {} },
+    plugins: [
+      { name: 'swept-pkg', metadata: { sortKeys: {} }, versions: [{ version: '1.0.0', publishTimestamp: 1, source: { type: 'npm', registry: 'https://registry.npmjs.org/' } }] },
+      { name: 'stale-swept', metadata: { sortKeys: {} }, versions: [{ version: '1.0.0', publishTimestamp: 1, source: { type: 'npm', registry: 'https://registry.npmjs.org/' } }] },
+      { name: 'normal-pkg', metadata: { sortKeys: {} }, versions: [{ version: '1.0.0', publishTimestamp: 1, source: { type: 'npm', registry: 'https://registry.npmjs.org/' } }] },
+    ],
+  })
+  const denoisedDownloads = {
+    packages: {
+      'swept-pkg': { npm: 15502, npm_raw: 114962, mirror: 46506, updated_at: '2026-12-26' },
+      'stale-swept': { npm: 1000, npm_raw: 90000, mirror: 0, updated_at: '2026-12-01' },
+      'normal-pkg': { npm: 50000, mirror: 12000, updated_at: '2026-12-26' },
+    },
+  }
+  const first = makeIndex()
+  await applyDownloadMetrics(first, fetcher, { intervalMs: 0, cache, today: '2026-12-27', denoisedDownloads })
+  assert.equal(first.plugins[0].metadata.sortKeys.npm_weekly_downloads, 15502)
+  assert.equal(first.plugins[1].metadata.sortKeys.npm_weekly_downloads, 90000, 'expired denoised record is ignored')
+  assert.equal(first.plugins[2].metadata.sortKeys.npm_weekly_downloads, 53000)
+  // Cache retains raw value so cache hits re-apply current denoised cap without compounding.
+  assert.equal(cache.getMetric('2026-12-27', 'swept-pkg')?.downloads, 114962)
+
+  const second = makeIndex()
+  await applyDownloadMetrics(second, fetcher, { intervalMs: 0, cache, today: '2026-12-27', denoisedDownloads })
+  assert.equal(second.plugins[0].metadata.sortKeys.npm_weekly_downloads, 15502)
+  assert.equal(cache.stats.metricHits, 4)
+})

@@ -2,7 +2,7 @@
 import './git-temp-cleanup.mjs'
 import { readFile, writeFile, mkdir } from 'node:fs/promises'
 import { dirname, resolve } from 'node:path'
-import { pathToFileURL } from 'node:url'
+import { fileURLToPath, pathToFileURL } from 'node:url'
 import { createHash } from 'node:crypto'
 import semver from 'semver'
 import { githubHeaders } from '../github.mjs'
@@ -21,6 +21,7 @@ import { parseMarketIndex } from '@deepseek-ai/dsh-plugin-market-index'
 
 const REGISTRY = 'https://registry.npmjs.org/'
 const INDEX_URL = 'https://bruc3van.com/dsh-plugins/index.json'
+const repoRoot = fileURLToPath(new URL('../../', import.meta.url))
 
 const PERMANENT_GIT_CODES = new Set([
   'ambiguous_short_commit',
@@ -739,10 +740,17 @@ async function main() {
     result.index = preTrimmed.index
     serialized = preTrimmed.text
   }
+  let denoisedDownloads = null
+  try {
+    denoisedDownloads = JSON.parse(await readFile(resolve(repoRoot, 'data/npm-downloads.json'), 'utf8'))
+  } catch (error) {
+    if (error?.code !== 'ENOENT') throw error
+    denoisedDownloads = null
+  }
   const downloadMetrics = await applyDownloadMetrics(
     result.index,
     fetch,
-    verifyCache ? { cache: verifyCache } : undefined,
+    { ...(verifyCache ? { cache: verifyCache } : {}), denoisedDownloads },
   )
   const metricsAt = Date.now()
   if (verifyCache && cachePath) {
