@@ -32941,20 +32941,6 @@
       "verified_via": "README@main",
       "verified_by": "ci-auto"
     },
-    "anthonymura/dsh-system-monitor": {
-      "packages": [
-        {
-          "profile": "default",
-          "source": "github:AnthonyMura/dsh-system-monitor",
-          "command": "dsh plugin add github:AnthonyMura/dsh-system-monitor",
-          "install": "https://github.com/AnthonyMura/dsh-system-monitor"
-        }
-      ],
-      "status": "readme-verified",
-      "verified_date": "2026-12-10",
-      "verified_via": "README@main",
-      "verified_by": "ci-auto"
-    },
     "anthonyyu-verkada/dsh-mcp-client-plus": {
       "packages": [
         {
@@ -171746,15 +171732,6 @@
       "verified_via": "manifest@e342c5350bbb",
       "note": "官方 dshRange 下未声明 engines.dsh 视为不受限；身份由仓库/包名/README 对应关系核实，不是实机兼容验收。"
     },
-    "jarcem/s.e.a.n.": {
-      "packages": [],
-      "status": "readme-verified",
-      "verified_date": "2026-12-25",
-      "verified_via": "review",
-      "verified_by": "review",
-      "install_mode": "manual",
-      "manual_instructions": "先启动 SEAN 服务并创建含 propose 权限的 Agent Key；在 DSH「插件 → 添加插件（本地目录）」选择 integrations/dsh-turn-hook，或用 plugin_manager install_bundle 传该目录绝对路径；再在目标 profile 的 cordis.patch.yml 加入 - id: sean-turn-hook、name: '@local/sean-turn-hook'，配置 endpoint、projectId、knowledgeDomain、apiKeyEnv（SEAN_AGENT_KEY 用环境变量提供，勿写明文）；重启 DSH 生效。"
-    },
     "jaredwang/dsh-one-click-update": {
       "packages": [
         {
@@ -213361,20 +213338,6 @@
       "verified_via": "manifest@package.json#dsh @main",
       "verified_by": "ci-auto"
     },
-    "liangzz1998/dsh-doubao-painter": {
-      "packages": [
-        {
-          "profile": "web",
-          "source": "github:liangzz1998/dsh-doubao-painter",
-          "install": "https://github.com/liangzz1998/dsh-doubao-painter",
-          "command": "dsh plugin --profile web add github:liangzz1998/dsh-doubao-painter"
-        }
-      ],
-      "status": "repo-fallback",
-      "verified_date": "2026-11-16",
-      "verified_via": "manifest@084670254bdf",
-      "note": "官方 dshRange 下未声明 engines.dsh 视为不受限；身份由仓库/包名/README 对应关系核实，不是实机兼容验收。"
-    },
     "liangzz1998/dsh-thinking-language": {
       "packages": [
         {
@@ -253499,20 +253462,6 @@
       "verified_via": "manifest@package.json#dsh @main",
       "verified_by": "ci-auto"
     },
-    "misakadengdeng/dsh-parallax": {
-      "packages": [
-        {
-          "profile": "web",
-          "source": "github:misakadengdeng/dsh-parallax",
-          "command": "dsh plugin --profile web add github:misakadengdeng/dsh-parallax",
-          "install": "https://github.com/misakadengdeng/dsh-parallax"
-        }
-      ],
-      "status": "repo-fallback",
-      "verified_date": "2026-12-17",
-      "verified_via": "manifest@package.json#dsh @main",
-      "verified_by": "ci-auto"
-    },
     "misakadengdeng/dsh-personal-kb": {
       "packages": [
         {
@@ -257105,15 +257054,6 @@
       "verified_by": "review",
       "install_mode": "manual",
       "manual_instructions": "按 README 在 DSH 使用插件管理的 install_bundle 指向包的本地目录，安装后从设置打开 Magpie。"
-    },
-    "morning-start/sonata": {
-      "packages": [],
-      "status": "readme-verified",
-      "verified_date": "2026-12-02",
-      "verified_via": "README.md",
-      "verified_by": "review",
-      "install_mode": "manual",
-      "manual_instructions": "克隆仓库后，按 README 在目标 DSH profile 的插件管理中安装仓库本地目录，随后重启宿主。"
     },
     "morningluu/dsh-theme-scaramouche": {
       "packages": [
@@ -277302,19 +277242,6 @@
       "verified_date": "2026-11-21",
       "verified_via": "README@main"
     },
-    "pale-mist/dsh-carpool": {
-      "packages": [
-        {
-          "profile": "web",
-          "source": "npm:dsh-carpool",
-          "install": "dsh-carpool",
-          "command": "dsh plugin --profile web add dsh-carpool"
-        }
-      ],
-      "status": "readme-verified",
-      "verified_date": "2026-12-25",
-      "verified_via": "README + npm registry"
-    },
     "paleech0/dsh-notify-desktop": {
       "packages": [
         {
@@ -289173,20 +289100,6 @@
       "verified_via": "manifest@e5ddee8903c6",
       "note": "官方 dshRange 下未声明 engines.dsh 视为不受限；身份由仓库/包名/README 对应关系核实，不是实机兼容验收。"
     },
-    "qcy-good/dsh-compact-once": {
-      "packages": [
-        {
-          "profile": "default",
-          "source": "github:qcy-good/dsh-compact-once",
-          "command": "dsh plugin add github:qcy-good/dsh-compact-once",
-          "install": "https://github.com/qcy-good/dsh-compact-once"
-        }
-      ],
-      "status": "readme-verified",
-      "verified_date": "2026-12-13",
-      "verified_via": "README@main",
-      "verified_by": "ci-auto"
-    },
     "qcy-good/dsh-cost-footer": {
       "packages": [
         {
@@ -298199,15 +298112,6 @@
       "verified_date": "2026-11-21",
       "verified_via": "review",
       "verified_by": "review"
-    },
-    "renpengfei1027/dsh-web-notify": {
-      "packages": [],
-      "status": "readme-verified",
-      "verified_date": "2026-12-16",
-      "verified_via": "README@master + harness-notifier/package.json",
-      "verified_by": "review",
-      "install_mode": "manual",
-      "manual_instructions": "克隆 https://github.com/renpengfei1027/dsh-web-notify.git 并进入仓库；执行 dsh plugin --profile web add link:\"$PWD/harness-notifier\"（Windows PowerShell 同样把 link: 指向 harness-notifier 子目录）；然后重启 dsh web。注意 link: 必须指向插件子目录，不是仓库根目录。"
     },
     "renraeldab/dsh-perception": {
       "packages": [
@@ -427038,6 +426942,102 @@
       "verified_by": "review",
       "install_mode": "manual",
       "manual_instructions": "README 文档化 npm 名 dsh-plugin-session-trash，registry 404（corpus sweep 2026-11-21 核验）；发布后可恢复 npm 映射。"
+    },
+    "anthonymura/dsh-nk-system-monitor": {
+      "packages": [
+        {
+          "profile": "default",
+          "source": "github:AnthonyMura/dsh-nk-system-monitor",
+          "command": "dsh plugin add github:AnthonyMura/dsh-nk-system-monitor",
+          "install": "https://github.com/AnthonyMura/dsh-nk-system-monitor"
+        }
+      ],
+      "status": "readme-verified",
+      "verified_date": "2026-12-10",
+      "verified_via": "README@main",
+      "verified_by": "ci-auto"
+    },
+    "jarcem/sean": {
+      "packages": [],
+      "status": "readme-verified",
+      "verified_date": "2026-12-25",
+      "verified_via": "review",
+      "verified_by": "review",
+      "install_mode": "manual",
+      "manual_instructions": "先启动 SEAN 服务并创建含 propose 权限的 Agent Key；在 DSH「插件 → 添加插件（本地目录）」选择 integrations/dsh-turn-hook，或用 plugin_manager install_bundle 传该目录绝对路径；再在目标 profile 的 cordis.patch.yml 加入 - id: sean-turn-hook、name: '@local/sean-turn-hook'，配置 endpoint、projectId、knowledgeDomain、apiKeyEnv（SEAN_AGENT_KEY 用环境变量提供，勿写明文）；重启 DSH 生效。"
+    },
+    "liangzz1998/dsh-doubao-bridge": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:liangzz1998/dsh-doubao-bridge",
+          "install": "https://github.com/liangzz1998/dsh-doubao-bridge",
+          "command": "dsh plugin --profile web add github:liangzz1998/dsh-doubao-bridge"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-11-16",
+      "verified_via": "manifest@084670254bdf",
+      "note": "官方 dshRange 下未声明 engines.dsh 视为不受限；身份由仓库/包名/README 对应关系核实，不是实机兼容验收。"
+    },
+    "misakadengdeng/dsh-parallaxwish": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:misakadengdeng/DSH-ParallaxWish",
+          "command": "dsh plugin --profile web add github:misakadengdeng/DSH-ParallaxWish",
+          "install": "https://github.com/misakadengdeng/DSH-ParallaxWish"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-17",
+      "verified_via": "manifest@package.json#dsh @main",
+      "verified_by": "ci-auto"
+    },
+    "morning-start/dsh-sonata": {
+      "packages": [],
+      "status": "readme-verified",
+      "verified_date": "2026-12-02",
+      "verified_via": "README.md",
+      "verified_by": "review",
+      "install_mode": "manual",
+      "manual_instructions": "克隆仓库后，按 README 在目标 DSH profile 的插件管理中安装仓库本地目录，随后重启宿主。"
+    },
+    "pale-mist/dsh-carpool-memory": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "npm:dsh-carpool",
+          "install": "dsh-carpool",
+          "command": "dsh plugin --profile web add dsh-carpool"
+        }
+      ],
+      "status": "readme-verified",
+      "verified_date": "2026-12-25",
+      "verified_via": "README + npm registry"
+    },
+    "qcy-good/dsh-compact-turnend": {
+      "packages": [
+        {
+          "profile": "default",
+          "source": "github:qcy-good/dsh-compact-turnend",
+          "command": "dsh plugin add github:qcy-good/dsh-compact-turnend",
+          "install": "https://github.com/qcy-good/dsh-compact-turnend"
+        }
+      ],
+      "status": "readme-verified",
+      "verified_date": "2026-12-13",
+      "verified_via": "README@main",
+      "verified_by": "ci-auto"
+    },
+    "renpengfei1027/dsh-genshin-notifier": {
+      "packages": [],
+      "status": "readme-verified",
+      "verified_date": "2026-12-16",
+      "verified_via": "README@master + harness-notifier/package.json",
+      "verified_by": "review",
+      "install_mode": "manual",
+      "manual_instructions": "克隆 https://github.com/renpengfei1027/dsh-web-notify.git 并进入仓库；执行 dsh plugin --profile web add link:\"$PWD/harness-notifier\"（Windows PowerShell 同样把 link: 指向 harness-notifier 子目录）；然后重启 dsh web。注意 link: 必须指向插件子目录，不是仓库根目录。"
     }
   }
 }
