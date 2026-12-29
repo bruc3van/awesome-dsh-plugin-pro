@@ -26,11 +26,12 @@
 //    THAN 10 stars. Only lines the PR itself introduces (diff lines starting
 //    with `+`) are checked, so entries that predate this rule stay untouched.
 //
-// Runs in CI (.github/workflows/validate-pr.yml) on pull_request_target, so
-// this script always comes from the base branch — a PR cannot rewrite the
-// gate that judges it. It must therefore never execute or import anything
-// from the PR: PR_NUMBER and PR_TITLE come from the workflow environment and
-// everything else (diff, files, labels) is read through the GitHub API.
+// Runs in CI (.github/workflows/validate-pr.yml) on pull_request with base
+// checkout, so this script always comes from the base branch — a PR cannot
+// rewrite the script that judges it. It must therefore never execute or import
+// anything from the PR: PR_NUMBER and PR_TITLE come from the workflow
+// environment and everything else (diff, files, labels) is read through the
+// GitHub API.
 
 import process from 'node:process';
 
