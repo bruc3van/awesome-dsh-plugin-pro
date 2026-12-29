@@ -66,7 +66,6 @@ export const SUBPAGE_READMES = {
     'packages/dsh-schedule-script/README.md',
     'packages/dsh-scratch-dir/README.md',
     'packages/dsh-session-handoff/README.md',
-    'packages/dsh-sidecar/README.md',
     'packages/dsh-yaml-workflow/README.md',
   ],
   'kangyishuai/dsh-plugins': [
@@ -95,6 +94,9 @@ export const README_GITHUB_ALIASES = {
   'terry-code-lab/dsh-mermaid-web': ['terrywangcode/dsh-mermaid-web'],
   'wjt-dev/dsh-plugin-veriscope': ['4444wjt/dsh-plugin-veriscope'],
   'yunado/dsh-local-qol': ['Yunado/dsh-qwen-local-qol'],
+  'asiov/dsh-forge-gitea': ['Asio-O/dsh-forge-gitea'],
+  'yutoys/dsh-blue-whale-maid': ['yuxino/dsh-blue-whale-maid'],
+  'zotincolin/dsh-window-title': ['wlyzqm/DSH-Window-Title'],
 };
 
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
