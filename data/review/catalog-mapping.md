@@ -7,8 +7,8 @@
 - 本次扫描 / scanned: **0**
 - 自动补充 / auto-applied: **0**（manifest 证据 0）
 - 本轮新增待裁决 / new review: **0**
-- 结转待裁决 / carried forward: **35**
-- 待裁决总计 / total review: **35**
+- 结转待裁决 / carried forward: **47**
+- 待裁决总计 / total review: **47**
 
 ## 自动补充 / Auto-applied（0）
 
@@ -16,43 +16,55 @@
 | --- | ---: | --- | --- |
 | — | — | — | — |
 
-## 待裁决 / Needs review（35）
+## 待裁决 / Needs review（47）
 
 | 仓库 / Repo | ★ | 原因 / Why not automatic | README 提示 / Hint |
 | --- | ---: | --- | --- |
-| [76467153-design/shotask](https://github.com/76467153-design/shotask) | 1 | no install command extracted; no package.json |  |
-| [ammife/dsh-session-progress-plugin](https://github.com/ammife/dsh-session-progress-plugin) | 1 | no install command extracted; no package.json |  |
-| [DGAbbb/termlens](https://github.com/DGAbbb/termlens) | 0 | no install command extracted; package.json declares no dsh bundle |  |
-| [hesanqing/dsh-plugins](https://github.com/hesanqing/dsh-plugins) | 0 | unsupported source url:git+https://github.com/hesanqing/dsh-plugins.git#token-ledger-v1.2.0&amp;path:/plugins/dsh-token-ledger; no package.json | dsh plugin --profile desktop add "git+https://github.com/hesanqing/dsh-plugins.git#token-ledger-v1.2.0&amp;path:/plugins/dsh-token-ledger" |
-| [huang3292/deepseek-harness-restart-button](https://github.com/huang3292/deepseek-harness-restart-button) | 0 | README unreachable on master |  |
-| [hutaifu/dsh-plugins](https://github.com/hutaifu/dsh-plugins) | 0 | README unreachable on main |  |
-| [ichuifeng/guanzhao-mode-ask](https://github.com/ichuifeng/guanzhao-mode-ask) | 0 | no install command extracted; no package.json |  |
-| [ichuifeng/guanzhao-mode-ask-pro](https://github.com/ichuifeng/guanzhao-mode-ask-pro) | 0 | no install command extracted; no package.json |  |
-| [ichuifeng/guanzhao-mode-ask-ultra](https://github.com/ichuifeng/guanzhao-mode-ask-ultra) | 0 | no install command extracted; no package.json |  |
-| [ichuifeng/redlight-engine](https://github.com/ichuifeng/redlight-engine) | 0 | no install command extracted; package.json declares no dsh bundle |  |
-| [kormoran/dsh-locale-it](https://github.com/kormoran/dsh-locale-it) | 0 | no install command extracted; no package.json |  |
-| [kyonasa-pmeng/grow-with-moe](https://github.com/kyonasa-pmeng/grow-with-moe) | 0 | no install command extracted; no package.json |  |
-| [kysr04/dsh-pitfall-memory](https://github.com/kysr04/dsh-pitfall-memory) | 0 | no install command extracted; no package.json |  |
-| [L1pm/dsh-plugins](https://github.com/L1pm/dsh-plugins) | 0 | no install command extracted; no package.json |  |
-| [la-sandrone/mcp-melquiades](https://github.com/la-sandrone/mcp-melquiades) | 0 | no install command extracted; no package.json |  |
-| [LAKSPROVI/dsh-tool-search](https://github.com/LAKSPROVI/dsh-tool-search) | 0 | no install command extracted; package.json declares no dsh bundle |  |
-| [langify-org/deepseek-harness-plugins](https://github.com/langify-org/deepseek-harness-plugins) | 0 | no install command extracted; package.json declares no dsh bundle | dsh plugin --profile &lt;profile&gt; add @langify-org/dsh-&lt;name&gt; |
-| [langli137/portable-memory](https://github.com/langli137/portable-memory) | 0 | no install command extracted; no package.json |  |
-| [laoju188/dshoslink-connector](https://github.com/laoju188/dshoslink-connector) | 0 | no install command extracted; no package.json |  |
-| [lcf2212dev/dsh-plugin-index](https://github.com/lcf2212dev/dsh-plugin-index) | 0 | no install command extracted; no package.json |  |
-| [ldt321/dsh-reply-voice](https://github.com/ldt321/dsh-reply-voice) | 0 | npm package dsh-reply-voice does not exist; no package.json | dsh plugin --profile desktop add dsh-reply-voice |
-| [Lee2277-t/awesome-lee2277](https://github.com/Lee2277-t/awesome-lee2277) | 0 | no install command extracted; no package.json | dsh plugin add &lt;仓库地址&gt; |
-| [leeingo136-blip/dsh-plugin-cfl](https://github.com/leeingo136-blip/dsh-plugin-cfl) | 0 | no install command extracted; package.json declares no dsh bundle |  |
-| [LeeKai233/dsh-whale-picks](https://github.com/LeeKai233/dsh-whale-picks) | 0 | no install command extracted; package.json declares no dsh bundle | dsh plugin --profile &lt;name&gt; add &lt;package&gt; |
-| [lemoe-technology/dsh-plugins](https://github.com/lemoe-technology/dsh-plugins) | 0 | no install command extracted; package.json declares no dsh bundle |  |
-| [lemonhall/birefnet-cutout-skill](https://github.com/lemonhall/birefnet-cutout-skill) | 0 | no install command extracted; no package.json |  |
-| [lemonhall/dsh-skin-crt](https://github.com/lemonhall/dsh-skin-crt) | 0 | no install command extracted; no package.json |  |
-| [lengrufeng2008/dsh-skill-packs](https://github.com/lengrufeng2008/dsh-skill-packs) | 0 | no install command extracted; no package.json | DSH_HOME=/tmp/dsh-packs-proof dsh plugin --profile web add "$(realpath "$f")" |
-| [leoainc-ops/dsh-opencode-sdk](https://github.com/leoainc-ops/dsh-opencode-sdk) | 0 | no install command extracted; no package.json |  |
-| [leonathan369-droid/qq-bridge](https://github.com/leonathan369-droid/qq-bridge) | 0 | no install command extracted; package.json declares no dsh bundle |  |
-| [liangkw16/dsh-web-control](https://github.com/liangkw16/dsh-web-control) | 0 | no install command extracted; package.json declares no dsh bundle |  |
-| [libolunm/dsh-worldbook](https://github.com/libolunm/dsh-worldbook) | 0 | no install command extracted; package.json declares no dsh bundle |  |
-| [lichufeng123/dsh-public-qa-plugins](https://github.com/lichufeng123/dsh-public-qa-plugins) | 0 | no install command extracted; package.json declares no dsh bundle |  |
-| [lidongJMX/DSH-plugins](https://github.com/lidongJMX/DSH-plugins) | 0 | no install command extracted; package.json declares no dsh bundle |  |
-| [lihuabai629-star/deepseek-harness-openubmc](https://github.com/lihuabai629-star/deepseek-harness-openubmc) | 0 | no install command extracted; package.json declares no dsh bundle |  |
+| [vostride/vostride](https://github.com/vostride/vostride) | 848 | no install command extracted; package.json declares no dsh bundle |  |
+| [XiaoleC05/dsh-harness-engines](https://github.com/XiaoleC05/dsh-harness-engines) | 1 | unsupported source url:https://github.com/XiaoleC05/dsh-harness-engines/releases/download/engines-v0.5.1/dsh-harness-bundle-0.5.1.tgz; package.json declares no dsh bundle | dsh plugin --profile desktop add -w "https://github.com/XiaoleC05/dsh-harness-engines/releases/download/engines-v0.5.1/dsh-harness-bundle-0.5.1.tgz" |
+| [231g-sudo/DshTaskProgressOverlay](https://github.com/231g-sudo/DshTaskProgressOverlay) | 0 | no install command extracted; no package.json |  |
+| [a-molecule-of-ATP/dsh-local-models](https://github.com/a-molecule-of-ATP/dsh-local-models) | 0 | no install command extracted; package.json declares no dsh bundle |  |
+| [charlotte-lxy/dreamcatcher-dsh](https://github.com/charlotte-lxy/dreamcatcher-dsh) | 0 | no install command extracted; no package.json |  |
+| [CM-idea/DeepSeek-DHP](https://github.com/CM-idea/DeepSeek-DHP) | 0 | no install command extracted; no package.json |  |
+| [gintamamadao/dsh-session-spyglass](https://github.com/gintamamadao/dsh-session-spyglass) | 0 | command is not a concrete paste-safe \`dsh plugin\` invocation; package.json declares no dsh bundle | dsh plugin --profile &lt;profile&gt; add dsh-session-spyglass |
+| [gintamamadao/dsh-voice-sayprompt](https://github.com/gintamamadao/dsh-voice-sayprompt) | 0 | command is not a concrete paste-safe \`dsh plugin\` invocation; package.json declares no dsh bundle | dsh plugin --profile &lt;profile&gt; add dsh-voice-sayprompt |
+| [hobbescalvin414-tech/rehearsal](https://github.com/hobbescalvin414-tech/rehearsal) | 0 | no install command extracted; package.json declares no dsh bundle |  |
+| [jack0752168/wenshucha-legal-skills](https://github.com/jack0752168/wenshucha-legal-skills) | 0 | no install command extracted; no package.json |  |
+| [laglangyue/chat-prd-html](https://github.com/laglangyue/chat-prd-html) | 0 | no install command extracted; package.json declares no dsh bundle |  |
+| [Lijiajin95/ForgeLoop](https://github.com/Lijiajin95/ForgeLoop) | 0 | no install command extracted; package.json declares no dsh bundle |  |
+| [lingda-ai/skyport-kit](https://github.com/lingda-ai/skyport-kit) | 0 | npm @lingda-ai/dsh-plugin-skyport-kit belongs to lingdawork/dsh-plugin-skyport-kit; package.json declares no dsh bundle | dsh plugin add @lingda-ai/dsh-plugin-skyport-kit |
+| [lingsheng-master/dsh-yuniang-overlay](https://github.com/lingsheng-master/dsh-yuniang-overlay) | 0 | README unreachable on main |  |
+| [lingsheng-master/dsh-yuniang-voice](https://github.com/lingsheng-master/dsh-yuniang-voice) | 0 | README unreachable on main |  |
+| [Linmuzi9156/dsh-hybrid-shell](https://github.com/Linmuzi9156/dsh-hybrid-shell) | 0 | no install command extracted; no package.json |  |
+| [Lionad-Morotar/dsh-plugins](https://github.com/Lionad-Morotar/dsh-plugins) | 0 | no install command extracted; package.json declares no dsh bundle |  |
+| [lisongxuan/dsh-codex-workflow](https://github.com/lisongxuan/dsh-codex-workflow) | 0 | no install command extracted; no package.json |  |
+| [litingyes/dsh-plugins](https://github.com/litingyes/dsh-plugins) | 0 | no install command extracted; no package.json |  |
+| [little3tar/dsh-backup](https://github.com/little3tar/dsh-backup) | 0 | no install command extracted; no package.json |  |
+| [liu203569820-cpu/dsh-hotspot-collector](https://github.com/liu203569820-cpu/dsh-hotspot-collector) | 0 | no install command extracted; no package.json |  |
+| [liu203569820-cpu/solo-cockpit](https://github.com/liu203569820-cpu/solo-cockpit) | 0 | no install command extracted; no package.json |  |
+| [liupengyang-1008/dsh-plugin-development](https://github.com/liupengyang-1008/dsh-plugin-development) | 0 | no install command extracted; no package.json | dsh plugin add 安装，也不进入任何 DSH profile；它帮你产出的那个 dsh.bundle 包，才是能装进 DSH 的东西。 |
+| [liuyun847/dsh-coordinator-suite](https://github.com/liuyun847/dsh-coordinator-suite) | 0 | no install command extracted; package.json declares no dsh bundle | dsh plugin add 并让它自动加入了 bundles ，重新跑一次安装器即可清理。 |
+| [liuyun847/dsh-plugins](https://github.com/liuyun847/dsh-plugins) | 0 | no install command extracted; package.json declares no dsh bundle |  |
+| [lolkekjopgargon/dsh-work-space](https://github.com/lolkekjopgargon/dsh-work-space) | 0 | no install command extracted; no package.json |  |
+| [LOWRUI/google-rust-style](https://github.com/LOWRUI/google-rust-style) | 0 | no install command extracted; no package.json |  |
+| [lplalbert/deepseekhermes-codex-bridge](https://github.com/lplalbert/deepseekhermes-codex-bridge) | 0 | no install command extracted; no package.json |  |
+| [luckyunhao/dsh-memory-wbh](https://github.com/luckyunhao/dsh-memory-wbh) | 0 | no install command extracted; no package.json |  |
+| [LuminariSoftwares/stack-guardian](https://github.com/LuminariSoftwares/stack-guardian) | 0 | no install command extracted; no package.json |  |
+| [luoyukun3-oss/gh-my-posts](https://github.com/luoyukun3-oss/gh-my-posts) | 0 | no install command extracted; no package.json |  |
+| [Lutra23/dsh-forge-context](https://github.com/Lutra23/dsh-forge-context) | 0 | no install command extracted; package.json declares no dsh bundle |  |
+| [luxiaosen1995/dsh-zhiku](https://github.com/luxiaosen1995/dsh-zhiku) | 0 | no install command extracted; package.json declares no dsh bundle | dsh plugin add 首次 exit 0（无需 exact-version 豁免）；② 崩溃遗留 job 在重启后首个 plan_batch / start_batch 前完成队列初始化（ await queue.init() + getActiveBatchBvids 防御性初始化），自动 key/计划正确排除在跑 BV，计划 empty 补 inFlightJobIds ；③ 插件侧  |
+| [lvy-jsd/dsh-tool-ultra](https://github.com/lvy-jsd/dsh-tool-ultra) | 0 | no install command extracted; package.json declares no dsh bundle | dsh plugin --profile web add @lvy-jsd/dsh-tool-ultra-core @lvy-jsd/dsh-tool-ultra-classifier-rules |
+| [lvzhuojun/dsh-companion-memory](https://github.com/lvzhuojun/dsh-companion-memory) | 0 | no install command extracted; package.json declares no dsh bundle | dsh plugin --profile &lt;你的 profile&gt; add ./dsh-her-life-&lt;版本&gt;.tgz |
+| [LwaitY/labview-agent-plugin](https://github.com/LwaitY/labview-agent-plugin) | 0 | no install command extracted; no package.json | dsh plugin --profile desktop add "&lt;仓库绝对路径&gt;/dsh-plugin-labview" ，重启 DSH 并新开会话 → 见 \[dsh-plugin-labview/INSTALL.md\](dsh-plugin-labview/INSTALL.md) \| |
+| [lwwwj/dsh-whale-widget-naiwa-role](https://github.com/lwwwj/dsh-whale-widget-naiwa-role) | 0 | no install command extracted; no package.json |  |
+| [lx00924-lx/dsh-type-text](https://github.com/lx00924-lx/dsh-type-text) | 0 | no install command extracted; package.json declares no dsh bundle |  |
+| [maanfa/dsh-plugins](https://github.com/maanfa/dsh-plugins) | 0 | no install command extracted; package.json declares no dsh bundle |  |
+| [maburykh-gif/dsh-plugins](https://github.com/maburykh-gif/dsh-plugins) | 0 | no install command extracted; package.json declares no dsh bundle |  |
+| [MapleAllen/Aura-Translation](https://github.com/MapleAllen/Aura-Translation) | 0 | no install command extracted; package.json declares no dsh bundle |  |
+| [Matrevi/awesome-tdx-finance-toolbox](https://github.com/Matrevi/awesome-tdx-finance-toolbox) | 0 | no install command extracted; package.json declares no dsh bundle | dsh plugin --profile web add "$PWD/dist/dsh-tdx-finance-toolbox-1.0.0.tgz" |
+| [MaxEvansLiuer/dsh-window-control](https://github.com/MaxEvansLiuer/dsh-window-control) | 0 | no install command extracted; no package.json |  |
+| [MaybeMeibeMaybi/dsh-lan-remote-access](https://github.com/MaybeMeibeMaybi/dsh-lan-remote-access) | 0 | no install command extracted; package.json declares no dsh bundle | dsh plugin --profile web add "file:E:/dsh-vendor/dsh-entry-startup" |
+| [mcsweb/dsh-plugin-team-chat](https://github.com/mcsweb/dsh-plugin-team-chat) | 0 | no install command extracted; package.json declares no dsh bundle | dsh plugin --profile team add &lt;путь&gt; . |
+| [mengxiaoxian/lookover](https://github.com/mengxiaoxian/lookover) | 0 | no install command extracted; no package.json | dsh plugin --profile desktop add dsh-bubble@0.3.5 dsh-look@0.1.1 |
+| [miaokingsoft/Doomsday-Game-ember-radio-skill](https://github.com/miaokingsoft/Doomsday-Game-ember-radio-skill) | 0 | no install command extracted; no package.json |  |
 
