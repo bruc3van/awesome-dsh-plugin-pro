@@ -4,9 +4,9 @@ DSH 插件全量目录的「Agent、自动化与工作流（N–T）」分册 / 
 
 [← 目录总览 / Catalog index](../CATALOG.md) · [中文首页](../README.md) · [English home](../README_EN.md) · [Star Top 200](../TOP200.md) · [JSON data](../data/repositories.json)
 
-- 本册收录 / Entries in this volume: **1497**
+- 本册收录 / Entries in this volume: **1500**
 - 快照日期 / Snapshot date: **2026-12-28 UTC**
-- 最近人工复核 / Last review merge: **2026-12-28**
+- 最近人工复核 / Last review merge: **2026-12-29**
 
 | Project | Description | Language | Stars | License | Updated |
 | --- | --- | --- | ---: | --- | --- |
@@ -1021,6 +1021,7 @@ DSH 插件全量目录的「Agent、自动化与工作流（N–T）」分册 / 
 | [Relethe/dsh-thinking-effort-autoswitcher](https://github.com/Relethe/dsh-thinking-effort-autoswitcher) | DSH thinking-effort auto-switcher: Scores the turn by how far the conversation has drifted from the main objective and by the number of failures, picks the thinking effort from that score, and labels every finished turn with the effort it sent. | JavaScript | 0 | MIT | 2026-11-12 |
 | [renraeldab/dsh-perception](https://github.com/renraeldab/dsh-perception) | Lightweight, event-driven awareness for one DSH session — native skills and messages, no new tool, MCP server, or prompt injection. | JavaScript | 0 | MIT | 2026-11-28 |
 | [renruhaocd/dsh-variable](https://github.com/renruhaocd/dsh-variable) | DeepSeek Harness plugin: a settings page for persistent variables that are injected into the system prompt before each model request. | JavaScript | 0 | MIT | 2026-12-24 |
+| [Reroll24/dsh-rulekit](https://github.com/Reroll24/dsh-rulekit) | 可分类、打标签、跨工作区复用的 DSH 规则管理插件：共享规则库、规则组合与可靠写回。 | TypeScript | 0 | MIT | 2026-12-28 |
 | [reviso-si/reviso-dsh](https://github.com/reviso-si/reviso-dsh) | Reviso for DeepSeek Harness (DSH): publish agent output for human review and find it again from the session | JavaScript | 0 | MIT | 2026-11-02 |
 | [rewin123/dsh-memorix-pulse](https://github.com/rewin123/dsh-memorix-pulse) | Memorix-powered Memory system plugin for DeepSeek Harness: native panel, recall, capture and tools | JavaScript | 0 | Apache-2.0 | 2026-12-18 |
 | [rex25415/dsh-unrestricted](https://github.com/rex25415/dsh-unrestricted) | Operator-first unrestricted content standard for DeepSeek Harness official Agents (unofficial community plugin) | JavaScript | 0 | MIT | 2026-12-15 |
@@ -1086,6 +1087,7 @@ DSH 插件全量目录的「Agent、自动化与工作流（N–T）」分册 / 
 | [sainandan2005/dsh-chat-delete](https://github.com/sainandan2005/dsh-chat-delete) | Permanent chat deletion for DeepSeek Harness | JavaScript | 0 | MIT | 2026-12-01 |
 | [sakikoTGW/dsh-chat-search](https://github.com/sakikoTGW/dsh-chat-search) | 像微信一样搜聊天记录：关键词、按会话分组、一键跳转 \| Keyword search across DSH conversations | JavaScript | 0 | MIT | 2026-11-18 |
 | [sakikoTGW/dsh-guide-ui](https://github.com/sakikoTGW/dsh-guide-ui) | DSH 运行中引导：消息直接流进当前回合，并在 pre-step 加一条引导说明 \| Mid-task guidance for DeepSeek Harness | JavaScript | 0 | MIT | 2026-11-18 |
+| [sakura-del/harness2-alchemy](https://github.com/sakura-del/harness2-alchemy) | Empirically evolved Checker-First skills &amp; verification guards for DeepSeek V4.1 Flash (+11.60pp on WorkBuddy-Bench Code), compatible with DeepSeek Harness (dsh), Pi, and OpenCode. | Python | 0 | Apache-2.0 | 2026-12-28 |
 | [SakuraNeko/dsh-context-prompt-enhancer](https://github.com/SakuraNeko/dsh-context-prompt-enhancer) | Context-aware prompt enhancement for DeepSeek Harness: clarify first, preview edits, preserve structured drafts, and never auto-send. | JavaScript | 0 | MIT | 2026-12-24 |
 | [salvare013/dsh-agents-md-presets](https://github.com/salvare013/dsh-agents-md-presets) | Named AGENTS.md presets for DSH: apply one per conversation, edit bodies in your own editor, and keep one rolling backup of the previous file. | JavaScript | 0 | MIT | 2026-11-16 |
 | [SamBanksChen/dsh-sambanks-session-manager](https://github.com/SamBanksChen/dsh-sambanks-session-manager) | DSH (DeepSeek Harness) 会话管理插件：侧栏工作区树、设置区会话管理、导入/导出、回溯/分叉，以及 19 个 session_* agent 工具 | JavaScript | 0 | MIT | 2026-12-07 |
@@ -1229,6 +1231,7 @@ DSH 插件全量目录的「Agent、自动化与工作流（N–T）」分册 / 
 | [sirius2alpha/dsh-agent-history-import](https://github.com/sirius2alpha/dsh-agent-history-import) | Import local Codex, Pi, and Claude Code conversation histories into DSH and continue them | JavaScript | 0 | MIT | 2026-11-16 |
 | [sirius2alpha/dsh-session-retitle](https://github.com/sirius2alpha/dsh-session-retitle) | One-click session title regeneration for DeepSeek Harness: header button, header menu row, /retitle command, and retitle_session agent tool. | JavaScript | 0 | MIT | 2026-11-16 |
 | [sishuai33-commits/dsh-anchored-standard-1024](https://github.com/sishuai33-commits/dsh-anchored-standard-1024) | Two-phase DeepSeek Harness preset: Minimal-aligned bootstrap (bash+read, 1024-token cap, either promotion), then full Standard tools | JavaScript | 0 | MIT | 2026-08-15 |
+| [Sitanfulu/dsh-draft-valley-sender](https://github.com/Sitanfulu/dsh-draft-valley-sender) | Queue unsent drafts from blank or existing sessions and send them automatically during DeepSeek off-peak hours. | JavaScript | 0 | MIT | 2026-12-28 |
 | [sitich857/dsh-workspace-session-manager](https://github.com/sitich857/dsh-workspace-session-manager) | Workspace &amp; Session Manager for DeepSeek Harness — workspaces, sessions, bulk archive/delete, and token usage cost estimates. | JavaScript | 0 | MIT | 2026-12-18 |
 | [sixrg7734/dsh-sw-approval](https://github.com/sixrg7734/dsh-sw-approval) | DeepSeek Harness 插件，仅对可信 SolidWorks 建模操作自动放行，兼顾效率与沙箱安全 | JavaScript | 0 | MIT | 2026-10-18 |
 | [SiYue-ZO/dsh-prompt-polisher](https://github.com/SiYue-ZO/dsh-prompt-polisher) | A safe, native prompt polishing plugin for DeepSeek Harness | TypeScript | 0 | MIT | 2026-08-18 |

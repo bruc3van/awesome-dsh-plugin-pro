@@ -46,48 +46,48 @@ No extra plugin required — add the curated index directly to DSH's built-in Di
 ## 🗺️ Ecosystem at a glance
 
 <!-- dsh:panorama:start -->
-As of 2026-12-28 the catalog lists **39,000** verified repositories. Here is the shape of it:
+As of 2026-12-28 the catalog lists **39,332** verified repositories. Here is the shape of it:
 
 ```mermaid
 mindmap
-  root((DSH ecosystem 39000))
-    UI and experience · 9753
+  root((DSH ecosystem 39332))
+    UI and experience · 9823
       Usage and billing panels
       Sidebar workbenches
       Skins and desktop pets
       Notifications and input
-    Agents automation workflows · 6544
+    Agents automation workflows · 6613
       Session and context management
       Scheduled loops and event wakeups
       Approval budget and checkpoints
-    Developer tools · 6165
+    Developer tools · 6213
       Git and diff
       Model gateways and keys
       Debugging and diagnostics
-    Utilities and more · 4369
+    Utilities and more · 4403
       Files and encodings
       Format conversion
-    Knowledge and research · 2703
+    Knowledge and research · 2730
       Knowledge bases and cross-session memory
       Deep research
       Academia and math
-    Design media and vision · 2685
+    Design media and vision · 2708
       Image understanding and OCR
       Design canvas and UI restoration
       Speech synthesis and recognition
-    Integrations and sharing · 2307
+    Integrations and sharing · 2333
       Chat import and sharing
       Remote access
       IM and external integrations
-    Ecosystem and resources · 2015
+    Ecosystem and resources · 2031
       Plugin markets and registries
       Skill libraries and plugin managers
       Templates and scaffolds
-    Multi-agent orchestration · 1276
+    Multi-agent orchestration · 1290
       Subagents and orchestration boards
       Fleets and agent teams
       Role division and acceptance checks
-    Web and browser · 1183
+    Web and browser · 1188
       Browser bridge and page control
       Web search with citations
       Archiving and web forensics
@@ -334,18 +334,18 @@ Community popularity by stars, from the 2026-12-28 snapshot. Repositories riding
 | 36 | [WNLUO/dsh-mobile-plugin](https://github.com/WNLUO/dsh-mobile-plugin) | iOS/Android client that remotes your DSH over a relay tunnel or LAN pai… | 1165 | MIT |
 | 37 | [BotHarness/DeepSeekBot](https://github.com/BotHarness/DeepSeekBot) | Open-source GrokBot-style personal bot team for DSH, with persistent me… | 1143 | MIT |
 | 38 | [liustack/modsearch](https://github.com/liustack/modsearch) | Free web search for DSH: no signup, no API key — brings structured JSON… | 1129 | MIT |
-| 39 | [meka-im/google-trends-for-agent](https://github.com/meka-im/google-trends-for-agent) | Open-source pytrends alternative for AI agents, CLI and MCP: calibrated… | 1072 | MIT |
-| 40 | [csyangwen/dsh-memory-evolve](https://github.com/csyangwen/dsh-memory-evolve) | Cross-session long-term memory + background self-evolution: five-track… | 1050 | MIT |
-| 41 | [Alice-Marx/dsh-model-router](https://github.com/Alice-Marx/dsh-model-router) | A cost-aware model-routing workbench for DSH Desktop: plan locally, com… | 1039 | MIT |
-| 42 | [SeaOf0/dsh-redteam-model](https://github.com/SeaOf0/dsh-redteam-model) | Multi-mode red-team workbench on dsh web: authorized security research… | 971 | MIT |
-| 43 | [Anionex/dsh-vision-toolkit](https://github.com/Anionex/dsh-vision-toolkit) | A stronger vision toolkit for text-only models: one-line install, paste… | 962 | MIT |
-| 44 | [zenstory-ai/oh-story-dsh](https://github.com/zenstory-ai/oh-story-dsh) | Novel-writing and short-drama production plugin powered by Oh Story and… | 960 | MIT |
-| 45 | [toby-bridges/api-relay-audit](https://github.com/toby-bridges/api-relay-audit) | Local security audit for AI API relays and LLM proxies: prompt injectio… | 947 | AGPL-3.0 |
-| 46 | [Nwflower/dsh-claude-style](https://github.com/Nwflower/dsh-claude-style) | Theme plugin that recreates the Claude Code Desktop look and interactio… | 940 | NOASSERTION |
-| 47 | [Aisland-SJL/dsh-worktable](https://github.com/Aisland-SJL/dsh-worktable) | Agent project management console for DSH: sidebar app drawer, dockable… | 935 | MIT |
-| 48 | [6shenhonghong9/dsh-startup-screen](https://github.com/6shenhonghong9/dsh-startup-screen) | Startup animation plugin: studio logo, whiteout, warm technical-file ba… | 928 | MIT |
-| 49 | [SAOS-3624/dsh-see-now](https://github.com/SAOS-3624/dsh-see-now) | See Now real-time vision plugin: lets the AI actually see your screen,… | 903 | Apache-2.0 |
-| 50 | [aureth-labs/dsh-aurabot](https://github.com/aureth-labs/dsh-aurabot) | Aurabot (Big Fat Fish): moves the AI in DSH into QQ as a persona with m… | 893 | MIT |
+| 39 | [csyangwen/dsh-memory-evolve](https://github.com/csyangwen/dsh-memory-evolve) | Cross-session long-term memory + background self-evolution: five-track… | 1050 | MIT |
+| 40 | [Alice-Marx/dsh-model-router](https://github.com/Alice-Marx/dsh-model-router) | A cost-aware model-routing workbench for DSH Desktop: plan locally, com… | 1039 | MIT |
+| 41 | [SeaOf0/dsh-redteam-model](https://github.com/SeaOf0/dsh-redteam-model) | Multi-mode red-team workbench on dsh web: authorized security research… | 971 | MIT |
+| 42 | [Anionex/dsh-vision-toolkit](https://github.com/Anionex/dsh-vision-toolkit) | A stronger vision toolkit for text-only models: one-line install, paste… | 962 | MIT |
+| 43 | [zenstory-ai/oh-story-dsh](https://github.com/zenstory-ai/oh-story-dsh) | Novel-writing and short-drama production plugin powered by Oh Story and… | 960 | MIT |
+| 44 | [toby-bridges/api-relay-audit](https://github.com/toby-bridges/api-relay-audit) | Local security audit for AI API relays and LLM proxies: prompt injectio… | 947 | AGPL-3.0 |
+| 45 | [Nwflower/dsh-claude-style](https://github.com/Nwflower/dsh-claude-style) | Theme plugin that recreates the Claude Code Desktop look and interactio… | 940 | NOASSERTION |
+| 46 | [Aisland-SJL/dsh-worktable](https://github.com/Aisland-SJL/dsh-worktable) | Agent project management console for DSH: sidebar app drawer, dockable… | 935 | MIT |
+| 47 | [6shenhonghong9/dsh-startup-screen](https://github.com/6shenhonghong9/dsh-startup-screen) | Startup animation plugin: studio logo, whiteout, warm technical-file ba… | 928 | MIT |
+| 48 | [SAOS-3624/dsh-see-now](https://github.com/SAOS-3624/dsh-see-now) | See Now real-time vision plugin: lets the AI actually see your screen,… | 903 | Apache-2.0 |
+| 49 | [aureth-labs/dsh-aurabot](https://github.com/aureth-labs/dsh-aurabot) | Aurabot (Big Fat Fish): moves the AI in DSH into QQ as a persona with m… | 893 | MIT |
+| 50 | [Han-1413141/dsh-cost-meter](https://github.com/Han-1413141/dsh-cost-meter) | Session cost meter: per-session and daily costs, budgets, provider bala… | 880 | MIT |
 <!-- dsh:leaderboard:end -->
 
 [See the full Star Top 200 →](./TOP200.md)
@@ -356,14 +356,14 @@ Screened recent projects, updated from time to time:
 
 | Project | Description | Created |
 | --- | --- | --- |
-| [SenmuuuuW/dsh-Grind](https://github.com/SenmuuuuW/dsh-Grind) | Feynman-technique whiteboard tutor plugin for DSH with placement plans, voice-guided canvas interruption, and teach-back review. | 2026-12-25 |
-| [ZackO2o/dsh-focusdeck](https://github.com/ZackO2o/dsh-focusdeck) | Multi-session cockpit and multi-agent orchestrator for DSH with queue scheduling, worktree isolation, two-step acceptance, and remote approvals. | 2026-12-26 |
-| [sidleo/llm-wiki](https://github.com/sidleo/llm-wiki) | Shared Markdown knowledge base across coding agents with search, write gates, automatic backlinks, consistency lint, and Git sync. | 2026-09-07 |
-| [siriustl/dsh-novelai-atelier](https://github.com/siriustl/dsh-novelai-atelier) | NovelAI V5/V4.5 image generation and inpainting plugin for DSH with a sidebar gallery workbench, tag lookup, and scheduled batches. | 2026-10-13 |
-| [Datus-ai/dosi-plugins](https://github.com/Datus-ai/dosi-plugins) | Connects DSH to the Dosi local data semantic layer for warehouse metrics, ontology modeling, lineage inspection, and SQL queries. | 2026-10-16 |
-| [DumiFlex/pixel-mascots](https://github.com/DumiFlex/pixel-mascots) | Pure-code pixel mascots docked on the DSH composer that react to chat and tool states with feeding, outfits, and unlockable pets. | 2026-12-23 |
-| [EpocheRan/DSHCortexCV](https://github.com/EpocheRan/DSHCortexCV) | Turns linear DSH chats into a directed session graph so you can fork isolated concept branches and jump back to the main thread. | 2026-12-25 |
-| [YaoYe129/dsh-valley-queue](https://github.com/YaoYe129/dsh-valley-queue) | Schedules DSH tasks for off-peak model pricing windows with a sidebar timeline, isolated sessions, and spend budgets. | 2026-12-26 |
+| [mini-yifan/dsh-orb-cordis](https://github.com/mini-yifan/dsh-orb-cordis) | Dual-track floating orb assistant for DSH: foreground Computer Use drives desktop apps live while heavy coding work runs in background sessions, with optional local wake-word voice. | 2026-09-28 |
+| [Arata08/dsh-vibe-study](https://github.com/Arata08/dsh-vibe-study) | AI teaching assistant plugin for DSH that builds study outlines, teaches section by section, grades exercises, and tracks spaced-repetition reviews locally. | 2026-12-06 |
+| [0xtangping/dsh-enterprise-hub](https://github.com/0xtangping/dsh-enterprise-hub) | Self-hosted multi-tenant enterprise AI hub plugin with Feishu/Lark OAuth, org RBAC, requirement-lifecycle skill packs, Docker sandboxes, and gated MCP. | 2026-12-27 |
+| [Darvinini-Xray/dsh-whale-trace](https://github.com/Darvinini-Xray/dsh-whale-trace) | Offline plugin diagnostics for DSH that tracks plugin toggle changes, pinpoints startup failures, and diffs logs across two runs. | 2026-12-25 |
+| [sophie007w/dsh-file-annotations](https://github.com/sophie007w/dsh-file-annotations) | Document preview and annotation plugin for Markdown, Word, PDF, Excel, and PPT: quote selected passages into chat and jump back to the source from history. | 2026-12-28 |
+| [sysusicily/dsh-agent-delegate](https://github.com/sysusicily/dsh-agent-delegate) | Dispatches tasks from DSH to Claude Code, Codex, Cursor, WorkBuddy, and custom CLIs with live status cards, inline approvals, and a diff drawer. | 2026-12-26 |
+| [sysusicily/dsh-cloudoc](https://github.com/sysusicily/dsh-cloudoc) | Type `#` in DSH to browse, cite, and read Tencent Docs, WPS KDocs, and Feishu Docs on demand without a business license. | 2026-12-27 |
+| [traxinu/dsh-semantica](https://github.com/traxinu/dsh-semantica) | Local Semantica knowledge-graph layer for DSH with entity/relation/decision graphs, document parsing with optional OCR, draft review, and GraphRAG retrieval. | 2026-12-28 |
 
 
 ## 📣 Author showcase
@@ -395,7 +395,7 @@ Self-submitted recommendations from plugin authors, following the [contributing 
 - **Market data (npm feed):** [awesome-dsh-plugin-feed](https://www.npmjs.com/package/awesome-dsh-plugin-feed) publishes `market-catalog-v4.json` (schema 4 compact catalog with install status and mappings, the subscription, and editorial picks) and `packages.json` (the install-mapping source). It is projected by `scripts/safe-market-catalog.mjs`, packaged by `publish-npm-feed.mjs`, and mirrored through npmmirror. Schema 3 has been retired. See the [consumer specification](https://github.com/bruc3van/dsh-market-pro/blob/master/docs/market-json-spec.md).
 - **Chinese by default, bilingual:** native readability for the main audience, with a dedicated English entry point.
 
-As of 2026-12-28, the catalog lists **39,000** repositories across **47** primary languages; **35,980** declare a license and **38,460** are neither archived nor disabled (the catalog updates after each review merge — see [CATALOG.md](./CATALOG.md) for current numbers).
+As of 2026-12-28, the catalog lists **39,332** repositories across **47** primary languages; **36,280** declare a license and **38,792** are neither archived nor disabled (the catalog updates after each review merge — see [CATALOG.md](./CATALOG.md) for current numbers).
 
 ## ⚠️ Usage & safety
 

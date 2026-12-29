@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-28",
+  "updated_at": "2026-12-29",
   "entries": {
     "daha1216/dsh-adult-tension": {
       "reason": "Agent Skill（原生 SKILL）：`skill/adult-tension/` 含 SKILL.md + references + 运行时，安装方式是把该目录复制进 ~/.dsh/skills/，没有 cordis 插件或 dsh bundle 清单",
@@ -933,6 +933,42 @@
     "kanzhenijuede/aurabot-mod-douyin-chat": {
       "reason": "属于第三方插件 dsh-aurabot-qq 的子模块，不是可独立安装的 DSH 插件。",
       "date": "2026-12-28"
+    },
+    "kysr04/dsh-pitfall-memory": {
+      "reason": "纯 DSH Skill 包（仅含 SKILL.md 与辅助脚本），无 DSH 插件代码或 bundle 声明。",
+      "date": "2026-12-29"
+    },
+    "langli137/portable-memory": {
+      "reason": "外部 Python MCP 记忆服务与 Skill 仓库，dsh-plugin/ 目录仅含 README.md，无任何可安装的 DSH 插件包或代码。",
+      "date": "2026-12-29"
+    },
+    "lcf2212dev/dsh-plugin-index": {
+      "reason": "自定义 DSH 插件索引源仓库（仅含 index.json），无插件代码。",
+      "date": "2026-12-29"
+    },
+    "ldt321/dsh-reply-voice": {
+      "reason": "空壳文档仓库（仅含 README.md，无插件代码与 package.json），且 npm 包 dsh-reply-voice 不存在。",
+      "date": "2026-12-29"
+    },
+    "lee2277-t/awesome-lee2277": {
+      "reason": "个人开源工具与离线会计/审计小工具集合导航站，非 DSH 插件包。",
+      "date": "2026-12-29"
+    },
+    "leekai233/dsh-whale-picks": {
+      "reason": "DSH 插件策展列表/精选商店仓库，非可安装的 DSH 插件本身。",
+      "date": "2026-12-29"
+    },
+    "lemonhall/birefnet-cutout-skill": {
+      "reason": "纯 Agent Skill 与 Python 抠图脚本包（包含 SKILL.md 与 scripts/），无 package.json 或 cordis.patch.yml，不是可安装的 DSH 插件。",
+      "date": "2026-12-29"
+    },
+    "lemonhall/dsh-skin-crt": {
+      "reason": "面向第三方皮肤中心（@linxin666/dsh-client-ui-skin-center）的 skin-manifest-v2 皮肤资产包（skins/crt-phosphor），安装方式为 git clone 后手工拷贝至 ~/.dsh/skins/，无 package.json 或 DSH 插件 bundle。",
+      "date": "2026-12-29"
+    },
+    "lidongjmx/dsh-plugins": {
+      "reason": "DSH 插件目录聚合静态网站（Vite + React 前端与爬虫脚本），用于索引 GitHub dsh-plugin topic 仓库，不是可安装的 DSH 插件。",
+      "date": "2026-12-29"
     }
   }
 }
