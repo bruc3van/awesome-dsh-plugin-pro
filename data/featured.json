@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-15",
+  "updated_at": "2026-12-29",
   "title_zh": "编辑精选",
   "title_en": "Editor's Picks",
   "entries": [
@@ -85,6 +85,106 @@
       "description": "基于纯 Markdown 的可信记忆插件：无需外部数据库，提供四态可信度状态机、证据链与可审计上下文注入。"
     },
     {
+      "full_name": "MeteorNOX/DeepSeek-Balance-Whale-Widget",
+      "description": "右下角可拖拽小鲸鱼挂件，实时显示 DeepSeek 账户余额、今日已用与每轮消耗气泡。"
+    },
+    {
+      "full_name": "Small-tailqwq/dsh-deep-whale",
+      "description": "鲸鱼娘系列外观皮肤插件，提供多套明暗主题与对话界面视觉定制。"
+    },
+    {
+      "full_name": "kingOfSoySauce/dsh-liang-skin",
+      "description": "滑动变阻器主题皮肤插件，为 DeepSeek Harness 提供可调样式与轻量视觉定制。"
+    },
+    {
+      "full_name": "d-dev0101/open-sea-skin",
+      "description": "海洋风格动态主题皮肤插件，支持明暗模式切换与实时水波视觉效果。"
+    },
+    {
+      "full_name": "MichengAI/dsh-codex-ui",
+      "description": "为 DSH Web 提供 Codex 风格侧栏布局、工作区管理与精简交互界面。"
+    },
+    {
+      "full_name": "oil-oil/dsh-oil-ui",
+      "description": "Oil UI 原生界面外观插件，支持深浅主题美化与自动切换本地 Oil UI Pro。"
+    },
+    {
+      "full_name": "HanaAyane/dsh-reasoning-effort",
+      "description": "Codex 风格模型与思考强度滑块插件，附带 Q 版大肥鱼跑步动效与多套主题。"
+    },
+    {
+      "full_name": "rison114514/dsh-endfield-ui",
+      "description": "终末地风格工业 UI 外观壳插件，提供高辨识度科幻面板与自定义界面组件。"
+    },
+    {
+      "full_name": "stadrape/dsh-my-message-outline",
+      "description": "右侧栏个人消息大纲插件，仅列用户发言并附图片缩略图，支持展开全文与点击跳转。"
+    },
+    {
+      "full_name": "Joey0609/dsh-tweakeroo",
+      "description": "模块化界面体验微调合集插件，提供多项可独立开关的 DSH 交互细节优化。"
+    },
+    {
+      "full_name": "Miaotofu01/Study-Mate",
+      "description": "AI 学习搭档预设插件，支持制定学习路线、分节讲解与项目实战辅导。"
+    },
+    {
+      "full_name": "1692775560/dsh-Mimir-Academic-research",
+      "description": "科研学术工作台插件，支持 LaTeX 论文边写边编译、arXiv 文献管理与实验追踪。"
+    },
+    {
+      "full_name": "SenmuuuuW/dsh-Grind",
+      "description": "费曼学习法白板导师插件，支持基础测评排课、圈画打断提问与反讲纠错。"
+    },
+    {
+      "full_name": "poco-ai/agentero-dsh-plugin",
+      "description": "科研文献库插件，支持论文检索、出处溯源、审批入库与同会话笔记线索共享。"
+    },
+    {
+      "full_name": "ZSeven-W/dsh-ios",
+      "description": "iOS 模拟器与真机驱动插件，通过 22 个无障碍工具在对话内启动、构建并操控 iOS 应用。"
+    },
+    {
+      "full_name": "ZSeven-W/dsh-android",
+      "description": "Android 设备与模拟器开发插件，支持在对话内构建、运行、截图并调试 Android 应用。"
+    },
+    {
+      "full_name": "xiaoso456/dsh-workflow-lite",
+      "description": "软工作流画布插件，可视化编排步骤并编译为计划提示词，实时追踪执行状态。"
+    },
+    {
+      "full_name": "lzx6133-cloud-all/dsh-skydive-win",
+      "description": "Windows 桌面浮窗插件，在常驻小窗内运行独立会话并支持系统级键鼠与窗口操控。"
+    },
+    {
+      "full_name": "ZSeven-W/dsh-game-studio",
+      "description": "侧栏小游戏创作工坊插件，一句话生成并即点即玩互动小游戏，内置 15 个创作工具。"
+    },
+    {
+      "full_name": "8cheh/dsh-medit",
+      "description": "AI 音乐编曲与 DAW 工作台插件，在 DSH 侧栏内完成分轨编辑、试听与音频创作。"
+    },
+    {
+      "full_name": "fourzkw/dsh-realvoice",
+      "description": "音频深度理解与分析插件，帮助模型按时间轴解析复杂语音、声学特征与多说话人内容。"
+    },
+    {
+      "full_name": "omdsh-dev/dsh-ego-browser",
+      "description": "集成 ego-lite 浏览器引擎，让 Agent 通过结构化页面状态高效浏览与操作网页。"
+    },
+    {
+      "full_name": "beacon-ai-labs/dsh-explore",
+      "description": "面向 DSH 的网页信息发现与探索插件，支持快速检索、预览与结构化整理外部内容。"
+    },
+    {
+      "full_name": "keli-wen/cospan",
+      "description": "统一编码代理编排插件，协调多智能体协作、任务分工与上下文共享。"
+    },
+    {
+      "full_name": "ZackO2o/dsh-focusdeck",
+      "description": "多会话驾驶台与多智能体编排插件，支持并发队列调度、工作树隔离与两步验收。"
+    },
+    {
       "full_name": "Han-1413141/dsh-cost-meter",
       "description": "跟踪 DeepSeek Harness 的会话与模型费用、词元用量、预算、服务商余额和编程套餐配额，提供中英文界面。"
     },
@@ -159,10 +259,6 @@
     {
       "full_name": "CalmSun/dsh-aupdate",
       "description": "按计划检查已安装插件的新版本，逐个热应用更新并保留可回滚的历史记录"
-    },
-    {
-      "full_name": "ityyq777/dsh-workbench",
-      "description": "本地优先管理任务、标签、站点、联系人、日历和邮件等个人工作台数据"
     },
     {
       "full_name": "helloHub1212/dsh-windows-mcp",
@@ -265,10 +361,6 @@
       "description": "把一段视频变成可引用的分镜图：每个镜头一帧，按切点密度排进尽量少的图，再配一份带时间码的台词清单。"
     },
     {
-      "full_name": "Duskriver/dsh-opencode-go",
-      "description": "将 OpenCode Go 模型接入 DSH，并提供设置界面。"
-    },
-    {
       "full_name": "c1overzz/dsh-bili-scroll",
       "description": "把哔哩哔哩内容浏览接入 DeepSeek Harness，在工作界面中浏览和观看视频。"
     },
@@ -355,10 +447,6 @@
     {
       "full_name": "zaki-zeyi/dsh-follow",
       "description": "在 DSH 工作台按主题每日追踪全网资讯，Agent 会话生成日报并沉淀公司情报库，经机器人推送飞书"
-    },
-    {
-      "full_name": "oWo1025/dsh-wechat-tool",
-      "description": "公众号排版工作台：Markdown 转微信内联样式富文本，含模板元素库、排期与文风指纹"
     },
     {
       "full_name": "EasonMWS/dsh-plugin-health",
@@ -465,10 +553,6 @@
       "description": "接入小米与豆包语音合成，朗读内容、下载音频，并为界面和机器人提供语音"
     },
     {
-      "full_name": "geluoruixilan444-jpg/dsh-skillgarden",
-      "description": "监测工具调用里失败换路线的信号，把跑通经验经四道闸合并进主题 skill 文件，写盘前强制向用户确认并扫描凭据拒写密钥"
-    },
-    {
       "full_name": "wjj865-code/dsh-orchestrator",
       "description": "由主会话拆解任务、派发子会话执行，跟踪回报并维护协作台账"
     },
@@ -517,24 +601,12 @@
       "description": "Argo 聚合搜索与证据核验引擎：18 语言路由 + DSH 插件版"
     },
     {
-      "full_name": "Lh1314-China/dsh-yebian",
-      "description": "面向 DeepSeek Harness 的对话体小说创作工作室：双房间布局、按会话与角色隔离记忆、毛玻璃界面与本地数据存储。"
-    },
-    {
       "full_name": "LeeRolling/dsh-boot-suite",
       "description": "组合提供多幕开机动画、开场视频、聊天壁纸和大字横幅，增强启动与会话视觉效果"
     },
     {
       "full_name": "DoreiHime/dsh-help-me-to-ask",
       "description": "在首次任务消息前追问目标、交付物与验收标准，确认任务说明后再交给代理执行"
-    },
-    {
-      "full_name": "fsyyft-ai/dsh-feishu-bridge",
-      "description": "飞书与 Lark 会话桥接插件，把群聊消息接入 DSH 对话"
-    },
-    {
-      "full_name": "woniuniuniu/dsh-media-desk",
-      "description": "把灵感整理成自媒体内容，一键生成口播脚本、标题、封面、配图和分镜并排期复盘"
     },
     {
       "full_name": "xiajiajun516/dsh-config-manager",
@@ -571,10 +643,6 @@
     {
       "full_name": "GamePlayer-1001/DSH-Mobile-Agent-Remote",
       "description": "手机远程控制台：派活看进度收通知与审批，令牌保护的局域网服务加可选加密中继"
-    },
-    {
-      "full_name": "shenlongze/dsh-ops-kit",
-      "description": "从聊天里做服务器运维：SSH 监控、备份、证书、cron、部署与 AI 诊断"
     },
     {
       "full_name": "KKL08/dsh-plastic-memory",
@@ -637,14 +705,6 @@
       "description": "在会话的「⋯」菜单里加两条：彻底删除会话、彻底删除所在工作区。删的不只是注册记录——磁盘上的会话日志文件会被真正移除；工作区走核心 Registry 删除，侧栏当场消失，会话也不会再掉进「未分组」。另带 /purge 命令，可按 id 批量清理。"
     },
     {
-      "full_name": "Artenx/dsh-honeybee",
-      "description": "提供可远程访问的云端工作台，借助 Docker 与 SSH 随时执行项目任务"
-    },
-    {
-      "full_name": "dushaobindoudou/dsh-fireworks",
-      "description": "用自有样本比较 Fireworks 模型，经 Skill 与 CLI 跑评测后再把选中模型接入 DSH"
-    },
-    {
       "full_name": "lqshow/dsh-wechat-studio",
       "description": "制作公众号稿件，支持 Markdown 改稿、质检、封面配图、动画卡与排版复盘"
     },
@@ -677,10 +737,6 @@
       "description": "基于 Edge TTS 的免费语音朗读插件：无需 API Key，支持助手回复自动朗读与音色语速设置面板。"
     },
     {
-      "full_name": "MorseWayne/dsh-agy-acp",
-      "description": "桥接外部代理平台的通信协议，把宿主会话与另一套代理环境连接起来"
-    },
-    {
       "full_name": "slow-stack/mneme",
       "description": "跨会话记忆：自动把会话沉淀进本机 SQLite，需要时按需注入，空闲时巩固（做梦）。"
     },
@@ -705,10 +761,6 @@
       "description": "复用 WorkBuddy 桌面应用登录态，把可用模型、推理档位和积分余额接入模型选择器"
     },
     {
-      "full_name": "YujpVc/ppt-assistant",
-      "description": "按论证优先流程制作可编辑演示文稿、机制图并进行独立视觉审阅。"
-    },
-    {
       "full_name": "STARDUSTLC666/dsh-email",
       "description": "集中收发和管理多个邮箱，支持主流协议、OAuth 登录、联系人补全、草稿与定时发送"
     },
@@ -719,10 +771,6 @@
     {
       "full_name": "LiPu-jpg/Openwrite",
       "description": "小说创作插件：统一创作代理、56 个小说工具、原生工作台与审稿流程。"
-    },
-    {
-      "full_name": "BananaSoldier01/dsh-tidychat",
-      "description": "整理会话时间线，自动折叠轮次、分隔过程与结论并提供边缘消息导航"
     },
     {
       "full_name": "LayneChai/superpowers-dsh",
@@ -829,20 +877,12 @@
       "description": "为长期角色陪伴保存会淡化的本地记忆，按身份边界只回想其应知道的内容"
     },
     {
-      "full_name": "tingyulingfeng/dsh-soul-radar",
-      "description": "把阅读反应量化成可数数据，模拟读者反馈为写作提供判断依据。"
-    },
-    {
       "full_name": "0x2fovo/DSH-Codinput",
       "description": "把聊天输入框替换为编辑器式输入面板，改善长文本和代码输入体验"
     },
     {
       "full_name": "vibe-any/dsh-plugin-save-token",
       "description": "在每次模型请求前压缩超长工具输出，原文落盘并可通过标记按需取回"
-    },
-    {
-      "full_name": "JOJO-Adam/dsh-mriter",
-      "description": "根据歌词给出歌曲结构、断点、作曲方向、和声稀有度和配乐建议。"
     },
     {
       "full_name": "dan-ai-studio/dshopencodego",
@@ -855,10 +895,6 @@
     {
       "full_name": "susu-the-heroine/dsh-consciousness",
       "description": "提供长期记忆核心和多种工具，通过统一页面及兼容端点保存检索用户记忆。"
-    },
-    {
-      "full_name": "Lh1314-China/dsh-firefly-simulator-lh",
-      "description": "崩铁流萤同人世界模拟器：世界与副本管理、逐句演绎、分层记忆、世界线偏离面板，支持 SillyTavern 角色卡导入导出"
     },
     {
       "full_name": "mexiaosqwq/dsh-web-mobile",
@@ -877,16 +913,8 @@
       "description": "扫码复用豆包账号登录态，接入对话、工作任务与生图模型，并实时展示剩余额度"
     },
     {
-      "full_name": "2710586329/dsh-qq",
-      "description": "把QQ私聊群聊接入同一对话前端，支持语音图片、表情、点赞和会话隔离"
-    },
-    {
       "full_name": "xrn1997/dsh-novel",
       "description": "在界面中嵌入小说阅读功能，支持阅读电子书内容以作休闲消遣"
-    },
-    {
-      "full_name": "zemul/dsh-video-preview",
-      "description": "在侧边栏直接预览常见视频文件，内联播放并拖动进度条"
     },
     {
       "full_name": "elvisw/dsh-plugin-magic-context",
@@ -1009,10 +1037,6 @@
       "description": "每个会话都能记住要点、管理技能、审查自己的工作，还能合并重复技能、清理闲置技能。"
     },
     {
-      "full_name": "CN751/dsh-repo-memory",
-      "description": "为仓库建本地符号索引：大纲、检索、读函数体、追引用，并可导出 AGENTS.md"
-    },
-    {
       "full_name": "Awenforever/dsh-multiview",
       "description": "把二到四个实时会话并排显示，每个窗格都是可交互的完整聊天"
     },
@@ -1029,20 +1053,8 @@
       "description": "在设置页面展示账户余额信息，让用户无需离开宿主即可查看用量相关状态"
     },
     {
-      "full_name": "Sauomore/dsh-hsh64",
-      "description": "接管上下文压缩并把被压原文编码进本机索引：会话只留一行指针，agent 按词检索定位取回原句，索引与模型都不上传"
-    },
-    {
       "full_name": "songoao25/dsh-chatgpt-sub",
       "description": "通过官方 OAuth 绑定 ChatGPT 账号，在对话中调用订阅额度内的模型并管理登录态"
-    },
-    {
-      "full_name": "zhaoqiminggg/dsh-approval-translator",
-      "description": "把权限审批弹窗翻译成大白话，解释审批内容与风险"
-    },
-    {
-      "full_name": "Infinity-cheng/dsh-prompt-editor",
-      "description": "输入框旁「增强」按钮：把草稿改写成可执行任务说明，流式预览加确定性事实校验，失败回退原文，确认才替换"
     },
     {
       "full_name": "higekibaka/dsh-vertex-argon",
@@ -1099,10 +1111,6 @@
     {
       "full_name": "feigo313/dsh-structured",
       "description": "每条实质回复首句给结论，内容用表格 / 清单 / 步骤排出来；按会话用 /structured 开关。"
-    },
-    {
-      "full_name": "Zmang-Tech/dsh-reverse-engine",
-      "description": "REA 逆向工作台：侧栏控制台对接 274 项本地分析操作，并给 Agent 提供工具桥与一键 MCP 注册"
     },
     {
       "full_name": "Airmetro/dsh-update-checker",
@@ -1165,16 +1173,8 @@
       "description": "把本机已登录的 Claude Code CLI 作为模型来源，支持会话续接、审批、回退和远程工作区"
     },
     {
-      "full_name": "PerryLink/dsh-locator",
-      "description": "建立跨平台全盘文件索引，以毫秒级速度搜索文件，并提供工具接口和搜索面板"
-    },
-    {
       "full_name": "sheenisme/dsh-conversation-sync",
       "description": "从 Claude Code、Codex 等工具导入会话并与 DSH 双向同步，本地与 SSH 远程主机、跳板机同等支持"
-    },
-    {
-      "full_name": "m1khal3v/dsh-openrouter-sync-models",
-      "description": "让OpenRouter模型列表与其官方目录保持同步，含账号预设"
     },
     {
       "full_name": "dougen/dsh-deepseek-usage",
