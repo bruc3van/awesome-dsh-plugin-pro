@@ -18530,20 +18530,6 @@
       "verified_date": "2026-11-21",
       "verified_via": "README@master"
     },
-    "achatesray/dsh-workspace-auto-sort": {
-      "packages": [
-        {
-          "profile": "default",
-          "source": "npm:dsh-workspace-auto-sort",
-          "command": "dsh plugin add dsh-workspace-auto-sort",
-          "install": "dsh-workspace-auto-sort"
-        }
-      ],
-      "status": "readme-verified",
-      "verified_date": "2026-12-25",
-      "verified_via": "README@main",
-      "verified_by": "ci-auto"
-    },
     "achenglinus/dsh-linus-brand": {
       "packages": [
         {
@@ -51855,20 +51841,6 @@
       "verified_date": "2026-11-21",
       "verified_via": "README@main"
     },
-    "brianmoney/dsh-codex-usage-panel": {
-      "packages": [
-        {
-          "profile": "default",
-          "install": "https://github.com/brianmoney/dsh-codex-usage-panel",
-          "source": "github:brianmoney/dsh-codex-usage-panel",
-          "command": "dsh plugin --profile default add github:brianmoney/dsh-codex-usage-panel"
-        }
-      ],
-      "status": "readme-verified",
-      "verified_date": "2026-11-21",
-      "verified_via": "review",
-      "verified_by": "review"
-    },
     "bricika/dsh-quota-dashboard": {
       "packages": [
         {
@@ -55333,19 +55305,6 @@
           "install": "https://github.com/callmesoul/deepseek-kanban-plugin",
           "source": "github:callmesoul/deepseek-kanban-plugin",
           "command": "dsh plugin --profile desktop add \"github:callmesoul/deepseek-kanban-plugin\""
-        }
-      ],
-      "status": "readme-verified",
-      "verified_date": "2026-11-21",
-      "verified_via": "README@main"
-    },
-    "callqh/dsh-codex-oauth": {
-      "packages": [
-        {
-          "profile": "web",
-          "install": "https://github.com/callqh/dsh-codex-oauth",
-          "source": "github:callqh/dsh-codex-oauth",
-          "command": "dsh plugin --profile web add github:callqh/dsh-codex-oauth"
         }
       ],
       "status": "readme-verified",
@@ -61382,20 +61341,6 @@
       "status": "repo-fallback",
       "verified_date": "2026-12-14",
       "verified_via": "manifest@package.json#dsh @main",
-      "verified_by": "ci-auto"
-    },
-    "chb2060/dsh-qwen-websearch-fallback": {
-      "packages": [
-        {
-          "profile": "web",
-          "source": "npm:dsh-qwen-websearch-fallback",
-          "command": "dsh plugin --profile web add dsh-qwen-websearch-fallback",
-          "install": "dsh-qwen-websearch-fallback"
-        }
-      ],
-      "status": "readme-verified",
-      "verified_date": "2026-12-22",
-      "verified_via": "README@main",
       "verified_by": "ci-auto"
     },
     "chc-1986/dsh-session-suite": {
@@ -182389,20 +182334,6 @@
       "verified_via": "review",
       "verified_by": "review"
     },
-    "kevinxie024/dsh-orphan-cleaner": {
-      "packages": [
-        {
-          "profile": "web",
-          "source": "github:Kevinxie024/dsh-orphan-cleaner",
-          "install": "https://github.com/Kevinxie024/dsh-orphan-cleaner",
-          "command": "dsh plugin --profile web add github:Kevinxie024/dsh-orphan-cleaner"
-        }
-      ],
-      "status": "repo-fallback",
-      "verified_date": "2026-12-25",
-      "verified_via": "manifest@472a4778e30d",
-      "note": "README 未提供可用的安装命令；按已核验来源写入跟踪式目标，每日重新核验并把线上输出固定到精确版本或 commit。"
-    },
     "kevinzhangnothing/dsh-context-saver": {
       "packages": [
         {
@@ -272439,20 +272370,6 @@
       "status": "readme-verified",
       "verified_date": "2026-12-23",
       "verified_via": "README + Git commit"
-    },
-    "rayadesune/deepseek-harness-chat-billing": {
-      "packages": [
-        {
-          "profile": "web",
-          "install": "@rayadesu/dsh-billing",
-          "source": "npm:@rayadesu/dsh-billing",
-          "command": "dsh plugin --profile web add @rayadesu/dsh-billing"
-        }
-      ],
-      "status": "readme-verified",
-      "verified_date": "2026-11-21",
-      "verified_via": "review",
-      "verified_by": "review"
     },
     "rayafriandion/dsh-oc-tui": {
       "packages": [
@@ -417065,6 +416982,89 @@
       ],
       "status": "readme-verified",
       "verified_date": "2026-11-18",
+      "verified_via": "review",
+      "verified_by": "review"
+    },
+    "achatesray/dsh-workspace-tools": {
+      "packages": [
+        {
+          "profile": "default",
+          "source": "npm:dsh-workspace-auto-sort",
+          "command": "dsh plugin add dsh-workspace-auto-sort",
+          "install": "dsh-workspace-auto-sort"
+        }
+      ],
+      "status": "readme-verified",
+      "verified_date": "2026-12-25",
+      "verified_via": "README@main",
+      "verified_by": "ci-auto"
+    },
+    "brianmoney/dsh-subscription-usage": {
+      "packages": [
+        {
+          "profile": "default",
+          "install": "https://github.com/brianmoney/dsh-subscription-usage",
+          "source": "github:brianmoney/dsh-subscription-usage",
+          "command": "dsh plugin --profile default add github:brianmoney/dsh-subscription-usage"
+        }
+      ],
+      "status": "readme-verified",
+      "verified_date": "2026-11-21",
+      "verified_via": "review",
+      "verified_by": "review"
+    },
+    "callqh/dsh-subscription-oauth": {
+      "packages": [
+        {
+          "profile": "web",
+          "install": "https://github.com/callqh/dsh-subscription-oauth",
+          "source": "github:callqh/dsh-subscription-oauth",
+          "command": "dsh plugin --profile web add github:callqh/dsh-subscription-oauth"
+        }
+      ],
+      "status": "readme-verified",
+      "verified_date": "2026-11-21",
+      "verified_via": "README@main"
+    },
+    "chb2060/dsh-qwen-search": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "npm:dsh-qwen-websearch-fallback",
+          "command": "dsh plugin --profile web add dsh-qwen-websearch-fallback",
+          "install": "dsh-qwen-websearch-fallback"
+        }
+      ],
+      "status": "readme-verified",
+      "verified_date": "2026-12-22",
+      "verified_via": "README@main",
+      "verified_by": "ci-auto"
+    },
+    "kevinxie024/dsh-attachment-cleaner": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:Kevinxie024/dsh-attachment-cleaner",
+          "install": "https://github.com/Kevinxie024/dsh-attachment-cleaner",
+          "command": "dsh plugin --profile web add github:Kevinxie024/dsh-attachment-cleaner"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-25",
+      "verified_via": "manifest@472a4778e30d",
+      "note": "README 未提供可用的安装命令；按已核验来源写入跟踪式目标，每日重新核验并把线上输出固定到精确版本或 commit。"
+    },
+    "rayadesune/dsh-billing": {
+      "packages": [
+        {
+          "profile": "web",
+          "install": "@rayadesu/dsh-billing",
+          "source": "npm:@rayadesu/dsh-billing",
+          "command": "dsh plugin --profile web add @rayadesu/dsh-billing"
+        }
+      ],
+      "status": "readme-verified",
+      "verified_date": "2026-11-21",
       "verified_via": "review",
       "verified_by": "review"
     }
