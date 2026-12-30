@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-29",
+  "updated_at": "2026-12-30",
   "title_zh": "编辑精选",
   "title_en": "Editor's Picks",
   "entries": [
@@ -174,7 +174,7 @@
     },
     {
       "full_name": "beacon-ai-labs/dsh-explore",
-      "description": "面向 DSH 的网页信息发现与探索插件，支持快速检索、预览与结构化整理外部内容。"
+      "description": "在 DSH 侧栏浏览 AI 互动作品，试玩小游戏、探索 3D 场景和交互图表。支持改编的作品可生成带作者和原作链接的提示词草稿。"
     },
     {
       "full_name": "keli-wen/cospan",
