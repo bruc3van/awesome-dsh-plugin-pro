@@ -39095,20 +39095,6 @@
       "verified_via": "manifest@package.json#dsh @main",
       "verified_by": "ci-auto"
     },
-    "autner/dsh-plugin-guard": {
-      "packages": [
-        {
-          "profile": "web",
-          "source": "npm:@autner/dsh-plugin-guard",
-          "command": "dsh plugin --profile web add @autner/dsh-plugin-guard",
-          "install": "@autner/dsh-plugin-guard"
-        }
-      ],
-      "status": "repo-fallback",
-      "verified_date": "2026-12-29",
-      "verified_via": "manifest@package.json (npm repository match) @main",
-      "verified_by": "ci-auto"
-    },
     "autodog875/dsh-agent-progress": {
       "packages": [
         {
@@ -66572,20 +66558,6 @@
       "status": "repo-fallback",
       "verified_date": "2026-11-27",
       "verified_via": "manifest@package.json#dsh @main",
-      "verified_by": "ci-auto"
-    },
-    "chenyuegu/dsh-prompt-optimizer": {
-      "packages": [
-        {
-          "profile": "desktop",
-          "source": "github:chenyuegu/dsh-prompt-optimizer",
-          "command": "dsh plugin --profile desktop add github:chenyuegu/dsh-prompt-optimizer",
-          "install": "https://github.com/chenyuegu/dsh-prompt-optimizer"
-        }
-      ],
-      "status": "readme-verified",
-      "verified_date": "2026-12-16",
-      "verified_via": "README@main",
       "verified_by": "ci-auto"
     },
     "chenyueqi2024/dsh-memory": {
@@ -172737,20 +172709,6 @@
       "verified_via": "manifest@a5759e938705",
       "note": "README 未提供可用的安装命令；按已核验来源写入跟踪式目标，每日重新核验并把线上输出固定到精确版本或 commit。"
     },
-    "jaminkle1337-stack/dsh-session-delete-local": {
-      "packages": [
-        {
-          "profile": "web",
-          "source": "github:jaminkle1337-stack/dsh-session-delete-local",
-          "command": "dsh plugin --profile web add github:jaminkle1337-stack/dsh-session-delete-local",
-          "install": "https://github.com/jaminkle1337-stack/dsh-session-delete-local"
-        }
-      ],
-      "status": "readme-verified",
-      "verified_date": "2026-12-29",
-      "verified_via": "README@main",
-      "verified_by": "ci-auto"
-    },
     "jamisbian/dsh-jingfang": {
       "packages": [
         {
@@ -235190,20 +235148,6 @@
       "verified_via": "review",
       "verified_by": "review"
     },
-    "luarassassin/dsh-miaotu": {
-      "packages": [
-        {
-          "profile": "web",
-          "source": "npm:dsh-miaotu",
-          "command": "dsh plugin --profile web add dsh-miaotu",
-          "install": "dsh-miaotu"
-        }
-      ],
-      "status": "readme-verified",
-      "verified_date": "2026-12-29",
-      "verified_via": "README@main",
-      "verified_by": "ci-auto"
-    },
     "luawig/dsh-cloudflare-access": {
       "packages": [
         {
@@ -259140,20 +259084,6 @@
           "source": "npm:@miorin/dsh-sidebar-brand",
           "command": "dsh plugin --profile web add @miorin/dsh-sidebar-brand",
           "install": "@miorin/dsh-sidebar-brand"
-        }
-      ],
-      "status": "repo-fallback",
-      "verified_date": "2026-12-29",
-      "verified_via": "manifest@package.json (npm repository match) @main",
-      "verified_by": "ci-auto"
-    },
-    "miorin-chan/dsh-sidebar-shortcut-swap": {
-      "packages": [
-        {
-          "profile": "web",
-          "source": "npm:@miorin/dsh-sidebar-shortcut-swap",
-          "command": "dsh plugin --profile web add @miorin/dsh-sidebar-shortcut-swap",
-          "install": "@miorin/dsh-sidebar-shortcut-swap"
         }
       ],
       "status": "repo-fallback",
@@ -436911,6 +436841,76 @@
       "verified_by": "review",
       "install_mode": "manual",
       "manual_instructions": "README 文档化 npm 名 dsh-plugin-session-trash，registry 404（corpus sweep 2026-11-21 核验）；发布后可恢复 npm 映射。"
+    },
+    "autner/dsh-compat-keeper": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "npm:@autner/dsh-plugin-guard",
+          "command": "dsh plugin --profile web add @autner/dsh-plugin-guard",
+          "install": "@autner/dsh-plugin-guard"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-29",
+      "verified_via": "manifest@package.json (npm repository match) @main",
+      "verified_by": "ci-auto"
+    },
+    "chenyuegu/dsh-prompt-atelier": {
+      "packages": [
+        {
+          "profile": "desktop",
+          "source": "github:chenyuegu/dsh-prompt-atelier",
+          "command": "dsh plugin --profile desktop add github:chenyuegu/dsh-prompt-atelier",
+          "install": "https://github.com/chenyuegu/dsh-prompt-atelier"
+        }
+      ],
+      "status": "readme-verified",
+      "verified_date": "2026-12-16",
+      "verified_via": "README@main",
+      "verified_by": "ci-auto"
+    },
+    "jaminkle1337-stack/dsh-session-delete": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:jaminkle1337-stack/dsh-session-delete",
+          "command": "dsh plugin --profile web add github:jaminkle1337-stack/dsh-session-delete",
+          "install": "https://github.com/jaminkle1337-stack/dsh-session-delete"
+        }
+      ],
+      "status": "readme-verified",
+      "verified_date": "2026-12-29",
+      "verified_via": "README@main",
+      "verified_by": "ci-auto"
+    },
+    "luarassassin/dsh-cad-drawing": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "npm:dsh-miaotu",
+          "command": "dsh plugin --profile web add dsh-miaotu",
+          "install": "dsh-miaotu"
+        }
+      ],
+      "status": "readme-verified",
+      "verified_date": "2026-12-29",
+      "verified_via": "README@main",
+      "verified_by": "ci-auto"
+    },
+    "miorin-chan/dsh-shortcut-swap": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "npm:@miorin/dsh-sidebar-shortcut-swap",
+          "command": "dsh plugin --profile web add @miorin/dsh-sidebar-shortcut-swap",
+          "install": "@miorin/dsh-sidebar-shortcut-swap"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-29",
+      "verified_via": "manifest@package.json (npm repository match) @main",
+      "verified_by": "ci-auto"
     }
   }
 }
