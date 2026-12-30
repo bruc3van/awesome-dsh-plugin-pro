@@ -12,7 +12,7 @@ test('compatibility coverage distinguishes current and older supported hosts wit
     { name: 'unconstrained', versions: [{ version: '1.0.0' }] },
   ] }
   const result = presentationQuality(index)
-  assert.equal(result.targetHostVersion, '0.4.0-rc.1')
+  assert.equal(result.targetHostVersion, '0.4.0-rc.2')
   assert.equal(result.withoutMatchingVersion, 2)
   assert.deepEqual(result.compatibilityByHost, {
     '0.2.1-rc.2': { withoutMatchingVersion: 1 },
@@ -22,6 +22,7 @@ test('compatibility coverage distinguishes current and older supported hosts wit
     '0.3.0-rc.4': { withoutMatchingVersion: 2 },
     '0.3.0-rc.5': { withoutMatchingVersion: 2 },
     '0.4.0-rc.1': { withoutMatchingVersion: 2 },
+    '0.4.0-rc.2': { withoutMatchingVersion: 2 },
   })
   assert.equal(result.withMultipleVersions, 1)
 })

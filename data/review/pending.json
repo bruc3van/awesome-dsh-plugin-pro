@@ -1,8 +1,9 @@
 {
-  "generated_at": "2026-12-30T05:44:09.643Z",
+  "generated_at": "2026-12-30T06:13:19.499Z",
   "snapshot_date": "2026-12-29",
   "pending": [],
   "missing": [
+    "byteat/dsh-workbuddy-account",
     "oscarka/pocketagents"
   ],
   "star_anomalies": {

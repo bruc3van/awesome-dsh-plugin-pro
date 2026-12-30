@@ -7,7 +7,7 @@
   },
   "dependencies": {
     "@deepseek-ai/cordis": "4.3.0",
-    "@deepseek-ai/dsh-plugin-market-index": "0.4.0-rc.1",
+    "@deepseek-ai/dsh-plugin-market-index": "0.4.0-rc.2",
     "hosted-git-info": "9.0.3",
     "resolve.exports": "2.0.3",
     "semver": "7.8.5",

@@ -3269,6 +3269,7 @@
     "ByronLeeeee/dsh-legal-dashboard": "utilities",
     "ByronYe/byron-theme": "ui-experience",
     "ByteArbor/dsh-whale-isle-wallpaper": "ui-experience",
+    "byteat/dsh-workbuddy-account": "developer-tools",
     "byteat/workbuddy-global-checkin": "agents-workflows",
     "bytedd/dsh-feishu-prompt-library": "agents-workflows",
     "byx-darwin/dsh-agent-kit": "integrations-sharing",
@@ -4163,6 +4164,7 @@
     "CJYLZS/dsh-task-inbox": "multi-agents",
     "cjz-wr/background-plugin": "ui-experience",
     "cjz-wr/dsh-tray": "ui-experience",
+    "Ck-epsilon/aura": "ecosystem-resources",
     "Ck-epsilon/aura-folio": "ecosystem-resources",
     "CK-Rebi/dsh-preset-reload": "agents-workflows",
     "ck99998888/dsh-video-reader": "media-vision",
@@ -27794,8 +27796,7 @@
     "Zzzzkd/dsh-prompt-rail": "ui-experience",
     "zzzzyppp/dsh-skill-desc-zh": "ecosystem-resources",
     "ZZZZZZZ-ZZZZZ/dsh-attachment-library": "utilities",
-    "ZZZZZZZ-ZZZZZ/dsh-session-trash": "agents-workflows",
-    "Ck-epsilon/aura": "ecosystem-resources"
+    "ZZZZZZZ-ZZZZZ/dsh-session-trash": "agents-workflows"
   },
   "description_overrides": {
     "2426770445/dsh-cot-i18n": "把 DeepSeek Harness 展开的思考过程就地翻译成中文或任意目标语言，一键切回原文（上游描述尾部中文永久乱码为问号）",
@@ -33588,6 +33589,18 @@
         "右侧边栏",
         "分支对话",
         "fork"
+      ]
+    },
+    "byteat/dsh-workbuddy-account": {
+      "s": "基于 dsh-connect-workbuddy 扩展国内与国际版 WorkBuddy 模型接入，提供统一设置页、OAuth 账号池、跨区每日签到与导入导出。",
+      "k": [
+        "workbuddy",
+        "账号池",
+        "account-pool",
+        "每日签到",
+        "checkin",
+        "模型接入",
+        "oauth"
       ]
     },
     "c-interst/dsh-simdesk": {

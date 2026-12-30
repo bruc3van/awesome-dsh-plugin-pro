@@ -4638,6 +4638,7 @@
 "byronleeeee/dsh-legal-dashboard":{"s":"围绕法律事项组织工作台，结合 OCR 与文档工具处理案件材料和任务","k":["legal","案件管理","ocr","文档自动化","工作台","law"]},
 "byronye/byron-theme":{"s":"提供 One Dark 界面主题和外观设置，调整宿主页面的颜色与样式。","k":["One Dark","theme","主题","界面"]},
 "bytearbor/dsh-whale-isle-wallpaper":{"s":"为 DSH 提供壁纸库与界面样式工作台：支持本地与动态壁纸、单元素样式调整，并可读取本机 Steam 壁纸项目。","k":["壁纸","主题","wallpaper","界面样式","动态壁纸","桌面美化"]},
+"byteat/dsh-workbuddy-account":{"s":"基于 dsh-connect-workbuddy 扩展国内与国际版 WorkBuddy 模型接入，提供统一设置页、OAuth 账号池、跨区每日签到与导入导出。","k":["workbuddy","账号池","account-pool","每日签到","checkin","模型接入","oauth"]},
 "bytedd/dsh-feishu-prompt-library":{"s":"提示词知识库：从网页视频图片提取提示词，本地优先管理并自动同步飞书 Base","k":["提示词","prompt","飞书","lark","知识库"]},
 "bytedd/dsh-plugin-feishu-prompt-library":{"s":"提示词知识库：从网页视频图片提取提示词，本地优先管理并自动同步飞书 Base","k":["提示词","prompt","飞书","lark","知识库"]},
 "byteuser1977/colamd-themes":{"s":"从网页或办公文档提取排版特征，转换为 ColaMD 可使用的 CSS 主题","k":["css theme","主题开发","colamd","排版提取","皮肤","markdown"]},
