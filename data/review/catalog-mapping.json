@@ -1,342 +1,166 @@
 {
-  "generated_at": "2026-12-29T21:57:39.631Z",
+  "generated_at": "2026-12-30T21:40:39.835Z",
   "min_stars": 0,
   "scanned": 0,
   "scan_review": 0,
   "deferred_review": 0,
-  "carried_forward": 47,
+  "carried_forward": 22,
   "applied": [],
   "review": [
     {
-      "slug": "vostride/vostride",
-      "stars": 848,
-      "reason": "no install command extracted; package.json declares no dsh bundle",
-      "hint": "",
-      "candidates": []
-    },
-    {
-      "slug": "XiaoleC05/dsh-harness-engines",
-      "stars": 1,
-      "reason": "unsupported source url:https://github.com/XiaoleC05/dsh-harness-engines/releases/download/engines-v0.5.1/dsh-harness-bundle-0.5.1.tgz; package.json declares no dsh bundle",
-      "hint": "dsh plugin --profile desktop add -w \"https://github.com/XiaoleC05/dsh-harness-engines/releases/download/engines-v0.5.1/dsh-harness-bundle-0.5.1.tgz\"",
-      "candidates": [
-        "url:https://github.com/XiaoleC05/dsh-harness-engines/releases/download/engines-v0.5.1/dsh-harness-bundle-0.5.1.tgz"
-      ]
-    },
-    {
-      "slug": "231g-sudo/DshTaskProgressOverlay",
-      "stars": 0,
+      "slug": "rangwea/nicetool",
+      "stars": 63,
       "reason": "no install command extracted; no package.json",
       "hint": "",
       "candidates": []
     },
     {
-      "slug": "a-molecule-of-ATP/dsh-local-models",
-      "stars": 0,
-      "reason": "no install command extracted; package.json declares no dsh bundle",
-      "hint": "",
-      "candidates": []
-    },
-    {
-      "slug": "charlotte-lxy/dreamcatcher-dsh",
-      "stars": 0,
+      "slug": "Poplar477a/Concurrent-Pirten",
+      "stars": 2,
       "reason": "no install command extracted; no package.json",
       "hint": "",
       "candidates": []
     },
     {
-      "slug": "CM-idea/DeepSeek-DHP",
-      "stars": 0,
-      "reason": "no install command extracted; no package.json",
-      "hint": "",
-      "candidates": []
-    },
-    {
-      "slug": "gintamamadao/dsh-session-spyglass",
-      "stars": 0,
-      "reason": "command is not a concrete paste-safe `dsh plugin` invocation; package.json declares no dsh bundle",
-      "hint": "dsh plugin --profile <profile> add dsh-session-spyglass",
-      "candidates": [
-        "npm:dsh-session-spyglass"
-      ]
-    },
-    {
-      "slug": "gintamamadao/dsh-voice-sayprompt",
-      "stars": 0,
-      "reason": "command is not a concrete paste-safe `dsh plugin` invocation; package.json declares no dsh bundle",
-      "hint": "dsh plugin --profile <profile> add dsh-voice-sayprompt",
-      "candidates": [
-        "npm:dsh-voice-sayprompt"
-      ]
-    },
-    {
-      "slug": "hobbescalvin414-tech/rehearsal",
-      "stars": 0,
-      "reason": "no install command extracted; package.json declares no dsh bundle",
-      "hint": "",
-      "candidates": []
-    },
-    {
-      "slug": "jack0752168/wenshucha-legal-skills",
-      "stars": 0,
-      "reason": "no install command extracted; no package.json",
-      "hint": "",
-      "candidates": []
-    },
-    {
-      "slug": "laglangyue/chat-prd-html",
-      "stars": 0,
-      "reason": "no install command extracted; package.json declares no dsh bundle",
-      "hint": "",
-      "candidates": []
-    },
-    {
-      "slug": "Lijiajin95/ForgeLoop",
-      "stars": 0,
-      "reason": "no install command extracted; package.json declares no dsh bundle",
-      "hint": "",
-      "candidates": []
-    },
-    {
-      "slug": "lingda-ai/skyport-kit",
-      "stars": 0,
-      "reason": "npm @lingda-ai/dsh-plugin-skyport-kit belongs to lingdawork/dsh-plugin-skyport-kit; package.json declares no dsh bundle",
-      "hint": "dsh plugin add @lingda-ai/dsh-plugin-skyport-kit",
-      "candidates": [
-        "npm:@lingda-ai/dsh-plugin-skyport-kit"
-      ]
-    },
-    {
-      "slug": "lingsheng-master/dsh-yuniang-overlay",
+      "slug": "9liuyun9/DSH-moneycount",
       "stars": 0,
       "reason": "README unreachable on main",
       "hint": ""
     },
     {
-      "slug": "lingsheng-master/dsh-yuniang-voice",
+      "slug": "Akazugi/dsh-memory-summary",
       "stars": 0,
-      "reason": "README unreachable on main",
-      "hint": ""
+      "reason": "no install command extracted; package.json declares no dsh bundle",
+      "hint": "dsh plugin --profile web add <发布包路径>/dsh-memory-summary-0.1.2.tgz",
+      "candidates": []
     },
     {
-      "slug": "Linmuzi9156/dsh-hybrid-shell",
+      "slug": "AoiNyanko/NekoTunnel",
+      "stars": 0,
+      "reason": "unsupported source url:https://github.com/AoiNyanko/NekoTunnel/releases/download/v0.2.1/dsh-nekotunnel.tgz; package.json declares no dsh bundle",
+      "hint": "dsh plugin --profile web add https://github.com/AoiNyanko/NekoTunnel/releases/download/v0.2.1/dsh-nekotunnel.tgz",
+      "candidates": [
+        "url:https://github.com/AoiNyanko/NekoTunnel/releases/download/v0.2.1/dsh-nekotunnel.tgz"
+      ]
+    },
+    {
+      "slug": "enenlhh/dsh-plugins",
+      "stars": 0,
+      "reason": "command is not a concrete paste-safe `dsh plugin` invocation; no package.json",
+      "hint": "dsh plugin --profile <profile名> add \"github:enenlhh/dsh-plugins#path:/dsh-usage-state\"",
+      "candidates": [
+        "github:enenlhh/dsh-plugins#path:/dsh-usage-state"
+      ]
+    },
+    {
+      "slug": "flyer103/dsh-work",
+      "stars": 0,
+      "reason": "npm package @flyer103/dsh-work does not exist; package.json declares no dsh bundle",
+      "hint": "dsh plugin --profile desktop add @flyer103/dsh-work",
+      "candidates": [
+        "npm:@flyer103/dsh-work"
+      ]
+    },
+    {
+      "slug": "koiTAT/shared-memo",
       "stars": 0,
       "reason": "no install command extracted; no package.json",
       "hint": "",
       "candidates": []
     },
     {
-      "slug": "Lionad-Morotar/dsh-plugins",
+      "slug": "Mikefwj/dsh-ZhiBai-harness",
+      "stars": 0,
+      "reason": "no install command extracted; package.json declares no dsh bundle",
+      "hint": "dsh plugin --profile desktop add <绝对路径> 。三个包都带自己的 manifest、客户端、locale 与运行资产。已在 Windows DSH Desktop 0.3.0-rc.4 验证；DSH 处于快速迭代期，其他版本的兼容性由该版本插件 API 决定。",
+      "candidates": []
+    },
+    {
+      "slug": "mindmuxai/mindmux-plugin",
+      "stars": 0,
+      "reason": "no install command extracted; no package.json",
+      "hint": "",
+      "candidates": []
+    },
+    {
+      "slug": "mjnhmd/dsh-zspace",
+      "stars": 0,
+      "reason": "no install command extracted; no package.json",
+      "hint": "",
+      "candidates": []
+    },
+    {
+      "slug": "mm24trg2gy-star/dsh-plugin-publish",
+      "stars": 0,
+      "reason": "no install command extracted; no package.json",
+      "hint": "",
+      "candidates": []
+    },
+    {
+      "slug": "Molikailoveu/xianyu-im-assistant",
       "stars": 0,
       "reason": "no install command extracted; package.json declares no dsh bundle",
       "hint": "",
       "candidates": []
     },
     {
-      "slug": "lisongxuan/dsh-codex-workflow",
+      "slug": "MonSp/dsh-onto",
       "stars": 0,
       "reason": "no install command extracted; no package.json",
       "hint": "",
       "candidates": []
     },
     {
-      "slug": "litingyes/dsh-plugins",
+      "slug": "Morpho0610/dsh-memory",
       "stars": 0,
       "reason": "no install command extracted; no package.json",
       "hint": "",
       "candidates": []
     },
     {
-      "slug": "little3tar/dsh-backup",
+      "slug": "MorrisonEX/vega-memory-architecture",
       "stars": 0,
       "reason": "no install command extracted; no package.json",
       "hint": "",
       "candidates": []
     },
     {
-      "slug": "liu203569820-cpu/dsh-hotspot-collector",
-      "stars": 0,
-      "reason": "no install command extracted; no package.json",
-      "hint": "",
-      "candidates": []
-    },
-    {
-      "slug": "liu203569820-cpu/solo-cockpit",
-      "stars": 0,
-      "reason": "no install command extracted; no package.json",
-      "hint": "",
-      "candidates": []
-    },
-    {
-      "slug": "liupengyang-1008/dsh-plugin-development",
-      "stars": 0,
-      "reason": "no install command extracted; no package.json",
-      "hint": "dsh plugin add 安装，也不进入任何 DSH profile；它帮你产出的那个 dsh.bundle 包，才是能装进 DSH 的东西。",
-      "candidates": []
-    },
-    {
-      "slug": "liuyun847/dsh-coordinator-suite",
+      "slug": "MosBot-AI/weave",
       "stars": 0,
       "reason": "no install command extracted; package.json declares no dsh bundle",
-      "hint": "dsh plugin add 并让它自动加入了 bundles ，重新跑一次安装器即可清理。",
+      "hint": "dsh plugin --profile web add \"$PWD/out/dsh-plugin-weave-0.2.0-rc.1.tgz\" --ignore-scripts",
       "candidates": []
     },
     {
-      "slug": "liuyun847/dsh-plugins",
+      "slug": "moshenspirit/dsh-superagent-windows-setup",
+      "stars": 0,
+      "reason": "no install command extracted; no package.json",
+      "hint": "",
+      "candidates": []
+    },
+    {
+      "slug": "MPFF0104/dsh-plugin-dev-mpff",
+      "stars": 0,
+      "reason": "no install command extracted; no package.json",
+      "hint": "",
+      "candidates": []
+    },
+    {
+      "slug": "N5Tar/chonky-fish",
       "stars": 0,
       "reason": "no install command extracted; package.json declares no dsh bundle",
       "hint": "",
       "candidates": []
     },
     {
-      "slug": "lolkekjopgargon/dsh-work-space",
+      "slug": "NachoGPT7007/dsh-plugin-defense",
       "stars": 0,
       "reason": "no install command extracted; no package.json",
       "hint": "",
       "candidates": []
     },
     {
-      "slug": "LOWRUI/google-rust-style",
-      "stars": 0,
-      "reason": "no install command extracted; no package.json",
-      "hint": "",
-      "candidates": []
-    },
-    {
-      "slug": "lplalbert/deepseekhermes-codex-bridge",
-      "stars": 0,
-      "reason": "no install command extracted; no package.json",
-      "hint": "",
-      "candidates": []
-    },
-    {
-      "slug": "luckyunhao/dsh-memory-wbh",
-      "stars": 0,
-      "reason": "no install command extracted; no package.json",
-      "hint": "",
-      "candidates": []
-    },
-    {
-      "slug": "LuminariSoftwares/stack-guardian",
-      "stars": 0,
-      "reason": "no install command extracted; no package.json",
-      "hint": "",
-      "candidates": []
-    },
-    {
-      "slug": "luoyukun3-oss/gh-my-posts",
-      "stars": 0,
-      "reason": "no install command extracted; no package.json",
-      "hint": "",
-      "candidates": []
-    },
-    {
-      "slug": "Lutra23/dsh-forge-context",
-      "stars": 0,
-      "reason": "no install command extracted; package.json declares no dsh bundle",
-      "hint": "",
-      "candidates": []
-    },
-    {
-      "slug": "luxiaosen1995/dsh-zhiku",
-      "stars": 0,
-      "reason": "no install command extracted; package.json declares no dsh bundle",
-      "hint": "dsh plugin add 首次 exit 0（无需 exact-version 豁免）；② 崩溃遗留 job 在重启后首个 plan_batch / start_batch 前完成队列初始化（ await queue.init() + getActiveBatchBvids 防御性初始化），自动 key/计划正确排除在跑 BV，计划 empty 补 inFlightJobIds ；③ 插件侧 ",
-      "candidates": []
-    },
-    {
-      "slug": "lvy-jsd/dsh-tool-ultra",
-      "stars": 0,
-      "reason": "no install command extracted; package.json declares no dsh bundle",
-      "hint": "dsh plugin --profile web add @lvy-jsd/dsh-tool-ultra-core @lvy-jsd/dsh-tool-ultra-classifier-rules",
-      "candidates": []
-    },
-    {
-      "slug": "lvzhuojun/dsh-companion-memory",
-      "stars": 0,
-      "reason": "no install command extracted; package.json declares no dsh bundle",
-      "hint": "dsh plugin --profile <你的 profile> add ./dsh-her-life-<版本>.tgz",
-      "candidates": []
-    },
-    {
-      "slug": "LwaitY/labview-agent-plugin",
-      "stars": 0,
-      "reason": "no install command extracted; no package.json",
-      "hint": "dsh plugin --profile desktop add \"<仓库绝对路径>/dsh-plugin-labview\" ，重启 DSH 并新开会话 → 见 [dsh-plugin-labview/INSTALL.md](dsh-plugin-labview/INSTALL.md) |",
-      "candidates": []
-    },
-    {
-      "slug": "lwwwj/dsh-whale-widget-naiwa-role",
-      "stars": 0,
-      "reason": "no install command extracted; no package.json",
-      "hint": "",
-      "candidates": []
-    },
-    {
-      "slug": "lx00924-lx/dsh-type-text",
-      "stars": 0,
-      "reason": "no install command extracted; package.json declares no dsh bundle",
-      "hint": "",
-      "candidates": []
-    },
-    {
-      "slug": "maanfa/dsh-plugins",
-      "stars": 0,
-      "reason": "no install command extracted; package.json declares no dsh bundle",
-      "hint": "",
-      "candidates": []
-    },
-    {
-      "slug": "maburykh-gif/dsh-plugins",
-      "stars": 0,
-      "reason": "no install command extracted; package.json declares no dsh bundle",
-      "hint": "",
-      "candidates": []
-    },
-    {
-      "slug": "MapleAllen/Aura-Translation",
-      "stars": 0,
-      "reason": "no install command extracted; package.json declares no dsh bundle",
-      "hint": "",
-      "candidates": []
-    },
-    {
-      "slug": "Matrevi/awesome-tdx-finance-toolbox",
-      "stars": 0,
-      "reason": "no install command extracted; package.json declares no dsh bundle",
-      "hint": "dsh plugin --profile web add \"$PWD/dist/dsh-tdx-finance-toolbox-1.0.0.tgz\"",
-      "candidates": []
-    },
-    {
-      "slug": "MaxEvansLiuer/dsh-window-control",
-      "stars": 0,
-      "reason": "no install command extracted; no package.json",
-      "hint": "",
-      "candidates": []
-    },
-    {
-      "slug": "MaybeMeibeMaybi/dsh-lan-remote-access",
-      "stars": 0,
-      "reason": "no install command extracted; package.json declares no dsh bundle",
-      "hint": "dsh plugin --profile web add \"file:E:/dsh-vendor/dsh-entry-startup\"",
-      "candidates": []
-    },
-    {
-      "slug": "mcsweb/dsh-plugin-team-chat",
-      "stars": 0,
-      "reason": "no install command extracted; package.json declares no dsh bundle",
-      "hint": "dsh plugin --profile team add <путь> .",
-      "candidates": []
-    },
-    {
-      "slug": "mengxiaoxian/lookover",
-      "stars": 0,
-      "reason": "no install command extracted; no package.json",
-      "hint": "dsh plugin --profile desktop add dsh-bubble@0.3.5 dsh-look@0.1.1",
-      "candidates": []
-    },
-    {
-      "slug": "miaokingsoft/Doomsday-Game-ember-radio-skill",
+      "slug": "navasfj/dsh-voz-es",
       "stars": 0,
       "reason": "no install command extracted; no package.json",
       "hint": "",
