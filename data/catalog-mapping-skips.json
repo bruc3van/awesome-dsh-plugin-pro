@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-29",
+  "updated_at": "2026-12-30",
   "entries": {
     "daha1216/dsh-adult-tension": {
       "reason": "Agent Skill（原生 SKILL）：`skill/adult-tension/` 含 SKILL.md + references + 运行时，安装方式是把该目录复制进 ~/.dsh/skills/，没有 cordis 插件或 dsh bundle 清单",
@@ -969,6 +969,30 @@
     "lidongjmx/dsh-plugins": {
       "reason": "DSH 插件目录聚合静态网站（Vite + React 前端与爬虫脚本），用于索引 GitHub dsh-plugin topic 仓库，不是可安装的 DSH 插件。",
       "date": "2026-12-29"
+    },
+    "vostride/vostride": {
+      "reason": "generic QA agent CLI/MCP monorepo with no DSH plugin bundle or DSH install path",
+      "date": "2026-12-30"
+    },
+    "laglangyue/chat-prd-html": {
+      "reason": "agent skill and standalone CLI only (no dsh.bundle or DSH plugin install path)",
+      "date": "2026-12-30"
+    },
+    "little3tar/dsh-backup": {
+      "reason": "agent skill and standalone Node CLI only (no package.json or dsh.bundle)",
+      "date": "2026-12-30"
+    },
+    "liupengyang-1008/dsh-plugin-development": {
+      "reason": "development-time agent skill only; README explicitly states it is not an installable DSH plugin",
+      "date": "2026-12-30"
+    },
+    "lowrui/google-rust-style": {
+      "reason": "agent skill only (SKILL.md + references, no package.json or dsh.bundle)",
+      "date": "2026-12-30"
+    },
+    "miaokingsoft/doomsday-game-ember-radio-skill": {
+      "reason": "skill pack and Octop skill wrapper only (plugin.yaml kind: skill, no package.json or dsh.bundle)",
+      "date": "2026-12-30"
     }
   }
 }

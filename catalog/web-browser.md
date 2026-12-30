@@ -6,7 +6,7 @@ DSH 插件全量目录的「网页与浏览器（A–M）」分册 / The "Web & 
 
 - 本册收录 / Entries in this volume: **677**
 - 快照日期 / Snapshot date: **2026-12-29 UTC**
-- 最近人工复核 / Last review merge: **2026-12-29**
+- 最近人工复核 / Last review merge: **2026-12-30**
 
 | Project | Description | Language | Stars | License | Updated |
 | --- | --- | --- | ---: | --- | --- |

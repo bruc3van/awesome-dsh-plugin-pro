@@ -4,9 +4,9 @@ DSH 插件全量目录的「生态与资源」分册 / The "Ecosystem & Resource
 
 [← 目录总览 / Catalog index](../CATALOG.md) · [中文首页](../README.md) · [English home](../README_EN.md) · [Star Top 200](../TOP200.md) · [JSON data](../data/repositories.json)
 
-- 本册收录 / Entries in this volume: **2028**
+- 本册收录 / Entries in this volume: **2039**
 - 快照日期 / Snapshot date: **2026-12-29 UTC**
-- 最近人工复核 / Last review merge: **2026-12-29**
+- 最近人工复核 / Last review merge: **2026-12-30**
 
 | Project | Description | Language | Stars | License | Updated |
 | --- | --- | --- | ---: | --- | --- |
@@ -254,6 +254,7 @@ DSH 插件全量目录的「生态与资源」分册 / The "Ecosystem & Resource
 | [REALOIYO/dsh-plugin-market](https://github.com/REALOIYO/dsh-plugin-market) | DSH plugin market index (format 1): a self-hosted, auto-refreshed index of installable DeepSeek Harness bundles discovered from npm. | JavaScript | 5 | — | 2026-11-06 |
 | [STARDUSTLC666/dsh-suite](https://github.com/STARDUSTLC666/dsh-suite) | 一次为 DeepSeek Harness 安装 18 个插件，涵盖邮件、日历、文献、演示、音视频、开发运维与团队通知。支持按需启用和统一升级。 | JavaScript | 5 | MIT | 2026-12-25 |
 | [sunshine-lang/dsh-plugins](https://github.com/sunshine-lang/dsh-plugins) | Unified portal for DeepSeek Harness plugins by sunshine-lang: dsh-weather, dsh-pdf, dsh-plugin-template | — | 5 | — | 2026-09-12 |
+| [sunyonghuan/saynextor](https://github.com/sunyonghuan/saynextor) | Saynextor · 预言未来的人  开口，就能指挥这台电脑。 一位住在桌面里的语音助理：听得懂你说话，看得见你的世界，动得了你的双手。 | C# | 5 | — | 2026-12-29 |
 | [theoneLee/deepseek-harness-sdk-go](https://github.com/theoneLee/deepseek-harness-sdk-go) | Go SDK for driving DeepSeek Harness | Go | 5 | MIT | 2026-11-09 |
 | [Toukaiteio/dsh-plugin-installer](https://github.com/Toukaiteio/dsh-plugin-installer) | A marketplace plugin to quickly integrate your DeepSeek Harness into the GitHub plugin ecosystem. | JavaScript | 5 | MIT | 2026-10-21 |
 | [tuogusa/dsh-skill-manager](https://github.com/tuogusa/dsh-skill-manager) | DeepSeek Harness 技能管理器：扫描/删除/撤回/检查更新技能，支持 GitHub/Gitee Release（host + client 一体包） | JavaScript | 5 | MIT | 2026-11-28 |
@@ -317,6 +318,7 @@ DSH 插件全量目录的「生态与资源」分册 / The "Ecosystem & Resource
 | [zhn1100/dsh-forge](https://github.com/zhn1100/dsh-forge) | Reproducible DeepSeek Harness plugin development environment | TypeScript | 4 | MIT | 2026-11-04 |
 | [15828148/dsh-portable-launcher](https://github.com/15828148/dsh-portable-launcher) | One-click portable launcher for DeepSeek Harness (dsh) Web UI on Windows. Auto-installs Node.js and dsh with China mirror fallback, 3-stage progress with retries and resume, zero-download fast path when ready. No admin needed. | Batchfile | 3 | MIT | 2026-10-23 |
 | [444136347/dsh-capability-discovery](https://github.com/444136347/dsh-capability-discovery) | DeepSeek Harness 多源能力发现、排序与风险检查｜Multi-source capability discovery, ranking, and risk inspection for plugins, skills, MCP servers, and agents. | JavaScript | 3 | Apache-2.0 | 2026-09-05 |
+| [4x1ons/dsh-plugin-update-center](https://github.com/4x1ons/dsh-plugin-update-center) | 尊重 DSH 原始风格的插件更新插件：侧边栏检查/排队更新、快照回滚、卸载残留清理 | JavaScript | 3 | MIT | 2026-12-18 |
 | [AIcivilization/dsh-pick](https://github.com/AIcivilization/dsh-pick) | DSH 插件选型助手：把 dshmarket、dsh-plugin-shop、官方和 npm 的 3 万多个插件合成一个榜，去噪排名、AI 精选、一键安装，插件作者可领 README 排名徽章。Pick the right DeepSeek Harness plugin from 30k+. | JavaScript | 3 | MIT | 2026-12-10 |
 | [AKS1st/dsh-skill-manager](https://github.com/AKS1st/dsh-skill-manager) | DSH web plugin: a Skill Manager page in the settings panel browsing system / user / workspace / preset skills, with file-tree editing, zip import/export, and delete (system skills read-only). | TypeScript | 3 | MIT | 2026-11-27 |
 | [arch3rPro/Skills-Space](https://github.com/arch3rPro/Skills-Space) | Desktop application for discovering, installing, and managing skills across AI agents, powered by Tauri and the original skills CLI. | Rust | 3 | MIT | 2026-11-17 |
@@ -674,6 +676,9 @@ DSH 插件全量目录的「生态与资源」分册 / The "Ecosystem & Resource
 | [dshcrate/dsh-crate](https://github.com/dshcrate/dsh-crate) | DSH 可视化插件市场插件：在 DeepSeek Harness 里逛 dshcrate.com 目录，一键复制安装命令 | TypeScript | 1 | MIT | 2026-11-25 |
 | [DshMarketPlace/dsh-plugin-radar](https://github.com/DshMarketPlace/dsh-plugin-radar) | Userscript: marks DeepSeek Harness plugins on GitHub and npm, with the install command that actually works | JavaScript | 1 | MIT | 2026-09-12 |
 | [dshplugin-me/dsh-plugin-radar](https://github.com/dshplugin-me/dsh-plugin-radar) | Find DSH plugins by asking in plain language, then security-scan them before install | JavaScript | 1 | NOASSERTION | 2026-09-17 |
+| [duma520/dsh-auto-upgrade](https://github.com/duma520/dsh-auto-upgrade) | DSH 桌面端自动升级插件：官方 feed 检查 → 三重校验 → 备份 → 静默安装 → 重启 → 升级 CLI 与官方插件 → 终验，支持一键回滚 | JavaScript | 1 | MIT | 2026-12-29 |
+| [duma520/dsh-skill-fast](https://github.com/duma520/dsh-skill-fast) | DSH 技能发现提速插件：并发读取 SKILL.md、跨会话内存缓存、跨重启磁盘缓存，并在技能文件变化时自动失效。 | JavaScript | 1 | MIT | 2026-12-29 |
+| [duma520/dsh-skill-manager](https://github.com/duma520/dsh-skill-manager) | DSH 技能管理插件：在 DSH 内查看、搜索、多选把本地技能安全移入备份并原位恢复、导入本地技能，还能从 GitHub 技能源仓库在线安装/卸载技能，所有移出可恢复。 | JavaScript | 1 | BSD-3-Clause | 2026-12-29 |
 | [duxingxiake3/dsh-plugin-market](https://github.com/duxingxiake3/dsh-plugin-market) | Plugin Market for DeepSeek Harness: discover, vet and install DSH plugins from inside DSH. | JavaScript | 1 | MIT | 2026-10-02 |
 | [duyanta123/dsh-preset-scaffold](https://github.com/duyanta123/dsh-preset-scaffold) | DeepSeek Harness Agent 预设：从零搭建标准化、可运行、可验证的项目骨架（架构师人设 + 六套模板资产 + 严格初始化流程）。 | JavaScript | 1 | MIT | 2026-11-24 |
 | [Dynesshely/Deepseek-Harness-Plus](https://github.com/Dynesshely/Deepseek-Harness-Plus) | A monorepo for self-developed DeepSeek Harness plugins: WakaTime tracking, Portara route insights, session alerts, /btw side threads, draggable files, and long-running convergence checks. | JavaScript | 1 | MIT | 2026-12-19 |
@@ -871,6 +876,7 @@ DSH 插件全量目录的「生态与资源」分册 / The "Ecosystem & Resource
 | [Oreo2408/dsh-workspace-plugin-manager](https://github.com/Oreo2408/dsh-workspace-plugin-manager) | Per-workspace plugin sets for DeepSeek Harness: floating plugin table with folders, a not-added pool, cut/copy/paste, switch prompts and restart notices. | JavaScript | 1 | MIT | 2026-11-15 |
 | [oxygenaaaaa/dsh-desktop](https://github.com/oxygenaaaaa/dsh-desktop) | DeepSeek Harness as a Windows desktop app — one-click install, ready to use | JavaScript | 1 | — | 2026-08-14 |
 | [p83765295-sys/gamelike-plugin-manage](https://github.com/p83765295-sys/gamelike-plugin-manage) | DSH 插件管理器：设置→插件管理。插件安装/卸载/禁用/更新，插件包导入导出，Agent 预设清理。 | TypeScript | 1 | MIT | 2026-08-16 |
+| [PerryLink/dsh-desk-migrate](https://github.com/PerryLink/dsh-desk-migrate) | 5-step guarded migrator from Cursor, WorkBuddy, and OpenClaw to DSH with plaintext secret stripping and full rollback | TypeScript | 1 | Apache-2.0 | 2026-12-29 |
 | [pwping/dsh-power-launch](https://github.com/pwping/dsh-power-launch) | DSH桌面启动器插件，双击桌面快捷方式启动dsh Web UI，不需要每次打开终端手动输入命令 | TypeScript | 1 | MIT | 2026-10-03 |
 | [q2316367743/dsh-plugin-manager](https://github.com/q2316367743/dsh-plugin-manager) | dsh 插件管理器 | TypeScript | 1 | Apache-2.0 | 2026-08-16 |
 | [Qidianyan/dsh-dev](https://github.com/Qidianyan/dsh-dev) | DeepSeek Harness 扩展开发脚手架：dshdev CLI（agent preset / 插件 bundle / MCP 一键生成与校验）+ Claude Code 中文导航 Skill。Complements official tutorials, no restating. | Python | 1 | MIT | 2026-08-20 |
@@ -1262,6 +1268,7 @@ DSH 插件全量目录的「生态与资源」分册 / The "Ecosystem & Resource
 | [fan969690/dsh-web-plugins](https://github.com/fan969690/dsh-web-plugins) | 🧩 DSH 模块中心开源框架:右侧模块化桌面,宫格排布任意模块,自定义尺寸 1x1~2x6,长按拖动换位,开放模块协议(插件注册即显示)+ 插件社区 + Agent 社区(270 中文预设) | JavaScript | 0 | — | 2026-09-12 |
 | [Fangwenky/dsh-update-helper](https://github.com/Fangwenky/dsh-update-helper) | Safe upgrade copilot &amp; plugin compatibility manager for DeepSeek Harness (DSH) — pre-flight compatibility checks, plugin state management, safe DSH &amp; plugin updates, and rollback protection. | TypeScript | 0 | MIT | 2026-12-26 |
 | [fanyingnie2163663/dsh-safe-check](https://github.com/fanyingnie2163663/dsh-safe-check) | 安检官（Safe Check）：一键纯只读体检本机已装 DSH 插件与技能，揪出裸奔本地接口、明文凭据、Skill 提示词注入与暗藏广告，并提供本地开发发版自检；0 Agent 工具、零写盘、不联网。 | JavaScript | 0 | MIT | 2026-12-26 |
+| [FaustDream/dsh-local-plugins](https://github.com/FaustDream/dsh-local-plugins) | DSH 自用插件仓库（monorepo）：集中维护本地工具合集 dsh-local-suite 等 DeepSeek Harness 插件 | JavaScript | 0 | — | 2026-12-29 |
 | [federicobuilds/dsh-workbench](https://github.com/federicobuilds/dsh-workbench) | 28 plugins for DeepSeek Harness | JavaScript | 0 | AGPL-3.0 | 2026-11-14 |
 | [feely0208/dsh-ecosystem-radar](https://github.com/feely0208/dsh-ecosystem-radar) | DSH 插件：把生态雷达快照做成面板 —— 近 7 天新增 / 行业供给 / 每日增量报告 | JavaScript | 0 | MIT | 2026-10-30 |
 | [feely0208/dsh-legal-hub](https://github.com/feely0208/dsh-legal-hub) | 深鲸法律台：DSH 侧栏里的法律工具集中入口，一个面板打开合同体检/引用核验/合规文书/中文排版 | JavaScript | 0 | MIT | 2026-11-28 |
@@ -1311,6 +1318,7 @@ DSH 插件全量目录的「生态与资源」分册 / The "Ecosystem & Resource
 | [GIN0076/dsh-install-review](https://github.com/GIN0076/dsh-install-review) | Pre-install review gate for DeepSeek Harness plugins: audit, approve the change plan, backup, then install（插件装前审查） | JavaScript | 0 | MIT | 2026-10-01 |
 | [ginxiu0330-sketch/dsh-plugin-doctor](https://github.com/ginxiu0330-sketch/dsh-plugin-doctor) | Read-only health check for a DSH profile: plugin upgrade status, DSH compatibility, patch overrides and shadowed skills. | JavaScript | 0 | MIT | 2026-11-18 |
 | [github-yousen/dsh-plugins](https://github.com/github-yousen/dsh-plugins) | Personal DeepSeek Harness plugins in one repository: browser control, novel writing, session bridge, model sync, task orchestration and quizzes. | JavaScript | 0 | MIT | 2026-12-04 |
+| [Glasscomet/dsh-plugin-update-assistant](https://github.com/Glasscomet/dsh-plugin-update-assistant) | DSH plugin update assistant: startup update checks with a count notification, per-plugin Update buttons, and Update all on the Plugins page. | JavaScript | 0 | MIT | 2026-12-29 |
 | [glimmer-hey/skill-center](https://github.com/glimmer-hey/skill-center) | 技能中心：内置 69 个本地化 open-pstack 技能的 DeepSeek Harness 可视化技能管理插件 | TypeScript | 0 | MIT | 2026-12-17 |
 | [GoForIt-2026/dsh-skills-cn](https://github.com/GoForIt-2026/dsh-skills-cn) | DeepSeek Harness 技能管理插件：中文名 + 中文说明对照已安装技能，按来源分组、列宽可拖动、批量删除进回收站、一键插入斜杠命令。离线、无依赖、无构建。 | JavaScript | 0 | MIT | 2026-11-15 |
 | [GongYuanCaiJi/dsh-claude-code-templates](https://github.com/GongYuanCaiJi/dsh-claude-code-templates) | Claude Code 技能模板库（claude-code-templates 移植，897 个 SKILL.md） | Python | 0 | MIT | 2026-12-17 |
@@ -1616,6 +1624,7 @@ DSH 插件全量目录的「生态与资源」分册 / The "Ecosystem & Resource
 | [nlw258000nlw/dsh-crystal](https://github.com/nlw258000nlw/dsh-crystal) | DSH 的大管家插件：一键体检与自动修复、能力台账、记忆体检、桌宠与提醒总线、插件按需调度、QQ 桥联动。 | PowerShell | 0 | MIT | 2026-11-20 |
 | [nmhwsygxb/dsh-tools](https://github.com/nmhwsygxb/dsh-tools) | DeepSeek Harness 工具包：自选组件一键安装（远程执行/执行前自动审核/GitHub/联网研究/本地git发布/沙箱逃生/Bug知识库/Blender/上下文压缩/自愈启动器）。组件独立、无个人信息、凭据安装时输入。 | JavaScript | 0 | — | 2026-09-22 |
 | [NmouZh/dsh-mattpocock-skills](https://github.com/NmouZh/dsh-mattpocock-skills) | Matt Pocock's agent skills (mattpocock/skills 1.2.3) as a self-contained DeepSeek Harness plugin: 35 vendored skills + a DSH adaptation layer (58 hand-written rules, 29 mechanical slash normalisations, all occurrence-checked at load) + a model-facing dsh-workflow guide. | JavaScript | 0 | MIT | 2026-09-12 |
+| [No1ssr/dsh-whaledock](https://github.com/No1ssr/dsh-whaledock) | WhaleDock: a system-tray launcher and pm2 console for DeepSeek Harness (DSH) Web | JavaScript | 0 | MIT | 2026-12-29 |
 | [nosleep00/dsh-github-radar](https://github.com/nosleep00/dsh-github-radar) | Right-sidebar radar that turns the current session into five relevant GitHub repositories, each with a one-line Chinese summary, the reason it was picked and an install command. | TypeScript | 0 | GPL-3.0 | 2026-11-18 |
 | [nuolingmo/dsh-market-notes](https://github.com/nuolingmo/dsh-market-notes) | 给 dshmarket 里还没有备注的已安装插件自动写一句中文备注（dshmarket 插件市场的扩展插件） | JavaScript | 0 | MIT | 2026-10-23 |
 | [nwasvsad/dsh-plugin-market](https://github.com/nwasvsad/dsh-plugin-market) | Custom DSH plugin market index for dsh-task-plan and dsh-task-digest | — | 0 | — | 2026-10-24 |
@@ -1907,6 +1916,7 @@ DSH 插件全量目录的「生态与资源」分册 / The "Ecosystem & Resource
 | [wxlei2004/dsh-plugins](https://github.com/wxlei2004/dsh-plugins) | DeepSeek Harness plugins collection | JavaScript | 0 | — | 2026-09-30 |
 | [wy7779/dsh-plugin-autoupdater](https://github.com/wy7779/dsh-plugin-autoupdater) | DeepSeek Harness plugin: checks installed plugins for newer npm releases, updates them automatically, and falls back to uninstall + reinstall when an in-place upgrade is refused. | JavaScript | 0 | MIT | 2026-10-29 |
 | [wyb587285-dot/git-ai-tracker](https://github.com/wyb587285-dot/git-ai-tracker) | GitHub AI repo tracker: star ratings, growth leaderboard, Markdown reports and web dashboard. | JavaScript | 0 | MIT | 2026-08-31 |
+| [wyy542719087-web/dsh-fatfish-guard](https://github.com/wyy542719087-web/dsh-fatfish-guard) | 肥鱼魔王护 · Fatfish Guard \| Windows plugin for DeepSeek Harness (DSH) Creator mode. 插件启停存档、风险二次确认和离线救援。Activation history, risk confirmation and offline undo. | JavaScript | 0 | MIT | 2026-12-29 |
 | [wzvx/dsh-market-dog](https://github.com/wzvx/dsh-market-dog) | One sentence, your Plugins. | JavaScript | 0 | MIT | 2026-12-18 |
 | [x-man97/dsh-config-cloud](https://github.com/x-man97/dsh-config-cloud) | DSH plugin preview: sync the current profile's cordis.patch.yml to a user-owned WebDAV vault. | JavaScript | 0 | — | 2026-12-28 |
 | [x3416067-bit/dsh-plugin-restart-prompt](https://github.com/x3416067-bit/dsh-plugin-restart-prompt) | DSH 插件变动后提示「重启 DSH」，一键静默重启（无黑框），并可展开本次改动差异。 | JavaScript | 0 | MIT | 2026-10-22 |
@@ -1944,6 +1954,7 @@ DSH 插件全量目录的「生态与资源」分册 / The "Ecosystem & Resource
 | [xushilianzhuren/dsh-hello-pipeline](https://github.com/xushilianzhuren/dsh-hello-pipeline) | 流水线实测件：发布全链路验证用的最小插件，可随时忽略或卸载 | JavaScript | 0 | — | 2026-10-30 |
 | [xushilianzhuren/dsh-market-plus](https://github.com/xushilianzhuren/dsh-market-plus) | 插件市场Plus：解决'只有一句话简介、不装不知道功能'——点开插件即渲染GitHub完整README（免安装看效果）+应用市场式详情页（星数/克隆/更新时间/仓库直链）；保留推荐/搜索/分类/热门标签/排序/收藏/已装/已发布全功能，读同一份市场缓存零迁移。 | JavaScript | 0 | — | 2026-11-01 |
 | [xushilianzhuren/dsh-zhishen-pack](https://github.com/xushilianzhuren/dsh-zhishen-pack) | 智神实用全家桶：15个DSH实用插件一键打包（自媒体/审计/日常三场景），清单文件一键安装 | — | 0 | — | 2026-10-31 |
+| [xxgA717/dsh-workspace-skills](https://github.com/xxgA717/dsh-workspace-skills) | DeepSeek Harness plugin: manage workspace and user-level skills in marketplace-style tiles, with notes, workspace assignment, duplicate merging, and on-demand Chinese translation. | JavaScript | 0 | MIT | 2026-12-29 |
 | [xytlx/LXDSHPlugins](https://github.com/xytlx/LXDSHPlugins) | 20 independent plugins for DeepSeek Harness Web · 20 款实用插件，含中英文说明和实装截图 | JavaScript | 0 | MIT | 2026-12-26 |
 | [Y-King666/my-dsh-plugins](https://github.com/Y-King666/my-dsh-plugins) | DeepSeek Harness 插件合集：dsh-safe-upgrade（升级前兼容预检）、dsh-global-prompt（用户级 AGENTS.md 编辑） | JavaScript | 0 | MIT | 2026-10-31 |
 | [Y2ggg/dsh-plugins](https://github.com/Y2ggg/dsh-plugins) | Plugins for DeepSeek Harness: task notifications, session tools, token cost, and workspace status. | JavaScript | 0 | MIT | 2026-12-22 |

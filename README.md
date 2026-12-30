@@ -46,48 +46,48 @@
 ## 🗺️ 生态全景
 
 <!-- dsh:panorama:start -->
-截至 2026-12-29 共收录 **39293** 个经核实的仓库。它们长这样：
+截至 2026-12-29 共收录 **39620** 个经核实的仓库。它们长这样：
 
 ```mermaid
 mindmap
-  root((DSH 插件生态 39293))
-    界面与体验 · 9812
+  root((DSH 插件生态 39620))
+    界面与体验 · 9879
       用量与计费面板
       侧边栏工作台
       皮肤与桌面宠物
       通知与输入增强
-    Agent 自动化与工作流 · 6608
+    Agent 自动化与工作流 · 6655
       会话与上下文管理
       定时循环与事件唤醒
       审批、预算与检查点
-    开发者工具 · 6208
+    开发者工具 · 6256
       Git 与 diff
       模型网关与密钥
       调试与诊断
-    实用工具与其他 · 4398
+    实用工具与其他 · 4449
       文件与编码
       格式转换
-    知识与研究 · 2729
+    知识与研究 · 2765
       知识库与跨会话记忆
       深度研究
       学术与数学
-    设计媒体与视觉 · 2703
+    设计媒体与视觉 · 2722
       图片理解与 OCR
       设计画布与 UI 还原
       语音合成与识别
-    集成与分享 · 2331
+    集成与分享 · 2356
       会话导入与分享
       远程访问
       IM 与外部集成
-    生态与资源 · 2028
+    生态与资源 · 2039
       插件市场与注册表
       技能库与插件管家
       开发模板与脚手架
-    多 Agent 编排协作 · 1290
+    多 Agent 编排协作 · 1310
       子代理与编排看板
       舰队与团队协作
       角色分工与任务验收
-    网页与浏览器 · 1186
+    网页与浏览器 · 1189
       浏览器桥接与页面操作
       网页搜索与引用
       归档与网页取证
@@ -356,14 +356,14 @@ mindmap
 
 | 项目 | 简介 | 创建日期 |
 | --- | --- | --- |
-| [mini-yifan/dsh-orb-cordis](https://github.com/mini-yifan/dsh-orb-cordis) | 双轨 Agent 悬浮球插件：前台 Computer Use 实时操控桌面应用，长耗时编码任务派发后台会话，支持本地语音唤醒与播报。 | 2026-09-28 |
-| [Arata08/dsh-vibe-study](https://github.com/Arata08/dsh-vibe-study) | 面向 DSH 的 AI 助教插件：共建学习大纲、分节授课、批改作业，并由插件持久化记录事实与安排间隔复习。 | 2026-12-06 |
-| [0xtangping/dsh-enterprise-hub](https://github.com/0xtangping/dsh-enterprise-hub) | 自托管多租户企业 AI 中台插件：提供飞书 OAuth、组织 RBAC、需求生命周期技能包、Docker 沙箱与受控 MCP。 | 2026-12-27 |
-| [Darvinini-Xray/dsh-whale-trace](https://github.com/Darvinini-Xray/dsh-whale-trace) | 鲸探长离线诊断插件：追踪 DSH 插件启停状态、排查启动错误并对比两次运行日志差异。 | 2026-12-25 |
-| [sophie007w/dsh-file-annotations](https://github.com/sophie007w/dsh-file-annotations) | 文件批注与原文溯源插件：右侧预览 Markdown/Word/PDF/Excel/PPT，划词引用到对话并支持点击历史消息跳转原文。 | 2026-12-28 |
-| [sysusicily/dsh-agent-delegate](https://github.com/sysusicily/dsh-agent-delegate) | 外部编码代理委派插件：从 DSH 派发任务至 Claude Code、Codex、Cursor、WorkBuddy 等 CLI，提供实时状态卡、内联审批与差异抽屉。 | 2026-12-26 |
-| [sysusicily/dsh-cloudoc](https://github.com/sysusicily/dsh-cloudoc) | 云文档按需读取插件：输入 `#` 即可在 DSH 内浏览、引用并读取腾讯文档、金山文档与飞书文档，无需企业授权。 | 2026-12-27 |
-| [traxinu/dsh-semantica](https://github.com/traxinu/dsh-semantica) | 本地知识图谱层插件：在本地构建实体关系与决策图谱，支持文档解析、可选 OCR、草稿审核与 GraphRAG 混合检索。 | 2026-12-28 |
+| [peturgeorgievv-factory/postfast-mcp](https://github.com/peturgeorgievv-factory/postfast-mcp) | PostFast 社交平台 MCP 插件：连接托管 MCP 服务并附带 5 个技能，支持在对话中编排、定时发布与管理 11 个社交平台内容及评论。 | 2026-02-28 |
+| [Alanine-gH/dsh-huaweicloud-connect](https://github.com/Alanine-gH/dsh-huaweicloud-connect) | 华为云模型接入插件：复用 CodeArts 与 OfficeAce 桌面客户端本地登录态，经回环代理将模型接入 DSH。 | 2026-10-18 |
+| [elaina10175/yuyu-dsh-v3](https://github.com/elaina10175/yuyu-dsh-v3) | 本地优先 AI 伴侣插件：内置 SQLite 混合向量记忆、人物手帐、多模态模型中心及零焦点微信 4.x 收发桥接。 | 2026-12-04 |
+| [Ye-LuoSheng/AgentTraceViewer](https://github.com/Ye-LuoSheng/AgentTraceViewer) | 执行轨迹查看器插件：本地解析 DSH、Antigravity 与 Codex 会话日志，可视化执行图谱、时间线、Token 与改动文件。 | 2026-12-25 |
+| [Darvinini-Xray/dsh-keep-or-redo](https://github.com/Darvinini-Xray/dsh-keep-or-redo) | 需求变更核对插件：对照会话记录与当前文件标出保留或待重做改动，生成续做草稿并回填输入框。 | 2026-12-28 |
+| [Poplar477a/Concurrent-Pirten](https://github.com/Poplar477a/Concurrent-Pirten) | 并发开发调度插件：支持 DSH 与 Codex CLI，提供隔离工作槽、Git 补丁核对、调用审计与监控面板。 | 2026-12-29 |
+| [aidc-lab/dsh-my-email](https://github.com/aidc-lab/dsh-my-email) | 多账号邮件客户端插件：左侧栏集成同步、AI 摘要、待回复识别、本地草稿与需审批批量整理。 | 2026-12-28 |
+| [chemglyph/chemglyph](https://github.com/chemglyph/chemglyph) | 化学结构渲染插件：通过远程 MCP 接入化学结构式、反应式与机理图绘制，支持 SVG/PNG 输出与结构校验。 | 2026-08-13 |
 
 
 ## 📣 作者自荐
@@ -395,7 +395,7 @@ mindmap
 - **市场数据（npm feed）：** [awesome-dsh-plugin-feed](https://www.npmjs.com/package/awesome-dsh-plugin-feed) 发布 `market-catalog-v4.json`（schema 4 紧凑目录：含安装状态与映射、官方订阅及编辑精选）和 `packages.json`（安装映射源）；由 `scripts/safe-market-catalog.mjs` 投影、`publish-npm-feed.mjs` 打包，国内经 npmmirror 镜像分发。schema 3 已下线。字段见下游的[消费协议](https://github.com/bruc3van/dsh-market-pro/blob/master/docs/market-json-spec.md)。
 - **中文默认，中英双语：** 普通用户可以直接理解，英文读者也有独立入口。
 
-截至 2026-12-29，全量目录收录 **39293** 个仓库、**47** 种主要语言；其中 **36253** 个声明了许可证，**38741** 个未归档且未禁用（目录随审核合并更新，最新统计以 [CATALOG.md](./CATALOG.md) 为准）。
+截至 2026-12-29，全量目录收录 **39620** 个仓库、**47** 种主要语言；其中 **36543** 个声明了许可证，**39068** 个未归档且未禁用（目录随审核合并更新，最新统计以 [CATALOG.md](./CATALOG.md) 为准）。
 
 ## ⚠️ 使用与安全
 
