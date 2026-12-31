@@ -27,7 +27,7 @@
 import { readFile } from 'node:fs/promises';
 import { dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { installRef, isPasteSafeCommand } from './readme-install.mjs';
+import { installRef, isPasteSafeCommand, npmBase } from './readme-install.mjs';
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const strictSnapshot = process.argv.includes('--strict-snapshot');
@@ -93,6 +93,7 @@ const stringList = (entry, key, slug) => {
 };
 
 let packageCount = 0;
+const npmClaims = new Map();
 
 const canonicalPackageObject = (pkg) => JSON.stringify(
   Object.keys(pkg ?? {})
@@ -204,6 +205,17 @@ for (const [slug, entry] of Object.entries(entries)) {
         if (kind === 'github' && !snapshotNames.has(payload.split('#')[0].toLowerCase())) {
           warnings.push(`${where}: github source ${payload} is not in the snapshot (cross-org / renamed source?)`);
         }
+        if (kind === 'npm') {
+          const base = npmBase(payload).toLowerCase();
+          if (base) {
+            let claims = npmClaims.get(base);
+            if (!claims) {
+              claims = new Set();
+              npmClaims.set(base, claims);
+            }
+            claims.add(slug);
+          }
+        }
       }
     }
   }
@@ -220,6 +232,15 @@ for (const [slug, entry] of Object.entries(entries)) {
   }
   if (marketExcludedNames.has(slug)) {
     warnings.push(`${slug}: market-excluded repo — recorded, but it will not appear in the market catalog`);
+  }
+}
+
+for (const [npmName, slugs] of [...npmClaims.entries()].sort((a, b) => a[0].localeCompare(b[0]))) {
+  if (slugs.size <= 1) continue;
+  const list = [...slugs].sort();
+  const owners = new Set(list.map((slug) => slug.split('/')[0]));
+  if (owners.size > 1) {
+    errors.push(`npm:${npmName}: claimed by multiple owners (${list.join(', ')}) — an npm package must not map to unrelated repositories`);
   }
 }
 

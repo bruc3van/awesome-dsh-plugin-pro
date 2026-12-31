@@ -114,3 +114,42 @@ test('exact duplicate package objects hard-fail', async (t) => {
   assert.notEqual(res.status, 0);
   assert.match(res.stderr, /alice\/live-plugin packages\[1\]: exact duplicate of packages\[0\]/);
 });
+
+test('cross-owner duplicate npm targets hard-fail while same-owner monorepo sharing passes', async (t) => {
+  const npmEntry = (pkg) => ({
+    status: 'readme-verified',
+    verified_date: '2026-12-31',
+    verified_via: 'README',
+    packages: [{
+      profile: 'web',
+      source: `npm:${pkg}`,
+      install: pkg,
+      command: `dsh plugin --profile web add ${pkg}`,
+    }],
+  });
+
+  const conflictRoot = await makeFixture(t, {
+    packages: {
+      'alice/foo': npmEntry('shared-pkg'),
+      'bob/foo-patch': npmEntry('shared-pkg@next'),
+    },
+    curated: { excluded_repos: {}, market_exclusions: {} },
+    repositories: [{ full_name: 'alice/foo' }, { full_name: 'bob/foo-patch' }],
+    approved: { 'alice/foo': '2026-12-01', 'bob/foo-patch': '2026-12-01' },
+  });
+  const conflict = runValidator(conflictRoot);
+  assert.notEqual(conflict.status, 0);
+  assert.match(conflict.stderr, /npm:shared-pkg: claimed by multiple owners \(alice\/foo, bob\/foo-patch\)/);
+
+  const sameOwnerRoot = await makeFixture(t, {
+    packages: {
+      'alice/foo': npmEntry('mono-pkg'),
+      'alice/monorepo': npmEntry('mono-pkg'),
+    },
+    curated: { excluded_repos: {}, market_exclusions: {} },
+    repositories: [{ full_name: 'alice/foo' }, { full_name: 'alice/monorepo' }],
+    approved: { 'alice/foo': '2026-12-01', 'alice/monorepo': '2026-12-01' },
+  });
+  const sameOwner = runValidator(sameOwnerRoot);
+  assert.equal(sameOwner.status, 0, sameOwner.stderr);
+});

@@ -50,7 +50,7 @@ test('github slug normalization ignores git suffix, plus and case', () => {
   assert.equal(githubSlugFromUrl('https://example.com/Owner/Demo'), '')
 })
 
-test('identity accepts matching repository URL, package name or README target', () => {
+test('identity accepts matching repository URL, package name or README target, and rejects conflicting repository/homepage URLs', () => {
   assert.equal(
     identityClear('Owner/Demo', npmPlugin('other', { repository: { url: 'https://github.com/Owner/Demo' } })).ok,
     true,
@@ -61,6 +61,31 @@ test('identity accepts matching repository URL, package name or README target', 
     true,
   )
   assert.equal(identityClear('Owner/Demo', npmPlugin('@acme/tool')).ok, false)
+
+  // Regression: when npm metadata explicitly points to another repository,
+  // neither a matching README prerequisite command nor a same-name repository
+  // may override ownership.
+  const foreignByReadme = identityClear(
+    'C163q/dsh-bili-upstream-proxy-patch',
+    npmPlugin('billion-context', { repository: { url: 'git+https://github.com/ranxianglei/billion-context.git' } }),
+    ['billion-context@0.1.219'],
+  )
+  assert.equal(foreignByReadme.ok, false)
+  assert.match(foreignByReadme.basis, /ranxianglei\/billion-context/)
+
+  const foreignByName = identityClear(
+    'OtherOwner/demo',
+    npmPlugin('demo', { repository: { url: 'https://github.com/Owner/demo' } }),
+    ['demo'],
+  )
+  assert.equal(foreignByName.ok, false)
+
+  const foreignByHomepage = identityClear(
+    'OtherOwner/demo',
+    npmPlugin('demo', { homepage: 'https://github.com/Owner/demo#readme' }),
+    ['demo'],
+  )
+  assert.equal(foreignByHomepage.ok, false)
 })
 
 test('unconstrained Git and matching npm become applyable mappings; incompatible ranges do not', () => {
@@ -325,6 +350,42 @@ test('admission gate isolates malformed, duplicate, or excluded proposals withou
   assert.equal(result.packages.entries['owner/duplicate'], undefined)
   assert.equal(result.packages.entries['owner/excluded'], undefined)
   assert.deepEqual(result.rejected.map((item) => item.repository), ['Owner/Mismatched', 'Owner/Duplicate', 'Owner/Excluded'])
+
+  const conflictResult = applyProposals(
+    {
+      schema_version: 1,
+      entries: {
+        'alice/demo': {
+          packages: [{ profile: 'web', source: 'npm:demo', install: 'demo', command: 'dsh plugin --profile web add demo' }],
+          status: 'readme-verified',
+          verified_date: '2026-12-01',
+          verified_via: 'README',
+        },
+      },
+    },
+    [
+      {
+        repository: 'Bob/demo-companion',
+        decision: 'apply',
+        packages: [{ profile: 'web', source: 'npm:demo@next', install: 'demo@next', command: 'dsh plugin --profile web add demo@next' }],
+        status: 'readme-verified',
+        verified_via: 'README',
+      },
+      {
+        repository: 'Alice/demo-monorepo',
+        decision: 'apply',
+        packages: [{ profile: 'web', source: 'npm:demo', install: 'demo', command: 'dsh plugin --profile web add demo' }],
+        status: 'readme-verified',
+        verified_via: 'README',
+      },
+    ],
+    '2026-12-31',
+  )
+  assert.deepEqual(conflictResult.applied, ['Alice/demo-monorepo'])
+  assert.equal(conflictResult.packages.entries['bob/demo-companion'], undefined)
+  assert.equal(conflictResult.rejected.length, 1)
+  assert.equal(conflictResult.rejected[0].repository, 'Bob/demo-companion')
+  assert.match(conflictResult.rejected[0].reason, /already mapped to another owner \(alice\/demo\)/)
 })
 
 test('compactEvidenceRecord preserves all fields needed for host-upgrade offline replay', () => {

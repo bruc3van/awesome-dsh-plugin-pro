@@ -43,13 +43,30 @@ export function githubSlugFromUrl(value) {
 export function identityClear(fullName, plugin, readmeTargets = []) {
   const slug = String(fullName).toLowerCase()
   const [owner, repo] = slug.split('/')
-  const urls = [
+  const repoUrls = [
     plugin?.repository?.url,
     typeof plugin?.repository === 'string' ? plugin.repository : '',
-    plugin?.homepage,
   ]
-  if (urls.some((url) => githubSlugFromUrl(url) === slug))
-    return { ok: true, basis: 'npm repository/homepage matches GitHub slug' }
+  const repoSlugs = repoUrls.map(githubSlugFromUrl).filter(Boolean)
+  if (repoSlugs.length > 0) {
+    if (repoSlugs.includes(slug)) {
+      return { ok: true, basis: 'npm repository/homepage matches GitHub slug' }
+    }
+    return {
+      ok: false,
+      basis: `npm repository points to a different repository (${repoSlugs[0]})`,
+    }
+  }
+  const homepageSlug = githubSlugFromUrl(plugin?.homepage)
+  if (homepageSlug) {
+    if (homepageSlug === slug) {
+      return { ok: true, basis: 'npm repository/homepage matches GitHub slug' }
+    }
+    return {
+      ok: false,
+      basis: `npm homepage points to a different repository (${homepageSlug})`,
+    }
+  }
   const name = plugin?.name || ''
   const base = npmBase(name).toLowerCase()
   if (name && (base === repo || base === `@${owner}/${repo}` || base === slug))
@@ -322,6 +339,20 @@ export function evidenceProposals(records, { mapped, eligible, skipNames = new S
 export function applyProposals(packages, proposals, date, { excludedNames } = {}) {
   if (!DATE.test(date)) throw new Error('verified_date must be YYYY-MM-DD')
   const entries = { ...packages.entries }
+  const npmOwners = new Map()
+  const recordNpmOwner = (slug, pkgs) => {
+    const owner = slug.split('/')[0]
+    for (const pkg of pkgs ?? []) {
+      if (typeof pkg?.source !== 'string' || !pkg.source.startsWith('npm:')) continue
+      const base = npmBase(pkg.source.slice(4)).toLowerCase()
+      if (!base) continue
+      if (!npmOwners.has(base)) npmOwners.set(base, new Map())
+      npmOwners.get(base).set(owner, slug)
+    }
+  }
+  for (const [slug, record] of Object.entries(entries)) {
+    recordNpmOwner(slug.toLowerCase(), record?.packages)
+  }
   const applied = []
   const rejected = []
   for (const proposal of proposals) {
@@ -340,7 +371,25 @@ export function applyProposals(packages, proposals, date, { excludedNames } = {}
       rejected.push({ repository: proposal.repository, reason: check.reason, packages: proposal.packages })
       continue
     }
+    const owner = key.split('/')[0]
+    let conflict = ''
+    for (const pkg of candidate.packages) {
+      if (typeof pkg?.source !== 'string' || !pkg.source.startsWith('npm:')) continue
+      const base = npmBase(pkg.source.slice(4)).toLowerCase()
+      const existingOwners = npmOwners.get(base)
+      if (!existingOwners) continue
+      const otherEntry = [...existingOwners.entries()].find(([existingOwner]) => existingOwner !== owner)
+      if (otherEntry) {
+        conflict = `npm:${base} is already mapped to another owner (${otherEntry[1]})`
+        break
+      }
+    }
+    if (conflict) {
+      rejected.push({ repository: proposal.repository, reason: conflict, packages: proposal.packages })
+      continue
+    }
     entries[key] = candidate
+    recordNpmOwner(key, candidate.packages)
     applied.push(proposal.repository)
   }
   return {

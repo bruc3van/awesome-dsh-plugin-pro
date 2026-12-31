@@ -198,7 +198,10 @@ export function buildSafeMarketCatalog(state, packages, index, report, indexRaw,
     if (!match) continue
     const key = match[1].replace(/\.git$/, '').toLowerCase()
     const words = searchByRepo.get(key) ?? new Set()
-    for (const word of [plugin.name, ...Object.values(plugin.title ?? {}), ...(plugin.metadata?.keywords ?? [])]) words.add(word)
+    const titleWords = typeof plugin.title === 'string'
+      ? [plugin.title]
+      : Object.values(plugin.title ?? {})
+    for (const word of [plugin.name, ...titleWords, ...(plugin.metadata?.keywords ?? [])]) words.add(word)
     searchByRepo.set(key, words)
     if (plugin.icon && !iconsByRepo.has(key)) iconsByRepo.set(key, plugin.icon)
     if (Array.isArray(plugin.versions) && plugin.versions.some((v) => v?.source?.type === 'npm')) {

@@ -171,6 +171,10 @@ test('V4 compact catalog attributes shared npm package downloads only to the ver
   assert.equal(bySlug.get('rison114514/dsh-endfield-ui')?.dw, undefined, 'companion repo must not inherit dsh-better-sidebar downloads')
   assert.ok((bySlug.get('shanliuling/dsh-image-gen')?.dw ?? 0) > 0, 'owner keeps dsh-image-gen downloads')
   assert.equal(bySlug.get('leemancheung/dsh-image-gen')?.dw, undefined, 'non-owner repo must not inherit dsh-image-gen downloads')
+
+  const bili = catalog.entries.find((row) => row.full_name.toLowerCase() === 'ranxianglei/billion-context')
+  assert.ok(bili, 'expected ranxianglei/billion-context in catalog')
+  assert.ok(!bili.keywords?.includes('b'), 'string plugin.title must not be split into single-character keywords')
 })
 
 test('ecosystem block is hydrated from snapshot metadata and preserved in schema 4', async () => {
