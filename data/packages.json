@@ -42357,26 +42357,6 @@
       "verified_via": "README@main",
       "verified_by": "ci-auto"
     },
-    "b3ddd/dsh-hide-useless-conversations": {
-      "packages": [
-        {
-          "profile": "default",
-          "source": "npm:dsh-hide-useless-conversations",
-          "command": "dsh plugin add dsh-hide-useless-conversations",
-          "install": "dsh-hide-useless-conversations"
-        },
-        {
-          "profile": "default",
-          "source": "github:B3DDD/dsh-hide-useless-conversations",
-          "command": "dsh plugin add github:B3DDD/dsh-hide-useless-conversations",
-          "install": "https://github.com/B3DDD/dsh-hide-useless-conversations"
-        }
-      ],
-      "status": "readme-verified",
-      "verified_date": "2026-12-25",
-      "verified_via": "README@main",
-      "verified_by": "ci-auto"
-    },
     "b3ddd/dsh-project-workbench": {
       "packages": [
         {
@@ -57609,15 +57589,6 @@
       "verified_date": "2026-12-26",
       "verified_via": "manifest@package.json#dsh @main",
       "verified_by": "ci-auto"
-    },
-    "camik86/dsh-tarot-page": {
-      "packages": [],
-      "status": "readme-verified",
-      "verified_date": "2026-11-21",
-      "verified_via": "review",
-      "verified_by": "review",
-      "install_mode": "manual",
-      "manual_instructions": "README 文档化 npm 名 dsh-tarot-page，registry 404（corpus sweep 2026-11-21 核验）；发布后可恢复 npm 映射。"
     },
     "camplus360/agent-memory-bridge": {
       "packages": [],
@@ -126853,20 +126824,6 @@
           "source": "github:full-aigc-plugins/minimax-design-plugin",
           "command": "dsh plugin --profile web add github:full-aigc-plugins/minimax-design-plugin",
           "install": "https://github.com/full-aigc-plugins/minimax-design-plugin"
-        }
-      ],
-      "status": "repo-fallback",
-      "verified_date": "2026-12-19",
-      "verified_via": "manifest@package.json#dsh @main",
-      "verified_by": "ci-auto"
-    },
-    "full-aigc-plugins/video-factory-plugin": {
-      "packages": [
-        {
-          "profile": "web",
-          "source": "github:full-aigc-plugins/video-factory-plugin",
-          "command": "dsh plugin --profile web add github:full-aigc-plugins/video-factory-plugin",
-          "install": "https://github.com/full-aigc-plugins/video-factory-plugin"
         }
       ],
       "status": "repo-fallback",
@@ -246936,19 +246893,6 @@
       "verified_date": "2026-12-03",
       "verified_via": "README + npm registry"
     },
-    "mako-o-o/dyliving": {
-      "packages": [
-        {
-          "profile": "web",
-          "source": "npm:dsh-dy-living",
-          "install": "dsh-dy-living",
-          "command": "dsh plugin --profile web add dsh-dy-living"
-        }
-      ],
-      "status": "readme-verified",
-      "verified_date": "2026-12-30",
-      "verified_via": "README + npm registry"
-    },
     "makooslee/dsh-company": {
       "packages": [
         {
@@ -341284,20 +341228,6 @@
       "verified_via": "manifest@package.json (npm repository match) @main",
       "verified_by": "ci-auto"
     },
-    "stevendinghaocheng-cpu/dsh-skyfall": {
-      "packages": [
-        {
-          "profile": "web",
-          "source": "github:stevendinghaocheng-cpu/dsh-skyfall",
-          "command": "dsh plugin --profile web add github:stevendinghaocheng-cpu/dsh-skyfall",
-          "install": "https://github.com/stevendinghaocheng-cpu/dsh-skyfall"
-        }
-      ],
-      "status": "repo-fallback",
-      "verified_date": "2026-12-30",
-      "verified_via": "manifest@package.json#dsh @main",
-      "verified_by": "ci-auto"
-    },
     "stevenjj33/dsh-lark-cli-skills": {
       "packages": [],
       "status": "readme-verified",
@@ -380449,20 +380379,6 @@
       "status": "readme-verified",
       "verified_date": "2026-12-25",
       "verified_via": "README@main",
-      "verified_by": "ci-auto"
-    },
-    "usey95/dsh-plugin-code-city": {
-      "packages": [
-        {
-          "profile": "web",
-          "source": "github:usey95/dsh-plugin-code-city",
-          "command": "dsh plugin --profile web add github:usey95/dsh-plugin-code-city",
-          "install": "https://github.com/usey95/dsh-plugin-code-city"
-        }
-      ],
-      "status": "repo-fallback",
-      "verified_date": "2026-12-27",
-      "verified_via": "manifest@package.json#dsh @main",
       "verified_by": "ci-auto"
     },
     "ushio155/dsh-composer-balance": {
@@ -446387,6 +446303,90 @@
       "verified_by": "review",
       "install_mode": "manual",
       "manual_instructions": "README 文档化 npm 名 dsh-plugin-session-trash，registry 404（corpus sweep 2026-11-21 核验）；发布后可恢复 npm 映射。"
+    },
+    "b3ddd/less-context-buttons": {
+      "packages": [
+        {
+          "profile": "default",
+          "source": "npm:dsh-hide-useless-conversations",
+          "command": "dsh plugin add dsh-hide-useless-conversations",
+          "install": "dsh-hide-useless-conversations"
+        },
+        {
+          "profile": "default",
+          "source": "github:B3DDD/less-context-buttons",
+          "command": "dsh plugin add github:B3DDD/less-context-buttons",
+          "install": "https://github.com/B3DDD/less-context-buttons"
+        }
+      ],
+      "status": "readme-verified",
+      "verified_date": "2026-12-25",
+      "verified_via": "README@main",
+      "verified_by": "ci-auto"
+    },
+    "camik86/dsh-astra-tarot-page": {
+      "packages": [],
+      "status": "readme-verified",
+      "verified_date": "2026-11-21",
+      "verified_via": "review",
+      "verified_by": "review",
+      "install_mode": "manual",
+      "manual_instructions": "README 文档化 npm 名 dsh-tarot-page，registry 404（corpus sweep 2026-11-21 核验）；发布后可恢复 npm 映射。"
+    },
+    "full-aigc-plugins/video-shotcraft-plugin": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:full-aigc-plugins/video-shotcraft-plugin",
+          "command": "dsh plugin --profile web add github:full-aigc-plugins/video-shotcraft-plugin",
+          "install": "https://github.com/full-aigc-plugins/video-shotcraft-plugin"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-19",
+      "verified_via": "manifest@package.json#dsh @main",
+      "verified_by": "ci-auto"
+    },
+    "mako-o-o/dsh-dy-living": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "npm:dsh-dy-living",
+          "install": "dsh-dy-living",
+          "command": "dsh plugin --profile web add dsh-dy-living"
+        }
+      ],
+      "status": "readme-verified",
+      "verified_date": "2026-12-30",
+      "verified_via": "README + npm registry"
+    },
+    "stevendinghaocheng-cpu/dsh-skyfall-npu": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:stevendinghaocheng-cpu/dsh-skyfall-npu",
+          "command": "dsh plugin --profile web add github:stevendinghaocheng-cpu/dsh-skyfall-npu",
+          "install": "https://github.com/stevendinghaocheng-cpu/dsh-skyfall-npu"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-30",
+      "verified_via": "manifest@package.json#dsh @main",
+      "verified_by": "ci-auto"
+    },
+    "usey95/dsh-plugin-git-city": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:Usey95/dsh-plugin-git-city",
+          "command": "dsh plugin --profile web add github:Usey95/dsh-plugin-git-city",
+          "install": "https://github.com/Usey95/dsh-plugin-git-city"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-27",
+      "verified_via": "manifest@package.json#dsh @main",
+      "verified_by": "ci-auto"
     }
   }
 }
