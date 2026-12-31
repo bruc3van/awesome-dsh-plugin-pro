@@ -46,48 +46,48 @@ No extra plugin required — add the curated index directly to DSH's built-in Di
 ## 🗺️ Ecosystem at a glance
 
 <!-- dsh:panorama:start -->
-As of 2026-12-30 the catalog lists **39,566** verified repositories. Here is the shape of it:
+As of 2026-12-30 the catalog lists **39,879** verified repositories. Here is the shape of it:
 
 ```mermaid
 mindmap
-  root((DSH ecosystem 39566))
-    UI and experience · 9859
+  root((DSH ecosystem 39879))
+    UI and experience · 9936
       Usage and billing panels
       Sidebar workbenches
       Skins and desktop pets
       Notifications and input
-    Agents automation workflows · 6645
+    Agents automation workflows · 6709
       Session and context management
       Scheduled loops and event wakeups
       Approval budget and checkpoints
-    Developer tools · 6248
+    Developer tools · 6289
       Git and diff
       Model gateways and keys
       Debugging and diagnostics
-    Utilities and more · 4447
+    Utilities and more · 4481
       Files and encodings
       Format conversion
-    Knowledge and research · 2762
+    Knowledge and research · 2784
       Knowledge bases and cross-session memory
       Deep research
       Academia and math
-    Design media and vision · 2722
+    Design media and vision · 2744
       Image understanding and OCR
       Design canvas and UI restoration
       Speech synthesis and recognition
-    Integrations and sharing · 2357
+    Integrations and sharing · 2376
       Chat import and sharing
       Remote access
       IM and external integrations
-    Ecosystem and resources · 2037
+    Ecosystem and resources · 2049
       Plugin markets and registries
       Skill libraries and plugin managers
       Templates and scaffolds
-    Multi-agent orchestration · 1302
+    Multi-agent orchestration · 1319
       Subagents and orchestration boards
       Fleets and agent teams
       Role division and acceptance checks
-    Web and browser · 1187
+    Web and browser · 1192
       Browser bridge and page control
       Web search with citations
       Archiving and web forensics
@@ -356,14 +356,14 @@ Screened recent projects, updated from time to time:
 
 | Project | Description | Created |
 | --- | --- | --- |
-| [peturgeorgievv-factory/postfast-mcp](https://github.com/peturgeorgievv-factory/postfast-mcp) | PostFast MCP plugin bundling a hosted MCP server and 5 skills to schedule, publish, and manage posts and comments across 11 social platforms from chat. | 2026-02-28 |
-| [Alanine-gH/dsh-huaweicloud-connect](https://github.com/Alanine-gH/dsh-huaweicloud-connect) | Connects Huawei Cloud CodeArts and OfficeAce desktop models to DSH via a local loopback proxy reusing existing logins. | 2026-10-18 |
-| [elaina10175/yuyu-dsh-v3](https://github.com/elaina10175/yuyu-dsh-v3) | Local-first AI companion plugin with SQLite hybrid vector memory, living person dossiers, a unified model center, and a zero-focus WeChat 4.x bridge. | 2026-12-04 |
-| [Ye-LuoSheng/AgentTraceViewer](https://github.com/Ye-LuoSheng/AgentTraceViewer) | Local execution trace viewer for DSH, Antigravity, and Codex logs with execution graphs, timelines, token breakdowns, and changed files. | 2026-12-25 |
-| [Darvinini-Xray/dsh-keep-or-redo](https://github.com/Darvinini-Xray/dsh-keep-or-redo) | Compares session history and local files after requirement changes to flag keep/redo edits and draft follow-up prompts without auto-sending. | 2026-12-28 |
-| [Poplar477a/Concurrent-Pirten](https://github.com/Poplar477a/Concurrent-Pirten) | Dual-host DSH and Codex CLI concurrency orchestrator offering isolated work slots, Git patch review, call auditing, and a monitoring dashboard. | 2026-12-29 |
-| [aidc-lab/dsh-my-email](https://github.com/aidc-lab/dsh-my-email) | Multi-account email client in the left sidebar with inbox sync, AI triage and summaries, local drafts, and approval-gated batch actions. | 2026-12-28 |
-| [chemglyph/chemglyph](https://github.com/chemglyph/chemglyph) | Remote MCP plugin for publication-quality chemical structure, reaction, and mechanism rendering with SVG/PNG output and structure validation. | 2026-08-13 |
+| [mulan2022/dsh-kimi-mem](https://github.com/mulan2022/dsh-kimi-mem) | Cross-session memory vault with rolling verbatim recall, pinned memories, BM25 search, scheduled consolidation, Kimi import, and project isolation. | 2026-09-10 |
+| [PerryLink/dsh-skill-graft](https://github.com/PerryLink/dsh-skill-graft) | Runtime for safely grafting external SKILL.md and Cursor rules with isolated auditing, hash-pinned approval, and anti-truncation chunking. | 2026-12-30 |
+| [mindtravel/html-notebook](https://github.com/mindtravel/html-notebook) | Turns plain HTML pages into a shared notebook across agents with a table of contents, in-place editing, and DSH plugin integration. | 2026-12-27 |
+| [VanceLee34753/PaperPDFTranslator](https://github.com/VanceLee34753/PaperPDFTranslator) | In-place academic PDF translator turning English body text and captions into Simplified Chinese while preserving layout and formulas. | 2026-12-30 |
+| [6qimingzl/dsh-process-voyager](https://github.com/6qimingzl/dsh-process-voyager) | Right-sidebar tracker for long-running tasks organized by phase and branch, linking high-level summaries back to raw tool actions. | 2026-12-29 |
+| [pangh0928/dsh-quick-dev](https://github.com/pangh0928/dsh-quick-dev) | One-click dev server manager scanning workspace subprojects to start, stop, restart, stream logs, and open local URLs across languages. | 2026-12-29 |
+| [yuchengpersonal/dsh-awa-bloub-alive](https://github.com/yuchengpersonal/dsh-awa-bloub-alive) | Bloub desktop pet driven by live Agent session events and rendered with the official WebGL player. | 2026-12-30 |
+| [Thomas-Binzheng-Wu/dsh-collab](https://github.com/Thomas-Binzheng-Wu/dsh-collab) | Local group-chat and cross-session message delivery plugin with a same-origin web room and optional Codex/Qwen/Antigravity bridges. | 2026-12-30 |
 
 
 ## 📣 Author showcase
@@ -395,7 +395,7 @@ Self-submitted recommendations from plugin authors, following the [contributing 
 - **Market data (npm feed):** [awesome-dsh-plugin-feed](https://www.npmjs.com/package/awesome-dsh-plugin-feed) publishes `market-catalog-v4.json` (schema 4 compact catalog with install status and mappings, the subscription, and editorial picks) and `packages.json` (the install-mapping source). It is projected by `scripts/safe-market-catalog.mjs`, packaged by `publish-npm-feed.mjs`, and mirrored through npmmirror. Schema 3 has been retired. See the [consumer specification](https://github.com/bruc3van/dsh-market-pro/blob/master/docs/market-json-spec.md).
 - **Chinese by default, bilingual:** native readability for the main audience, with a dedicated English entry point.
 
-As of 2026-12-30, the catalog lists **39,566** repositories across **47** primary languages; **36,505** declare a license and **39,004** are neither archived nor disabled (the catalog updates after each review merge — see [CATALOG.md](./CATALOG.md) for current numbers).
+As of 2026-12-30, the catalog lists **39,879** repositories across **47** primary languages; **36,794** declare a license and **39,317** are neither archived nor disabled (the catalog updates after each review merge — see [CATALOG.md](./CATALOG.md) for current numbers).
 
 ## ⚠️ Usage & safety
 

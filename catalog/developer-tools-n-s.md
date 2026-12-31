@@ -4,9 +4,9 @@ DSH 插件全量目录的「开发者工具（N–S）」分册 / The "Developer
 
 [← 目录总览 / Catalog index](../CATALOG.md) · [中文首页](../README.md) · [English home](../README_EN.md) · [Star Top 200](../TOP200.md) · [JSON data](../data/repositories.json)
 
-- 本册收录 / Entries in this volume: **1101**
+- 本册收录 / Entries in this volume: **1107**
 - 快照日期 / Snapshot date: **2026-12-30 UTC**
-- 最近人工复核 / Last review merge: **2026-12-30**
+- 最近人工复核 / Last review merge: **2026-12-31**
 
 | Project | Description | Language | Stars | License | Updated |
 | --- | --- | --- | ---: | --- | --- |
@@ -268,6 +268,7 @@ DSH 插件全量目录的「开发者工具（N–S）」分册 / The "Developer
 | [ONEOne-1v1/dsh-github-upload](https://github.com/ONEOne-1v1/dsh-github-upload) | 给 DeepSeek Harness 用的动态 Cordis 插件：在界面右下角加一个按钮，把本地项目一键推送到 GitHub —— 绑定账号、选/建仓库、挑要上传的文件、改仓库公开或私密，全程点鼠标，不消耗模型 Token。 | JavaScript | 2 | — | 2026-11-25 |
 | [orchispring/dsh-poor-router](https://github.com/orchispring/dsh-poor-router) | Budget-LLM pool router for DeepSeek Harness: ledger, health tracking, Thompson-sampling failover across free-tier models. 穷鬼路由器 | JavaScript | 2 | MIT | 2026-10-02 |
 | [ownduck/dsh-custom-env](https://github.com/ownduck/dsh-custom-env) | Manage $DSH_HOME/.env from Settings; sync Host and Windows/macOS user env | TypeScript | 2 | MIT | 2026-12-11 |
+| [pangh0928/dsh-quick-dev](https://github.com/pangh0928/dsh-quick-dev) | 为 DeepSeek Harness（DSH）打造的一键开发服务管理插件。自动扫描当前会话工作区及子项目，智能识别 package.json 启动脚本和 npm、pnpm、Yarn、Bun 包管理器，同时支持 Django、Go、Rust、Spring Boot、.NET 等多语言工程。支持一键启动、停止、重启、实时日志查看、本地服务地址快捷打开及多服务并行运行。适配 Monorepo 多项目开发场景，随会话自动切换工作区，无需反复切换终端、查找和输入启动命令，让开发更加高效。 | JavaScript | 2 | MIT | 2026-12-30 |
 | [paradoxSCH/dsh-worktree](https://github.com/paradoxSCH/dsh-worktree) | Durable Git worktree isolation and delivery plugin for DeepSeek Harness | TypeScript | 2 | MIT | 2026-09-12 |
 | [passingby000/dsh-nl-model-switch](https://github.com/passingby000/dsh-nl-model-switch) | Switch the current DSH session's model with a natural-language sentence (independent of any IM bridge). | JavaScript | 2 | MIT | 2026-09-12 |
 | [Pasumao/dsh-plugin-windows-guard](https://github.com/Pasumao/dsh-plugin-windows-guard) | DeepSeek Harness (dsh) Windows 环境防坑插件：防坑 skill + 三层主动防护（乱码检测提示 / 危险写拦截 / 编码诊断修复工具）。Windows guard plugin for DeepSeek Harness (dsh). | JavaScript | 2 | MIT | 2026-11-14 |
@@ -425,6 +426,7 @@ DSH 插件全量目录的「开发者工具（N–S）」分册 / The "Developer
 | [President-H/dsh-balance-view](https://github.com/President-H/dsh-balance-view) | 一个能让大肥鱼自动查看余额的插件。你直接在QQ里问她：帮我查一下余额，她就能报出来数字。 | JavaScript | 1 | MIT | 2026-10-30 |
 | [prgrmrwy/dsh-host-browsing](https://github.com/prgrmrwy/dsh-host-browsing) | When DSH drives a remote machine, open that machine's own localhost services right in the sidebar, with no per-port SSH tunnels. | TypeScript | 1 | MIT | 2026-11-25 |
 | [princeheng778/dsh-server-manager](https://github.com/princeheng778/dsh-server-manager) | Manage remote servers from DeepSeek Harness over SSH: inspection dashboard, confirm-then-run actions, audit trail, AI ops chat, and a guarded server-ops subagent. | JavaScript | 1 | NOASSERTION | 2026-12-29 |
+| [printfCYQ/dsh-plugins](https://github.com/printfCYQ/dsh-plugins) | DeepSeek Harness 插件集合：密钥防火墙 + 代码镜头 \| Plugin collection for DeepSeek Harness: secret firewall &amp; code lens — one self-contained plugin per directory | JavaScript | 1 | MIT | 2026-12-30 |
 | [Prirex/dsh-PriRex-Preview](https://github.com/Prirex/dsh-PriRex-Preview) | Live preview tab for DeepSeek Harness: local server + WebSocket live reload, device frames, console error feed, point-and-ask DOM inspector. | JavaScript | 1 | MIT | 2026-11-11 |
 | [puppy-bai/dsh-quota-takeover](https://github.com/puppy-bai/dsh-quota-takeover) | 额度接力：平台额度用完自动换下一个平台，缺该模型则跳过，全无则换档重遍历；额度或限流中断后自动补一条「继续」。Our Free Model 之上的一层接力。 | JavaScript | 1 | MIT | 2026-11-12 |
 | [qbclex/dsh-via-workbuddy](https://github.com/qbclex/dsh-via-workbuddy) | 把 WorkBuddy 桌面 App 里已登录的模型接入 DeepSeek Harness，修复上游 WAF 11128 对系统提示词的拦截（基于 corrinehu/dsh-workbuddy-connect） | JavaScript | 1 | MIT | 2026-11-05 |
@@ -705,6 +707,7 @@ DSH 插件全量目录的「开发者工具（N–S）」分册 / The "Developer
 | [pavloniym/dsh-chatgpt-plan](https://github.com/pavloniym/dsh-chatgpt-plan) | Official Sign in with ChatGPT for local DeepSeek Harness, with RU/EN settings and usage status. | JavaScript | 0 | MIT | 2026-12-18 |
 | [Payel-git-ol/use-opencode-local-provider](https://github.com/Payel-git-ol/use-opencode-local-provider) | dsh plugin: use the opencode local server (OpenCode Zen client channel) as an OpenAI-compatible provider | JavaScript | 0 | MIT | 2026-08-29 |
 | [pckkk/dsh-session-files](https://github.com/pckkk/dsh-session-files) | DeepSeek Harness 会话文件浏览器：Markdown 预览、收藏夹、整理归档、状态管理与按会话导出 ZIP | JavaScript | 0 | MIT | 2026-12-23 |
+| [PCP-SHOP/dsh-a6api-cost](https://github.com/PCP-SHOP/dsh-a6api-cost) | DSH plugin: actual a6api spend — per chat, today, current month and total, reconciled against the a6api billing log. | JavaScript | 0 | MIT | 2026-12-30 |
 | [pcysanji/opencode-manage](https://github.com/pcysanji/opencode-manage) | DSH 插件：会话标签行加一页「Go 余额」，一卡一号同时看多个 OpenCode Go 账号的 5 小时 / 周 / 月额度，支持自动刷新、三档用量通知，以及「OpenCode Go 自动」路由后台换 key。 | JavaScript | 0 | MIT | 2026-11-19 |
 | [pdkst/dsh-connect-agentrouter](https://github.com/pdkst/dsh-connect-agentrouter) | 把 AgentRouter（agentrouter.org）接进 DeepSeek Harness：登录领每日额度、自动获取模型 Key，并注册成 LLM 供应商（请求失败自动重试 5 次）。 | JavaScript | 0 | MIT | 2026-12-18 |
 | [PeacekeeperMCP/gridrocket-mcp](https://github.com/PeacekeeperMCP/gridrocket-mcp) | Official remote MCP server for GridRocket. Manage provisioned cloud AI agent servers across Hermes, Paperclip, PasClaw, OpenClaw, and OpenCode. Browse 45 server plans across regions, inspect server status and health checks, launch, reboot, or destroy machines, and send HTTP requests directly to your deployed agents with server-side token injection. | Python | 0 | MIT | 2026-12-28 |
@@ -751,6 +754,7 @@ DSH 插件全量目录的「开发者工具（N–S）」分册 / The "Developer
 | [ppxCh/dsh-frontend-d2c-chain](https://github.com/ppxCh/dsh-frontend-d2c-chain) | DeepSeek Harness plugin: MasterGo design to Vue 3 through five stages — design-to-code, interactions, Swagger APIs, self-test, ZenTao bug fixes. | JavaScript | 0 | MIT | 2026-11-27 |
 | [prgrmrwy/dsh-cockpit-memex-browse-shim](https://github.com/prgrmrwy/dsh-cockpit-memex-browse-shim) | Deployment-local adapter from dsh-cockpit-bridge port publishing to the dsh-memex browse-address registry | TypeScript | 0 | MIT | 2026-11-08 |
 | [prgrmrwy/dsh-cockpit-worktree-open-shim](https://github.com/prgrmrwy/dsh-cockpit-worktree-open-shim) | Deployment-local adapter from dsh-cockpit-bridge remote editor opening to the Worktree Session open-handler registry | TypeScript | 0 | MIT | 2026-11-08 |
+| [ProxyWang/dsh-plugin-kit](https://github.com/ProxyWang/dsh-plugin-kit) | dsh的综合型插件 | JavaScript | 0 | MIT | 2026-12-30 |
 | [Psynosaur/dsh-token-gobbler](https://github.com/Psynosaur/dsh-token-gobbler) | Benchmark any model, whilst using DSH | JavaScript | 0 | MIT | 2026-09-16 |
 | [ptb-xiaou/dsh-api3d](https://github.com/ptb-xiaou/dsh-api3d) | 把 api3d 中转站接入 DSH 的插件：站点/模型目录/API Key 配置 + 对话与其客户端 UI | JavaScript | 0 | MIT | 2026-10-22 |
 | [publieople/dsh-omniroute-models](https://github.com/publieople/dsh-omniroute-models) | DSH plugin: searchable/filterable model manager for OmniRoute (or any OpenAI-compatible gateway) — provider directory, modality discovery, multi-select enable. | JavaScript | 0 | MIT | 2026-09-07 |
@@ -962,6 +966,8 @@ DSH 插件全量目录的「开发者工具（N–S）」分册 / The "Developer
 | [Shingwha/dsh-gitbash](https://github.com/Shingwha/dsh-gitbash) | DeepSeek Harness plugin: runs the bash tool through Git Bash on Windows and removes pwsh from every agent. | JavaScript | 0 | MIT | 2026-11-18 |
 | [Shino113-1/dsh-model-avail](https://github.com/Shino113-1/dsh-model-avail) | DSH 插件：探测每个模型能否真实应答，并按可用模型数重排模型选择器中的提供商 | JavaScript | 0 | MIT | 2026-10-31 |
 | [ShioUmiusi/dsh-fs-retry](https://github.com/ShioUmiusi/dsh-fs-retry) | Retry ctx.fs.writeText on Windows ReplaceFileW failures (Win32 1175) — DSH plugin | JavaScript | 0 | MIT | 2026-10-23 |
+| [shipyard-products/dsh-aistudio-cloud-provider](https://github.com/shipyard-products/dsh-aistudio-cloud-provider) | Compliant Google AI Studio (Gemini API) cloud provider plugin for DeepSeek Harness with matrix accounts and per-account quota enforcement | TypeScript | 0 | Apache-2.0 | 2026-12-30 |
+| [shipyard-products/dsh-release-orchestrator](https://github.com/shipyard-products/dsh-release-orchestrator) | Multi-platform release orchestrator (macOS, Windows, Linux, iOS, Android) for shipyard-products | TypeScript | 0 | MIT | 2026-12-30 |
 | [Shizuku-keop/dsh-health](https://github.com/Shizuku-keop/dsh-health) | Session loop-health diagnostics for DeepSeek Harness: oscillation/stall/near-repeat/per-tool/token/compaction profiles + auditable 0-100 score. CLI + live watch bundle. | JavaScript | 0 | MIT | 2026-10-04 |
 | [shizuku-x/dsh-dnshe-domain](https://github.com/shizuku-x/dsh-dnshe-domain) | 把 DNSHE 免费域名 API（V2.0）接进 DSH：免费二级域名的注册、续期、删除，7 类 DNS 解析增删改查，配额、到期巡检、WHOIS，8 个工具一站式覆盖。 | JavaScript | 0 | — | 2026-11-23 |
 | [shu-224224/dsh-outbound](https://github.com/shu-224224/dsh-outbound) | Dsh outbound proxy plugin, model request direct connection, web scraping follows proxy, supports real-time detection of Dsh proxy status.Dsh出站代理插件，模型请求直连，网页抓取跟随代理，支持实时检测Dsh代理情况。 | JavaScript | 0 | MIT | 2026-11-30 |

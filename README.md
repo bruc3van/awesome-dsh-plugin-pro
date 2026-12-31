@@ -46,48 +46,48 @@
 ## 🗺️ 生态全景
 
 <!-- dsh:panorama:start -->
-截至 2026-12-30 共收录 **39566** 个经核实的仓库。它们长这样：
+截至 2026-12-30 共收录 **39879** 个经核实的仓库。它们长这样：
 
 ```mermaid
 mindmap
-  root((DSH 插件生态 39566))
-    界面与体验 · 9859
+  root((DSH 插件生态 39879))
+    界面与体验 · 9936
       用量与计费面板
       侧边栏工作台
       皮肤与桌面宠物
       通知与输入增强
-    Agent 自动化与工作流 · 6645
+    Agent 自动化与工作流 · 6709
       会话与上下文管理
       定时循环与事件唤醒
       审批、预算与检查点
-    开发者工具 · 6248
+    开发者工具 · 6289
       Git 与 diff
       模型网关与密钥
       调试与诊断
-    实用工具与其他 · 4447
+    实用工具与其他 · 4481
       文件与编码
       格式转换
-    知识与研究 · 2762
+    知识与研究 · 2784
       知识库与跨会话记忆
       深度研究
       学术与数学
-    设计媒体与视觉 · 2722
+    设计媒体与视觉 · 2744
       图片理解与 OCR
       设计画布与 UI 还原
       语音合成与识别
-    集成与分享 · 2357
+    集成与分享 · 2376
       会话导入与分享
       远程访问
       IM 与外部集成
-    生态与资源 · 2037
+    生态与资源 · 2049
       插件市场与注册表
       技能库与插件管家
       开发模板与脚手架
-    多 Agent 编排协作 · 1302
+    多 Agent 编排协作 · 1319
       子代理与编排看板
       舰队与团队协作
       角色分工与任务验收
-    网页与浏览器 · 1187
+    网页与浏览器 · 1192
       浏览器桥接与页面操作
       网页搜索与引用
       归档与网页取证
@@ -356,14 +356,14 @@ mindmap
 
 | 项目 | 简介 | 创建日期 |
 | --- | --- | --- |
-| [peturgeorgievv-factory/postfast-mcp](https://github.com/peturgeorgievv-factory/postfast-mcp) | PostFast 社交平台 MCP 插件：连接托管 MCP 服务并附带 5 个技能，支持在对话中编排、定时发布与管理 11 个社交平台内容及评论。 | 2026-02-28 |
-| [Alanine-gH/dsh-huaweicloud-connect](https://github.com/Alanine-gH/dsh-huaweicloud-connect) | 华为云模型接入插件：复用 CodeArts 与 OfficeAce 桌面客户端本地登录态，经回环代理将模型接入 DSH。 | 2026-10-18 |
-| [elaina10175/yuyu-dsh-v3](https://github.com/elaina10175/yuyu-dsh-v3) | 本地优先 AI 伴侣插件：内置 SQLite 混合向量记忆、人物手帐、多模态模型中心及零焦点微信 4.x 收发桥接。 | 2026-12-04 |
-| [Ye-LuoSheng/AgentTraceViewer](https://github.com/Ye-LuoSheng/AgentTraceViewer) | 执行轨迹查看器插件：本地解析 DSH、Antigravity 与 Codex 会话日志，可视化执行图谱、时间线、Token 与改动文件。 | 2026-12-25 |
-| [Darvinini-Xray/dsh-keep-or-redo](https://github.com/Darvinini-Xray/dsh-keep-or-redo) | 需求变更核对插件：对照会话记录与当前文件标出保留或待重做改动，生成续做草稿并回填输入框。 | 2026-12-28 |
-| [Poplar477a/Concurrent-Pirten](https://github.com/Poplar477a/Concurrent-Pirten) | 并发开发调度插件：支持 DSH 与 Codex CLI，提供隔离工作槽、Git 补丁核对、调用审计与监控面板。 | 2026-12-29 |
-| [aidc-lab/dsh-my-email](https://github.com/aidc-lab/dsh-my-email) | 多账号邮件客户端插件：左侧栏集成同步、AI 摘要、待回复识别、本地草稿与需审批批量整理。 | 2026-12-28 |
-| [chemglyph/chemglyph](https://github.com/chemglyph/chemglyph) | 化学结构渲染插件：通过远程 MCP 接入化学结构式、反应式与机理图绘制，支持 SVG/PNG 输出与结构校验。 | 2026-08-13 |
+| [mulan2022/dsh-kimi-mem](https://github.com/mulan2022/dsh-kimi-mem) | 跨会话记忆库插件：提供滚动原文召回、常驻记忆、BM25 检索、定时整理、Kimi 记忆导入与项目隔离。 | 2026-09-10 |
+| [PerryLink/dsh-skill-graft](https://github.com/PerryLink/dsh-skill-graft) | 外部技能安全嫁接运行时：支持导入 SKILL.md 与 Cursor 规则，内置隔离审计、哈希审批与防截断分片。 | 2026-12-30 |
+| [mindtravel/html-notebook](https://github.com/mindtravel/html-notebook) | 共享 HTML 笔记本插件：将本地 HTML 页面组织为多 Agent 可共享的笔记本，支持目录与原地编辑。 | 2026-12-27 |
+| [VanceLee34753/PaperPDFTranslator](https://github.com/VanceLee34753/PaperPDFTranslator) | 学术论文 PDF 原位翻译插件：通过侧栏或对话工具将英文正文与图表注译为中文，保留原版式与公式。 | 2026-12-30 |
+| [6qimingzl/dsh-process-voyager](https://github.com/6qimingzl/dsh-process-voyager) | 长任务过程追踪插件：在右侧栏以阶段流程图展示进展与待确认事项，支持从概括回查原始操作记录。 | 2026-12-29 |
+| [pangh0928/dsh-quick-dev](https://github.com/pangh0928/dsh-quick-dev) | 开发服务管理插件：自动扫描工作区及子项目，支持多语言工程启停、重启、实时日志与本地地址打开。 | 2026-12-29 |
+| [yuchengpersonal/dsh-awa-bloub-alive](https://github.com/yuchengpersonal/dsh-awa-bloub-alive) | WebGL 桌面宠物插件：由真实 Agent 会话事件驱动，采用官方 Bloub 播放器随工作与等待状态切换动画。 | 2026-12-30 |
+| [Thomas-Binzheng-Wu/dsh-collab](https://github.com/Thomas-Binzheng-Wu/dsh-collab) | 本机群聊与跨会话投递插件：提供同源网页群聊房间，支持多会话及可选 Codex/Qwen/Antigravity 桥接。 | 2026-12-30 |
 
 
 ## 📣 作者自荐
@@ -395,7 +395,7 @@ mindmap
 - **市场数据（npm feed）：** [awesome-dsh-plugin-feed](https://www.npmjs.com/package/awesome-dsh-plugin-feed) 发布 `market-catalog-v4.json`（schema 4 紧凑目录：含安装状态与映射、官方订阅及编辑精选）和 `packages.json`（安装映射源）；由 `scripts/safe-market-catalog.mjs` 投影、`publish-npm-feed.mjs` 打包，国内经 npmmirror 镜像分发。schema 3 已下线。字段见下游的[消费协议](https://github.com/bruc3van/dsh-market-pro/blob/master/docs/market-json-spec.md)。
 - **中文默认，中英双语：** 普通用户可以直接理解，英文读者也有独立入口。
 
-截至 2026-12-30，全量目录收录 **39566** 个仓库、**47** 种主要语言；其中 **36505** 个声明了许可证，**39004** 个未归档且未禁用（目录随审核合并更新，最新统计以 [CATALOG.md](./CATALOG.md) 为准）。
+截至 2026-12-30，全量目录收录 **39879** 个仓库、**47** 种主要语言；其中 **36794** 个声明了许可证，**39317** 个未归档且未禁用（目录随审核合并更新，最新统计以 [CATALOG.md](./CATALOG.md) 为准）。
 
 ## ⚠️ 使用与安全
 

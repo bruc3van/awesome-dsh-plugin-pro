@@ -4,9 +4,9 @@ DSH 插件全量目录的「网页与浏览器（N–Z）」分册 / The "Web & 
 
 [← 目录总览 / Catalog index](../CATALOG.md) · [中文首页](../README.md) · [English home](../README_EN.md) · [Star Top 200](../TOP200.md) · [JSON data](../data/repositories.json)
 
-- 本册收录 / Entries in this volume: **512**
+- 本册收录 / Entries in this volume: **515**
 - 快照日期 / Snapshot date: **2026-12-30 UTC**
-- 最近人工复核 / Last review merge: **2026-12-30**
+- 最近人工复核 / Last review merge: **2026-12-31**
 
 | Project | Description | Language | Stars | License | Updated |
 | --- | --- | --- | ---: | --- | --- |
@@ -207,6 +207,7 @@ DSH 插件全量目录的「网页与浏览器（N–Z）」分册 / The "Web & 
 | [vesense/dsh-web-image-viewer](https://github.com/vesense/dsh-web-image-viewer) | DeepSeek Harness plugin: automatically see images from web pages and show relevant pictures in answers. | JavaScript | 1 | MIT | 2026-12-16 |
 | [Viger1/dsh-pilot](https://github.com/Viger1/dsh-pilot) | ✋ Hands for your DeepSeek Harness agent — autonomous browser operation by accessibility refs, with a permission model that follows your dsh session. | TypeScript | 1 | MIT | 2026-11-21 |
 | [viztor/dsh-tinyfish](https://github.com/viztor/dsh-tinyfish) | TinyFish-backed search and fetch providers for the DeepSeek Harness web capability seam (ctx.web) — $0 SERP and page extraction, direct or via Monid. | TypeScript | 1 | MIT | 2026-11-25 |
+| [Vocllum/ego-spaces](https://github.com/Vocllum/ego-spaces) | Watch, take over, and hand back live Ego Lite browser tasks in DeepSeek Harness &amp; Hermes Desktop. | JavaScript | 1 | Apache-2.0 | 2026-12-30 |
 | [wakeup595626-cmyk/dsh-plugin-websearch-tavily](https://github.com/wakeup595626-cmyk/dsh-plugin-websearch-tavily) | 为 DSH 接入 Tavily 联网搜索的 provider，注册 tavily-search \| Tavily-backed web search provider for DeepSeek Harness | JavaScript | 1 | MIT | 2026-11-20 |
 | [wavachao/dsh-citeweave](https://github.com/wavachao/dsh-citeweave) | Web evidence and sourced images for DeepSeek Harness, with a self-hosted retrieval backend. | Python | 1 | MIT | 2026-10-21 |
 | [Wildmess/dsh-novel-buddy](https://github.com/Wildmess/dsh-novel-buddy) | 番茄小说陪读吐槽插件：抓正文（自动破解字体反爬）+ 剧情整理 + 毒舌点评，让 DSH 里的鱼陪你追书 | JavaScript | 1 | MIT | 2026-12-11 |
@@ -278,6 +279,7 @@ DSH 插件全量目录的「网页与浏览器（N–Z）」分册 / The "Web & 
 | [PolinniZhong/dsh-apradar](https://github.com/PolinniZhong/dsh-apradar) | AI 产品雷达（AI Product Radar）—— DSH 插件：关注公开来源、识别前后变化、查看原始证据、沉淀产品机会。 | JavaScript | 0 | MIT | 2026-10-10 |
 | [publicwww-com/dsh-publicwww](https://github.com/publicwww-com/dsh-publicwww) | DeepSeek Harness plugin: search the source code of hundreds of millions of websites with PublicWWW | — | 0 | MIT | 2026-11-07 |
 | [puciguala/dsh-web-search-custom](https://github.com/puciguala/dsh-web-search-custom) | Use configured DSH model providers and credentials for OpenAI Responses web search. | JavaScript | 0 | Apache-2.0 | 2026-10-19 |
+| [Putsborough/dsh-media-reach](https://github.com/Putsborough/dsh-media-reach) | Read-only media accounts and a natural-language /find page handoff for DeepSeek Harness (Xiaohongshu, Bilibili, Weibo + Web). | JavaScript | 0 | MIT | 2026-12-30 |
 | [qianchuan-ai/channels-download](https://github.com/qianchuan-ai/channels-download) | WeChat Channels video downloader - local parsing, no external API | Python | 0 | NOASSERTION | 2026-12-03 |
 | [qifenglun1/dsh-plugin-rss](https://github.com/qifenglun1/dsh-plugin-rss) | Folo-inspired RSS and Atom reader plugin for DeepSeek Harness: subscriptions, categories, tags, full text, search, OPML, feed discovery, and DeepSeek AI summaries, translation, classification, and article Q&amp;A. | JavaScript | 0 | MIT | 2026-11-13 |
 | [qijin-3/dsh-annotate](https://github.com/qijin-3/dsh-annotate) | Annotate elements in DSH's built-in browser and send feedback into the current conversation. | JavaScript | 0 | MIT | 2026-11-24 |
@@ -305,6 +307,7 @@ DSH 插件全量目录的「网页与浏览器（N–Z）」分册 / The "Web & 
 | [rocklau/dsh-rss-reader](https://github.com/rocklau/dsh-rss-reader) | OpenBook RSS Reader as a DeepSeek Harness (dsh) Web UI plugin: RSS tab in the conversation view ring, sidebar go-to-RSS shortcut, ambient article awareness, discuss-into-chat, notes/highlights, sync, agent tools and chat commands. | JavaScript | 0 | MIT | 2026-09-30 |
 | [RoderickWilliams/dsh-picture-text-reader](https://github.com/RoderickWilliams/dsh-picture-text-reader) | DeepSeek Harness plugin: batch-read Xiaohongshu notes and WeChat articles with local OCR, every result carrying its source URL. Read-only. | Python | 0 | MIT | 2026-10-22 |
 | [RomanticMysteryLH/dsh-workbuddy-fetch](https://github.com/RomanticMysteryLH/dsh-workbuddy-fetch) | Routes the dsh web_fetch tool through the WorkBuddy desktop app gateway using its existing sign-in, with a configurable fallback to the built-in HTTP fetcher. | JavaScript | 0 | NOASSERTION | 2026-11-18 |
+| [rp517045939/dsh-web-annotate](https://github.com/rp517045939/dsh-web-annotate) | 在 DeepSeek Harness 的右侧浏览器面板里框选 / 点选页面元素，写下批注并连同截图与定位发给模型 · Annotate elements inside the DSH sidebar browser and send the notes to the session. | JavaScript | 0 | MIT | 2026-12-30 |
 | [Ruak/dsh-native-shared-browser](https://github.com/Ruak/dsh-native-shared-browser) | Native right-sidebar shared browser tab for DeepSeek Harness (DSH): the user and the agent operate the same live page. | JavaScript | 0 | MIT | 2026-11-19 |
 | [runfali/dsh-web-custom](https://github.com/runfali/dsh-web-custom) | Pluggable web search + fetch for DSH: take over the native web_search / web_fetch seams with AnySearch or any JSON endpoint, and add standalone CDP / Tavily extract tools — one bundle, one settings card. | JavaScript | 0 | MIT | 2026-11-23 |
 | [runzhi214/gui-eyes](https://github.com/runzhi214/gui-eyes) | 通用 web GUI 采集与验证引擎：持久鉴权会话 + 观测 + 断言，CLI 与 MCP 双通道 | JavaScript | 0 | MIT | 2026-11-27 |
