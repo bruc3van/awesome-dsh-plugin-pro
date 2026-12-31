@@ -66,8 +66,8 @@ jobs:
             # for review; prune those rows immediately instead of carrying a
             # stale queue overnight. This refresh does no scanning/network.
             node scripts/catalog-mappings.mjs --refresh-report --write-report
-            # Upgrade active single-package Git mappings whose repos later published verified npm packages.
-            node scripts/upgrade-git-to-npm.mjs --limit 300 --apply
+            # Upgrade Git mappings (including indexed Git plugins and `#path:`/unpinned GitHub URL targets) whose repos later published verified npm packages.
+            node scripts/upgrade-git-to-npm.mjs --limit 1500 --apply
             node scripts/validate-packages.mjs
             node scripts/validate-market-catalog.mjs
           }

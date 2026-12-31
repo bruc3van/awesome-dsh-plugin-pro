@@ -272,9 +272,11 @@ export function verifyReadmeText(slug, record, text) {
       !pkg.source.includes('#') &&
       pkg.source.slice(7).toLowerCase() === slug;
     const manifestFallback =
-      record.status === 'repo-fallback' &&
-      typeof record.verified_via === 'string' &&
-      record.verified_via.startsWith('manifest@');
+      (record.status === 'repo-fallback' &&
+        typeof record.verified_via === 'string' &&
+        record.verified_via.startsWith('manifest@')) ||
+      (typeof pkg.verified_via === 'string' &&
+        pkg.verified_via.startsWith('manifest@'));
     const githubSlug = pkg.source.startsWith('github:')
       ? payload.split('#')[0]
       : null;

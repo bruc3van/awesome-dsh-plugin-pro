@@ -267,3 +267,33 @@ test('inline github path table cells and GUI self-repository prose count as inst
   );
   assert.deepEqual(gui.problems, []);
 });
+
+test('per-package manifest@ verified_via exempts only the upgraded npm item in a partial multi-package record', () => {
+  const result = verifyReadmeText(
+    'acme/mono',
+    {
+      status: 'readme-verified',
+      verified_via: 'README@main',
+      packages: [
+        {
+          profile: 'web',
+          source: 'npm:@acme/pkg-a',
+          install: '@acme/pkg-a',
+          command: 'dsh plugin --profile web add @acme/pkg-a',
+          verified_date: '2026-12-08',
+          verified_via: 'manifest@package.json (npm upgrade)',
+          verified_by: 'ci-auto',
+        },
+        {
+          profile: 'web',
+          source: 'github:acme/mono#path:/packages/b',
+          install: 'https://github.com/acme/mono#path:/packages/b',
+          command: 'dsh plugin --profile web add github:acme/mono#path:/packages/b',
+        },
+      ],
+    },
+    '# acme/mono\nNo install commands documented here.',
+  );
+  assert.equal(result.problems.length, 1);
+  assert.match(result.problems[0], /packages\/b/);
+});
