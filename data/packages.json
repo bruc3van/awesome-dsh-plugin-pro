@@ -109219,20 +109219,6 @@
       "verified_via": "manifest@package.json#dsh @main",
       "verified_by": "ci-auto"
     },
-    "erkanguven/dsh-session-wipe": {
-      "packages": [
-        {
-          "profile": "web",
-          "source": "github:erkanguven/dsh-session-wipe",
-          "command": "dsh plugin --profile web add github:erkanguven/dsh-session-wipe",
-          "install": "https://github.com/erkanguven/dsh-session-wipe"
-        }
-      ],
-      "status": "repo-fallback",
-      "verified_date": "2026-12-16",
-      "verified_via": "manifest@package.json#dsh @main",
-      "verified_by": "ci-auto"
-    },
     "erkanguven/dsh-urnetwork-proxy": {
       "packages": [
         {
@@ -246598,15 +246584,6 @@
       "status": "readme-verified",
       "verified_date": "2026-11-21",
       "verified_via": "README@main"
-    },
-    "making-acid/dsh-plugin-comfyui": {
-      "packages": [],
-      "status": "readme-verified",
-      "verified_date": "2026-11-21",
-      "verified_via": "review",
-      "verified_by": "review",
-      "install_mode": "manual",
-      "manual_instructions": "npm 名 dsh-plugin-comfyui 的 registry repository 指向 fanlr1/dsh-plugins（他人包，corpus sweep 2026-11-21 核验）——同名不同主，不录。"
     },
     "making-acid/dsh-synthv-studio": {
       "packages": [
@@ -456232,6 +456209,29 @@
       "verified_date": "2027-01-01",
       "verified_via": "review",
       "verified_by": "review"
+    },
+    "erkanguven/dsh-better-sessions": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "github:erkanguven/dsh-better-sessions",
+          "command": "dsh plugin --profile web add github:erkanguven/dsh-better-sessions",
+          "install": "https://github.com/erkanguven/dsh-better-sessions"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-16",
+      "verified_via": "manifest@package.json#dsh @main",
+      "verified_by": "ci-auto"
+    },
+    "making-acid/dsh-plugin-layerstream-comfyui": {
+      "packages": [],
+      "status": "readme-verified",
+      "verified_date": "2026-11-21",
+      "verified_via": "review",
+      "verified_by": "review",
+      "install_mode": "manual",
+      "manual_instructions": "npm 名 dsh-plugin-comfyui 的 registry repository 指向 fanlr1/dsh-plugins（他人包，corpus sweep 2026-11-21 核验）——同名不同主，不录。"
     }
   }
 }
