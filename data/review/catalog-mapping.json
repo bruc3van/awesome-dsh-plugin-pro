@@ -1,295 +1,252 @@
 {
-  "generated_at": "2026-12-31T21:33:29.023Z",
+  "generated_at": "2027-01-01T21:51:31.735Z",
   "min_stars": 0,
   "scanned": 0,
   "scan_review": 0,
   "deferred_review": 0,
-  "carried_forward": 40,
+  "carried_forward": 35,
   "applied": [],
   "review": [
     {
-      "slug": "jdbsh-AI/buildseek",
-      "stars": 2,
+      "slug": "everyinfra/everyinfra-agent-plugins",
+      "stars": 2617,
       "reason": "no install command extracted; no package.json",
-      "hint": "",
+      "hint": "dsh plugin add bundle ( package.json + - insert: cordis.patch.yml ), [7-Language Online Generator](https://everyinfra.github.io/everyinfra-browser-extension/deepseek-harness-dsh-mcp-config-generator.h",
       "candidates": []
     },
     {
-      "slug": "OUMPi/Alog",
-      "stars": 2,
-      "reason": "no install command extracted; no package.json",
-      "hint": "",
+      "slug": "Stella-Mira/mira_miloco",
+      "stars": 1,
+      "reason": "no install command extracted; package.json declares no dsh bundle",
+      "hint": "dsh plugin --profile web add link:/path/to/PluginDSH/mira_miloco",
       "candidates": []
     },
     {
-      "slug": "Vocllum/ego-spaces",
+      "slug": "xiaoneil/dsh-plugins",
       "stars": 1,
       "reason": "no install command extracted; no package.json",
-      "hint": "dsh plugin --profile web add \"$pkg\"",
+      "hint": "",
       "candidates": []
     },
     {
-      "slug": "ncouvin/dsh-web-search-duckduckgo",
+      "slug": "justbyteadmin/dsh-vibe-board",
       "stars": 0,
       "reason": "no install command extracted; package.json declares no dsh bundle",
       "hint": "",
       "candidates": []
     },
     {
-      "slug": "Nesarf/dgupb",
-      "stars": 0,
-      "reason": "no install command extracted; no package.json",
-      "hint": "dsh plugin --profile web add /root/workspace/dgupb/local-dsh-ime",
-      "candidates": []
-    },
-    {
-      "slug": "nevercanner/dsh-cdrive-guard",
+      "slug": "nurzanjefry/dsh-slacker",
       "stars": 0,
       "reason": "no install command extracted; package.json declares no dsh bundle",
       "hint": "",
       "candidates": []
     },
     {
-      "slug": "Nikolors/dsh-eyes-ru",
+      "slug": "poznik/dsh-mods",
       "stars": 0,
       "reason": "no install command extracted; no package.json",
       "hint": "",
       "candidates": []
     },
     {
-      "slug": "Nikolors/dsh-local-voice",
+      "slug": "q2216150776/dsh-voice-bridge",
       "stars": 0,
       "reason": "no install command extracted; no package.json",
       "hint": "",
       "candidates": []
     },
     {
-      "slug": "nikomao/dsh-copilot",
+      "slug": "qcasda/dsh-video-read",
       "stars": 0,
       "reason": "no install command extracted; package.json declares no dsh bundle",
       "hint": "",
       "candidates": []
     },
     {
-      "slug": "Nina0-0/dsh-persona-skill-kit",
+      "slug": "qing-yylx/DSH-550W-Theme",
       "stars": 0,
       "reason": "no install command extracted; no package.json",
       "hint": "",
       "candidates": []
     },
     {
-      "slug": "niushuanan/dsh-adaptive-update",
+      "slug": "qingshanjiluo/dsh-plugin-craft",
       "stars": 0,
       "reason": "no install command extracted; no package.json",
       "hint": "",
       "candidates": []
     },
     {
-      "slug": "niushuanan/dsh-image-vision",
+      "slug": "qm654246695-source/dsh-glm-fanzhuo",
       "stars": 0,
       "reason": "no install command extracted; no package.json",
       "hint": "",
       "candidates": []
     },
     {
-      "slug": "niushuanan/dsh-model-usage",
-      "stars": 0,
-      "reason": "no install command extracted; no package.json",
-      "hint": "",
-      "candidates": []
-    },
-    {
-      "slug": "niushuanan/dsh-multi-window",
-      "stars": 0,
-      "reason": "no install command extracted; no package.json",
-      "hint": "",
-      "candidates": []
-    },
-    {
-      "slug": "niushuanan/dsh-parallel-worktree",
-      "stars": 0,
-      "reason": "no install command extracted; no package.json",
-      "hint": "",
-      "candidates": []
-    },
-    {
-      "slug": "niushuanan/dsh-selection-memory",
-      "stars": 0,
-      "reason": "no install command extracted; no package.json",
-      "hint": "",
-      "candidates": []
-    },
-    {
-      "slug": "niushuanan/dsh-skill-manager",
-      "stars": 0,
-      "reason": "no install command extracted; no package.json",
-      "hint": "",
-      "candidates": []
-    },
-    {
-      "slug": "niushuanan/dsh-teamwork",
-      "stars": 0,
-      "reason": "no install command extracted; no package.json",
-      "hint": "",
-      "candidates": []
-    },
-    {
-      "slug": "niushuanan/dsh-token-overview",
-      "stars": 0,
-      "reason": "no install command extracted; no package.json",
-      "hint": "",
-      "candidates": []
-    },
-    {
-      "slug": "Nnnnazo/dsh-plugins",
-      "stars": 0,
-      "reason": "no install command extracted; no package.json",
-      "hint": "",
-      "candidates": []
-    },
-    {
-      "slug": "norfish/ink-dsh-plugins",
-      "stars": 0,
-      "reason": "unsupported source url:git+https://github.com/norfish/ink-dsh-plugins.git&path:/packages/dsh-dock-notifications; unsupported source url:git+https://github.com/norfish/ink-dsh-plugins.git&path:/packages/dsh-recent-sessions; unsupported source url:git+https://github.com/norfish/ink-dsh-plugins.git&path:/packages/dsh-session-folders; package.json declares no dsh bundle",
-      "hint": "dsh plugin --profile web add @inkai/dsh-dock-notifications",
-      "candidates": [
-        "url:git+https://github.com/norfish/ink-dsh-plugins.git&path:/packages/dsh-dock-notifications",
-        "url:git+https://github.com/norfish/ink-dsh-plugins.git&path:/packages/dsh-recent-sessions",
-        "url:git+https://github.com/norfish/ink-dsh-plugins.git&path:/packages/dsh-session-folders"
-      ]
-    },
-    {
-      "slug": "North40404/dsh-podbridge",
-      "stars": 0,
-      "reason": "no install command extracted; no package.json",
-      "hint": "",
-      "candidates": []
-    },
-    {
-      "slug": "North40404/dsh-tick",
-      "stars": 0,
-      "reason": "no install command extracted; no package.json",
-      "hint": "",
-      "candidates": []
-    },
-    {
-      "slug": "NutshellLee/dsh-agent-restart",
+      "slug": "qzz19970504/dsh-cloak",
       "stars": 0,
       "reason": "no install command extracted; package.json declares no dsh bundle",
       "hint": "",
       "candidates": []
     },
     {
-      "slug": "Octo-o-o-o/dsh-self",
-      "stars": 0,
-      "reason": "npm package dsh-self-studio does not exist; package.json declares no dsh bundle",
-      "hint": "dsh plugin --profile web add .dev/plugin-release/dsh-self-studio-0.1.0.tgz",
-      "candidates": [
-        "npm:dsh-self-studio@0.1.0"
-      ]
-    },
-    {
-      "slug": "odin1024/zhibai-skills",
-      "stars": 0,
-      "reason": "no install command extracted; no package.json",
-      "hint": "",
-      "candidates": []
-    },
-    {
-      "slug": "OldLiooooo/dsh-project-bench",
-      "stars": 0,
-      "reason": "no install command extracted; no package.json",
-      "hint": "dsh plugin add github:you/repo ，需要自包含的 prepare 构建）；",
-      "candidates": []
-    },
-    {
-      "slug": "OrinVoss/dsh-plugins",
-      "stars": 0,
-      "reason": "no install command extracted; no package.json",
-      "hint": "",
-      "candidates": []
-    },
-    {
-      "slug": "ozcoco/HairDeck-Integrations",
-      "stars": 0,
-      "reason": "no install command extracted; no package.json",
-      "hint": "",
-      "candidates": []
-    },
-    {
-      "slug": "PClO3/dsh-computer-use",
-      "stars": 0,
-      "reason": "no install command extracted; no package.json",
-      "hint": "",
-      "candidates": []
-    },
-    {
-      "slug": "PCP-SHOP/dsh-a6api-cost",
-      "stars": 0,
-      "reason": "no install command extracted; no package.json",
-      "hint": "dsh plugin --profile desktop add <path-to-unzipped-folder>",
-      "candidates": []
-    },
-    {
-      "slug": "pddrwang/dsh-ddj",
-      "stars": 0,
-      "reason": "no install command extracted; no package.json",
-      "hint": "",
-      "candidates": []
-    },
-    {
-      "slug": "pengpengyi92/dsh-quant-ui",
+      "slug": "r-ayin/dsh-weneed-bootstrap",
       "stars": 0,
       "reason": "no install command extracted; package.json declares no dsh bundle",
       "hint": "",
       "candidates": []
     },
     {
-      "slug": "pengyonglei/dsh-plugins",
-      "stars": 0,
-      "reason": "no install command extracted; package.json declares no dsh bundle",
-      "hint": "pnpm dsh plugin --profile <name> add <插件路径>",
-      "candidates": []
-    },
-    {
-      "slug": "pfl20041018-creator/dsh-plugins",
-      "stars": 0,
-      "reason": "command does not carry the source it installs; no package.json",
-      "hint": "dsh plugin --profile desktop add github:pfl20041018-creator/dsh-plugins/dsh-tool-shelf",
-      "candidates": [
-        "github:pfl20041018-creator/dsh-plugins#path:/dsh-tool-shelf"
-      ]
-    },
-    {
-      "slug": "PHM-Audit/dsh-action-guard",
+      "slug": "randomGGo/dsh-ai-one-person-company",
       "stars": 0,
       "reason": "no install command extracted; package.json declares no dsh bundle",
       "hint": "",
       "candidates": []
     },
     {
-      "slug": "pianVei/seedvc-cover",
+      "slug": "ratio-dd/dsh-compaction-instruct",
+      "stars": 0,
+      "reason": "no install command extracted; package.json declares no dsh bundle",
+      "hint": "",
+      "candidates": []
+    },
+    {
+      "slug": "raydiodroid/PocketUse",
       "stars": 0,
       "reason": "no install command extracted; no package.json",
       "hint": "",
       "candidates": []
     },
     {
-      "slug": "Piccolo123/url-manager-mcp",
+      "slug": "Re02VClife/PCBpaint",
       "stars": 0,
       "reason": "no install command extracted; no package.json",
       "hint": "",
       "candidates": []
     },
     {
-      "slug": "piggy00544/dsh-upgrade-kit",
+      "slug": "realpkuasule/dsh-model-routing",
       "stars": 0,
       "reason": "no install command extracted; no package.json",
-      "hint": "dsh plugin --profile web add link:... 只会影响已重启的进程。还不行就确认 $DSH_HOME/profiles/web/cordis.patch.yml 里有 id: dsh-cost 段。",
+      "hint": "",
       "candidates": []
     },
     {
-      "slug": "plants13/dsh-touch",
+      "slug": "Red-Rayux/dsh-plugin-jetson",
+      "stars": 0,
+      "reason": "no install command extracted; package.json declares no dsh bundle",
+      "hint": "",
+      "candidates": []
+    },
+    {
+      "slug": "RJ2045-PRC/ManuScript",
+      "stars": 0,
+      "reason": "no install command extracted; package.json declares no dsh bundle",
+      "hint": "",
+      "candidates": []
+    },
+    {
+      "slug": "rrrrrredy/agent-memory-system",
+      "stars": 0,
+      "reason": "no install command extracted; no package.json",
+      "hint": "",
+      "candidates": []
+    },
+    {
+      "slug": "rsagacom/dsh-ajw",
+      "stars": 0,
+      "reason": "no install command extracted; no package.json",
+      "hint": "dsh plugin add \"github:owner/repo\" / git clone / npx ），一键复制粘贴给 Agent 即可安装",
+      "candidates": []
+    },
+    {
+      "slug": "rubyzhao666/dsh-plugins-market",
+      "stars": 0,
+      "reason": "no install command extracted; no package.json",
+      "hint": "",
+      "candidates": []
+    },
+    {
+      "slug": "S3K926/dsh-agent-skills",
+      "stars": 0,
+      "reason": "no install command extracted; no package.json",
+      "hint": "",
+      "candidates": []
+    },
+    {
+      "slug": "sabishii-me/dsh-happenings",
+      "stars": 0,
+      "reason": "no install command extracted; package.json declares no dsh bundle",
+      "hint": "",
+      "candidates": []
+    },
+    {
+      "slug": "safroigor/dh_picker",
+      "stars": 0,
+      "reason": "no install command extracted; package.json declares no dsh bundle",
+      "hint": "dsh plugin --profile desktop add \"$PWD/packages/deepseek-harness-element-picker\"",
+      "candidates": []
+    },
+    {
+      "slug": "sagedeng/dsh-plugins",
+      "stars": 0,
+      "reason": "no install command extracted; no package.json",
+      "hint": "dsh plugin add ：后者只装包，不会把 bundle 选进 dsh.profile.bundles 。",
+      "candidates": []
+    },
+    {
+      "slug": "sakurazaka/dsh-anima-fovenda",
+      "stars": 0,
+      "reason": "no install command extracted; package.json declares no dsh bundle",
+      "hint": "",
+      "candidates": []
+    },
+    {
+      "slug": "SDCS-Zyx/dsh-stale-session-sweeper",
+      "stars": 0,
+      "reason": "no install command extracted; package.json declares no dsh bundle",
+      "hint": "",
+      "candidates": []
+    },
+    {
+      "slug": "seanchen88/dsh-pluginHive",
+      "stars": 0,
+      "reason": "no install command extracted; package.json declares no dsh bundle",
+      "hint": "dsh plugin add ./packages/mcp-panel",
+      "candidates": []
+    },
+    {
+      "slug": "SeireiA/dsh-plugin-rtk",
+      "stars": 0,
+      "reason": "no install command extracted; package.json declares no dsh bundle",
+      "hint": "",
+      "candidates": []
+    },
+    {
+      "slug": "Senti100/dsh-oidc",
+      "stars": 0,
+      "reason": "no install command extracted; package.json declares no dsh bundle",
+      "hint": "dsh plugin --profile web add --save-exact command, boots the published DSH 0.2.0-rc.2 Web profile, and exercises synthetic OIDC/TLS plus the shipped Caddy example with the real frontend, API, upload, ",
+      "candidates": []
+    },
+    {
+      "slug": "ShihaoYin-ui/dsh-welcome-antigravity",
+      "stars": 0,
+      "reason": "no install command extracted; no package.json",
+      "hint": "",
+      "candidates": []
+    },
+    {
+      "slug": "shiliantao/dsh-token-usage-panel",
+      "stars": 0,
+      "reason": "no install command extracted; no package.json",
+      "hint": "",
+      "candidates": []
+    },
+    {
+      "slug": "Shimatu373/dsh-live2d-companion",
       "stars": 0,
       "reason": "no install command extracted; no package.json",
       "hint": "",
