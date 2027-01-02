@@ -46,48 +46,48 @@
 ## 🗺️ 生态全景
 
 <!-- dsh:panorama:start -->
-截至 2027-01-01 共收录 **40071** 个经核实的仓库。它们长这样：
+截至 2027-01-01 共收录 **40313** 个经核实的仓库。它们长这样：
 
 ```mermaid
 mindmap
-  root((DSH 插件生态 40071))
-    界面与体验 · 9982
+  root((DSH 插件生态 40313))
+    界面与体验 · 10045
       用量与计费面板
       侧边栏工作台
       皮肤与桌面宠物
       通知与输入增强
-    Agent 自动化与工作流 · 6751
+    Agent 自动化与工作流 · 6796
       会话与上下文管理
       定时循环与事件唤醒
       审批、预算与检查点
-    开发者工具 · 6310
+    开发者工具 · 6347
       Git 与 diff
       模型网关与密钥
       调试与诊断
-    实用工具与其他 · 4500
+    实用工具与其他 · 4518
       文件与编码
       格式转换
-    知识与研究 · 2798
+    知识与研究 · 2823
       知识库与跨会话记忆
       深度研究
       学术与数学
-    设计媒体与视觉 · 2762
+    设计媒体与视觉 · 2785
       图片理解与 OCR
       设计画布与 UI 还原
       语音合成与识别
-    集成与分享 · 2393
+    集成与分享 · 2404
       会话导入与分享
       远程访问
       IM 与外部集成
-    生态与资源 · 2050
+    生态与资源 · 2055
       插件市场与注册表
       技能库与插件管家
       开发模板与脚手架
-    多 Agent 编排协作 · 1327
+    多 Agent 编排协作 · 1336
       子代理与编排看板
       舰队与团队协作
       角色分工与任务验收
-    网页与浏览器 · 1198
+    网页与浏览器 · 1204
       浏览器桥接与页面操作
       网页搜索与引用
       归档与网页取证
@@ -326,7 +326,7 @@ mindmap
 | 28 | [op7418/dsh-guizang-design](https://github.com/op7418/dsh-guizang-design) | 歸藏设计插件：网页 PPT、图文卡片、网页排版、去 AI 味四个设计技能共用一套设计系统，附作品库、内容生产工作流与语气档案。 | 1337 | AGPL-3.0 |
 | 29 | [fourzkw/dsh-drawai](https://github.com/fourzkw/dsh-drawai) | DrawAI 画布：DSH 右侧栏里的可编辑画布，图像创作与标注都在画板上完成；另配两个工具让模型直接改图。 | 1310 | NOASSERTION |
 | 30 | [omdsh-dev/dsh-browser](https://github.com/omdsh-dev/dsh-browser) | 让 DSH 直接操控你正在用的浏览器：页面转结构化文本按编号操作元素，保留登录态，无需视觉模型。 | 1290 | MIT |
-| 31 | [SenmuuuuW/dsh-Grind](https://github.com/SenmuuuuW/dsh-Grind) | DSH-Grind：DeepSeek Harness 的白板导师。没懂的地方圈住就能问，听完换你讲一遍。 | 1258 | MIT |
+| 31 | [SenmuuuuW/dsh-Grind](https://github.com/SenmuuuuW/dsh-Grind) | 费曼学习法白板导师插件：支持基础测评排课、圈画白板即时提问与反讲纠错。 | 1258 | MIT |
 | 32 | [mem9-ai/mem9](https://github.com/mem9-ai/mem9) | 为 OpenClaw 提供无限记忆。 | 1238 | Apache-2.0 |
 | 33 | [kingcharleslzy-ai/DSH-Spicy](https://github.com/kingcharleslzy-ai/DSH-Spicy) | 自托管成人向（NSFW）媒体创作插件：Qwen Image 生图改图、参考图与 LoRA 风格控制，接 MiniMax H3 出有声镜头与多镜… | 1230 | Apache-2.0 |
 | 34 | [omdsh-dev/dsh-genui](https://github.com/omdsh-dev/dsh-genui) | 通过 dsh-ui 围栏在助手回复内内联渲染交互式 UI：布局、图表、表单、测验、Mermaid、3D 场景与回环到模型的事件循环。 | 1213 | MIT |
@@ -356,14 +356,14 @@ mindmap
 
 | 项目 | 简介 | 创建日期 |
 | --- | --- | --- |
-| [ctsien-neuro/lab-ops](https://github.com/ctsien-neuro/lab-ops) | 基于纯 Markdown 的实验室记录套件，管理成员、项目、设备与协议，附零依赖校验脚本及离线只读仪表盘。 | 2026-12-27 |
-| [L-Villcent/tideglow](https://github.com/L-Villcent/tideglow) | 在 DSH 对话中将模型流式输出渲染为可交互界面组件，内置 50 余种图表、计算器与表单，在隔离沙箱内运行。 | 2026-12-28 |
-| [GUNNN8/Obsidiary](https://github.com/GUNNN8/Obsidiary) | 基于 Obsidian 与 SQLite 的长期记忆库，DSH 子包提供双库热索引、步前召回与图谱面板。 | 2026-12-12 |
-| [xuhao1/gemini-chan-theme](https://github.com/xuhao1/gemini-chan-theme) | 多宿主动漫角色主题插件，随当前模型切换四位角色立绘、聊天气泡、深浅色配色与场景动画。 | 2026-12-20 |
-| [Lswn/dsh-plan-gate](https://github.com/Lswn/dsh-plan-gate) | 在工具调用层设置方案审批闸门，方案获批前限制模型仅可执行只读操作，清单外动作拦截确认。 | 2026-10-25 |
-| [mortvyyded/dsh-code-mentor](https://github.com/mortvyyded/dsh-code-mentor) | 代码审查与教学插件：支持片段审查、差异预览、只读项目审计、行号引用与学习进度追踪。 | 2026-12-30 |
-| [PublicscienceGongling/AIPC-Harness](https://github.com/PublicscienceGongling/AIPC-Harness) | Windows 端精确屏幕控制插件，提供截屏、UI 元素读取、键鼠控制与剪贴板读写，操作时显示细框提示。 | 2026-12-01 |
-| [2439971269/dsh-firered-ctc-speech](https://github.com/2439971269/dsh-firered-ctc-speech) | 离线语音识别插件：接入本地 FireRedASR2 与标点恢复模型，支持中英多方言识别及可选 CUDA 加速。 | 2026-12-31 |
+| [kkezzzz/dsh-server-console](https://github.com/kkezzzz/dsh-server-console) | 左侧栏 SSH 服务器控制台，提供资源状态查看、固定只读诊断、可选 AI 只读分析及逐次确认后的自定义运维脚本执行。 | 2027-01-01 |
+| [tingfeng-droid/dsh-tingfeng](https://github.com/tingfeng-droid/dsh-tingfeng) | 逐字本地长期记忆与上下文管理插件，内置分层召回、文档与技能管理及融合检索，无需本地嵌入模型。 | 2026-11-04 |
+| [helidan136/ink-vault](https://github.com/helidan136/ink-vault) | 侧栏本地 Markdown 知识库，支持多子仓库跨库双链、三维图谱、JSON Canvas 白板与全库检索。 | 2027-01-01 |
+| [zxrneu/dsh-browser-bridge](https://github.com/zxrneu/dsh-browser-bridge) | 通过 WebSocket 桥接本地 Chrome 授权标签页至 DSH，提供原生工具、CDP 中继与受控文件传输。 | 2027-01-01 |
+| [guguthecoder/dsh-native-ui](https://github.com/guguthecoder/dsh-native-ui) | 将模型回复渲染为主题原生的交互式卡片，覆盖图表、表格、公式、二维码、媒体、Mermaid、3D 及沙箱 HTML。 | 2027-01-01 |
+| [AnJianhe/dsh-novel-studio](https://github.com/AnJianhe/dsh-novel-studio) | 工作区文件驱动的长篇小说写作工作台，提供多书书架、人物关系图、伏笔故事线界面及协作 AI 工具。 | 2027-01-01 |
+| [Stijnus/dsh-update-watch](https://github.com/Stijnus/dsh-update-watch) | 后台检测已安装 npm 插件更新，提供浮动提示、全部更新、构建脚本授权及桌面端宿主更新器状态镜像。 | 2027-01-01 |
+| [danjuan/openreel-dsh](https://github.com/danjuan/openreel-dsh) | 在 DSH 右侧栏嵌入 OpenReel 多轨视频剪辑器，支持对话剪辑、自动字幕、本地草稿恢复与 MP4 导出。 | 2026-12-27 |
 
 
 ## 📣 作者自荐
@@ -395,7 +395,7 @@ mindmap
 - **市场数据（npm feed）：** [awesome-dsh-plugin-feed](https://www.npmjs.com/package/awesome-dsh-plugin-feed) 发布 `market-catalog-v4.json`（schema 4 紧凑目录：含安装状态与映射、官方订阅及编辑精选）和 `packages.json`（安装映射源）；由 `scripts/safe-market-catalog.mjs` 投影、`publish-npm-feed.mjs` 打包，国内经 npmmirror 镜像分发。schema 3 已下线。字段见下游的[消费协议](https://github.com/bruc3van/dsh-market-pro/blob/master/docs/market-json-spec.md)。
 - **中文默认，中英双语：** 普通用户可以直接理解，英文读者也有独立入口。
 
-截至 2027-01-01，全量目录收录 **40071** 个仓库、**47** 种主要语言；其中 **36976** 个声明了许可证，**39500** 个未归档且未禁用（目录随审核合并更新，最新统计以 [CATALOG.md](./CATALOG.md) 为准）。
+截至 2027-01-01，全量目录收录 **40313** 个仓库、**48** 种主要语言；其中 **37191** 个声明了许可证，**39742** 个未归档且未禁用（目录随审核合并更新，最新统计以 [CATALOG.md](./CATALOG.md) 为准）。
 
 ## ⚠️ 使用与安全
 

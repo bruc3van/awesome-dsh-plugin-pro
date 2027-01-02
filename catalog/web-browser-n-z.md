@@ -4,9 +4,9 @@ DSH 插件全量目录的「网页与浏览器（N–Z）」分册 / The "Web & 
 
 [← 目录总览 / Catalog index](../CATALOG.md) · [中文首页](../README.md) · [English home](../README_EN.md) · [Star Top 200](../TOP200.md) · [JSON data](../data/repositories.json)
 
-- 本册收录 / Entries in this volume: **519**
+- 本册收录 / Entries in this volume: **521**
 - 快照日期 / Snapshot date: **2027-01-01 UTC**
-- 最近人工复核 / Last review merge: **2027-01-01**
+- 最近人工复核 / Last review merge: **2027-01-02**
 
 | Project | Description | Language | Stars | License | Updated |
 | --- | --- | --- | ---: | --- | --- |
@@ -336,6 +336,7 @@ DSH 插件全量目录的「网页与浏览器（N–Z）」分册 / The "Web & 
 | [shen866/dsh-browser-annotate](https://github.com/shen866/dsh-browser-annotate) | DeepSeek Harness 桌面版浏览器标注插件，支持元素选取、CSS 实时预览，以及将样式改动、评论和截图加入会话草稿。 | JavaScript | 0 | MIT | 2026-12-15 |
 | [sherconan/dsh-web-recon](https://github.com/sherconan/dsh-web-recon) | 网页系统侦察 · DeepSeek Harness 插件：摸清一个网页系统怎么运作，只摸一次。抓真实接口与可访问性树，固化成可复用的作战手册。零依赖，不用 Playwright。 | JavaScript | 0 | MIT | 2026-10-23 |
 | [shi-YangYang/dsh-easy-search](https://github.com/shi-YangYang/dsh-easy-search) | 小洋 Easy Search：免费免 Key 的 DSH 多引擎搜索、网页抓取与研究工具面板，融合原生 web_search / web_fetch | JavaScript | 0 | MIT | 2026-12-20 |
+| [shicb07/dsh-obscura](https://github.com/shicb07/dsh-obscura) | Obscura headless browser plugin for DeepSeek Harness (MCP tools + DSH compatibility layer) | JavaScript | 0 | MIT | 2027-01-01 |
 | [shijiezhiai/dsh-zhihu](https://github.com/shijiezhiai/dsh-zhihu) | 知乎热榜/推荐/搜索 + 站内阅读 + 面板内讨论 + 一键存 Obsidian，DeepSeek Harness 插件 | JavaScript | 0 | MIT | 2026-11-14 |
 | [Short-Arm-Ape/dsh-browser-unified](https://github.com/Short-Arm-Ape/dsh-browser-unified) | DeepSeek Harness（dsh）浏览器插件 | JavaScript | 0 | AGPL-3.0 | 2026-11-11 |
 | [SHUBBYDUBBY/dsh-fish-sonar](https://github.com/SHUBBYDUBBY/dsh-fish-sonar) | DSH 插件 / DeepSeek Harness：测 B站评论区「大肥鱼」浓度 · 附《大肥鱼→大肥鲸 进化路线图》 | Python | 0 | MIT | 2026-10-30 |
@@ -522,6 +523,7 @@ DSH 插件全量目录的「网页与浏览器（N–Z）」分册 / The "Web & 
 | [zsagi1368/dsh-webstack](https://github.com/zsagi1368/dsh-webstack) | WebStack (网栈) — integrated web search &amp; fetch kernel plugin for DeepSeek Harness (DSH). 免费池开箱即搜 · SSRF 四道闸 · 双语诊断 | TypeScript | 0 | MIT | 2026-11-19 |
 | [ztc1522021381/dsh-web-search-edge](https://github.com/ztc1522021381/dsh-web-search-edge) | Keyless, zero-cost web_search for DeepSeek Harness with a browser you choose: render Shenma through any Chromium browser (Edge / Chrome / Chromium / Brave / Vivaldi) over CDP and read Bing over HTTP. Works inside the Electron desktop host; falls back to HTTP when the browser lane fails. No API key, no model call, no bill. | JavaScript | 0 | MIT | 2026-11-05 |
 | [zx06/dsh-tavily](https://github.com/zx06/dsh-tavily) | Tavily web search plugin for DeepSeek Harness (DSH): ctx.web search provider + search/extract/crawl/map/research tools + settings page (API key, quota, audit) | TypeScript | 0 | MIT | 2026-10-30 |
+| [zxrneu/dsh-browser-bridge](https://github.com/zxrneu/dsh-browser-bridge) | DeepSeek Harness (DSH) plugin bridging authorized tabs in your real local Chrome browser over WebSocket with native tools and Playwright/DevTools CDP relay modes | JavaScript | 0 | MIT | 2027-01-01 |
 | [zxyakusoku/dsh-pagepin](https://github.com/zxyakusoku/dsh-pagepin) | Codex-style webpage annotation mode for DSH Desktop's built-in sidebar browser. | JavaScript | 0 | MIT | 2026-12-31 |
 | [zxz-feng/dsh-bili-scroll](https://github.com/zxz-feng/dsh-bili-scroll) | DSH 插件：每天替你刷一轮 B站（个人 fork：私信会话 / 按工具口径记额度 / 通用同源判断） | JavaScript | 0 | MIT | 2026-10-29 |
 | [zyf2492313716-cloud/dsh-resource-radar](https://github.com/zyf2492313716-cloud/dsh-resource-radar) | DeepSeek Harness 多源资源检索插件：福利库、arXiv、PubMed、GitHub、Hacker News | JavaScript | 0 | MIT | 2026-12-07 |

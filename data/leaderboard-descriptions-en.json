@@ -55,6 +55,7 @@
   "SAOS-3624/dsh-see-now": "See Now real-time vision plugin: lets the AI actually see your screen, camera or video files — frames are filtered by change volume and packed into one stitched image for the model, so a still screen costs almost nothing while motion earns frames.",
   "saya-ch/dsh-mobile": "Android client and secure remote access for DSH: LAN/remote connections with a highly customizable mobile interface and extensions.",
   "SeaOf0/dsh-redteam-model": "Multi-mode red-team workbench on dsh web: authorized security research across penetration testing, red-team assessment, and code audit.",
+  "SenmuuuuW/dsh-Grind": "Feynman-method whiteboard tutor plugin for DSH: diagnostic lesson planning, circle-to-ask whiteboard explanations, and teach-back checks.",
   "shanliuling/dsh-image-gen": "Lightweight plugin that generates images right inside the DSH conversation.",
   "shaobeichen/dsh-pocket": "Put DSH in your pocket: run dsh web on the computer, scan a QR code from the phone, and both stay in sync (LAN + public tunnel).",
   "shengsheng90/DSH-taskboard": "Native local task board for DSH: SQLite projects, agent claim/review, and a native web UI with no iframe.",

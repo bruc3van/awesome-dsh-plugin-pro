@@ -4,9 +4,9 @@ DSH 插件全量目录的「开发者工具（N–S）」分册 / The "Developer
 
 [← 目录总览 / Catalog index](../CATALOG.md) · [中文首页](../README.md) · [English home](../README_EN.md) · [Star Top 200](../TOP200.md) · [JSON data](../data/repositories.json)
 
-- 本册收录 / Entries in this volume: **1113**
+- 本册收录 / Entries in this volume: **1117**
 - 快照日期 / Snapshot date: **2027-01-01 UTC**
-- 最近人工复核 / Last review merge: **2027-01-01**
+- 最近人工复核 / Last review merge: **2027-01-02**
 
 | Project | Description | Language | Stars | License | Updated |
 | --- | --- | --- | ---: | --- | --- |
@@ -394,6 +394,7 @@ DSH 插件全量目录的「开发者工具（N–S）」分册 / The "Developer
 | [NotKeKe/dsh-opencode-session-header](https://github.com/NotKeKe/dsh-opencode-session-header) | DeepSeek Harness host bundle: inject x-opencode-session on OpenCode Go requests that are missing it (fixes 400 MissingSessionID, e.g. under Auto review). | JavaScript | 1 | MIT | 2026-10-25 |
 | [notxart/dsh-nvrun](https://github.com/notxart/dsh-nvrun) | DeepSeek Harness (DSH) NVIDIA runner | JavaScript | 1 | MIT | 2026-11-25 |
 | [null0xfff/dsh-bash](https://github.com/null0xfff/dsh-bash) | DSH plugin extracted from dsh-ops: publishes ops_bash over a resolved bash with the host sandbox, spill and job semantics. | JavaScript | 1 | MIT | 2026-11-16 |
+| [ochprince/model-route](https://github.com/ochprince/model-route) | Per-turn model routing and live cost monitoring for DeepSeek Harness — one bundle. | JavaScript | 1 | Apache-2.0 | 2027-01-01 |
 | [ocren0/dsh-llm-deveco](https://github.com/ocren0/dsh-llm-deveco) | Use DevEco Code (Huawei) free models inside DeepSeek Harness: hosts the DevEco OAuth proxy and registers the deveco-code provider. | JavaScript | 1 | NOASSERTION | 2026-12-24 |
 | [Octopustank/dsh-scratch-space](https://github.com/Octopustank/dsh-scratch-space) | 为 DeepSeek Harness 的每个会话提供专属临时工作目录，Agent 的中间文件不再散落各处，并由插件按空闲时间自动清理。Gives every DeepSeek Harness session a dedicated scratch directory so intermediate files stay in one place and are auto-cleaned when idle, instead of being scattered across the system. | TypeScript | 1 | MulanPSL-2.0 | 2026-12-05 |
 | [odysseykernelt/dsh-dashcam](https://github.com/odysseykernelt/dsh-dashcam) | A dashcam for your AI plugins: records what they actually do in a tamper-evident ledger. Does not block. | JavaScript | 1 | MIT | 2026-12-21 |
@@ -679,6 +680,7 @@ DSH 插件全量目录的「开发者工具（N–S）」分册 / The "Developer
 | [orzgithub/dsh-ollama](https://github.com/orzgithub/dsh-ollama) | A plugin to use ollama in Deepseek Harness. | JavaScript | 0 | GPL-3.0 | 2026-10-30 |
 | [osman3n/dsh-auto-git](https://github.com/osman3n/dsh-auto-git) | Value-first auto-commit and multi-account Git push for DeepSeek Harness, outside the main conversation. | JavaScript | 0 | MIT | 2026-12-22 |
 | [osman3n/dsh-safe](https://github.com/osman3n/dsh-safe) | Recover a broken DeepSeek Harness profile: test-boot a copy, disable selected plugins, snapshots, and a local recovery UI. | JavaScript | 0 | MIT | 2026-11-11 |
+| [our16/dsh-agent-runtime-dock](https://github.com/our16/dsh-agent-runtime-dock) | dsh-agent-runtime-dock | JavaScript | 0 | MIT | 2027-01-01 |
 | [ouransishen/dsh-identity](https://github.com/ouransishen/dsh-identity) | DSH agent 自身身份（did:web + X.509）的器官化出入口 | JavaScript | 0 | MIT | 2026-10-03 |
 | [owdnys/dsh-doubao-connect](https://github.com/owdnys/dsh-doubao-connect) | DeepSeek Harness plugin: bring Doubao desktop app models into DSH | JavaScript | 0 | MIT | 2026-12-20 |
 | [ozanstn1-stack/dsh-port-map](https://github.com/ozanstn1-stack/dsh-port-map) | Read-only port, service and Caddy route map for DeepSeek Harness. | JavaScript | 0 | MIT | 2026-11-01 |
@@ -982,6 +984,7 @@ DSH 插件全量目录的「开发者工具（N–S）」分册 / The "Developer
 | [shudingbo/dsh-plugin-autosshfs](https://github.com/shudingbo/dsh-plugin-autosshfs) | dsh-sshfs挂载管理插件 | JavaScript | 0 | MIT | 2026-11-05 |
 | [shutongX/dsh-mcp-console](https://github.com/shutongX/dsh-mcp-console) | MCP server manager for DeepSeek Harness: status dots, OAuth login, JSON import/export, diagnostics log | JavaScript | 0 | BSD-3-Clause | 2026-10-29 |
 | [shutongX/dsh-perf](https://github.com/shutongX/dsh-perf) | Performance suite for DeepSeek Harness: per-plugin cost, saved runs, agent-readable optimization reports | JavaScript | 0 | BSD-3-Clause | 2026-10-29 |
+| [Sicaduj/dsh-know-your-models](https://github.com/Sicaduj/dsh-know-your-models) | Know your models: fetch context window, output limits, input types, and reasoning levels from a provider's GET /models into Settings &gt; Models rows in DeepSeek Harness. | JavaScript | 0 | MIT | 2027-01-01 |
 | [Sicccazz/dsh-pi-ai-model-sync](https://github.com/Sicccazz/dsh-pi-ai-model-sync) | Paste a subscription link and import models into DSH llm-pi-ai: ccswitch/magpie/provider links, model metadata, and credential storage. | JavaScript | 0 | MIT | 2026-12-16 |
 | [SidehopAI/dsh-plugin-sidehop](https://github.com/SidehopAI/dsh-plugin-sidehop) | Sidehop model provider for DeepSeek Harness: 40 open models, including uncensored ones | JavaScript | 0 | MIT | 2026-12-29 |
 | [sijunmanyue/dsh-plugin-account-manager](https://github.com/sijunmanyue/dsh-plugin-account-manager) | DeepSeek Harness account manager: company and personal system accounts in one local JSON file, with environment grouping and search. | JavaScript | 0 | MIT | 2026-11-10 |
@@ -1057,6 +1060,7 @@ DSH 插件全量目录的「开发者工具（N–S）」分册 / The "Developer
 | [sqmhnca/dsh-win-proxy-auto](https://github.com/sqmhnca/dsh-win-proxy-auto) | 【自用】Proxy Switch for DeepSeek Harness: automatically switches the Windows system proxy, git/npm/pip proxy settings and the DSH outbound HTTP proxy on before network tools, and starts the proxy client when its port is down. Automatic turn-off is opt-in. Based on Mowendao/dsh-win-proxy (MIT). | JavaScript | 0 | MIT | 2026-12-29 |
 | [sqzssg12138/dsh-service-runner](https://github.com/sqzssg12138/dsh-service-runner) | 为 DSH (DeepSeek Harness) 加上 IDEA 风格的工作区服务启停面板：多工作区隔离、Node/Java/Python/Docker 自动探测、实时日志与端口占用者处置。 | TypeScript | 0 | MIT | 2026-09-21 |
 | [ssdyg4444-sys/dsh-audit-log](https://github.com/ssdyg4444-sys/dsh-audit-log) | Runtime data-flow audit log for DeepSeek Harness: who mutated what, in what order - per-plugin, per-fiber attribution. | TypeScript | 0 | MIT | 2026-09-12 |
+| [ssfly33/dsh-adaption-connect](https://github.com/ssfly33/dsh-adaption-connect) | Adaption provider for DeepSeek Harness: pool several Adaption API keys behind one provider with automatic quota/rate-limit failover, reasoning levels and usage estimates. | JavaScript | 0 | MIT | 2027-01-01 |
 | [SSHOOTING/dsh-event-fix](https://github.com/SSHOOTING/dsh-event-fix) | Step-level error and wasted-work analytics for DeepSeek Harness sessions — an event-sourcing side branch | JavaScript | 0 | MIT | 2026-11-18 |
 | [SSHOOTING/dsh-plugin-benchmark](https://github.com/SSHOOTING/dsh-plugin-benchmark) | DSH plugin: Read-only benchmark view: compares observed runs by token cost, error count and step count to spot regressions. | TypeScript | 0 | NOASSERTION | 2026-11-29 |
 | [SSHOOTING/dsh-plugin-free-model-advisor](https://github.com/SSHOOTING/dsh-plugin-free-model-advisor) | DSH plugin: a read-only /free-models command that lists configured free models and recommends a safe default without changing any configuration. | TypeScript | 0 | MIT | 2026-11-19 |

@@ -46,48 +46,48 @@ No extra plugin required — add the curated index directly to DSH's built-in Di
 ## 🗺️ Ecosystem at a glance
 
 <!-- dsh:panorama:start -->
-As of 2027-01-01 the catalog lists **40,071** verified repositories. Here is the shape of it:
+As of 2027-01-01 the catalog lists **40,313** verified repositories. Here is the shape of it:
 
 ```mermaid
 mindmap
-  root((DSH ecosystem 40071))
-    UI and experience · 9982
+  root((DSH ecosystem 40313))
+    UI and experience · 10045
       Usage and billing panels
       Sidebar workbenches
       Skins and desktop pets
       Notifications and input
-    Agents automation workflows · 6751
+    Agents automation workflows · 6796
       Session and context management
       Scheduled loops and event wakeups
       Approval budget and checkpoints
-    Developer tools · 6310
+    Developer tools · 6347
       Git and diff
       Model gateways and keys
       Debugging and diagnostics
-    Utilities and more · 4500
+    Utilities and more · 4518
       Files and encodings
       Format conversion
-    Knowledge and research · 2798
+    Knowledge and research · 2823
       Knowledge bases and cross-session memory
       Deep research
       Academia and math
-    Design media and vision · 2762
+    Design media and vision · 2785
       Image understanding and OCR
       Design canvas and UI restoration
       Speech synthesis and recognition
-    Integrations and sharing · 2393
+    Integrations and sharing · 2404
       Chat import and sharing
       Remote access
       IM and external integrations
-    Ecosystem and resources · 2050
+    Ecosystem and resources · 2055
       Plugin markets and registries
       Skill libraries and plugin managers
       Templates and scaffolds
-    Multi-agent orchestration · 1327
+    Multi-agent orchestration · 1336
       Subagents and orchestration boards
       Fleets and agent teams
       Role division and acceptance checks
-    Web and browser · 1198
+    Web and browser · 1204
       Browser bridge and page control
       Web search with citations
       Archiving and web forensics
@@ -326,7 +326,7 @@ Community popularity by stars, from the 2027-01-01 snapshot. Repositories riding
 | 28 | [op7418/dsh-guizang-design](https://github.com/op7418/dsh-guizang-design) | Guizang design suite: four skills — web slides, image-text cards, web t… | 1337 | AGPL-3.0 |
 | 29 | [fourzkw/dsh-drawai](https://github.com/fourzkw/dsh-drawai) | DrawAI canvas: an editable drawing canvas in the DSH right sidebar, wit… | 1310 | NOASSERTION |
 | 30 | [omdsh-dev/dsh-browser](https://github.com/omdsh-dev/dsh-browser) | Let DSH drive the browser you are already using: pages become structure… | 1290 | MIT |
-| 31 | [SenmuuuuW/dsh-Grind](https://github.com/SenmuuuuW/dsh-Grind) | DSH-Grind：DeepSeek Harness 的白板导师。没懂的地方圈住就能问，听完换你讲一遍。 | 1258 | MIT |
+| 31 | [SenmuuuuW/dsh-Grind](https://github.com/SenmuuuuW/dsh-Grind) | Feynman-method whiteboard tutor plugin for DSH: diagnostic lesson plann… | 1258 | MIT |
 | 32 | [mem9-ai/mem9](https://github.com/mem9-ai/mem9) | Unlimited memory for OpenClaw. | 1238 | Apache-2.0 |
 | 33 | [kingcharleslzy-ai/DSH-Spicy](https://github.com/kingcharleslzy-ai/DSH-Spicy) | Self-hosted NSFW adult media studio for DSH: Qwen Image generation and… | 1230 | Apache-2.0 |
 | 34 | [omdsh-dev/dsh-genui](https://github.com/omdsh-dev/dsh-genui) | Inline interactive UI inside assistant replies via dsh-ui fences: layou… | 1213 | MIT |
@@ -356,14 +356,14 @@ Screened recent projects, updated from time to time:
 
 | Project | Description | Created |
 | --- | --- | --- |
-| [ctsien-neuro/lab-ops](https://github.com/ctsien-neuro/lab-ops) | Plain-Markdown lab record kit tracking people, projects, equipment, and protocols with zero-dependency checks and an offline read-only dashboard. | 2026-12-27 |
-| [L-Villcent/tideglow](https://github.com/L-Villcent/tideglow) | Renders streamed LLM output into interactive sandboxed UI components inside DSH chat, with 50+ charts, calculators, and forms. | 2026-12-28 |
-| [GUNNN8/Obsidiary](https://github.com/GUNNN8/Obsidiary) | Obsidian- and SQLite-backed long-term memory infrastructure with a DSH subpackage for dual-vault hot indexing, pre-step recall, and graph views. | 2026-12-12 |
-| [xuhao1/gemini-chan-theme](https://github.com/xuhao1/gemini-chan-theme) | Multi-host anime character theme plugin switching four portraits, chat bubbles, light/dark palettes, and scene animations by active model. | 2026-12-20 |
-| [Lswn/dsh-plan-gate](https://github.com/Lswn/dsh-plan-gate) | Tool-call-layer approval gate restricting the model to read-only actions until the user approves the plan and tool list. | 2026-10-25 |
-| [mortvyyded/dsh-code-mentor](https://github.com/mortvyyded/dsh-code-mentor) | Code review and mentoring plugin supporting snippet review, diff previews, read-only project audits, line citations, and learning progress tracking. | 2026-12-30 |
-| [PublicscienceGongling/AIPC-Harness](https://github.com/PublicscienceGongling/AIPC-Harness) | Windows precise screen-control plugin providing screenshots, UI element inspection, pointer/keyboard actions, and clipboard access with border cues. | 2026-12-01 |
-| [2439971269/dsh-firered-ctc-speech](https://github.com/2439971269/dsh-firered-ctc-speech) | Offline speech-to-text plugin integrating local FireRedASR2 and punctuation restoration for Chinese/English dialects with optional CUDA acceleration. | 2026-12-31 |
+| [kkezzzz/dsh-server-console](https://github.com/kkezzzz/dsh-server-console) | Left-sidebar SSH server console providing resource status, fixed read-only diagnostics, optional AI read-only analysis, and confirmed custom scripts. | 2027-01-01 |
+| [tingfeng-droid/dsh-tingfeng](https://github.com/tingfeng-droid/dsh-tingfeng) | Verbatim local long-term memory and context manager with layered recall, document and skill management, and hybrid search without local embeddings. | 2026-11-04 |
+| [helidan136/ink-vault](https://github.com/helidan136/ink-vault) | Local Markdown knowledge base in the sidebar featuring multi-vault wikilinks, a 3D graph, JSON Canvas whiteboards, and global search. | 2027-01-01 |
+| [zxrneu/dsh-browser-bridge](https://github.com/zxrneu/dsh-browser-bridge) | Bridges authorized tabs from local Chrome to DSH over WebSocket with native browser tools, CDP relay modes, and gated file transfer. | 2027-01-01 |
+| [guguthecoder/dsh-native-ui](https://github.com/guguthecoder/dsh-native-ui) | Theme-native interactive answer cards inside DSH chat covering charts, tables, formulas, QR codes, media, Mermaid, 3D, and sandboxed HTML. | 2027-01-01 |
+| [AnJianhe/dsh-novel-studio](https://github.com/AnJianhe/dsh-novel-studio) | Workspace-file-backed long-form novel writing studio with multi-book shelves, character graphs, plot timelines, and collaborative AI tools. | 2027-01-01 |
+| [Stijnus/dsh-update-watch](https://github.com/Stijnus/dsh-update-watch) | Background update checker for installed npm plugins with floating notices, update-all, build-script approval, and Desktop host updater mirroring. | 2027-01-01 |
+| [danjuan/openreel-dsh](https://github.com/danjuan/openreel-dsh) | Embeds the OpenReel multi-track video editor in the DSH right sidebar with conversational editing, auto-subtitles, local drafts, and MP4 export. | 2026-12-27 |
 
 
 ## 📣 Author showcase
@@ -395,7 +395,7 @@ Self-submitted recommendations from plugin authors, following the [contributing 
 - **Market data (npm feed):** [awesome-dsh-plugin-feed](https://www.npmjs.com/package/awesome-dsh-plugin-feed) publishes `market-catalog-v4.json` (schema 4 compact catalog with install status and mappings, the subscription, and editorial picks) and `packages.json` (the install-mapping source). It is projected by `scripts/safe-market-catalog.mjs`, packaged by `publish-npm-feed.mjs`, and mirrored through npmmirror. Schema 3 has been retired. See the [consumer specification](https://github.com/bruc3van/dsh-market-pro/blob/master/docs/market-json-spec.md).
 - **Chinese by default, bilingual:** native readability for the main audience, with a dedicated English entry point.
 
-As of 2027-01-01, the catalog lists **40,071** repositories across **47** primary languages; **36,976** declare a license and **39,500** are neither archived nor disabled (the catalog updates after each review merge — see [CATALOG.md](./CATALOG.md) for current numbers).
+As of 2027-01-01, the catalog lists **40,313** repositories across **48** primary languages; **37,191** declare a license and **39,742** are neither archived nor disabled (the catalog updates after each review merge — see [CATALOG.md](./CATALOG.md) for current numbers).
 
 ## ⚠️ Usage & safety
 

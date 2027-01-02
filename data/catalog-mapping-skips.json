@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2027-01-01",
+  "updated_at": "2027-01-02",
   "entries": {
     "daha1216/dsh-adult-tension": {
       "reason": "Agent Skill（原生 SKILL）：`skill/adult-tension/` 含 SKILL.md + references + 运行时，安装方式是把该目录复制进 ~/.dsh/skills/，没有 cordis 插件或 dsh bundle 清单",
@@ -1021,6 +1021,50 @@
     "pianvei/seedvc-cover": {
       "reason": "pure SKILL.md bundle with no package.json, cordis.patch.yml, or DSH plugin install target",
       "date": "2027-01-01"
+    },
+    "q2216150776/dsh-voice-bridge": {
+      "reason": "standalone Python voice bridge scripts with no package.json or dsh.bundle",
+      "date": "2027-01-02"
+    },
+    "qcasda/dsh-video-read": {
+      "reason": "SKILL.md toolset with no dsh.bundle declaration",
+      "date": "2027-01-02"
+    },
+    "qing-yylx/dsh-550w-theme": {
+      "reason": "custom CSS theme using install.ps1 with no package.json or dsh.bundle",
+      "date": "2027-01-02"
+    },
+    "qingshanjiluo/dsh-plugin-craft": {
+      "reason": "SKILL.md and references only, no package.json or dsh.bundle",
+      "date": "2027-01-02"
+    },
+    "r-ayin/dsh-weneed-bootstrap": {
+      "reason": "no dsh.bundle declaration and no install command in README",
+      "date": "2027-01-02"
+    },
+    "realpkuasule/dsh-model-routing": {
+      "reason": "raw plugin-route-model.js and SKILL.md with no package.json or dsh.bundle",
+      "date": "2027-01-02"
+    },
+    "rrrrrredy/agent-memory-system": {
+      "reason": "Go binary with platform installers, no package.json or dsh.bundle",
+      "date": "2027-01-02"
+    },
+    "rsagacom/dsh-ajw": {
+      "reason": "directory crawler/website repository with no package.json or dsh.bundle",
+      "date": "2027-01-02"
+    },
+    "rubyzhao666/dsh-plugins-market": {
+      "reason": "Format-1 market index.json repository with no package.json or dsh.bundle",
+      "date": "2027-01-02"
+    },
+    "s3k926/dsh-agent-skills": {
+      "reason": "skills/ collection only, no package.json or dsh.bundle",
+      "date": "2027-01-02"
+    },
+    "seireia/dsh-plugin-rtk": {
+      "reason": "README explicitly states the repository is not yet installable as a DSH plugin",
+      "date": "2027-01-02"
     }
   }
 }
