@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 440" width="960" height="440" role="img" aria-label="直装率升至 74.5% 但近四成依赖目录回填；兼容回退触发 854 次">
+  <defs>
+    <style>
+      .t-eyebrow { font-family: 'Cascadia Mono', 'Consolas', monospace; font-size: 10.5px; font-weight: 700; letter-spacing: 0.1em; fill: #2563EB; }
+      .t-title { font-family: 'Noto Serif SC', Georgia, serif; font-size: 19.5px; font-weight: 700; fill: #0F172A; }
+      .t-sub { font-family: 'Noto Sans SC', 'Microsoft YaHei', Arial, sans-serif; font-size: 11.8px; fill: #64748B; }
+      .t-axis { font-family: 'Noto Sans SC', 'Microsoft YaHei', Arial, sans-serif; font-size: 11px; fill: #64748B; }
+      .t-label { font-family: 'Noto Sans SC', 'Microsoft YaHei', Arial, sans-serif; font-size: 12px; fill: #334155; }
+      .t-label-b { font-family: 'Noto Sans SC', 'Microsoft YaHei', Arial, sans-serif; font-size: 12px; font-weight: 700; fill: #0F172A; }
+      .t-num { font-family: 'Cascadia Mono', 'Consolas', monospace; font-size: 11px; fill: #334155; font-variant-numeric: tabular-nums; }
+      .t-num-b { font-family: 'Cascadia Mono', 'Consolas', monospace; font-size: 11px; font-weight: 700; fill: #0F172A; font-variant-numeric: tabular-nums; }
+      .t-foot { font-family: 'Noto Sans SC', 'Microsoft YaHei', Arial, sans-serif; font-size: 10px; fill: #64748B; }
+    </style>
+    
+  </defs>
+  <rect x="0" y="0" width="960" height="440" fill="#FFFFFF"/>
+  <line x1="16" y1="6" x2="944" y2="6" stroke="#0F172A" stroke-width="1.8"/>
+  <text x="16" y="28" class="t-eyebrow">FIGURE 12 · ENGINEERING &amp; HOST COMPATIBILITY</text>
+  <text x="16" y="54" class="t-title">直装率升至 74.5% 但近四成依赖目录回填；兼容回退触发 854 次</text>
+  <text x="16" y="74" class="t-sub">左：40,110 核实仓直装映射来源与主要开发语言；右：发现页构建实测高频诊断事件分布（可按版本多条记录）</text>
+  <line x1="16" y1="86" x2="944" y2="86" stroke="#E2E8F0" stroke-width="0.9"/>
+  <g id="fig12-content">
+      <text x="48" y="116" class="t-label-b">直装来源结构（29,881 / 40,110 可直装）</text>
+      <text x="48" y="136" class="t-sub">npm 目标 9,183 · Git 目标 19,703 · URL 目标 995</text>
+      <g clip-path="inset(0 round 6)"><rect x="48.0" y="148" width="178.5" height="28" fill="#0D9488"/><rect x="226.5" y="148" width="116.5" height="28" fill="#D97706"/><rect x="343.0" y="148" width="101.0" height="28" fill="#CBD5E1"/></g>
+      <rect x="48" y="198" width="12" height="12" rx="3" fill="#0D9488"/><text x="68" y="208" class="t-label">作者规范声明 readme-verified</text><text x="444" y="208" text-anchor="end" class="t-num-b">18,076 (45.1%)</text><rect x="48" y="222" width="12" height="12" rx="3" fill="#D97706"/><text x="68" y="232" class="t-label">目录自动回填 repo-fallback</text><text x="444" y="232" text-anchor="end" class="t-num-b">11,805 (29.4%)</text><rect x="48" y="246" width="12" height="12" rx="3" fill="#CBD5E1"/><text x="68" y="256" class="t-label">暂缺直装映射 unmapped</text><text x="444" y="256" text-anchor="end" class="t-num-b">10,229 (25.5%)</text>
+      <line x1="48" y1="274" x2="444" y2="274" stroke="#E2E8F0"/>
+      <text x="48" y="290" class="t-label-b">主要语言（共 47 种） · MIT 占 80.3%</text>
+      <text x="48" y="308" class="t-axis">JavaScript</text><rect x="136" y="298" width="186.5" height="12" rx="2" fill="#2563EB"/><text x="328.5" y="308" class="t-num-b">74.6%</text><text x="48" y="330" class="t-axis">TypeScript</text><rect x="136" y="320" width="44.7" height="12" rx="2" fill="#2563EB"/><text x="186.8" y="330" class="t-num-b">17.9%</text><text x="48" y="352" class="t-axis">Python</text><rect x="136" y="342" width="9.0" height="12" rx="2" fill="#2563EB"/><text x="151.0" y="352" class="t-num-b">3.6%</text><text x="48" y="374" class="t-axis">Unknown</text><rect x="136" y="364" width="4.0" height="12" rx="2" fill="#2563EB"/><text x="146.0" y="374" class="t-num-b">0.9%</text>
+
+      <line x1="476" y1="104" x2="476" y2="390" stroke="#E2E8F0"/>
+      <text x="504" y="116" class="t-label-b">官方发现页构建实测诊断 Top 9（跨 8 个基线宿主版本）</text>
+      <text x="636" y="156" text-anchor="end" class="t-axis">图标尺寸压缩优化</text><rect x="646" y="146" width="224" height="14" rx="3" fill="#F1F5F9"/><rect x="646" y="146" width="224.0" height="14" rx="3" fill="#2563EB"/><text x="876.0" y="157" class="t-num-b">1,311</text><text x="636" y="183" text-anchor="end" class="t-axis">兼容版本回退补充</text><rect x="646" y="173" width="224" height="14" rx="3" fill="#F1F5F9"/><rect x="646" y="173" width="145.9" height="14" rx="3" fill="#D97706"/><text x="797.9" y="184" class="t-num-b">854</text><text x="636" y="210" text-anchor="end" class="t-axis">npm 下载量不可用</text><rect x="646" y="200" width="224" height="14" rx="3" fill="#F1F5F9"/><rect x="646" y="200" width="100.3" height="14" rx="3" fill="#2563EB"/><text x="752.3" y="211" class="t-num-b">587</text><text x="636" y="237" text-anchor="end" class="t-axis">Tarball 格式不支持</text><rect x="646" y="227" width="224" height="14" rx="3" fill="#F1F5F9"/><rect x="646" y="227" width="67.3" height="14" rx="3" fill="#DC2626"/><text x="719.3" y="238" class="t-num-b">394</text><text x="636" y="264" text-anchor="end" class="t-axis">重复包冲突</text><rect x="646" y="254" width="224" height="14" rx="3" fill="#F1F5F9"/><rect x="646" y="254" width="49.9" height="14" rx="3" fill="#DC2626"/><text x="701.9" y="265" class="t-num-b">292</text><text x="636" y="291" text-anchor="end" class="t-axis">私有包误提交</text><rect x="646" y="281" width="224" height="14" rx="3" fill="#F1F5F9"/><rect x="646" y="281" width="35.4" height="14" rx="3" fill="#DC2626"/><text x="687.4" y="292" class="t-num-b">207</text><text x="636" y="318" text-anchor="end" class="t-axis">非合法 DSH Bundle</text><rect x="646" y="308" width="224" height="14" rx="3" fill="#F1F5F9"/><rect x="646" y="308" width="8.7" height="14" rx="3" fill="#DC2626"/><text x="660.7" y="319" class="t-num-b">51</text><text x="636" y="345" text-anchor="end" class="t-axis">超体积上限</text><rect x="646" y="335" width="224" height="14" rx="3" fill="#F1F5F9"/><rect x="646" y="335" width="4.4" height="14" rx="3" fill="#2563EB"/><text x="656.4" y="346" class="t-num-b">26</text><text x="636" y="372" text-anchor="end" class="t-axis">engines.dsh 非法区间</text><rect x="646" y="362" width="224" height="14" rx="3" fill="#F1F5F9"/><rect x="646" y="362" width="3.0" height="14" rx="3" fill="#DC2626"/><text x="655.0" y="373" class="t-num-b">10</text>
+    </g>
+  <line x1="16" y1="412" x2="944" y2="412" stroke="#E2E8F0" stroke-width="0.8"/>
+  <text x="16" y="429" class="t-foot">数据来源：awesome-dsh-plugin-pro &amp; deepseek-ai/deepseek-harness</text>
+  <text x="944" y="429" text-anchor="end" class="t-foot">DSH Market Pro Research · 2026 年度报告</text>
+</svg>

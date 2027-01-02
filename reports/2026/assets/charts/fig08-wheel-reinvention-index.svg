@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" width="960" height="560" role="img" aria-label="上下文治理（8,236 仓）居造轮子榜首，情感陪伴与主题亚文化合计超 4,500 仓">
+  <defs>
+    <style>
+      .t-eyebrow { font-family: 'Cascadia Mono', 'Consolas', monospace; font-size: 10.5px; font-weight: 700; letter-spacing: 0.1em; fill: #2563EB; }
+      .t-title { font-family: 'Noto Serif SC', Georgia, serif; font-size: 19.5px; font-weight: 700; fill: #0F172A; }
+      .t-sub { font-family: 'Noto Sans SC', 'Microsoft YaHei', Arial, sans-serif; font-size: 11.8px; fill: #64748B; }
+      .t-axis { font-family: 'Noto Sans SC', 'Microsoft YaHei', Arial, sans-serif; font-size: 11px; fill: #64748B; }
+      .t-label { font-family: 'Noto Sans SC', 'Microsoft YaHei', Arial, sans-serif; font-size: 12px; fill: #334155; }
+      .t-label-b { font-family: 'Noto Sans SC', 'Microsoft YaHei', Arial, sans-serif; font-size: 12px; font-weight: 700; fill: #0F172A; }
+      .t-num { font-family: 'Cascadia Mono', 'Consolas', monospace; font-size: 11px; fill: #334155; font-variant-numeric: tabular-nums; }
+      .t-num-b { font-family: 'Cascadia Mono', 'Consolas', monospace; font-size: 11px; font-weight: 700; fill: #0F172A; font-variant-numeric: tabular-nums; }
+      .t-foot { font-family: 'Noto Sans SC', 'Microsoft YaHei', Arial, sans-serif; font-size: 10px; fill: #64748B; }
+    </style>
+    
+  </defs>
+  <rect x="0" y="0" width="960" height="560" fill="#FFFFFF"/>
+  <line x1="16" y1="6" x2="944" y2="6" stroke="#0F172A" stroke-width="1.8"/>
+  <text x="16" y="28" class="t-eyebrow">FIGURE 08 · WHEEL-REINVENTION INDEX</text>
+  <text x="16" y="54" class="t-title">上下文治理（8,236 仓）居造轮子榜首，情感陪伴与主题亚文化合计超 4,500 仓</text>
+  <text x="16" y="74" class="t-sub">基于仓库名与描述关键词聚类（允许单仓命中多主题），蓝色代表生产力痛点，琥珀金代表情感/亚文化表达</text>
+  <line x1="16" y1="86" x2="944" y2="86" stroke="#E2E8F0" stroke-width="0.9"/>
+  <g id="fig08-content">
+      <rect x="252" y="98" width="12" height="10" rx="2" fill="#2563EB"/>
+      <text x="270" y="107" class="t-axis">生产力痛点与基础能力</text>
+      <rect x="408" y="98" width="12" height="10" rx="2" fill="#D97706"/>
+      <text x="426" y="107" class="t-axis">情感陪伴 / 视觉美化 / 娱乐亚文化</text>
+      
+      <text x="240" y="135" text-anchor="end" class="t-label">上下文压缩/回退/会话管理</text>
+      <rect x="252" y="124" width="590" height="15" rx="3" fill="#F1F5F9"/>
+      <rect x="252" y="124" width="539.9" height="15" rx="3" fill="#2563EB"/>
+      <text x="799.9" y="135" class="t-num-b">8,236 (20.5%)</text>
+    
+      <text x="240" y="159.5" text-anchor="end" class="t-label">多模型/路由/中转/免费模型</text>
+      <rect x="252" y="148.5" width="590" height="15" rx="3" fill="#F1F5F9"/>
+      <rect x="252" y="148.5" width="376.7" height="15" rx="3" fill="#2563EB"/>
+      <text x="636.7" y="159.5" class="t-num-b">5,746 (14.3%)</text>
+    
+      <text x="240" y="184" text-anchor="end" class="t-label">用量/余额/计费统计</text>
+      <rect x="252" y="173" width="590" height="15" rx="3" fill="#F1F5F9"/>
+      <rect x="252" y="173" width="262.7" height="15" rx="3" fill="#2563EB"/>
+      <text x="522.7" y="184" class="t-num-b">4,007 (10%)</text>
+    
+      <text x="240" y="208.5" text-anchor="end" class="t-label">浏览器/联网搜索</text>
+      <rect x="252" y="197.5" width="590" height="15" rx="3" fill="#F1F5F9"/>
+      <rect x="252" y="197.5" width="228.0" height="15" rx="3" fill="#2563EB"/>
+      <text x="488.0" y="208.5" class="t-num-b">3,478 (8.7%)</text>
+    
+      <text x="240" y="233" text-anchor="end" class="t-label">视觉/看图/OCR/生图</text>
+      <rect x="252" y="222" width="590" height="15" rx="3" fill="#F1F5F9"/>
+      <rect x="252" y="222" width="150.9" height="15" rx="3" fill="#2563EB"/>
+      <text x="410.9" y="233" class="t-num-b">2,302 (5.7%)</text>
+    
+      <text x="240" y="257.5" text-anchor="end" class="t-label">记忆/知识库</text>
+      <rect x="252" y="246.5" width="590" height="15" rx="3" fill="#F1F5F9"/>
+      <rect x="252" y="246.5" width="147.6" height="15" rx="3" fill="#2563EB"/>
+      <text x="407.6" y="257.5" class="t-num-b">2,252 (5.6%)</text>
+    
+      <text x="240" y="282" text-anchor="end" class="t-label">插件市场/商店/管家</text>
+      <rect x="252" y="271" width="590" height="15" rx="3" fill="#F1F5F9"/>
+      <rect x="252" y="271" width="138.1" height="15" rx="3" fill="#2563EB"/>
+      <text x="398.1" y="282" class="t-num-b">2,106 (5.3%)</text>
+    
+      <text x="240" y="306.5" text-anchor="end" class="t-label">主题/皮肤/玻璃 UI</text>
+      <rect x="252" y="295.5" width="590" height="15" rx="3" fill="#F1F5F9"/>
+      <rect x="252" y="295.5" width="124.4" height="15" rx="3" fill="#D97706"/>
+      <text x="384.4" y="306.5" class="t-num-b">1,897 (4.7%)</text>
+    
+      <text x="240" y="331" text-anchor="end" class="t-label">自动化/定时/自动继续/审批</text>
+      <rect x="252" y="320" width="590" height="15" rx="3" fill="#F1F5F9"/>
+      <rect x="252" y="320" width="122.4" height="15" rx="3" fill="#2563EB"/>
+      <text x="382.4" y="331" class="t-num-b">1,867 (4.7%)</text>
+    
+      <text x="240" y="355.5" text-anchor="end" class="t-label">远程/手机遥控</text>
+      <rect x="252" y="344.5" width="590" height="15" rx="3" fill="#F1F5F9"/>
+      <rect x="252" y="344.5" width="89.3" height="15" rx="3" fill="#2563EB"/>
+      <text x="349.3" y="355.5" class="t-num-b">1,362 (3.4%)</text>
+    
+      <text x="240" y="380" text-anchor="end" class="t-label">多 Agent/子代理/团队编排</text>
+      <rect x="252" y="369" width="590" height="15" rx="3" fill="#F1F5F9"/>
+      <rect x="252" y="369" width="82.5" height="15" rx="3" fill="#2563EB"/>
+      <text x="342.5" y="380" class="t-num-b">1,258 (3.1%)</text>
+    
+      <text x="240" y="404.5" text-anchor="end" class="t-label">桌面宠物/大肥鱼挂件</text>
+      <rect x="252" y="393.5" width="590" height="15" rx="3" fill="#F1F5F9"/>
+      <rect x="252" y="393.5" width="77.9" height="15" rx="3" fill="#D97706"/>
+      <text x="337.9" y="404.5" class="t-num-b">1,189 (3%)</text>
+    
+      <text x="240" y="429" text-anchor="end" class="t-label">游戏/娱乐/创作</text>
+      <rect x="252" y="418" width="590" height="15" rx="3" fill="#F1F5F9"/>
+      <rect x="252" y="418" width="75.7" height="15" rx="3" fill="#D97706"/>
+      <text x="335.7" y="429" class="t-num-b">1,155 (2.9%)</text>
+    
+      <text x="240" y="453.5" text-anchor="end" class="t-label">IM 机器人/桥接</text>
+      <rect x="252" y="442.5" width="590" height="15" rx="3" fill="#F1F5F9"/>
+      <rect x="252" y="442.5" width="74.2" height="15" rx="3" fill="#2563EB"/>
+      <text x="334.2" y="453.5" class="t-num-b">1,132 (2.8%)</text>
+    
+      <text x="240" y="478" text-anchor="end" class="t-label">语音/TTS/ASR</text>
+      <rect x="252" y="467" width="590" height="15" rx="3" fill="#F1F5F9"/>
+      <rect x="252" y="467" width="69.9" height="15" rx="3" fill="#2563EB"/>
+      <text x="329.9" y="478" class="t-num-b">1,067 (2.7%)</text>
+    
+      <text x="240" y="502.5" text-anchor="end" class="t-label">通知/音效/状态提示</text>
+      <rect x="252" y="491.5" width="590" height="15" rx="3" fill="#F1F5F9"/>
+      <rect x="252" y="491.5" width="67.2" height="15" rx="3" fill="#D97706"/>
+      <text x="327.2" y="502.5" class="t-num-b">1,025 (2.6%)</text>
+    
+    </g>
+  <line x1="16" y1="532" x2="944" y2="532" stroke="#E2E8F0" stroke-width="0.8"/>
+  <text x="16" y="549" class="t-foot">注：同一仓库可同时涉及多个主题（如桌宠兼余额显示），各项占比以核实全集 40,110 仓为分母</text>
+  <text x="944" y="549" text-anchor="end" class="t-foot">DSH Market Pro Research · 2026 年度报告</text>
+</svg>

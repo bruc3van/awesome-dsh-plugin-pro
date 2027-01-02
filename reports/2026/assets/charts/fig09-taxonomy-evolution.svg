@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 440" width="960" height="440" role="img" aria-label="前三大品类合计占 57.5%，统一口径下各赛道结构趋于稳态">
+  <defs>
+    <style>
+      .t-eyebrow { font-family: 'Cascadia Mono', 'Consolas', monospace; font-size: 10.5px; font-weight: 700; letter-spacing: 0.1em; fill: #2563EB; }
+      .t-title { font-family: 'Noto Serif SC', Georgia, serif; font-size: 19.5px; font-weight: 700; fill: #0F172A; }
+      .t-sub { font-family: 'Noto Sans SC', 'Microsoft YaHei', Arial, sans-serif; font-size: 11.8px; fill: #64748B; }
+      .t-axis { font-family: 'Noto Sans SC', 'Microsoft YaHei', Arial, sans-serif; font-size: 11px; fill: #64748B; }
+      .t-label { font-family: 'Noto Sans SC', 'Microsoft YaHei', Arial, sans-serif; font-size: 12px; fill: #334155; }
+      .t-label-b { font-family: 'Noto Sans SC', 'Microsoft YaHei', Arial, sans-serif; font-size: 12px; font-weight: 700; fill: #0F172A; }
+      .t-num { font-family: 'Cascadia Mono', 'Consolas', monospace; font-size: 11px; fill: #334155; font-variant-numeric: tabular-nums; }
+      .t-num-b { font-family: 'Cascadia Mono', 'Consolas', monospace; font-size: 11px; font-weight: 700; fill: #0F172A; font-variant-numeric: tabular-nums; }
+      .t-foot { font-family: 'Noto Sans SC', 'Microsoft YaHei', Arial, sans-serif; font-size: 10px; fill: #64748B; }
+    </style>
+    
+  </defs>
+  <rect x="0" y="0" width="960" height="440" fill="#FFFFFF"/>
+  <line x1="16" y1="6" x2="944" y2="6" stroke="#0F172A" stroke-width="1.8"/>
+  <text x="16" y="28" class="t-eyebrow">FIGURE 09 · UNIFIED TAXONOMY EVOLUTION</text>
+  <text x="16" y="54" class="t-title">前三大品类合计占 57.5%，统一口径下各赛道结构趋于稳态</text>
+  <text x="16" y="74" class="t-sub">左：年末全量 40,110 仓十大分类规模；右：按 11-19 重校后统一规则回溯的 8–12 月前六大类月度占比迁移</text>
+  <line x1="16" y1="86" x2="944" y2="86" stroke="#E2E8F0" stroke-width="0.9"/>
+  <g id="fig09-content">
+      <text x="38" y="116" class="t-label-b">十大功能分类全量分布（前三大类以蓝柱突出）</text>
+      
+      <text x="166" y="149" text-anchor="end" class="t-label">界面与体验</text>
+      <rect x="176" y="138" width="227.0" height="16" rx="3" fill="#2563EB"/>
+      <text x="409.0" y="150" class="t-num-b">9,988 (24.9%)</text>
+    
+      <text x="166" y="175" text-anchor="end" class="t-label">Agent、自动化与工作流</text>
+      <rect x="176" y="164" width="153.6" height="16" rx="3" fill="#2563EB"/>
+      <text x="335.6" y="176" class="t-num-b">6,757 (16.8%)</text>
+    
+      <text x="166" y="201" text-anchor="end" class="t-label">开发者工具</text>
+      <rect x="176" y="190" width="143.6" height="16" rx="3" fill="#2563EB"/>
+      <text x="325.6" y="202" class="t-num-b">6,318 (15.8%)</text>
+    
+      <text x="166" y="227" text-anchor="end" class="t-label">实用工具与其他</text>
+      <rect x="176" y="216" width="102.4" height="16" rx="3" fill="#CBD5E1"/>
+      <text x="284.4" y="228" class="t-num-b">4,504 (11.2%)</text>
+    
+      <text x="166" y="253" text-anchor="end" class="t-label">知识与研究</text>
+      <rect x="176" y="242" width="63.6" height="16" rx="3" fill="#CBD5E1"/>
+      <text x="245.6" y="254" class="t-num-b">2,798 (7%)</text>
+    
+      <text x="166" y="279" text-anchor="end" class="t-label">设计、媒体与视觉</text>
+      <rect x="176" y="268" width="62.9" height="16" rx="3" fill="#CBD5E1"/>
+      <text x="244.9" y="280" class="t-num-b">2,766 (6.9%)</text>
+    
+      <text x="166" y="305" text-anchor="end" class="t-label">集成与分享</text>
+      <rect x="176" y="294" width="54.5" height="16" rx="3" fill="#CBD5E1"/>
+      <text x="236.5" y="306" class="t-num-b">2,396 (6%)</text>
+    
+      <text x="166" y="331" text-anchor="end" class="t-label">生态与资源</text>
+      <rect x="176" y="320" width="46.7" height="16" rx="3" fill="#CBD5E1"/>
+      <text x="228.7" y="332" class="t-num-b">2,055 (5.1%)</text>
+    
+      <text x="166" y="357" text-anchor="end" class="t-label">多 Agent 编排与协作</text>
+      <rect x="176" y="346" width="30.2" height="16" rx="3" fill="#CBD5E1"/>
+      <text x="212.2" y="358" class="t-num-b">1,329 (3.3%)</text>
+    
+      <text x="166" y="383" text-anchor="end" class="t-label">网页与浏览器</text>
+      <rect x="176" y="372" width="27.3" height="16" rx="3" fill="#CBD5E1"/>
+      <text x="209.3" y="384" class="t-num-b">1,199 (3%)</text>
+    
+      <line x1="504" y1="104" x2="504" y2="390" stroke="#E2E8F0"/>
+      <text x="540" y="116" class="t-label-b">前六大类占比月度演变（消除重校断层）</text>
+      <line x1="540" y1="368.0" x2="836" y2="368.0" stroke="#E2E8F0" stroke-dasharray=""/><text x="532" y="372.0" text-anchor="end" class="t-num">0%</text><line x1="540" y1="310.0" x2="836" y2="310.0" stroke="#E2E8F0" stroke-dasharray="3,3"/><text x="532" y="314.0" text-anchor="end" class="t-num">8%</text><line x1="540" y1="252.0" x2="836" y2="252.0" stroke="#E2E8F0" stroke-dasharray="3,3"/><text x="532" y="256.0" text-anchor="end" class="t-num">16%</text><line x1="540" y1="194.0" x2="836" y2="194.0" stroke="#E2E8F0" stroke-dasharray="3,3"/><text x="532" y="198.0" text-anchor="end" class="t-num">24%</text><line x1="540" y1="136.0" x2="836" y2="136.0" stroke="#E2E8F0" stroke-dasharray="3,3"/><text x="532" y="140.0" text-anchor="end" class="t-num">32%</text>
+      <polyline fill="none" stroke="#2563EB" stroke-width="2.2" points="540.0,197.6 614.0,190.4 688.0,169.4 762.0,194.7 836.0,173.7"/><circle cx="540.0" cy="197.6" r="3" fill="#2563EB"/><circle cx="614.0" cy="190.4" r="3" fill="#2563EB"/><circle cx="688.0" cy="169.4" r="3" fill="#2563EB"/><circle cx="762.0" cy="194.7" r="3" fill="#2563EB"/><circle cx="836.0" cy="173.7" r="3" fill="#2563EB"/><polyline fill="none" stroke="#0D9488" stroke-width="2.2" points="540.0,273.8 614.0,224.4 688.0,234.6 762.0,236.1 836.0,241.9"/><circle cx="540.0" cy="273.8" r="3" fill="#0D9488"/><circle cx="614.0" cy="224.4" r="3" fill="#0D9488"/><circle cx="688.0" cy="234.6" r="3" fill="#0D9488"/><circle cx="762.0" cy="236.1" r="3" fill="#0D9488"/><circle cx="836.0" cy="241.9" r="3" fill="#0D9488"/><polyline fill="none" stroke="#D97706" stroke-width="2.2" points="540.0,244.0 614.0,229.5 688.0,257.8 762.0,265.8 836.0,259.3"/><circle cx="540.0" cy="244.0" r="3" fill="#D97706"/><circle cx="614.0" cy="229.5" r="3" fill="#D97706"/><circle cx="688.0" cy="257.8" r="3" fill="#D97706"/><circle cx="762.0" cy="265.8" r="3" fill="#D97706"/><circle cx="836.0" cy="259.3" r="3" fill="#D97706"/><polyline fill="none" stroke="#64748B" stroke-width="2.2" points="540.0,260.0 614.0,318.0 688.0,307.1 762.0,285.4 836.0,289.0"/><circle cx="540.0" cy="260.0" r="3" fill="#64748B"/><circle cx="614.0" cy="318.0" r="3" fill="#64748B"/><circle cx="688.0" cy="307.1" r="3" fill="#64748B"/><circle cx="762.0" cy="285.4" r="3" fill="#64748B"/><circle cx="836.0" cy="289.0" r="3" fill="#64748B"/><polyline fill="none" stroke="#7C3AED" stroke-width="2.2" points="540.0,323.8 614.0,318.0 688.0,321.6 762.0,310.7 836.0,318.0"/><circle cx="540.0" cy="323.8" r="3" fill="#7C3AED"/><circle cx="614.0" cy="318.0" r="3" fill="#7C3AED"/><circle cx="688.0" cy="321.6" r="3" fill="#7C3AED"/><circle cx="762.0" cy="310.7" r="3" fill="#7C3AED"/><circle cx="836.0" cy="318.0" r="3" fill="#7C3AED"/><polyline fill="none" stroke="#DC2626" stroke-width="2.2" points="540.0,319.4 614.0,329.6 688.0,318.7 762.0,314.4 836.0,315.8"/><circle cx="540.0" cy="319.4" r="3" fill="#DC2626"/><circle cx="614.0" cy="329.6" r="3" fill="#DC2626"/><circle cx="688.0" cy="318.7" r="3" fill="#DC2626"/><circle cx="762.0" cy="314.4" r="3" fill="#DC2626"/><circle cx="836.0" cy="315.8" r="3" fill="#DC2626"/>
+      <text x="844" y="177.7" font-family="'Noto Sans SC', 'Microsoft YaHei', Arial, sans-serif" font-size="10.5" font-weight="700" fill="#2563EB">界面与体验 26.8%</text><text x="844" y="245.9" font-family="'Noto Sans SC', 'Microsoft YaHei', Arial, sans-serif" font-size="10.5" font-weight="700" fill="#0D9488">Agent 工作流 17.4%</text><text x="844" y="263.3" font-family="'Noto Sans SC', 'Microsoft YaHei', Arial, sans-serif" font-size="10.5" font-weight="700" fill="#D97706">开发者工具 15%</text><text x="844" y="293.0" font-family="'Noto Sans SC', 'Microsoft YaHei', Arial, sans-serif" font-size="10.5" font-weight="700" fill="#64748B">实用工具 10.9%</text><text x="844" y="319.8" font-family="'Noto Sans SC', 'Microsoft YaHei', Arial, sans-serif" font-size="10.5" font-weight="700" fill="#DC2626">媒体与视觉 7.2%</text><text x="844" y="333.8" font-family="'Noto Sans SC', 'Microsoft YaHei', Arial, sans-serif" font-size="10.5" font-weight="700" fill="#7C3AED">知识与研究 6.9%</text>
+      <text x="540.0" y="386" text-anchor="middle" class="t-axis">08 月</text><text x="614.0" y="386" text-anchor="middle" class="t-axis">09 月</text><text x="688.0" y="386" text-anchor="middle" class="t-axis">10 月</text><text x="762.0" y="386" text-anchor="middle" class="t-axis">11 月</text><text x="836.0" y="386" text-anchor="middle" class="t-axis">12 月</text>
+    </g>
+  <line x1="16" y1="412" x2="944" y2="412" stroke="#E2E8F0" stroke-width="0.8"/>
+  <text x="16" y="429" class="t-foot">数据来源：awesome-dsh-plugin-pro &amp; deepseek-ai/deepseek-harness</text>
+  <text x="944" y="429" text-anchor="end" class="t-foot">DSH Market Pro Research · 2026 年度报告</text>
+</svg>

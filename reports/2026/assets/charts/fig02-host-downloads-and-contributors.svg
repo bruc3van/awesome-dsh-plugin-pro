@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 420" width="960" height="420" role="img" aria-label="官方宿主累计下载 1560.8 万 次，核心团队前 10 人贡献 77.5% 提交">
+  <defs>
+    <style>
+      .t-eyebrow { font-family: 'Cascadia Mono', 'Consolas', monospace; font-size: 10.5px; font-weight: 700; letter-spacing: 0.1em; fill: #2563EB; }
+      .t-title { font-family: 'Noto Serif SC', Georgia, serif; font-size: 19.5px; font-weight: 700; fill: #0F172A; }
+      .t-sub { font-family: 'Noto Sans SC', 'Microsoft YaHei', Arial, sans-serif; font-size: 11.8px; fill: #64748B; }
+      .t-axis { font-family: 'Noto Sans SC', 'Microsoft YaHei', Arial, sans-serif; font-size: 11px; fill: #64748B; }
+      .t-label { font-family: 'Noto Sans SC', 'Microsoft YaHei', Arial, sans-serif; font-size: 12px; fill: #334155; }
+      .t-label-b { font-family: 'Noto Sans SC', 'Microsoft YaHei', Arial, sans-serif; font-size: 12px; font-weight: 700; fill: #0F172A; }
+      .t-num { font-family: 'Cascadia Mono', 'Consolas', monospace; font-size: 11px; fill: #334155; font-variant-numeric: tabular-nums; }
+      .t-num-b { font-family: 'Cascadia Mono', 'Consolas', monospace; font-size: 11px; font-weight: 700; fill: #0F172A; font-variant-numeric: tabular-nums; }
+      .t-foot { font-family: 'Noto Sans SC', 'Microsoft YaHei', Arial, sans-serif; font-size: 10px; fill: #64748B; }
+    </style>
+    
+  </defs>
+  <rect x="0" y="0" width="960" height="420" fill="#FFFFFF"/>
+  <line x1="16" y1="6" x2="944" y2="6" stroke="#0F172A" stroke-width="1.8"/>
+  <text x="16" y="28" class="t-eyebrow">FIGURE 02 · HOST ADOPTION &amp; CORE TEAM</text>
+  <text x="16" y="54" class="t-title">官方宿主累计下载 1560.8 万 次，核心团队前 10 人贡献 77.5% 提交</text>
+  <text x="16" y="74" class="t-sub">左：@deepseek-ai/dsh 月度 npm 主站与 npmmirror 双通道下载量；右：64 名贡献者提交集中度与发版节奏</text>
+  <line x1="16" y1="86" x2="944" y2="86" stroke="#E2E8F0" stroke-width="0.9"/>
+  <g id="fig02-content">
+      <text x="78" y="112" class="t-label-b">月度双通道下载量（合计 1560.8 万）</text>
+      <rect x="330" y="102" width="10" height="10" rx="2" fill="#2563EB"/>
+      <text x="345" y="111" class="t-axis">npm 主站</text>
+      <rect x="405" y="102" width="10" height="10" rx="2" fill="#0D9488"/>
+      <text x="420" y="111" class="t-axis">npmmirror</text>
+      <line x1="78" y1="338.0" x2="490" y2="338.0" stroke="#E2E8F0" stroke-dasharray=""/><text x="70" y="342.0" text-anchor="end" class="t-num">0</text><line x1="78" y1="295.1" x2="490" y2="295.1" stroke="#E2E8F0" stroke-dasharray="3,3"/><text x="70" y="299.1" text-anchor="end" class="t-num">1M</text><line x1="78" y1="252.2" x2="490" y2="252.2" stroke="#E2E8F0" stroke-dasharray="3,3"/><text x="70" y="256.2" text-anchor="end" class="t-num">2M</text><line x1="78" y1="209.3" x2="490" y2="209.3" stroke="#E2E8F0" stroke-dasharray="3,3"/><text x="70" y="213.3" text-anchor="end" class="t-num">3M</text><line x1="78" y1="166.3" x2="490" y2="166.3" stroke="#E2E8F0" stroke-dasharray="3,3"/><text x="70" y="170.3" text-anchor="end" class="t-num">4M</text>
+      
+      <rect x="101.7" y="271.5" width="54" height="66.5" rx="3" fill="#2563EB"/>
+      <rect x="101.7" y="245.7" width="54" height="25.8" rx="3" fill="#0D9488"/>
+      <text x="128.7" y="239.7" text-anchor="middle" class="t-num-b">2.15M</text>
+      <text x="128.7" y="356" text-anchor="middle" class="t-axis">08 月</text>
+    
+      <rect x="179.3" y="247.9" width="54" height="90.1" rx="3" fill="#2563EB"/>
+      <rect x="179.3" y="222.0" width="54" height="25.9" rx="3" fill="#0D9488"/>
+      <text x="206.3" y="216.0" text-anchor="middle" class="t-num-b">2.70M</text>
+      <text x="206.3" y="356" text-anchor="middle" class="t-axis">09 月</text>
+    
+      <rect x="257.0" y="234.2" width="54" height="103.8" rx="3" fill="#2563EB"/>
+      <rect x="257.0" y="207.3" width="54" height="26.9" rx="3" fill="#0D9488"/>
+      <text x="284.0" y="201.3" text-anchor="middle" class="t-num-b">3.05M</text>
+      <text x="284.0" y="356" text-anchor="middle" class="t-axis">10 月</text>
+    
+      <rect x="334.7" y="203.3" width="54" height="134.7" rx="3" fill="#2563EB"/>
+      <rect x="334.7" y="179.9" width="54" height="23.5" rx="3" fill="#0D9488"/>
+      <text x="361.7" y="173.9" text-anchor="middle" class="t-num-b">3.68M</text>
+      <text x="361.7" y="356" text-anchor="middle" class="t-axis">11 月</text>
+    
+      <rect x="412.3" y="189.7" width="54" height="148.3" rx="3" fill="#2563EB"/>
+      <rect x="412.3" y="165.3" width="54" height="24.4" rx="3" fill="#0D9488"/>
+      <text x="439.3" y="159.3" text-anchor="middle" class="t-num-b">4.02M</text>
+      <text x="439.3" y="356" text-anchor="middle" class="t-axis">12 月</text>
+    
+
+      <line x1="514" y1="104" x2="514" y2="370" stroke="#E2E8F0"/>
+      <text x="538" y="112" class="t-label-b">官方仓库贡献集中度（共 64 名贡献者）</text>
+      <text x="538" y="132" class="t-sub">以高频小团队迭代支撑平均每 2.39 天发布一个预发行版本</text>
+      
+      <text x="538" y="166" class="t-label">Top 3 核心贡献者</text>
+      <text x="888" y="166" text-anchor="end" class="t-num-b">45.1%</text>
+      <rect x="538" y="174" width="350" height="18" rx="4" fill="#F1F5F9"/>
+      <rect x="538" y="174" width="157.8" height="18" rx="4" fill="#1D4ED8"/>
+    
+      <text x="538" y="212" class="t-label">第 4–10 名贡献者</text>
+      <text x="888" y="212" text-anchor="end" class="t-num-b">32.4%</text>
+      <rect x="538" y="220" width="350" height="18" rx="4" fill="#F1F5F9"/>
+      <rect x="538" y="220" width="113.4" height="18" rx="4" fill="#2563EB"/>
+    
+      <text x="538" y="258" class="t-label">其余 54 名贡献者</text>
+      <text x="888" y="258" text-anchor="end" class="t-num-b">22.5%</text>
+      <rect x="538" y="266" width="350" height="18" rx="4" fill="#F1F5F9"/>
+      <rect x="538" y="266" width="78.8" height="18" rx="4" fill="#0D9488"/>
+    
+      
+      <rect x="538" y="308" width="114" height="58" rx="8" fill="#F8FAFC" stroke="#E2E8F0"/>
+      <text x="550" y="328" font-family="'Noto Sans SC', 'Microsoft YaHei', Arial, sans-serif" font-size="10" fill="#64748B">GitHub Releases</text>
+      <text x="550" y="347" font-family="'Cascadia Mono', 'Consolas', monospace" font-size="14" font-weight="700" fill="#0F172A">57 个</text>
+      <text x="550" y="360" font-family="'Noto Sans SC', 'Microsoft YaHei', Arial, sans-serif" font-size="9.5" fill="#2563EB">平均 2.39 天/版</text>
+    
+      <rect x="662" y="308" width="114" height="58" rx="8" fill="#F8FAFC" stroke="#E2E8F0"/>
+      <text x="674" y="328" font-family="'Noto Sans SC', 'Microsoft YaHei', Arial, sans-serif" font-size="10" fill="#64748B">npm 版本总数</text>
+      <text x="674" y="347" font-family="'Cascadia Mono', 'Consolas', monospace" font-size="14" font-weight="700" fill="#0F172A">63 版</text>
+      <text x="674" y="360" font-family="'Noto Sans SC', 'Microsoft YaHei', Arial, sans-serif" font-size="9.5" fill="#2563EB">最新 0.4.0-rc.2</text>
+    
+      <rect x="786" y="308" width="114" height="58" rx="8" fill="#F8FAFC" stroke="#E2E8F0"/>
+      <text x="798" y="328" font-family="'Noto Sans SC', 'Microsoft YaHei', Arial, sans-serif" font-size="10" fill="#64748B">镜像下载占比</text>
+      <text x="798" y="347" font-family="'Cascadia Mono', 'Consolas', monospace" font-size="14" font-weight="700" fill="#0F172A">18.89%</text>
+      <text x="798" y="360" font-family="'Noto Sans SC', 'Microsoft YaHei', Arial, sans-serif" font-size="9.5" fill="#2563EB">npmmirror 294.8 万</text>
+    
+    </g>
+  <line x1="16" y1="392" x2="944" y2="392" stroke="#E2E8F0" stroke-width="0.8"/>
+  <text x="16" y="409" class="t-foot">数据来源：api.npmjs.org、registry.npmmirror.com 及 GitHub Contributors API（2026-08-13 至 2026-12-31）</text>
+  <text x="944" y="409" text-anchor="end" class="t-foot">DSH Market Pro Research · 2026 年度报告</text>
+</svg>

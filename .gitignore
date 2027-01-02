@@ -8,3 +8,8 @@ scripts/host-market/node_modules/
 Temp/
 .playwright-mcp/
 .workbuddy-ai
+
+# Annual report social distribution drafts & internal review notes
+reports/2026/distribution/
+reports/2026/awards-draft-review.md
+scripts/annual-report/generate-distribution-assets.py

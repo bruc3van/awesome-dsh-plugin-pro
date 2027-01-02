@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 420" width="960" height="420" role="img" aria-label="北京时间 23 点与周五构成社区建仓高峰，呈现典型夜间业余创作节律">
+  <defs>
+    <style>
+      .t-eyebrow { font-family: 'Cascadia Mono', 'Consolas', monospace; font-size: 10.5px; font-weight: 700; letter-spacing: 0.1em; fill: #2563EB; }
+      .t-title { font-family: 'Noto Serif SC', Georgia, serif; font-size: 19.5px; font-weight: 700; fill: #0F172A; }
+      .t-sub { font-family: 'Noto Sans SC', 'Microsoft YaHei', Arial, sans-serif; font-size: 11.8px; fill: #64748B; }
+      .t-axis { font-family: 'Noto Sans SC', 'Microsoft YaHei', Arial, sans-serif; font-size: 11px; fill: #64748B; }
+      .t-label { font-family: 'Noto Sans SC', 'Microsoft YaHei', Arial, sans-serif; font-size: 12px; fill: #334155; }
+      .t-label-b { font-family: 'Noto Sans SC', 'Microsoft YaHei', Arial, sans-serif; font-size: 12px; font-weight: 700; fill: #0F172A; }
+      .t-num { font-family: 'Cascadia Mono', 'Consolas', monospace; font-size: 11px; fill: #334155; font-variant-numeric: tabular-nums; }
+      .t-num-b { font-family: 'Cascadia Mono', 'Consolas', monospace; font-size: 11px; font-weight: 700; fill: #0F172A; font-variant-numeric: tabular-nums; }
+      .t-foot { font-family: 'Noto Sans SC', 'Microsoft YaHei', Arial, sans-serif; font-size: 10px; fill: #64748B; }
+    </style>
+    
+  </defs>
+  <rect x="0" y="0" width="960" height="420" fill="#FFFFFF"/>
+  <line x1="16" y1="6" x2="944" y2="6" stroke="#0F172A" stroke-width="1.8"/>
+  <text x="16" y="28" class="t-eyebrow">FIGURE 07 · CIRCADIAN RHYTHM (UTC+8)</text>
+  <text x="16" y="54" class="t-title">北京时间 23 点与周五构成社区建仓高峰，呈现典型夜间业余创作节律</text>
+  <text x="16" y="74" class="t-sub">左：官方仓库提交与社区插件建仓的东八区 24 小时归一化分布；右：社区插件按星期建仓分布</text>
+  <line x1="16" y1="86" x2="944" y2="86" stroke="#E2E8F0" stroke-width="0.9"/>
+  <g id="fig07-content">
+      <text x="64" y="112" class="t-label-b">24 小时活跃占比（CST / UTC+8）</text>
+      <line x1="370" y1="108" x2="392" y2="108" stroke="#0D9488" stroke-width="2.5"/>
+      <text x="398" y="112" class="t-axis">社区插件建仓</text>
+      <line x1="478" y1="108" x2="500" y2="108" stroke="#2563EB" stroke-width="2.5" stroke-dasharray="5,3"/>
+      <text x="506" y="112" class="t-axis">官方提交</text>
+      <line x1="64" y1="338.0" x2="560" y2="338.0" stroke="#E2E8F0" stroke-dasharray=""/><text x="56" y="342.0" text-anchor="end" class="t-num">0%</text><line x1="64" y1="300.2" x2="560" y2="300.2" stroke="#E2E8F0" stroke-dasharray="3,3"/><text x="56" y="304.2" text-anchor="end" class="t-num">2%</text><line x1="64" y1="262.5" x2="560" y2="262.5" stroke="#E2E8F0" stroke-dasharray="3,3"/><text x="56" y="266.5" text-anchor="end" class="t-num">4%</text><line x1="64" y1="224.7" x2="560" y2="224.7" stroke="#E2E8F0" stroke-dasharray="3,3"/><text x="56" y="228.7" text-anchor="end" class="t-num">6%</text><line x1="64" y1="187.0" x2="560" y2="187.0" stroke="#E2E8F0" stroke-dasharray="3,3"/><text x="56" y="191.0" text-anchor="end" class="t-num">8%</text><line x1="64" y1="149.2" x2="560" y2="149.2" stroke="#E2E8F0" stroke-dasharray="3,3"/><text x="56" y="153.2" text-anchor="end" class="t-num">10%</text>
+      <polyline fill="none" stroke="#2563EB" stroke-width="2.2" stroke-dasharray="6,4" stroke-linejoin="round" points="64.0,158.9 85.6,165.9 107.1,227.9 128.7,242.7 150.3,240.7 171.8,243.6 193.4,259.7 215.0,266.6 236.5,273.6 258.1,284.0 279.7,296.2 301.2,308.7 322.8,318.3 344.3,324.3 365.9,326.7 387.5,331.0 409.0,330.3 430.6,328.8 452.2,290.3 473.7,224.7 495.3,232.4 516.9,202.8 538.4,180.6 560.0,165.9"/>
+      <polyline fill="none" stroke="#0D9488" stroke-width="2.6" stroke-linejoin="round" points="64.0,238.3 85.6,268.0 107.1,285.1 128.7,298.7 150.3,313.9 171.8,320.1 193.4,320.1 215.0,317.1 236.5,301.5 258.1,283.9 279.7,258.6 301.2,243.4 322.8,259.7 344.3,243.5 365.9,229.9 387.5,228.0 409.0,220.6 430.6,219.8 452.2,242.6 473.7,239.6 495.3,234.9 516.9,222.0 538.4,219.3 560.0,215.5"/>
+      <circle cx="560.0" cy="215.5" r="4.5" fill="#D97706" stroke="#FFF" stroke-width="1.4"/>
+      <rect x="400.0" y="191.5" width="152" height="17" rx="4" fill="#FFFBEB" opacity="0.95"/>
+      <text x="548.0" y="204.0" text-anchor="end" class="t-num-b" fill="#D97706">峰值 23:00 (2,570仓)</text>
+      <circle cx="171.8" cy="320.1" r="4" fill="#0D9488" stroke="#FFF" stroke-width="1.2"/>
+      <rect x="177.8" y="326.1" width="110" height="16" rx="4" fill="#FFFFFF" opacity="0.92"/>
+      <text x="181.8" y="338.1" class="t-num-b" fill="#0D9488">谷底 5:00 (375)</text>
+      <text x="64.0" y="356" text-anchor="middle" class="t-num">00:00</text><text x="128.7" y="356" text-anchor="middle" class="t-num">03:00</text><text x="193.4" y="356" text-anchor="middle" class="t-num">06:00</text><text x="258.1" y="356" text-anchor="middle" class="t-num">09:00</text><text x="322.8" y="356" text-anchor="middle" class="t-num">12:00</text><text x="387.5" y="356" text-anchor="middle" class="t-num">15:00</text><text x="452.2" y="356" text-anchor="middle" class="t-num">18:00</text><text x="516.9" y="356" text-anchor="middle" class="t-num">21:00</text><text x="560.0" y="356" text-anchor="middle" class="t-num">23:00</text>
+
+      <line x1="584" y1="104" x2="584" y2="368" stroke="#E2E8F0"/>
+      <text x="608" y="112" class="t-label-b">星期节律（社区建仓量）</text>
+      <line x1="608" y1="338" x2="918" y2="338" stroke="#E2E8F0"/>
+      <rect x="618.8" y="200.5" width="32" height="137.5" rx="4" fill="#2563EB"/><text x="634.8" y="194.5" text-anchor="middle" class="t-num-b" fill="#0F172A">5.5k</text><text x="634.8" y="356" text-anchor="middle" class="t-axis">周日</text><rect x="661.5" y="204.3" width="32" height="133.7" rx="4" fill="#2563EB"/><text x="677.5" y="198.3" text-anchor="middle" class="t-num-b" fill="#0F172A">5.4k</text><text x="677.5" y="356" text-anchor="middle" class="t-axis">周一</text><rect x="704.3" y="214.4" width="32" height="123.6" rx="4" fill="#2563EB"/><text x="720.3" y="208.4" text-anchor="middle" class="t-num-b" fill="#0F172A">5.0k</text><text x="720.3" y="356" text-anchor="middle" class="t-axis">周二</text><rect x="747.0" y="203.3" width="32" height="134.7" rx="4" fill="#2563EB"/><text x="763.0" y="197.3" text-anchor="middle" class="t-num-b" fill="#0F172A">5.4k</text><text x="763.0" y="356" text-anchor="middle" class="t-axis">周三</text><rect x="789.8" y="199.2" width="32" height="138.8" rx="4" fill="#2563EB"/><text x="805.8" y="193.2" text-anchor="middle" class="t-num-b" fill="#0F172A">5.6k</text><text x="805.8" y="356" text-anchor="middle" class="t-axis">周四</text><rect x="832.5" y="163.4" width="32" height="174.6" rx="4" fill="#D97706"/><text x="848.5" y="157.4" text-anchor="middle" class="t-num-b" fill="#D97706">7.0k</text><text x="848.5" y="356" text-anchor="middle" class="t-label-b">周五</text><rect x="875.3" y="194.4" width="32" height="143.6" rx="4" fill="#2563EB"/><text x="891.3" y="188.4" text-anchor="middle" class="t-num-b" fill="#0F172A">5.8k</text><text x="891.3" y="356" text-anchor="middle" class="t-axis">周六</text>
+      <text x="608" y="370" class="t-axis">周五（7,008 仓）较周二低点高出 41%。</text>
+    </g>
+  <line x1="16" y1="392" x2="944" y2="392" stroke="#E2E8F0" stroke-width="0.8"/>
+  <text x="16" y="409" class="t-foot">数据来源：awesome-dsh-plugin-pro &amp; deepseek-ai/deepseek-harness</text>
+  <text x="944" y="409" text-anchor="end" class="t-foot">DSH Market Pro Research · 2026 年度报告</text>
+</svg>

@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 430" width="960" height="430" role="img" aria-label="五层防刷榜审计剥离约 29.1% 噪音，净有效周下载收敛至 819.6 万次">
+  <defs>
+    <style>
+      .t-eyebrow { font-family: 'Cascadia Mono', 'Consolas', monospace; font-size: 10.5px; font-weight: 700; letter-spacing: 0.1em; fill: #2563EB; }
+      .t-title { font-family: 'Noto Serif SC', Georgia, serif; font-size: 19.5px; font-weight: 700; fill: #0F172A; }
+      .t-sub { font-family: 'Noto Sans SC', 'Microsoft YaHei', Arial, sans-serif; font-size: 11.8px; fill: #64748B; }
+      .t-axis { font-family: 'Noto Sans SC', 'Microsoft YaHei', Arial, sans-serif; font-size: 11px; fill: #64748B; }
+      .t-label { font-family: 'Noto Sans SC', 'Microsoft YaHei', Arial, sans-serif; font-size: 12px; fill: #334155; }
+      .t-label-b { font-family: 'Noto Sans SC', 'Microsoft YaHei', Arial, sans-serif; font-size: 12px; font-weight: 700; fill: #0F172A; }
+      .t-num { font-family: 'Cascadia Mono', 'Consolas', monospace; font-size: 11px; fill: #334155; font-variant-numeric: tabular-nums; }
+      .t-num-b { font-family: 'Cascadia Mono', 'Consolas', monospace; font-size: 11px; font-weight: 700; fill: #0F172A; font-variant-numeric: tabular-nums; }
+      .t-foot { font-family: 'Noto Sans SC', 'Microsoft YaHei', Arial, sans-serif; font-size: 10px; fill: #64748B; }
+    </style>
+    
+  </defs>
+  <rect x="0" y="0" width="960" height="430" fill="#FFFFFF"/>
+  <line x1="16" y1="6" x2="944" y2="6" stroke="#0F172A" stroke-width="1.8"/>
+  <text x="16" y="28" class="t-eyebrow">FIGURE 11 · NPM ANTI-GAMING WATERFALL</text>
+  <text x="16" y="54" class="t-title">五层防刷榜审计剥离约 29.1% 噪音，净有效周下载收敛至 819.6 万次</text>
+  <text x="16" y="74" class="t-sub">基于 2026-12-24 至 12-30 周截面 + 头部/高疑点包 60 天日曲线与版本分布实测取证</text>
+  <line x1="16" y1="86" x2="944" y2="86" stroke="#E2E8F0" stroke-width="0.9"/>
+  <g id="fig11-content"><line x1="66" y1="352.0" x2="626" y2="352.0" stroke="#E2E8F0" stroke-dasharray=""/><text x="58" y="356.0" text-anchor="end" class="t-num">0</text><line x1="66" y1="298.7" x2="626" y2="298.7" stroke="#E2E8F0" stroke-dasharray="3,3"/><text x="58" y="302.7" text-anchor="end" class="t-num">3M</text><line x1="66" y1="245.4" x2="626" y2="245.4" stroke="#E2E8F0" stroke-dasharray="3,3"/><text x="58" y="249.4" text-anchor="end" class="t-num">6M</text><line x1="66" y1="192.2" x2="626" y2="192.2" stroke="#E2E8F0" stroke-dasharray="3,3"/><text x="58" y="196.2" text-anchor="end" class="t-num">9M</text><line x1="66" y1="138.9" x2="626" y2="138.9" stroke="#E2E8F0" stroke-dasharray="3,3"/><text x="58" y="142.9" text-anchor="end" class="t-num">12M</text>
+      <rect x="80.7" y="146.7" width="64" height="205.3" rx="4" fill="#475569"/>
+      <text x="112.7" y="139.7" text-anchor="middle" class="t-num-b" fill="#0F172A">1155.9 万</text>
+      <text x="112.7" y="370" text-anchor="middle" font-family="'Noto Sans SC', 'Microsoft YaHei', Arial, sans-serif" font-size="10.2" font-weight="600" fill="#334155">原始下载表</text>
+      <line x1="144.7" y1="146.7" x2="174.0" y2="146.7" stroke="#CBD5E1" stroke-dasharray="3,2"/>
+    
+      <rect x="174.0" y="146.7" width="64" height="20.0" rx="4" fill="#DC2626"/>
+      <text x="206.0" y="139.7" text-anchor="middle" class="t-num-b" fill="#DC2626">-112.3 万</text>
+      <text x="206.0" y="370" text-anchor="middle" font-family="'Noto Sans SC', 'Microsoft YaHei', Arial, sans-serif" font-size="10.2" font-weight="600" fill="#334155">L1 扫包与镜像</text>
+      <line x1="238.0" y1="166.7" x2="267.3" y2="166.7" stroke="#CBD5E1" stroke-dasharray="3,2"/>
+    
+      <rect x="267.3" y="166.7" width="64" height="4.0" rx="4" fill="#D97706"/>
+      <text x="299.3" y="159.7" text-anchor="middle" class="t-num-b" fill="#0F172A">-6.3 万</text>
+      <text x="299.3" y="370" text-anchor="middle" font-family="'Noto Sans SC', 'Microsoft YaHei', Arial, sans-serif" font-size="10.2" font-weight="600" fill="#334155">L2 非主仓剥离</text>
+      <line x1="331.3" y1="167.8" x2="360.7" y2="167.8" stroke="#CBD5E1" stroke-dasharray="3,2"/>
+    
+      <rect x="360.7" y="167.8" width="64" height="21.2" rx="4" fill="#DC2626"/>
+      <text x="392.7" y="160.8" text-anchor="middle" class="t-num-b" fill="#DC2626">-119.4 万</text>
+      <text x="392.7" y="370" text-anchor="middle" font-family="'Noto Sans SC', 'Microsoft YaHei', Arial, sans-serif" font-size="10.2" font-weight="600" fill="#334155">L3–5 疑似刷榜</text>
+      <line x1="424.7" y1="189.0" x2="454.0" y2="189.0" stroke="#CBD5E1" stroke-dasharray="3,2"/>
+    
+      <rect x="454.0" y="189.0" width="64" height="16.3" rx="4" fill="#D97706"/>
+      <text x="486.0" y="182.0" text-anchor="middle" class="t-num-b" fill="#0F172A">-91.7 万</text>
+      <text x="486.0" y="370" text-anchor="middle" font-family="'Noto Sans SC', 'Microsoft YaHei', Arial, sans-serif" font-size="10.2" font-weight="600" fill="#334155">L5 放大/不对称</text>
+      <line x1="518.0" y1="205.3" x2="547.3" y2="205.3" stroke="#CBD5E1" stroke-dasharray="3,2"/>
+    
+      <rect x="547.3" y="206.4" width="64" height="145.6" rx="4" fill="#0D9488"/>
+      <text x="579.3" y="199.4" text-anchor="middle" class="t-num-b" fill="#0F172A">819.6 万</text>
+      <text x="579.3" y="370" text-anchor="middle" font-family="'Noto Sans SC', 'Microsoft YaHei', Arial, sans-serif" font-size="10.2" font-weight="600" fill="#334155">净有效周下载</text>
+      
+    
+      <rect x="652" y="122" width="276" height="52" rx="8" fill="#F8FAFC" stroke="#E2E8F0"/>
+      <rect x="664" y="132" width="54" height="17" rx="4" fill="#DC2626"/>
+      <text x="691" y="144" text-anchor="middle" font-family="'Cascadia Mono', 'Consolas', monospace" font-size="9.5" font-weight="700" fill="#FFFFFF">S1 / S2</text>
+      <text x="726" y="144" font-family="'Noto Sans SC', 'Microsoft YaHei', Arial, sans-serif" font-size="11.5" font-weight="700" fill="#0F172A">全历史版本扫包与单边镜像</text>
+      <text x="664" y="163" font-family="'Noto Sans SC', 'Microsoft YaHei', Arial, sans-serif" font-size="10" fill="#64748B">L1 剔除 25 个 npm 扫包与 32 个镜像暴涨包（-112.3 万）</text>
+    
+      <rect x="652" y="184" width="276" height="52" rx="8" fill="#F8FAFC" stroke="#E2E8F0"/>
+      <rect x="664" y="194" width="54" height="17" rx="4" fill="#D97706"/>
+      <text x="691" y="206" text-anchor="middle" font-family="'Cascadia Mono', 'Consolas', monospace" font-size="9.5" font-weight="700" fill="#FFFFFF">L2</text>
+      <text x="726" y="206" font-family="'Noto Sans SC', 'Microsoft YaHei', Arial, sans-serif" font-size="11.5" font-weight="700" fill="#0F172A">23 例前置依赖误归属拦截</text>
+      <text x="664" y="225" font-family="'Noto Sans SC', 'Microsoft YaHei', Arial, sans-serif" font-size="10" fill="#64748B">阻止下游补丁仓继承上游包数十万下载量</text>
+    
+      <rect x="652" y="246" width="276" height="52" rx="8" fill="#F8FAFC" stroke="#E2E8F0"/>
+      <rect x="664" y="256" width="54" height="17" rx="4" fill="#DC2626"/>
+      <text x="691" y="268" text-anchor="middle" font-family="'Cascadia Mono', 'Consolas', monospace" font-size="9.5" font-weight="700" fill="#FFFFFF">S3 / S5</text>
+      <text x="726" y="268" font-family="'Noto Sans SC', 'Microsoft YaHei', Arial, sans-serif" font-size="11.5" font-weight="700" fill="#0F172A">2 个同步农场与机械平顶</text>
+      <text x="664" y="287" font-family="'Noto Sans SC', 'Microsoft YaHei', Arial, sans-serif" font-size="10" fill="#64748B">drscrewdriver、data-ai-platform 多包同步；vibe-study CV&lt;0.08</text>
+    
+      <rect x="652" y="308" width="276" height="52" rx="8" fill="#F8FAFC" stroke="#E2E8F0"/>
+      <rect x="664" y="318" width="54" height="17" rx="4" fill="#2563EB"/>
+      <text x="691" y="330" text-anchor="middle" font-family="'Cascadia Mono', 'Consolas', monospace" font-size="9.5" font-weight="700" fill="#FFFFFF">S7 / S8</text>
+      <text x="726" y="330" font-family="'Noto Sans SC', 'Microsoft YaHei', Arial, sans-serif" font-size="11.5" font-weight="700" fill="#0F172A">非恶意放大保守锚定</text>
+      <text x="664" y="349" font-family="'Noto Sans SC', 'Microsoft YaHei', Arial, sans-serif" font-size="10" fill="#64748B">billion-context (13,181 版本) 按前 3 主版本净值折算计分</text>
+    </g>
+  <line x1="16" y1="402" x2="944" y2="402" stroke="#E2E8F0" stroke-width="0.8"/>
+  <text x="16" y="419" class="t-foot">数据来源：reports/2026/data/npm-anti-gaming-audit.json（含 50 个 suspected_spoof 与 4 个不对称封顶）</text>
+  <text x="944" y="419" text-anchor="end" class="t-foot">DSH Market Pro Research · 2026 年度报告</text>
+</svg>
