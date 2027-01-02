@@ -39371,20 +39371,6 @@
       "verified_via": "manifest@package.json#dsh @main",
       "verified_by": "ci-auto"
     },
-    "autner/dsh-compat-keeper": {
-      "packages": [
-        {
-          "profile": "web",
-          "source": "npm:@autner/dsh-plugin-guard",
-          "command": "dsh plugin --profile web add @autner/dsh-plugin-guard",
-          "install": "@autner/dsh-plugin-guard"
-        }
-      ],
-      "status": "repo-fallback",
-      "verified_date": "2026-12-29",
-      "verified_via": "manifest@package.json (npm repository match) @main",
-      "verified_by": "ci-auto"
-    },
     "autodog875/dsh-agent-progress": {
       "packages": [
         {
@@ -247293,20 +247279,6 @@
       "verified_via": "manifest@package.json#dsh @main",
       "verified_by": "ci-auto"
     },
-    "maqianyuezzz/dsh-painted-realm": {
-      "packages": [
-        {
-          "profile": "desktop",
-          "source": "npm:dsh-painted-realm",
-          "command": "dsh plugin --profile desktop add dsh-painted-realm",
-          "install": "dsh-painted-realm"
-        }
-      ],
-      "status": "readme-verified",
-      "verified_date": "2026-12-06",
-      "verified_via": "README@main",
-      "verified_by": "ci-auto"
-    },
     "maqimakabaka/dsh-liangwengu": {
       "packages": [
         {
@@ -324172,19 +324144,6 @@
       "status": "readme-verified",
       "verified_date": "2026-12-06",
       "verified_via": "README + npm registry"
-    },
-    "seventeen-su/oh-my-bigbluefish": {
-      "packages": [
-        {
-          "profile": "web",
-          "install": "https://github.com/seventeen-su/oh-my-bigbluefish",
-          "source": "github:seventeen-su/oh-my-bigbluefish",
-          "command": "dsh plugin add github:seventeen-su/oh-my-bigbluefish"
-        }
-      ],
-      "status": "readme-verified",
-      "verified_date": "2026-11-29",
-      "verified_via": "README@HEAD"
     },
     "seventeenlyc/agent-relay": {
       "packages": [
@@ -466330,6 +466289,47 @@
       "verified_date": "2026-12-18",
       "verified_via": "README@main",
       "verified_by": "ci-auto"
+    },
+    "autner/dsh-environment-manager": {
+      "packages": [
+        {
+          "profile": "web",
+          "source": "npm:@autner/dsh-plugin-guard",
+          "command": "dsh plugin --profile web add @autner/dsh-plugin-guard",
+          "install": "@autner/dsh-plugin-guard"
+        }
+      ],
+      "status": "repo-fallback",
+      "verified_date": "2026-12-29",
+      "verified_via": "manifest@package.json (npm repository match) @main",
+      "verified_by": "ci-auto"
+    },
+    "maqianyuezzz/dsh-airy-theme": {
+      "packages": [
+        {
+          "profile": "desktop",
+          "source": "npm:dsh-painted-realm",
+          "command": "dsh plugin --profile desktop add dsh-painted-realm",
+          "install": "dsh-painted-realm"
+        }
+      ],
+      "status": "readme-verified",
+      "verified_date": "2026-12-06",
+      "verified_via": "README@main",
+      "verified_by": "ci-auto"
+    },
+    "seventeen-su/dsh-task-memory": {
+      "packages": [
+        {
+          "profile": "web",
+          "install": "https://github.com/seventeen-su/dsh-task-memory",
+          "source": "github:seventeen-su/dsh-task-memory",
+          "command": "dsh plugin add github:seventeen-su/dsh-task-memory"
+        }
+      ],
+      "status": "readme-verified",
+      "verified_date": "2026-11-29",
+      "verified_via": "README@HEAD"
     }
   }
 }

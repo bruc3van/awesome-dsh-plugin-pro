@@ -2397,7 +2397,6 @@
     "aururo/dsh-tokenmonster": "ui-experience",
     "AusertDream/TravelPlanner": "utilities",
     "Austrust/dsh-streaming-voice-input": "media-vision",
-    "Autner/dsh-compat-keeper": "ecosystem-resources",
     "Autodog875/dsh-agent-progress": "ui-experience",
     "autolecture/dsh-comfyui": "media-vision",
     "autolecture/dsh-hand-drawn-theme": "ui-experience",
@@ -2545,7 +2544,6 @@
     "Azhu9701/dsh-nearby": "integrations-sharing",
     "Azhu9701/dsh-stack-compass": "developer-tools",
     "Azincc/dsh-model-prompts": "agents-workflows",
-    "azkbzxf/dsh-RetainPDF": "utilities",
     "azliar/dsh-skill-gallery": "agents-workflows",
     "AzlmZ-del/Octopus": "developer-tools",
     "azopt/dsh-acut": "media-vision",
@@ -2902,7 +2900,6 @@
     "BigBugy/dsh-tool-session-message": "agents-workflows",
     "bigclawd/dsh-security-guard": "developer-tools",
     "Bigdusk/dsh-git-backup": "developer-tools",
-    "Bigdusk/dsh-obs-studio-rust": "media-vision",
     "bigfatdsh/dsh-cookie-guard": "developer-tools",
     "bigfatdsh/dsh-ds-learn": "knowledge-research",
     "bigfatdsh/dsh-plugin-seedream": "media-vision",
@@ -3628,7 +3625,6 @@
     "ccncana/dsh-claude-preset-lite": "agents-workflows",
     "ccncana/dsh-effort-gpt-skin": "ui-experience",
     "ccoalm/ccl-skills": "agents-workflows",
-    "ccr-wer/diverge-tree": "agents-workflows",
     "ccr-wer/dsh-community-guard": "ecosystem-resources",
     "ccr-wer/dsh-copilot-vision": "agents-workflows",
     "ccr-wer/dsh-devlog-auto": "knowledge-research",
@@ -3759,7 +3755,6 @@
     "chaojixinren/dsh-reviewer-bot": "developer-tools",
     "chaolee111/dsh-chatgpt-price": "utilities",
     "chaonimadesazhi/dsh-skill-forge": "agents-workflows",
-    "chaoqini/dsh-model-guard": "ui-experience",
     "chaoran/dsh-restart": "utilities",
     "chaorenzeng/dsh-use-codex": "multi-agents",
     "chaos-03x/dsh-agy": "developer-tools",
@@ -5058,12 +5053,6 @@
     "darlingsakurua/dsh-novels": "utilities",
     "Darren-Tang/dsh-provenance": "ecosystem-resources",
     "darrryZ/dsh-plugin": "utilities",
-    "Darvinini-Xray/dsh-agent-alerts": "multi-agents",
-    "Darvinini-Xray/dsh-attachment-check": "utilities",
-    "Darvinini-Xray/dsh-burnmap": "developer-tools",
-    "Darvinini-Xray/dsh-keep-or-redo": "agents-workflows",
-    "Darvinini-Xray/dsh-try-first": "utilities",
-    "Darvinini-Xray/dsh-whale-trace": "ecosystem-resources",
     "Darwin-2002/dsh-multi-persona": "agents-workflows",
     "dasazira-QAQ/dsh-kugou-music": "media-vision",
     "DASHAN-0079/dsh-superagent-adapt": "agents-workflows",
@@ -6287,7 +6276,6 @@
     "EdgarSantiago/dsh-prompt-history": "agents-workflows",
     "EdgarSantiago/dsh-spinner-studio": "ui-experience",
     "EdgarsKalnins/dsh-gemini-notebook-mcp": "knowledge-research",
-    "edgarstool/dsh-agent-doctor": "developer-tools",
     "Edge-Echo/dsh-driftwatch": "developer-tools",
     "Edge-Echo/dsh-mcp-bridge": "developer-tools",
     "Edge-Echo/dsh-netassist": "developer-tools",
@@ -7288,7 +7276,6 @@
     "FlyAIBox/dsh-llm-wiki": "knowledge-research",
     "flycucu/dsh-icon-changer": "ui-experience",
     "flyer103/dsh-cost-view": "ui-experience",
-    "flyer103/dsh-effort-lab": "developer-tools",
     "flyer103/dsh-kian": "ui-experience",
     "flyer103/dsh-side-chat": "agents-workflows",
     "flyer103/dsh-work": "multi-agents",
@@ -8719,7 +8706,6 @@
     "HaoyueQin/deepseek-harness-background": "ui-experience",
     "HaoyueQin/dsh-better-reasoning-effort": "developer-tools",
     "HaoyueQin/dsh-diff-stat": "developer-tools",
-    "Haozisa/dsh-body": "ui-experience",
     "hapi666/dsh-forge-gitlab-compat": "developer-tools",
     "hapi666/dsh-session-nav": "ui-experience",
     "Happy2Git/dsh-compass": "developer-tools",
@@ -10298,8 +10284,6 @@
     "jabingu/dsh-reply-suggestions": "ui-experience",
     "Jacendev/dsh-tailscale-access": "integrations-sharing",
     "Jacendev/dsh-timewindow-runner": "agents-workflows",
-    "jack-001-a/deepseek-harness-session-delete": "agents-workflows",
-    "jack-001-a/deepseek-harness-translation-pane": "utilities",
     "jack-chai-work/dsh-work-window": "agents-workflows",
     "Jack-sun-learner/dsh-image-skin": "ui-experience",
     "jack0752168/wenshucha-legal-skills": "knowledge-research",
@@ -12913,7 +12897,6 @@
     "liancheng2020/dsh-aihot-radar": "integrations-sharing",
     "liancheng2020/dsh-balance-sentinel": "integrations-sharing",
     "Liang-HZ/dsh-acp-hub": "multi-agents",
-    "liang-liang2008/dsh": "agents-workflows",
     "liang-today/dsh-liangxiang": "utilities",
     "liang-xinzi/dsh-prompt-nav": "ui-experience",
     "liang040602/dsh-usage-query": "ui-experience",
@@ -14335,7 +14318,6 @@
     "luo173176/dsh-simple-live": "media-vision",
     "luo751/dsh-agnes-video-studio": "media-vision",
     "luo751/dsh-plugin-memory-cortex": "knowledge-research",
-    "luo751/dsh-think-slim": "agents-workflows",
     "luoboovo/deepseek-harness-client": "utilities",
     "luobosibing2/dsh-jev-plugin": "agents-workflows",
     "luobotou9527/dsh-qianwen-cli-dashboard": "developer-tools",
@@ -14800,7 +14782,6 @@
     "maptec-api/agent-plugins": "utilities",
     "mapux-work/dsh-human-captions": "ui-experience",
     "maqian1632/dsh-tray-restart": "ui-experience",
-    "maqianyuezzz/dsh-painted-realm": "ui-experience",
     "maqimakabaka/dsh-liangwengu": "agents-workflows",
     "maque2333/dsh-profile-manager": "developer-tools",
     "maque2333/dsh-ui-local-profile": "ui-experience",
@@ -16038,7 +16019,6 @@
     "MoyuOlogy/ds-web": "ui-experience",
     "MoYuSOwO/dsh-provision": "ecosystem-resources",
     "moyx782/dsh-plugin-bettafish": "multi-agents",
-    "mozhi5795/dsh-kill-restart": "ui-experience",
     "mozhi66/dsh-plugin-categories": "ecosystem-resources",
     "mozhuanzuojing/dsh-liangwengu": "utilities",
     "moziforge/calendar-plugins": "utilities",
@@ -16438,7 +16418,6 @@
     "nange1107/dsh-omnicat": "developer-tools",
     "NanGePlus/dsh-sop-capsules": "agents-workflows",
     "nanhaiya/dsh-pindou-pattern": "media-vision",
-    "nanhua3839/dsh-hykb-scroll": "web-browser",
     "Nanji-Huaji/dsh-autodl-manager": "developer-tools",
     "NanmiCoder/dsh-auto-mode": "agents-workflows",
     "Nannannan233/dsh-better-model-picker": "ui-experience",
@@ -16897,7 +16876,6 @@
     "Nolitor/dsh-tokeneconomizer": "agents-workflows",
     "NOMAD-bri/dsh-product-model-compare": "media-vision",
     "nomadop/session-watcher": "agents-workflows",
-    "NomanLord/dsh-learning-todo": "utilities",
     "NoMindSama/dsh-launcher": "ecosystem-resources",
     "NONAME-2121237/dsh-timeline": "ecosystem-resources",
     "noname-iii/dsh-code-checker": "developer-tools",
@@ -17891,7 +17869,6 @@
     "PerseusNana7mi/dsh-model-kit": "developer-tools",
     "PersistentJZH/dsh-cobot": "knowledge-research",
     "person-clouds/dsh-context-guard": "agents-workflows",
-    "person-clouds/dsh-workbench-panel": "developer-tools",
     "person-clouds/dsh-workflow-shortcuts": "agents-workflows",
     "person-clouds/superagent-workbench": "utilities",
     "Peruere666/dsh-tok-speed": "ui-experience",
@@ -18147,7 +18124,6 @@
     "PolinniZhong/dsh-session-workbench": "agents-workflows",
     "PolinniZhong/dsh-skill-intelligence": "ecosystem-resources",
     "PolinniZhong/dsh-visual-acceptance": "developer-tools",
-    "PolitaryMonicy/dsh-agent-clean": "agents-workflows",
     "PollyReach/pollyreach-dsh-plugin": "integrations-sharing",
     "polohot/dsh-adrian-agents-group-work": "multi-agents",
     "PoloTheFirst/dsh-ctf-dabadaba-skills": "ecosystem-resources",
@@ -18633,7 +18609,6 @@
     "qq111987654321/dsh-yearring": "agents-workflows",
     "qq1171910065/dsh-gba": "utilities",
     "qq12346/dsh-review": "knowledge-research",
-    "qq1902828802/feiyu-unified": "integrations-sharing",
     "qq247505/DeepSeek-VisionPlus": "media-vision",
     "qq268063-web/dsh-interactive-svg": "integrations-sharing",
     "qq304379685/dsh-lanhu-dashboard-x": "media-vision",
@@ -19871,7 +19846,6 @@
     "SevenHe/dsh-remote-host": "agents-workflows",
     "SeveNOlogy7/dsh-labview-mcp-kit": "developer-tools",
     "sevenqcx/dsh-seven-inbox": "ui-experience",
-    "seventeen-su/oh-my-bigbluefish": "knowledge-research",
     "seventeenlyc/agent-relay": "agents-workflows",
     "seventeenlyc/dsh-rea-mcp-toggle": "developer-tools",
     "seventqiyan/dsh-opencode-cache-router": "developer-tools",
@@ -19981,7 +19955,6 @@
     "sharrrkno/dsh-archive-manager": "agents-workflows",
     "shasha-2008/dsh-aliyun-student-coupon": "ui-experience",
     "shasha-2008/dsh-aliyun-student-coupon-web": "ui-experience",
-    "shashanihumanth/nived-factory": "agents-workflows",
     "shatyuka/dsh-llm-codebuddy": "developer-tools",
     "Shaw529/dsh-token-saver": "agents-workflows",
     "shawlj/dsh-data-export": "utilities",
@@ -23617,7 +23590,6 @@
     "wang1ge/dsh-workspace-local": "ui-experience",
     "wang20181101/dsh-go-gh-prv": "integrations-sharing",
     "WANG235-CELL/dsh-prompt-improver": "ui-experience",
-    "wang6077/dsh-ide-vscode": "developer-tools",
     "Wang666645/cnki-lit": "knowledge-research",
     "wang678678/dsh-local-plugins": "ecosystem-resources",
     "Wang993/DSH_OrganizeFilesInTheSameWorkspace": "agents-workflows",
@@ -23629,7 +23601,6 @@
     "wangbofan/dsh-restart-button": "ui-experience",
     "wangcangxing/ai-eight-honors-eight-shames": "agents-workflows",
     "wangchai1527-prog/ternaryfox-sidebar": "integrations-sharing",
-    "wangchengxin666/dsh-dock": "integrations-sharing",
     "wangcong1137-hash/dsh-geoserver": "integrations-sharing",
     "WangDai1/dsh-harness2": "agents-workflows",
     "wangdapeng325/dsh-oi-coach": "knowledge-research",
@@ -23657,7 +23628,6 @@
     "wangjiaqizero/dsh-session-hud": "ui-experience",
     "wangjiaxi/dsh-scheduled-send": "agents-workflows",
     "wangjiezhe/dsh-md-linebreak": "ui-experience",
-    "WangJingJun-dev/dsh-skill-manager": "ecosystem-resources",
     "wangkang183/dsh-mcp-ui-inline": "ui-experience",
     "wangkang183/dsh-pm-workbench": "utilities",
     "wangkun214/dsh-prompt-enhancer": "ui-experience",
@@ -27166,7 +27136,6 @@
     "ywxtxws/dsh-redshift-boot": "utilities",
     "ywy-cyber/dsh-free-web-search": "web-browser",
     "ywzhang1031/dsh-aside": "agents-workflows",
-    "YX-bobi/deepseek-harness-desktop": "ui-experience",
     "yx-yinhe/dsh-message-navigator": "ui-experience",
     "yxbll/dsh-inferfit": "developer-tools",
     "yxccai/dsh-desktop": "ui-experience",
@@ -27530,7 +27499,6 @@
     "zeyeyuki/dsh-gui-operator": "agents-workflows",
     "zeyeyuki/dsh-prompt-optimizer": "agents-workflows",
     "ZF3373/dsh-algo-trainer": "knowledge-research",
-    "ZF3373/dsh-mathmodel": "knowledge-research",
     "zfsdafc/dsh-workbench": "agents-workflows",
     "zfu691531-hash/dsh-codex-collab": "multi-agents",
     "zfu691531-hash/dsh-gesture-mouse": "agents-workflows",
@@ -27818,7 +27786,6 @@
     "zhileyo/dsh-workbase": "agents-workflows",
     "zhilincom/dsh-plugin-bulk-update": "ecosystem-resources",
     "zhilincom/dsh-workspace-hidden": "ui-experience",
-    "zhimo777/local-collaborator": "integrations-sharing",
     "zhing99-hash/oss-workbench": "developer-tools",
     "ZhiOffical/dsh-context-roller": "agents-workflows",
     "zhipeiAI/dsh-video-release": "media-vision",
@@ -28513,7 +28480,14 @@
     "zzzzxy99/dsh-context-handover": "agents-workflows",
     "zzzzyppp/dsh-skill-desc-zh": "ecosystem-resources",
     "ZZZZZZZ-ZZZZZ/dsh-attachment-library": "utilities",
-    "ZZZZZZZ-ZZZZZ/dsh-session-trash": "agents-workflows"
+    "ZZZZZZZ-ZZZZZ/dsh-session-trash": "agents-workflows",
+    "Autner/dsh-environment-manager": "ecosystem-resources",
+    "edgarstool/dsh-multi-agent-doctor": "developer-tools",
+    "maqianyuezzz/dsh-airy-theme": "ui-experience",
+    "seventeen-su/dsh-task-memory": "knowledge-research",
+    "cuicui-dry-noodles/dsh": "agents-workflows",
+    "hanguang228/dsh-hykb-scroll": "web-browser",
+    "846269710/feiyu-unified": "integrations-sharing"
   },
   "description_overrides": {
     "2426770445/dsh-cot-i18n": "把 DeepSeek Harness 展开的思考过程就地翻译成中文或任意目标语言，一键切回原文（上游描述尾部中文永久乱码为问号）",
@@ -34745,17 +34719,6 @@
         "编码解码"
       ]
     },
-    "autner/dsh-compat-keeper": {
-      "s": "提供无版本上限的 DSH 插件体检与兼容守护，支持三色状态标识、缺失依赖告警、故障自动隔离及私有 GitHub 清单同步。",
-      "k": [
-        "插件体检",
-        "plugin-guard",
-        "兼容检测",
-        "依赖诊断",
-        "故障隔离",
-        "清单同步"
-      ]
-    },
     "autolecture/dsh-comfyui": {
       "s": "在 DSH 对话中调用 ComfyUI 生成图像，支持连接现有服务或安装无窗口本机实例并校验下载哈希。",
       "k": [
@@ -38502,17 +38465,6 @@
         "浮动盈亏",
         "ticker",
         "crypto"
-      ]
-    },
-    "edgarstool/dsh-agent-doctor": {
-      "s": "只读诊断多Agent配置文件语法错误与MCP命令路径，报告行列号并校验环境变量名而不泄露密钥。",
-      "k": [
-        "agent-doctor",
-        "配置诊断",
-        "diagnostics",
-        "mcp",
-        "multi-agent",
-        "lint"
       ]
     },
     "egou1469/dsh-plugin-literature": {
@@ -57490,6 +57442,28 @@
         "context",
         "handover",
         "session"
+      ]
+    },
+    "autner/dsh-environment-manager": {
+      "s": "提供无版本上限的 DSH 插件体检与兼容守护，支持三色状态标识、缺失依赖告警、故障自动隔离及私有 GitHub 清单同步。",
+      "k": [
+        "插件体检",
+        "plugin-guard",
+        "兼容检测",
+        "依赖诊断",
+        "故障隔离",
+        "清单同步"
+      ]
+    },
+    "edgarstool/dsh-multi-agent-doctor": {
+      "s": "只读诊断多Agent配置文件语法错误与MCP命令路径，报告行列号并校验环境变量名而不泄露密钥。",
+      "k": [
+        "agent-doctor",
+        "配置诊断",
+        "diagnostics",
+        "mcp",
+        "multi-agent",
+        "lint"
       ]
     }
   }

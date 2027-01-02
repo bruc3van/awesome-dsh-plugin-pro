@@ -3252,7 +3252,6 @@
   "aururo/dsh-tokenmonster": "2026-12-12",
   "AusertDream/TravelPlanner": "2026-10-04",
   "Austrust/dsh-streaming-voice-input": "2026-12-23",
-  "Autner/dsh-compat-keeper": "2026-12-28",
   "Autodog875/dsh-agent-progress": "2026-10-23",
   "autolecture/dsh-comfyui": "2026-12-31",
   "autolecture/dsh-hand-drawn-theme": "2026-12-31",
@@ -8726,7 +8725,6 @@
   "EdgarSantiago/dsh-spinner-studio": "2026-11-14",
   "EdgarSantiago/dsh-theme-studio": "2026-11-14",
   "EdgarsKalnins/dsh-gemini-notebook-mcp": "2026-10-23",
-  "edgarstool/dsh-agent-doctor": "2027-01-02",
   "Edge-Echo/dsh-driftwatch": "2026-09-23",
   "Edge-Echo/dsh-mcp-bridge": "2026-08-15",
   "Edge-Echo/dsh-netassist": "2026-08-31",
@@ -20539,7 +20537,6 @@
   "maptec-api/agent-plugins": "2026-11-20",
   "mapux-work/dsh-human-captions": "2026-12-20",
   "maqian1632/dsh-tray-restart": "2026-10-27",
-  "maqianyuezzz/dsh-painted-realm": "2026-12-06",
   "maqimakabaka/dsh-liangwengu": "2026-11-13",
   "maque2333/dsh-profile-manager": "2026-08-16",
   "maque2333/dsh-ui-local-profile": "2026-12-04",
@@ -27561,7 +27558,6 @@
   "SeveNOlogy7/dsh-labview-mcp-kit": "2026-11-29",
   "sevenqcx/dsh-seven-inbox": "2026-11-27",
   "sevenqcx/dsh-usage-rings": "2026-11-22",
-  "seventeen-su/oh-my-bigbluefish": "2026-11-29",
   "seventeenlyc/agent-relay": "2026-12-28",
   "seventeenlyc/dsh-rea-mcp-toggle": "2026-10-23",
   "seventqiyan/dsh-opencode-cache-router": "2026-12-17",
@@ -40318,5 +40314,9 @@
   "zzzzym7018/dsh-fudan-status-wallpaper": "2026-10-28",
   "zzzzyppp/dsh-skill-desc-zh": "2026-10-24",
   "ZZZZZZZ-ZZZZZ/dsh-attachment-library": "2026-10-19",
-  "ZZZZZZZ-ZZZZZ/dsh-session-trash": "2026-10-19"
+  "ZZZZZZZ-ZZZZZ/dsh-session-trash": "2026-10-19",
+  "Autner/dsh-environment-manager": "2026-12-28",
+  "edgarstool/dsh-multi-agent-doctor": "2027-01-02",
+  "maqianyuezzz/dsh-airy-theme": "2026-12-06",
+  "seventeen-su/dsh-task-memory": "2026-11-29"
 }
